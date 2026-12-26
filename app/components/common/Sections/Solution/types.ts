@@ -308,7 +308,7 @@ export type Section =
     }
   | (Base & {
       type: "faq";
-      items: { question: string; answer: string; links?: { text: string; href?: string }[] }[];
+      items: { question: string; answer: string; links?: { text: string; href?: string; hideUrl?: boolean }[] }[];
       left?: number; // questions in the left column (default: half)
       related?: { label: string; links: { text: string; href: string }[] };
       showAllOnMobile?: boolean; // optional: phones show every question, with no "See All" button (default off)

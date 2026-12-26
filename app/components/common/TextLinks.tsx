@@ -1,12 +1,14 @@
 import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
+import HashButton from "@/app/components/common/HashButton";
 
 export interface TextWithLinks {
   text: string;
   // Phrases in the text that link somewhere (first match of each, in order). A phrase without href is set in bold.
   // occurrence (optional, default 1): link a later match instead, counted after the previous link, when the
   // phrase appears more than once (e.g. 2 = the second "boardrooms").
-  links?: { text: string; href?: string; occurrence?: number }[];
+  // hideUrl (optional): a same-page target ("#…") that shows no address on hover (see HashButton).
+  links?: { text: string; href?: string; occurrence?: number; hideUrl?: boolean }[];
 }
 
 const linkCls = "text-primary underline underline-offset-[3px] hover:no-underline";
@@ -28,6 +30,12 @@ export function Linked({ value, className = linkCls, boldClassName = boldCls }: 
         <b key={`l${i}`} className={boldClassName}>
           {l.text}
         </b>,
+      );
+    } else if (l.hideUrl && l.href.startsWith("#")) {
+      out.push(
+        <HashButton key={`l${i}`} href={l.href} className={className} inText>
+          {l.text}
+        </HashButton>,
       );
     } else if (/^(https?:|tel:|mailto:)/.test(l.href)) {
       out.push(

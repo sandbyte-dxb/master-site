@@ -1,27 +1,13 @@
-import type { Metadata } from "next";
-import Index from "@/app/components/Cabling/WarehouseCabling/Index";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { warehouseCablingData } from "@/app/components/Cabling/WarehouseCabling/data";
+import WarehouseCabling from "@/app/components/Cabling/WarehouseCabling/Index";
+import { warehouseCablingJsonLd, warehouseCablingMetadata } from "@/app/components/Cabling/WarehouseCabling/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/warehouse-cabling") },
-};
+export const generateMetadata = warehouseCablingMetadata;
 
 export default function Page() {
   return (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd(
-            "/warehouse-cabling",
-            warehouseCablingData.faq.faqData,
-          ),
-        }}
-      />
-      <Index />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: warehouseCablingJsonLd() }} />
+      <WarehouseCabling />
     </>
   );
 }

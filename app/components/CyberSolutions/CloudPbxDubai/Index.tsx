@@ -1,4 +1,3 @@
-import { solutionJsonLd } from "../seo";
 import { section } from "../sections/pick";
 import Hero from "../sections/Hero";
 import LogosSection from "../sections/LogosSection";
@@ -17,10 +16,10 @@ import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
 import { cloudPbxDubai as page } from "./data";
 
+// Meta and schema are in ./seo.ts, printed by app/(user)/cloud-pbx-dubai/page.tsx.
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
 const Index = () => (
   <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
     <Hero page={page} noFade />
     <LogosSection s={section(page, 0, "logos")} />
     <GridSection s={section(page, 1, "grid")} /> {/* #cloud-pbx-services */}
