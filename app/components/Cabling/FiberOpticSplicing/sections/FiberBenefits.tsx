@@ -3,7 +3,7 @@ import CustomButton from "@/app/components/common/CustomButton";
 
 interface FiberBenefitsData {
   header: SectionHeaderData;
-  button: { text: string; href: string };
+  button: { text: string; href: string; hideUrl?: boolean };
   items: readonly { number: string; title: string; description: string }[];
 }
 
@@ -18,6 +18,7 @@ export default function FiberBenefits({ data }: { data: FiberBenefitsData }) {
             <CustomButton
               text={data.button.text}
               href={data.button.href}
+              hideUrl={data.button.hideUrl}
               icon="/assets/images/icons/fullarrow.svg"
               bgButton="bg-primary"
               dark

@@ -26,6 +26,8 @@ export default function AudioVideoCabling() {
         subtitleClassName="!font-medium"
         descriptionClassName="!font-normal !text-[18px] !leading-[1.444]"
         desktopOverlay
+        tabletOneLine
+        tabletOverlay
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <CablingExplainer data={data.explainer} />

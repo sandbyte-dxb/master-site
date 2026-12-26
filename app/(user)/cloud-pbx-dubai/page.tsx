@@ -1,9 +1,14 @@
 import Index from "@/app/components/CyberSolutions/CloudPbxDubai/Index";
-import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { cloudPbxDubai } from "@/app/components/CyberSolutions/CloudPbxDubai/data";
+import { cloudPbxJsonLd, cloudPbxMetadata } from "@/app/components/CyberSolutions/CloudPbxDubai/seo";
 
-export const metadata = solutionMetadata(cloudPbxDubai);
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts)
+export const generateMetadata = cloudPbxMetadata;
 
-const page = () => <Index />;
-
-export default page;
+export default function Page() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: cloudPbxJsonLd() }} />
+      <Index />
+    </>
+  );
+}

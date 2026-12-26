@@ -21,8 +21,8 @@ const assetRoot = "/assets/images/cabling/data-center";
 export const dataCenterAssets = {
   heroDesktop: `${assetRoot}/hero-desktop.jpg`,
   heroMobile: `${assetRoot}/hero-mobile.jpg`,
-  overview: `${assetRoot}/overview.jpg`,
-  standards: `${assetRoot}/standards.jpg`,
+  overview: `${assetRoot}/data-center-overview.webp`,
+  standards: `${assetRoot}/data-center-standards.webp`,
   contact: `${assetRoot}/contact.jpg`,
 };
 
@@ -34,9 +34,8 @@ const heroData: FeatureItem = {
   description:
     "GS IT installs the fiber and copper links between your racks, keeps them tidy and clear of the cooling, and labels every port. In live rooms we work in agreed time windows, so your systems keep running.",
   backgroundImage: dataCenterAssets.heroDesktop,
-  backgroundImageAlt: "GS IT engineer connecting patch cords in a data center rack",
+  backgroundImageAlt: "Hands plugging patch cords into a network switch in a server rack",
   mobbanner: dataCenterAssets.heroMobile,
-  mobbannerAlt: "GS IT engineer connecting patch cords in a data center rack",
   keypoints: [
     "New server rooms",
     "Data hall expansions",
@@ -50,6 +49,7 @@ const heroData: FeatureItem = {
       bgButton: "bg-primary",
       dark: true,
       href: "#request",
+      hideUrl: true,
     },
     {
       text: "See what we install",
@@ -57,6 +57,7 @@ const heroData: FeatureItem = {
       bgButton: "bg-white",
       dark: false,
       href: "#what-we-install",
+      hideUrl: true,
     },
   ],
 };
@@ -254,7 +255,7 @@ const pricingData: PricingData = {
       "Change windows at night or weekends, and facility access rules.",
     ],
   ],
-  button: { text: "Request a quote", href: "#request" },
+  button: { text: "Request a quote", href: "#request", hideUrl: true },
 };
 
 const whyChooseData: WhyChooseSectionData = {
@@ -293,7 +294,7 @@ const whyChooseData: WhyChooseSectionData = {
   metrics: [
     { value: `${portfolioData.google_score}/5`, label: "Google rating" },
     { value: "98%", label: "Client Retention" },
-    { value: "15-minute", label: "critical response under AMC" },
+    { value: "15-minute", label: "critical remote response under AMC" },
   ],
   testimonials,
 };
@@ -329,6 +330,7 @@ const relatedServicesData: RelatedServicesData = {
       "Moves",
       "Data center relocation",
       "Racks and systems moved with minimal downtime.",
+      "/it-relocation",
     ],
     [
       "Clean-ups",
@@ -374,11 +376,18 @@ const faqData: FaqData = {
       question: "What is pre-terminated fiber and when is it used?",
       answer:
         "Pre-terminated fiber arrives with connectors fitted and tested in the factory, so it installs quickly and cleanly in racks. It suits data halls and moves with tight deadlines. Lengths must be measured exactly before ordering, because factory cables cannot be shortened. Fiber can also be spliced on site where routes are uncertain.",
+      links: [{ text: "spliced on site", href: "/optic-fiber-splicing" }],
     },
     {
       question: "Can you re-cable a live server room without downtime?",
       answer:
         "Yes, with planning. We agree change windows and a written method with your team, work on one side of redundant links at a time, and test each change before the window closes. Abandoned cable is removed, and the port map is updated as we go, so the room stays documented throughout.",
+      links: [
+        {
+          text: "Abandoned cable is removed",
+          href: "/cable-rearrangement-issue-fixing-and-maintenance",
+        },
+      ],
     },
     {
       question: "How do you label data center cabling?",
@@ -451,6 +460,8 @@ export const dataCenterCablingData = {
     contentWidth3xl: "60",
     descstyle: "",
     desktopOverlay: true,
+    tabletOverlay: true, // the photo is dark, so the copy needs the tablet fade
+    contentClass: "md:max-lg:w-[65%]",
     keypointsAfterButtons: true,
     keypointsStyle: "bullet" as const,
     keypointsColumns: 4 as const,
@@ -460,7 +471,7 @@ export const dataCenterCablingData = {
   overview: {
     header: overviewHeader,
     image: dataCenterAssets.overview,
-    imageAlt: "Network rack with blue patch cords and horizontal cable managers",
+    imageAlt: "Technician in a hard hat and hi-vis vest checking server cabinets in a data room",
     imageCaption: "Patch panels with managers and correct-length cords.",
     services: overviewServices,
     outcomesLabel: "What this means for you",
@@ -484,7 +495,7 @@ export const dataCenterCablingData = {
   standards: {
     header: standardsHeader,
     image: dataCenterAssets.standards,
-    imageAlt: "Labeled blue and yellow fiber patch cords in a rack",
+    imageAlt: "Technician working on cabling inside a white equipment cabinet",
     caption: "Labeled fiber patch cords, routed through managers.",
     items: standardsItems,
   },

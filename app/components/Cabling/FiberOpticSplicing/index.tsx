@@ -10,6 +10,7 @@ import {
   faqHeader,
   faqs,
   heroData,
+  metrics,
   priceFactors,
   priceHeader,
   processSteps,
@@ -31,11 +32,14 @@ const config: CablingServicePageConfig = {
     contentWidth3xl: "57",
     descstyle: "max-w-[895px]",
     desktopOverlay: true,
+    tabletOverlay: true, // the copy runs over the photo on tablets, so it needs the tablet fade
+    contentClass: "md:max-lg:w-[65%]",
     bannerCtaBeforeDescription: true,
     bannerCtaClassName: "!text-[24px] !leading-[36px] !tracking-[-0.03em] !py-0",
     keypointsAfterButtons: true,
     keypointsStyle: "bullet",
     keypointsColumns: 4,
+    keypointsOneLine: true,
     keypointTextClassName: "!text-[18px] !leading-[1.3] !tracking-[-0.03em] font-medium",
     descriptionClassName:
       "lg:!text-[18px] 3xl:!text-[18px] lg:!leading-[26px] 3xl:!leading-[26px] lg:!tracking-[0] 3xl:!tracking-[0]",
@@ -48,9 +52,9 @@ const config: CablingServicePageConfig = {
     { type: "custom", id: "fiber-splice-points", component: FiberSplicePoints, data: splicePoints },
     {
       type: "pricing",
-      data: { header: priceHeader, factors: priceFactors, button: { text: "Request a quote", href: "#request" } },
+      data: { header: priceHeader, factors: priceFactors, button: { text: "Request a quote", href: "#request", hideUrl: true } },
     },
-    { type: "whyChoose", data: { header: whyHeader, reasons, testimonials } },
+    { type: "whyChoose", data: { header: whyHeader, reasons, metrics, testimonials } },
     {
       type: "relatedServices",
       data: {
@@ -66,7 +70,7 @@ const config: CablingServicePageConfig = {
     },
     {
       type: "faq",
-      data: { faqHeaderData: faqHeader, faqData: faqs, variant: "default", numberOfListLeft: 5 },
+      data: { faqHeaderData: faqHeader, faqData: faqs, variant: "default", numberOfListLeft: 6, questionHeading: true },
     },
     { type: "contact", data: contactData },
   ],

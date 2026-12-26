@@ -6,7 +6,7 @@ import CustomButton from "@/app/components/common/CustomButton";
 
 interface FiberSplicePointsData {
   header: SectionHeaderData;
-  buttons: readonly { text: string; href: string; primary?: boolean }[];
+  buttons: readonly { text: string; href: string; primary?: boolean; hideUrl?: boolean }[];
   listTitle: string;
   points: readonly { number: string; title: string; description: string }[];
 }
@@ -30,6 +30,7 @@ export default function FiberSplicePoints({ data }: { data: FiberSplicePointsDat
                 key={button.text}
                 text={button.text}
                 href={button.href}
+                hideUrl={button.hideUrl}
                 icon="/assets/images/icons/fullarrow.svg"
                 bgButton={button.primary ? "bg-primary" : "bg-white"}
                 dark={!!button.primary}

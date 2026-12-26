@@ -115,6 +115,9 @@ interface BannerProps {
   keypointsAfterButtons?: boolean;
   keypointsStyle?: "check" | "bullet";
   keypointsColumns?: 1 | 2 | 4; // 1: a short stacked list, e.g. three ticks under a service hero
+  // Opt-in, with keypointsColumns 4: each point stays on one line; two by two up to 1439px, one row from 1440px.
+  // "3xl": for longer points, one row only from 1715px. Off by default.
+  keypointsOneLine?: boolean | "3xl";
   keypointTextClassName?: string;
   descriptionClassName?: string;
   // Show backgroundImage whole, in a framed box (right side on desktop, top on
@@ -276,6 +279,7 @@ export default function BannerMain({
   keypointsAfterButtons = false,
   keypointsStyle = "check",
   keypointsColumns = 2,
+  keypointsOneLine = false,
   keypointTextClassName = "",
   descriptionClassName = "",
   productShot = false,
@@ -303,7 +307,7 @@ export default function BannerMain({
           keypointsColumns === 1
             ? "grid-cols-1 xl:mt-6.5 md:gap-y-3"
             : keypointsColumns === 4
-              ? "grid-cols-2 xl:mt-52 md:gap-x-6 md:gap-y-5 lg:grid-cols-4"
+              ? `grid-cols-2 xl:mt-52 md:gap-x-6 md:gap-y-5 ${keypointsOneLine === "3xl" ? "md:max-xl:grid-cols-[repeat(2,max-content)] 3xl:flex 3xl:flex-wrap md:[&>li]:whitespace-nowrap" : keypointsOneLine ? "2xl:flex 2xl:flex-wrap 3xl:gap-x-8 md:[&>li]:whitespace-nowrap" : "lg:grid-cols-4"}`
               : "grid-cols-1 xl:mt-52 md:gap-x-6 md:gap-y-5 md:grid-cols-2"
         }`}
       >
