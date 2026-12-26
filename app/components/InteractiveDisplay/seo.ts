@@ -1,4 +1,5 @@
 import { CANONICAL_SITE } from "../common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Page address on the live domain (og:url, canonical, schema IDs)
 const URL = `${CANONICAL_SITE}/interactive-display-solutions`;
@@ -34,5 +35,16 @@ export const seo = {
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/interactive-display-solutions",
+      name: "Interactive Display Solutions in Dubai",
+      alternateName: "Interactive Flat Panels",
+      serviceType: "Interactive Display Installation",
+      category: "Audio Visual Services",
+      description:
+        "GS IT supplies, installs and supports interactive flat panels for meeting rooms, classrooms and boardrooms across Dubai and the UAE.",
+      audience: { audienceType: "Workplaces, schools and public venues" },
+    }),
   ] as Record<string, unknown>[],
 };

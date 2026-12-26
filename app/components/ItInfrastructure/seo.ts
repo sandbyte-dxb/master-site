@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
-import { faqHeaderData } from "./data";
+import { faqHeaderData, infrastructureData } from "./data";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Head tags and JSON-LD for /it-infrastructure, from the handoff's <head> (ai49 IT infrastructure handoff)
@@ -49,7 +50,23 @@ const blocks: Record<string, unknown>[] =
     "@type": "FAQPage",
     "@id": `${SITE}/it-infrastructure#faq`,
     "mainEntity": []
-  }
+  },
+  // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+  // Offers: the visible infrastructure cards, grouped under their tab names; a card title is its two lines joined
+  serviceSchema({
+    path: "/it-infrastructure",
+    name: "IT Infrastructure Services in Dubai",
+    alternateName: "IT Infrastructure Solutions",
+    serviceType: "IT Infrastructure",
+    category: "IT Infrastructure Services",
+    description:
+      "GS IT designs, installs and supports IT infrastructure in Dubai and across the UAE, covering business networks, structured cabling, switching and routing, Wi-Fi, SD-WAN, servers and storage.",
+    audience: { audienceType: "Businesses in Dubai and the UAE" },
+    catalog: {
+      name: "IT Infrastructure Services",
+      groups: infrastructureData.cardData.map((tab) => ({ name: tab.label, offers: offersFrom(tab.cards, (c) => `${c.titleLine1} ${c.titleLine2 ?? ""}`, (c) => c.description) })),
+    },
+  }),
 ];
 
 export const itInfrastructureJsonLd = () =>

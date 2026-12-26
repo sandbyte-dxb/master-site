@@ -48,3 +48,16 @@ export const jsonLd: ElvPage["jsonLd"] = [
     // mainEntity: built from the visible FAQ (elvJsonLd), all 10 questions
   },
 ];
+
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc. The offers are read from the visible
+// cards of the section with id "solutions" (all groups, in page order), so editing those cards updates the schema too.
+export const service: ElvPage["service"] = {
+  name: "Queue Management Systems in Dubai",
+  alternateName: "Queue Management Solutions",
+  serviceType: "Queue Management System Installation",
+  category: "ELV and Physical Security",
+  description:
+    "GS IT deploys queue management systems for service centers across the UAE that issue tickets, call customers and measure waiting times, using ticket kiosks, virtual queuing and calling displays.",
+  audience: { audienceType: "Government service centers, banks, hospitals, telecom centers, training centers and retail" },
+  catalog: { name: "Queue Management Solutions", fromSection: "solutions" },
+};

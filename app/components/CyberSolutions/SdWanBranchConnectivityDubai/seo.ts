@@ -7,6 +7,7 @@ import {
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { ROBOTS, ROUTES } from "../shared/it-infrastructure-shared";
 import { sdWanBranchConnectivityDubai as page } from "./data";
 
@@ -97,6 +98,17 @@ const blocks = withVisibleFaq(
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/sd-wan-branch-connectivity-dubai",
+      name: "SD-WAN Solutions and Branch Connectivity in Dubai",
+      alternateName: "SD-WAN Solutions in Dubai",
+      serviceType: "SD-WAN and Branch Connectivity",
+      category: "IT Infrastructure Services",
+      description:
+        "GS IT connects branches, data centers and cloud services in Dubai over multiple WAN links, handling SD-WAN design, appliance rollout, migration, policy configuration, testing and managed support.",
+      audience: { audienceType: "Multi-site and multi-branch businesses" },
+    }),
   ],
   faq?.type === "faq" ? faq.items : [],
 );

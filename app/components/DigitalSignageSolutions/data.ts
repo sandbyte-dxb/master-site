@@ -99,7 +99,7 @@ export const digitalsignageData = {
       description:
         "Commercial digital displays chosen for viewing distance, brightness and daily running hours.",
       image: "/assets/images/digitalsignage/ds1.jpeg",
-      alt: "Commercial digital signage displays in a business environment",
+      alt: "Colleagues preparing video content on a dual-monitor editing workstation",
       highlighted: true,
       url: "",
     },
@@ -372,6 +372,12 @@ export const usecaseData = {
     description: "Presents queue tokens, exchange rates and promotions to branch visitors.",
     href: "",
   },
+  {
+    icon: "Factory",
+    title: "Manufacturing & Industrial Sites",
+    description: "Shares safety notices, shift updates and performance metrics with teams on the production floor.",
+    href: "",
+  },
 ],
   industryCTA: {
     title: "Your Industry",
@@ -438,7 +444,7 @@ export const whygsData = {
   tag: "Why GS IT",
   heading: "The Expertise \n Behind Every Display",
   highlightLast:3,
-  subhead: "GS IT has delivered digital signage in Dubai since 2013, with a track record of 500+ AV projects across the UAE. Our certified AV professionals plan and install digital signage systems that are easy to manage and can expand with your business.",
+  subhead: `GS IT has been a trusted name among digital signage companies in Dubai for more than ${portfolioData.years} years, with a track record of 500+ AV projects across the UAE. Our certified AV professionals plan and install digital signage systems that are easy to manage and can expand with your business.`,
   whygs: [
   {
     title: "End-to-End \n Expertise",
@@ -479,6 +485,8 @@ export const whygsData = {
 export const recomData = {
     backgroundImage: "/assets/images/digitalsignage/ctabanner.jpeg",
   mobbanner: "/assets/images/digitalsignage/ctabanner.jpeg", // phones: the desktop photo, cropped to her side (zoomed out compared with mobctabanner.jpg)
+  // One alt for both screen sizes, written from the photo (desktop and mobile show the same scene)
+  backgroundImageAlt: "Smiling support agent on a desk phone with colleagues working in the background",
   tag: "Get in Touch",
   heading: "Build a Smarter Display Experience \n with GS IT Digital Signage Solutions",
     highlightLast: 10,
@@ -499,11 +507,12 @@ export const faqHeaderData = {
   },
   {
     question: "Why is digital signage important for businesses?",
-    answer: "Digital signage helps businesses communicate more effectively because moving visuals attract more attention than printed materials. Messages can be updated without printing costs and customized for specific audiences, times of day or locations. Timely promotions can also support brand recall, customer experience and sales.",
+    answer: "Digital signage helps businesses communicate more effectively because moving visuals attract more attention than printed materials. Messages can be updated without printing costs and customized for specific audiences, times of day or locations. Digital signage can help improve brand recall and customer experience, and it lets you promote offers at the right moment and place.",
   },
   {
     question: "Does GS IT offer commercial digital signage displays?",
     answer: "Yes. GS IT, as one of the established digital signage companies in Dubai, offers commercial-grade digital signage display solutions for businesses of all sizes. Our digital signage services cover single-screen installations and multi-site deployments. We supply, install and support LED digital signage screens, LCD digital signage displays, digital signage touch screen kiosks and interactive digital signage solutions across retail, corporate, hospitality, healthcare and transportation sectors in the UAE.",
+    links: [{ text: "digital signage touch screen kiosks", href: "/digital-kiosks" }],
   },
   {
     question: "What factors should be considered when choosing a digital signage solution?",
@@ -529,10 +538,15 @@ export const faqHeaderData = {
   {
     question: "What security features are included in the digital signage system?",
     answer: "Security features depend on the selected CMS, media players and deployment model. Options may include encrypted communication, role-based access, multi-factor authentication and secure storage, with tamper-resistant enclosures where needed. GS IT configures agreed controls and maintenance arrangements according to your environment.",
+    links: [{ text: "maintenance arrangements", href: "/av-annual-maintenance-contract" }],
   },
   {
     question: "Should we choose LED or LCD digital signage displays?",
     answer: "The choice depends on viewing distance, brightness, site conditions and content. Direct-view LED displays are often suitable for large-format or high-brightness installations, while commercial LCD displays, typically with LED backlighting, are useful for closer viewing and detailed content. We select indoor- or outdoor-rated equipment based on the installation environment and audience needs.",
+  },
+  {
+    question: "How long does it take to set up a digital signage system?",
+    answer: "Setup time depends on the number of screens, the content you need, the network and any customization. GS IT provides a project timeline after the initial consultation and requirements review, so you know the schedule before installation begins.",
   },
 ]
 };

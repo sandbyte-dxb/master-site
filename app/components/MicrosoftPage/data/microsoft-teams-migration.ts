@@ -2,6 +2,7 @@ import { portfolioData, portfolioFormatted } from "@/app/components/common/data"
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/microsoft-teams-migration`;
@@ -98,6 +99,17 @@ export const page: MicrosoftPageData = {
         },
       ],
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/microsoft-teams-migration",
+      name: "Microsoft Teams Migration Services in Dubai",
+      alternateName: "Teams Migration",
+      serviceType: "Microsoft Teams Migration",
+      category: "Microsoft Services",
+      description:
+        "GS IT moves teams, channels, files and chat history between Microsoft 365 tenants, or from Slack into Teams, for businesses in Dubai and across the UAE.",
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+    }),
   ],
   heroPhoto: true, // full-width photo banner
   heroDark: true, // dark hero from 768px up; phones keep the light hero

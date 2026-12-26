@@ -2,7 +2,7 @@
 import type { ElvPage } from "../types";
 import { portfolioData } from "@/app/components/common/data";
 import { ELV_ROUTES as ROUTES, callbackFields } from "./shared";
-import { seo, jsonLd, HERO_ALT, IMG } from "./seo/seo-visitor-management-system";
+import { seo, jsonLd, service, HERO_ALT, IMG } from "./seo/seo-visitor-management-system";
 
 const KICKER = "Access & Building Systems";
 
@@ -326,4 +326,5 @@ export const visitorManagementSystem: ElvPage = {
     },
   ],
   jsonLd,
+  service,
 };

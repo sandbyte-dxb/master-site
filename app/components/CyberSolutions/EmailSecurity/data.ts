@@ -170,6 +170,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       ],
     },
     {
+      id: "offer", // read by the Service schema in ./seo.ts
       type: "cards",
       variant: "caps",
       head: {

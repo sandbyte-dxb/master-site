@@ -3,6 +3,7 @@ import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { bannerData, faqHeaderData } from "./data";
 
 // Head tags and JSON-LD for /digital-signage-solutions, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -11,12 +12,12 @@ import { bannerData, faqHeaderData } from "./data";
 const PATH = "/digital-signage-solutions";
 // Page URL and @ids on the live domain, same as the canonical
 const URL = canonicalUrl(PATH);
-const TITLE = "Digital Signage Solutions Dubai | Display & CMS | GS IT";
+const TITLE = "Digital Signage Solutions in Dubai | Screens & CMS | GS IT";
 const DESCRIPTION =
-  "GS IT designs, supplies, installs and supports digital signage in Dubai, including commercial display screens, media players, kiosks and centralized CMS.";
-const OG_TITLE = "Smart Commercial Displays & Digital Signage Systems | GS IT";
+  "GS IT designs, installs, and supports digital signage solutions in Dubai, from commercial screens and media players to a central CMS. Get a free consultation.";
+const OG_TITLE = "Digital Signage Systems for Dubai Businesses | GS IT";
 const OG_DESCRIPTION =
-  "Manage digital displays, interactive kiosks and multi-site content with GS IT’s signage design, installation, CMS integration and support in Dubai.";
+  "Commercial screens, media players and a central CMS to manage content across one site or many, installed and supported by GS IT. Get a free consultation.";
 // Share image alt: the handoff's tag alt, which describes the mobile banner photo; it is also the banner's alt (backgroundImageAlt)
 const SHARE_ALT = bannerData.backgroundImageAlt;
 
@@ -41,6 +42,7 @@ export async function digitalSignageSolutionsMetadata(): Promise<Metadata> {
     },
     twitter: {
       card: "summary_large_image",
+      site: "@gsituae",
       title: OG_TITLE,
       description: OG_DESCRIPTION,
       images: shareImage
@@ -61,6 +63,17 @@ const blocks = withVisibleFaq(
       url: URL,
       inLanguage: "en-AE",
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/digital-signage-solutions",
+      name: "Digital Signage Solutions in Dubai",
+      alternateName: "Digital Signage Company in Dubai",
+      serviceType: "Digital Signage Installation",
+      category: "Audio Visual Services",
+      description:
+        "GS IT designs, supplies, installs and supports digital signage in Dubai, including commercial display screens, media players, kiosks and centralized content management.",
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+    }),
   ],
   faqHeaderData.faqData,
 );

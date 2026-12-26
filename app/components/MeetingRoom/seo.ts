@@ -1,4 +1,6 @@
 import { CANONICAL_SITE } from "../common/site";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
+import { offersData } from "./data";
 
 // og:url and schema addresses on the live domain, as in the SEO handoff
 const PAGE = `${CANONICAL_SITE}/meeting-room-solutions`;
@@ -40,3 +42,20 @@ export const seo = {
     },
   },
 };
+
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+// Offers: the visible solution cards; a card title is its two lines joined
+export const meetingRoomService = serviceSchema({
+  path: "/meeting-room-solutions",
+  name: "Meeting Room Solutions in Dubai",
+  alternateName: "Smart Meeting Room Solutions",
+  serviceType: "Meeting Room AV Integration",
+  category: "Audio Visual Services",
+  description:
+    "GS IT designs, installs and supports meeting room solutions in Dubai and across the UAE, from huddle rooms to boardrooms, covering video conferencing, displays, scheduling panels, audio and room control.",
+  audience: { audienceType: "Businesses in Dubai and the UAE" },
+  catalog: {
+    name: "Meeting Room Solutions",
+    offers: offersFrom(offersData.cardsitem, (c) => `${c.titleLine1} ${c.titleLine2}`, (c) => c.description),
+  },
+});

@@ -1,6 +1,7 @@
 // Generated word for word from the design handoff (interactive-display-for-education.html, 22 Dec 2026), on the shared solution-page sections.
 import type { CyberSolutionPage } from "../types";
 import { SITE } from "@/app/components/common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { CONTACTS, ROBOTS, SITE_NAME } from "../shared/it-infrastructure-shared";
 
@@ -348,5 +349,16 @@ export const interactiveDisplayForEducation: CyberSolutionPage = {
       "@type": "FAQPage",
       mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/interactive-display-for-education",
+      name: "Interactive Displays for Education in Dubai",
+      alternateName: "Classroom Interactive Displays",
+      serviceType: "Interactive Display Installation",
+      category: "Audio Visual Services",
+      description:
+        "GS IT supplies, installs and supports interactive displays for schools, colleges and universities across Dubai and the UAE, so lessons can be written on, shared and saved from the front of the room.",
+      audience: { audienceType: "Schools, colleges and universities" },
+    }),
   ],
 };

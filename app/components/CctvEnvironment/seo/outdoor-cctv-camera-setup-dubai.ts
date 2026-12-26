@@ -1,6 +1,7 @@
 import type { EnvPageSeo } from "../types";
 import { BANNER_ALT } from "../data/outdoor-cctv-camera-setup-dubai";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/outdoor-cctv-camera-setup-dubai`;
@@ -32,5 +33,16 @@ export const pageSeo: EnvPageSeo = {
       url: URL,
       inLanguage: "en",
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/outdoor-cctv-camera-setup-dubai",
+      name: "Outdoor CCTV Installation in Dubai",
+      alternateName: "Outdoor CCTV Camera Setup",
+      serviceType: "Outdoor CCTV Installation",
+      category: "ELV and Physical Security",
+      description:
+        "GS IT handles outdoor CCTV camera setup and installation across Dubai for facilities that need perimeter monitoring, weather-resistant surveillance and clear visibility around external areas.",
+      audience: { audienceType: "Facilities with gates, car parks, perimeters and yards" },
+    }),
   ]
 };

@@ -3,6 +3,7 @@ import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { bannerData, faqHeaderData } from "./data";
 
 // Head tags and JSON-LD for /iptv-dubai, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -63,6 +64,17 @@ const blocks = withVisibleFaq(
       url: URL,
       inLanguage: "en-AE",
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/iptv-dubai",
+      name: "Enterprise IPTV Solutions in Dubai",
+      alternateName: "IPTV Solutions",
+      serviceType: "IPTV Installation",
+      category: "Audio Visual Services",
+      description:
+        "GS IT designs, installs and supports enterprise IPTV systems for hotels, hospitals and marine properties in Dubai and across the UAE, centralizing live television, on-demand video and guest services.",
+      audience: { audienceType: "Hotels, hospitals and marine properties" },
+    }),
   ],
   faqHeaderData.faqData,
 );

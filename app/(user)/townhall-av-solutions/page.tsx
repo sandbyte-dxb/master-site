@@ -3,6 +3,7 @@ import Index from "@/app/components/TownhallSolutions/Index";
 import { canonicalUrl } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import rawData from "@/app/components/TownhallSolutions/data.json";
+import { townhallServiceJsonLd } from "@/app/components/TownhallSolutions/seo";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 
 export const metadata: Metadata = {
@@ -25,6 +26,8 @@ const page = async () => {
           ),
         }}
       />
+      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: townhallServiceJsonLd() }} />
       <Index />
     </>
   );

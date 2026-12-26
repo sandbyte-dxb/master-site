@@ -48,3 +48,16 @@ export const jsonLd: ElvPage["jsonLd"] = [
     // mainEntity: built from the visible FAQ (elvJsonLd), all 10 questions
   },
 ];
+
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc. The offers are read from the visible
+// cards of the section with id "solutions" (all groups, in page order), so editing those cards updates the schema too.
+export const service: ElvPage["service"] = {
+  name: "Visitor Management Systems in Dubai",
+  alternateName: "Visitor Check-In Kiosks",
+  serviceType: "Visitor Management System Installation",
+  category: "ELV and Physical Security",
+  description:
+    "GS IT deploys visitor management systems for businesses across the UAE that register, verify and badge guests, with Emirates ID reading, QR pre-registration and access control links.",
+  audience: { audienceType: "Offices, multi-tenant towers, healthcare, schools, industrial sites and government offices" },
+  catalog: { name: "Visitor Management Solutions", fromSection: "solutions" },
+};

@@ -1,5 +1,6 @@
 import type { EnvPageSeo } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/commercial-building-cctv-surveillance-system`;
@@ -31,5 +32,16 @@ export const pageSeo: EnvPageSeo = {
       "@id": `${URL}#faq`,
       url: URL,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/commercial-building-cctv-surveillance-system",
+      name: "Commercial Building CCTV Installation in Dubai",
+      alternateName: "Commercial Building CCTV Systems",
+      serviceType: "Commercial Building CCTV Installation",
+      category: "ELV and Physical Security",
+      description:
+        "GS IT installs commercial building CCTV in Dubai for office towers, malls and mixed-use buildings, with wide coverage, clear visibility and central monitoring.",
+      audience: { audienceType: "Office towers, malls and mixed-use buildings" },
+    }),
   ]
 };

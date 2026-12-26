@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqs, heroData } from "./data";
+import { faqs, heroData, services } from "./data";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Head tags and JSON-LD for /optic-fiber-splicing, from the SEO handoff (AGENTS.md "SEO files: one per page").
 // Visible page content, including the banner images and their alt text and the FAQs, stays in ./data.ts.
@@ -45,3 +46,23 @@ export async function fiberSplicingMetadata(): Promise<Metadata> {
 
 // FAQPage built from the visible FAQ. The ProfessionalService block is printed by the shared layout.
 export const fiberSplicingJsonLd = () => faqPageJsonLd(PATH, faqs);
+
+// Service schema for /optic-fiber-splicing, from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService).
+// Offers: the visible "Our fiber services" cards.
+export const fiberSplicingService = serviceSchema({
+  path: "/optic-fiber-splicing",
+  name: "Fiber Optic Splicing in Dubai",
+  alternateName: "Fiber Splicing Services",
+  serviceType: "Fiber Optic Splicing and Termination",
+  category: "Structured Cabling Services",
+  description:
+    "GS IT fusion splices, terminates and tests the fiber that links floors, buildings and data rooms in Dubai, with loss measured on each fiber before handover.",
+  audience: { audienceType: "Buildings, campuses, warehouses and data rooms" },
+  catalog: {
+    name: "Fiber Splicing Services",
+    offers: offersFrom(services.services, (c) => c.title, (c) => c.description),
+  },
+});
+
+export const fiberSplicingServiceJsonLd = () =>
+  JSON.stringify(fiberSplicingService).replace(/</g, "\\u003c");

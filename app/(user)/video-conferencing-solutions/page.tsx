@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Index from "../../components/VideoConferencing/Index";
 import { seo, faqHeaderData } from "@/app/components/VideoConferencing/data";
+import { videoConferencingService } from "@/app/components/VideoConferencing/seo";
 import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
 import { CANONICAL_SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
@@ -37,6 +38,8 @@ const jsonLd = [
     // Built from the visible FAQ, so editing the FAQ updates the schema too
     mainEntity: faqQuestions(faqHeaderData.faqData),
   },
+  // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc
+  videoConferencingService,
 ];
 
 const page = async () => {
