@@ -6,6 +6,7 @@ import {
   dataCenterCablingData,
 } from "@/app/components/Cabling/DataCenterCabling/data";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
+import { dataCenterCablingServiceJsonLd } from "@/app/components/Cabling/DataCenterCabling/seo";
 
 // Share image: the mobile banner
 const shareImage = {
@@ -40,6 +41,8 @@ export default function Page() {
           ),
         }}
       />
+      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: dataCenterCablingServiceJsonLd() }} />
       <Index />
     </>
   );

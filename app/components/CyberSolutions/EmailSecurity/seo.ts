@@ -1,5 +1,7 @@
 import type { CyberSolutionPage } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema, offersFrom, sectionOfType } from "@/app/components/common/seo-schema/serviceSchema";
+import { data as content } from "./data";
 
 // SEO for /email-security: meta, OG/Twitter and schema. The page content stays in ./data.ts;
 // app/(user)/email-security/page.tsx joins the two.
@@ -50,5 +52,20 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
       "@id": `${URL}#faq`,
       url: URL,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/email-security",
+      name: "Email Security Solutions in Dubai",
+      alternateName: "Managed Email Security",
+      serviceType: "Email Security",
+      category: "Cybersecurity Services",
+      description:
+        "GS IT provides managed email security in Dubai to help detect and block phishing, impersonation, malicious attachments and other threats before they reach employee inboxes.",
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+      catalog: {
+        name: "Email Security Services",
+        offers: offersFrom(sectionOfType(content.sections, "offer", "cards", "/email-security").items, (c) => c.title, (c) => c.text),
+      },
+    }),
   ],
 };

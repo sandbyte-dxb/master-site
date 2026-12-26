@@ -3,6 +3,7 @@ import TelephoneCabling from "@/app/components/Cabling/TelephoneCabling";
 import { canonicalUrl } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import { telephoneCablingData } from "@/app/components/Cabling/TelephoneCabling/data";
+import { telephoneCablingServiceJsonLd } from "@/app/components/Cabling/TelephoneCabling/seo";
 
 export const metadata: Metadata = {
   alternates: { canonical: canonicalUrl("/telephonic-cabling") },
@@ -21,6 +22,8 @@ export default function Page() {
           ),
         }}
       />
+      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: telephoneCablingServiceJsonLd() }} />
       <TelephoneCabling />
     </>
   );

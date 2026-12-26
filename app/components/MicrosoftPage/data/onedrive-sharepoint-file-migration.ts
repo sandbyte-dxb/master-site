@@ -1,6 +1,7 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 export const page: MicrosoftPageData = {
   slug: "onedrive-sharepoint-file-migration",
@@ -52,6 +53,17 @@ export const page: MicrosoftPageData = {
         }
       ]
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/onedrive-sharepoint-file-migration",
+      name: "File Server Migration to SharePoint and OneDrive in Dubai",
+      alternateName: "File Server Migration",
+      serviceType: "File Server Migration",
+      category: "Microsoft Services",
+      description:
+        "GS IT moves company files from file servers, NAS devices and cloud storage into SharePoint, OneDrive and Teams for businesses in Dubai and across the UAE, with permissions mapped and content moved in waves.",
+      audience: { audienceType: "Businesses with file servers, NAS devices or cloud storage" },
+    }),
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   heroOverlay: true, // white fade on the left, behind the copy

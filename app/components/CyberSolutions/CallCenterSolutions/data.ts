@@ -12,7 +12,6 @@ import {
   partnerLogo,
 } from "../shared/it-infrastructure-shared";
 import type { FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
-import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 const QUOTE = "#call-center-quote";
 const CALL = {
   text: contactData.phone,
@@ -1316,17 +1315,6 @@ export const callCenterSolutions: CyberSolutionPage = {
       "@id": `${SITE}/call-center-solutions#faq`,
       mainEntity: [],
     },
-    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
-    serviceSchema({
-      path: "/call-center-solutions",
-      name: "Call Center Solutions in Dubai",
-      alternateName: "Contact Centre Systems",
-      serviceType: "Call Center Systems",
-      category: "Business Communication Services",
-      description:
-        "GS IT sets up and supports call center solutions in Dubai, covering agent queues, omnichannel messaging, CRM integration, call recording and AI features.",
-      audience: { audienceType: "Businesses in Dubai and the UAE" },
-    }),
   ],
 };
 

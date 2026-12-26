@@ -1,5 +1,7 @@
 import type { CyberSolutionPage } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema, offersFrom, sectionOfType } from "@/app/components/common/seo-schema/serviceSchema";
+import { data as content } from "./data";
 
 // SEO for /device-management-solutions: meta, OG/Twitter and schema. The page content stays in ./data.ts;
 // app/(user)/device-management-solutions/page.tsx joins the two.
@@ -50,5 +52,20 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
       "@id": `${URL}#faq`,
       url: URL,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/device-management-solutions",
+      name: "Mobile Device Management Services in Dubai",
+      alternateName: "MDM and UEM Solutions",
+      serviceType: "Mobile Device Management (MDM) and Unified Endpoint Management (UEM)",
+      category: "Cybersecurity Services",
+      description:
+        "GS IT helps businesses in Dubai enroll, configure and administer smartphones, tablets and computers from one console through mobile device management and unified endpoint management services.",
+      audience: { audienceType: "Businesses with corporate and employee-owned devices" },
+      catalog: {
+        name: "Device Management Services",
+        offers: offersFrom(sectionOfType(content.sections, "offer", "cards", "/device-management-solutions").items, (c) => c.title, (c) => c.text),
+      },
+    }),
   ],
 };

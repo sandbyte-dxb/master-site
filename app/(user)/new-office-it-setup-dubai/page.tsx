@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Index from "../../components/NewOfficeITSetup/Index";
 import { BannerFormItem, faqHeaderData } from "@/app/components/NewOfficeITSetup/data";
+import { newOfficeService } from "@/app/components/NewOfficeITSetup/seo";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
@@ -53,6 +54,8 @@ const jsonLd = [
             acceptedAnswer: { "@type": "Answer", text: faq.answer.trim() },
         })),
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards
+    newOfficeService,
 ];
 
 const page = () => (

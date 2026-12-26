@@ -4,6 +4,7 @@ import { canonicalUrl } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import rawData from "@/app/components/ExperienceCentreAv/data.json";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
+import { experienceCentreServiceJsonLd } from "@/app/components/ExperienceCentreAv/seo";
 
 export const metadata: Metadata = {
   alternates: { canonical: canonicalUrl("/experience-centre-av-solutions") },
@@ -25,6 +26,8 @@ const page = () => {
           ),
         }}
       />
+      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: experienceCentreServiceJsonLd() }} />
       <Index />
     </>
   );

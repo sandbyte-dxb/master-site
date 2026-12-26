@@ -1,5 +1,6 @@
 import type { CyberSolutionPage } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { ROBOTS, SITE_NAME } from "../shared/network-security-shared";
 
 // SEO for /web-application-firewall-dubai: meta, OG/Twitter and schema. The page content stays in ./data.ts;
@@ -57,5 +58,16 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
       "@id": `${URL}#faq`,
       mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/web-application-firewall-dubai",
+      name: "Web Application Firewall (WAF) Solutions in Dubai",
+      alternateName: "WAF Solutions",
+      serviceType: "Web Application Firewall (WAF)",
+      category: "Cybersecurity Services",
+      description:
+        "GS IT assesses, deploys, tunes and supports web application firewalls in Dubai to protect websites, customer portals and APIs, matched to each business's hosting and traffic.",
+      audience: { audienceType: "Businesses running websites, customer portals and APIs" },
+    }),
   ],
 };

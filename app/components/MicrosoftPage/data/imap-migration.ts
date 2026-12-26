@@ -2,6 +2,7 @@ import { portfolioData, portfolioFormatted } from "@/app/components/common/data"
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/imap-migration`;
@@ -28,7 +29,7 @@ export const page: MicrosoftPageData = {
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": `${URL}#faq`,
+      "@id": `${URL}#faq`,
     },
     {
       "@context": "https://schema.org",
@@ -61,6 +62,17 @@ export const page: MicrosoftPageData = {
         },
       ],
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/imap-migration",
+      name: "IMAP Email Migration to Microsoft 365 in Dubai",
+      alternateName: "IMAP Migration",
+      serviceType: "IMAP Email Migration",
+      category: "Microsoft Services",
+      description:
+        "GS IT moves email from cPanel, Zoho, Zimbra and other hosted mail servers to Exchange Online in Microsoft 365, moves calendars and contacts, and switches the domain's mail outside working hours.",
+      audience: { audienceType: "Businesses using cPanel, Zoho or other hosted mail" },
+    }),
   ],
   heroPhoto: true, // full-width photo banner
   heroOverlay: true, // white fade on the left, behind the copy

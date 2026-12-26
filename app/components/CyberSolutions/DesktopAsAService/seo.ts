@@ -1,5 +1,7 @@
 import type { CyberSolutionPage } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema, offersFrom, sectionOfType } from "@/app/components/common/seo-schema/serviceSchema";
+import { desktopAsAService as content } from "./data";
 import { ROBOTS } from "../shared/it-infrastructure-shared";
 
 // SEO for /desktop-as-a-service: meta, OG/Twitter and schema. The page content stays in ./data.ts;
@@ -53,5 +55,20 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
       inLanguage: "en-US",
       mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/desktop-as-a-service",
+      name: "Desktop as a Service (DaaS) in Dubai",
+      alternateName: "Virtual Desktop Services",
+      serviceType: "Desktop as a Service (DaaS)",
+      category: "Cloud Services",
+      description:
+        "GS IT plans, deploys and manages desktop as a service for businesses in Dubai and across the UAE, giving staff secure cloud desktops they can open from any device.",
+      audience: { audienceType: "Businesses with hybrid staff, growing teams or several locations" },
+      catalog: {
+        name: "Desktop as a Service Options",
+        offers: offersFrom(sectionOfType(content.sections, "models", "choices", "/desktop-as-a-service").groups.flatMap((g) => g.items), (c) => c.title, (c) => c.text?.text ?? ""),
+      },
+    }),
   ],
 };

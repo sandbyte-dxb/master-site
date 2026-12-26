@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import MicrosoftPage from "@/app/components/MicrosoftPage/Index";
 import { microsoftJsonLd, microsoftMetadata } from "@/app/components/MicrosoftPage/metadata";
 import { page as data } from "@/app/components/MicrosoftPage/data/microsoft-entra";
+import { entraService } from "@/app/components/MicrosoftPage/seo/microsoft-entra";
 import { canonicalUrl } from "@/app/components/common/site";
 
 const base = microsoftMetadata(data);
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: microsoftJsonLd(data) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: microsoftJsonLd({ ...data, jsonLd: [...data.jsonLd, entraService] }) }} />
       <MicrosoftPage data={data} />
     </>
   );

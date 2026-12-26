@@ -1,6 +1,7 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { CANONICAL_SITE } from "@/app/components/common/site";
 
 // Schema IDs and URLs on the live domain
@@ -60,6 +61,17 @@ export const page: MicrosoftPageData = {
         },
       ],
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/tenant-to-tenant-migration-services",
+      name: "Microsoft 365 Tenant-to-Tenant Migration in Dubai",
+      alternateName: "Office 365 Tenant-to-Tenant Migration",
+      serviceType: "Tenant-to-Tenant Migration",
+      category: "Microsoft Services",
+      description:
+        "GS IT moves mailboxes, OneDrive, Teams, SharePoint and domains between Microsoft 365 tenants for mergers, acquisitions and divestitures, and reconnects users and devices afterwards.",
+      audience: { audienceType: "Businesses going through mergers, acquisitions, divestitures or rebranding" },
+    }),
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   heroOverlay: true, // white fade on the left, behind the copy

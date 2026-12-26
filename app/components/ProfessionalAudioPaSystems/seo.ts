@@ -3,7 +3,8 @@ import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
-import { bannerData, faqData } from "./data";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
+import { bannerData, faqData, includedData } from "./data";
 
 // Head tags and JSON-LD for /professional-audio-pa-systems, from the SEO handoff (AGENTS.md "SEO files: one per page").
 // Visible page content, including the banner and its alt text and the FAQs, stays in ./data.ts.
@@ -63,6 +64,22 @@ const blocks = withVisibleFaq(
       url: URL,
       inLanguage: "en-AE",
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    // Offers: the visible "included" groups, each heading with the item cards under it
+    serviceSchema({
+      path: "/professional-audio-pa-systems",
+      name: "Professional Audio and PA Systems in Dubai",
+      alternateName: "PA Systems in Dubai",
+      serviceType: "Professional Audio and PA Installation",
+      category: "Audio Visual Services",
+      description:
+        "GS IT designs, installs and tunes professional audio and PA systems in Dubai and across the UAE, covering paging, background music, hall sound and meeting room audio.",
+      audience: { audienceType: "Offices, hotels, retail, schools, auditoriums and places of worship" },
+      catalog: {
+        name: "Professional Audio and PA Solutions",
+        groups: includedData.groups.map((g) => ({ name: g.label, offers: offersFrom(g.items, (c) => c.title, (c) => c.text) })),
+      },
+    }),
   ],
   faqData.faqData,
 );

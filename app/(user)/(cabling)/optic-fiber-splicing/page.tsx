@@ -6,6 +6,7 @@ import {
   faqs,
 } from "@/app/components/Cabling/FiberOpticSplicing/data";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
+import { fiberSplicingServiceJsonLd } from "@/app/components/Cabling/FiberOpticSplicing/seo";
 
 // Share image: the mobile banner
 const shareImage = {
@@ -37,6 +38,8 @@ export default function Page() {
           __html: faqPageJsonLd("/optic-fiber-splicing", faqs),
         }}
       />
+      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: fiberSplicingServiceJsonLd() }} />
       <FiberOpticSplicing />
     </>
   );

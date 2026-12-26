@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
 import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import {
   BannerFormItem,
@@ -73,39 +74,21 @@ const videoObject = (
 // Four separate JSON-LD blocks (Service, two VideoObjects, FAQPage), each printed in its own <script> tag.
 // ProfessionalService comes from the shared layout (single source); items here point at it with businessRef
 const blocks: Record<string, unknown>[] = [
-  {
-    "@type": "Service",
-    "@id": `${SCHEMA_URL}#service`,
+  // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc; offers read from the visible "Our Coverage Types" cards
+  serviceSchema({
+    path: PATH,
     name: "IT Annual Maintenance Contract (IT AMC) in Dubai",
     alternateName: "360° IT AMC Dubai",
     serviceType: "IT Annual Maintenance Contract (AMC)",
     category: "IT Annual Maintenance Services",
-    url: SCHEMA_URL,
     description:
       "GS IT provides comprehensive 360° IT Annual Maintenance Contract services in Dubai, covering proactive IT maintenance, remote and onsite IT support, infrastructure monitoring, cybersecurity, cloud management and SLA-based technical support for businesses.",
-    provider: businessRef,
-    areaServed: [
-      { "@type": "City", name: "Dubai" },
-      { "@type": "Country", name: "United Arab Emirates" },
-    ],
-    audience: {
-      "@type": "BusinessAudience",
-      audienceType: "Small and medium-sized businesses and large enterprises",
-    },
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
+    audience: { audienceType: "Small and medium-sized businesses and large enterprises" },
+    catalog: {
       name: "IT AMC Service Offerings",
-      // Built from the visible "Our Coverage Types" cards, so editing a card's title or text updates the schema too
-      itemListElement: coverageModelsData.models.map((m) => ({
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: m.title,
-          description: m.description,
-        },
-      })),
+      offers: offersFrom(coverageModelsData.models, (m) => m.title, (m) => m.description),
     },
-  },
+  }),
   // Thumbnail and video address come from the page's video data, so swapping a video updates its schema too
   videoObject(videoData, {
     name: "IT AMC Dubai | Managed IT AMC Solutions in Dubai",

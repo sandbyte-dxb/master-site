@@ -1,4 +1,6 @@
 import { CANONICAL_SITE } from "../common/site";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
+import { servicesProvideData } from "./data";
 
 // Page address on the live domain (og:url, canonical, schema IDs)
 const URL = `${CANONICAL_SITE}/structured-cabling-company`;
@@ -24,5 +26,21 @@ export const seo = {
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    // Offers: the visible "Complete Structured Cabling Services" cards
+    serviceSchema({
+      path: "/structured-cabling-company",
+      name: "Structured Cabling Services in Dubai",
+      alternateName: "Network Cabling Services",
+      serviceType: "Structured Cabling",
+      category: "IT Infrastructure Services",
+      description:
+        "GS IT provides structured cabling in Dubai and across the UAE, covering the design, installation, testing and documentation of Cat6, Cat6A and fiber optic network infrastructure for offices, warehouses and commercial spaces.",
+      audience: { audienceType: "Offices, warehouses and commercial facilities" },
+      catalog: {
+        name: "Structured Cabling Services",
+        offers: offersFrom(servicesProvideData.items, (c) => c.title, (c) => c.text),
+      },
+    }),
   ] as Record<string, unknown>[],
 };

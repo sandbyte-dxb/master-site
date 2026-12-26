@@ -3,6 +3,7 @@ import Index from "@/app/components/Cabling/WarehouseCabling/Index";
 import { canonicalUrl } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import { warehouseCablingData } from "@/app/components/Cabling/WarehouseCabling/data";
+import { warehouseCablingServiceJsonLd } from "@/app/components/Cabling/WarehouseCabling/seo";
 
 export const metadata: Metadata = {
   alternates: { canonical: canonicalUrl("/warehouse-cabling") },
@@ -21,6 +22,8 @@ export default function Page() {
           ),
         }}
       />
+      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: warehouseCablingServiceJsonLd() }} />
       <Index />
     </>
   );

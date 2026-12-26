@@ -1,5 +1,6 @@
 import type { MicrosoftPageSeo } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 // SEO for /microsoft-copilot-for-security: meta, OG/Twitter and schema.
 // The page joins it with the content in ../data/microsoft-copilot-for-security.ts.
@@ -38,5 +39,16 @@ export const pageSeo: MicrosoftPageSeo = {
         { "@type": "ListItem", position: 3, name: "Microsoft Security Copilot", item: URL },
       ],
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/microsoft-copilot-for-security",
+      name: "Microsoft Security Copilot Setup and Support in Dubai",
+      alternateName: "Copilot for Security",
+      serviceType: "Microsoft Security Copilot Deployment",
+      category: "Microsoft Security Services",
+      description:
+        "GS IT switches on Microsoft Security Copilot in Dubai, connects it to Defender, Entra, Intune and Purview and trains security and IT teams to use it.",
+      audience: { audienceType: "Security and IT teams" },
+    }),
   ],
 };

@@ -3,6 +3,7 @@ import { CANONICAL_SITE, siteRobots } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 import { section } from "@/app/components/CyberServices/section";
 import data from "./data";
 
@@ -87,6 +88,21 @@ const blocks: Record<string, unknown>[] = [
     "@id": `${URL}#faq`,
     url: URL,
   },
+  // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+  serviceSchema({
+    path: "/identity-and-access-management-solutions",
+    name: "Identity and Access Management (IAM) Solutions in Dubai",
+    alternateName: "IAM, MFA and SSO Solutions",
+    serviceType: "Identity and Access Management (IAM)",
+    category: "Cybersecurity Services",
+    description:
+      "GS IT deploys identity and access management, multi-factor authentication and single sign-on that verify every user across cloud and on-premises systems for businesses across the UAE.",
+    audience: { audienceType: "Businesses in Dubai and the UAE" },
+    catalog: {
+      name: "Identity and Access Management Services",
+      offers: offersFrom(section(data, "ia-solutions", "cards").items, (c) => c.title, (c) => c.text),
+    },
+  }),
 ];
 
 export async function identityAccessManagementJsonLd() {

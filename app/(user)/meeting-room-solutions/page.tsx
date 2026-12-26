@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Index from "../../components/MeetingRoom/Index";
 import { bannerData, faqHeaderData } from "@/app/components/MeetingRoom/data";
-import { seo } from "@/app/components/MeetingRoom/seo";
+import { seo, meetingRoomService } from "@/app/components/MeetingRoom/seo";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
@@ -40,6 +40,7 @@ const page = async () => {
                 acceptedAnswer: { "@type": "Answer", text: faq.answer },
             })),
         },
+        meetingRoomService,
     ];
     return (
         <>

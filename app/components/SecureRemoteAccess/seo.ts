@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { cyberMetadata, cyberJsonLd } from "@/app/components/CyberServices/metadata";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { section } from "@/app/components/CyberServices/section";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 import type { CyberSeo } from "@/app/components/CyberServices/types";
 import data from "./data";
 
@@ -72,4 +73,23 @@ const jsonLd: Record<string, unknown>[] = [
   },
 ];
 
-export const secureRemoteAccessJsonLd = () => cyberJsonLd(jsonLd, section(data, "ia-faq", "faq").items);
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+// Offers: the visible cards of the section with id "ia-solutions", so editing those cards updates the schema too.
+const secureRemoteAccessService = serviceSchema({
+  path: "/secure-remote-access-dubai",
+  name: "Secure Remote Access (VPN and ZTNA) Solutions in Dubai",
+  alternateName: "Business VPN and Zero Trust Network Access",
+  serviceType: "Secure Remote Access",
+  category: "Cybersecurity Services",
+  description:
+    "GS IT sets up secure remote access for businesses across the UAE, using a business VPN, zero trust network access (ZTNA) or both, with every device checked first.",
+  audience: { audienceType: "Businesses in Dubai and the UAE" },
+  catalog: {
+    name: "Secure Remote Access Solutions",
+    offers: offersFrom(section(data, "ia-solutions", "cards").items, (c) => c.title, (c) => c.text),
+  },
+});
+
+// The Service is added after cyberJsonLd, which points the page's other addresses at the staging site; its url stays the live address.
+export const secureRemoteAccessJsonLd = () =>
+  JSON.stringify([...JSON.parse(cyberJsonLd(jsonLd, section(data, "ia-faq", "faq").items)), secureRemoteAccessService]).replace(/</g, "\\u003c");

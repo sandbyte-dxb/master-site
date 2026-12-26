@@ -1,6 +1,7 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-sentinel",
@@ -45,6 +46,17 @@ export const page: MicrosoftPageData = {
         }
       ]
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/microsoft-sentinel",
+      name: "Microsoft Sentinel Services in Dubai",
+      alternateName: "Microsoft Sentinel Cloud SIEM",
+      serviceType: "Security Information and Event Management (SIEM)",
+      category: "Microsoft Security Services",
+      description:
+        "GS IT sets up and tunes Microsoft Sentinel in Dubai, designing the log sources, rules and retention for cloud SIEM with threat detection and automated response.",
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+    }),
   ],
   heroPhoto: true, // full-width photo banner (was a framed product shot)
   heroOverlay: true, // white fade on the left, behind the copy
