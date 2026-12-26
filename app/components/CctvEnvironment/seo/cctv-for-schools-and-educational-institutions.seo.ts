@@ -8,7 +8,7 @@ import {
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { data } from "../data/cctv-for-schools-and-educational-institutions";
-import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Head tags and JSON-LD for /cctv-for-schools-and-educational-institutions, from the SEO handoff (AGENTS.md "SEO files: one per page").
 // Visible page content, including the banner alt text and the FAQs, stays in ../data/cctv-for-schools-and-educational-institutions.ts.
@@ -90,26 +90,16 @@ const blocks = withVisibleFaq(
       "@id": `${URL}#faq`,
     },
     // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
+    serviceSchema({
+      path: "/cctv-for-schools-and-educational-institutions",
       name: "CCTV for Schools and Educational Institutions in Dubai",
       alternateName: "Campus CCTV",
       serviceType: "School and Campus CCTV Installation",
       category: "ELV and Physical Security",
-      url: canonicalUrl("/cctv-for-schools-and-educational-institutions"),
       description:
         "GS IT designs and installs campus CCTV in Dubai for schools, nurseries, colleges and universities, covering entries, corridors, grounds and gates while keeping privacy areas camera-free.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType: "Schools, nurseries, colleges and universities",
-      },
-    },
+      audience: { audienceType: "Schools, nurseries, colleges and universities" },
+    }),
   ],
   data.faq.faqData,
 );

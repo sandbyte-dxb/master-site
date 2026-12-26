@@ -2,9 +2,7 @@
 import type { CyberSolutionPage } from "../types";
 import {
   CANONICAL_SITE as LIVE,
-  canonicalUrl,
 } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import {
   CLIENT_LOGOS,
@@ -13,6 +11,7 @@ import {
   ROBOTS,
   partnerLogo,
 } from "../shared/network-security-shared";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 const HERO = "/assets/images/cyber-security/cyber-ai-app-security-hero.webp";
 const QUOTE = "#ai-quote";
 const PAGE_URL = `${LIVE}/ai-application-security-dubai`; // schema addresses on the live domain, as in the SEO handoff
@@ -1066,26 +1065,15 @@ export const aiApplicationSecurity: CyberSolutionPage = {
       ],
     },
     // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
+    serviceSchema({
+      path: "/ai-application-security-dubai",
       name: "AI Application Security Solutions in Dubai",
       alternateName: "AI Firewall",
       serviceType: "AI Application Security",
       category: "Cybersecurity Services",
-      url: canonicalUrl("/ai-application-security-dubai"),
       description:
         "GS IT assesses AI applications in Dubai and the UAE, then deploys and tunes guardrails that can detect and block prompt injection and data leaks in chatbots, assistants and AI agents.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType:
-          "Businesses using AI chatbots, LLM applications and AI agents",
-      },
-    },
+      audience: { audienceType: "Businesses using AI chatbots, LLM applications and AI agents" },
+    }),
   ],
 };

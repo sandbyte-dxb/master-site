@@ -1,6 +1,6 @@
 // Generated word for word from the design handoff (pages/cloud-pbx-dubai.html).
 import type { CyberSolutionPage } from "../types";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import {
   CONTACTS,
@@ -11,7 +11,7 @@ import {
 } from "../shared/it-infrastructure-shared";
 // TEMP: reuse the IT AMC page's client logos until cloud PBX has its own
 import { TrustedbyData as CLIENT_LOGOS } from "@/app/components/ItAmcDubai/data";
-import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 const QUOTE = "#cloud-pbx-quote";
 const CALL = {
   text: contactData.phone,
@@ -1317,25 +1317,15 @@ export const cloudPbxDubai: CyberSolutionPage = {
       mainEntity: [],
     },
     // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
+    serviceSchema({
+      path: "/cloud-pbx-dubai",
       name: "Cloud PBX Solutions in Dubai",
       alternateName: "Cloud Phone System",
       serviceType: "Cloud PBX",
       category: "Business Communication Services",
-      url: canonicalUrl("/cloud-pbx-dubai"),
       description:
         "GS IT sets up, migrates and supports cloud PBX for businesses in Dubai and across the UAE, so teams answer calls on desk phones, laptops or mobiles from one system.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType: "Businesses in Dubai and the UAE",
-      },
-    },
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+    }),
   ],
 };

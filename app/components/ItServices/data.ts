@@ -6,7 +6,7 @@ import { portfolioData } from "../common/data";
 
 export const bannerData = {
   tag: "IT Services · Dubai & UAE · Since 2013",
-  heading: "Complete IT Services \nfor Dubai Businesses ",
+  heading: "Complete IT Support & Services \nfor Dubai Businesses ",
   highlightLast: 3,
   description: `GS IT is a trusted IT service company in Dubai, delivering end-to-end IT services across the UAE backed by ${portfolioData.years}+ years of experience, ${portfolioData.employees}+ experts, and written SLAs.`,
   backgroundImage: "/assets/images/itservice/banner.jpeg",
@@ -57,7 +57,7 @@ export const SectionHeaderData = {
     href: "/it-amc-dubai",
     featured: false,
   },
-  
+
   {
     group: "Support & Maintenance",
     icon: "Headset",
@@ -65,7 +65,7 @@ export const SectionHeaderData = {
     description: "Help with urgent IT issues when you need it, billed per approved request.",
     href: "/oncall-it-support-dubai",
     featured: false,
-  }, 
+  },
   {
     group: "Support & Maintenance",
     icon: "Waypoints",
@@ -73,7 +73,7 @@ export const SectionHeaderData = {
     description: "Round-the-clock monitoring of networks and servers, with issues flagged early.",
     href: "/24-7-it-monitoring-noc-dubai",
     featured: false,
-  }, 
+  },
   {
     group: "Support & Maintenance",
     icon: "UserPlus",
@@ -89,7 +89,7 @@ export const SectionHeaderData = {
     description: "A dedicated engineer based at your site, plus on-site visits when you need them.",
     href: "/resident-it-engineer-amc",
     featured: false,
-  }, 
+  },
   {
     group: "Projects & Advisory",
     icon: "MonitorSmartphone",
@@ -97,7 +97,7 @@ export const SectionHeaderData = {
     description: "Reliable IT, fully set up before your team moves into the new office.",
     href: "/new-office-it-setup-dubai",
     featured: false,
-  }, 
+  },
   {
     group: "Projects & Advisory",
     icon: "MapPinPen",
@@ -105,7 +105,7 @@ export const SectionHeaderData = {
     description: "Safe relocation of your IT infrastructure with minimal disruption to business operations.",
     href: "/it-relocation",
     featured: false,
-  }, 
+  },
   {
     group: "Projects & Advisory",
     icon: "UserStar",
@@ -113,7 +113,7 @@ export const SectionHeaderData = {
     description: "Strategic guidance to align technology with your business goals.",
     href: "/it-consulting",
     featured: false,
-  }, 
+  },
 ]
 };
 export const rightFitData = {
@@ -245,10 +245,10 @@ export const partnersData = {
   subhead: "Technology partners whose solutions have proven themselves in real deployments and continue to earn our trust.",
  };
  export const logoData =[
- {  src: "/assets/images/home/partners/client01.svg", alt: "Sophos MSP Partner", width: 88, height: 80 }, 
+ {  src: "/assets/images/home/partners/client01.svg", alt: "Sophos MSP Partner", width: 88, height: 80 },
   { src: "/assets/images/home/partners/client2.svg", alt: "Mimecast",width: 88, height: 80  },
   {
-    src: "/assets/images/home/partners/microsoft-partner.png",alt: "Gold Microsoft Partner",width: 88, height: 80 },  
+    src: "/assets/images/home/partners/microsoft-partner.png",alt: "Gold Microsoft Partner",width: 88, height: 80 },
   {
     src: "/assets/images/home/partners/client04.svg",alt: "Dell Technologies Partner",width: 88, height: 80
   },
