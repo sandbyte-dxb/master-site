@@ -134,7 +134,7 @@ export interface ElvPage {
   };
   sections: Section[];
   jsonLd: Record<string, unknown>[];
-  // Optional Service schema (common/serviceSchema), printed after jsonLd. Text from the SEO handoff; the offers are read
+  // Optional Service schema (common/seo-schema/serviceSchema), printed after jsonLd. Text from the SEO handoff; the offers are read
   // from the visible cards of the section whose id is fromSection, so the section can move or be renamed freely.
   service?: Omit<ServiceSchemaInput, "path" | "catalog"> & { catalog?: { name: string; fromSection: string } };
 }
