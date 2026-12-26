@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { faqQuestions } from "@/app/components/common/faqSchema";
+import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { data, faqItems } from "./data";
 
@@ -52,4 +52,5 @@ const blocks = [
   },
 ];
 
-export const crisisRoomAvJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const crisisRoomAvJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

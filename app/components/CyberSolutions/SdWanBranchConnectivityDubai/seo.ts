@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
-import { CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
+import {
+  CANONICAL_SITE,
+  canonicalUrl,
+  siteRobots,
+} from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { ROBOTS, ROUTES } from "../shared/it-infrastructure-shared";
 import { sdWanBranchConnectivityDubai as page } from "./data";
 
@@ -49,7 +53,9 @@ export async function sdWanBranchConnectivityDubaiMetadata(): Promise<Metadata> 
       site: "@gsituae",
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined,
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
     },
   };
 }
@@ -66,9 +72,24 @@ const blocks = withVisibleFaq(
       "@type": "BreadcrumbList",
       "@id": `${URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Network Solutions", item: canonicalUrl(ROUTES.networkSolutions) },
-        { "@type": "ListItem", position: 3, name: "SD-WAN & Branch Connectivity", item: URL },
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: `${CANONICAL_SITE}/`,
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Network Solutions",
+          item: canonicalUrl(ROUTES.networkSolutions),
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "SD-WAN & Branch Connectivity",
+          item: URL,
+        },
       ],
     },
     {
@@ -80,4 +101,5 @@ const blocks = withVisibleFaq(
   faq?.type === "faq" ? faq.items : [],
 );
 
-export const sdWanBranchConnectivityDubaiJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const sdWanBranchConnectivityDubaiJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

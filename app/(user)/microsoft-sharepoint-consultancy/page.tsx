@@ -5,7 +5,7 @@ import { page as data } from "@/app/components/MicrosoftPage/data/microsoft-shar
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 
 // og:url on the live domain, same as the canonical
 const URL = canonicalUrl(`/${data.slug}`);
@@ -14,11 +14,19 @@ const URL = canonicalUrl(`/${data.slug}`);
 export async function generateMetadata(): Promise<Metadata> {
   const base = microsoftMetadata(data);
   const shareImage = await bannerShareImage(data.hero);
-  const images = shareImage ? [{ ...shareImage, secureUrl: shareImage.url }] : undefined;
+  const images = shareImage
+    ? [{ ...shareImage, secureUrl: shareImage.url }]
+    : undefined;
   return {
     ...base,
     openGraph: { ...base.openGraph, locale: "en_US", url: URL, images },
-    twitter: { ...base.twitter, site: "@gsituae", images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined },
+    twitter: {
+      ...base.twitter,
+      site: "@gsituae",
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
+    },
   };
 }
 
@@ -30,7 +38,9 @@ export default function Page() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c"),
+        }}
       />
       <MicrosoftPage data={data} />
     </>

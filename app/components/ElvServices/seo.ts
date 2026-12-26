@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
-import type { ElvPage } from "./types";
+import type { ElvPage, Section } from "./types";
+import { serviceSchema, offersFrom, sectionById } from "@/app/components/common/seo-schema/serviceSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Head tags for an ELV & Surveillance page, from the handoff's <head>
@@ -29,5 +30,39 @@ export const elvJsonLd = (page: ElvPage) => {
         }
       : b,
   );
-  return JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+  const service = page.service && elvService(page, page.service);
+  return JSON.stringify(service ? [...blocks, service] : blocks, schemaFilter).replace(/</g, "\\u003c");
+};
+
+// The visible cards of a section, in page order (groups are read one after another)
+const sectionCards = (s: Section): { title: string; text: string }[] => {
+  switch (s.type) {
+    case "solutions":
+      return s.groups.flatMap((g) => g.items);
+    case "risks":
+    case "coverage":
+    case "features":
+    case "industries":
+    case "sites":
+    case "steps":
+    case "related":
+      return s.items;
+    default:
+      return [];
+  }
+};
+
+const elvService = (page: ElvPage, s: NonNullable<ElvPage["service"]>) => {
+  const path = `/${page.slug}`;
+  const { catalog, ...text } = s;
+  return serviceSchema({
+    ...text,
+    path,
+    ...(catalog && {
+      catalog: {
+        name: catalog.name,
+        offers: offersFrom(sectionCards(sectionById(page.sections, catalog.fromSection, path)), (c) => c.title, (c) => c.text),
+      },
+    }),
+  });
 };

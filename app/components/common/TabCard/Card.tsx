@@ -65,8 +65,9 @@ export default function Card({ data, cta, gridcount = "3", border = true }: Card
       } gap-6 lg:gap-7.5 2xl:gap-y-10 3xl:gap-y-52`}
     >
       {data.map((item, index) => {
-        // Cards without a url are plain blocks: no link, no arrow and no hover effects
-        const linked = !!item.url;
+        // Cards without a url are plain blocks: no link, no arrow and no hover effects.
+        // `plainLink` cards link quietly: same plain look, but still a real link.
+        const linked = !!item.url && !item.plainLink;
         const body = (
           <div className="flex flex-col justify-between h-full">
             <div>
@@ -125,6 +126,10 @@ export default function Card({ data, cta, gridcount = "3", border = true }: Card
 
         return linked ? (
           <Link key={item.id ?? index} href={item.url!} className="group flex flex-col">
+            {body}
+          </Link>
+        ) : item.url ? (
+          <Link key={item.id ?? index} href={item.url} className="flex flex-col cursor-default">
             {body}
           </Link>
         ) : (

@@ -48,3 +48,16 @@ export const jsonLd: ElvPage["jsonLd"] = [
     // mainEntity: built from the visible FAQ (elvJsonLd), all 10 questions
   },
 ];
+
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc. The offers are read from the visible
+// cards of the section with id "solutions" (both groups, in page order), so editing those cards updates the schema too.
+export const service: ElvPage["service"] = {
+  name: "Access Control Systems in Dubai",
+  alternateName: "Access Control Solutions in Dubai",
+  serviceType: "Access Control Installation",
+  category: "ELV and Physical Security",
+  description:
+    "GS IT designs and installs access control systems for doors, gates and lifts across the UAE, using card, biometric and ANPR entry with centralized management.",
+  audience: { audienceType: "Corporate offices, multi-tenant buildings, industrial sites and regulated facilities" },
+  catalog: { name: "Access Control Solutions", fromSection: "solutions" },
+};

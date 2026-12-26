@@ -7,7 +7,7 @@ import { pageSeo } from "@/app/components/MicrosoftPage/seo/azure-cloud-solution
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 
 // Content from ../data, SEO (meta, OG/Twitter, schema) from ../seo
 const data: MicrosoftPageData = { ...content, ...pageSeo };
@@ -19,16 +19,26 @@ const URL = canonicalUrl(`/${data.slug}`);
 export async function generateMetadata(): Promise<Metadata> {
   const base = microsoftMetadata(data);
   const shareImage = await bannerShareImage(data.hero);
-  const images = shareImage ? [{ ...shareImage, secureUrl: shareImage.url }] : undefined;
+  const images = shareImage
+    ? [{ ...shareImage, secureUrl: shareImage.url }]
+    : undefined;
   return {
     ...base,
     openGraph: { ...base.openGraph, locale: "en_AE", url: URL, images },
-    twitter: { ...base.twitter, site: "@gsituae", images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined },
+    twitter: {
+      ...base.twitter,
+      site: "@gsituae",
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
+    },
   };
 }
 
 // Schema: the FAQPage, with its questions from the visible FAQ; schemaFilter leaves out the hidden BreadcrumbList.
-const jsonLd: Record<string, unknown>[] = JSON.parse(JSON.stringify(withVisibleFaq(data.jsonLd, data.faq.faqData), schemaFilter));
+const jsonLd: Record<string, unknown>[] = JSON.parse(
+  JSON.stringify(withVisibleFaq(data.jsonLd, data.faq.faqData), schemaFilter),
+);
 
 export default function Page() {
   return (
@@ -38,7 +48,9 @@ export default function Page() {
         <script
           key={String(item["@type"])}
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(item).replace(/</g, "\\u003c") }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(item).replace(/</g, "\\u003c"),
+          }}
         />
       ))}
       <MicrosoftPage data={data} />

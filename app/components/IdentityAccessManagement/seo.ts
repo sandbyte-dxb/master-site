@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { CANONICAL_SITE, siteRobots } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { section } from "@/app/components/CyberServices/section";
 import data from "./data";
@@ -11,11 +11,13 @@ import data from "./data";
 // Page URLs and @ids stay on the live domain (this page no longer uses cyberJsonLd, which points them at the staging site).
 
 const URL = `${CANONICAL_SITE}/identity-and-access-management-solutions`;
-const TITLE = "Identity & Access Management Solutions Dubai | IAM, MFA & SSO | GS IT";
+const TITLE =
+  "Identity & Access Management Solutions Dubai | IAM, MFA & SSO | GS IT";
 const DESCRIPTION =
   "IAM solutions in Dubai with MFA, SSO and Conditional Access across Entra ID and Active Directory. GS IT designs, pilots and deploys verified access since 2013.";
 const OG_TITLE = "Identity & Access Management Solutions Dubai | GS IT";
-const OG_DESCRIPTION = "IAM, MFA and SSO for UAE businesses: verified sign-in across cloud and on-premises systems. Book an access review.";
+const OG_DESCRIPTION =
+  "IAM, MFA and SSO for UAE businesses: verified sign-in across cloud and on-premises systems. Book an access review.";
 
 const shareImage = () => bannerShareImage(data.hero);
 
@@ -25,7 +27,9 @@ export async function identityAccessManagementMetadata(): Promise<Metadata> {
     title: TITLE,
     description: DESCRIPTION,
     alternates: { canonical: URL },
-    robots: siteRobots("index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"),
+    robots: siteRobots(
+      "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    ),
     openGraph: {
       type: "website",
       siteName: "GS IT",
@@ -45,7 +49,9 @@ export async function identityAccessManagementMetadata(): Promise<Metadata> {
   };
 }
 
-export const identityAccessManagementViewport: Viewport = { themeColor: "#114a9f" };
+export const identityAccessManagementViewport: Viewport = {
+  themeColor: "#114a9f",
+};
 
 // Breadcrumb (hidden site-wide) and FAQPage. The business is the shared ProfessionalService block, printed by the layout.
 const blocks: Record<string, unknown>[] = [
@@ -54,9 +60,24 @@ const blocks: Record<string, unknown>[] = [
     "@type": "BreadcrumbList",
     "@id": `${URL}#breadcrumb`,
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
-      { "@type": "ListItem", position: 2, name: "Cybersecurity", item: `${CANONICAL_SITE}/cyber-security-solutions-dubai` },
-      { "@type": "ListItem", position: 3, name: "Identity & Access Management", item: URL },
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: `${CANONICAL_SITE}/`,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Cybersecurity",
+        item: `${CANONICAL_SITE}/cyber-security-solutions-dubai`,
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Identity & Access Management",
+        item: URL,
+      },
     ],
   },
   {
@@ -70,5 +91,8 @@ const blocks: Record<string, unknown>[] = [
 
 export async function identityAccessManagementJsonLd() {
   const faq = section(data, "ia-faq", "faq").items;
-  return JSON.stringify(withVisibleFaq(blocks, faq), schemaFilter).replace(/</g, "\\u003c");
+  return JSON.stringify(withVisibleFaq(blocks, faq), schemaFilter).replace(
+    /</g,
+    "\\u003c",
+  );
 }

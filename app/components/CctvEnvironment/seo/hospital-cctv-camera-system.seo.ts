@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
-import { CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
+import {
+  CANONICAL_SITE,
+  canonicalUrl,
+  siteRobots,
+} from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { data } from "../data/hospital-cctv-camera-system";
 
 // Head tags and JSON-LD for /hospital-cctv-camera-system, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -12,12 +16,16 @@ const PATH = "/hospital-cctv-camera-system";
 // Page URL and @ids on the live domain, same as the canonical
 const URL = canonicalUrl(PATH);
 const TITLE = "Hospital & Clinic CCTV Systems in Dubai | GS IT";
-const DESCRIPTION = "Hospital and clinic CCTV installation in Dubai, with privacy-conscious camera placement, restricted footage access, central monitoring and support.";
-const OG_TITLE = "Hospital CCTV in Dubai: Privacy-Conscious Surveillance | GS IT";
-const OG_DESCRIPTION = "GS IT plans CCTV for hospitals and clinics around patient privacy, with controlled access to recorded footage and centralized monitoring.";
+const DESCRIPTION =
+  "Hospital and clinic CCTV installation in Dubai, with privacy-conscious camera placement, restricted footage access, central monitoring and support.";
+const OG_TITLE =
+  "Hospital CCTV in Dubai: Privacy-Conscious Surveillance | GS IT";
+const OG_DESCRIPTION =
+  "GS IT plans CCTV for hospitals and clinics around patient privacy, with controlled access to recorded footage and centralized monitoring.";
 const CRUMB = "Hospital CCTV"; // breadcrumb label of this page
 // Share image alt: the handoff's share alt (the same text as the banner's backgroundImageAlt)
-const SHARE_ALT = "Doctor and nurse talking at a hospital reception with a ceiling CCTV camera and a patient in a wheelchair";
+const SHARE_ALT =
+  "Doctor and nurse talking at a hospital reception with a ceiling CCTV camera and a patient in a wheelchair";
 
 // Share image: follows the banner by itself (mobile banner, its real size and type, via bannerShareImage), with the
 // share alt above. Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
@@ -28,7 +36,11 @@ export async function hospitalCctvMetadata(): Promise<Metadata> {
     title: TITLE,
     description: DESCRIPTION,
     alternates: { canonical: URL },
-    robots: siteRobots({ index: true, follow: true, "max-image-preview": "large" }),
+    robots: siteRobots({
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+    }),
     openGraph: {
       type: "website",
       siteName: "GS IT",
@@ -44,7 +56,9 @@ export async function hospitalCctvMetadata(): Promise<Metadata> {
       site: "@gsituae",
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined,
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
     },
   };
 }
@@ -57,14 +71,29 @@ const blocks = withVisibleFaq(
       "@type": "BreadcrumbList",
       "@id": `${URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
-        { "@type": "ListItem", position: 2, name: "CCTV Solutions", item: `${CANONICAL_SITE}/cctv-solutions` },
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: `${CANONICAL_SITE}/`,
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "CCTV Solutions",
+          item: `${CANONICAL_SITE}/cctv-solutions`,
+        },
         { "@type": "ListItem", position: 3, name: CRUMB, item: URL },
       ],
     },
-    { "@context": "https://schema.org", "@type": "FAQPage", "@id": `${URL}#faq` },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${URL}#faq`,
+    },
   ],
   data.faq.faqData,
 );
 
-export const hospitalCctvJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const hospitalCctvJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

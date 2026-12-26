@@ -1,9 +1,15 @@
 import type { Metadata } from "next";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
-import { faqQuestions } from "@/app/components/common/faqSchema";
+import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
+import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { BannerFormItem, coverageModelsData, faqHeaderData, seeITData, videoData } from "./data";
+import {
+  BannerFormItem,
+  coverageModelsData,
+  faqHeaderData,
+  seeITData,
+  videoData,
+} from "./data";
 
 // Head tags and JSON-LD for /it-amc-dubai
 const PATH = "/it-amc-dubai";
@@ -36,7 +42,9 @@ export async function itAmcMetadata(): Promise<Metadata> {
       card: "summary_large_image",
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined,
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
     },
   };
 }
@@ -44,7 +52,12 @@ export async function itAmcMetadata(): Promise<Metadata> {
 // VideoObject from a video section's data: embed address from videoUrl, watch address from its YouTube ID
 const videoObject = (
   video: { mobthumbnail: string; videoUrl: string },
-  details: { name: string; description: string; uploadDate: string; duration: string },
+  details: {
+    name: string;
+    description: string;
+    uploadDate: string;
+    duration: string;
+  },
 ) => ({
   "@type": "VideoObject",
   name: details.name,
@@ -85,7 +98,11 @@ const blocks: Record<string, unknown>[] = [
       // Built from the visible "Our Coverage Types" cards, so editing a card's title or text updates the schema too
       itemListElement: coverageModelsData.models.map((m) => ({
         "@type": "Offer",
-        itemOffered: { "@type": "Service", name: m.title, description: m.description },
+        itemOffered: {
+          "@type": "Service",
+          name: m.title,
+          description: m.description,
+        },
       })),
     },
   },
@@ -99,7 +116,8 @@ const blocks: Record<string, unknown>[] = [
   }),
   videoObject(seeITData, {
     name: "How to contact GS IT for your IT AMC support",
-    description: "We provide IT AMC support through on-site visit by engineers and help-desk portal services.",
+    description:
+      "We provide IT AMC support through on-site visit by engineers and help-desk portal services.",
     uploadDate: "2021-12-17",
     duration: "PT2M9S",
   }),
@@ -112,4 +130,9 @@ const blocks: Record<string, unknown>[] = [
 
 /** One JSON string per block, each with its own @context; the page prints each in a separate script tag. */
 export const itAmcJsonLd = () =>
-  blocks.map((b) => JSON.stringify({ "@context": "https://schema.org", ...b }).replace(/</g, "\\u003c"));
+  blocks.map((b) =>
+    JSON.stringify({ "@context": "https://schema.org", ...b }).replace(
+      /</g,
+      "\\u003c",
+    ),
+  );

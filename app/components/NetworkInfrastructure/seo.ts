@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { faqQuestions } from "@/app/components/common/faqSchema";
+import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { data } from "./data";
 
@@ -15,7 +15,8 @@ const TITLE = "Network Solutions Company in Dubai | GS IT";
 const DESCRIPTION =
   "GS IT is a network solutions provider in Dubai for business and enterprise networking: switching, routing, Wi-Fi, SD-WAN and VPN. Book an assessment.";
 // og:description from the design; the design has no twitter:title or twitter:description, so they repeat the og values
-const SHARE_DESCRIPTION = "Switching, routing, Wi-Fi, SD-WAN, VPN and monitoring, designed and supported by one team.";
+const SHARE_DESCRIPTION =
+  "Switching, routing, Wi-Fi, SD-WAN, VPN and monitoring, designed and supported by one team.";
 
 // Share image: the mobile banner, with its real size and type and the banner alt.
 // The design's og:image (switching-routing-cta.webp) is not used: the site's rule is the page's mobile banner.
@@ -51,9 +52,24 @@ const blocks = [
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: canonicalUrl("/") },
-      { "@type": "ListItem", position: 2, name: "IT Infrastructure", item: canonicalUrl("/it-infrastructure") },
-      { "@type": "ListItem", position: 3, name: "Network Solutions", item: URL },
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: canonicalUrl("/"),
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "IT Infrastructure",
+        item: canonicalUrl("/it-infrastructure"),
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Network Solutions",
+        item: URL,
+      },
     ],
   },
   {
@@ -64,4 +80,5 @@ const blocks = [
   },
 ];
 
-export const networkSolutionsJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const networkSolutionsJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
