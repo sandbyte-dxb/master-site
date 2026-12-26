@@ -80,7 +80,7 @@ export function Process({ data }: { data: ProcessData }) {
             <div className="rounded-xl bg-[linear-gradient(143.49deg,#1a2e6e_3.29%,#4578ff_94.24%)] p-6 text-white">
               <span className="text-[13px] tracking-[0.02em] text-white/80 uppercase">{ph.label}</span>
               <h3 className="mt-2 text-[24px] leading-[1.3] font-medium tracking-[-0.03em]">{ph.title}</h3>
-              <p className="mt-3 text-[15px] leading-[1.5] text-white/90">{ph.note}</p>
+              <p className="mt-3 text-18 text-white/90">{ph.note}</p>
             </div>
             <ol className="grid gap-3 md:grid-cols-2">
               {ph.steps.map((s, si) => {
@@ -96,7 +96,7 @@ export function Process({ data }: { data: ProcessData }) {
                       )}
                     </div>
                     <h4 className="text-[19px] leading-[1.4] font-medium tracking-[-0.03em] text-primary">{s.title}</h4>
-                    <p className="text-[16px] leading-[1.55] text-paragraph">
+                    <p className="text-18 text-paragraph">
                       <Linked value={s.text} />
                     </p>
                     <p className="mt-auto border-t border-[#efefef] pt-2.5 text-[15px] leading-[1.5] text-paragraph">

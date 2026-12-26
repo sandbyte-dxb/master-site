@@ -58,7 +58,7 @@ export interface FormField {
 export interface CallbackFormData {
   title: string;
   titleAs?: "h2" | "p"; // tag of the form title (default h2)
-  subtitle: string;
+  subtitle?: string; // optional: no line under the title when left out
   submitText: string;
   fields?: FormField[]; // defaults to name, email, phone, number of users
   userOptions?: string[]; // options for the default "Number of users" select
@@ -234,9 +234,11 @@ export default function FooterCtaWithForm({
                 <FormTitle className="text-primary text-24  leading-[1.333] tracking-[-0.03em]">
                   {FormTitle === "h2" ? toTitleCase(form.title) : form.title}
                 </FormTitle>
-                <p className="mt-1 text-paragraph text-18 leading-[1.444]">
-                  {form.subtitle}
-                </p>
+                {form.subtitle && (
+                  <p className="mt-1 text-paragraph text-18 leading-[1.444]">
+                    {form.subtitle}
+                  </p>
+                )}
               </div>
 
               <div className={`mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-3 ${floatingErrors ? "gap-y-5" : "gap-y-4"}`}>

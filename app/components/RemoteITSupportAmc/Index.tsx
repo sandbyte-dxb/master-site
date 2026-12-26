@@ -1,35 +1,88 @@
-
 import BannerMain from "@/app/components/common/Banner/BannerMain";
 import TrustedBy from "@/app/components/common/TrustedBy";
-import Testimonials from "../common/Testimonials";
-import FooterCta from "../common/Banner/FooterCta";
-import FaqSection from '@/app/components/common/Faq/FaqSection';
-import TechnicalCapability from '@/app/components/common/IconCardGrid';
-import Whychoose from "../common/Boxgrid/GridwithImageCard";
-import HowSupportWorks from '@/app/components/common/Numbox/NumberBox';
-import TechPartners from "@/app/components/common/PartnersSlider";
-import SLASection from "./section/SLASection";
-import Overview from "../common/PostDevelopmentSection";
-import TheValueOfRemoteAMC from "../common/SupportLayerSection"; 
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
-import { bannerData, recomData, postdevelopmentData, slaData, sixFeaturesGridData, supportLayerData, whychooseData, partnersData, parnerpoints, logoData, faqHeaderData, servicesData } from "./data";
-const Index = () => {
-  return (
-    <> 
-      <BannerMain bannerData={bannerData} classpointdes="lg:w-[177px]  3xl:w-[185px]" descstyle="max-w-[59ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[146px]'} />
-      <TrustedBy TrustedbyData={TrustedbyData} />
-      <Overview data={sixFeaturesGridData} variant={'subtitleBorder'} subtitleClass="" />
-      <TheValueOfRemoteAMC data={supportLayerData} variant="subtitleBorder" />
-      <TechnicalCapability data={servicesData} gridcount={3} variant={'default'} subtitleClass="lg:max-w-[38ch] xl:max-w-[62ch]" />
-      <HowSupportWorks approachData={postdevelopmentData} variant={'subtitleBorder'} subtitleClass="max-w-[240ch]" gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 3xl:grid-cols-4   2xl:!gap-x-7.5   " />
-      <SLASection data={slaData} variant={'subtitleBorder'} />
-      <Whychoose data={whychooseData} variant={'subtitle'} subtitleClass="max-w-full" />
-      <TechPartners headerData={partnersData} variant={'defaultBorder'} subtitleClass="max-w-[44ch]" parnerpoints={parnerpoints} logo={logoData} imgheight=' 3xl:mt-[10px] 3xl:mb-6 h-[38px] lg:h-[50px] 2xl:h-[112px]' />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
-      <FooterCta data={recomData} descclass="max-w-[74ch]" sectionspace="pt-[calc((100vw-32px)*0.766+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />
-      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
-    </>
-  );
-};
+import InfoTileGrid from "@/app/components/common/Sections/InfoTileGrid";
+import CanCannotColumns from "@/app/components/common/Sections/CanCannotColumns";
+import CtaBand from "@/app/components/common/Sections/CtaBand";
+import QuoteBand from "@/app/components/common/Sections/QuoteBand";
+import FactorTiles from "@/app/components/common/Sections/FactorTiles";
+import IconRoleGrid from "@/app/components/common/Sections/IconRoleGrid";
+import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import FaqSection from "@/app/components/common/Faq/FaqSection";
+import FooterCtaWithForm from "@/app/components/common/Banner/FooterCtaWithForm";
+import AmcScopeSection from "@/app/components/ItAmcDubai/Sections/AmsScopeSection";
+import ComparisonTableSection from "@/app/components/ItAmcDubai/Sections/ComparisonTableSection";
+import GettingStartedSection from "@/app/components/ItAmcDubai/Sections/GettingStarted";
+import SlaEscalationSection from "@/app/components/ItAmcDubai/Sections/SlaEscalationSection";
+import TeamAccreditationSection from "@/app/components/ItAmcDubai/Sections/teamAccreditation";
+import {
+  bannerData,
+  trustedByData,
+  overviewData,
+  scopeData,
+  limitsData,
+  limitsNote,
+  compareData,
+  processData,
+  slaData,
+  teamData,
+  reviewData,
+  costData,
+  costNote,
+  startData,
+  relatedHeader,
+  relatedData,
+  faqHeaderData,
+  ctaData,
+  callbackForm,
+} from "./data";
+
+// /remote-it-support-dubai: sections in the order of the handoff, built from the IT AMC page's sections and shared ones
+const Index = () => (
+  <>
+    <BannerMain bannerData={bannerData} descstyle="max-w-[56ch]" />
+    <TrustedBy TrustedbyData={trustedByData} />
+    <InfoTileGrid data={overviewData} id="overview" />
+
+    {/* What's covered */}
+    <div className="rounded-2xl bg-white py-82">
+      <div className="container">
+        <AmcScopeSection amcData={scopeData} id="scope" />
+      </div>
+    </div>
+
+    <CanCannotColumns data={limitsData} id="limits">
+      <CtaBand data={limitsNote} className="mt-6" />
+    </CanCannotColumns>
+    <ComparisonTableSection data={compareData} footerHeading="h3" />
+    <GettingStartedSection data={processData} columns={4} id="process" />
+    <SlaEscalationSection data={slaData} id="sla" />
+    <TeamAccreditationSection data={teamData} columns={3} />
+    <QuoteBand data={reviewData} id="reviews" />
+    <FactorTiles data={costData} id="cost">
+      <CtaBand data={costNote} className="mt-6" />
+    </FactorTiles>
+    <GettingStartedSection data={startData} id="start" />
+
+    {/* Explore more */}
+    <section id="related" className="scroll-mt-8 rounded-2xl bg-white py-82">
+      <div className="container">
+        <SectionHeader data={relatedHeader} variant="subtitle" />
+        <IconRoleGrid items={relatedData} columns={4} strokeWidth={1.4} />
+      </div>
+    </section>
+
+    <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant="default" />
+
+    <div id="contact" className="scroll-mt-8">
+      <FooterCtaWithForm
+        data={ctaData}
+        form={callbackForm}
+        formKey="it_amc_footer_callback"
+        descclass="max-w-full"
+        sectionspace="pt-[calc((100vw-56px)*1.089)] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[199.5px]"
+      />
+    </div>
+  </>
+);
 
 export default Index;

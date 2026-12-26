@@ -63,7 +63,7 @@ export default function RadioBands({ data, variant = "defaultBorder", subtitleCl
                 <b className="text-[clamp(28px,1.6vw_+_14px,40px)] font-medium leading-[1.1] tracking-[-0.03em] text-primary">{b.rate}</b>
                 <span className="mt-1 text-14 text-paragraph">{b.rateLabel}</span>
               </p>
-              <p className="text-16 text-paragraph lg:text-18">{b.use}</p>
+              <p className="  text-paragraph text-18">{b.use}</p>
               <dl className="mt-auto grid grid-cols-[minmax(0,1fr)_auto] gap-x-4 border-t border-[#e3e8f0] text-[14.5px]">
                 {b.specs.map((s) => (
                   <div key={s.label} className="contents">

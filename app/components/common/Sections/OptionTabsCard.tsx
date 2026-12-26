@@ -39,7 +39,7 @@ function TabPanelBody({ tab }: { tab: OptionTab }) {
         <h3 className="text-[20px] font-normal tracking-[-0.02em] text-primary lg:text-24">{tab.title}</h3>
         {tab.badge && <span className="rounded-xl bg-[#eef4fd] px-4 py-2 text-[15px] text-primary lg:text-16">{tab.badge}</span>}
       </div>
-      <p className="mt-5 border-b border-[#d3d3d3] pb-6 text-16 leading-[1.625] text-paragraph lg:text-18">{tab.text}</p>
+      <p className="mt-5 border-b border-[#d3d3d3] pb-6   text-paragraph text-18">{tab.text}</p>
 
       <div className="grid gap-4 border-b border-[#d3d3d3] py-6 sm:grid-cols-2">
         {tab.stats.map((s) => (
@@ -51,7 +51,7 @@ function TabPanelBody({ tab }: { tab: OptionTab }) {
       </div>
 
       {tab.bestFit && (
-        <p className="mt-6 border-l border-primary pl-4 text-16 leading-[1.6] text-paragraph lg:text-18">
+        <p className="mt-6 border-l border-primary pl-4   text-paragraph text-18">
           <span className="text-primary">{tab.bestFit.label}:</span> {tab.bestFit.text}
         </p>
       )}
@@ -86,7 +86,7 @@ export default function OptionTabsCard({ data, variant = "subtitle", subtitleCla
         <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-12">
           <div className="min-w-0">
             <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
-            {data.note && <p className="mt-8 border-l border-primary py-2 pl-4 text-16 leading-[1.625] text-primary lg:mt-10 lg:text-18">{data.note}</p>}
+            {data.note && <p className="mt-8 border-l border-primary py-2 pl-4   text-primary lg:mt-10 text-18">{data.note}</p>}
           </div>
 
           <div className="min-w-0 overflow-hidden rounded-2xl border border-[#d3d3d3] bg-white">
@@ -131,7 +131,7 @@ export default function OptionTabsCard({ data, variant = "subtitle", subtitleCla
           </div>
         </div>
 
-        {data.footnote && <p className="mt-52 rounded-2xl bg-bgF5F9FC p-4 lg:p-6 text-16 leading-[1.625] text-primary lg:text-18">{data.footnote}</p>}
+        {data.footnote && <p className="mt-52 rounded-2xl bg-bgF5F9FC p-4 lg:p-6   text-primary  text-18">{data.footnote}</p>}
       </div>
     </section>
   );
