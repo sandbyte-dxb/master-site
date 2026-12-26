@@ -33,17 +33,17 @@ export const CASE_WORDS: string[] = [
   "BMP", "PNG", "GIF", "GOB", "SMD",
 
   // Networking and connectivity
-  "IP", "IPsec", "ANSI", "TIA", "EIA", "ICT", "Wi-Fi", "PoE", "UPOE", "GbE", "LAN", "WAN", "WLAN", "VLAN", "VXLAN", "EVPN", "VRF", "SD-WAN",
+  "IP", "IPsec", "ANSI", "TIA", "EIA", "MDF", "LC", "ICT", "Wi-Fi", "PoE", "UPOE", "GbE", "LAN", "WAN", "WLAN", "VLAN", "VXLAN", "EVPN", "VRF", "SD-WAN",
   "SD-RED", "SD-Access", "MPLS", "BGP", "OSPF", "EIGRP", "RIP", "IS-IS", "LACP", "LLDP-MED", "IGMP", "DHCP", "DNS",
   "NAT", "ARP", "TCP", "UDP", "QUIC", "HTTPS", "SNMP", "SNTP", "STUN", "RTSP", "DSCP", "QoS", "ToS", "ACL", "MAC",
   "MACsec", "RadSec", "RADIUS", "SSID", "BSSID", "PPSK", "MIMO", "MU-MIMO", "OFDMA", "DFS", "WPA3", "LTE", "RF",
-  "NFC", "RFID", "BLE", "GPS", "LoRaWAN", "IoT", "SFP", "SFP+", "QSFP+", "QSFP-DD", "RJ-45", "UTP", "CWDM", "OTDR",
+  "NFC", "RFID", "BLE", "GPS", "LoRaWAN", "IoT", "SFP", "SFP+", "QSFP+", "QSFP-DD", "RJ-45", "UTP", "SDI", "DVI", "CWDM", "OTDR",
   "PSE", "PSU", "UPS", "PHY", "DIN", "EtherChannel", "StackPower", "StackWise", "CleanAir", "UniFi", "CloudKey",
   "GE", "AP", "HA", "RPS", "ISR", "MX", "XG", "VDOM", "CLI", "MGMT", "DSL", "MAB", "REST", "RFC", "GPIO", "AC", "DC",
   "PD", "TX", "RX", "UBB", "FortiSwitches", "OTA", "OTG",
 
   // Unified communications
-  "VoIP", "PBX", "SIP", "SRTP", "PSTN", "ISDN", "EuroISDN", "BRI", "FXO", "FXS", "DECT", "IVR", "SMS", "SBC",
+  "VoIP", "PBX", "SIP", "SRTP", "PSTN", "ISDN", "EuroISDN", "BRI", "PRI", "FXO", "FXS", "DECT", "IVR", "SMS", "SBC",
   "UC", "MTRoW", "BroadWorks", "BroadSoft", "GoToMeeting", "GoToRoom", "BlueJeans", "RingCentral", "CXone",
   "DingTalk", "WeLink", "VooV", "WhatsApp", "iLBC", "RDP", "PCMU", "PCMA", "AMR-WB", "AMR-NB", "DND", "DSS", "KEM",
   "VVX", "RoomMate",
@@ -108,7 +108,7 @@ export const NAME_WORDS: string[] = [
   "Absen", "Acronis", "Barco", "Biamp", "Bose", "Bose Professional", "Cisco", "Meraki", "Webex", "Clevertouch",
   "Crestron", "Extron", "Fortinet", "Huawei", "Jabra", "Logitech", "Microsoft", "Microsoft Teams", "Microsoft 365",
   "Teams Rooms", "Azure", "Intune", "Entra", "Copilot", "Mimecast", "Palo Alto Networks", "Safetica", "Sennheiser",
-  "Shure", "Sophos", "Synology", "Ubiquiti", "Veeam", "Yamaha", "Yealink", "Yeastar", "HP Poly", "Poly", "Neat",
+  "Shure", "Sophos", "Synology", "Ubiquiti", "Veeam", "Yamaha", "Yealink", "Yeastar", "Linkus", "Mitel", "HP Poly", "Poly", "Neat",
   "Zoom Rooms", "Google Meet", "Google", "Android", "Apple", "Samsung", "Hikvision", "Dahua", "Bosch",
   "Honeywell", "Genetec", "Avigilon", "Kramer", "Dell", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom", "Chromebook",
   "Hubware", "Mali", "Etisalat", "Facebook", "Instagram", "Canva", "Bluetooth", "Cortex", "Dante",

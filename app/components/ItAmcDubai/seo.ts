@@ -83,10 +83,16 @@ const blocks: Record<string, unknown>[] = [
     category: "IT Annual Maintenance Services",
     description:
       "GS IT provides comprehensive 360° IT Annual Maintenance Contract services in Dubai, covering proactive IT maintenance, remote and onsite IT support, infrastructure monitoring, cybersecurity, cloud management and SLA-based technical support for businesses.",
-    audience: { audienceType: "Small and medium-sized businesses and large enterprises" },
+    audience: {
+      audienceType: "Small and medium-sized businesses and large enterprises",
+    },
     catalog: {
       name: "IT AMC Service Offerings",
-      offers: offersFrom(coverageModelsData.models, (m) => m.title, (m) => m.description),
+      offers: offersFrom(
+        coverageModelsData.models,
+        (m) => m.title,
+        (m) => m.description,
+      ),
     },
   }),
   // Thumbnail and video address come from the page's video data, so swapping a video updates its schema too
@@ -94,15 +100,15 @@ const blocks: Record<string, unknown>[] = [
     name: "IT AMC Dubai | Managed IT AMC Solutions in Dubai",
     description:
       "GS IT is a leading IT AMC service provider in Dubai with easy-to-manage and reliable IT support solutions for businesses of all sizes.",
-    uploadDate: "2021-12-17",
-    duration: "PT1M51S",
+    uploadDate: "2021-05-16",
+    duration: "PT1M52S",
   }),
   videoObject(seeITData, {
     name: "How to contact GS IT for your IT AMC support",
     description:
       "We provide IT AMC support through on-site visit by engineers and help-desk portal services.",
-    uploadDate: "2021-12-17",
-    duration: "PT2M9S",
+    uploadDate: "2021-05-27",
+    duration: "PT2M10S",
   }),
   {
     "@type": "FAQPage",

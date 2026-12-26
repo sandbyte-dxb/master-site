@@ -11,7 +11,7 @@ export const portfolioData = {
   employees: "150",
   projects: "4,500",
   google_score: "4.8",
-  av_engineers: "15",  
+  av_engineers: "15",
 };
 
 // The same counts with thousands separators, for use in text: `${portfolioFormatted.clients}+ clients` → "1,500+ clients".
@@ -121,7 +121,7 @@ export const testimonialsData = {
     {
       image: "/assets/images/home/us.jpg",
       name: "Likhitha Sudarsanan",
-      role: "Jr. IT Administrator- ARAB EXPO",
+      role: "Jr. IT Administrator, ARAB EXPO",
       companyLogo: "/assets/images/icons/review1.svg",
       quote:
         "GS IT has been excellent in supporting our company. The supporting engineers have been very responsive, professional, and helpful. Their dedication and timely support have made a real positive impact on our operations. We truly appreciate their efforts and highly recommend their services.",
@@ -129,7 +129,7 @@ export const testimonialsData = {
     {
       image: "/assets/images/home/us.jpg",
       name: "Sreejesh Sasikumar",
-      role: "Senior IT Manager -Chestertons",
+      role: "Senior IT Manager, Chestertons",
       companyLogo: "/assets/images/icons/review3.svg",
       quote:
         "GS IT has proven to be an invaluable partner, far beyond the role of a mere vendor. They proactively address potential issues before they escalate, and swiftly manage any arising problems with remarkable efficiency. Special recognition goes to onsite support and the entire support engineering team for their outstanding responsiveness and meticulous attention to detail. Their unwavering dedication ensures smooth operations and exceptional service. Highly recommended.",

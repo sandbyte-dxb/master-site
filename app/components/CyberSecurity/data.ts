@@ -7,7 +7,7 @@ export const bannerData = {
   tag: `Cybersecurity Solutions in Dubai & UAE · Since ${FOUNDED_YEAR}`,
   heading: "Cybersecurity Services in \n Dubai for Growing Businesses",
   highlightLast: 4,
-  description: "Stay ahead of threats with GS IT. As a trusted cybersecurity solutions provider, we secure your UAE business with reliable services customized to your specific risk profiles.",
+  description: "Stay ahead of threats with GS IT. As a trusted cybersecurity solutions provider, we secure your UAE business with reliable services customized to your specific risk profile.",
   backgroundImage: bannerMobImage.src,
   backgroundImageAlt: "Engineer in glasses studying a monitor with a hand on the chin, with colleagues working at computers in an office behind",
   mobbanner: bannerMobImage.src,
@@ -51,7 +51,7 @@ StatCard : [
   {
     stat: "14",
     statSuffix: "Days Median",
-    title: "Of hidden attacker access to your systems",
+    title: "Of hidden attacker access before detection",
     description:
       "According to Mandiant’s M-Trends 2026, the global median is 14 days, long enough to copy or encrypt business data.",
   },
@@ -60,7 +60,7 @@ StatCard : [
     statSuffix: "",
     title: "Average cost of a data breach in the Middle East",
     description:
-      "With a regional average of $8 million in IBM’s 2026 report, the aftermath of a breach always costs more than prevention.",
+      "With a regional average of $8 million in IBM’s 2026 report, the aftermath of a breach can cost far more than prevention.",
   },
 ]
 };
@@ -137,7 +137,7 @@ export const businessData = {
   tag: "Business Resilience",
   heading: "Recover as \n Well as You Defend",
   highlightLast: 4,
-  subhead: "Security is not just about stopping attacks, it is also about making sure your business can get back up quickly when the unexpected happens.",
+  subhead: "Security also means getting your business running again quickly when the unexpected happens.",
   table: [
    {
     icon: "Route",
@@ -160,7 +160,7 @@ export const businessData = {
    {
     icon: "FileLock",
     title: "Audit-Ready Compliance",
-    description: "Regular audits against UAE regulations and global frameworks find gaps before auditors do.",
+    description: "Regular internal reviews against UAE regulations and global frameworks find gaps before auditors do.",
     href: "",
   },
 ],

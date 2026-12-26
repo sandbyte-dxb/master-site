@@ -58,7 +58,7 @@ function PlanningSection({ data }: { data: typeof dataCenterCablingData.planning
                     </ul>
                   </div>
                 </div>
-                <CustomButton text={plan.button} href="#request" icon="/assets/images/icons/fullarrow.svg" bgButton="bg-white" dark={false} className="!px-8 !py-2" />
+                <CustomButton text={plan.button} href="#request" hideUrl icon="/assets/images/icons/fullarrow.svg" bgButton="bg-white" dark={false} className="!px-8 !py-2" />
               </div>
             </article>
           ))}

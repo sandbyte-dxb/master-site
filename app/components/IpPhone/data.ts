@@ -1,4 +1,5 @@
- import { portfolioData } from "../common/data";
+// Visible page content only: meta, OG/Twitter and schema are in ./seo.ts.
+import { portfolioData } from "../common/data";
 
 export const bannerData = {
   tag: "IP Telephony · Dubai, UAE",
@@ -6,6 +7,7 @@ export const bannerData = {
   highlightLast: 5,
   description: "Expert IP phone installation and IP telephony solutions for businesses in Dubai. Whether you need an IP phone in Dubai for a small office or enterprise, GS IT delivers reliable IP phone systems across the UAE.",
   backgroundImage: "/assets/images/ip-phone/banner.jpeg", 
+  backgroundImageAlt: "Black IP desk phone with a touchscreen and handset on an office desk",
   mobbanner: "/assets/images/ip-phone/ip-phone-mob.jpg", 
   points:[
    { value: `${portfolioData.years}+ `, desc:"Years of Experience"},
@@ -29,7 +31,7 @@ export const bannerData = {
   heading: "What Changes with the Right \n IP Phone System ",
   highlightLast: 3,
   subhead:
-    "Our team at GS IT reviews these practical factors to keep your deployment efficient.",
+    "Here is what changes for your team once calls run over your IP network.",
   checklistItems: [
     {
       id: "image-1",
@@ -129,7 +131,7 @@ export const makingswichData = {
   tag: "ABOUT THIS SERVICE ",
   heading: "Upgrade to IP Telephony \n That Works the Way Your Business Does.  ",
   highlightLast: 7,  
-  subhead: "At GS IT, IP phone deployment is a managed transition. We assess your existing infrastructure, design a telephony architecture that fits your team size and call volumes, supply certified hardware, and configure every extension. Businesses in Dubai get a working phone system on day one, backed by SLA response and ongoing management. ",
+  subhead: "At GS IT, IP phone deployment is a managed transition. We assess your existing infrastructure, design a telephony architecture that fits your team size and call volumes, supply certified hardware, and configure every extension. Businesses in Dubai move to a tested, working phone system at handover, with SLA-backed support and ongoing management. ",
   headers : {
     scenario: "What GS IT Provides ", 
     with: "What It Does  ",
@@ -162,7 +164,7 @@ export const ipTelephoneData = {
   heading: "The Right \n IP Telephone System for Your Business",
   highlightLast: 6,
   subhead:
-    "GS IT's IP phone Dubai services cover three core elements that work together to deliver a complete IP telephony solution for your business, whether you need a business IP phone system for a large office or an IP phone system for small business. Our IP phone systems are built to support every type of organization across Dubai and the UAE.",
+    "GS IT's IP telephony services in Dubai cover three core elements that work together as one phone system, whether you need a business IP phone system for a large office or an IP phone system for a small business. We build for organizations of every size across Dubai and the UAE.",
   items: [
     {
       id: "ip-phones",
@@ -181,7 +183,7 @@ export const ipTelephoneData = {
       id: "uc-clients",
       component: "UC Clients",
       description:
-        "Unified Communications software applications offering video conferencing, file sharing, and integrations with other business applications. Accessible through various subscription plans for any IP phone service for business.",
+        "Unified Communications software applications offering video conferencing, file sharing, and integrations with other business applications. Available on flexible subscription plans.",
       image: "/assets/images/ip-phone/overview3.jpeg",
     },
   ],
@@ -192,11 +194,11 @@ export const partnersHeaderData = {
   highlightLast: 2 , 
 };
   export const logoData= [
-  { src: "/assets/images/ip-phone/partner1.svg", alt: "" }, 
+  { src: "/assets/images/ip-phone/partner1.svg", alt: "Yeastar" }, 
   { src: "/assets/images/ip-phone/partner3-yealink.png", alt: "Yealink" },
-  { src: "/assets/images/ip-phone/partner4.svg", alt: "" },
-  { src: "/assets/images/ip-phone/partner5.svg", alt: "" },
-  { src: "/assets/images/ip-phone/partner6.svg", alt: "" }, 
+  { src: "/assets/images/ip-phone/partner4.svg", alt: "3CX" },
+  { src: "/assets/images/ip-phone/partner5.svg", alt: "Cisco" },
+  { src: "/assets/images/ip-phone/partner6.svg", alt: "Mitel" }, 
 ]  ; 
 
 export const whygsData = {
@@ -239,6 +241,10 @@ export const whygsData = {
 };  
  
 
+// Client reviews shown on this page, by name. The Raha International School review is left out (an audiovisual project).
+// Add a phone-system client's name here once their quote is approved.
+export const reviewNames = ["Likhitha Sudarsanan", "Sreejesh Sasikumar"];
+
 export const recomData = {
     backgroundImage: "/assets/images/ip-phone/cta.jpeg", 
   mobbanner: "/assets/images/ip-phone/mobcta.jpg", 
@@ -260,6 +266,7 @@ export const faqHeaderData = {
   {
     question: "What are IP telephony solutions? ",
     answer: "IP telephony solutions offer a modern approach to business communication in which voice conversations are sent via Internet Protocol (IP) networks rather than traditional telephone lines. GS IT's IP telephony solution comprises IP phones in Dubai, cloud-based or on-premise IP PBX systems, and unified communications clients that combine many communication tools into a single platform, handling voice calls, video conferencing, instant messaging, and file sharing all from the same network infrastructure. ",
+    links: [{ text: "cloud-based or on-premise IP PBX systems", href: "/cloud-pbx-dubai" }],
   },  
   {
     question: "How does IP PBX enhance communication systems? ",
@@ -276,6 +283,7 @@ export const faqHeaderData = {
   {
     question: "What are the business benefits of IP telephony? ",
     answer: "GS IT's IP phones for business deliver multiple advantages: reduced communication costs by removing traditional phone line and long-distance charges, advanced capabilities like group calling, call forwarding, and voicemail-to-email, improved team collaboration through unified communications platforms, scalability to add users and services as the business grows, and IVR with detailed call logging to improve customer service. These benefits apply equally to a large corporate IP phone system for business and to IP phones for small business deployments. ",
+    links: [{ text: "IVR with detailed call logging", href: "/call-center-solutions" }],
   },  
   {
     question: "What is the difference between IP phones and traditional landlines? ",
@@ -284,6 +292,7 @@ export const faqHeaderData = {
   {
     question: "Do I need special hardware for IP phone solutions? ",
     answer: "GS IT's IP phone solutions are designed for easy installation with minimal hardware requirements. The main requirement is the IP phone handset, available in various designs from basic desktop versions to touch-screen handsets with video capabilities. IP phone price in Dubai varies by model and feature set, and GS IT will advise on the most suitable option during consultation. PoE-supported systems use a single Ethernet cable for both power and data. Systems can be hardware-based for on-premise deployment or cloud-hosted, requiring no additional physical infrastructure. ",
+    links: [{ text: "single Ethernet cable for both power and data", href: "/structured-cabling-company" }],
   },  
   {
     question: "How secure are GS IT's IP phone solutions? ",
@@ -292,11 +301,20 @@ export const faqHeaderData = {
   {
     question: "What kind of support does GS IT provide? ",
     answer: "GS IT provides comprehensive assistance ranging from remote support and maintenance to troubleshooting. The team conducts thorough consultations to understand your specific communication requirements before recommending and deploying a solution. ",
+    links: [{ text: "ranging from remote support and maintenance to troubleshooting", href: "/it-amc-dubai" }],
   },  
   {
     question: "How do I choose the right IP telephone system for my business?",
     answer: "Choosing the right IP telephone system depends on factors such as business size, number of users, call volume, remote work requirements, and future expansion plans. Businesses should consider whether a cloud-based or on-premise solution best suits their operations. GS IT helps businesses in Dubai assess their communication needs and recommend the most suitable IP telephony solution for long-term efficiency and scalability. ",
   },  
+  {
+    question: "How much does an IP phone system cost in Dubai?",
+    answer: "The cost depends on the number of users, the handset models, whether the IP PBX is cloud-hosted or on-premise, and the support plan. IP telephony usually costs less to run than traditional phone lines because it removes line rental and long-distance charges, and PoE handsets cut extra wiring. UC client solutions are available on subscription plans, so you can choose the bundle that fits your budget. GS IT confirms handset options and pricing after the consultation.",
+  },
+  {
+    question: "Does GS IT offer IP phone systems for small businesses?",
+    answer: "Yes. GS IT sets up IP phone systems for small offices as well as large enterprises. A small-business setup typically combines a few IP handsets with a cloud-hosted or compact on-premise PBX, simple extension management, and the same call routing, voicemail and IVR features as larger systems, with room to add users as the business grows.",
+  },
    
 ]
 };

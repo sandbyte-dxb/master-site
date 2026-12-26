@@ -15,11 +15,11 @@ type FaqData = ComponentProps<typeof FaqSection>;
 const assetRoot = "/assets/images/cabling/warehouse";
 
 export const warehouseAssetPlaceholders = {
-  heroDesktop: `${assetRoot}/warehouse-cabling-bnr.jpg`,
+  heroDesktop: `${assetRoot}/warehouse-cabling-hero.webp`,
   heroMobile: `${assetRoot}/warehouse-caling-mobile-bnr.jpg`,
-  overview: `${assetRoot}/warehouse-overview.jpg`,
-  protection: `${assetRoot}/warehouse-protection.jpg`,
-  survey: `${assetRoot}/warehouse-survey.jpg`,
+  overview: `${assetRoot}/warehouse-cabling-overview.webp`,
+  protection: `${assetRoot}/warehouse-cabling-protection.webp`,
+  survey: `${assetRoot}/warehouse-cabling-survey.webp`,
 };
 
 
@@ -28,15 +28,14 @@ const heroData: FeatureItem = {
   heading: "Warehouse Cabling in Dubai",
   highlightLast: 3,
   subheading: "A network that reaches every aisle, dock door and yard.",
-  description: "GS IT cables warehouses and distribution centers for Wi-Fi, scanners, dock readers, cameras and sensors. We plan around your racking and roof height, protect cabling from heat, dust and forklifts, and install around live operations.",
+  description: "GS IT plans warehouse cabling and wiring for warehouses and distribution centers in Dubai: Wi-Fi, scanners, dock readers, cameras and sensors. We plan around your racking and roof height, protect cabling from heat, dust and forklifts, and install around live operations.",
   backgroundImage: warehouseAssetPlaceholders.heroDesktop,
-  backgroundImageAlt: "Warehouse aisle with pallet racking and staff picking orders",
+  backgroundImageAlt: "Warehouse aisle with high pallet racking in a Dubai distribution center",
   mobbanner: warehouseAssetPlaceholders.heroMobile,
-  mobbannerAlt: "Warehouse aisle with pallet racking and staff picking orders",
   keypoints: ["New warehouses", "Expansions and new racking", "Wi-Fi and scanner upgrades", "Cold stores and 3PL sites"],
   buttons: [
-    { text: "Request a site walk", icon: "/assets/images/icons/fullarrow.svg", bgButton: "bg-primary", dark: true, href: "#request" },
-    { text: "See what we cable", icon: "/assets/images/icons/fullarrow.svg", bgButton: "bg-white", dark: false, href: "#what-we-provide" },
+    { text: "Request a site walk", icon: "/assets/images/icons/fullarrow.svg", bgButton: "bg-primary", dark: true, href: "#request", hideUrl: true },
+    { text: "See what we cable", icon: "/assets/images/icons/fullarrow.svg", bgButton: "bg-white", dark: false, href: "#what-we-provide", hideUrl: true },
   ],
 };
 
@@ -52,7 +51,7 @@ const overviewServices = [
   { title: "Dock doors and scanners", description: "Network runs to dock readers, label printers and fixed scanners, in protected conduit." },
   { title: "Packing, dispatch and office", description: "Points for workstations, printers, scales and the warehouse office." },
   { title: "CCTV and access control", description: "Camera, door and gate runs for aisles, docks, perimeter and yard." },
-  { title: "Cold rooms and sensors", description: "Network points for temperature loggers and gateways, with sealed entries." },
+  { title: "Cold rooms and sensors", description: "Network points for temperature loggers, thermocouples and gateways, with sealed entries." },
   { title: "Racks, zone cabinets and site links", description: "Main rack, fiber to zone cabinets, and outdoor links to the gatehouse or other buildings." },
 ];
 
@@ -119,7 +118,7 @@ const pricingData: PricingData = {
     ["03", "Protection", "Steel conduit, sealed enclosures and cold-room entries."],
     ["04", "Site conditions", "Outdoor fiber to the yard, and night or weekend work in live sites."],
   ],
-  button: { text: "Request a quote", href: "#request" },
+  button: { text: "Request a quote", href: "#request", hideUrl: true },
 };
 
 const whyChooseData: WhyChooseSectionData = {
@@ -138,7 +137,7 @@ const whyChooseData: WhyChooseSectionData = {
   metrics: [
     { value: `${portfolioData.google_score}/5`, label: "Google rating" },
     { value: "98%", label: "Client Retention" },
-    { value: "15-minute", label: "critical response under AMC" },
+    { value: "15-minute", label: "critical remote response under AMC" },
   ],
   testimonials,
 };
@@ -164,8 +163,9 @@ const faqData: FaqData = {
   faqHeaderData: { tag: "FAQs", heading: "Warehouse Cabling Questions", highlightLast: 2 },
   variant: "default",
   numberOfListLeft: 5,
+  questionHeading: true, // each question is an <h3> around its button
   faqData: [
-    { question: "What does warehouse cabling include?", answer: "GS IT cables the Wi-Fi access points above the aisles, dock door readers and scanners, packing and office stations, CCTV and access control, and network points for cold room sensors. We also install the main rack, zone cabinets linked by fiber, and outdoor links to the gatehouse or yard, then test and map everything by zone." },
+    { question: "What does warehouse cabling include?", answer: "GS IT cables the Wi-Fi access points above the aisles, dock door readers and scanners, packing and office stations, CCTV and access control, and network points for cold room sensors. We also install the main rack, zone cabinets linked by fiber, and outdoor links to the gatehouse or yard, then test and map everything by zone.", links: [{ text: "access control", href: "/access-control-systems" }] },
     { question: "How far can a network cable run in a warehouse?", answer: "A copper Ethernet link is limited to 100 meters, including patch cords, so about 90 meters of fixed cable. Large warehouses therefore need zone cabinets on the floor or a mezzanine, linked back to the main rack by fiber, so every access point, reader and camera stays within reach." },
     { question: "Where should Wi-Fi access points go in a warehouse?", answer: "Access points are usually mounted near the roof and spread across the aisles, placed with the racking layout so stock does not block the signal. Very high roofs often need directional antennas. Positions come from a Wi-Fi survey, and we cable each one with Cat6A and PoE from the nearest zone cabinet." },
     { question: "Can network cables be fixed to pallet racking?", answer: "Not without the racking supplier's approval. Racking is a load-bearing structure, it moves when it is hit by forklifts, and it is often re-planned. We run cable trays on the roof structure or walls and drop to devices in protected conduit, so racking changes do not cut the network." },
@@ -215,15 +215,19 @@ export const warehouseCablingData = {
     contentWidth3xl: "57",
     descstyle: "",
     desktopOverlay: true,
+    tabletOverlay: true, // the copy runs over the photo on tablets, so it needs the tablet fade
+    contentClass: "md:max-lg:w-[65%]",
+    tabletOneLine: true, // button labels stay on one line on tablets
     keypointsAfterButtons: true,
     keypointsStyle: "bullet" as const,
     keypointsColumns: 4 as const,
+    keypointsOneLine: "3xl" as const,
     keypointTextClassName: "!text-[18px] !leading-[1.3] !tracking-[-0.03em] font-medium",
   },
   overview: {
     header: overviewHeader,
     image: warehouseAssetPlaceholders.overview,
-    imageAlt: "Ceiling-mounted Wi-Fi access point",
+    imageAlt: "Forklift operator moving a pallet in a warehouse aisle with high racking",
     services: overviewServices,
     outcomesLabel: "What this means for you",
     outcomes: [
@@ -243,7 +247,7 @@ export const warehouseCablingData = {
     header: protectionHeader,
     description: "Warehouse cabling fails when it is installed like office cabling. We route and protect it for the conditions it will meet.",
     image: warehouseAssetPlaceholders.protection,
-    imageAlt: "Cable trays with orange and gray cables running along the roof structure",
+    imageAlt: "Cable tray at roof level carrying network cable above warehouse racking",
     caption: "Cable trays at roof level keep cabling clear of racking and forklifts.",
     items: protectionItems,
   },
