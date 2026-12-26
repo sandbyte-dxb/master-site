@@ -48,7 +48,7 @@ export default function WhatIsCabling({ data, variant, subtitleClass }: Overview
           <p className="mt-2 text-[20px] leading-[1.4] tracking-[-0.02em] text-primary lg:text-24">{data.subheading}</p>
           <div className="mt-4 grid gap-6 lg:mt-6">
             {data.paragraphs.map((p, i) => (
-              <p key={i} className="text-16 leading-[1.625] text-paragraph lg:text-18">
+              <p key={i} className="  text-paragraph text-18">
                 {linkify(p.text, p.links)}
               </p>
             ))}
@@ -62,7 +62,7 @@ export default function WhatIsCabling({ data, variant, subtitleClass }: Overview
                 <LucideIcon name={c.icon} className="size-6" strokeWidth={1} />
               </span>
               <h3 className="mt-10 text-[20px] font-normal leading-[1.4] tracking-[-0.02em] text-primary lg:mt-12 lg:text-24">{c.title}</h3>
-              <p className="mt-4 text-16 leading-[1.625] text-paragraph lg:text-18">{c.text}</p>
+              <p className="mt-4  text-paragraph text-18">{c.text}</p>
             </article>
           ))}
         </div>

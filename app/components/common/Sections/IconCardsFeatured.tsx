@@ -26,7 +26,7 @@ export default function IconCardsFeatured({ data, variant = "subtitle", subtitle
       <div className="container">
         <SectionHeader data={data} subtitleClass={subtitleClass} variant={variant} />
         {data.subheading && <p className="mt-4 text-[20px] leading-[1.4] tracking-[-0.02em] text-primary lg:text-24">{data.subheading}</p>}
-        {data.description && <p className="mt-6 max-w-[110ch] text-16 leading-[1.625] text-paragraph lg:text-18">{data.description}</p>}
+        {data.description && <p className="mt-6 max-w-[110ch]   text-paragraph text-18">{data.description}</p>}
         <div className="mt-52 grid gap-4 md:grid-cols-2 lg:grid-cols-3 lg:gap-6">
           {data.cards.map((c) => (
             <article
@@ -37,8 +37,8 @@ export default function IconCardsFeatured({ data, variant = "subtitle", subtitle
                 <LucideIcon name={c.icon} className="size-7" strokeWidth={1} />
               </span>
               <h3 className="mt-8 text-[20px] font-normal leading-[1.4] tracking-[-0.02em] text-primary lg:text-24">{c.title}</h3>
-              <p className="mt-4 text-16 leading-[1.625] text-paragraph lg:text-18">{c.text}</p>
-              {c.note && <p className="mt-6 border-t border-[#d3d3d3] pt-6 text-16 leading-[1.625] text-paragraph lg:text-18">{c.note}</p>}
+              <p className="mt-4   text-paragraph text-18">{c.text}</p>
+              {c.note && <p className="mt-6 border-t border-[#d3d3d3] pt-6   text-paragraph text-18">{c.note}</p>}
             </article>
           ))}
         </div>

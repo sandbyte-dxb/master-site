@@ -110,7 +110,7 @@ export default function PlanCards({ id, data, variant, subtitleClass }: Props) {
                   )}
                 </tbody>
               </table>
-              {data.compare.note && <p className="mt-5 text-[15px] text-paragraph">{data.compare.note}</p>}
+              {data.compare.note && <p className="mt-5 text-18 text-paragraph">{data.compare.note}</p>}
             </div>
           </details>
         )}

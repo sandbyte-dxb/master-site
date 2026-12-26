@@ -195,7 +195,7 @@ export const infrastructureData = {
       cards: [
         {
           id: "business-enterprise",
-          titleLine1: "Business & Enterprise Network Solutions",
+          titleLine1: "Business & Enterprise Networking",
           titleLine2: "",
           description:
             "Switching, Wi-Fi, SD-WAN, VPN and security planned as one network, for a single office or multiple branches.",

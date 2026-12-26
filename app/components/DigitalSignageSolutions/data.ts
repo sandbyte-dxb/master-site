@@ -478,7 +478,7 @@ export const whygsData = {
 
 export const recomData = {
     backgroundImage: "/assets/images/digitalsignage/ctabanner.jpeg",
-  mobbanner: "/assets/images/digitalsignage/mobctabanner.jpg",
+  mobbanner: "/assets/images/digitalsignage/ctabanner.jpeg", // phones: the desktop photo, cropped to her side (zoomed out compared with mobctabanner.jpg)
   tag: "Get in Touch",
   heading: "Build a Smarter Display Experience \n with GS IT Digital Signage Solutions",
     highlightLast: 10,

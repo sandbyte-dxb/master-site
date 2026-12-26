@@ -58,7 +58,7 @@ export default function WhyStatsGrid({ data, variant = "subtitle", subtitleClass
                 <LucideIcon name={item.icon} className="size-7" strokeWidth={1} />
               </span>
               <h3 className="mt-10 text-[20px] font-normal leading-[1.4] tracking-[-0.02em] text-primary lg:text-24">{item.title}</h3>
-              <p className="mt-4 text-16 leading-[1.625] text-paragraph lg:text-18">{item.text}</p>
+              <p className="mt-4   text-paragraph text-18">{item.text}</p>
             </div>
           ))}
         </div>

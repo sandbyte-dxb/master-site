@@ -38,7 +38,7 @@ export default function ChecklistColumns({ data, variant = "subtitleBorder", sub
                 {col.items.map((item) => (
                   <li
                     key={item}
-                    className={`border-b py-4 text-16 last:border-b-0 lg:text-18 ${ticks ? "flex items-start gap-3.5" : ""} ${
+                    className={`border-b py-4  last:border-b-0 text-18 ${ticks ? "flex items-start gap-3.5" : ""} ${
                       col.dark ? "border-white/14 text-[#eef3ff]" : "border-[#EBEBEB] text-paragraph"
                     }`}
                   >

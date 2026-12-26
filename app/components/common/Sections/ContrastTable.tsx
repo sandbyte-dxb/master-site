@@ -31,7 +31,7 @@ export default function ContrastTable({ data, variant, subtitleClass }: Props) {
                   <th
                     key={c}
                     scope="col"
-                    className={`px-[22px] py-[18px] text-[12px] font-medium uppercase tracking-[0.06em] ${
+                    className={`px-[22px] py-[18px] text-18 font-medium uppercase tracking-[0.06em] ${
                       i === data.columns.length - 1 ? "bg-[#f3f6ff] text-primary" : "bg-[#fcfcfc] text-paragraph"
                     }`}
                   >

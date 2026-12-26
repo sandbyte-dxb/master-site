@@ -56,6 +56,7 @@ export default function Index({ data, gridcount, variant, subtitleClass, classde
   const [activeTab, setActiveTab] = useState(data.cardData[0].id);
   const [canScrollPrev, setCanScrollPrev] = useState(false);
   const [canScrollNext, setCanScrollNext] = useState(false);
+  const [endSpace, setEndSpace] = useState(0); // phones/tablets: room after the last tab so it can scroll to the left edge
   const scrollRef = useRef<HTMLDivElement>(null);
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
 
@@ -66,6 +67,15 @@ export default function Index({ data, gridcount, variant, subtitleClass, classde
     if (!el) return;
     setCanScrollPrev(el.scrollLeft > 1);
     setCanScrollNext(el.scrollLeft + el.clientWidth < el.scrollWidth - 1);
+
+    // Below 1024px, when the tabs overflow the row, add space after the last tab (row width minus the tab
+    // and the 12px gap), so any clicked tab, the last one included, can move to the left edge
+    const tabs = tabRefs.current.filter(Boolean) as HTMLButtonElement[];
+    const last = tabs[tabs.length - 1];
+    if (!last) return;
+    const lastRight = last.getBoundingClientRect().right - el.getBoundingClientRect().left + el.scrollLeft;
+    const small = window.matchMedia("(max-width: 1023px)").matches;
+    setEndSpace(small && lastRight > el.clientWidth + 1 ? Math.max(0, el.clientWidth - last.offsetWidth - 12) : 0);
   }, []);
 
   useEffect(() => {
@@ -105,6 +115,14 @@ export default function Index({ data, gridcount, variant, subtitleClass, classde
 
     const GAP = 12; // roughly matches gap-3 / 2xl:gap-7.5 buffer, tweak as needed
 
+    // Below 1024px: move the clicked tab to the left edge of the row (the arrows sit above the row, so none covers it);
+    // the space after the last tab (endSpace) lets the last tab reach the left edge too
+    if (window.matchMedia("(max-width: 1023px)").matches) {
+      const target = container.scrollLeft + (btnRect.left - containerRect.left);
+      container.scrollTo({ left: Math.max(0, target), behavior: "smooth" });
+      return;
+    }
+
     // Loop backward/forward through neighbors to find the adjacent tab,
     // since we need its width to know how much extra scroll to add.
     const findNeighbor = (dir: -1 | 1) => {
@@ -132,20 +150,14 @@ export default function Index({ data, gridcount, variant, subtitleClass, classde
     }
   };
 
-  // Phones: the arrows above the tabs switch to the previous / next tab and scroll it into the middle of the row
+  // Phones and tablets: the arrows above the tabs switch to the previous / next tab and move it to the left of the row
   const activeIndex = Math.max(0, data.cardData.findIndex((tab) => tab.id === activeTab));
   const stepTab = (dir: "prev" | "next") => {
     const index = activeIndex + (dir === "next" ? 1 : -1);
     const tab = data.cardData[index];
     if (!tab) return;
     setActiveTab(tab.id);
-    requestAnimationFrame(() => {
-      const container = scrollRef.current;
-      const btn = tabRefs.current[index];
-      if (!container || !btn) return;
-      const left = btn.offsetLeft - container.offsetLeft - (container.clientWidth - btn.offsetWidth) / 2;
-      container.scrollTo({ left, behavior: "smooth" });
-    });
+    requestAnimationFrame(() => scrollTabIntoView(index));
   };
 
   const handleTabClick = (tabId: string, index: number) => {
@@ -221,6 +233,7 @@ export default function Index({ data, gridcount, variant, subtitleClass, classde
                 </button>
               );
             })}
+            {endSpace > 0 && <div aria-hidden="true" className="shrink-0 lg:hidden" style={{ width: endSpace }} />}
           </div>
 
           {canScrollNext && (

@@ -9,8 +9,7 @@ import ReportCardSection from "@/app/components/common/Sections/ReportCardSectio
 import IconCardsFeatured from "@/app/components/common/Sections/IconCardsFeatured";
 import WhyStatsGrid from "@/app/components/common/Sections/WhyStatsGrid";
 import GroupedCards from "@/app/components/common/Sections/GroupedCards";
-import FooterCta from "@/app/components/common/Banner/FooterCta";
-import ContactStrip from "@/app/components/common/Sections/ContactStrip";
+import FooterCta from "@/app/components/common/Banner/FooterCta"; 
 import TechPartners from "@/app/components/common/PartnersSlider";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 import { TrustedbyData } from "@/app/components/common/data";
@@ -22,6 +21,8 @@ const Index = () => {
       <TrustedBy TrustedbyData={TrustedbyData} />
       <WhatIsCabling data={whatIsCablingData} variant={'subtitle'} subtitleClass="max-w-[133ch]" />
       <BenefitGrid data={servicesProvideData} variant={"defaultBorder"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" />
+      
+      <GroupedCards data={cablingTypesData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
       <NumberedReasons data={upgradeMilestonesData} variant={"subtitle"} subtitleClass="max-w-[60ch]" />
       {/* "Compare cable types" in the banner links here */}
       <div id="cable-types" className="scroll-mt-8">
@@ -30,15 +31,14 @@ const Index = () => {
       <ReportCardSection data={qualityVerifyData} variant={"subtitle"} subtitleClass="max-w-[64ch]" />
       <IconCardsFeatured data={handoverData} variant={"subtitle"} subtitleClass="max-w-[60ch]"/>
       <WhyStatsGrid data={whyChooseData} variant={"subtitle"} subtitleClass="max-w-[60ch]" />
+       <TechPartners headerData={partnersData} variant={'subtitle'} logo={logoData} />
+    
       <WhyStatsGrid data={pricingFactorsData} variant={"subtitle"} subtitleClass="max-w-[60ch]" />
-      <TechPartners headerData={partnersData} variant={'subtitle'} logo={logoData} />
-      <GroupedCards data={cablingTypesData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
-      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
+       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
       {/* Target of the "#contact" buttons (banner, upgrade, pricing) */}
       <div id="contact" className="scroll-mt-8">
         <FooterCta data={ctaBannerData} descclass="max-w-[62ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135px]" />
-      </div>
-      <ContactStrip />
+      </div> 
        
     </>
   );

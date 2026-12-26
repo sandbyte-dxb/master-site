@@ -91,9 +91,30 @@ import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 import SectionHeader from "../../common/Heading/SectionHeader";
 import CustomButton from "../../common/CustomButton";
+import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
+import type { StepItem } from "../data";
+
+type GettingStartedData = {
+  header: { tag: string; heading: string; highlightLast: number; subhead: string };
+  steps: StepItem[];
+  // Box under the steps. Every part but the title and text is optional: a button (buttonText + buttonHref),
+  // ticked benefits, and links on phrases of the text.
+  switchBanner: {
+    title: string;
+    description: string;
+    links?: TextWithLinks["links"];
+    link?: { text: string; href: string }; // optional text link shown on the right of the banner (below the text on smaller screens)
+    buttonText?: string;
+    shortText?: string;
+    buttonHref?: string;
+    benefits?: string[];
+  };
+};
 
 type GettingStartedSectionProps = {
-  data: typeof import("../data").gettingStartedData;
+  data: GettingStartedData;
+  columns?: 3 | 4; // steps per row from 1024px (default 3)
+  id?: string; // section id, for same-page links
 };
 
 /* Colours the last N words of the heading (same idea as highlightLast) */
@@ -135,10 +156,13 @@ const StepDescription: React.FC<{ text: string; phoneLink?: string }> = ({
 
 export const GettingStartedSection: React.FC<GettingStartedSectionProps> = ({
   data,
+  columns = 3,
+  id,
 }) => {
   const { header, steps, switchBanner } = data;
+  const hasButton = !!(switchBanner.buttonText && switchBanner.buttonHref);
   return (
-    <section className="w-full bg-white py-12 md:py-20">
+    <section id={id} className="w-full bg-white py-12 md:py-20 scroll-mt-8">
       <div className="container mx-auto px-4 md:px-8">
         {/* Header */}
         <SectionHeader
@@ -154,7 +178,7 @@ export const GettingStartedSection: React.FC<GettingStartedSectionProps> = ({
         />
 
         {/* Steps */}
-        <ol className="pt-52 grid grid-cols-1 gap-10 md:gap-12 lg:grid-cols-3 lg:gap-x-[30px] lg:gap-y-0">
+        <ol className={`pt-52 grid grid-cols-1 gap-10 md:gap-12 lg:gap-x-[30px] lg:gap-y-0 ${columns === 4 ? "md:grid-cols-2 lg:grid-cols-4" : "lg:grid-cols-3"}`}>
           {steps.map((step) => (
             <li key={step.id}>
               <div className="mb-4 lg:mb-6 text-[62px] font-bold !leading-[1] text-[#DAE7F0] ">
@@ -178,8 +202,8 @@ export const GettingStartedSection: React.FC<GettingStartedSectionProps> = ({
             <h3 className="mb-3 text-24-medium leading-[1.5] text-primary md:mb-4">
               {switchBanner.title}
             </h3>
-            <p className="mb-[32px] max-w-[46ch] text-18 leading-[1.55] text-paragraph xl:max-w-none">
-              {switchBanner.description}
+            <p className={`${hasButton ? "mb-[32px]" : ""} max-w-[46ch] text-18 leading-[1.55] text-paragraph xl:max-w-none`}>
+              <Linked value={{ text: switchBanner.description, links: switchBanner.links }} />
             </p>
 
             {/* <Link
@@ -190,15 +214,28 @@ export const GettingStartedSection: React.FC<GettingStartedSectionProps> = ({
 
             </Link> */}
 
-            <CustomButton
-              href={switchBanner.buttonHref}
-              dark={true}
-              icon={"/assets/images/icons/fullarrow.svg"}
-              text={switchBanner.buttonText}
-              shortText={switchBanner.shortText}
-            />
+            {hasButton && (
+              <CustomButton
+                href={switchBanner.buttonHref as string}
+                dark={true}
+                icon={"/assets/images/icons/fullarrow.svg"}
+                text={switchBanner.buttonText as string}
+                shortText={switchBanner.shortText}
+              />
+            )}
           </div>
 
+          {switchBanner.link && (
+            <Link
+              href={switchBanner.link.href}
+              className="inline-flex shrink-0 items-center gap-2 self-start text-18 text-primary underline-offset-[3px] hover:underline xl:self-center"
+            >
+              {switchBanner.link.text}
+              <ArrowRight aria-hidden="true" className="h-4 w-4" />
+            </Link>
+          )}
+
+          {!!switchBanner.benefits?.length && (
           <ul className="grid lg:max-h-[128px] grid-cols-1 gap-x-4 lg:gap-x-8 gap-y-6 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-2 xl:max-w-[713px] xl:flex-1 xl:self-center">
             {switchBanner.benefits.map((benefit) => (
               <li key={benefit} className="flex items-start gap-4 lg:gap-5">
@@ -215,6 +252,7 @@ export const GettingStartedSection: React.FC<GettingStartedSectionProps> = ({
               </li>
             ))}
           </ul>
+          )}
         </div>
       </div>
     </section>
