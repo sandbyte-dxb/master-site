@@ -363,10 +363,12 @@ const systemData: EquipmentAccordionTabsData = {
           icon: "Monitor",
           cards: [
             {
-              titleLine1: "Commercial & Interactive Displays",
+              titleLine1: "Interactive Displays",
               titleLine2: "",
               description: "55 to 110-inch panels with touch options for whiteboarding and markup.",
               image: "/assets/images/boardroom/cams5.jpeg",
+              url: "/interactive-display-solutions",
+              plainLink: true,
             },
             {
               titleLine1: "All-in-One Displays",
@@ -379,6 +381,8 @@ const systemData: EquipmentAccordionTabsData = {
               titleLine2: "",
               description: "136-inch and larger walls for long tables and dense content.",
               image: "/assets/images/boardroom/cams7.jpeg",
+              url: "/video-wall-solutions",
+              plainLink: true,
             },
             {
               titleLine1: "Dual Displays",
@@ -392,6 +396,8 @@ const systemData: EquipmentAccordionTabsData = {
               titleLine2: "",
               description: "Seat-level screens that rise from the table and fold away after.",
               image: "/assets/images/boardroom/cams9.jpeg",
+              url: "/retractable-monitor",
+              plainLink: true,
             },
           ],
         },
@@ -431,6 +437,8 @@ const systemData: EquipmentAccordionTabsData = {
               description: "Guests share content from their own laptops without display cables.",
               image: "/assets/images/boardroom/cs3.jpeg",
               icon: "Cast",
+              url: "/wireless-presentation",
+              plainLink: true,
             },
             {
               titleLine1: "Presenter Podiums",
@@ -445,6 +453,8 @@ const systemData: EquipmentAccordionTabsData = {
               description: "Show availability at the door and sync with your calendar.",
               image: "/assets/images/boardroom/cs5.jpeg",
               icon: "CalendarCheck",
+              url: "/room-booking-scheduling-solutions-dubai",
+              plainLink: true,
             },
           ],
         },

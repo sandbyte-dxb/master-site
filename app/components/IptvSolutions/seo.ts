@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { bannerData, faqHeaderData } from "./data";
 
 // Head tags and JSON-LD for /iptv-dubai, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -14,7 +14,8 @@ const URL = canonicalUrl(PATH);
 const TITLE = "IPTV Solutions in Dubai | Enterprise IPTV Provider | GS IT";
 const DESCRIPTION =
   "GS IT designs, installs and supports enterprise IPTV systems in Dubai for hotels, hospitals and marine properties, with live TV and centralized content.";
-const OG_TITLE = "Enterprise IPTV Systems for Hotels, Hospitals & Fleets | GS IT";
+const OG_TITLE =
+  "Enterprise IPTV Systems for Hotels, Hospitals & Fleets | GS IT";
 const OG_DESCRIPTION =
   "Centralize live channels, on-demand video and guest services with GS IT’s property-wide IPTV design, integration and maintenance in the UAE.";
 // Share image alt: the banner's alt (backgroundImageAlt). The handoff's tags give "Two children watching a wall-mounted
@@ -44,7 +45,9 @@ export async function iptvDubaiMetadata(): Promise<Metadata> {
       card: "summary_large_image",
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined,
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
     },
   };
 }
@@ -64,4 +67,5 @@ const blocks = withVisibleFaq(
   faqHeaderData.faqData,
 );
 
-export const iptvDubaiJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const iptvDubaiJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

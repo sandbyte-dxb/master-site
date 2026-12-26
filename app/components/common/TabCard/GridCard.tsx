@@ -18,6 +18,9 @@ export interface CardItem {
   contain?: boolean;
   highlighted?: boolean;
   url?: string;
+  /** With `url`: the card is a real link (navigates, shows its address on hover) but looks like a plain card:
+   *  no arrow, no hover effects, normal cursor. Default off. */
+  plainLink?: boolean;
   href?: string;
 }
 

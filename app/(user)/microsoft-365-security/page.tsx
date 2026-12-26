@@ -5,7 +5,7 @@ import { page as data } from "@/app/components/MicrosoftPage/data/microsoft-365-
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 
 // og:url on the live domain, same as the canonical
 const URL = canonicalUrl(`/${data.slug}`);
@@ -20,9 +20,15 @@ export async function generateMetadata(): Promise<Metadata> {
       ...base.openGraph,
       locale: "en_US",
       url: URL,
-      images: shareImage ? [{ ...shareImage, secureUrl: shareImage.url }] : undefined,
+      images: shareImage
+        ? [{ ...shareImage, secureUrl: shareImage.url }]
+        : undefined,
     },
-    twitter: { ...base.twitter, site: "@gsituae", images: shareImage ? [shareImage] : undefined },
+    twitter: {
+      ...base.twitter,
+      site: "@gsituae",
+      images: shareImage ? [shareImage] : undefined,
+    },
   };
 }
 
@@ -34,7 +40,9 @@ export default function Page() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c"),
+        }}
       />
       <MicrosoftPage data={data} />
     </>

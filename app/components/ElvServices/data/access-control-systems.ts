@@ -2,7 +2,7 @@
 import type { ElvPage } from "../types";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { ELV_ROUTES as ROUTES, callbackFields } from "./shared";
-import { seo, jsonLd, HERO_ALT, IMG } from "./seo/seo-access-control-systems";
+import { seo, jsonLd, service, HERO_ALT, IMG } from "./seo/seo-access-control-systems";
 
 const KICKER = "Access & Building Systems";
 
@@ -376,4 +376,5 @@ export const accessControlSystems: ElvPage = {
     },
   ],
   jsonLd,
+  service,
 };

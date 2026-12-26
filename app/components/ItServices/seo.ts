@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { faqQuestions } from "@/app/components/common/faqSchema";
+import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { portfolioData } from "@/app/components/common/data";
 import { bannerData, faqHeaderData } from "./data";
@@ -57,4 +57,5 @@ const blocks = [
   },
 ];
 
-export const itServicesJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const itServicesJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

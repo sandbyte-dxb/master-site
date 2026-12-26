@@ -1,22 +1,31 @@
-import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
+import {
+  portfolioData,
+  portfolioFormatted,
+} from "@/app/components/common/data";
 // /cloud-migration, from the cloud migration handoff (ai32gsit-cloud-migration-handoff), word for word.
 import type { MicrosoftPageContent } from "../types";
 import { enquiryHref } from "@/app/components/common/Sections/enquiry";
+import { CANONICAL_SITE, canonicalUrl } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
 
 // Card icons from the design (inner markup of 24×24 outline SVGs)
 const I = {
-  server: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h8"/>',
+  server:
+    '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h8"/>',
   doc: '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>',
-  scale: '<path d="M12 4v16M4 8h16"/><path d="M4 8l-2 6a3 3 0 0 0 4 0zM20 8l-2 6a3 3 0 0 0 4 0z"/>',
+  scale:
+    '<path d="M12 4v16M4 8h16"/><path d="M4 8l-2 6a3 3 0 0 0 4 0zM20 8l-2 6a3 3 0 0 0 4 0z"/>',
   pin: '<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
   moon: '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>',
   card: '<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/>',
   sun: '<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>',
   undo: '<path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>',
-  shield: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
+  shield:
+    '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
   move: '<rect x="3" y="5" width="7" height="14" rx="1.5"/><path d="M14 12h7M18 9l3 3-3 3"/>',
   code: '<path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/>',
-  hybrid: '<rect x="3" y="12" width="7" height="8" rx="1.5"/><path d="M14 17h5a3 3 0 0 0 .5-6 4.5 4.5 0 0 0-8.6-1"/>',
+  hybrid:
+    '<rect x="3" y="12" width="7" height="8" rx="1.5"/><path d="M14 17h5a3 3 0 0 0 .5-6 4.5 4.5 0 0 0-8.6-1"/>',
   clouds:
     '<path d="M5 15h4a2.5 2.5 0 0 0 .3-5 3.5 3.5 0 0 0-6.6-.6A2.8 2.8 0 0 0 5 15z"/><path d="M15 19h4a2.5 2.5 0 0 0 .3-5 3.5 3.5 0 0 0-6.6-.6A2.8 2.8 0 0 0 15 19z"/><path d="M10 6h5l-2-2M14 6"/>',
   db: '<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/>',
@@ -24,15 +33,19 @@ const I = {
   sync: '<path d="M20 11a8 8 0 0 0-14.6-4.5M4 13a8 8 0 0 0 14.6 4.5"/><path d="M4 4v4h4M20 20v-4h-4"/>',
   checklist: '<path d="M4 7h10M4 12h10M4 17h6"/><path d="M15 16l2 2 4-4"/>',
   clock: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',
-  parallel: '<rect x="3" y="5" width="8" height="14" rx="1.5"/><rect x="13" y="5" width="8" height="14" rx="1.5"/><path d="M6 9h2M16 9h2"/>',
-  globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
+  parallel:
+    '<rect x="3" y="5" width="8" height="14" rx="1.5"/><rect x="13" y="5" width="8" height="14" rx="1.5"/><path d="M6 9h2M16 9h2"/>',
+  globe:
+    '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
   layers: '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',
   network:
     '<circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.3 11l9.4-4M7.3 13l9.4 4"/>',
   team: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/>',
-  headset: '<path d="M4 13a8 8 0 0 1 16 0"/><rect x="2" y="13" width="5" height="7" rx="1.5"/><rect x="17" y="13" width="5" height="7" rx="1.5"/>',
+  headset:
+    '<path d="M4 13a8 8 0 0 1 16 0"/><rect x="2" y="13" width="5" height="7" rx="1.5"/><rect x="17" y="13" width="5" height="7" rx="1.5"/>',
   law: '<path d="M12 3v18M5 21h14M6 7h12M6 7l-3 7a3 3 0 0 0 6 0zM18 7l-3 7a3 3 0 0 0 6 0z"/>',
-  layout: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>',
+  layout:
+    '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>',
   bank: '<path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 21h18"/>',
   lock: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
   audit: '<path d="M9 4h6l1 2h3v15H5V6h3z"/><path d="M9 12l2 2 4-4"/>',
@@ -40,14 +53,29 @@ const I = {
 
 const day = "What it means day to day:";
 const receive = "You receive:";
-const band = (title: string, text: string, button: string, type: string, src: string) => ({
+const band = (
+  title: string,
+  text: string,
+  button: string,
+  type: string,
+  src: string,
+) => ({
   title,
   text,
   button: { text: button, href: enquiryHref(type, { src }), hideUrl: true }, // same-page enquiry tab: no address on hover
 });
 
+const URL = `${CANONICAL_SITE}/cloud-migration`; // schema addresses on the live domain, as in the SEO handoff
+const SEO_TITLE = "Cloud Migration Services in Dubai & the UAE | GS IT";
+const OG_TITLE =
+  "Cloud Migration in Dubai: Tested Waves, Agreed Rollback | GS IT";
+const OG_DESC =
+  "Move servers and applications to Microsoft Azure in tested waves, with UAE-region hosting options and a rollback path agreed before every cutover.";
 // One alt for the banner on every screen (desktop and mobile show the same hand-and-cloud scene); also the share image alt
-export const BANNER_ALT = "Hand reaching toward a glowing cloud icon and a network of connected hexagons above a tablet";
+const BANNER_ALT =
+  "Hand reaching toward a glowing cloud icon and a network of connected hexagons above a tablet";
+const SEO_DESC =
+  "Cloud migration services in Dubai and the UAE. GS IT moves servers and apps in tested waves, with in-country hosting and a rollback plan for every cutover.";
 
 const faqData = [
   {
@@ -70,7 +98,8 @@ const faqData = [
     ],
   },
   {
-    question: "Can large data volumes move without slowing our office internet?",
+    question:
+      "Can large data volumes move without slowing our office internet?",
     answer:
       "Yes. Replication can be throttled during office hours and run at full speed overnight. For tens of terabytes over a modest link, we use an offline transfer device that is shipped to a Microsoft data center. Only changes made after shipping travel over the network.",
   },
@@ -85,13 +114,15 @@ const faqData = [
       "Yes, provided the software vendor supports the target cloud setup. We check vendor guidance and license terms first. Some ERP systems move as virtual servers with no code change. Others have a vendor-hosted edition that fits better, and we help you weigh the two before the cloud migration is planned.",
   },
   {
-    question: "Who looks after the cloud environment once migration is complete?",
+    question:
+      "Who looks after the cloud environment once migration is complete?",
     answer:
       "Your IT team takes ownership at handover, supported by runbooks and as-built documentation. GS IT can continue with monitoring and support under an annual maintenance contract or a managed IT plan. Without either, our scope ends at handover and later requests are quoted separately.",
     links: [{ text: "annual maintenance contract", href: "/it-amc-dubai" }],
   },
   {
-    question: "Can you move workloads from a hosting provider or colocation facility?",
+    question:
+      "Can you move workloads from a hosting provider or colocation facility?",
     answer:
       "Yes. Workloads held by a third party follow the same assessment and phased process as servers in your own office. We coordinate access and transfer windows with your current provider. Timing the move before your hosting contract renews avoids paying for both environments at once.",
   },
@@ -110,6 +141,151 @@ const faqData = [
 // Content for /cloud-migration. Its SEO (meta, OG/Twitter, schema) is in ../seo/seo-cloud-migration.ts.
 export const page: MicrosoftPageContent = {
   slug: "cloud-migration",
+  seo: {
+    title: SEO_TITLE,
+    description: SEO_DESC,
+    ogTitle: OG_TITLE,
+    ogDescription: OG_DESC,
+    // Share image: the mobile banner (user's choice 2026-12-22); page.tsx reads it from the banner via bannerShareImage
+    image: "/assets/images/cloud-migration/cloud-migration-mbl.webp", // was cloud-migration-og.jpg (920 x 765)
+    imageWidth: 1086,
+    imageHeight: 1448,
+    imageType: "image/webp",
+    imageAlt: BANNER_ALT,
+  },
+  // Schema from the SEO handoff, printed by app/(user)/cloud-migration/page.tsx (IDs on the live domain).
+  jsonLd: [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": `${URL}#breadcrumb`,
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: `${CANONICAL_SITE}/`,
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Cloud & AI Solutions",
+          item: `${CANONICAL_SITE}/cloud-and-ai-solutions`,
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "Cloud Migration",
+          item: URL,
+        },
+      ],
+    },
+    {
+      // Questions and answers are filled from the visible FAQ (withVisibleFaq), so the two always match
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${URL}#faq`,
+    },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      name: "Cloud Migration Services in Dubai",
+      alternateName: "Cloud Migration Solutions",
+      serviceType: "Cloud Migration",
+      category: "Cloud Services",
+      url: canonicalUrl("/cloud-migration"),
+      description:
+        "GS IT moves servers, applications and data to the cloud for businesses in Dubai and the UAE, in tested waves with UAE region options for data residency and a rollback path agreed before each cutover.",
+      provider: businessRef,
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" },
+      ],
+      audience: {
+        "@type": "BusinessAudience",
+        audienceType: "Businesses in Dubai and the UAE",
+      },
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Cloud Migration Services",
+        itemListElement: [
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Rehosting (Lift-and-Shift)",
+              description:
+                "Workloads move to cloud servers as-is without code modifications.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Re-platforming",
+              description:
+                "Minor updates offload infrastructure control to managed cloud services.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Refactoring & Rearchitecting",
+              description:
+                "Apps are rebuilt with cloud-native services and APIs to scale on need.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Data Center Migration",
+              description:
+                "Servers and storage from your server room or data center move to Microsoft Azure.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Hybrid Cloud Migration",
+              description:
+                "Critical data stays on site while general workloads expand online.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Cloud-to-Cloud Migration",
+              description:
+                "Workloads and data move into Microsoft Azure from another public cloud provider.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Database Migration",
+              description:
+                "Databases move to managed cloud services with replication for uptime.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Microsoft 365 & SaaS Migration",
+              description:
+                "Email and collaboration moves are handled by our dedicated M365 team.",
+            },
+          },
+        ],
+      },
+    },
+  ],
   heroPhoto: true,
   hero: {
     crumbs: [
@@ -312,7 +488,8 @@ export const page: MicrosoftPageContent = {
           {
             icon: I.server,
             title: "Data Center Migration",
-            description: "Relocating your server room to Azure can lower the cost of space, power and cooling.",
+            description:
+              "Servers and storage from your server room or data center move to Microsoft Azure.",
           },
           {
             icon: I.hybrid,

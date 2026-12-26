@@ -7,7 +7,7 @@ import { pageSeo } from "@/app/components/MicrosoftPage/seo/seo-cloud-migration"
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 
 // Content from ../data, SEO (meta, OG/Twitter, schema) from ../seo
 const data: MicrosoftPageData = { ...content, ...pageSeo };
@@ -21,8 +21,19 @@ export async function generateMetadata(): Promise<Metadata> {
   const shareImage = await bannerShareImage(data.hero);
   return {
     ...base,
-    openGraph: { ...base.openGraph, locale: "en_AE", url: URL, images: shareImage ? [shareImage] : undefined },
-    twitter: { ...base.twitter, site: "@gsituae", images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined },
+    openGraph: {
+      ...base.openGraph,
+      locale: "en_AE",
+      url: URL,
+      images: shareImage ? [shareImage] : undefined,
+    },
+    twitter: {
+      ...base.twitter,
+      site: "@gsituae",
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
+    },
   };
 }
 
@@ -33,7 +44,9 @@ export default function Page() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c"),
+        }}
       />
       <MicrosoftPage data={data} />
     </>
