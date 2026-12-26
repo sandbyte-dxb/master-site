@@ -1,32 +1,15 @@
-import type { Metadata, Viewport } from "next";
 import Index from "@/app/components/CyberSolutions/BusinessContinuityDisasterRecoveryDubai/Index";
-import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { businessContinuityDisasterRecovery as data } from "@/app/components/CyberSolutions/BusinessContinuityDisasterRecoveryDubai/data";
-import { bcdrServiceJsonLd } from "@/app/components/CyberSolutions/BusinessContinuityDisasterRecoveryDubai/service";
+import { bcdrJsonLd, bcdrMetadata, bcdrViewport } from "@/app/components/CyberSolutions/BusinessContinuityDisasterRecoveryDubai/seo";
 
-const base = solutionMetadata(data);
-const s = data.seo;
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts)
+export const generateMetadata = bcdrMetadata;
+export const viewport = bcdrViewport;
 
-// The shared head tags plus three from the handoff's <head>: og:image:type, twitter:site and theme-color
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/business-continuity-disaster-recovery-dubai") },
-  ...base,
-  openGraph: {
-    ...base.openGraph,
-    images: [{ url: `${SITE}${s.image}`, type: "image/jpeg", width: s.imageWidth, height: s.imageHeight, alt: s.imageAlt }],
-  },
-  twitter: { ...base.twitter, site: "@gsituae" },
-};
-
-export const viewport: Viewport = { themeColor: "#114a9f" };
-
-const page = () => (
-  <>
-    {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards */}
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: bcdrServiceJsonLd() }} />
-    <Index />
-  </>
-);
-
-export default page;
+export default function Page() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: bcdrJsonLd() }} />
+      <Index />
+    </>
+  );
+}

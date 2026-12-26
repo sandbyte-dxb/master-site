@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
+import Link from "next/link";
 import Band from "./Band";
 import type { Section } from "../types";
 
@@ -27,7 +28,16 @@ export default function ProviderCards({ data }: { data: Data }) {
                 {c.vendor}
               </span>
             </div>
-            <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.02em] text-[#2e2e2e]">{c.title}</h3>
+            <h3 className="text-[20px] font-medium leading-[1.35] tracking-[-0.02em] text-[#2e2e2e]">
+              {c.href ? (
+                // after:inset-0 stretches the link over the whole card
+                <Link href={c.href} className="transition-colors duration-300 after:absolute after:inset-0 after:rounded-2xl hover:text-primary">
+                  {c.title}
+                </Link>
+              ) : (
+                c.title
+              )}
+            </h3>
             {c.sub && <p className="-mt-1.5 text-[14px] text-paragraph">{c.sub}</p>}
             {c.blocks.map((b) => (
               <div key={b.label ?? b.text}>
@@ -37,11 +47,18 @@ export default function ProviderCards({ data }: { data: Data }) {
             ))}
             {c.links && (
               <div className="mt-auto flex flex-wrap gap-x-[18px] gap-y-2 pt-1.5">
-                {c.links.map((l) => (
-                  <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer" className="text-[14px] text-primary hover:underline">
-                    {l.text}
-                  </a>
-                ))}
+                {c.links.map((l) =>
+                  // a page on this site opens in the same tab; other sites open in a new one
+                  l.href.startsWith("/") ? (
+                    <Link key={l.href} href={l.href} className="text-[14px] text-primary hover:underline">
+                      {l.text}
+                    </Link>
+                  ) : (
+                    <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer" className="text-[14px] text-primary hover:underline">
+                      {l.text}
+                    </a>
+                  ),
+                )}
               </div>
             )}
           </li>

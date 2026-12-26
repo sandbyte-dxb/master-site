@@ -11,6 +11,7 @@ export interface itemkey {
   label:string;
   description: string;
   image: string;
+  alt?: string; // optional alt text for the image; falls back to the title
 }
 
 export interface TabGroup {
@@ -44,7 +45,7 @@ function CardGrid({ items }: { items: itemkey[] }) {
             {item.image && (
               <Image
                 src={item.image}
-                alt={item.title}
+                alt={item.alt || item.title}
                 fill
                 className="object-cover"
               />

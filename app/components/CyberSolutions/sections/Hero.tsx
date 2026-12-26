@@ -11,7 +11,10 @@ const ARROW = "/assets/images/icons/fullarrow.svg";
 // sideFadeWide: with desktopOverlay false, keep that side fade on wide screens (1715px+) too
 // sideFadeVariant: with desktopOverlay false, look of that side fade: "default" (current), "medium" or "light" (lighter, spread wider)
 // noFade: no fade over the desktop photo (1280px+); tablets keep a white fade from the left so the copy stays readable
+// tabletFade: optional (default off), adds the banner's tablet fade (768–1279px) and keeps the copy to 65% width below 1024px, when the copy runs over the photo there; desktop stays as is
 // page.hideOverlayFrom: optional, the fade over the photo is hidden from this screen width up (px); smaller screens keep it
+// pointsClass: optional, extra classes on each key figure under the buttons, e.g. to space them evenly (BCDR page)
+// buttonsOneLine: optional (default off), with tabletFade: keeps each button label on one line below 1280px
 export default function Hero({
   page,
   art,
@@ -20,6 +23,9 @@ export default function Hero({
   sideFadeWide = false,
   sideFadeVariant = "default",
   noFade = false,
+  tabletFade = false,
+  pointsClass,
+  buttonsOneLine = false,
 }: {
   page: CyberSolutionContent; // a full CyberSolutionPage fits too
   art?: ReactNode;
@@ -28,6 +34,9 @@ export default function Hero({
   sideFadeWide?: boolean;
   sideFadeVariant?: SideFadeVariant;
   noFade?: boolean;
+  tabletFade?: boolean;
+  pointsClass?: string;
+  buttonsOneLine?: boolean;
 }) {
   const h = page.hero;
   return (
@@ -61,7 +70,9 @@ export default function Hero({
       sideFadeWide={sideFadeWide}
       sideFadeVariant={sideFadeVariant}
       customFade={noFade ? "none" : undefined}
-      tabletOverlay={noFade}
+      tabletOverlay={noFade || tabletFade}
+      classpointdes={pointsClass}
+      contentClass={tabletFade ? `md:max-lg:w-[65%]${buttonsOneLine ? " md:max-xl:[&_.btntext]:whitespace-nowrap md:max-xl:[&_:is(a,button):has(.btntext)]:shrink-0" : ""}` : undefined}
       darkMode={!!darkTone} darkModeDesktopOnly
       darkTone={darkTone}
       contentWidthLg="60"

@@ -1,7 +1,8 @@
 import Index from "@/app/components/SecureRemoteAccess/Index";
 import { secureRemoteAccessMetadata, secureRemoteAccessJsonLd, secureRemoteAccessViewport } from "@/app/components/SecureRemoteAccess/seo";
 
-export const metadata = secureRemoteAccessMetadata;
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts)
+export const generateMetadata = secureRemoteAccessMetadata;
 export const viewport = secureRemoteAccessViewport;
 
 const page = () => (
