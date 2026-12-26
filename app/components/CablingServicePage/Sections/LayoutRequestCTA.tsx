@@ -7,12 +7,13 @@ interface LayoutRequestCTAData {
   image: string;
   mobileImage?: string; // phones: own crop for the banner above the copy (defaults to image)
   imageAlt: string;
+  desktopAlt?: boolean; // tablet & desktop photo also takes imageAlt (left off: decorative, empty alt)
   tag: string;
   heading: string;
   highlightLast: number;
   description: string;
   points: readonly string[];
-  button: { text: string; href: string };
+  button: { text: string; shortText?: string; href: string }; // shortText: shown when text would wrap (see CustomButton)
   phone: string;
   phoneHref: string;
 }
@@ -23,8 +24,8 @@ export default function LayoutRequestCTA({ data }: { data: LayoutRequestCTAData 
   return (
     <section id="request" className="relative isolate overflow-hidden rounded-2xl bg-white">
       {/* Tablet & desktop: photo fills the section, faded to white behind the copy */}
-      <div aria-hidden="true" className="absolute inset-0 -z-10 hidden md:block">
-        <Image src={data.image} alt="" fill sizes="100vw" className="object-cover object-right" />
+      <div aria-hidden={data.desktopAlt ? undefined : true} className="absolute inset-0 -z-10 hidden md:block">
+        <Image src={data.image} alt={data.desktopAlt ? data.imageAlt : ""} fill sizes="100vw" className="object-cover object-right" />
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#fff_0%,#fff_35%,rgba(255,255,255,0.85)_50%,rgba(255,255,255,0)_72%)] 3xl:bg-none" />
       </div>
 
@@ -55,6 +56,7 @@ export default function LayoutRequestCTA({ data }: { data: LayoutRequestCTAData 
           <div className="flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
             <CustomButton
               text={data.button.text}
+              shortText={data.button.shortText}
               href={data.button.href}
               icon="/assets/images/icons/fullarrow.svg"
               bgButton="bg-primary"

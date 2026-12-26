@@ -1,26 +1,12 @@
-import type { Metadata } from "next";
 import OfficeCabling from "@/app/components/Cabling/OfficeCabling";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { officeCablingData } from "@/app/components/Cabling/OfficeCabling/data";
+import { officeCablingJsonLd, officeCablingMetadata } from "@/app/components/Cabling/OfficeCabling/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/office-cabling") },
-};
+export const generateMetadata = officeCablingMetadata;
 
 export default function Page() {
   return (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd(
-            "/office-cabling",
-            officeCablingData.faq.faqData,
-          ),
-        }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: officeCablingJsonLd() }} />
       <OfficeCabling />
     </>
   );

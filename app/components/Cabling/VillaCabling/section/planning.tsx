@@ -57,6 +57,7 @@ import { villaCablingData } from "../data";
                 <CustomButton
                   text={plan.button}
                   href="#request"
+                  hideUrl
                   icon="/assets/images/icons/fullarrow.svg"
                   bgButton="bg-white"
                   dark={false}

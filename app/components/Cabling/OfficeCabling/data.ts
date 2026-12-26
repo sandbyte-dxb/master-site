@@ -12,11 +12,11 @@ import type {
 const assetRoot = "/assets/images/cabling/office";
 
 export const officeAssets = {
-  heroDesktop: `${assetRoot}/hero-desktop.jpg`,
+  heroDesktop: `${assetRoot}/office-cabling-hero.webp`,
   heroMobile: `${assetRoot}/hero-mobile.jpg`,
-  overview: `${assetRoot}/overview.jpg`,
+  overview: `${assetRoot}/overview.webp`,
   standards: `${assetRoot}/standards.jpg`,
-  contact: `${assetRoot}/contact.jpg`,
+  contact: `${assetRoot}/office-cabling-request.webp`,
 };
 
 const hero: FeatureItem = {
@@ -27,9 +27,8 @@ const hero: FeatureItem = {
   description:
     "GS IT plans, installs and tests the network cabling for new offices, office upgrades and moves. We work with your fit-out team and building management, and hand over a labeled, documented network that is easy to manage and expand.",
   backgroundImage: officeAssets.heroDesktop,
-  backgroundImageAlt: "GS IT engineer patching network cables in an office comms rack",
+  backgroundImageAlt: "Technician pulling network cable through a suspended office ceiling",
   mobbanner: officeAssets.heroMobile,
-  mobbannerAlt: "GS IT engineer patching network cables in an office comms rack",
   bullets: [
     "New office fit-outs",
     "Upgrades in working offices",
@@ -43,6 +42,7 @@ const hero: FeatureItem = {
       bgButton: "bg-primary",
       dark: true,
       href: "#request",
+      hideUrl: true,
     },
     {
       text: "See what is included",
@@ -50,6 +50,7 @@ const hero: FeatureItem = {
       bgButton: "bg-white",
       dark: false,
       href: "#what-we-install",
+      hideUrl: true,
     },
   ],
 };
@@ -196,7 +197,7 @@ const fitout = {
   coordination: {
     title: "We coordinate with your building",
     description:
-      "Before design we check the landlord’s Cat A specification (office cabling is usually part of the tenant’s Cat B fit-out) and work to your building’s fit-out manual, including rules such as JAFZA’s low-smoke halogen-free cable requirement. We also remind you to order internet and phone lines from etisalat or du in time for move-in.",
+      "Before design we check the landlord’s Cat A specification (office cabling is usually part of the tenant’s Cat B fit-out) and work to your building’s fit-out manual, including rules such as JAFZA’s low-smoke halogen-free cable requirement. We also remind you to order internet and phone lines from Etisalat or du in time for move-in.",
   },
 };
 
@@ -225,7 +226,7 @@ const standards = {
     after: ".",
   },
   image: officeAssets.standards,
-  imageAlt: "Office patch panel with blue network patch cords and one orange cord",
+  imageAlt: "Technician in a hard hat working on a ceiling-mounted unit in a furnished office",
 };
 
 const handover = {
@@ -288,7 +289,7 @@ const pricing: PricingSectionData = {
       "Fit-out work is quickest; occupied offices may need after-hours work.",
     ],
   ],
-  button: { text: "Request a quote", href: "#request" },
+  button: { text: "Request a quote", href: "#request", hideUrl: true },
 };
 
 const testimonials: TestimonialItem[] = [
@@ -360,7 +361,7 @@ const whyChoose: WhyChooseSectionData = {
   metrics: [
     { value: `${portfolioData.google_score}/5`, label: "Google rating" },
     { value: "98%", label: "Client Retention" },
-    { value: "15-minute", label: "critical response under AMC" },
+    { value: "15-minute", label: "critical remote response under AMC" },
   ],
   testimonials,
 };
@@ -413,11 +414,23 @@ const faq = {
       question: "How many network points does each desk need?",
       answer:
         "Plan two points per desk. ANSI/TIA-568 calls for at least two outlets per work area, which covers a computer or dock and a phone or second device. Add points for meeting rooms, printers, screens, access points and cameras, plus about 10 to 20 percent spare for growth. We confirm the count from your floor plan.",
+      links: [
+        {
+          text: "Add points for meeting rooms, printers, screens, access points and cameras",
+          href: "/cctv-cabling",
+        },
+      ],
     },
     {
       question: "Should a new office use Cat6 or Cat6A?",
       answer:
         "Cat6A is the better choice for most new offices. It carries 10 Gb/s over the full 100-meter channel and handles the higher PoE power that access points, cameras and phones draw. Cat6 carries 10 Gb/s only to about 37 to 55 meters, so it suits desk points where 1 Gb/s is enough and budgets are tight.",
+      links: [
+        {
+          text: "handles the higher PoE power that access points, cameras and phones draw",
+          href: "/telephonic-cabling",
+        },
+      ],
     },
     {
       question: "Floor boxes or wall outlets: which is better?",
@@ -459,7 +472,7 @@ const faq = {
 
 const contact: ContactSectionData = {
   image: officeAssets.contact,
-  imageAlt: "Office cabling installation",
+  imageAlt: "Technician fitting a square ceiling panel during a fit-out",
   tag: "Request a quote",
   heading: "Tell Us About Your Office.\nWe Will Plan the Cabling.",
   highlightLast: 5,
@@ -501,7 +514,7 @@ export const officeCablingData = {
   overview: {
     header: overviewHeader,
     image: officeAssets.overview,
-    imageAlt: "Open-plan office with cabled bench desks and monitors",
+    imageAlt: "Gloved hands stripping a cable with wire strippers",
     services: overviewServices,
     outcomes: overviewOutcomes,
   },
