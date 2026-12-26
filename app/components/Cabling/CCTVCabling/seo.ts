@@ -1,9 +1,3 @@
-// Service schema for /cctv-cabling, from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService).
-import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
-import { cctvCablingData } from "./data";
-
-export const cctvCablingService = serviceSchema({
-  path: "/cctv-cabling",
 import type { Metadata } from "next";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
@@ -64,12 +58,7 @@ const service = serviceSchema({
     "GS IT plans, installs and tests the cabling behind business CCTV in Dubai, with solid-copper runs to every camera, concealed and labelled routes, PoE and UPS at the recorder and fibre for distant cameras.",
   audience: { audienceType: "Businesses in Dubai and the UAE" },
   catalog: {
-  audience: { audienceType: "Businesses in Dubai and the UAE" },
-  catalog: {
     name: "CCTV Cabling Services",
-    offers: offersFrom(cctvCablingData.services.services, (c) => c.title, (c) => c.description),
-  },
-});
     offers: offersFrom(
       cctvCablingData.services.services,
       (c) => c.title,
