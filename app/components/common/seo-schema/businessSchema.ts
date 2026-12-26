@@ -1,5 +1,5 @@
-import { SITE, CANONICAL_SITE } from "./site";
-import { contactData } from "./data";
+import { SITE, CANONICAL_SITE } from "../site";
+import { contactData } from "../data";
 
 // The single source for the GS IT business entity (ProfessionalService) in every page's JSON-LD.
 // Change the company's details here, not in the pages.
@@ -22,7 +22,12 @@ export const professionalServiceSchema = {
   legalName: "Global Surf IT Infrastructure",
   alternateName: "GS IT (Global Surf IT Infrastructure)",
   url: `${CANONICAL_SITE}/`,
-  logo: { "@type": "ImageObject", url: `${SITE}/assets/images/gs-it-logo.png`, width: 200, height: 61 },
+  logo: {
+    "@type": "ImageObject",
+    url: `${SITE}/assets/images/gs-it-logo.png`,
+    width: 200,
+    height: 61,
+  },
   image: `${SITE}/assets/images/gs-it-logo.png`,
   telephone: contactData.phoneTel,
   email: contactData.email,
@@ -57,5 +62,9 @@ export const professionalServiceSchema = {
 };
 
 // Pages that don't get the site-wide ProfessionalService block: blogs, careers, Contact Us, and the store / product pages
-export const BUSINESS_SCHEMA_EXCLUDED = ["/blogs", "/careers", "/contact-it-services-dubai", "/store"];
-
+export const BUSINESS_SCHEMA_EXCLUDED = [
+  "/blogs",
+  "/careers",
+  "/contact-it-services-dubai",
+  "/store",
+];

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import type { SectionOf } from "@/app/components/ManagedIt/sections/pick";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
-import { faqQuestions } from "@/app/components/common/faqSchema";
+import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
+import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { managedItServicesDubai as page } from "./data";
@@ -169,4 +169,5 @@ const blocks: Record<string, unknown>[] = [
 ];
 
 /** The JSON-LD blocks as one array, printed by the page in a single script tag. */
-export const managedItServicesDubaiJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const managedItServicesDubaiJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

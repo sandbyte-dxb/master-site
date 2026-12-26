@@ -1,10 +1,17 @@
 import type { Metadata } from "next";
 import CableRearrangement from "@/app/components/Cabling/CableRearrangement";
-import { heroData, faqs } from "@/app/components/Cabling/CableRearrangement/data";
-import { CANONICAL_SITE as LIVE, canonicalUrl } from "@/app/components/common/site";
+import {
+  heroData,
+  faqs,
+} from "@/app/components/Cabling/CableRearrangement/data";
+import {
+  CANONICAL_SITE as LIVE,
+  canonicalUrl,
+} from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { cableRearrangementService } from "@/app/components/Cabling/CableRearrangement/seo";
 
 const SLUG = "cable-rearrangement-issue-fixing-and-maintenance";
 const PAGE_URL = canonicalUrl(`/${SLUG}`); // og:url and schema addresses on the live domain, same as the canonical
@@ -29,47 +36,67 @@ export async function generateMetadata(): Promise<Metadata> {
       url: PAGE_URL,
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: shareImage ? [{ ...shareImage, secureUrl: shareImage.url }] : undefined,
+      images: shareImage
+        ? [{ ...shareImage, secureUrl: shareImage.url }]
+        : undefined,
     },
     twitter: {
       card: "summary_large_image",
       site: "@gsituae",
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined,
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
     },
   };
 }
 
 // Schema from the SEO handoff: FAQPage (answers from the visible FAQ) and BreadcrumbList (hidden site-wide).
-const jsonLd =
-  withVisibleFaq(
-    [
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "@id": `${PAGE_URL}#faq`,
-        url: PAGE_URL,
-        mainEntity: [], // filled from the visible FAQ
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "@id": `${PAGE_URL}#breadcrumb`,
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: `${LIVE}/` },
-          { "@type": "ListItem", position: 2, name: "Structured Cabling", item: `${LIVE}/structured-cabling-company` },
-          { "@type": "ListItem", position: 3, name: "Cable Rearrangement, Repair and Maintenance in Dubai", item: PAGE_URL },
-        ],
-      },
-    ],
-    faqs,
-  );
+const jsonLd = withVisibleFaq(
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${PAGE_URL}#faq`,
+      url: PAGE_URL,
+      mainEntity: [], // filled from the visible FAQ
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": `${PAGE_URL}#breadcrumb`,
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${LIVE}/` },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Structured Cabling",
+          item: `${LIVE}/structured-cabling-company`,
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "Cable Rearrangement, Repair and Maintenance in Dubai",
+          item: PAGE_URL,
+        },
+      ],
+    },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc
+    cableRearrangementService,
+  ],
+  faqs,
+);
 
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c"),
+        }}
+      />
       <CableRearrangement />
     </>
   );

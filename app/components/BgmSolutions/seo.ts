@@ -1,7 +1,24 @@
 import { CANONICAL_SITE } from "../common/site";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
+import { servicesData } from "./data";
 
 // Page address on the live domain (og:url, schema IDs)
 const URL = `${CANONICAL_SITE}/bgm-solutions`;
+
+const bgmService = serviceSchema({
+  path: "/bgm-solutions",
+  name: "BGM Solutions in Dubai",
+  alternateName: "Multi-Zone Background Music Systems",
+  serviceType: "Background Music (BGM) System Installation",
+  category: "Audio Visual Services",
+  description:
+    "GS IT designs and installs multi-zone background music systems for commercial sites in Dubai and the UAE, with speaker coverage planned area by area from a measured site survey.",
+  audience: { audienceType: "Hotels, malls, supermarkets, offices, showrooms and healthcare facilities" },
+  catalog: {
+    name: "BGM Solutions",
+    offers: offersFrom(servicesData.servicesData, (card) => card.title, (card) => card.description),
+  },
+});
 
 const title = "BGM Solutions in Dubai | Multi-Zone Background Music | GS IT";
 const description =
@@ -37,5 +54,8 @@ export const seo = {
       "@id": `${URL}#faq`,
       url: URL,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc; its offers are read from the
+    // visible "Our Solutions" cards (servicesData in data.ts), so editing those cards updates the schema too
+    bgmService,
   ] as Record<string, unknown>[],
 };
