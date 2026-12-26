@@ -10,7 +10,7 @@ export const bannerData = {
   heading: "Innovative Cloud & AI\nSolutions for Dubai Businesses",
   highlightLast: 4,
   description: "As a cloud service provider in Dubai, GS IT deploys Azure and Microsoft environments with automated backup and recovery, secure workload management and AI tools like Microsoft Copilot for businesses across the UAE.",
-  keypoints: ["Microsoft Certified Experts", "Hybrid Cloud Support", "Security-First Architecture", "Minimal Downtime Focus"],
+  
   buttons: [
     {
       text: "See our solutions",

@@ -14,7 +14,7 @@ export const data: EnvPageContent = {
     "tag": "CCTV Solutions · Outdoor & Perimeter",
     "heading": "Outdoor CCTV\n Installation in Dubai",
     "highlightLast": 3,
-    "description": "GS IT handles outdoor CCTV camera setup and installation across Dubai for facilities that need stable perimeter monitoring, weather-resistant surveillance and clear visibility around exposed external areas. Part of our CCTV solutions in Dubai.",
+    "description": "GS IT handles outdoor CCTV camera setup and installation across Dubai for facilities that need stable perimeter monitoring, weather-resistant surveillance and clear visibility around exposed external areas.",
 
     "backgroundImage": "/assets/images/cctv-outdoor/outdoor-cctv-camera-setup-dubai-banner.jpg",
     "mobbanner": "/assets/images/cctv-outdoor/outdoor-cctv-camera-setup-dubai-mob-banner.jpg",

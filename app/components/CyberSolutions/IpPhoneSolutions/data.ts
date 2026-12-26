@@ -1,8 +1,7 @@
 // Generated word for word from the design handoff (pages/ip-phone-solutions.html).
-import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+import type { CyberSolutionContent } from "../types";
 import { contactData, portfolioData } from "@/app/components/common/data";
-import { CLIENT_LOGOS, CONTACTS, ROBOTS, ROUTES, SITE_NAME, partnerLogo } from "../shared/it-infrastructure-shared";
+import { CLIENT_LOGOS, CONTACTS, ROUTES, partnerLogo } from "../shared/it-infrastructure-shared";
 const QUOTE = "#ip-phone-quote";
 const CALL = { text: contactData.phone, href: contactData.phoneHref, outline: true, icon: "Phone" };
 
@@ -33,34 +32,16 @@ const I = {
 
 const INCLUDED = { text: "Usually included", tone: "green" as const };
 
-export const ipPhoneSolutions: CyberSolutionPage = {
+// Page content only. SEO (meta, OG/Twitter, schema) is in ./seo.ts; app/(user)/ip-phone-solutions/page.tsx joins the two.
+export const ipPhoneSolutions: CyberSolutionContent = {
   slug: "ip-phone-solutions",
-  seo: {
-    title: "IP Phone Solutions Dubai | IP PBX & Office Phones | GS IT",
-    description: "IP phone solutions in Dubai from GS IT. On-premises IP PBX, IP desk, cordless and conference phones, PoE cabling, number porting and support.",
-    robots: ROBOTS,
-    ogSiteName: SITE_NAME,
-    ogLocale: "en_AE",
-    ogTitle: "IP Phone Solutions in Dubai | IP PBX & Office Phones | GS IT",
-    ogDescription: "On-premises IP PBX systems, IP desk, cordless and conference phones, PoE cabling and number porting for Dubai and UAE businesses, installed and supported by GS IT.",
-    image: "/assets/images/unified-communications/ip-phone-solutions-og.jpg",
-    imageWidth: 920,
-    imageHeight: 765,
-    imageAlt: "Cisco IP desk phone on an office desk",
-    twitterTitle: "IP Phone Solutions in Dubai | IP PBX & Office Phones | GS IT",
-    twitterDescription: "On-premises IP PBX systems, IP desk, cordless and conference phones, PoE cabling and number porting for Dubai and UAE businesses, installed and supported by GS IT.",
-  },
   hero: {
     tag: "IP Telephony Dubai",
     heading: "IP Phone Solutions\nin Dubai",
     highlightLast: 2,
     description:
       "IP phone solutions for Dubai businesses that want the phone system in their own building. GS IT designs, supplies, installs and supports your IP PBX, desk, cordless and conference phones, plus the cabling and PoE switching behind them, for one office or many across the UAE.",
-    keypoints: [
-      "Number porting coordinated end to end",
-      "Cabling, PoE switches & phones from one team",
-      "Itemised quote: PBX, phones & installation listed separately",
-    ],
+     
     buttons: [
       { text: "Get a Free Consultation", href: QUOTE, outline: false },
       { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
@@ -845,21 +826,4 @@ export const ipPhoneSolutions: CyberSolutionPage = {
     messagePlaceholder: "40 users on 2 floors, old PBX near end of support. Want to keep our 04 number.",
     submit: "Request an IP Phone Consultation",
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${SITE}/ip-phone-solutions#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        { "@type": "ListItem", position: 2, name: "IP Phone Solutions", item: `${SITE}/ip-phone-solutions` },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${SITE}/ip-phone-solutions#faq`,
-      mainEntity: [],
-    },
-  ],
 };

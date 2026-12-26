@@ -13,10 +13,13 @@ import TableSection from "../sections/TableSection";
 import ReviewsSection from "../sections/ReviewsSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
-import { callCenterSolutions as page, callCenterBanner } from "./data";
+import { callCenterBanner } from "./data";
+import type { CyberSolutionPage } from "../types";
+
+// The page joined from ./data.ts (content) and ./seo.ts (meta and schema) by app/(user)/call-center-solutions/page.tsx
 
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
-const Index = () => (
+const Index = ({ page }: { page: Omit<CyberSolutionPage, "hero"> }) => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
     <BannerMain bannerData={callCenterBanner} descstyle="max-w-[62ch]" desktopOverlay />
