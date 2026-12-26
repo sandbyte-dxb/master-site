@@ -9,8 +9,8 @@ export const data: EnvPageContent = {
     "tag": "CCTV Solutions · Retail Stores",
     "heading": "Retail Store CCTV\n Solutions in Dubai",
     "highlightLast": 3,
-    "description": "GS IT designs retail video surveillance around your store’s layout, transaction flow and compliance obligations, to protect stock, staff and customers. Part of our CCTV solutions in Dubai.",
-    "keypoints": [],
+    "description": "GS IT designs retail video surveillance around your store’s layout, transaction flow and compliance obligations, to protect stock, staff and customers.",
+   
     "backgroundImage": "/assets/images/cctv-retail-store/retail-store-cctv-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-retail-store/retail-store-cctv-dubai-hero.webp",
     "backgroundImageAlt": "Supermarket aisle with stocked shelves, a retail space protected by store CCTV",

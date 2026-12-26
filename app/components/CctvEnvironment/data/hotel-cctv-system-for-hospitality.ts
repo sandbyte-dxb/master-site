@@ -53,14 +53,8 @@ export const data: EnvPageData = {
     heading: "Hotel & Hospitality CCTV\n Solutions in Dubai",
     highlightLast: 3,
     description:
-      "SIRA-approved hotel CCTV systems that protect guests and property while working quietly in the background, from parking and lobbies to restaurants and back-of-house. Part of our CCTV solutions in Dubai.",
-    descriptionLinks: [
-      {
-        text: "CCTV solutions in Dubai",
-        href: "/cctv-solutions",
-      },
-    ],
-    keypoints: [],
+      "SIRA-approved hotel CCTV systems that protect guests and property while working quietly in the background, from parking and lobbies to restaurants and back-of-house.",
+     
     backgroundImage:
       "/assets/images/cctv-hotel/hotel-cctv-system-dubai-hero.webp",
     mobbanner:

@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
 import MicrosoftPage from "@/app/components/MicrosoftPage/Index";
 import { microsoftMetadata } from "@/app/components/MicrosoftPage/metadata";
-import { page as data } from "@/app/components/MicrosoftPage/data/cloud-migration";
+import type { MicrosoftPageData } from "@/app/components/MicrosoftPage/types";
+import { page as content } from "@/app/components/MicrosoftPage/data/cloud-migration";
+import { pageSeo } from "@/app/components/MicrosoftPage/seo/seo-cloud-migration";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { cloudMigrationService } from "@/app/components/MicrosoftPage/seo/cloud-migration";
+
+// Content from ../data, SEO (meta, OG/Twitter, schema) from ../seo
+const data: MicrosoftPageData = { ...content, ...pageSeo };
 
 // og:url on the live domain, same as the canonical
 const URL = canonicalUrl(`/${data.slug}`);

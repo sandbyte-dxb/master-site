@@ -22,14 +22,8 @@ export const data: EnvPageContent = {
     "tag": "CCTV Solutions · Commercial Buildings",
     "heading": "Commercial Building CCTV\n Installation in Dubai",
     "highlightLast": 3,
-    "description": "Advanced surveillance for office towers, malls and mixed-use buildings, with wide coverage, clear visibility and 24/7 monitoring that helps detect issues early. Part of our CCTV solutions in Dubai.",
-    "descriptionLinks": [
-      {
-        "text": "CCTV solutions in Dubai",
-        "href": "/cctv-solutions"
-      }
-    ],
-    "keypoints": [],
+    "description": "Advanced surveillance for office towers, malls and mixed-use buildings, with wide coverage, clear visibility and 24/7 monitoring that helps detect issues early.",
+     
     "backgroundImage": "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-mob-banner.jpeg",
     "buttons": [
