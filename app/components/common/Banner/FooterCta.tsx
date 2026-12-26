@@ -34,13 +34,14 @@ interface ctaProps {
   mobileImageHeight?: number; // phones, opt-in: a fixed height in px for the photo block (e.g. 340), in place of mobileImageRatio
   smoothMobileFade?: boolean; // phones, opt-in: a taller, gradual fade from the photo into the white text area (default: short fade)
   hideOverlay?: boolean; // from 768px: leave out the white gradient over the photo (default off)
+  hideMobileFade?: boolean; // phones, opt-in: leave out the white fade at the bottom of the photo (default off)
   hideOverlay3xl?: boolean; // opt-in: keep the white gradient below 3xl (1715px) and leave it out from 3xl up
   // No longer used: phones now show the photo as its own block above the text. Kept so existing pages still compile.
   mobileBgSize?: string;
   mobileFadeRatio?: string;
 }
 
-export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, smoothMobileFade = false, hideOverlay = false, hideOverlay3xl = false }: ctaProps) {
+export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false }: ctaProps) {
   return (
     <section
       className="relative flex w-full flex-col overflow-hidden rounded-2xl bg-white md:min-h-[60dvh] md:flex-row md:items-center md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--cta-bg)] xl:min-h-[81.913dvh]"
@@ -56,7 +57,7 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
           className="object-cover"
           style={{ objectPosition: mobileImagePosition }}
         />
-        {smoothMobileFade ? (
+        {hideMobileFade ? null : smoothMobileFade ? (
           <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-3/5 bg-[linear-gradient(180deg,rgba(255,255,255,0)_0%,rgba(255,255,255,0.12)_25%,rgba(255,255,255,0.4)_50%,rgba(255,255,255,0.75)_72%,rgba(255,255,255,0.94)_88%,#fff_100%)]" />
         ) : (
           <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/4 bg-linear-to-b from-transparent to-white" />

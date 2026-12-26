@@ -462,7 +462,7 @@ export default function EnquiryTabs({
                     ) : (
                       <span>
                         {step.title}
-                        <span className="mt-1 block text-16 text-paragraph">{step.text}</span>
+                        <span className="mt-1 block text-18 text-paragraph">{step.text}</span>
                       </span>
                     )}
                   </li>

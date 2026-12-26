@@ -19,9 +19,9 @@ import {
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} classpointdes="lg:max-w-[190px] 2xl:max-w-[187px]" descstyle="max-w-[56ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
+      <BannerMain bannerData={bannerData} classpointdes="lg:max-w-[190px] 2xl:max-w-[187px]" descstyle="max-w-[56ch]" mobileImageHeight={340} padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
-      <Overview data={serverChoicesData} cardType="two" variant={'subtitleBorder'} subtitleClass="" />
+      <Overview data={serverChoicesData} compactImages cardType="two" variant={'subtitleBorder'} subtitleClass="" />
       <LearningEnvironments data={learningEnvironmentsData} variant="subtitleBorder" />
       <Oursolutions id="iptv-solutions" data={usecaseData} gridcount="3" variant={'subtitleBorder'} />
       <BusinessOutcomes data={servicesData} gridcount={3} variant={'default'} subtitleClass="lg:max-w-[32ch] xl:max-w-[42ch]" />
@@ -29,7 +29,7 @@ const Index = () => {
       <ExecutionWorkflow approachData={postdevelopmentData} variant={'subtitleBorder'}  classdesc="max-w-[68ch]" subtitleClass="max-w-[240ch]" gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 3xl:grid-cols-3   2xl:!gap-x-7.5   " />
       <WhyChooseUsSection data={whyChooseUsData} variant="subtitle" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
-      <FooterCta data={recomData} descclass="max-w-[67ch]" sectionspace="pt-[calc((100vw-32px)*0.807+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[162.5px]" />
+      <FooterCta data={recomData} descclass="max-w-[67ch]" mobileImageHeight={340} sectionspace="pt-[calc((100vw-32px)*0.807+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[162.5px]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
     </>
   );

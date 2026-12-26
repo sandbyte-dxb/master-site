@@ -56,6 +56,8 @@ const cell = "border-b border-[#e3e8f0] px-4 py-3.5 text-left align-top lg:px-5"
 // Table with an optional title and intro above it; first: right under the section heading.
 // Also used on its own under other sections (e.g. migration paths under the process steps)
 export function OptionTableBlock({ table, first }: { table: OptionTable; first?: boolean }) {
+  // three or more columns and no row links: equal widths for every column after the first
+  const evenColumns = !table.freezeFirstColumn && table.columns.length >= 3 && !table.rows.some((r) => r.link);
   return (
     <>
       {table.title &&
@@ -76,12 +78,22 @@ export function OptionTableBlock({ table, first }: { table: OptionTable; first?:
         aria-label={table.freezeFirstColumn ? "Plan comparison table" : undefined}
         className={`${table.title ? "mt-4" : first ? "mt-52" : "mt-10"} overflow-x-auto rounded-2xl border border-[#e3e8f0]`}
       >
-        <table className={`w-full min-w-[560px] border-collapse text-16 ${table.freezeFirstColumn ? "table-fixed" : ""}`}>
-          {table.freezeFirstColumn && (
+        <table className={`w-full min-w-[560px] border-collapse text-18 ${table.freezeFirstColumn || evenColumns ? "table-fixed" : ""}`}>
+          {table.freezeFirstColumn ? (
             <colgroup>
               <col className="w-[28%] md:w-[40%]" />
               {table.columns.slice(1).map((_, i) => <col key={i} className="w-[24%] md:w-[20%]" />)}
             </colgroup>
+          ) : (
+            // Three or more columns (no row links): the label column takes 30% and the other columns share the rest equally
+            evenColumns && (
+              <colgroup>
+                <col className="w-[30%]" />
+                {table.columns.slice(1).map((_, i) => (
+                  <col key={i} style={{ width: `${70 / (table.columns.length - 1)}%` }} />
+                ))}
+              </colgroup>
+            )
           )}
           <thead className="bg-bgF5F9FC">
             <tr>
@@ -124,7 +136,7 @@ export function OptionTableBlock({ table, first }: { table: OptionTable; first?:
           </tbody>
         </table>
       </div>
-      {table.note && <p className="mt-4  text-[14.5px] text-paragraph">{table.note}</p>}
+      {table.note && <p className="mt-4  text-18 text-paragraph">{table.note}</p>}
     </>
   );
 }
