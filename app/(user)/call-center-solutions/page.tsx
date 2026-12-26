@@ -1,15 +1,14 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/CyberSolutions/CallCenterSolutions/Index";
-import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { callCenterSolutions as content } from "@/app/components/CyberSolutions/CallCenterSolutions/data";
-import { pageSeo } from "@/app/components/CyberSolutions/CallCenterSolutions/seo";
+import { callCenterJsonLd, callCenterMetadata } from "@/app/components/CyberSolutions/CallCenterSolutions/seo";
 
-// Page content (data.ts) and this page's own SEO file (seo.ts): meta, OG/Twitter and schema
-const page = { ...content, ...pageSeo };
-
-// Kept from the earlier route: override the data's "index, follow" so it stays out of search results
-export const metadata: Metadata = { ...solutionMetadata(page), robots: { index: false } };
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts)
+export const metadata = callCenterMetadata;
 
 export default function Page() {
-  return <Index page={page} />;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: callCenterJsonLd() }} />
+      <Index />
+    </>
+  );
 }

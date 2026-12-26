@@ -198,7 +198,7 @@ export interface ServiceRow {
   title: string;
   paragraphs: string[];
   note?: { label: string; text: string }; // e.g. "Best for: …"
-  button: LinkItem & { shortText?: string }; // shortText: shown instead of text when text would wrap in the button
+  button: LinkItem & { shortText?: string; hideUrl?: boolean }; // shortText: shown instead of text when text would wrap in the button; hideUrl: optional, same-page "#…" target with no address on hover
   list?: { title: string; text: string }[]; // ticked items with a title and a line
   checks?: string[]; // plain checklist instead of the list
 }
@@ -286,8 +286,8 @@ export type Section =
   | (Base & { type: "audience"; items: (IconItem & { dark?: boolean })[]; columns?: 4 }) // columns 4: four cards (device encryption types), 1 → 2 (640px) → 4 (1280px)
   // "Why GS IT" cards on a light tint, dark: the navy lead card (RoleCards; data protection pages)
   | (Base & { type: "roles"; items: (IconItem & { dark?: boolean })[] })
-  // Brand logos in dashed tiles under a section heading, then optional partner page links (PartnerTiles)
-  | (Base & { type: "partners"; logos: PartnerTile[]; links?: { title: string; text: string; href: string }[] })
+  // Brand logos in dashed tiles under a section heading, then optional partner page links (PartnerTiles); columns 2: optional, two wide tiles in one row at every width, for a pair of brands (BCDR page)
+  | (Base & { type: "partners"; columns?: 2; logos: PartnerTile[]; links?: { title: string; text: string; href: string }[] })
   // Numbered channel cards joined by a dashed line (FlowCards)
   | (Base & { type: "flow"; items: { icon: string; title: string; text: string }[] })
   // Photo link cards to related service pages (RelatedCards)

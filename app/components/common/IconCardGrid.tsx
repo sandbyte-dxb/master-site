@@ -20,6 +20,8 @@ export interface ctaItem {
   description: string;
   button: string;
   background: string;
+  href?: string; // optional: where the button goes
+  titleHref?: string; // optional: makes the title a link (see Cta)
 }
 export interface WorksWithItem {
   title: string;

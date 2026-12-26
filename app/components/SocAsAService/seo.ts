@@ -1,59 +1,69 @@
 import type { Metadata } from "next";
-import { cyberMetadata, cyberJsonLd } from "@/app/components/CyberServices/metadata";
+import { canonicalUrl, siteRobots } from "@/app/components/common/site";
+import { bannerShareImage } from "@/app/components/common/bannerShareImage";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { section } from "@/app/components/CyberServices/section";
-import type { CyberSeo } from "@/app/components/CyberServices/types";
 import data from "./data";
 
-// SEO for /soc-as-a-service: head tags and JSON-LD. Page content is in ./data.ts.
+// SEO for /soc-as-a-service: head tags and JSON-LD, from the SEO handoff. Page content is in ./data.ts.
+// Page URLs and @ids stay on the live domain (canonicalUrl).
 
-const seo: CyberSeo = {
-  title: "Managed SOC & MDR Services in Dubai | 24/7 Security Monitoring | GS IT",
-  description: "Managed SOC and MDR services in Dubai for security monitoring, threat investigation, threat hunting and incident response support.",
-  ogTitle: "Managed SOC & MDR Services in Dubai | GS IT",
-  ogDescription: "Managed SOC and MDR services in Dubai for security monitoring, threat investigation, threat hunting and incident response support.",
-  image: "/assets/images/cybersecurity/security-pages/soc-hero-shield.webp",
-  imageWidth: 1600,
-  imageHeight: 841,
-  imageAlt: "Glowing security shield over a network of data signals",
-  twitterTitle: "Managed SOC & MDR Services in Dubai | GS IT",
-  twitterDescription: "Managed SOC and MDR services in Dubai for security monitoring, threat investigation, threat hunting and incident response support.",
-};
+const URL = canonicalUrl("/soc-as-a-service");
+const TITLE = "SOC as a Service in Dubai | Managed SOC & MDR | GS IT";
+const DESCRIPTION =
+  "GS IT delivers SOC as a Service in Dubai, with analysts who investigate threats and coordinate incident response using your existing security tools. Get a quote.";
+const OG_TITLE = "Managed SOC & MDR Services in Dubai | GS IT";
+const OG_DESCRIPTION =
+  "Outsourced security operations for Dubai businesses, covering alert triage, threat investigation and incident escalation with your existing tools.";
 
-export const socAsAServiceMetadata: Metadata = cyberMetadata(data.slug, seo);
+// Share image: follows the banner by itself (mobile banner, its real size and type, and the banner alt).
+// Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
+export async function socAsAServiceMetadata(): Promise<Metadata> {
+  const shareImage = await bannerShareImage(data.hero);
+  return {
+    title: TITLE,
+    description: DESCRIPTION,
+    alternates: { canonical: URL },
+    robots: siteRobots({ index: true, follow: true }),
+    openGraph: {
+      type: "website",
+      siteName: "GS IT",
+      locale: "en_AE",
+      url: URL,
+      title: OG_TITLE,
+      description: OG_DESCRIPTION,
+      images: shareImage ? [shareImage] : undefined,
+    },
+    twitter: {
+      card: "summary_large_image",
+      site: "@gsituae",
+      title: OG_TITLE,
+      description: OG_DESCRIPTION,
+      images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined,
+    },
+  };
+}
 
-// The page's JSON-LD (breadcrumb, hidden site-wide, and FAQPage). cyberJsonLd fills the FAQPage questions from the
-// visible FAQ and points the URLs at this site; the business is the shared ProfessionalService block (layout).
-const jsonLd: Record<string, unknown>[] = [
+// Breadcrumb (hidden site-wide) and FAQPage. The business is the shared ProfessionalService block, printed by the layout.
+const blocks: Record<string, unknown>[] = [
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": "https://www.gs-it.ae/soc-as-a-service#breadcrumb",
+    "@id": `${URL}#breadcrumb`,
     itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Home",
-        item: "https://www.gs-it.ae/",
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "Cybersecurity",
-        item: "https://www.gs-it.ae/cyber-security-solutions-dubai",
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
-        name: "Managed SOC & MDR",
-        item: "https://www.gs-it.ae/soc-as-a-service",
-      },
+      { "@type": "ListItem", position: 1, name: "Home", item: canonicalUrl("/") },
+      { "@type": "ListItem", position: 2, name: "Cybersecurity", item: canonicalUrl("/cyber-security-solutions-dubai") },
+      { "@type": "ListItem", position: 3, name: "Managed SOC & MDR", item: URL },
     ],
   },
   {
+    // mainEntity is filled from the visible FAQ by withVisibleFaq, so the two always match
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://www.gs-it.ae/soc-as-a-service#faq",
+    "@id": `${URL}#faq`,
   },
 ];
 
-export const socAsAServiceJsonLd = () => cyberJsonLd(jsonLd, section(data, "sm-faq", "faq").items);
+export const socAsAServiceJsonLd = () =>
+  JSON.stringify(withVisibleFaq(blocks, section(data, "sm-faq", "faq").items), schemaFilter).replace(/</g, "\\u003c");

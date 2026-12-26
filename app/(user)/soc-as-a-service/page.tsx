@@ -1,7 +1,8 @@
 import Index from "@/app/components/SocAsAService/Index";
 import { socAsAServiceMetadata, socAsAServiceJsonLd } from "@/app/components/SocAsAService/seo";
 
-export const metadata = socAsAServiceMetadata;
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts); the share image follows the banner
+export const generateMetadata = socAsAServiceMetadata;
 
 const page = () => (
   <>

@@ -23,7 +23,7 @@ const Index = () => {
 
   return (
     <>
-      <BannerMain bannerData={data.hero} desktopOverlay />
+      <BannerMain bannerData={data.hero} desktopOverlay tabletOverlay contentClass="md:max-lg:w-[65%] md:max-xl:[&_.btntext]:whitespace-nowrap md:max-xl:[&_:is(a,button):has(.btntext)]:shrink-0" />
       <Overview data={overview} />
       <CardsSection data={signals} />
       <StepsSection data={how} />
