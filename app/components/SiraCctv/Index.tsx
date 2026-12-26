@@ -44,7 +44,7 @@ const Index = () => (
     <div id="who" className="scroll-mt-4 rounded-2xl bg-white">
       <RelatedCards data={whoData} variant="subtitle" gridClass="lg:grid-cols-4" />
       <div className="container -mt-10 pb-82">
-        <p className="text-16 text-paragraph lg:text-18">
+        <p className="text-paragraph text-18">
           <Linked value={whoNote} />
         </p>
         <CtaBand data={whoBand} className="mt-6" />

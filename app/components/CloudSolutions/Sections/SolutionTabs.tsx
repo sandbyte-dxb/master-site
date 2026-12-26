@@ -67,7 +67,7 @@ export default function SolutionTabs({ data, variant = "subtitle" }: SolutionTab
                 tabIndex={on ? 0 : -1}
                 onClick={() => setActive(i)}
                 onKeyDown={(e) => onKeyDown(e, i)}
-                className={`inline-flex items-center rounded-full border px-[22px] py-[11px] text-[15px] leading-[1.3] transition-colors duration-300 lg:px-7 lg:py-3.5 lg:text-18 ${
+                className={`inline-flex items-center rounded-full border px-[22px] py-[11px]    transition-colors duration-300 lg:px-7 lg:py-3.5 text-18 ${
                   on
                     ? "border-primary bg-primary font-medium text-white"
                     : "border-[#e3e3e3] bg-white text-paragraph hover:border-primary hover:text-primary"

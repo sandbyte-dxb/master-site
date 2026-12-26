@@ -1,26 +1,15 @@
-import type { Metadata } from "next";
 import Index from "../../components/RemoteITSupportAmc/Index";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/RemoteITSupportAmc/data";
+import { remoteItSupportMetadata, remoteItSupportJsonLd } from "../../components/RemoteITSupportAmc/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/remote-it-support-dubai") },
-};
+// Meta, OG/Twitter and schema from the page's own SEO file. Async: the share image is read from the banner file.
+export const generateMetadata = remoteItSupportMetadata;
 
 const page = async () => {
   return (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd(
-            "/remote-it-support-dubai",
-            faqHeaderData.faqData,
-          ),
-        }}
-      />
+      {remoteItSupportJsonLd().map((json, i) => (
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: json }} />
+      ))}
       <Index />
     </>
   );

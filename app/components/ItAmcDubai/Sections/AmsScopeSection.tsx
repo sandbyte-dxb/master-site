@@ -158,25 +158,30 @@ interface AmcScopeSectionProps {
     highlightLast: number;
     description?: string;
     data: AmcDomainItem[];
+    sectionTag?: string; // optional: small tag above the heading (default none)
+    footnote?: string; // optional: small note under the rows, e.g. "*Response applies within…"
+    defaultOpen?: string; // optional: id of the row that starts open (default: all closed)
   };
+  id?: string; // section id, the target of same-page links (default "amc-scope")
 }
 export const AmcScopeSection: React.FC<AmcScopeSectionProps> = ({
   amcData,
+  id = "amc-scope",
 }) => {
-  // All rows start closed
-  const [openId, setOpenId] = useState<string | null>(null);
+  // All rows start closed, unless the data names one to open (defaultOpen)
+  const [openId, setOpenId] = useState<string | null>(amcData.defaultOpen ?? null);
 
   const toggleAccordion = (id: string) => {
     setOpenId((prev) => (prev === id ? null : id));
   };
 
   return (
-    <section className="w-full lg:py-[42px]  bg-white " id="amc-scope">
+    <section className="w-full lg:py-[42px]  bg-white scroll-mt-8" id={id}>
       {/* Section Header */}
 
       <SectionHeader
         data={{
-          tag: "",
+          tag: amcData.sectionTag ?? "",
           heading: amcData.tag.trim(),
           highlightLast: amcData.highlightLast,
           subhead: amcData.heading,
@@ -195,6 +200,9 @@ export const AmcScopeSection: React.FC<AmcScopeSectionProps> = ({
           />
         ))}
       </div>
+      {amcData.footnote && (
+        <p className="mt-6 text-16 text-paragraph">{amcData.footnote}</p>
+      )}
     </section>
   );
 };

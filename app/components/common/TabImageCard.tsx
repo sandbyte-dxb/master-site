@@ -82,6 +82,7 @@ function ImageCardTabs({ tabData }: { tabData: TabGroup[] }) {
   const [activeTab, setActiveTab] = useState(tabData[0].id);
   const [canScrollPrev, setCanScrollPrev] = useState(false);
   const [canScrollNext, setCanScrollNext] = useState(false);
+  const [endSpace, setEndSpace] = useState(0); // phones/tablets: room after the last tab so it can scroll to the left edge
   const scrollRef = useRef<HTMLDivElement>(null);
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
 
@@ -92,6 +93,15 @@ function ImageCardTabs({ tabData }: { tabData: TabGroup[] }) {
     if (!el) return;
     setCanScrollPrev(el.scrollLeft > 1);
     setCanScrollNext(el.scrollLeft + el.clientWidth < el.scrollWidth - 1);
+
+    // Below 1024px, when the tabs overflow the row, add space after the last tab (row width minus the tab
+    // and the 12px gap), so any clicked tab, the last one included, can move to the left edge
+    const tabs = tabRefs.current.filter(Boolean) as HTMLButtonElement[];
+    const last = tabs[tabs.length - 1];
+    if (!last) return;
+    const lastRight = last.getBoundingClientRect().right - el.getBoundingClientRect().left + el.scrollLeft;
+    const small = window.matchMedia("(max-width: 1023px)").matches;
+    setEndSpace(small && lastRight > el.clientWidth + 1 ? Math.max(0, el.clientWidth - last.offsetWidth - 12) : 0);
   }, []);
 
   useEffect(() => {
@@ -125,6 +135,14 @@ function ImageCardTabs({ tabData }: { tabData: TabGroup[] }) {
     const btnRect = activeBtn.getBoundingClientRect();
     const GAP = 12;
 
+    // Below 1024px: move the clicked tab to the left edge of the row (the arrows sit above the row, so none covers it);
+    // the space after the last tab (endSpace) lets the last tab reach the left edge too
+    if (window.matchMedia("(max-width: 1023px)").matches) {
+      const target = container.scrollLeft + (btnRect.left - containerRect.left);
+      container.scrollTo({ left: Math.max(0, target), behavior: "smooth" });
+      return;
+    }
+
     const findNeighbor = (dir: -1 | 1) => {
       for (let i = index + dir; i >= 0 && i < buttons.length; i += dir) {
         if (buttons[i]) return buttons[i];
@@ -155,11 +173,41 @@ function ImageCardTabs({ tabData }: { tabData: TabGroup[] }) {
     requestAnimationFrame(() => scrollTabIntoView(index));
   };
 
+  // Phones and tablets: the arrows above the tabs switch to the previous / next tab and move it to the left of the row (as in TabCards)
+  const activeIndex = Math.max(0, tabData.findIndex((tab) => tab.id === activeTab));
+  const stepTab = (dir: "prev" | "next") => {
+    const index = activeIndex + (dir === "next" ? 1 : -1);
+    const tab = tabData[index];
+    if (tab) handleTabClick(tab.id, index);
+  };
+
   return (
     <>
-      <div className="group relative mb-4 2xl:mb-10.5 mt-52 overflow-hidden rounded-[32px]">
+      {/* Phones and tablets: prev / next arrows in a row above the tabs (top right), so they never cover a tab */}
+      {(canScrollPrev || canScrollNext) && (
+        <div className="lg:hidden mt-52 flex items-center justify-end gap-2">
+          {(["prev", "next"] as const).map((dir) => {
+            const enabled = dir === "prev" ? activeIndex > 0 : activeIndex < tabData.length - 1;
+            const Arrow = dir === "prev" ? ArrowLeft : ArrowRight;
+            return (
+              <button
+                key={dir}
+                type="button"
+                onClick={() => stepTab(dir)}
+                disabled={!enabled}
+                aria-label={dir === "prev" ? "Previous tab" : "Next tab"}
+                className="cursor-pointer w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-[0px_0px_7px_1px_#dcd9d9] transition-opacity disabled:opacity-40 disabled:cursor-default"
+              >
+                <Arrow className="w-7 h-7 text-primary" strokeWidth={1} />
+              </button>
+            );
+          })}
+        </div>
+      )}
+
+      <div className={`group relative mb-4 2xl:mb-10.5 ${canScrollPrev || canScrollNext ? "mt-3 lg:mt-52" : "mt-52"} overflow-hidden rounded-[32px]`}>
         {canScrollPrev && (
-          <div>
+          <div className="hidden lg:block">
             <div className="hidden lg:block absolute w-[15%] h-full left-0 top-0 blur-lg bg-[linear-gradient(270deg,#ffffff8f_3.29%,#ffffff_23.29%,#ffffffde_94.24%)] transition-opacity duration-300 group-hover:opacity-0"></div>
             <button
               type="button"
@@ -196,10 +244,11 @@ function ImageCardTabs({ tabData }: { tabData: TabGroup[] }) {
               </button>
             );
           })}
+          {endSpace > 0 && <div aria-hidden="true" className="shrink-0 lg:hidden" style={{ width: endSpace }} />}
         </div>
 
         {canScrollNext && (
-          <div>
+          <div className="hidden lg:block">
             <div className="hidden lg:block absolute w-[15%] h-full -right-2 top-0 blur-lg bg-[linear-gradient(90deg,#ffffff8f_3.29%,#ffffff_23.29%,#ffffffde_94.24%)] transition-opacity duration-300 group-hover:opacity-0"></div>
             <button
               type="button"

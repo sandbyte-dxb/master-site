@@ -63,7 +63,7 @@ export default function WhyMetrics({ data, variant, subtitleClass }: Props) {
         )}
         <WhyFigures items={data.data} columns={data.columns} />
         {data.related && (
-          <p className="mt-5 text-[15px] text-paragraph">
+          <p className="mt-5 text-18 text-paragraph">
             <Linked value={data.related} />
           </p>
         )}

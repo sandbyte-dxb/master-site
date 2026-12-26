@@ -32,7 +32,7 @@ export default function ReportCardSection({ data, variant = "subtitle", subtitle
           <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
           <ul className="mt-8 grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:mt-10">
             {data.checks.map((c) => (
-              <li key={c} className="flex items-center gap-3 text-16 text-paragraph lg:text-18">
+              <li key={c} className="flex items-center gap-3  text-paragraph  text-18">
                 <span aria-hidden="true" className="grid size-5 flex-none place-items-center rounded-full bg-primary">
                   <svg width="8" height="6" viewBox="0 0 8 6" fill="none">
                     <path d="M0.75 2.75L2.75 4.75L6.75 0.75" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
@@ -52,7 +52,7 @@ export default function ReportCardSection({ data, variant = "subtitle", subtitle
             <div className="flex items-start justify-between gap-4">
               <figcaption>
                 <p className="text-[20px] tracking-[-0.02em] text-primary lg:text-24">{report.title}</p>
-                <p className="mt-1 text-[15px] text-paragraph lg:text-16">{report.subtitle}</p>
+                <p className="mt-1 text-[16px] text-paragraph ">{report.subtitle}</p>
               </figcaption>
               <span className="flex flex-none items-center gap-2 rounded-xl bg-[#0a6b2e] px-4 py-2.5 text-16 text-white lg:text-[20px]">
                 <CircleCheck strokeWidth={1.6} aria-hidden className="size-5" />
@@ -62,7 +62,7 @@ export default function ReportCardSection({ data, variant = "subtitle", subtitle
             <ol className="mt-4">
               {report.rows.map((r, i) => (
                 <li key={r.label} className="flex items-end justify-between gap-4 border-b border-dashed border-[#9aa3b2] py-4 last:border-b-0">
-                  <span className="flex items-baseline gap-3 text-16 text-[#333] lg:text-18">
+                  <span className="flex items-baseline gap-3  text-[#333] text-18">
                     <span className="text-[20px] text-paragraph">{String(i + 1).padStart(2, "0")}</span>
                     {r.label}
                   </span>
