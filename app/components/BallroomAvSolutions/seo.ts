@@ -1,6 +1,6 @@
 // Service schema for /ballroom-av-solutions, from the "Service and OfferCatalog schema code - 25 Dec" doc.
 // Service only: the doc gives no OfferCatalog for this page. To add one later, add `catalog` with offersFrom(<the cards>).
-import { serviceSchema } from "@/app/components/common/serviceSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 export const ballroomService = serviceSchema({
   path: "/ballroom-av-solutions",

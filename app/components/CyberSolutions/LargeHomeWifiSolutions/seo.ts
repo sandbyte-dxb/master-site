@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
-import { CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
+import {
+  CANONICAL_SITE,
+  canonicalUrl,
+  siteRobots,
+} from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { ROBOTS, ROUTES } from "../shared/it-infrastructure-shared";
 import { largeHomeWifiSolutions as page } from "./data";
 
@@ -16,8 +20,10 @@ const URL = canonicalUrl(PATH);
 const TITLE = "Large Home & Villa Wi-Fi Solutions in Dubai | GS IT";
 const DESCRIPTION =
   "GS IT designs and installs Wi-Fi for large homes in Dubai: survey-led access point layouts, Cat6A cabling and weather-rated outdoor units under one contract.";
-const OG_TITLE = "Large Home Wi-Fi Solutions for Multi-Floor Houses and Estates | GS IT";
-const OG_DESCRIPTION = "Survey-led Wi-Fi design, cabling and access point setup for large homes across the UAE.";
+const OG_TITLE =
+  "Large Home Wi-Fi Solutions for Multi-Floor Houses and Estates | GS IT";
+const OG_DESCRIPTION =
+  "Survey-led Wi-Fi design, cabling and access point setup for large homes across the UAE.";
 // This page has no mobile banner, so the share image is the desktop banner (hero.image). One alt for every
 // screen: the hero's own alt, which describes the photo (same as the handoff's schema caption).
 const BANNER = {
@@ -49,7 +55,9 @@ export async function largeHomeWifiSolutionsMetadata(): Promise<Metadata> {
       site: "@gsituae",
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined,
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
     },
   };
 }
@@ -66,9 +74,24 @@ const blocks = withVisibleFaq(
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Wi-Fi Solutions", item: `${CANONICAL_SITE}${ROUTES.wifi}` },
-        { "@type": "ListItem", position: 3, name: "Large Home Wi-Fi Solutions", item: URL },
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: `${CANONICAL_SITE}/`,
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Wi-Fi Solutions",
+          item: `${CANONICAL_SITE}${ROUTES.wifi}`,
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "Large Home Wi-Fi Solutions",
+          item: URL,
+        },
       ],
     },
     {
@@ -81,4 +104,5 @@ const blocks = withVisibleFaq(
   faq?.type === "faq" ? faq.items : [],
 );
 
-export const largeHomeWifiSolutionsJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const largeHomeWifiSolutionsJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

@@ -4,7 +4,7 @@ import type { CyberSolutionPage } from "../types";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { enquiryHref } from "@/app/components/common/Sections/enquiry";
-import { businessRef } from "@/app/components/common/businessSchema";
+import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
 const SLUG = "business-continuity-disaster-recovery-dubai";
 const IMG = `/assets/images/${SLUG}`;
 const URL = `${SITE}/${SLUG}`;
@@ -12,24 +12,42 @@ const NAME = "Business Continuity & Disaster Recovery";
 const TITLE = "Business Continuity & Disaster Recovery Dubai | GS IT";
 const DESCRIPTION =
   "GS IT provides business continuity and disaster recovery solutions in Dubai: BCP consulting, IT disaster recovery and DRaaS. Book a BCDR assessment.";
-const SHARE_DESCRIPTION = "BCP consulting, IT disaster recovery and DRaaS for businesses in Dubai. Book a BCDR assessment.";
-const HERO_ALT = "IT team reviewing recovery dashboards in a modern office meeting room";
+const SHARE_DESCRIPTION =
+  "BCP consulting, IT disaster recovery and DRaaS for businesses in Dubai. Book a BCDR assessment.";
+const HERO_ALT =
+  "IT team reviewing recovery dashboards in a modern office meeting room";
 const OG_IMAGE = `${IMG}/${SLUG}-og.jpg`;
 const FORM = "#get-in-touch";
 // Form tabs: each service CTA opens the form on its own tab
 const TABS = [
-  { value: "bcp", label: "Business Continuity Planning (BCP)", title: "Get a Business Continuity & Disaster Recovery Assessment" },
-  { value: "disaster-recovery", label: "Disaster Recovery", title: "Get a Business Continuity & Disaster Recovery Assessment" },
-  { value: "draas", label: "Disaster Recovery as a Service (DRaaS)", title: "Get a Business Continuity & Disaster Recovery Assessment" },
+  {
+    value: "bcp",
+    label: "Business Continuity Planning (BCP)",
+    title: "Get a Business Continuity & Disaster Recovery Assessment",
+  },
+  {
+    value: "disaster-recovery",
+    label: "Disaster Recovery",
+    title: "Get a Business Continuity & Disaster Recovery Assessment",
+  },
+  {
+    value: "draas",
+    label: "Disaster Recovery as a Service (DRaaS)",
+    title: "Get a Business Continuity & Disaster Recovery Assessment",
+  },
 ];
 
 // No matching lucide icon: shield with two lines, and three linked nodes
-const POLICY_ICON = '<path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="M9 11h6M9 14h4"/>';
+const POLICY_ICON =
+  '<path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="M9 11h6M9 14h4"/>';
 const NETWORK_ICON =
   '<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5 6.5 17M12 11.5l5.5 5.5"/>';
 
 // "With a BCDR plan:" line with its bold phrase
-const plan = (bold: string, rest: string) => ({ label: "With a BCDR plan:", text: { text: `${bold}${rest}`, links: [{ text: bold }] } });
+const plan = (bold: string, rest: string) => ({
+  label: "With a BCDR plan:",
+  text: { text: `${bold}${rest}`, links: [{ text: bold }] },
+});
 
 export const businessContinuityDisasterRecovery: CyberSolutionPage = {
   slug: SLUG,
@@ -802,25 +820,53 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "name": "Business Continuity and Disaster Recovery Solutions in Dubai",
-      "alternateName": "BCDR Solutions",
-      "serviceType": "Business Continuity and Disaster Recovery",
-      "category": "Data Protection and Recovery",
-      "url": canonicalUrl("/business-continuity-disaster-recovery-dubai"),
-      "description": "GS IT provides business continuity and disaster recovery solutions in Dubai, covering continuity planning, IT disaster recovery and disaster recovery as a service (DRaaS).",
-      "provider": businessRef,
-      "areaServed": [
-        { "@type": "City", "name": "Dubai" },
-        { "@type": "Country", "name": "United Arab Emirates" },
+      name: "Business Continuity and Disaster Recovery Solutions in Dubai",
+      alternateName: "BCDR Solutions",
+      serviceType: "Business Continuity and Disaster Recovery",
+      category: "Data Protection and Recovery",
+      url: canonicalUrl("/business-continuity-disaster-recovery-dubai"),
+      description:
+        "GS IT provides business continuity and disaster recovery solutions in Dubai, covering continuity planning, IT disaster recovery and disaster recovery as a service (DRaaS).",
+      provider: businessRef,
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" },
       ],
-      "audience": { "@type": "BusinessAudience", "audienceType": "Businesses in Dubai and the UAE" },
-      "hasOfferCatalog": {
+      audience: {
+        "@type": "BusinessAudience",
+        audienceType: "Businesses in Dubai and the UAE",
+      },
+      hasOfferCatalog: {
         "@type": "OfferCatalog",
-        "name": "Business Continuity and Disaster Recovery Services",
-        "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Continuity Planning (BCP) Services", "description": "A business continuity plan tells your team how to keep essential work going during a disruption. We identify your critical business functions, assess operational risks and put clear procedures in place." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Disaster Recovery Solutions", "description": "Disaster recovery gets your critical IT systems, applications and data back after an infrastructure failure, cyber incident or other disruption. GS IT designs and implements recovery across on-premises, cloud and hybrid environments." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Disaster Recovery as a Service (DRaaS)", "description": "DRaaS gives you disaster recovery as a managed service. It suits businesses that don’t want to run their own secondary site or manage the full recovery setup in-house." } },
+        name: "Business Continuity and Disaster Recovery Services",
+        itemListElement: [
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Business Continuity Planning (BCP) Services",
+              description:
+                "A business continuity plan tells your team how to keep essential work going during a disruption. We identify your critical business functions, assess operational risks and put clear procedures in place.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Disaster Recovery Solutions",
+              description:
+                "Disaster recovery gets your critical IT systems, applications and data back after an infrastructure failure, cyber incident or other disruption. GS IT designs and implements recovery across on-premises, cloud and hybrid environments.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Disaster Recovery as a Service (DRaaS)",
+              description:
+                "DRaaS gives you disaster recovery as a managed service. It suits businesses that don’t want to run their own secondary site or manage the full recovery setup in-house.",
+            },
+          },
         ],
       },
     },

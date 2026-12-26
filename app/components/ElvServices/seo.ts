@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import type { ElvPage, Section } from "./types";
-import { serviceSchema, offersFrom, sectionById } from "@/app/components/common/serviceSchema";
+import { serviceSchema, offersFrom, sectionById } from "@/app/components/common/seo-schema/serviceSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Head tags for an ELV & Surveillance page, from the handoff's <head>

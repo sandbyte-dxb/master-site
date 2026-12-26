@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
-import { CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
+import {
+  CANONICAL_SITE,
+  canonicalUrl,
+  siteRobots,
+} from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { data } from "../data/warehouse-cctv-surveillance-system";
 
 // Head tags and JSON-LD for /warehouse-cctv-surveillance-system, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -12,12 +16,15 @@ const PATH = "/warehouse-cctv-surveillance-system";
 // Page URL and @ids on the live domain, same as the canonical
 const URL = canonicalUrl(PATH);
 const TITLE = "Warehouse CCTV Systems & Installation in Dubai | GS IT";
-const DESCRIPTION = "Warehouse CCTV installation in Dubai for gates, yards, loading bays and racking aisles, with site surveys, SIRA-compliant design and maintenance support.";
+const DESCRIPTION =
+  "Warehouse CCTV installation in Dubai for gates, yards, loading bays and racking aisles, with site surveys, SIRA-compliant design and maintenance support.";
 const OG_TITLE = "Warehouse CCTV for Gates, Yards & Loading Bays | GS IT";
-const OG_DESCRIPTION = "GS IT plans and installs warehouse CCTV in Dubai, providing tailored camera coverage for loading bays, racking aisles, gates and outdoor areas.";
+const OG_DESCRIPTION =
+  "GS IT plans and installs warehouse CCTV in Dubai, providing tailored camera coverage for loading bays, racking aisles, gates and outdoor areas.";
 const CRUMB = "Warehouse CCTV"; // breadcrumb label of this page
 // Share image alt: the handoff's share alt, which differs from the banner's own alt text (backgroundImageAlt in the data file)
-const SHARE_ALT = "Racking aisles stacked with boxed stock in a large warehouse";
+const SHARE_ALT =
+  "Racking aisles stacked with boxed stock in a large warehouse";
 
 // Share image: follows the banner by itself (mobile banner, its real size and type, via bannerShareImage), with the
 // share alt above. Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
@@ -28,7 +35,11 @@ export async function warehouseCctvMetadata(): Promise<Metadata> {
     title: TITLE,
     description: DESCRIPTION,
     alternates: { canonical: URL },
-    robots: siteRobots({ index: true, follow: true, "max-image-preview": "large" }),
+    robots: siteRobots({
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+    }),
     openGraph: {
       type: "website",
       siteName: "GS IT",
@@ -36,14 +47,18 @@ export async function warehouseCctvMetadata(): Promise<Metadata> {
       url: URL,
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: shareImage ? [{ ...shareImage, secureUrl: shareImage.url }] : undefined,
+      images: shareImage
+        ? [{ ...shareImage, secureUrl: shareImage.url }]
+        : undefined,
     },
     twitter: {
       card: "summary_large_image",
       site: "@gsituae",
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined,
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
     },
   };
 }
@@ -56,14 +71,29 @@ const blocks = withVisibleFaq(
       "@type": "BreadcrumbList",
       "@id": `${URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
-        { "@type": "ListItem", position: 2, name: "CCTV Solutions", item: `${CANONICAL_SITE}/cctv-solutions` },
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: `${CANONICAL_SITE}/`,
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "CCTV Solutions",
+          item: `${CANONICAL_SITE}/cctv-solutions`,
+        },
         { "@type": "ListItem", position: 3, name: CRUMB, item: URL },
       ],
     },
-    { "@context": "https://schema.org", "@type": "FAQPage", "@id": `${URL}#faq` },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${URL}#faq`,
+    },
   ],
   data.faq.faqData,
 );
 
-export const warehouseCctvJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const warehouseCctvJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

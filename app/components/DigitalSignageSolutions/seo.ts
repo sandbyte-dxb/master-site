@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { bannerData, faqHeaderData } from "./data";
 
 // Head tags and JSON-LD for /digital-signage-solutions, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -43,7 +43,9 @@ export async function digitalSignageSolutionsMetadata(): Promise<Metadata> {
       card: "summary_large_image",
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined,
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
     },
   };
 }
@@ -63,4 +65,5 @@ const blocks = withVisibleFaq(
   faqHeaderData.faqData,
 );
 
-export const digitalSignageSolutionsJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const digitalSignageSolutionsJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

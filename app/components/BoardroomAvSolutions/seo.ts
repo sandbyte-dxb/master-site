@@ -1,5 +1,5 @@
 import { CANONICAL_SITE, canonicalUrl } from "../common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
+import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
 
 // Page address on the live domain (og:url, schema IDs)
 const URL = `${CANONICAL_SITE}/boardroom-av-solutions`;
@@ -14,7 +14,8 @@ export const seo = {
   url: URL,
   social: {
     siteName: "GS IT",
-    title: "Executive Boardroom AV Design, Installation & Support in Dubai | GS IT",
+    title:
+      "Executive Boardroom AV Design, Installation & Support in Dubai | GS IT",
     description:
       "One accountable team for boardroom displays, microphones, cameras, room control, cabling and network in Dubai and the UAE. Book a free site survey.",
   },
@@ -26,9 +27,24 @@ export const seo = {
       "@type": "BreadcrumbList",
       "@id": `${URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Audio Video Solutions", item: `${CANONICAL_SITE}/audio-video-solutions` },
-        { "@type": "ListItem", position: 3, name: "Boardroom AV Solutions", item: URL },
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: `${CANONICAL_SITE}/`,
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Audio Video Solutions",
+          item: `${CANONICAL_SITE}/audio-video-solutions`,
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "Boardroom AV Solutions",
+          item: URL,
+        },
       ],
     },
     {
@@ -40,18 +56,22 @@ export const seo = {
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      "name": "Boardroom AV Solutions in Dubai",
-      "alternateName": "Executive Boardroom AV",
-      "serviceType": "Boardroom AV Integration",
-      "category": "Audio Visual Services",
-      "url": canonicalUrl("/boardroom-av-solutions"),
-      "description": "GS IT designs, programs and supports executive boardroom AV in Dubai, covering displays, microphones, cameras, room control, cabling, network and security with one point of accountability.",
-      "provider": businessRef,
-      "areaServed": [
-        { "@type": "City", "name": "Dubai" },
-        { "@type": "Country", "name": "United Arab Emirates" },
+      name: "Boardroom AV Solutions in Dubai",
+      alternateName: "Executive Boardroom AV",
+      serviceType: "Boardroom AV Integration",
+      category: "Audio Visual Services",
+      url: canonicalUrl("/boardroom-av-solutions"),
+      description:
+        "GS IT designs, programs and supports executive boardroom AV in Dubai, covering displays, microphones, cameras, room control, cabling, network and security with one point of accountability.",
+      provider: businessRef,
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "Country", name: "United Arab Emirates" },
       ],
-      "audience": { "@type": "BusinessAudience", "audienceType": "Businesses in Dubai and the UAE" },
+      audience: {
+        "@type": "BusinessAudience",
+        audienceType: "Businesses in Dubai and the UAE",
+      },
     },
   ] as Record<string, unknown>[],
 };

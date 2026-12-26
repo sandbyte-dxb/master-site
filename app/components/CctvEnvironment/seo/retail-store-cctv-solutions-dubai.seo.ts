@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
-import { SITE, CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
+import {
+  SITE,
+  CANONICAL_SITE,
+  canonicalUrl,
+  siteRobots,
+} from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { data } from "../data/retail-store-cctv-solutions-dubai";
 
 // Head tags and JSON-LD for /retail-store-cctv-solutions-dubai, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -11,9 +16,12 @@ const PATH = "/retail-store-cctv-solutions-dubai";
 // Page URL and @ids on the live domain, same as the canonical
 const URL = canonicalUrl(PATH);
 const TITLE = "Retail Store CCTV Installation in Dubai | GS IT";
-const DESCRIPTION = "Retail CCTV installation in Dubai for shops, supermarkets and chains, with POS integration, video analytics and remote viewing across multiple branches.";
-const OG_TITLE = "Retail Store CCTV in Dubai: POS-Integrated Surveillance | GS IT";
-const OG_DESCRIPTION = "Plan, install and upgrade CCTV for supermarkets, shops and retail chains in Dubai, with POS integration, retail analytics, multi-store remote viewing and SIRA approval support.";
+const DESCRIPTION =
+  "Retail CCTV installation in Dubai for shops, supermarkets and chains, with POS integration, video analytics and remote viewing across multiple branches.";
+const OG_TITLE =
+  "Retail Store CCTV in Dubai: POS-Integrated Surveillance | GS IT";
+const OG_DESCRIPTION =
+  "Plan, install and upgrade CCTV for supermarkets, shops and retail chains in Dubai, with POS integration, retail analytics, multi-store remote viewing and SIRA approval support.";
 const CRUMB = "Retail Store CCTV"; // breadcrumb label of this page
 // Share and schema image: this page has no separate mobile banner (desktop and mobile both use the hero .webp), so the
 // handoff sets the same photo as a JPG directly (1237 × 620, read from the file) instead of bannerShareImage.
@@ -30,7 +38,11 @@ export const retailStoreCctvMetadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: URL },
-  robots: siteRobots({ index: true, follow: true, "max-image-preview": "large" }),
+  robots: siteRobots({
+    index: true,
+    follow: true,
+    "max-image-preview": "large",
+  }),
   openGraph: {
     type: "website",
     siteName: "GS IT",
@@ -57,14 +69,29 @@ const blocks = withVisibleFaq(
       "@type": "BreadcrumbList",
       "@id": `${URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
-        { "@type": "ListItem", position: 2, name: "CCTV Solutions", item: `${CANONICAL_SITE}/cctv-solutions` },
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: `${CANONICAL_SITE}/`,
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "CCTV Solutions",
+          item: `${CANONICAL_SITE}/cctv-solutions`,
+        },
         { "@type": "ListItem", position: 3, name: CRUMB, item: URL },
       ],
     },
-    { "@context": "https://schema.org", "@type": "FAQPage", "@id": `${URL}#faq` },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${URL}#faq`,
+    },
   ],
   data.faq.faqData,
 );
 
-export const retailStoreCctvJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const retailStoreCctvJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

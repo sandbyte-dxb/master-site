@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
-import { CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
+import {
+  CANONICAL_SITE,
+  canonicalUrl,
+  siteRobots,
+} from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { ROUTES } from "../shared/it-infrastructure-shared";
 import { hospitalityWifiSolutions as page } from "./data";
 
@@ -16,8 +20,10 @@ const URL = canonicalUrl(PATH);
 const TITLE = "Wi-Fi for Hotels in Dubai | Hotel WiFi Solutions | GS IT";
 const DESCRIPTION =
   "Wi-Fi for hotels, resorts and serviced apartments in Dubai. GS IT designs, installs and supports guest, staff and event networks. Book a survey today.";
-const OG_TITLE = "Hotel Wi-Fi in Dubai: Guest, Staff and Event Networks | GS IT";
-const OG_DESCRIPTION = "Guest, staff and event Wi-Fi for hotels across the UAE, planned from a site survey and supported after opening.";
+const OG_TITLE =
+  "Hotel Wi-Fi in Dubai: Guest, Staff and Event Networks | GS IT";
+const OG_DESCRIPTION =
+  "Guest, staff and event Wi-Fi for hotels across the UAE, planned from a site survey and supported after opening.";
 // This page keeps its banner in hero.image (desktop) and hero.mobileImage (phones)
 const BANNER = {
   mobbanner: page.hero.mobileImage,
@@ -50,7 +56,9 @@ export async function hospitalityWifiSolutionsMetadata(): Promise<Metadata> {
       site: "@gsituae",
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined,
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
     },
   };
 }
@@ -67,9 +75,24 @@ const blocks = withVisibleFaq(
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Wi-Fi Solutions", item: `${CANONICAL_SITE}${ROUTES.wifi}` },
-        { "@type": "ListItem", position: 3, name: "Hospitality Wi-Fi Solutions", item: URL },
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: `${CANONICAL_SITE}/`,
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Wi-Fi Solutions",
+          item: `${CANONICAL_SITE}${ROUTES.wifi}`,
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "Hospitality Wi-Fi Solutions",
+          item: URL,
+        },
       ],
     },
     {
@@ -80,4 +103,5 @@ const blocks = withVisibleFaq(
   faq?.type === "faq" ? faq.items : [],
 );
 
-export const hospitalityWifiSolutionsJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const hospitalityWifiSolutionsJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

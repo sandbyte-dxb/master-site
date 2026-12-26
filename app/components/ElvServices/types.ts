@@ -1,6 +1,6 @@
 import type { CrumbItem } from "@/app/components/common/Banner/BannerMain";
 import type { CallbackFormData } from "@/app/components/common/Banner/FooterCtaWithForm";
-import type { ServiceSchemaInput } from "@/app/components/common/serviceSchema";
+import type { ServiceSchemaInput } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Page data for the ELV & Surveillance service pages (/access-control-systems, /visitor-management-system,
 // /queue-management-system, /ai-video-analytics-anpr), from the "ai-40-ganesh-gsit-elv-surveillance-handoff" design.

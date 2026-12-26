@@ -24,7 +24,6 @@ const Index = () => (
       bannerData={data.bannerData}
       contentWidthLg="60"
       desktopOverlay
-      hideOverlayFrom={1715}
       contentClass="md:!max-w-[75%]"
       sideFadeVariant="light"
       hideOverlayFrom={1400}

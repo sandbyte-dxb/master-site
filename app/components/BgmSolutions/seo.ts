@@ -1,5 +1,5 @@
 import { CANONICAL_SITE } from "../common/site";
-import { serviceSchema, offersFrom } from "@/app/components/common/serviceSchema";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 import { servicesData } from "./data";
 
 // Page address on the live domain (og:url, schema IDs)
