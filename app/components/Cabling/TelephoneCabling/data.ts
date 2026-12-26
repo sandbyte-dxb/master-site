@@ -8,9 +8,9 @@ import { testimonials } from "../CableRearrangement/data";
 const assetRoot = "/assets/images/cabling/telephone";
 
 export const telephoneCablingAssets = {
-  heroDesktop: `${assetRoot}/hero-desktop.jpg`,
+  heroDesktop: `${assetRoot}/hero-desktop.webp`,
   heroMobile: `${assetRoot}/hero-mobile.jpg`,
-  explainer: `${assetRoot}/telephone-cabling-explained.jpg`,
+  explainer: `${assetRoot}/telephone-cabling-explained.webp`,
   explainerMobile: `${assetRoot}/telephone-cabling-explained-mobile.jpg`,
   services: {
     ipPhoneDesk: `${assetRoot}/ip-phone-cabling-desk.jpg`,
@@ -27,7 +27,7 @@ export const telephoneCablingAssets = {
     digital: `${assetRoot}/digital-proprietary-phones.jpg`,
   },
   relatedServices: `${assetRoot}/related-services-telephone-cabling.png`,
-  contact: `${assetRoot}/telephone-cabling-request.jpg`,
+  contact: `${assetRoot}/telephone-cabling-request-desktop.webp`,
   contactMobile: `${assetRoot}/telephone-cabling-request-mobile.jpg`,
 } as const;
 
@@ -39,6 +39,9 @@ const links = {
   officeCabling: "/office-cabling",
   cableRearrangement: "/cable-rearrangement-issue-fixing-and-maintenance",
   structuredCabling: "/structured-cabling-company",
+  newOfficeSetup: "/new-office-it-setup-dubai",
+  itAmc: "/it-amc-dubai",
+  fiberSplicing: "/optic-fiber-splicing",
 };
 
 /* ───────────── Hero ───────────── */
@@ -50,9 +53,8 @@ const hero: FeatureItem = {
   description:
     "GS IT installs the cabling behind business phones: Cat6 to every desk and meeting room, the PoE switch and UPS that keep phones powered, the voice frame where the operator line lands, and the analogue lines your fax, alarm or lift still need.",
   backgroundImage: telephoneCablingAssets.heroDesktop,
-  backgroundImageAlt: "Office desk phone in front of a telecom rack with blue patch cables",
+  backgroundImageAlt: "White desk telephone with a coiled cord on an office desk",
   mobbanner: telephoneCablingAssets.heroMobile,
-  mobbannerAlt: "Office desk phone in front of a telecom rack with blue patch cables",
   buttons: [
     {
       text: "Send your phone list",
@@ -60,6 +62,7 @@ const hero: FeatureItem = {
       bgButton: "bg-primary",
       dark: true,
       href: "#request",
+      hideUrl: true,
     },
     {
       text: "Follow a call to the desk",
@@ -67,6 +70,7 @@ const hero: FeatureItem = {
       bgButton: "bg-white",
       dark: false,
       href: "#call-route",
+      hideUrl: true,
     },
   ],
   points: [
@@ -83,19 +87,20 @@ const explainer = {
     heading: "The Phone System Gets Chosen.\nThe Cabling Makes It Ring.",
     highlightLast: 5,
     subhead:
-      "Whichever phones you buy, each one needs a planned, powered and labelled connection. That connection is this service.",
+      "Whichever phones you buy, each one needs a planned, powered and labeled connection. That connection is this service.",
   } satisfies SectionHeaderData,
   image: telephoneCablingAssets.explainer,
   imageMobile: telephoneCablingAssets.explainerMobile,
-  imageAlt: "IP desk phone beside an Ethernet cable with exposed twisted pairs",
+  imageAlt: "Hand resting the handset on a white desk telephone",
+  desktopAlt: true,
   paragraphs: [
-    "Telephone cabling is the wiring that connects every phone, fax and alarm line back to the phone system and the operator line.",
+    "Telephone cabling, also called telephonic cabling, is the wiring that connects every phone, fax and alarm line back to the phone system and the operator line.",
     "In a modern office that means Cat6 runs to each phone, a PoE switch to power them, and a voice frame for the analogue lines that remain.",
     "The phone system can sit in your comms room or in the cloud. Either way the desk cabling is the same, so it can go in during the fit-out, before the phones are chosen, and stay useful when the system changes.",
     "GS IT cables new offices, moves and adds extensions in working offices, and prepares the cabling when a business changes phone system. It sits within our structured cabling services.",
   ],
   boldLead:
-    "Telephone cabling is the wiring that connects every phone, fax and alarm line back to the phone system and the operator line.",
+    "Telephone cabling, also called telephonic cabling, is the wiring that connects every phone, fax and alarm line back to the phone system and the operator line.",
   links: {
     structuredCabling: {
       text: "structured cabling services",
@@ -115,12 +120,12 @@ const services = {
     heading: "Telephone Cabling Services\n From the Line to Every Desk",
     highlightLast: 6,
     subhead:
-      "Six cabling services that cover every phone and line in the office, quoted as one itemised scope alongside your data cabling.",
+      "Six cabling services that cover every phone and line in the office, quoted as one itemized scope alongside your data cabling.",
   } satisfies SectionHeaderData,
   services: [
     {
       image: telephoneCablingAssets.services.ipPhoneDesk,
-      imageAlt: "IP phone cabling to a desk",
+      imageAlt: "Hand lifting the handset of a black desk phone beside a laptop",
       kind: "Desk",
       title: "IP phone cabling to every desk",
       description:
@@ -129,7 +134,7 @@ const services = {
     },
     {
       image: telephoneCablingAssets.services.meetingRoomDect,
-      imageAlt: "Conference phone in a meeting room",
+      imageAlt: "Boardroom with conference microphones, wall displays and a table control panel",
       kind: "Meeting room",
       title: "Meeting-room & DECT points",
       description:
@@ -138,7 +143,7 @@ const services = {
     },
     {
       image: telephoneCablingAssets.services.commsRoomVoiceFrame,
-      imageAlt: "Comms room rack with patch panel and voice frame",
+      imageAlt: "Rack-style network switch with RJ45 ports for voice and data",
       kind: "Comms room",
       title: "Comms room & voice frame",
       description:
@@ -147,7 +152,7 @@ const services = {
     },
     {
       image: telephoneCablingAssets.services.analogueLines,
-      imageAlt: "Analogue telephone line for fax, alarm and lift",
+      imageAlt: "Finger pressing a floor button in a lift control panel",
       kind: "Analogue",
       title: "Analogue lines for fax, alarm & lift",
       description:
@@ -156,7 +161,7 @@ const services = {
     },
     {
       image: telephoneCablingAssets.services.officeMoves,
-      imageAlt: "Office move with telephone extension changes",
+      imageAlt: "Person carrying a box of office equipment during an office move",
       kind: "Moves",
       title: "Office moves & extension changes",
       description:
@@ -165,7 +170,7 @@ const services = {
     },
     {
       image: telephoneCablingAssets.services.systemChangeover,
-      imageAlt: "Phone system changeover cabling",
+      imageAlt: "Hand lifting the handset from a black desk telephone",
       kind: "Changeover",
       title: "Phone system changeover cabling",
       description:
@@ -239,7 +244,7 @@ const phoneSystems = {
   rows: [
     {
       image: telephoneCablingAssets.phoneSystems.ipCloud,
-      imageAlt: "Row of modern IP desk phones with colour screens",
+      imageAlt: "Row of modern IP desk phones with color screens",
       signal: "IP & cloud phones",
       cabling:
         "Cat6 run per phone outlet to a patch panel and PoE switch. The same cabling serves an on-site IP-PBX or a cloud system.",
@@ -296,7 +301,7 @@ const whenToCall = {
       number: "03",
       title: "Adding a team or a floor",
       description:
-        "New extensions, a bigger PoE switch and a fibre link if the new floor has its own rack.",
+        "New extensions, a bigger PoE switch and a fiber link if the new floor has its own rack.",
     },
     {
       number: "04",
@@ -321,6 +326,7 @@ const whenToCall = {
     {
       text: "Discuss your project",
       href: "#request",
+      hideUrl: true,
       style: "primary" as const,
     },
   ],
@@ -383,7 +389,7 @@ const handover = {
     "Every Cat6 run tested and recorded",
     "PoE checked on each phone’s switch port",
     "Analogue lines tested from frame to device",
-    "Outlets, panel ports and frame pairs labelled",
+    "Outlets, panel ports and frame pairs labeled",
     "One extension map handed to your phone provider",
   ],
   schedule: {
@@ -432,7 +438,7 @@ const pricing: PricingSectionData = {
       "Open ceilings in a fit-out are quickest. Occupied offices may need after-hours work.",
     ],
   ],
-  button: { text: "Request an itemised quote", href: "#request" },
+  button: { text: "Request an itemized quote", href: "#request", hideUrl: true },
 };
 
 /* ───────────── Related services ───────────── */
@@ -463,6 +469,7 @@ const relatedServices = {
       title: "Telephone cabling",
       description: "Every extension, from the operator line to the desk",
       image: telephoneCablingAssets.relatedServices,
+      imageAlt: "Touchscreen IP desk phone",
       href: "/telephonic-cabling",
     },
     {
@@ -474,7 +481,7 @@ const relatedServices = {
     {
       category: "Infrastructure",
       title: "Structured cabling",
-      description: "Data, voice and fibre for the whole building.",
+      description: "Data, voice and fiber for the whole building.",
       href: links.structuredCabling,
     },
   ],
@@ -492,7 +499,7 @@ const reviews = {
   metrics: [
     { value: `${portfolioData.google_score}/5`, label: "Google rating" },
     { value: "98%", label: "Client Retention" },
-    { value: "15-minute", label: "critical response under AMC" },
+    { value: "15-minute", label: "remote critical response under AMC" },
   ],
   testimonials,
 };
@@ -513,7 +520,7 @@ const faq = {
   },
   {
     question: "What cable do IP phones need?",
-    answer: "IP phones use the same Cat6 network cabling as computers: one solid-copper run from the desk outlet to a patch panel and switch in the comms room, within the 100-metre Ethernet limit. Because any port can carry voice or data, the same cabling stays useful if you change phone system later.",
+    answer: "IP phones use the same Cat6 network cabling as computers: one solid-copper run from the desk outlet to a patch panel and switch in the comms room, within the 100-meter Ethernet limit. Because any port can carry voice or data, the same cabling stays useful if you change phone system later.",
   },
   {
     question: "Can one cable serve both the phone and the computer?",
@@ -545,11 +552,12 @@ const faq = {
   },
   {
     question: "Who connects the operator line?",
-    answer: "The operator, etisalat or du, brings its line to the handover point in the building or your comms room. We cable from that point: the operator box, the voice frame or router, and every extension beyond it. We coordinate dates with the operator so phones and internet go live together.",
+    answer: "The operator, Etisalat or du, brings its line to the handover point in the building or your comms room. We cable from that point: the operator box, the voice frame or router, and every extension beyond it. We coordinate dates with the operator so phones and internet go live together.",
   },
   {
     question: "Can you cable a new office before the phone system is chosen?",
     answer: "Yes. Because IP phones use standard network cabling, desk outlets, the patch panel and the switch can be installed during the fit-out and work with whichever IP or cloud phone system you choose. Only analogue lines and the PoE budget need the final device list, which can follow later.",
+    links: [{ text: "desk outlets, the patch panel and the switch can be installed during the fit-out", href: links.newOfficeSetup }],
   },
   {
     question: "How many phone points does an office need?",
@@ -557,7 +565,7 @@ const faq = {
   },
   {
     question: "What do we receive at handover?",
-    answer: "You receive test results for every network run, an extension map that links each phone or line to its outlet, patch-panel port, switch port or frame pair, and labelled outlets and panels. Your phone system provider and IT team can use the map to move or add extensions without tracing cable.",
+    answer: "You receive test results for every network run, an extension map that links each phone or line to its outlet, patch-panel port, switch port or frame pair, and labeled outlets and panels. Your phone system provider and IT team can use the map to move or add extensions without tracing cable.",
   },
   {
     question: "How long does telephone cabling take?",
@@ -565,7 +573,7 @@ const faq = {
   },
   {
     question: "How much does telephone cabling cost in Dubai?",
-    answer: "The main factors are the number of phone and data outlets, cable distance to the comms room, comms-room equipment such as the frame, patch panel, PoE switch and UPS, the analogue lines kept, and whether work is after hours. We survey or review your floor plan and send an itemised quotation.",
+    answer: "The main factors are the number of phone and data outlets, cable distance to the comms room, comms-room equipment such as the frame, patch panel, PoE switch and UPS, the analogue lines kept, and whether work is after hours. We survey or review your floor plan and send an itemized quotation.",
   },
   {
     question: "Do you supply the phones and phone system as well?",
@@ -574,10 +582,12 @@ const faq = {
   {
     question: "Do you support the telephone cabling after installation?",
     answer: "Yes. We move, add and repatch extensions when teams change, fault-find dead phones and lines, and keep the extension map up to date. Ongoing support can be included in a GS IT support contract, with remote help and on-site visits as agreed.",
+    links: [{ text: "Ongoing support can be included in a GS IT support contract", href: links.itAmc }],
   },
   {
-    question: "Is fibre used in telephone cabling?",
-    answer: "Fibre usually carries the operator's line into the building and links comms rooms on different floors. The connection to each phone is still copper, because phones need PoE. In a multi-floor office we use fibre between floors and Cat6 from each floor's rack to the desks.",
+    question: "Is fiber used in telephone cabling?",
+    answer: "Fiber usually carries the operator's line into the building and links comms rooms on different floors. The connection to each phone is still copper, because phones need PoE. In a multi-floor office we use fiber between floors and Cat6 from each floor's rack to the desks.",
+    links: [{ text: "In a multi-floor office we use fiber between floors and Cat6 from each floor's rack to the desks", href: links.fiberSplicing }],
   },
 ],
 };
@@ -586,12 +596,13 @@ const faq = {
 const contact = {
   image: telephoneCablingAssets.contact,
   mobileImage: telephoneCablingAssets.contactMobile,
-  imageAlt: "Telephone cabling patch panel",
+  imageAlt: "Network switch ports with white patch cables connected in a comms room",
+  desktopAlt: true,
   tag: "Start with the phone list",
   heading: "Send Us Your Floor Plan and Phone List.\nWe Will Cable Every Extension.",
   highlightLast: 13,
   description:
-    "New office, a move, more extensions or a new phone system: share what you have and we will come back with a cabling plan and an itemised quote.",
+    "New office, a move, more extensions or a new phone system: share what you have and we will come back with a cabling plan and an itemized quote.",
   // Column-first order (2 rows): left column 1-2, right column 3-4.
   points: [
     "Number of desk and meeting-room phones",

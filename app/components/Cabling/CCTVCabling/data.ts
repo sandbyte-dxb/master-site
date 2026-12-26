@@ -8,9 +8,9 @@ import { testimonials } from "../CableRearrangement/data";
 const assetRoot = "/assets/images/cabling/cctv";
 
 export const cctvCablingAssets = {
-  heroDesktop: `${assetRoot}/hero-desktop.jpg`,
+  heroDesktop: `${assetRoot}/cctv-cabling-hero.webp`,
   heroMobile: `${assetRoot}/hero-mobile.jpg`,
-  explainer: `${assetRoot}/cctv-cabling-explained.jpg`,
+  explainer: `${assetRoot}/cctv-cabling-intro.webp`,
   explainerMobile: `${assetRoot}/cctv-cabling-explained-mobile.jpg`,
   services: {
     indoorCamera: `${assetRoot}/indoor-camera-cabling.jpg`,
@@ -27,15 +27,14 @@ export const cctvCablingAssets = {
     analogueCoax: `${assetRoot}/analogue-hd-over-coax.jpg`,
   },
   relatedServices: `${assetRoot}/related-services-cctv-cabling-clean.png`,
-  contact: `${assetRoot}/cctv-cabling-request.jpg`,
+  contact: `${assetRoot}/cctv-cabling-request-desktop.webp`,
 } as const;
 
 const arrowIcon = "/assets/images/icons/fullarrow.svg";
 
-// Placeholder links — update when the pages are live.
 const links = {
   cctvInstallation: "/cctv-installation-and-maintenance",
-  siraApproval: "#",
+  siraApproval: "/sira-approved-cctv-company-dubai",
   cctvAmc: "/cctv-amc-services-dubai",
   structuredCabling: "/structured-cabling-company",
 };
@@ -50,10 +49,8 @@ const hero: FeatureItem = {
     "GS IT plans, installs and tests the cabling behind business CCTV: solid-copper runs to every camera, concealed and labelled routes, PoE and UPS at the recorder, and fibre for cameras beyond copper distance.",
   backgroundImage: cctvCablingAssets.heroDesktop,
   backgroundImageAlt:
-    "Security camera mounted in front of a network rack with yellow fibre patch cords",
+    "Hands plugging a network cable into the base of a white dome CCTV camera",
   mobbanner: cctvCablingAssets.heroMobile,
-  mobbannerAlt:
-    "Security camera mounted in front of a network rack with yellow fibre patch cords",
   buttons: [
     {
       text: "Send your camera layout",
@@ -61,6 +58,7 @@ const hero: FeatureItem = {
       bgButton: "bg-primary",
       dark: true,
       href: "#request",
+      hideUrl: true,
     },
     {
       text: "See the SIRA cabling rules",
@@ -68,6 +66,7 @@ const hero: FeatureItem = {
       bgButton: "bg-white",
       dark: false,
       href: "#sira-rules",
+      hideUrl: true,
     },
   ],
   points: [
@@ -88,7 +87,8 @@ const explainer = {
   } satisfies SectionHeaderData,
   image: cctvCablingAssets.explainer,
   imageMobile: cctvCablingAssets.explainerMobile,
-  imageAlt: "CCTV camera beside network switches with blue and yellow patch cables",
+  imageAlt: "Technician connecting a network cable to a ceiling-mounted dome CCTV camera",
+  desktopAlt: true,
   paragraphs: [
     "CCTV cabling is the cable network that carries video, power and control between each camera and the recorder. On an IP system that means one solid-copper Cat6 or better run per camera, terminated at a patch panel and PoE switch, with fibre for cameras too far away for copper.",
     "In Dubai, the cabling is part of what SIRA audits before a security system is certified. Under-spec cable, visible wiring or missing labels can hold up certification even when the cameras themselves are approved models.",
@@ -118,7 +118,7 @@ const services = {
     heading: "CCTV Cabling Services\n From Camera to Recorder",
     highlightLast: 4,
     subhead:
-      "Six cabling services that cover every camera run on site, from the cable at the camera to its termination at the rack, quoted as one itemised scope.",
+      "Six cabling services that cover every camera run on site, from the cable at the camera to its termination at the rack, quoted as one itemized scope.",
   } satisfies SectionHeaderData,
   services: [
     {
@@ -132,7 +132,7 @@ const services = {
     },
     {
       image: cctvCablingAssets.services.outdoorCamera,
-      imageAlt: "Outdoor CCTV camera cabling",
+      imageAlt: "Outdoor CCTV camera cabled in metal conduit to a sealed junction box",
       kind: "Outdoor",
       title: "Outdoor camera cabling",
       description:
@@ -209,7 +209,7 @@ const siraRules = {
       title: "Indoor cameras",
       chip: "Indoor",
       description:
-        "Each camera gets its own solid-copper Cat6 or better run, concealed above the ceiling, in the wall or in plastic conduit. SIRA does not accept copper-clad aluminium or copper-coated steel, and visible wiring is avoided.",
+        "Each camera gets its own solid-copper Cat6 or better run, concealed above the ceiling, in the wall or in plastic conduit. SIRA does not accept copper-clad aluminum or copper-coated steel, and visible wiring is avoided.",
     },
     {
       id: "2",
@@ -259,7 +259,7 @@ const cableBySystem = {
   rows: [
     {
       image: cctvCablingAssets.cableBySystem.ipCameras,
-      imageAlt: "IP camera pigtail with RJ45 network and DC power connectors",
+      imageAlt: "Network cable terminated at the RJ45 port of a business IP camera",
       signal: "IP cameras",
       cabling:
         "Cat6 or Cat6A solid copper, one run per camera, PoE from the switch. Cat6A for PTZ and high-power cameras or long runs near the limit.",
@@ -268,7 +268,7 @@ const cableBySystem = {
     },
     {
       image: cctvCablingAssets.cableBySystem.fibreLinks,
-      imageAlt: "Armoured fibre optic cable with coloured fibres",
+      imageAlt: "Fibre optic strands fanned out from a cable sheath",
       signal: "Fibre links",
       cabling:
         "Single-mode or multimode fibre from the CCTV rack to field cabinets in car parks, perimeters and other buildings.",
@@ -277,7 +277,7 @@ const cableBySystem = {
     },
     {
       image: cctvCablingAssets.cableBySystem.analogueCoax,
-      imageAlt: "Coaxial cables with copper cores and braided shields",
+      imageAlt: "Coaxial camera cable with a crimped BNC connector",
       signal: "Existing analogue / HD-over-coax",
       cabling:
         "75-ohm all-copper coax with crimp BNC connectors, kept where it tests well and reused with HD-over-coax or Ethernet-over-coax.",
@@ -343,6 +343,7 @@ const existingIssues = {
     {
       text: "Book a cabling check",
       href: "#request",
+      hideUrl: true,
       style: "primary" as const,
     },
   ],
@@ -368,7 +369,7 @@ const delivery = {
       label: "GS IT",
       title: "Survey & route plan",
       description:
-        "Ceiling access, conduit routes, outdoor runs, distances to the rack and fibre needs, priced in one itemised quote.",
+        "Ceiling access, conduit routes, outdoor runs, distances to the rack and fibre needs, priced in one itemized quote.",
     },
     {
       label: "GS IT",
@@ -435,7 +436,7 @@ const pricing: PricingSectionData = {
     [
       "01",
       "Cameras & run lengths",
-      "The number of cameras and the distance from each to the rack set most of the cable and labour.",
+      "The number of cameras and the distance from each to the rack set most of the cable and labor.",
     ],
     [
       "02",
@@ -453,7 +454,7 @@ const pricing: PricingSectionData = {
       "Fibre links, field cabinets, PoE switches and the UPS are priced separately when they are part of the scope.",
     ],
   ],
-  button: { text: "Request an itemised quote", href: "#request" },
+  button: { text: "Request an itemized quote", href: "#request", hideUrl: true },
 };
 
 /* ───────────── Related services ───────────── */
@@ -482,8 +483,9 @@ const relatedServices = {
     {
       category: "CCTV cabling",
       title: "CCTV cabling",
-      description: "Every camera run, from the camera back to the recorder",
+      description: "Every camera run, from the camera back to the recorder.",
       image: cctvCablingAssets.relatedServices,
+      imageAlt: "Dome CCTV camera",
       href: "/cctv-cabling",
     },
     {
@@ -513,7 +515,6 @@ const reviews = {
   metrics: [
     { value: `${portfolioData.google_score}/5`, label: "Google rating" },
     { value: "98%", label: "Client Retention" },
-    { value: "15-minute", label: "critical response under AMC" },
   ],
   testimonials,
 };
@@ -527,6 +528,7 @@ const faq = {
   },
   variant: "default" as const,
   numberOfListLeft: 9,
+  questionHeading: true, // each question is an H3
   faqData: [
     {
       question: "What is CCTV cabling?",
@@ -536,13 +538,13 @@ const faq = {
     {
       question: "What cable does SIRA require for CCTV cameras in Dubai?",
       answer:
-        "SIRA's Preventive Systems Manual sets Cat6 as the minimum for IP camera links, made of solid copper. Copper-clad aluminium (CCA) and copper-coated steel are not accepted. Older analogue cameras need 75-ohm all-copper coaxial cable with crimp-type BNC connectors. Cables should be concealed, protected in conduit and labelled at every end.",
+        "SIRA's Preventive Systems Manual sets Cat6 as the minimum for IP camera links, made of solid copper. Copper-clad aluminum (CCA) and copper-coated steel are not accepted. Older analogue cameras need 75-ohm all-copper coaxial cable with crimp-type BNC connectors. Cables should be concealed, protected in conduit and labelled at every end.",
     },
     {
       question:
         "Is Cat5e or CCA cable acceptable for a SIRA-compliant CCTV system?",
       answer:
-        "No. Cat5e is below the Cat6 minimum, and copper-clad aluminium (CCA) is specifically excluded because it carries PoE poorly and degrades over time. Runs found with either during a SIRA audit can be raised as observations that must be fixed, so we check the cable jacket markings on existing sites before reusing anything.",
+        "No. Cat5e is below the Cat6 minimum, and copper-clad aluminum (CCA) is specifically excluded because it carries PoE poorly and degrades over time. Runs found with either during a SIRA audit can be raised as observations that must be fixed, so we check the cable jacket markings on existing sites before reusing anything.",
     },
     {
       question: "Do CCTV cables have to run in conduit?",
@@ -552,7 +554,7 @@ const faq = {
     {
       question: "How far can an IP camera be from the PoE switch?",
       answer:
-        "A copper Ethernet channel is limited to 100 metres, including patch cords. For cameras further away, such as car parks, perimeters or a second building, we run fibre to a local field cabinet with its own switch and power. SIRA allows range extenders only where they do not affect image quality or signal.",
+        "A copper Ethernet channel is limited to 100 meters, including patch cords. For cameras further away, such as car parks, perimeters or a second building, we run fibre to a local field cabinet with its own switch and power. SIRA allows range extenders only where they do not affect image quality or signal.",
     },
     {
       question:
@@ -573,7 +575,7 @@ const faq = {
     {
       question: "How much power do PTZ and infrared cameras need?",
       answer:
-        "Fixed dome cameras often need standard PoE, but cameras with strong infrared, heaters or motorised PTZ heads can need PoE+ or PoE++ and draw 25 to 60 watts. We check each model's datasheet, choose cable and switch to match, and make sure the total PoE budget still has headroom at night, when infrared is on.",
+        "Fixed dome cameras often need standard PoE, but cameras with strong infrared, heaters or motorized PTZ heads can need PoE+ or PoE++ and draw 25 to 60 watts. We check each model's datasheet, choose cable and switch to match, and make sure the total PoE budget still has headroom at night, when infrared is on.",
     },
     {
       question: "Does a CCTV system in Dubai need a UPS?",
@@ -598,12 +600,12 @@ const faq = {
     {
       question: "How long does CCTV cabling take?",
       answer:
-        "A small office or shop with eight to sixteen cameras is usually cabled in one to three days. Larger sites, outdoor runs with conduit, car parks and fibre links take longer and are planned in phases. We confirm the programme after the survey, including any night or weekend work for occupied premises.",
+        "A small office or shop with eight to sixteen cameras is usually cabled in one to three days. Larger sites, outdoor runs with conduit, car parks and fibre links take longer and are planned in phases. We confirm the program after the survey, including any night or weekend work for occupied premises.",
     },
     {
       question: "How much does CCTV cabling cost in Dubai?",
       answer:
-        "It depends mainly on the number of cameras, cable length per run, how the cable must be contained (ceiling, plastic or metal conduit), access height, and whether fibre, PoE switches or a UPS are included. We price after a survey and send an itemised quotation that shows each of these separately.",
+        "It depends mainly on the number of cameras, cable length per run, how the cable must be contained (ceiling, plastic or metal conduit), access height, and whether fibre, PoE switches or a UPS are included. We price after a survey and send an itemized quotation that shows each of these separately.",
     },
     {
       question: "Can you cable cameras inside lifts?",
@@ -614,11 +616,13 @@ const faq = {
       question: "Do you also supply cameras and handle SIRA approval?",
       answer:
         "This page covers the cabling. GS IT's CCTV team also supplies and installs cameras and recorders, and supports the SIRA approval process from the security plan drawing to inspection. We can deliver all three together, or cable to another installer's approved layout.",
+      links: [{ text: "SIRA approval process", href: links.siraApproval }],
     },
     {
       question: "Does CCTV cabling need maintenance?",
       answer:
         "The cabling itself needs little, but SIRA requires an annual maintenance contract with a SIRA-registered company, with preventive visits through the year. During those visits connectors, outdoor junction boxes, conduit seals and PoE loads are checked, which is where most cable-related camera faults are caught early.",
+      links: [{ text: "annual maintenance contract", href: links.cctvAmc }],
     },
   ],
 };
@@ -626,12 +630,13 @@ const faq = {
 /* ───────────── Start with the layout (CTA) ───────────── */
 const contact = {
   image: cctvCablingAssets.contact,
-  imageAlt: "CCTV camera cabling planning",
+  imageAlt: "Installer fitting a dome CCTV camera to a ceiling and plugging in its network cable",
+  desktopAlt: true,
   tag: "Start with the layout",
   heading: "Send Us Your Camera Layout.\nWe Will Plan Every Run to SIRA Rules.",
   highlightLast: 13,
   description:
-    "New fit-out, extra cameras or a system that failed inspection: share what you have and we will come back with a route plan and an itemised quote.",
+    "New fit-out, extra cameras or a system that failed inspection: share what you have and we will come back with a route plan and an itemized quote.",
   points: [
     "Camera count and types",
     "Recorder or CCTV room location",

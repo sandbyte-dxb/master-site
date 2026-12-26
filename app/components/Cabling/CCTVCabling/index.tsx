@@ -26,6 +26,7 @@ export default function CCTVCabling() {
         subtitleClassName="!font-medium"
         descriptionClassName="!font-normal !text-[18px] !leading-[1.444]"
         desktopOverlay
+        tabletOneLine
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <CablingExplainer data={data.explainer} />

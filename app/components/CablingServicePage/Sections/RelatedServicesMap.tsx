@@ -8,6 +8,7 @@ interface RelatedNode {
   description: string;
   href: string;
   image?: string;
+  imageAlt?: string; // alt for the image (left off: the card title)
 }
 
 interface RelatedServicesMapData {
@@ -64,7 +65,7 @@ function CenterCard({ node }: { node: RelatedNode }) {
               <Image src={CENTER_GLOW} alt="" fill unoptimized />
             </div>
           </div> */}
-          <Image src={node.image} alt={node.title || node.category} fill sizes="193px" className="relative object-fit" />
+          <Image src={node.image} alt={node.imageAlt ?? (node.title || node.category)} fill sizes="193px" className="relative object-fit" />
         </div>
       )}
       <div className="flex flex-col items-center gap-4">

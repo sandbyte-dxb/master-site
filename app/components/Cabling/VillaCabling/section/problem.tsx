@@ -66,6 +66,7 @@ export default function ProblemsSection() {
           <CustomButton
             text={data.button}
             href="#request"
+            hideUrl
             icon="/assets/images/icons/fullarrow.svg"
             bgButton="bg-primary"
             dark

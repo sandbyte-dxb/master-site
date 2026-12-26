@@ -10,7 +10,7 @@ interface ExistingIssue {
 interface ExistingSystemIssuesData {
   header: SectionHeaderData;
   items: readonly ExistingIssue[];
-  buttons: readonly { text: string; href: string; style?: "primary" | "secondary" }[];
+  buttons: readonly { text: string; href: string; hideUrl?: boolean; style?: "primary" | "secondary" }[];
 }
 
 export default function ExistingSystemIssues({ data }: { data: ExistingSystemIssuesData }) {
@@ -28,6 +28,7 @@ export default function ExistingSystemIssues({ data }: { data: ExistingSystemIss
                     key={button.text}
                     text={button.text}
                     href={button.href}
+                    hideUrl={button.hideUrl}
                     icon="/assets/images/icons/fullarrow.svg"
                     bgButton={primary ? "bg-primary" : "bg-white"}
                     dark={primary}
