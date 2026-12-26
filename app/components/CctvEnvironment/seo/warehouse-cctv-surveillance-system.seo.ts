@@ -7,6 +7,7 @@ import {
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { data } from "../data/warehouse-cctv-surveillance-system";
 
 // Head tags and JSON-LD for /warehouse-cctv-surveillance-system, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -91,6 +92,17 @@ const blocks = withVisibleFaq(
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/warehouse-cctv-surveillance-system",
+      name: "Warehouse CCTV Systems in Dubai",
+      alternateName: "Warehouse CCTV Installation",
+      serviceType: "Warehouse CCTV Installation",
+      category: "ELV and Physical Security",
+      description:
+        "GS IT surveys, designs, installs and hands over CCTV surveillance for warehouses in Dubai, from the gate and yard to loading bays and racking aisles.",
+      audience: { audienceType: "Warehouses and logistics sites" },
+    }),
   ],
   data.faq.faqData,
 );

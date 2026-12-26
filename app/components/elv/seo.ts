@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { SITE, CANONICAL_SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { faqHeaderData } from "./data";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
+import { faqHeaderData, offerData } from "./data";
 
 // Head tags and JSON-LD for /elv-company-in-dubai, from the SEO handoff
 const PATH = "/elv-company-in-dubai";
@@ -42,6 +43,22 @@ const blocks = [
       acceptedAnswer: { "@type": "Answer", text: f.answer.trim() },
     })),
   },
+  // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+  // Offers: the visible "What We Offer" cards, grouped under their tab names; a card title is its two lines joined
+  serviceSchema({
+    path: PATH,
+    name: "ELV and Physical Security Solutions in Dubai",
+    alternateName: "ELV Company in Dubai",
+    serviceType: "Extra Low Voltage (ELV) Systems",
+    category: "ELV and Physical Security",
+    description:
+      "GS IT designs integrated ELV and security systems in Dubai and across the UAE, with CCTV, access control and communication technologies working together as one coordinated setup.",
+    audience: { audienceType: "Commercial, hospitality, retail, healthcare, education, residential and government sites" },
+    catalog: {
+      name: "ELV and Physical Security Solutions",
+      groups: offerData.cardData.map((tab) => ({ name: tab.label, offers: offersFrom(tab.cards, (c) => `${c.titleLine1} ${c.titleLine2}`, (c) => c.description) })),
+    },
+  }),
 ];
 
 export const elvCompanyJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

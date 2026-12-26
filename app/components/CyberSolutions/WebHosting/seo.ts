@@ -1,6 +1,8 @@
 import type { CyberSolutionPage } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
 import { ROBOTS } from "../shared/it-infrastructure-shared";
+import { serviceSchema, offersFrom, sectionOfType } from "@/app/components/common/seo-schema/serviceSchema";
+import { data as content } from "./data";
 
 // SEO for /web-hosting: meta, OG/Twitter and schema. The page content stays in ./data.ts;
 // app/(user)/web-hosting/page.tsx joins the two.
@@ -50,5 +52,21 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
       "@type": "FAQPage",
       mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    // Offers: the visible tabs of the section with id "types" (Hosting types)
+    serviceSchema({
+      path: "/web-hosting",
+      name: "Managed Web Hosting in Dubai",
+      alternateName: "Business Website Hosting",
+      serviceType: "Web Hosting",
+      category: "Cloud Services",
+      description:
+        "GS IT plans, migrates and supports managed web hosting in Dubai and across the UAE, covering shared, VPS, dedicated and cloud hosting for business websites.",
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+      catalog: {
+        name: "Web Hosting Services",
+        offers: offersFrom(sectionOfType(content.sections, "types", "typeTabs", "/web-hosting").items, (c) => c.title, (c) => c.text),
+      },
+    }),
   ],
 };

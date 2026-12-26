@@ -9,6 +9,7 @@ import {
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { siraService } from "@/app/components/SiraCctv/seo";
 
 // Page address on the live domain: canonical, og:url and the schema ids, as in the SEO handoff
 const URL = canonicalUrl(seo.url);
@@ -76,6 +77,8 @@ const jsonLd = withVisibleFaq<Record<string, unknown>>(
       "@id": `${URL}#faq`,
       url: URL,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc
+    siraService,
   ],
   faqHeaderData.faqData,
 );

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { cyberMetadata, cyberJsonLd } from "@/app/components/CyberServices/metadata";
 import { section } from "@/app/components/CyberServices/section";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import type { CyberSeo } from "@/app/components/CyberServices/types";
 import data from "./data";
 
@@ -56,4 +57,18 @@ const jsonLd: Record<string, unknown>[] = [
   },
 ];
 
-export const xdrSolutionsJsonLd = () => cyberJsonLd(jsonLd, section(data, "xd-faq", "faq").items);
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+const xdrService = serviceSchema({
+  path: "/xdr-solutions-dubai",
+  name: "XDR Solutions in Dubai",
+  alternateName: "Extended Detection and Response",
+  serviceType: "Extended Detection and Response (XDR)",
+  category: "Cybersecurity Services",
+  description:
+    "GS IT provides XDR solutions in Dubai for connected threat detection and response, helping businesses connect security signals, investigate incidents and coordinate response.",
+  audience: { audienceType: "Businesses in Dubai and the UAE" },
+});
+
+// The Service is added after cyberJsonLd, which points the page's other addresses at the staging site; its url stays the live address.
+export const xdrSolutionsJsonLd = () =>
+  JSON.stringify([...JSON.parse(cyberJsonLd(jsonLd, section(data, "xd-faq", "faq").items)), xdrService]).replace(/</g, "\\u003c");

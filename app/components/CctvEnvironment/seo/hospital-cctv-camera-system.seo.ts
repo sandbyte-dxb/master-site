@@ -7,6 +7,7 @@ import {
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { data } from "../data/hospital-cctv-camera-system";
 
 // Head tags and JSON-LD for /hospital-cctv-camera-system, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -91,6 +92,17 @@ const blocks = withVisibleFaq(
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/hospital-cctv-camera-system",
+      name: "Hospital and Clinic CCTV Solutions in Dubai",
+      alternateName: "Hospital CCTV Systems",
+      serviceType: "Hospital and Clinic CCTV Installation",
+      category: "ELV and Physical Security",
+      description:
+        "GS IT delivers hospital and clinic CCTV in Dubai with privacy-conscious camera placement, restricted footage access and central monitoring.",
+      audience: { audienceType: "Hospitals and clinics" },
+    }),
   ],
   data.faq.faqData,
 );

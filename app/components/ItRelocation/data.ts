@@ -207,7 +207,8 @@ export const itRelocation: ManagedItPage = {
           tag: "New site",
           title: "Structured Cabling & Connectivity",
           description:
-            "Tested data points and patching give your equipment a working connection on arrival. Learn more",
+            "Tested data points and patching give your equipment a working connection on arrival.",
+          cue: "Learn more", // arrow line on the linked card, kept out of the description and the schema
           isDarkTag: true,
           href: "/structured-cabling-company",
         },

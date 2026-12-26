@@ -7,6 +7,7 @@ import {
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { data } from "../data/residential-building-cctv-system";
 
 // Head tags and JSON-LD for /residential-building-cctv-system, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -92,6 +93,17 @@ const blocks = withVisibleFaq(
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/residential-building-cctv-system",
+      name: "Residential Building CCTV Systems in Dubai",
+      alternateName: "Residential CCTV Installation",
+      serviceType: "Residential Building CCTV Installation",
+      category: "ELV and Physical Security",
+      description:
+        "GS IT designs, installs and maintains SIRA-compliant CCTV for apartment towers, villa compounds and gated communities in Dubai, covering shared areas while protecting residents' privacy.",
+      audience: { audienceType: "Building managers and owners' associations" },
+    }),
   ],
   data.faq.faqData,
 );

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { cyberMetadata, cyberJsonLd } from "@/app/components/CyberServices/metadata";
 import { section } from "@/app/components/CyberServices/section";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 import type { CyberSeo } from "@/app/components/CyberServices/types";
 import data from "./data";
 
@@ -56,4 +57,23 @@ const jsonLd: Record<string, unknown>[] = [
   },
 ];
 
-export const socAsAServiceJsonLd = () => cyberJsonLd(jsonLd, section(data, "sm-faq", "faq").items);
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+// Offers: the visible cards of the section with id "sm-services", so editing those cards updates the schema too.
+const socService = serviceSchema({
+  path: "/soc-as-a-service",
+  name: "Managed SOC and MDR Services in Dubai",
+  alternateName: "SOC as a Service",
+  serviceType: "Managed SOC and Managed Detection and Response (MDR)",
+  category: "Cybersecurity Services",
+  description:
+    "GS IT provides managed Security Operations Center (SOC) and Managed Detection and Response (MDR) services in Dubai, covering security monitoring, threat investigation, threat hunting and incident response support.",
+  audience: { audienceType: "Businesses in Dubai and the UAE" },
+  catalog: {
+    name: "Managed SOC and MDR Services",
+    offers: offersFrom(section(data, "sm-services", "cards").items, (c) => c.title, (c) => c.text),
+  },
+});
+
+// The Service is added after cyberJsonLd, which points the page's other addresses at the staging site; its url stays the live address.
+export const socAsAServiceJsonLd = () =>
+  JSON.stringify([...JSON.parse(cyberJsonLd(jsonLd, section(data, "sm-faq", "faq").items)), socService]).replace(/</g, "\\u003c");

@@ -1,5 +1,7 @@
 import type { CyberSolutionPage } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema, offersFrom, sectionOfType } from "@/app/components/common/seo-schema/serviceSchema";
+import { data as content } from "./data";
 
 // SEO for /endpoint-security: meta, OG/Twitter and schema. The page content stays in ./data.ts;
 // app/(user)/endpoint-security/page.tsx joins the two.
@@ -50,5 +52,20 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
       "@id": `${URL}#faq`,
       url: URL,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/endpoint-security",
+      name: "Endpoint Security Solutions in Dubai",
+      alternateName: "Endpoint Protection and EDR",
+      serviceType: "Endpoint Security",
+      category: "Cybersecurity Services",
+      description:
+        "GS IT provides endpoint security in Dubai that protects laptops, desktops and servers through endpoint protection (EPP), endpoint detection and response (EDR), patch management and device control.",
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+      catalog: {
+        name: "Endpoint Security Services",
+        offers: offersFrom(sectionOfType(content.sections, "offer", "cards", "/endpoint-security").items, (c) => c.title, (c) => c.text),
+      },
+    }),
   ],
 };

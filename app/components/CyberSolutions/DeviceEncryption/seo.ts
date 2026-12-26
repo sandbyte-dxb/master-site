@@ -1,5 +1,7 @@
 import type { CyberSolutionPage } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema, offersFrom, sectionOfType } from "@/app/components/common/seo-schema/serviceSchema";
+import { deviceEncryption as content } from "./data";
 import { ROBOTS } from "../shared/network-security-shared";
 
 // SEO for /device-encryption: meta, OG/Twitter and schema. The page content stays in ./data.ts;
@@ -57,5 +59,20 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
       "@id": `${URL}#faq`,
       mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/device-encryption",
+      name: "Device Encryption Solutions in Dubai",
+      alternateName: "Full Disk and Data Encryption",
+      serviceType: "Device Encryption",
+      category: "Cybersecurity Services",
+      description:
+        "GS IT implements and manages device encryption for businesses in Dubai, covering full disk, file and folder, mobile and USB encryption with central management and compliance reporting.",
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+      catalog: {
+        name: "Device Encryption Solutions",
+        offers: offersFrom(sectionOfType(content.sections, "types", "audience", "/device-encryption").items, (c) => c.title, (c) => c.text),
+      },
+    }),
   ],
 };

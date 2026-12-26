@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { SectionOf } from "@/app/components/ManagedIt/sections/pick";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
+import { serviceSchema, offersFrom, sectionOfType } from "@/app/components/common/seo-schema/serviceSchema";
 import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
@@ -53,8 +53,8 @@ export async function managedItServicesDubaiMetadata(): Promise<Metadata> {
 // The visible FAQ section: the FAQPage questions and answers are built from it
 const faq = page.sections.find((s): s is SectionOf<"faq"> => s.type === "faq");
 
-// Schema: Service (from the SEO handoff) and FAQPage. ProfessionalService comes from the shared layout;
-// the Service points at it with businessRef.
+// Schema: Service (text from the SEO handoff) and FAQPage. ProfessionalService comes from the shared layout;
+// the Service points at it through the helper (businessRef).
 const blocks: Record<string, unknown>[] = [
   // Hidden for now with every page's breadcrumb schema (schemaFilter)
   {
@@ -82,84 +82,22 @@ const blocks: Record<string, unknown>[] = [
       },
     ],
   },
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
+  // Service, built by the shared helper: url on the live domain, provider points at the shared ProfessionalService.
+  // Offers: the visible "What's included" cards (section id "whats-included"), so editing those cards updates the schema too.
+  serviceSchema({
+    path: PATH,
     name: "Managed IT Services in Dubai",
     alternateName: "Fully Managed IT",
     serviceType: "Managed IT Services",
     category: "Managed IT Services",
-    url: SCHEMA_URL,
     description:
       "GS IT provides managed IT services in Dubai and across the UAE, taking ownership of running your IT with 24/7 monitoring, managed security, Microsoft cloud, tested recovery and a dedicated vCIO, under one SLA and one fixed monthly fee.",
-    provider: businessRef,
-    areaServed: [
-      { "@type": "City", name: "Dubai" },
-      { "@type": "Country", name: "United Arab Emirates" },
-    ],
-    audience: {
-      "@type": "BusinessAudience",
-      audienceType:
-        "Growing SMEs, enterprises and multi-location businesses in the UAE",
-    },
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
+    audience: { audienceType: "Growing SMEs, enterprises and multi-location businesses in the UAE" },
+    catalog: {
       name: "Managed IT Services",
-      itemListElement: [
-        [
-          "24/7 Monitoring",
-          "System health checked continuously, so most issues are caught before users notice.",
-        ],
-        [
-          "Patching & Maintenance",
-          "Updates applied after hours to close gaps without disrupting work.",
-        ],
-        [
-          "Helpdesk & On-Site",
-          "Qualified engineers handle requests, remote first and on-site when needed.",
-        ],
-        [
-          "Cybersecurity Management",
-          "Firewalls, endpoints and email run together to detect and contain threats early.",
-        ],
-        [
-          "Vulnerability Management",
-          "Weak points found and closed on a schedule, not after an incident.",
-        ],
-        [
-          "Network & Connectivity",
-          "Stable connectivity across users, floors and branches.",
-        ],
-        [
-          "Microsoft 365 & Azure",
-          "Tenants set up, secured and managed for stable cost and performance.",
-        ],
-        [
-          "Identity & Access",
-          "Access is granted on a new hire's first day and removed on their last.",
-        ],
-        [
-          "Backup & Disaster Recovery",
-          "Backups verified daily and recovery tested, so restoring is routine.",
-        ],
-        [
-          "IT Strategy & vCIO",
-          "A dedicated vCIO aligns technology with business goals and budget.",
-        ],
-        [
-          "Reporting & Compliance",
-          "Clear monthly evidence of performance, incidents and security status.",
-        ],
-        [
-          "Asset & Lifecycle",
-          "Know what you own, what it costs and when it needs replacing.",
-        ],
-      ].map(([name, description]) => ({
-        "@type": "Offer",
-        itemOffered: { "@type": "Service", name, description },
-      })),
+      offers: offersFrom(sectionOfType(page.sections, "whats-included", "tagCards", PATH).items, (c) => c.title, (c) => c.description),
     },
-  },
+  }),
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",

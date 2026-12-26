@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { managedItMetadata, managedItJsonLd } from "@/app/components/ManagedIt/seo";
 import type { ManagedItSeo } from "@/app/components/ManagedIt/types";
 import { CANONICAL_SITE, canonicalUrl } from "@/app/components/common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { onCallItSupport as page } from "./data";
 
 // SEO for /oncall-it-support-dubai: head tags and JSON-LD. Page content is in ./data.ts.
@@ -77,6 +78,17 @@ const jsonLd: Record<string, unknown>[] = [
     "@id": `${PAGE_URL}#faq`,
     mainEntity: [], // filled from the visible FAQ
   },
+  // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+  serviceSchema({
+    path: "/oncall-it-support-dubai",
+    name: "On-Call IT Support in Dubai",
+    alternateName: "One-Time IT Support",
+    serviceType: "On-Call IT Support",
+    category: "Managed IT Services",
+    description:
+      "GS IT provides on-call IT support to businesses across the UAE, where an engineer assesses the issue and confirms the scope and cost before starting the fix.",
+    audience: { audienceType: "Businesses in Dubai and the UAE" },
+  }),
 ];
 
 export const onCallItSupportJsonLd = () => managedItJsonLd({ sections: page.sections, jsonLd });

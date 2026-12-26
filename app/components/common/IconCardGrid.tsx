@@ -76,7 +76,10 @@ export default function IconCardGrid({
   id,
 }: WhatWeOfferProps) {
   return (
-    <section id={id} className={`bg-white rounded-2xl py-82${id ? " scroll-mt-8" : ""}`}>
+    <section
+      id={id}
+      className={`bg-white rounded-2xl py-82${id ? " scroll-mt-8" : ""}`}
+    >
       <div className="container">
         <SectionHeader
           data={data}
@@ -134,22 +137,22 @@ export default function IconCardGrid({
         {data.cta?.title && <Cta items={data.cta} classcta="mt-52" />}
         {footertext && (
           <p className="text-18 text-paragraph mt-52">
-            Trusted by {portfolioFormatted.clients}+ UAE organizations to run their whole estate.
+            Trusted by {portfolioFormatted.clients}+ UAE organizations to run
+            their whole estate.
           </p>
         )}
 
         {data.ecosystemBadges && (
-          <div className="mt-[20px] flex flex-col items-stretch gap-4 rounded-[13px] bg-[#EEF5FF] p-4 lg:mt-[42px] 2xl:flex-row 2xl:items-center justify-between lg:gap-6 lg:rounded-[16px] lg:p-6">
-            <p className="text-24 font-medium text-primary ">
+          <div className="mt-[20px] flex flex-col items-start gap-4 rounded-[13px] bg-[#EEF5FF] p-4 lg:mt-[42px] lg:gap-6 lg:rounded-[16px] lg:p-6 md:flex-row md:items-center md:justify-between xl:gap-8">
+            <p className="text-24 font-medium text-primary xl:shrink-0">
               {data.ecosystemBadges.title}
             </p>
 
-            <div className="grid  grid-cols-2 gap-4 md:grid-cols-3 lg:flex lg:flex-1 lg:items-center lg:justify-between lg:gap-[clamp(22px,1.09vw,65.43px)] lg:max-w-[933px]">
+            {/* Logos grouped with an even gap; they wrap onto a new line on narrow screens */}
+            <div className="flex flex-wrap items-center gap-x-8 gap-y-4 md:gap-x-8 xl:flex-nowrap xl:gap-x-[clamp(20px,4.6875vw,90px)]">
               {data.ecosystemBadges.platforms.map((item) => (
-                <div
-                  className="flex min-w-0 items-center gap-1 lg:shrink-0 lg:gap-2"
-                  key={item.name}
-                >
+                <div className="flex shrink-0 items-center" key={item.name}>
+                  {/* Logo only; the platform name is carried by the alt text */}
                   <Image
                     src={item.icon}
                     width={42}
@@ -157,16 +160,11 @@ export default function IconCardGrid({
                     alt={item.name}
                     className="h-[32px] w-auto shrink-0 md:h-[36px] lg:h-[42px]"
                   />
-                  {/* Logo only below 430px; the name shows from 430px up (the logo's alt carries it) */}
-                  <span className="hidden text-16 whitespace-nowrap min-[430px]:inline lg:text-18" aria-hidden="true">
-                    {item.name}
-                  </span>
                 </div>
               ))}
             </div>
           </div>
         )}
-
 
         {data.footnote && (
           <p className="mt-6 text-[14px] leading-[1.6] text-textgray lg:mt-10 lg:text-[16px]">

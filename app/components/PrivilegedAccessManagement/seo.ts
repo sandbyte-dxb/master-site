@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { cyberMetadata, cyberJsonLd } from "@/app/components/CyberServices/metadata";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { section } from "@/app/components/CyberServices/section";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 import type { CyberSeo } from "@/app/components/CyberServices/types";
 import data from "./data";
 
@@ -72,4 +73,22 @@ const jsonLd: Record<string, unknown>[] = [
   },
 ];
 
-export const privilegedAccessManagementJsonLd = () => cyberJsonLd(jsonLd, section(data, "ia-faq", "faq").items);
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+const pamService = serviceSchema({
+  path: "/privileged-access-management-dubai",
+  name: "Privileged Access Management (PAM) Solutions in Dubai",
+  alternateName: "PAM Solutions Dubai",
+  serviceType: "Privileged Access Management (PAM)",
+  category: "Cybersecurity Services",
+  description:
+    "GS IT deploys privileged access management across the UAE, keeping admin passwords in a secure vault, giving admin rights only when needed and recording every privileged session.",
+  audience: { audienceType: "Businesses in Dubai and the UAE" },
+  catalog: {
+    name: "Privileged Access Management Services",
+    offers: offersFrom(section(data, "ia-solutions", "cards").items, (c) => c.title, (c) => c.text),
+  },
+});
+
+// The Service is added after cyberJsonLd, which points the page's other addresses at the staging site; its url stays the live address.
+export const privilegedAccessManagementJsonLd = () =>
+  JSON.stringify([...JSON.parse(cyberJsonLd(jsonLd, section(data, "ia-faq", "faq").items)), pamService]).replace(/</g, "\\u003c");

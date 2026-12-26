@@ -7,6 +7,7 @@ import {
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { data } from "../data/home-cctv-camera";
 
 // Head tags and JSON-LD for /home-cctv-camera, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -91,6 +92,17 @@ const blocks = withVisibleFaq(
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/home-cctv-camera",
+      name: "Home and Villa CCTV Installation in Dubai",
+      alternateName: "CCTV Camera for Home",
+      serviceType: "Home CCTV Installation",
+      category: "ELV and Physical Security",
+      description:
+        "GS IT installs home and villa CCTV cameras in Dubai for villas, townhouses and apartments, with night vision and live view on a phone.",
+      audience: { type: "Audience", audienceType: "Homeowners and residents of villas, townhouses and apartments" },
+    }),
   ],
   data.faq.faqData,
 );

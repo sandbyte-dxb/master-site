@@ -1,5 +1,7 @@
 import type { CyberSolutionPage } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema, offersFrom, sectionOfType } from "@/app/components/common/seo-schema/serviceSchema";
+import { dlpSolutions as content } from "./data";
 import { ROBOTS } from "../shared/network-security-shared";
 
 // SEO for /dlp-solutions: meta, OG/Twitter and schema. The page content stays in ./data.ts;
@@ -57,5 +59,20 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
       "@id": `${URL}#faq`,
       mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/dlp-solutions",
+      name: "Data Loss Prevention (DLP) Solutions in Dubai",
+      alternateName: "DLP Services in Dubai",
+      serviceType: "Data Loss Prevention (DLP)",
+      category: "Cybersecurity Services",
+      description:
+        "GS IT provides data loss prevention in Dubai across endpoints, email, cloud apps and networks, keeping sensitive data visible and controlled under one policy with tuning and audit-ready reporting.",
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+      catalog: {
+        name: "Data Loss Prevention Services",
+        offers: offersFrom(sectionOfType(content.sections, "offer", "flow", "/dlp-solutions").items, (c) => c.title, (c) => c.text),
+      },
+    }),
   ],
 };

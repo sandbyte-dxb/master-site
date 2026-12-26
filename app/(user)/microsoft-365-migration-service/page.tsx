@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import MicrosoftPage from "@/app/components/MicrosoftPage/Index";
 import { microsoftMetadata } from "@/app/components/MicrosoftPage/metadata";
 import { page as data } from "@/app/components/MicrosoftPage/data/microsoft-365-migration-service";
+import { m365MigrationService } from "@/app/components/MicrosoftPage/seo/microsoft-365-migration-service";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
@@ -31,7 +32,8 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 // The page's own schema from the handoff (IDs on the live domain); the FAQPage questions follow the visible FAQ
-const jsonLd = withVisibleFaq(data.jsonLd, data.faq.faqData);
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards
+const jsonLd = [...withVisibleFaq(data.jsonLd, data.faq.faqData), m365MigrationService];
 
 export default function Page() {
   return (

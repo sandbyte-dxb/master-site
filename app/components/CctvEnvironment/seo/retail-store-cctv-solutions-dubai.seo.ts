@@ -7,6 +7,7 @@ import {
 } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { data } from "../data/retail-store-cctv-solutions-dubai";
 
 // Head tags and JSON-LD for /retail-store-cctv-solutions-dubai, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -89,6 +90,17 @@ const blocks = withVisibleFaq(
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/retail-store-cctv-solutions-dubai",
+      name: "Retail Store CCTV Solutions in Dubai",
+      alternateName: "Retail CCTV Installation",
+      serviceType: "Retail CCTV Installation",
+      category: "ELV and Physical Security",
+      description:
+        "GS IT designs and installs retail CCTV in Dubai around each store's layout, transaction flow and compliance obligations, with POS integration, video analytics and remote viewing across branches.",
+      audience: { audienceType: "Shops, supermarkets and retail chains" },
+    }),
   ],
   data.faq.faqData,
 );

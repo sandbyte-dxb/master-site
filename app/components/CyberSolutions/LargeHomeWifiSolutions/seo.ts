@@ -7,6 +7,7 @@ import {
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { ROBOTS, ROUTES } from "../shared/it-infrastructure-shared";
 import { largeHomeWifiSolutions as page } from "./data";
 
@@ -100,6 +101,17 @@ const blocks = withVisibleFaq(
       "@id": `${URL}#faq`,
       url: URL,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/villa-wifi-solutions",
+      name: "Large Home and Villa Wi-Fi Solutions in Dubai",
+      alternateName: "Villa Wi-Fi",
+      serviceType: "Villa and Home Wi-Fi Installation",
+      category: "Wi-Fi and Wireless Services",
+      description:
+        "GS IT designs and installs Wi-Fi for villas and large homes across Dubai and the UAE, covering the signal survey, cabling and access point setup under one in-house team.",
+      audience: { type: "Audience", audienceType: "Owners and residents of villas and large homes" },
+    }),
   ],
   faq?.type === "faq" ? faq.items : [],
 );

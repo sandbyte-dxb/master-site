@@ -1,5 +1,6 @@
 import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { ROBOTS, SITE_NAME } from "../shared/it-infrastructure-shared";
 
 // SEO for /call-center-solutions: meta, OG/Twitter and schema, moved as-is from ./data.ts.
@@ -46,8 +47,20 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": `${SITE}/integrated-call-center-solutions#faq`,
+      // FAQ id on the live domain, at this page's own address
+      "@id": `${canonicalUrl("/call-center-solutions")}#faq`,
       mainEntity: [],
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/call-center-solutions",
+      name: "Call Center Solutions in Dubai",
+      alternateName: "Contact Centre Systems",
+      serviceType: "Call Center Systems",
+      category: "Business Communication Services",
+      description:
+        "GS IT sets up and supports call center solutions in Dubai, covering agent queues, omnichannel messaging, CRM integration, call recording and AI features.",
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+    }),
   ],
 };

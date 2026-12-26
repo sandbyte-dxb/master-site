@@ -1,5 +1,6 @@
 import type { EnvPageData } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/hotel-cctv-system-for-hospitality`;
@@ -33,6 +34,17 @@ export const data: EnvPageData = {
       "@id": `${URL}#faq`,
       url: URL,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/hotel-cctv-system-for-hospitality",
+      name: "Hotel and Hospitality CCTV Solutions in Dubai",
+      alternateName: "Hotel CCTV Systems",
+      serviceType: "Hotel CCTV Installation",
+      category: "ELV and Physical Security",
+      description:
+        "GS IT designs and installs SIRA-compliant hotel CCTV in Dubai for lobbies, entrances, parking, restaurants and back-of-house areas.",
+      audience: { audienceType: "Hotels and hospitality properties" },
+    }),
   ],
   bannerOverlayHideFrom: 1450, // no fade over the banner photo from 1400px up
   banner: {

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { villaCablingData } from "./data";
 
 // Head tags and JSON-LD for /villa-cabling, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -45,3 +46,18 @@ export async function villaCablingMetadata(): Promise<Metadata> {
 
 // FAQPage built from the visible FAQ. The ProfessionalService block is printed by the shared layout.
 export const villaCablingJsonLd = () => faqPageJsonLd(PATH, villaCablingData.faq.faqData);
+
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService).
+export const villaCablingService = serviceSchema({
+  path: "/villa-cabling",
+  name: "Villa Cabling in Dubai",
+  alternateName: "Home Network Cabling",
+  serviceType: "Villa and Home Network Cabling",
+  category: "Structured Cabling Services",
+  description:
+    "GS IT cables home networks in Dubai villas from one tidy cabinet to every room, every floor and the gate outside, in new villas and lived-in homes.",
+  audience: { type: "Audience", audienceType: "Villa owners and residents" },
+});
+
+export const villaCablingServiceJsonLd = () =>
+  JSON.stringify(villaCablingService).replace(/</g, "\\u003c");

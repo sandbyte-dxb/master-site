@@ -1,5 +1,7 @@
 import type { MicrosoftPageSeo } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema, offersFrom, sectionOfType } from "@/app/components/common/seo-schema/serviceSchema";
+import { page as content } from "../data/microsoft-partner-dubai";
 import { portfolioFormatted } from "@/app/components/common/data";
 
 // SEO for /microsoft-partner-dubai: meta, OG/Twitter and schema.
@@ -36,5 +38,21 @@ export const pageSeo: MicrosoftPageSeo = {
       "@id": `${URL}#faq`,
       url: URL,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    // Offers: the product family cards that link to their own page; the "older software" card (it opens the enquiry form) is left out
+    serviceSchema({
+      path: "/microsoft-partner-dubai",
+      name: "Microsoft Licensing, Migration and Support in Dubai",
+      alternateName: "Microsoft Partner in Dubai",
+      serviceType: "Microsoft Licensing and Support",
+      category: "Microsoft Services",
+      description:
+        "GS IT supplies Microsoft 365, Microsoft security and Azure to businesses in Dubai and across the UAE, covering licensing, migration, security setup and support after go-live.",
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+      catalog: {
+        name: "Microsoft Products and Services",
+        offers: offersFrom(sectionOfType(content.sections, "range", "families", "/microsoft-partner-dubai").data.data.filter((f) => f.link && !f.link.href.startsWith("#")), (c) => c.title, (c) => c.lead),
+      },
+    }),
   ],
 };
