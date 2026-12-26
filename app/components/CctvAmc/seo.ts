@@ -1,5 +1,6 @@
-import { CANONICAL_SITE, canonicalUrl } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
+import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
+import { maintenanceData, plansData } from "./data";
 
 // SEO for /cctv-amc-services-dubai: meta, OG/Twitter and schema. The page content stays in ./data.ts.
 // The share image comes from the banner (bannerShareImage in the page), and the FAQPage questions from the visible FAQ (withVisibleFaq in the page).
@@ -49,84 +50,18 @@ export const jsonLd: Record<string, unknown>[] = [
     url: URL,
   },
   // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
+  serviceSchema({
+    path: "/cctv-amc-services-dubai",
     name: "CCTV AMC and Maintenance Contracts in Dubai",
     alternateName: "CCTV Annual Maintenance Contract",
     serviceType: "CCTV Annual Maintenance Contract (AMC)",
     category: "ELV and Physical Security",
-    url: canonicalUrl("/cctv-amc-services-dubai"),
     description:
       "GS IT provides CCTV annual maintenance contracts in Dubai with scheduled preventive visits, repairs, DVR/NVR and recording checks and a written report after every visit.",
-    provider: businessRef,
-    areaServed: [
-      { "@type": "City", name: "Dubai" },
-      { "@type": "Country", name: "United Arab Emirates" },
-    ],
-    audience: {
-      "@type": "BusinessAudience",
-      audienceType: "Businesses in Dubai and the UAE",
-    },
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
+    audience: { audienceType: "Businesses in Dubai and the UAE" },
+    catalog: {
       name: "CCTV AMC Services",
-      itemListElement: [
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "CCTV preventive maintenance",
-            description:
-              "Scheduled camera servicing that keeps every camera clear and recording.",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "Recording & storage checks",
-            description:
-              "Makes sure footage is recorded, saved and easy to find.",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "DVR/NVR maintenance, network & power",
-            description:
-              "Keeps recorders, network links and power supplies reliable.",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "CCTV repair & troubleshooting",
-            description:
-              "We find and fix the problem when part of the system stops working.",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "Comprehensive AMC",
-            description:
-              "For businesses that want predictable annual costs for maintenance and covered repairs.",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "Non-Comprehensive AMC",
-            description:
-              "For businesses that prefer a lower annual fee and want to approve each replacement purchase.",
-          },
-        },
-      ],
+      offers: offersFrom([...maintenanceData.cards, ...plansData.plans], (c) => c.title, (c) => c.text),
     },
-  },
+  }),
 ];

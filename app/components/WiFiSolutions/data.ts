@@ -294,7 +294,7 @@ export const usecaseData = {
     id: "residential-buildings",
     titleLine1: "Villa & Large Home Wi-Fi Solutions",
     titleLine2: "",
-    description: "Professional AP installation for multi-floor villas, large homes, and outdoor spaces",
+    description: "Professional AP installation for multi-floor villas, large homes, and outdoor spaces.",
     image: "/assets/images/wi-fi-solutions/solution3.jpeg",
     highlighted: false,
     url: "/villa-wifi-solutions",

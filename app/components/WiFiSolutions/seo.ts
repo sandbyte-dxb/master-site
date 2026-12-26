@@ -4,7 +4,8 @@ import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { bannerData, faqHeaderData } from "./data";
-import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
+import { usecaseData } from "./data";
 
 // Head tags and JSON-LD for /wifi-solutions, from the SEO handoff (AGENTS.md "SEO files: one per page").
 // Visible page content, including the banner images and their alt text and the FAQs, stays in ./data.ts.
@@ -60,68 +61,20 @@ const blocks = withVisibleFaq(
       url: URL,
     },
     // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
+    serviceSchema({
+      path: "/wifi-solutions",
       name: "Business Wi-Fi Solutions in Dubai",
       alternateName: "Wi-Fi Installation in Dubai",
       serviceType: "Business Wi-Fi Design and Installation",
       category: "Wi-Fi and Wireless Services",
-      url: canonicalUrl("/wifi-solutions"),
       description:
         "GS IT designs, installs and supports secure, scalable Wi-Fi networks in Dubai and across the UAE for offices, campuses, villas and hotels, starting from an on-site survey.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType: "Offices, campuses, villas and hotels",
-      },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
+      audience: { audienceType: "Offices, campuses, villas and hotels" },
+      catalog: {
         name: "Wi-Fi Solutions",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Managed Wi-Fi Solutions",
-              description:
-                "Predictable monthly fee covers remote Wi-Fi monitoring and updates under a single SLA.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Enterprise & Campus Wi-Fi Solutions",
-              description:
-                "Unified infrastructure manages high-density traffic across large multi-floor campuses.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Villa & Large Home Wi-Fi Solutions",
-              description:
-                "Professional AP installation for multi-floor villas, large homes, and outdoor spaces.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Hotel & Hospitality Wi-Fi Solutions",
-              description:
-                "High-density coverage for guest rooms, lobbies, and events with branded portal access.",
-            },
-          },
-        ],
+        offers: offersFrom(usecaseData.cardsitem, (c) => `${c.titleLine1} ${c.titleLine2}`, (c) => c.description),
       },
-    },
+    }),
   ],
   faqHeaderData.faqData,
 );

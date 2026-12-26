@@ -12,12 +12,12 @@ import { bannerData, faqHeaderData } from "./data";
 const PATH = "/it-services-dubai";
 // Page URL and @ids on the live domain, same as the canonical
 const URL = canonicalUrl(PATH);
-const TITLE = "IT Services in Dubai | Business IT Services | GS IT";
+const TITLE = "IT Services in Dubai | Business IT Support | GS IT";
 const DESCRIPTION =
-  "GS IT provides professional IT services in Dubai, helping businesses improve operational efficiency, minimize downtime and maintain reliable IT infrastructure.";
-const OG_TITLE = "Complete IT Services for Dubai Businesses | GS IT";
+  "GS IT provides professional IT support & services in Dubai to help businesses reduce downtime, improve efficiency and maintain reliable IT infrastructure.";
+const OG_TITLE = "Business IT Support & Services in Dubai | GS IT";
 // Years come from the shared counter (14+ in 2026), so the text stays current
-const OG_DESCRIPTION = `One accountable team for IT support, maintenance, monitoring and office IT projects in Dubai, backed by written SLAs and ${portfolioData.years}+ years in the UAE.`;
+const OG_DESCRIPTION = `Get reliable IT support & services in Dubai, including proactive monitoring, maintenance and office IT projects, backed by written SLAs and ${portfolioData.years}+ years of experience.`;
 
 // Share image: the mobile banner, with its real size and type and the banner alt (common/bannerShareImage)
 export async function itServicesMetadata(): Promise<Metadata> {

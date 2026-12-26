@@ -1,7 +1,8 @@
 import type { CyberSolutionPage } from "../types";
-import { CANONICAL_SITE, canonicalUrl } from "@/app/components/common/site";
+import { CANONICAL_SITE } from "@/app/components/common/site";
 import { ROBOTS, SITE_NAME } from "../shared/network-security-shared";
-import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
+import { serviceSchema, offersFrom, sectionOfType } from "@/app/components/common/seo-schema/serviceSchema";
+import { cloudFirewall as content } from "./data";
 
 // SEO for /cloud-firewall: meta, OG/Twitter and schema. The page content stays in ./data.ts;
 // app/(user)/cloud-firewall/page.tsx joins the two.
@@ -66,113 +67,27 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
       mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
     },
     // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
+    serviceSchema({
+      path: "/cloud-firewall",
       name: "Cloud Firewall Solutions and Deployment in Dubai",
       alternateName: "Managed Cloud Firewall",
       serviceType: "Cloud Firewall Deployment and Management",
       category: "Cybersecurity Services",
-      url: canonicalUrl("/cloud-firewall"),
       description:
         "GS IT helps businesses in Dubai and across the UAE plan, deploy and manage cloud firewall protection across public, private, hybrid and multi-cloud environments.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType:
-          "Small and medium-sized businesses and enterprises running cloud workloads",
-      },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
+      audience: { audienceType: "Small and medium-sized businesses and enterprises running cloud workloads" },
+      catalog: {
         name: "Cloud Firewall Services",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Assessment & Rule Review",
-              description:
-                "Review cloud networks, exposed services, access rules and traffic flows to identify gaps and priorities.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Architecture & Sizing",
-              description:
-                "Select the deployment model, plan inspection paths and estimate capacity, resilience and licensing requirements.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Deployment & Configuration",
-              description:
-                "Configure the firewall, routing, access policies and agreed security features for your environment.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Migration & Testing",
-              description:
-                "Move policies and traffic in stages, test critical applications and maintain an agreed rollback plan.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Logging & Integration",
-              description:
-                "Configure supported traffic and threat logs, dashboards and integration with your monitoring tools.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Ongoing Management",
-              description:
-                "Provide policy changes, rule reviews and platform maintenance within an agreed support scope.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Virtual Firewall",
-              description:
-                "Firewall software runs on a virtual machine. The customer or service provider manages sizing, licensing, updates and policies. Suitable when deployment control and virtual appliance features are priorities.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Cloud-Native Firewall",
-              description:
-                "The cloud provider operates the firewall service infrastructure. Your team or GS IT configures policies, traffic inspection and monitoring. Capabilities and scaling depend on the service and tier.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Firewall as a Service (FWaaS)",
-              description:
-                "Firewall capabilities are delivered as a service. Some offerings focus on remote users and branches; others protect cloud workloads. Check where traffic is inspected and who manages each part.",
-            },
-          },
-        ],
+        offers: [
+      // the service cards, then the firewall-type cards, in page order
+      ...offersFrom(sectionOfType(content.sections, "cf-services", "grid", "/cloud-firewall").items, (c) => c.title, (c) => c.description),
+      ...offersFrom(
+        sectionOfType(content.sections, "cf-types", "choices", "/cloud-firewall").groups.flatMap((g) => g.items),
+        (c) => c.title,
+        (c) => c.text?.text ?? "",
+      ),
+    ],
       },
-    },
+    }),
   ],
 };

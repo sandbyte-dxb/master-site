@@ -1,10 +1,9 @@
 // Generated word for word from the design handoff (html/gsit-cybersecurity-handoff/pages/business-continuity-disaster-recovery-dubai.html).
 // Images: public/assets/images/business-continuity-disaster-recovery-dubai. Icons: lucide names where lucide has the same icon, otherwise the design's SVG.
 import type { CyberSolutionPage } from "../types";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { enquiryHref } from "@/app/components/common/Sections/enquiry";
-import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
 const SLUG = "business-continuity-disaster-recovery-dubai";
 const IMG = `/assets/images/${SLUG}`;
 const URL = `${SITE}/${SLUG}`;
@@ -387,7 +386,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
           },
           title: "Disaster Recovery as a Service (DRaaS)",
           paragraphs: [
-            "DRaaS gives you disaster recovery as a managed service. It suits businesses that don’t want to run their own secondary site or manage the full recovery setup in-house. Depending on your architecture and the agreed scope, GS IT can help with:",
+            "DRaaS gives you disaster recovery as a managed service. It suits businesses that don’t want to run their own secondary site or manage the full recovery setup in-house.",
           ],
           note: {
             label: "Best for:",
@@ -815,60 +814,6 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
       mainEntity: [],
-    },
-    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      name: "Business Continuity and Disaster Recovery Solutions in Dubai",
-      alternateName: "BCDR Solutions",
-      serviceType: "Business Continuity and Disaster Recovery",
-      category: "Data Protection and Recovery",
-      url: canonicalUrl("/business-continuity-disaster-recovery-dubai"),
-      description:
-        "GS IT provides business continuity and disaster recovery solutions in Dubai, covering continuity planning, IT disaster recovery and disaster recovery as a service (DRaaS).",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType: "Businesses in Dubai and the UAE",
-      },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Business Continuity and Disaster Recovery Services",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Business Continuity Planning (BCP) Services",
-              description:
-                "A business continuity plan tells your team how to keep essential work going during a disruption. We identify your critical business functions, assess operational risks and put clear procedures in place.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Disaster Recovery Solutions",
-              description:
-                "Disaster recovery gets your critical IT systems, applications and data back after an infrastructure failure, cyber incident or other disruption. GS IT designs and implements recovery across on-premises, cloud and hybrid environments.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Disaster Recovery as a Service (DRaaS)",
-              description:
-                "DRaaS gives you disaster recovery as a managed service. It suits businesses that don’t want to run their own secondary site or manage the full recovery setup in-house.",
-            },
-          },
-        ],
-      },
     },
   ],
 };

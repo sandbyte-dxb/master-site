@@ -3,6 +3,7 @@ import Index from "@/app/components/CyberSolutions/BusinessContinuityDisasterRec
 import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { businessContinuityDisasterRecovery as data } from "@/app/components/CyberSolutions/BusinessContinuityDisasterRecoveryDubai/data";
+import { bcdrServiceJsonLd } from "@/app/components/CyberSolutions/BusinessContinuityDisasterRecoveryDubai/service";
 
 const base = solutionMetadata(data);
 const s = data.seo;
@@ -21,7 +22,11 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#114a9f" };
 
 const page = () => (
-  <Index />
+  <>
+    {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards */}
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: bcdrServiceJsonLd() }} />
+    <Index />
+  </>
 );
 
 export default page;
