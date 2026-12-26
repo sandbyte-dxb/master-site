@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { wifiCablingData } from "./data";
 
 // Head tags and JSON-LD for /wifi-cabling, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -45,3 +46,18 @@ export async function wifiCablingMetadata(): Promise<Metadata> {
 
 // FAQPage built from the visible FAQ. The ProfessionalService block is printed by the shared layout.
 export const wifiCablingJsonLd = () => faqPageJsonLd(PATH, wifiCablingData.faq.faqData);
+
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService).
+export const wifiCablingService = serviceSchema({
+  path: "/wifi-cabling",
+  name: "Wi-Fi Cabling in Dubai",
+  alternateName: "Access Point Cabling",
+  serviceType: "Wi-Fi Cabling",
+  category: "Structured Cabling Services",
+  description:
+    "GS IT installs the wired connections behind business Wi-Fi in Dubai, covering access-point cable routes, copper links, PoE-ready network infrastructure and fiber uplinks where required.",
+  audience: { audienceType: "Businesses in Dubai and the UAE" },
+});
+
+export const wifiCablingServiceJsonLd = () =>
+  JSON.stringify(wifiCablingService).replace(/</g, "\\u003c");

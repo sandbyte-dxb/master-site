@@ -1,6 +1,7 @@
 // Generated word for word from the design handoff (ai-46 ganesh gsit-managed-it-handoff/pages/24-7-it-monitoring-noc-dubai.html).
 import type { ManagedItPage } from "@/app/components/ManagedIt/types";
 import { SITE } from "@/app/components/common/site";
+import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
 import {
   portfolioData,
   portfolioFormatted,
@@ -36,7 +37,7 @@ const FAQS = [
   {
     question: "Is your IT monitoring really 24/7?",
     answer:
-      "Yes. GS IT runs its own NOC, staffed by engineers 24/7, including weekends and UAE public holidays, depending on the terms of your active contract. Your proposal sets out who is contacted for each priority.",
+      "Yes. GS IT runs its own NOC, staffed by engineers 24/7, including weekends and UAE public holidays. The hours we cover for you are set in your contract. Your proposal sets out who is contacted for each priority.",
   },
   {
     question: "Who runs the NOC?",
@@ -208,7 +209,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
         highlightLast: 4,
         paragraphs: [
           {
-            text: "Most businesses overlook minor issues such as a failed backup, a disk running out of space or an internet connection that drops in the evenings. Left unchecked, these warning signs can turn into failures that disrupt daily operations. GS IT’s NOC watches for the signals that come before an outage, so an engineer on shift is already working on the cause while your team is still at their desks.",
+            text: "Many businesses overlook minor issues such as a failed backup, a disk running out of space or an internet connection that drops in the evenings. Left unchecked, these warning signs can turn into failures that disrupt daily operations. GS IT’s NOC watches for the signals that come before an outage, so an engineer on shift is already working on the cause while your team is still at their desks.",
           },
           {
             text: "Our IT infrastructure monitoring spans network, servers, backups, cloud and business applications, with CCTV, access control and meeting room devices available as add-ons. Alerts go straight to engineers who can act on them.",
@@ -577,7 +578,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
             icon: '<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"></path> <path d="M12 9v4"></path> <path d="M12 17h.01"></path>',
             title: "P2 · High",
             description:
-              "A key service is degraded or one site is affected. Handled immediately after any open P1 incidents, with regular updates to your contacts.",
+              "A key service is degraded or one site is partly affected. Handled immediately after any open P1 incidents, with regular updates to your contacts.",
             gradient: GRADIENTS[1],
           },
           {
@@ -783,7 +784,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
           icon: '<circle cx="8" cy="21" r="1"></circle> <circle cx="19" cy="21" r="1"></circle> <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>',
           title: "Retail & Hospitality",
           description:
-            "Store networks, POS connectivity and guest Wi-Fi watched through business hours.",
+            "Store networks, POS connectivity and guest Wi-Fi watched day and night.",
           gradient: GRADIENTS[1],
         },
         {
@@ -886,7 +887,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
         heading: "Monitoring Backed by\nEngineers Who Resolve Issues",
         highlightLast: 4,
         subhead:
-          "Your alerts are handled in GS IT’s own network operations center, backed by 100+ certified engineers who also design, install and support networks, servers, cloud, AV and ELV systems for businesses across the UAE.",
+          "Your alerts are handled in GS IT’s own network operations center, backed by 100+ engineers across specialist teams that design, install and support networks, servers, cloud, AV and ELV systems for businesses across the UAE.",
       },
       // Icons are Lucide names matching the handoff's inline SVGs
       teams: [
@@ -1101,11 +1102,8 @@ export const it247MonitoringNocDubai: ManagedItPage = {
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${SITE}${PATH}#faq`,
-      mainEntity: FAQS.map((f) => ({
-        "@type": "Question",
-        name: f.question,
-        acceptedAnswer: { "@type": "Answer", text: f.answer },
-      })),
+      // Questions and answers follow the visible FAQ
+      mainEntity: faqQuestions(FAQS),
     },
   ],
 };

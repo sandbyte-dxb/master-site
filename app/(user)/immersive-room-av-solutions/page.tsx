@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Index from "@/app/components/ImmersiveRoomSolutions/Index";
 import immersiveRoomData from "@/app/components/ImmersiveRoomSolutions/data.json";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { immersiveRoomServiceJsonLd } from "@/app/components/ImmersiveRoomSolutions/seo";
 
 const pageUrl = `${SITE}/immersive-room-av-solutions`;
 const ogImage =
@@ -59,6 +60,8 @@ const page = async () => {
                     __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
                 }}
             />
+            {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc */}
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: immersiveRoomServiceJsonLd() }} />
             <Index />
         </>
     );

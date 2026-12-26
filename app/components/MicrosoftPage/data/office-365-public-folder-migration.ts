@@ -2,6 +2,7 @@ import { portfolioData, portfolioFormatted } from "@/app/components/common/data"
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/office-365-public-folder-migration`;
@@ -62,6 +63,17 @@ export const page: MicrosoftPageData = {
         },
       ],
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/office-365-public-folder-migration",
+      name: "Public Folder Migration to Exchange Online in Dubai",
+      alternateName: "Office 365 Public Folder Migration",
+      serviceType: "Public Folder Migration",
+      category: "Microsoft Services",
+      description:
+        "GS IT moves Exchange public folders to Exchange Online or Microsoft 365 Groups in Dubai, keeps their permissions and plans the final switch outside working hours.",
+      audience: { audienceType: "Businesses with Exchange public folders" },
+    }),
   ],
   // heroOverlayHideFrom:1500,
   heroPhoto: true, // full-width photo banner (was a framed illustration)

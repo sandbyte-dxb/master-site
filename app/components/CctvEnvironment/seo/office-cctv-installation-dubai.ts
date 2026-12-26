@@ -1,6 +1,7 @@
 import type { EnvPageSeo } from "../types";
 import { BANNER_ALT } from "../data/office-cctv-installation-dubai";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/office-cctv-installation-dubai`;
@@ -31,5 +32,16 @@ export const pageSeo: EnvPageSeo = {
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/office-cctv-installation-dubai",
+      name: "Office CCTV Installation in Dubai",
+      alternateName: "Office CCTV Systems",
+      serviceType: "Office CCTV Installation",
+      category: "ELV and Physical Security",
+      description:
+        "GS IT designs and installs office CCTV in Dubai around the security needs of each workplace, with site surveys, camera placement, secure remote viewing and ongoing maintenance.",
+      audience: { audienceType: "Offices and workplaces" },
+    }),
   ]
 };

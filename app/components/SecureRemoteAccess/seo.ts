@@ -4,6 +4,7 @@ import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { section } from "@/app/components/CyberServices/section";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 import data from "./data";
 
 // SEO for /secure-remote-access-dubai: head tags and JSON-LD, from the SEO handoff. Page content is in ./data.ts.
@@ -49,7 +50,7 @@ export async function secureRemoteAccessMetadata(): Promise<Metadata> {
 
 export const secureRemoteAccessViewport: Viewport = { themeColor: "#114a9f" };
 
-// Breadcrumb (hidden site-wide) and FAQPage. The business is the shared ProfessionalService block, printed by the layout.
+// Breadcrumb (hidden site-wide) and FAQPage; the Service block is below. The business is the shared ProfessionalService block, printed by the layout.
 const blocks: Record<string, unknown>[] = [
   {
     "@context": "https://schema.org",
@@ -69,5 +70,22 @@ const blocks: Record<string, unknown>[] = [
   },
 ];
 
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+// Offers: the visible cards of the section with id "ia-solutions", so editing those cards updates the schema too.
+const secureRemoteAccessService = serviceSchema({
+  path: "/secure-remote-access-dubai",
+  name: "Secure Remote Access (VPN and ZTNA) Solutions in Dubai",
+  alternateName: "Business VPN and Zero Trust Network Access",
+  serviceType: "Secure Remote Access",
+  category: "Cybersecurity Services",
+  description:
+    "GS IT sets up secure remote access for businesses across the UAE, using a business VPN, zero trust network access (ZTNA) or both, with every device checked first.",
+  audience: { audienceType: "Businesses in Dubai and the UAE" },
+  catalog: {
+    name: "Secure Remote Access Solutions",
+    offers: offersFrom(section(data, "ia-solutions", "cards").items, (c) => c.title, (c) => c.text),
+  },
+});
+
 export const secureRemoteAccessJsonLd = () =>
-  JSON.stringify(withVisibleFaq(blocks, section(data, "ia-faq", "faq").items), schemaFilter).replace(/</g, "\\u003c");
+  JSON.stringify([...withVisibleFaq(blocks, section(data, "ia-faq", "faq").items), secureRemoteAccessService], schemaFilter).replace(/</g, "\\u003c");

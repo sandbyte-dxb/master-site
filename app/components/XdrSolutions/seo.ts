@@ -4,6 +4,7 @@ import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { section } from "@/app/components/CyberServices/section";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import data from "./data";
 
 // SEO for /xdr-solutions-dubai: head tags and JSON-LD, from the SEO handoff. Page content is in ./data.ts.
@@ -44,7 +45,7 @@ export async function xdrSolutionsMetadata(): Promise<Metadata> {
   };
 }
 
-// Breadcrumb (hidden site-wide) and FAQPage. The business is the shared ProfessionalService block, printed by the layout.
+// Breadcrumb (hidden site-wide) and FAQPage; the Service block is below. The business is the shared ProfessionalService block, printed by the layout.
 const blocks: Record<string, unknown>[] = [
   {
     "@context": "https://schema.org",
@@ -64,5 +65,17 @@ const blocks: Record<string, unknown>[] = [
   },
 ];
 
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+const xdrService = serviceSchema({
+  path: "/xdr-solutions-dubai",
+  name: "XDR Solutions in Dubai",
+  alternateName: "Extended Detection and Response",
+  serviceType: "Extended Detection and Response (XDR)",
+  category: "Cybersecurity Services",
+  description:
+    "GS IT provides XDR solutions in Dubai for connected threat detection and response, helping businesses connect security signals, investigate incidents and coordinate response.",
+  audience: { audienceType: "Businesses in Dubai and the UAE" },
+});
+
 export const xdrSolutionsJsonLd = () =>
-  JSON.stringify(withVisibleFaq(blocks, section(data, "xd-faq", "faq").items), schemaFilter).replace(/</g, "\\u003c");
+  JSON.stringify([...withVisibleFaq(blocks, section(data, "xd-faq", "faq").items), xdrService], schemaFilter).replace(/</g, "\\u003c");

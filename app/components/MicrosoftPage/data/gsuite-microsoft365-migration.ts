@@ -1,6 +1,7 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 export const page: MicrosoftPageData = {
   slug: "gsuite-microsoft365-migration",
@@ -52,6 +53,17 @@ export const page: MicrosoftPageData = {
         }
       ]
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/gsuite-microsoft365-migration",
+      name: "Google Workspace to Microsoft 365 Migration in Dubai",
+      alternateName: "G Suite to Microsoft 365 Migration",
+      serviceType: "Google Workspace to Microsoft 365 Migration",
+      category: "Microsoft Services",
+      description:
+        "GS IT moves businesses in Dubai and across the UAE from Google Workspace to Microsoft 365, covering Gmail, calendars, contacts and Google Drive, with the final switch outside working hours.",
+      audience: { audienceType: "Businesses using Google Workspace" },
+    }),
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   heroOverlay: true, // white fade on the left, behind the copy

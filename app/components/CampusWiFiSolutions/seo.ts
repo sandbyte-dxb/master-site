@@ -3,7 +3,8 @@ import { canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
-import { bannerData, faqHeaderData } from "./data";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
+import { bannerData, faqHeaderData, WifiServicesData } from "./data";
 
 // Head tags and JSON-LD for /enterprise-wifi-solutions, from the SEO handoff (AGENTS.md "SEO files: one per page").
 // Visible page content, including the banner images and their alt text and the FAQs, stays in ./data.ts.
@@ -56,6 +57,21 @@ const blocks = withVisibleFaq(
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/enterprise-wifi-solutions",
+      name: "Enterprise and Campus Wi-Fi Solutions in Dubai",
+      alternateName: "Campus Wi-Fi Solutions",
+      serviceType: "Enterprise and Campus Wi-Fi",
+      category: "Wi-Fi and Wireless Services",
+      description:
+        "GS IT surveys, designs and installs enterprise and campus Wi-Fi for organizations running large multi-building sites across Dubai and the UAE.",
+      audience: { audienceType: "Organizations running large multi-building sites in the UAE" },
+      catalog: {
+        name: "Enterprise and Campus Wi-Fi Services",
+        offers: offersFrom(WifiServicesData.items, (c) => c.title, (c) => c.description),
+      },
+    }),
   ],
   faqHeaderData.faqData,
 );

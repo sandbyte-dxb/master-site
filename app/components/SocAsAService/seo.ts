@@ -4,6 +4,7 @@ import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { section } from "@/app/components/CyberServices/section";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 import data from "./data";
 
 // SEO for /soc-as-a-service: head tags and JSON-LD, from the SEO handoff. Page content is in ./data.ts.
@@ -45,7 +46,7 @@ export async function socAsAServiceMetadata(): Promise<Metadata> {
   };
 }
 
-// Breadcrumb (hidden site-wide) and FAQPage. The business is the shared ProfessionalService block, printed by the layout.
+// Breadcrumb (hidden site-wide) and FAQPage; the Service block is below. The business is the shared ProfessionalService block, printed by the layout.
 const blocks: Record<string, unknown>[] = [
   {
     "@context": "https://schema.org",
@@ -65,5 +66,22 @@ const blocks: Record<string, unknown>[] = [
   },
 ];
 
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+// Offers: the visible cards of the section with id "sm-services", so editing those cards updates the schema too.
+const socService = serviceSchema({
+  path: "/soc-as-a-service",
+  name: "Managed SOC and MDR Services in Dubai",
+  alternateName: "SOC as a Service",
+  serviceType: "Managed SOC and Managed Detection and Response (MDR)",
+  category: "Cybersecurity Services",
+  description:
+    "GS IT provides managed Security Operations Center (SOC) and Managed Detection and Response (MDR) services in Dubai, covering security monitoring, threat investigation, threat hunting and incident response support.",
+  audience: { audienceType: "Businesses in Dubai and the UAE" },
+  catalog: {
+    name: "Managed SOC and MDR Services",
+    offers: offersFrom(section(data, "sm-services", "cards").items, (c) => c.title, (c) => c.text),
+  },
+});
+
 export const socAsAServiceJsonLd = () =>
-  JSON.stringify(withVisibleFaq(blocks, section(data, "sm-faq", "faq").items), schemaFilter).replace(/</g, "\\u003c");
+  JSON.stringify([...withVisibleFaq(blocks, section(data, "sm-faq", "faq").items), socService], schemaFilter).replace(/</g, "\\u003c");

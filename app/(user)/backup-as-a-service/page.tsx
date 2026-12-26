@@ -3,6 +3,7 @@ import Index from "@/app/components/CyberSolutions/BackupAsAService/Index";
 import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { backupAsAService } from "@/app/components/CyberSolutions/BackupAsAService/data";
+import { backupServiceJsonLd } from "@/app/components/CyberSolutions/BackupAsAService/service";
 
 const base = solutionMetadata(backupAsAService);
 const s = backupAsAService.seo;
@@ -21,7 +22,11 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#114a9f" };
 
 const page = () => (
-  <Index />
+  <>
+    {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards */}
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: backupServiceJsonLd() }} />
+    <Index />
+  </>
 );
 
 export default page;

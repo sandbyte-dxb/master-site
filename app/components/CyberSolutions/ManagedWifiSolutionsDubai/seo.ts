@@ -7,6 +7,7 @@ import {
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { ROBOTS, ROUTES } from "../shared/it-infrastructure-shared";
 import { managedWifiSolutionsDubai as page } from "./data";
 
@@ -100,6 +101,17 @@ const blocks = withVisibleFaq(
       "@id": `${URL}#faq`,
       url: URL,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/managed-wifi-solutions-dubai",
+      name: "Managed Wi-Fi Solutions in Dubai",
+      alternateName: "Managed Wi-Fi Services",
+      serviceType: "Managed Wi-Fi",
+      category: "Wi-Fi and Wireless Services",
+      description:
+        "GS IT surveys, designs, deploys and monitors managed Wi-Fi for businesses in Dubai, giving employees, guests and operational systems secure, consistent coverage under a structured SLA.",
+      audience: { audienceType: "Offices, hotels, retail and warehouses" },
+    }),
   ],
   faq?.type === "faq" ? faq.items : [],
 );

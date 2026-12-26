@@ -1,6 +1,7 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-365-pricing-plans",
@@ -46,6 +47,17 @@ export const page: MicrosoftPageData = {
         }
       ]
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/microsoft-365-pricing-plans",
+      name: "Microsoft 365 Licensing and Plan Advice in Dubai",
+      alternateName: "Microsoft 365 Pricing and Plans",
+      serviceType: "Microsoft 365 Licensing",
+      category: "Microsoft Services",
+      description:
+        "GS IT helps UAE businesses compare Microsoft 365 Business and Enterprise plans, understand per-user pricing and choose the plan that fits before asking for a quote.",
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+    }),
   ],
   heroOverlay: true, // white fade on the left, behind the copy
   heroPhoto: true, // full-width photo banner (was a framed illustration)

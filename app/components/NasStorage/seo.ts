@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { bannerData, faqHeaderData } from "./data";
+import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
+import { bannerData, faqHeaderData, servicesData } from "./data";
 
 // Head tags and JSON-LD for /nas-solutions, from the SEO handoff (AGENTS.md "SEO files: one per page").
 // Visible page content, including the banner images and their alt text and the FAQs, stays in ./data.ts.
@@ -44,5 +45,31 @@ export async function nasStorageMetadata(): Promise<Metadata> {
   };
 }
 
-// FAQPage built from the visible FAQ. The ProfessionalService block is printed by the shared layout.
-export const nasStorageJsonLd = () => faqPageJsonLd(PATH, faqHeaderData.faqData);
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService).
+// Offers: the visible "Storage Systems We Supply & Deploy" cards.
+const nasService = serviceSchema({
+  path: PATH,
+  name: "NAS Solutions in Dubai",
+  alternateName: "Network-Attached Storage (NAS)",
+  serviceType: "NAS Supply and Installation",
+  category: "IT Infrastructure Services",
+  description:
+    "GS IT supplies and deploys NAS storage in Dubai, scoped on site and configured to each workload, from a single-site shared drive to a multi-site replicated storage environment.",
+  audience: { audienceType: "Businesses in Dubai and the UAE" },
+  catalog: {
+    name: "NAS Solutions",
+    offers: offersFrom(servicesData.servicesData, (c) => c.title, (c) => c.description),
+  },
+});
+
+// FAQPage built from the visible FAQ, then the Service. The ProfessionalService block is printed by the shared layout.
+export const nasStorageJsonLd = () =>
+  JSON.stringify([
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${URL}#faq`,
+      mainEntity: faqQuestions(faqHeaderData.faqData),
+    },
+    nasService,
+  ]).replace(/</g, "\\u003c");

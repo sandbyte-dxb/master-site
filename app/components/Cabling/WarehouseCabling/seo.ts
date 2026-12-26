@@ -3,6 +3,7 @@ import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import { warehouseCablingData } from "./data";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Head tags and JSON-LD for /warehouse-cabling, from the SEO handoff (AGENTS.md "SEO files: one per page").
 // Visible page content, including the banner images and their alt text and the FAQs, stays in ./data.ts.
@@ -45,3 +46,18 @@ export async function warehouseCablingMetadata(): Promise<Metadata> {
 
 // FAQPage built from the visible FAQ. The ProfessionalService block is printed by the shared layout.
 export const warehouseCablingJsonLd = () => faqPageJsonLd(PATH, warehouseCablingData.faq.faqData);
+
+// Service schema for /warehouse-cabling, from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService).
+export const warehouseCablingService = serviceSchema({
+  path: "/warehouse-cabling",
+  name: "Warehouse Cabling in Dubai",
+  alternateName: "Warehouse Network Cabling",
+  serviceType: "Warehouse Cabling",
+  category: "Structured Cabling Services",
+  description:
+    "GS IT cables warehouses and distribution centers in Dubai for Wi-Fi, scanners, dock readers, cameras and sensors, planned around racking, roof height and live operations.",
+  audience: { audienceType: "Warehouses and distribution centers" },
+});
+
+export const warehouseCablingServiceJsonLd = () =>
+  JSON.stringify(warehouseCablingService).replace(/</g, "\\u003c");

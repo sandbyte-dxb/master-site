@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { bannerData, faqHeaderData } from "./data";
+import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
+import { bannerData, faqHeaderData, servicesData, serverChoicesData } from "./data";
 
 // Head tags and JSON-LD for /server-and-storage, from the SEO handoff (AGENTS.md "SEO files: one per page").
 // Visible page content, including the banner images and their alt text and the FAQs, stays in ./data.ts.
@@ -44,5 +45,35 @@ export async function serverStorageMetadata(): Promise<Metadata> {
   };
 }
 
-// FAQPage built from the visible FAQ. The ProfessionalService block is printed by the shared layout.
-export const serverStorageJsonLd = () => faqPageJsonLd(PATH, faqHeaderData.faqData);
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService).
+// Offers: the visible "What we offer" cards with the AMC card under them, then the storage cards of "Data Management".
+const serverStorageService = serviceSchema({
+  path: PATH,
+  name: "Server and Storage Solutions in Dubai",
+  alternateName: "Server and Storage Infrastructure",
+  serviceType: "Server and Storage Installation",
+  category: "IT Infrastructure Services",
+  description:
+    "GS IT assesses, delivers and supports server and storage infrastructure across the UAE, handling hardware sizing, installation, network integration and ongoing support.",
+  audience: { audienceType: "Businesses in Dubai and the UAE" },
+  catalog: {
+    name: "Server and Storage Solutions",
+    offers: offersFrom(
+      [...servicesData.servicesData, servicesData.cta, ...serverChoicesData.items.filter((c) => c.type === "card")],
+      (c) => c.title,
+      (c) => c.description ?? "",
+    ),
+  },
+});
+
+// FAQPage built from the visible FAQ, then the Service. The ProfessionalService block is printed by the shared layout.
+export const serverStorageJsonLd = () =>
+  JSON.stringify([
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${URL}#faq`,
+      mainEntity: faqQuestions(faqHeaderData.faqData),
+    },
+    serverStorageService,
+  ]).replace(/</g, "\\u003c");

@@ -4,6 +4,7 @@ import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { section } from "@/app/components/CyberServices/section";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 import data from "./data";
 
 // SEO for /privileged-access-management-dubai: head tags and JSON-LD, from the SEO handoff. Page content is in ./data.ts.
@@ -49,7 +50,7 @@ export async function privilegedAccessManagementMetadata(): Promise<Metadata> {
 
 export const privilegedAccessManagementViewport: Viewport = { themeColor: "#114a9f" };
 
-// Breadcrumb (hidden site-wide) and FAQPage. The business is the shared ProfessionalService block, printed by the layout.
+// Breadcrumb (hidden site-wide) and FAQPage; the Service block is below. The business is the shared ProfessionalService block, printed by the layout.
 const blocks: Record<string, unknown>[] = [
   {
     "@context": "https://schema.org",
@@ -69,5 +70,21 @@ const blocks: Record<string, unknown>[] = [
   },
 ];
 
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+const pamService = serviceSchema({
+  path: "/privileged-access-management-dubai",
+  name: "Privileged Access Management (PAM) Solutions in Dubai",
+  alternateName: "PAM Solutions Dubai",
+  serviceType: "Privileged Access Management (PAM)",
+  category: "Cybersecurity Services",
+  description:
+    "GS IT deploys privileged access management across the UAE, keeping admin passwords in a secure vault, giving admin rights only when needed and recording every privileged session.",
+  audience: { audienceType: "Businesses in Dubai and the UAE" },
+  catalog: {
+    name: "Privileged Access Management Services",
+    offers: offersFrom(section(data, "ia-solutions", "cards").items, (c) => c.title, (c) => c.text),
+  },
+});
+
 export const privilegedAccessManagementJsonLd = () =>
-  JSON.stringify(withVisibleFaq(blocks, section(data, "ia-faq", "faq").items), schemaFilter).replace(/</g, "\\u003c");
+  JSON.stringify([...withVisibleFaq(blocks, section(data, "ia-faq", "faq").items), pamService], schemaFilter).replace(/</g, "\\u003c");

@@ -4,6 +4,7 @@ import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { bannerData, faqHeaderData } from "@/app/components/ResidentItEngineerAmc/data";
+import { residentEngineerService } from "@/app/components/ResidentItEngineerAmc/seo";
 
 // og:url on the live domain, same as the canonical
 const URL = canonicalUrl("/resident-it-engineer-amc");
@@ -52,6 +53,8 @@ const jsonLd = [
       acceptedAnswer: { "@type": "Answer", text: faq.answer },
     })),
   },
+  // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc
+  residentEngineerService,
 ];
 
 const page = () => (

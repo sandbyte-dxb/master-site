@@ -1,6 +1,7 @@
 import type { EnvPageSeo } from "../types";
 import { BANNER_ALT } from "../data/temporary-site-surveillance-cctv";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/temporary-site-surveillance-cctv`;
@@ -32,5 +33,16 @@ export const pageSeo: EnvPageSeo = {
       "@id": `${URL}#faq`,
       url: URL,
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/temporary-site-surveillance-cctv",
+      name: "Temporary Site CCTV Solutions in Dubai",
+      alternateName: "Temporary CCTV",
+      serviceType: "Temporary CCTV Installation",
+      category: "ELV and Physical Security",
+      description:
+        "GS IT deploys temporary CCTV in Dubai for construction sites, events, exhibitions and remote worksites, with flexible power and remote viewing.",
+      audience: { audienceType: "Construction sites, events, exhibitions and remote worksites" },
+    }),
   ]
 };

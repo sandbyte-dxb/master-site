@@ -6,6 +6,7 @@ import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
 import { sectionOfType } from "@/app/components/common/seo-schema/serviceSchema";
 import { ROBOTS } from "../shared/it-infrastructure-shared";
 import { virtualization } from "./data";
+import { virtualizationService } from "./service";
 
 // Head tags and JSON-LD for /virtualization, from the SEO handoff (AGENTS.md "SEO files: one per page").
 // Visible page content, including the banner images and their alt text and the FAQs, stays in ./data.ts.
@@ -71,6 +72,8 @@ export const virtualizationJsonLd = () =>
         "@type": "FAQPage",
         mainEntity: faqQuestions(sectionOfType(virtualization.sections, "faq", "faq", PATH).items),
       },
+      // Service schema, offers read from the visible cards (./service.ts)
+      virtualizationService,
     ],
     schemaFilter,
   ).replace(/</g, "\\u003c");

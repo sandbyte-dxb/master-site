@@ -7,6 +7,7 @@ import {
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { ROUTES } from "../shared/it-infrastructure-shared";
 import { hospitalityWifiSolutions as page } from "./data";
 
@@ -99,6 +100,17 @@ const blocks = withVisibleFaq(
       "@context": "https://schema.org",
       "@type": "FAQPage",
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/hospitality-wifi-solutions",
+      name: "Wi-Fi for Hotels and Resorts in Dubai",
+      alternateName: "Hotel Wi-Fi Solutions",
+      serviceType: "Hospitality Wi-Fi",
+      category: "Wi-Fi and Wireless Services",
+      description:
+        "GS IT designs, installs and supports Wi-Fi for hotels, resorts and serviced apartments across the UAE, covering guest, staff and event networks.",
+      audience: { audienceType: "Hotels, resorts and serviced apartments" },
+    }),
   ],
   faq?.type === "faq" ? faq.items : [],
 );

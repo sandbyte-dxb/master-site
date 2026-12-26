@@ -3,6 +3,7 @@ import Index from "../../components/RoomBookingScheduling/Index";
 import { canonicalUrl } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import { faqHeaderData } from "@/app/components/RoomBookingScheduling/data";
+import { roomBookingServiceJsonLd } from "@/app/components/RoomBookingScheduling/seo";
 
 // Same metadata the CMS page had: its SEO fields were empty, so only the page name is used as the title
 // and the descriptions stay empty (no fallback to the site-wide default description).
@@ -32,6 +33,8 @@ const page = async () => {
           ),
         }}
       />
+      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: roomBookingServiceJsonLd() }} />
       <Index />
     </>
   );
