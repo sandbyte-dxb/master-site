@@ -1,29 +1,14 @@
-import type { Metadata } from "next";
-import Index from "../../components/ServerAndStorage/Index";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/ServerAndStorage/data";
-import { serverStorageServiceJsonLd } from "@/app/components/ServerAndStorage/seo";
+import Index from "@/app/components/ServerAndStorage/Index";
+import { serverStorageJsonLd, serverStorageMetadata } from "@/app/components/ServerAndStorage/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/server-and-storage") },
-};
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts)
+export const generateMetadata = serverStorageMetadata;
 
-const page = async () => {
+export default function Page() {
   return (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd("/server-and-storage", faqHeaderData.faqData),
-        }}
-      />
-      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serverStorageServiceJsonLd() }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serverStorageJsonLd() }} />
       <Index />
     </>
   );
-};
-
-export default page;
+}

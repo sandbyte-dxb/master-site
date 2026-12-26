@@ -5,8 +5,9 @@ export const bannerData = {
   tag: "NAS Storage Solutions · Dubai, UAE · Since 2013",
   heading: "High-Speed, Secure \n Data Access Via NAS in Dubai ",
   highlightLast: 6,
-  description: "Every NAS storage installation GS IT handle is scoped on site, configured to your workload, and backed by on-demand dedicated support. ",
-  backgroundImage: "/assets/images/nas-storage/banner.jpeg", 
+  description: "Every NAS storage installation GS IT handles is scoped on site, configured to your workload, and backed by dedicated support.",
+  backgroundImage: "/assets/images/nas-storage/banner.jpeg",
+  backgroundImageAlt: "Rows of server racks in a bright, clean data center aisle", // one alt for every screen, also on the share image
   mobbanner: "/assets/images/nas-storage/17.jpg", 
   points:[
    { value: `${portfolioData.years}+`, desc:"Years deploying tech in the UAE"},
@@ -20,14 +21,15 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      href: "#storage-systems", // the "Storage Systems We Supply & Deploy" section (id set in Index.tsx)
+      hideUrl: true,
     } ,
     {
-      text: "Get your <uppercase>NAS</uppercase> consultation",
+      text: "Get your NAS consultation",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/",
+      href: "/contact-it-services-dubai",
     } 
   ],
 };   
@@ -35,10 +37,10 @@ export const overviewData = {
     backgroundImage: "/assets/images/nas-storage/main.jpeg", 
   mobbanner: "/assets/images/nas-storage/mobmain.jpeg", 
   tag: "Overview",
-  heading: "Enterprise NAS Solutions for \n Critical Data Storage ",
+  heading: "Enterprise NAS Solutions for \n Critical Data Storage ",
   highlightLast: 3,
-  description: [`As NAS storage providers in Dubai, GS IT supplies and deploys NAS (Network Attached Storage) solutions for businesses that need a reliable central location to store, access, and protect their data. We size and configure every system to match the actual usage requirements, providing NAS solutions for small businesses to enterprises.`,
-   `From RAID configuration and network integration to user access controls and scheduled backups, our team handles every layer of the NAS storage installation and stays available for support once you are live. `]
+  description: [`As NAS storage providers in Dubai, GS IT supplies and deploys NAS (Network Attached Storage) solutions for businesses that need a reliable central location to store, access, and protect their data. We size and configure every system to match the actual usage requirements, providing NAS solutions for small businesses to enterprises.`,
+   `From RAID configuration and network integration to user access controls and scheduled backups, our team handles every layer of the NAS storage installation and stays available for support once you are live. We supply and support Synology, QNAP and Buffalo NAS systems, along with other leading brands.`]
  
 };  
 export const servicesData = {
@@ -99,7 +101,7 @@ export const servicesData = {
   {
     icon: "MonitorPlay",
     title: "Surveillance NAS",
-    description: "Multiple incoming security video streams are handled smoothly without dropped frames.",
+    description: "A NAS sized for your camera count handles multiple incoming security video streams reliably.",
     href: "#",
     featured: true,
   },
@@ -115,10 +117,10 @@ export const servicesData = {
  
  
 export const makingswichData = {
-  tag: "STORAGE COMPARISON  ",
-  heading: "NAS Solution vs Cloud Storage: \n What Differs  ",
+  tag: "STORAGE COMPARISON  ",
+  heading: "NAS Solution vs Cloud Storage: \n What Differs  ",
   highlightLast: 2,  
-  subhead: "Understanding when NAS is the right fit and when a hybrid approach makes more sense. ",
+  subhead: "Understanding when NAS is the right fit and when a hybrid approach makes more sense. ",
   headers: {
   scenario: "Factor",
   without: "Cloud Storage Only",
@@ -174,12 +176,12 @@ export const partnersHeaderData = {
   highlightLast: 1, 
 }
   export const partnerslogoData= [
-  { src: "/assets/images/nas-storage/partner1.svg", alt: "" },
-  { src: "/assets/images/nas-storage/partner2.svg", alt: "" },
-  { src: "/assets/images/nas-storage/partner3.svg", alt: "" },
-  { src: "/assets/images/nas-storage/partner4.svg", alt: "" },
-  { src: "/assets/images/nas-storage/partner5.svg", alt: "" },
-  { src: "/assets/images/nas-storage/partner6.svg", alt: "" },  
+  { src: "/assets/images/nas-storage/partner1.svg", alt: "QNAP" },
+  { src: "/assets/images/nas-storage/partner2.svg", alt: "Synology" },
+  { src: "/assets/images/nas-storage/partner3.svg", alt: "Buffalo" },
+  { src: "/assets/images/nas-storage/partner4.svg", alt: "NetApp" },
+  { src: "/assets/images/nas-storage/partner5.svg", alt: "Hewlett Packard Enterprise" },
+  { src: "/assets/images/nas-storage/partner6.svg", alt: "Dell Technologies" },  
 ]  ; 
  
  export const RaidLevelsData = {
@@ -191,22 +193,22 @@ export const partnersHeaderData = {
   items: [
     {
       badge: "RAID 0",
-      title: "Maximum Velocity Storage",
+      title: "RAID 0: Maximum Speed Storage",
       description: "Splits files across drives for raw speed, but a single failure wipes everything.",
     },
     {
       badge: "RAID 1",
-      title: "Twin-Drive Safety Copy",
+      title: "RAID 1: Twin-Drive Mirror",
       description: "Every file mirrors onto a secondary drive, cutting your total capacity in half.",
     },
     {
       badge: "RAID 5",
-      title: "Balanced Capacity & Protection",
+      title: "RAID 5: Balanced Capacity & Protection",
       description: "Distributes safety parity data, so your system easily survives one dead drive.",
     },
     {
       badge: "RAID 6",
-      title: "Double-Failure Shield",
+      title: "RAID 6: Double-Failure Protection",
       description: "Safely withstands two simultaneous drive crashes, ideal for large data pools.",
     },
   ],
@@ -214,28 +216,34 @@ export const partnersHeaderData = {
  
  
 
+// Client reviews shown on this page, by name. The Raha International School review is left out (an audiovisual project).
+// Add a storage or NAS client's name here once their quote is approved.
+export const reviewNames = ["Likhitha Sudarsanan", "Sreejesh Sasikumar"];
+
 export const recomData = {
-    backgroundImage: "/assets/images/nas-storage/ctabanner.jpeg", 
+    backgroundImage: "/assets/images/nas-storage/ctabanner.jpeg",
+    backgroundImageAlt: "IT engineer holding a tablet in a data center with server racks",
   mobbanner: "/assets/images/nas-storage/mobcta.jpeg", 
   tag: "",
   heading: "Centralize enterprise files securely with \n NAS in Dubai.",
     highlightLast: 9,
   description: "Connect with us to assess your current environment and recommend a storage configuration that fits your team's size and workload.",
 
-  cta: "Book a free storage assessment", 
+  cta: "Book a free storage assessment",
+  ctaHref: "/contact-it-services-dubai",
 }; 
 export const whychooseData = {
  tag: "Why Choose Us",
   heading: "The NAS Storage \n Expertise Your Business Needs",
   highlightLast: 4,
-  subhead:`Over ${portfolioData.years}+ years of expert NAS storage installation and proactive maintenance across Dubai's IT infrastructure.`,
+  subhead:`${portfolioData.years}+ years of expert NAS storage installation and proactive maintenance across Dubai's IT infrastructure.`,
 items: [
   {
     type: "01",
     image: "",
     icon: "",
     title: "Authorized UAE \n Procurement",
-    description: "Every hardware comes from official distribution channels backed by full vendor warranties.",
+    description: "All hardware comes from official distribution channels backed by full vendor warranties.",
     href: "",
   },
   {
@@ -298,8 +306,8 @@ items: [
     type: "02",
     image: "",
     icon: "",
-    title: "Zero \n Recurring Fees",
-    description: "Skip the monthly per-gigabyte bill since you own the physical drive capacity forever.",
+    title: "No Monthly \n Storage Fees",
+    description: "Skip the monthly per-gigabyte cloud fees. You own the drive capacity, and your running costs are power and optional AMC support.",
     href: "",
   }, 
   {
@@ -338,16 +346,16 @@ items: [
 }; 
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Common Questions on NAS \n Storage Solutions ",
+  heading: "Common Questions on NAS \n Storage Solutions ",
   highlightLast:7,
  faqData: [
   {
-    question: "What are NAS storage solutions and how is it different from a regular external hard drive?",
-    answer: "A NAS device is a dedicated storage server that connects to your business network and is accessible to multiple users simultaneously. An external hard drive connects only to a single computer via USB while NAS installation enables shared, always-on access to data for everyone on the network without tying storage to one machine.",
+    question: "What are NAS storage solutions and how do they differ from a regular external hard drive?",
+    answer: "A NAS device is a dedicated storage server that connects to your business network and is accessible to multiple users simultaneously. An external hard drive connects only to a single computer via USB, while a NAS enables shared, always-on access to data for everyone on the network without tying storage to one machine.",
   },
   {
     question: "Is NAS storage secure enough for sensitive business data?",
-    answer: "Enterprise NAS storage solutions support drive-level encryption, folder-level access permissions, two-factor authentication, and network-level isolation from guest traffic. GS IT, as experienced NAS storage providers configure these security layers during deployment so access to sensitive data is restricted to authorized users effectively.",
+    answer: "Enterprise NAS storage solutions support drive-level encryption, folder-level access permissions, two-factor authentication, and network-level isolation from guest traffic. GS IT, as an experienced NAS storage provider, configures these security layers during deployment so access to sensitive data is restricted to authorized users.",
   },
   {
     question: "What happens to my data if a drive inside the NAS fails?",
@@ -355,15 +363,17 @@ export const faqHeaderData = {
   },
   {
     question: "Can a NAS device be accessed by staff working remotely?",
-    answer: "Yes. GS IT configures secure remote access to the NAS, enabling only authorized users to reach files from outside the office. This is set up with appropriate authentication controls and ensure remote access does not create an open entry point to your internal network.",
+    answer: "Yes. GS IT configures secure remote access to the NAS, enabling only authorized users to reach files from outside the office. This is set up with appropriate authentication controls and ensures remote access does not create an open entry point to your internal network.",
   },
   {
     question: "What is the difference between NAS and SAN storage?",
-    answer: "NAS solutions provide file-based storage accessed over a standard network connection and is suitable for shared file access across a team. SAN provides block-level storage over a dedicated high-speed fabric and is designed for databases and applications that require very high IOPS. NAS is the more practical and cost-effective choice for most UAE business environments.",
+    answer: "NAS solutions provide file-based storage accessed over a standard network connection and are suitable for shared file access across a team. SAN provides block-level storage over a dedicated high-speed fabric and is designed for databases and applications that require very high IOPS. NAS is the more practical and cost-effective choice for most UAE business environments.",
+    links: [{ text: "SAN", href: "/server-and-storage" }],
   },
   {
     question: "Can NAS be used as a backup target for servers and workstations?",
     answer: "Yes. NAS is widely used as a local backup destination for workstations, physical servers, and virtual machines. GS IT delivers NAS storage backup solutions, configuring automated backup schedules to run backups without any manual intervention. Our team carefully verifies that each NAS storage backup solution works before the project is handed over.",
+    links: [{ text: "virtual machines", href: "/virtualization" }],
   },
   {
     question: "How long does a NAS installation take for a small to mid-size business?",
@@ -376,6 +386,7 @@ export const faqHeaderData = {
   {
     question: "Does GS IT offer support after the NAS system is installed?",
     answer: "Yes. GS IT provides annual maintenance contracts for NAS in Dubai and the UAE covering firmware updates, access control changes, capacity reviews, and on-site fault response. Support is available from engineers based in Dubai who can attend sites when remote troubleshooting is not sufficient to resolve an issue.",
+    links: [{ text: "annual maintenance contracts", href: "/it-amc-dubai" }],
   },
   {
     question: "Do you provide NAS solutions for home use or only for businesses?",
@@ -409,12 +420,12 @@ export const faqHeaderData = {
   {
     number: "04",
     title: "Installation & Configuration",
-    description: "Engineers handle everything from physical deployment to backup tasks.",
+    description: "Engineers handle physical deployment, RAID and network setup, user access, data migration from your existing storage, and backup tasks.",
   },
   {
     number: "05", 
     title: "Handover & Support",
-    description: "Receive complete documentation alongside proactive maintenance plans.",
+    description: "Receive complete documentation and IT staff training alongside proactive maintenance plans.",
   }, 
 ],
   };

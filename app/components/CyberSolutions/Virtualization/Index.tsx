@@ -1,4 +1,3 @@
-import { solutionJsonLd } from "../seo";
 import { section } from "../sections/pick";
 import Hero from "../sections/Hero";
 import GridSection from "../sections/GridSection";
@@ -10,11 +9,11 @@ import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
 import { virtualization as page } from "./data";
 
+// Meta and schema are in ./seo.ts, printed by app/(user)/virtualization/page.tsx.
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
 const Index = () => (
   <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
-    <Hero page={page} />
+    <Hero page={page} tabletFade />
     <GridSection s={section(page, 0, "grid")} /> {/* #overview */}
     <ProblemsSection s={section(page, 1, "problems")} /> {/* #why-it-matters */}
     <GridSection s={section(page, 2, "grid")} /> {/* #offer */}

@@ -9,7 +9,7 @@ const data = fillPortfolio<CyberPageData>({
     tag: "Managed SOC & MDR Services · Dubai, UAE",
     heading: "Managed SOC & MDR\nServices in Dubai",
     highlightLast: 3,
-    subheading: "24/7 security monitoring, threat detection & incident response.",
+    subheading: "SOC as a Service (SOCaaS) in Dubai: 24/7 security monitoring, threat detection & incident response.",
     description: "Strengthen your business security with Managed Security Operations Center (SOC) and Managed Detection and Response (MDR) services from GS IT. Extend your security capabilities with continuous monitoring, expert-led investigation and structured incident escalation, without building a complete in-house SOC team.",
     backgroundImage: "/assets/images/cybersecurity/security-pages/soc-hero-shield.webp",
     backgroundImageAlt: "Glowing security shield over a network of data signals",
@@ -23,6 +23,7 @@ const data = fillPortfolio<CyberPageData>({
         bgButton: "bg-primary",
         dark: true,
         href: "#sm-quote",
+        hideUrl: true,
       },
       {
         text: "Call {phone}",
@@ -54,7 +55,7 @@ const data = fillPortfolio<CyberPageData>({
         tag: "What we do",
         heading: "Managed Security Operations\nfor Your Business",
         highlightLast: 3,
-        subhead: "A managed SOC monitors security information and reviews alerts; MDR adds threat investigation, threat hunting and response support.",
+        subhead: "SOC as a Service (SOCaaS) is a managed SOC delivered as an outsourced service: it monitors security information and reviews alerts. MDR adds threat investigation, threat hunting and response support.",
       },
       type: "overview",
       paragraphs: [
@@ -274,12 +275,14 @@ const data = fillPortfolio<CyberPageData>({
         },
         caption: "Monitored, investigated, escalated.",
         title: "Strengthen your business security operations",
+        titleAs: "h2",
         text: "Discuss your monitoring requirements, threat investigation needs and incident response expectations with GS IT. Identify a managed SOC and MDR approach aligned with your IT environment.",
         buttons: [
           {
             text: "Discuss Your Requirements",
             href: "#sm-quote",
             outline: false,
+            hideUrl: true,
           },
           {
             text: "Call {phone}",
@@ -352,6 +355,7 @@ const data = fillPortfolio<CyberPageData>({
           },
           vendor: "Sophos",
           title: "Sophos MDR",
+          href: "/store/endpoint-security/sophos/mdr",
           blocks: [
             { 
               text: "Provides 24/7 monitoring, threat hunting and investigation across supported tools. Response actions depend on the service tier and selected response mode.",
@@ -367,6 +371,7 @@ const data = fillPortfolio<CyberPageData>({
           },
           vendor: "CrowdStrike",
           title: "Falcon Complete Next-Gen MDR",
+          href: "/crowdstrike-partner-dubai",
           blocks: [
             { 
               text: "Provides 24/7 detection, investigation and hands-on remediation across covered endpoint, identity and cloud sources, plus supported third-party data via Falcon Next-Gen SIEM.",
@@ -382,6 +387,7 @@ const data = fillPortfolio<CyberPageData>({
           },
           vendor: "Microsoft",
           title: "Defender Experts MDR",
+          href: "/microsoft-defender",
           blocks: [
             { 
               text: "Microsoft analysts triage and investigate Defender incidents, recommend actions and can act with permission. Plan 2 extends triage and investigation to supported Sentinel data sources.",
@@ -397,6 +403,7 @@ const data = fillPortfolio<CyberPageData>({
           },
           vendor: "Fortinet",
           title: "FortiGuard Managed Detection & Response Service",
+          href: "/store/network-security/fortinet/fortiedr",
           blocks: [
             { 
               text: "Provides 24/7 alert triage, threat hunting and response guidance for supported FortiEDR and FortiXDR environments. Fortinet lists its broader incident response service separately.",
@@ -519,6 +526,7 @@ const data = fillPortfolio<CyberPageData>({
         {
           question: "What is the difference between MDR and XDR?",
           answer: "MDR is a managed service delivered by security specialists to detect, investigate and respond to threats. XDR is a technology approach that correlates security data across multiple layers to help identify and investigate threats. MDR providers may use XDR platforms as part of their service delivery.",
+          links: [{ text: "XDR platforms", href: "/xdr-solutions-dubai" }],
         },
         {
           question: "Does my business still need an internal IT team if it uses MDR?",
@@ -527,6 +535,7 @@ const data = fillPortfolio<CyberPageData>({
         {
           question: "Can Managed SOC monitor Microsoft 365 and cloud environments?",
           answer: "Supported Microsoft 365 and cloud security data can be integrated into monitoring and investigation workflows, depending on deployed products, licensing, permissions and available integrations.",
+          links: [{ text: "Microsoft 365", href: "/microsoft-365-security" }],
         },
         {
           question: "How are security incidents investigated and escalated?",
@@ -535,6 +544,10 @@ const data = fillPortfolio<CyberPageData>({
         {
           question: "How much do Managed SOC and MDR services cost in Dubai?",
           answer: "Pricing depends on the number of endpoints, servers and other monitored assets, security platforms, monitoring coverage, investigation requirements, response responsibilities and reporting needs. A service assessment helps determine the appropriate scope and pricing.",
+        },
+        {
+          question: "What are the benefits of SOC as a Service?",
+          answer: "SOC as a Service (SOCaaS) gives businesses managed security monitoring and investigation without building a full in-house SOC. It can reduce the cost of hiring analysts and running monitoring tools, speed up the review and escalation of alerts, scale as your environment grows, and let your internal IT team focus on business systems. The benefits you get depend on the agreed service scope and supported integrations.",
         },
       ],
     },

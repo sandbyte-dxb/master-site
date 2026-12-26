@@ -22,6 +22,7 @@ const data = fillPortfolio<CyberPageData>({
         bgButton: "bg-primary",
         dark: true,
         href: "#xd-quote",
+        hideUrl: true,
       },
       {
         text: "Call {phone}",
@@ -60,10 +61,6 @@ const data = fillPortfolio<CyberPageData>({
           text: "Correlates alerts and activity from supported sources into incidents, helping analysts investigate with broader context.",
         },
       ],
-      callout: {
-        strong: "In simple terms:",
-        text: "XDR connects security signals from different systems so teams can investigate a threat as one incident rather than separate alerts.",
-      },
       image: {
         src: "/assets/images/cybersecurity/security-pages/xdr-incident-dashboard.webp",
         alt: "XDR incident dashboard correlating alerts from email, endpoint and identity into one incident",
@@ -149,12 +146,14 @@ const data = fillPortfolio<CyberPageData>({
         },
         caption: "From separate alerts to one incident.",
         title: "Assess the right XDR approach for your business",
+        titleAs: "p",
         text: "Discuss your existing security platforms, required integrations and threat investigation needs. GS IT can help you understand the XDR options relevant to your environment.",
         buttons: [
           {
             text: "Discuss Your Requirements",
             href: "#xd-quote",
             outline: false,
+            hideUrl: true,
           },
           {
             text: "Call {phone}",
@@ -232,6 +231,7 @@ const data = fillPortfolio<CyberPageData>({
           },
           vendor: "Sophos",
           title: "Sophos XDR",
+          href: "/store/endpoint-security/sophos/xdr",
           blocks: [
             {
               text: "Combines signals from Sophos and supported third-party endpoint, firewall, identity, email and cloud tools to support investigation and response.",
@@ -247,6 +247,7 @@ const data = fillPortfolio<CyberPageData>({
           },
           vendor: "Microsoft",
           title: "Microsoft Defender XDR",
+          href: "/microsoft-defender",
           blocks: [
             {
               text: "Correlates signals from licensed and enabled Defender products across endpoints, identities, email and cloud apps. Supports automated investigation and response.",
@@ -262,6 +263,7 @@ const data = fillPortfolio<CyberPageData>({
           },
           vendor: "CrowdStrike",
           title: "Falcon Insight XDR",
+          href: "/crowdstrike-partner-dubai",
           blocks: [
             {
               text: "Extends Falcon endpoint detection and response with context from supported identity, cloud and mobile modules to help teams investigate and contain incidents.",
@@ -277,6 +279,7 @@ const data = fillPortfolio<CyberPageData>({
           },
           vendor: "Palo Alto Networks",
           title: "Cortex XDR",
+          href: "/palo-alto-networks-partner-dubai",
           blocks: [
             {
               text: "Links endpoint data with supported network, cloud, identity and email signals to help analysts investigate incidents and coordinate response.",
@@ -419,14 +422,17 @@ const data = fillPortfolio<CyberPageData>({
         {
           question: "What is the difference between EDR and XDR?",
           answer: "EDR focuses on detecting and responding to threats on endpoints. XDR extends correlation and investigation across additional supported sources such as identity, email, network and cloud services.",
+          links: [{ text: "EDR", href: "/endpoint-security" }],
         },
         {
           question: "What is the difference between XDR and MDR?",
           answer: "XDR is a technology approach that correlates security signals across supported sources. MDR is a managed service in which security specialists monitor, investigate and respond to threats. An MDR provider may use an XDR platform as part of service delivery.",
+          links: [{ text: "An MDR provider may use an XDR platform", href: "/soc-as-a-service" }],
         },
         {
           question: "Which security sources can XDR connect?",
           answer: "Depending on the platform, connectors and licensed modules, XDR may correlate signals from endpoints, identities, email, networks, firewalls and cloud services.",
+          links: [{ text: "firewalls", href: "/next-generation-firewall" }],
         },
         {
           question: "Can XDR automatically contain threats?",

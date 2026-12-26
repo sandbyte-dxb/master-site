@@ -1,4 +1,3 @@
-import { solutionJsonLd } from "../seo";
 import { section } from "../sections/pick";
 import BannerMain from "@/app/components/common/Banner/BannerMain";
 import LogosSection from "../sections/LogosSection";
@@ -13,16 +12,14 @@ import TableSection from "../sections/TableSection";
 import ReviewsSection from "../sections/ReviewsSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
-import { callCenterBanner } from "./data";
-import type { CyberSolutionPage } from "../types";
+import { callCenterBanner, callCenterSolutions as page } from "./data";
 
-// The page joined from ./data.ts (content) and ./seo.ts (meta and schema) by app/(user)/call-center-solutions/page.tsx
+// Meta and schema are in ./seo.ts, printed by app/(user)/call-center-solutions/page.tsx.
 
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
-const Index = ({ page }: { page: Omit<CyberSolutionPage, "hero"> }) => (
+const Index = () => (
   <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
-    <BannerMain bannerData={callCenterBanner} descstyle="max-w-[62ch]" desktopOverlay />
+    <BannerMain bannerData={callCenterBanner} descstyle="max-w-[62ch]" desktopOverlay tabletOverlay contentClass="md:max-lg:w-[65%]" classpointdes="xl:w-min xl:min-w-[7.5rem] xl:[&>p:first-child]:whitespace-nowrap" />
     <LogosSection s={section(page, 0, "logos")} />
     <GridSection s={section(page, 1, "grid")} /> {/* #call-center-services */}
     <StepTabsSection s={section(page, 2, "stepTabs")} /> {/* #how-call-center-works */}

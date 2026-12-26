@@ -1,4 +1,5 @@
- import { portfolioData } from "../common/data";
+// Visible page content only: meta, OG/Twitter and schema are in ./seo.ts.
+import { portfolioData } from "../common/data";
 
 export const bannerData = {
   tag: "Server and Storage Solutions · Dubai, UAE · Since 2013",
@@ -6,6 +7,7 @@ export const bannerData = {
   highlightLast: 4,
   description: "The right server and storage solutions for your business, assessed, delivered, and supported on-site by certified engineers across the UAE.",
   backgroundImage: "/assets/images/server-and-storage/banner.jpeg", 
+  backgroundImageAlt: "Rows of server racks in a data center aisle",
   mobbanner: "/assets/images/server-and-storage/18.jpg", 
   points:[
    { value: `${portfolioData.years}+`, desc:"Years in UAE IT Infrastructure"},
@@ -19,14 +21,14 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      href: "/contact-it-services-dubai",
     } ,
     {
-      text: "Connect with <uppercase>W</uppercase>i-<uppercase>F</uppercase>i experts",
+      text: "Talk to server experts",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/",
+      href: "/contact-it-services-dubai",
     } 
   ],
 };   
@@ -37,7 +39,7 @@ export const overviewData = {
   heading: "Reliable Data Foundations \n for Modern Businesses ",
   highlightLast: 3,
   description: [`Whether you need a dedicated server installation for core applications or enterprise server storage for a multi-site environment, GS IT provides both with end-to-end commitment.`,
-   `From small business server solutions to dedicated server services for larger organizations, our certified engineers handle the full engagement on-site for businesses across the UAE. We assess your workload requirements and size the right hardware before handling installation, network integration, and ongoing support.`]
+   `From small business server solutions to dedicated server services for larger organizations, our certified engineers handle the full engagement on-site for businesses across the UAE. We assess your workload requirements and size the right hardware before handling installation, network integration, and ongoing support. Every project follows four steps: consultation and workload assessment, hardware procurement, installation and configuration, then AMC support with routine health checks.`]
  
 };  
 export const servicesData = {
@@ -64,7 +66,7 @@ export const servicesData = {
     icon: "View",
     title: "Virtualization Setup",
     description: "Consolidate hardware by configuring multiple isolated workloads on one system.",
-    href: "#",
+    href: "/virtualization",
     featured: true,
   },
   {
@@ -78,7 +80,7 @@ export const servicesData = {
     icon: "Layers",
     title: "Backup & Recovery Configuration",
     description: "Automated schedules protect your files, backed by verified restore protocols.",
-    href: "#",
+    href: "/backup-as-a-service",
     featured: true,
   },
   {
@@ -90,9 +92,11 @@ export const servicesData = {
   },
 ],
 cta:{
-  title: "Ongoing AMC Support  ",
+  title: "Ongoing AMC Support",
+  titleHref: "/it-amc-dubai",
   description:"Annual support agreement covering routine health checks and resolutions.",
   button:'Connect with experts',
+  href: "/contact-it-services-dubai",
   background:"bg-[#F5F9FC]",  
 }
 }; 
@@ -143,15 +147,14 @@ export const partnersHeaderData = {
   highlightLast: 1, 
 }
   export const partnerslogoData= [
-  { src: "/assets/images/server-and-storage/partner1.svg", alt: "" },
-  { src: "/assets/images/server-and-storage/partner2.svg", alt: "" },
-  { src: "/assets/images/server-and-storage/partner3.svg", alt: "" },
-  { src: "/assets/images/server-and-storage/partner4.svg", alt: "" },
-  { src: "/assets/images/server-and-storage/partner5.svg", alt: "" },
-  { src: "/assets/images/server-and-storage/partner6.svg", alt: "" }, 
-  { src: "/assets/images/server-and-storage/partner7.svg", alt: "" }, 
-  { src: "/assets/images/server-and-storage/partner8.svg", alt: "" }, 
-  { src: "/assets/images/server-and-storage/partner9.svg", alt: "" }, 
+  { src: "/assets/images/server-and-storage/partner1.svg", alt: "QNAP" },
+  { src: "/assets/images/server-and-storage/partner2.svg", alt: "Dell Technologies" },
+  { src: "/assets/images/server-and-storage/partner3.svg", alt: "Lenovo" },
+  { src: "/assets/images/server-and-storage/partner4.svg", alt: "NVIDIA" },
+  { src: "/assets/images/server-and-storage/partner5.svg", alt: "Synology" },
+  { src: "/assets/images/server-and-storage/partner6.svg", alt: "Buffalo" }, 
+  { src: "/assets/images/server-and-storage/partner7.svg", alt: "NetApp" }, 
+  { src: "/assets/images/server-and-storage/partner8.svg", alt: "Hewlett Packard Enterprise" }, 
 ]  ; 
 export const  longtermValueData = {
   tag: "Business Benefits ",
@@ -171,19 +174,19 @@ export const  longtermValueData = {
     id: "fast-data-recovery",
     titleLine1: "Fast",
     titleLine2: "Data Recovery",
-    description: "Pull heavy multimedia files at max LAN speeds without draining external internet lines.",
+    description: "Restore files, databases and virtual machines from local backups quickly, without relying on your internet connection.",
   },
   {
     id: "complete-data-control",
     titleLine1: "Complete",
     titleLine2: "Data Control",
-    description: "Meet strict local data compliance laws by retaining sensitive files entirely on-premises.",
+    description: "Keep sensitive files on your own premises to support your local data-protection obligations.",
   },
   {
     id: "scalable-business-storage",
     titleLine1: "Scalable",
     titleLine2: "Business Storage",
-    description: "Pop extra drives easily into your current hardware pool whenever company files stack up.",
+    description: "Add drives to your existing storage system as your company data grows.",
   },
   {
     id: "unified-infrastructure",
@@ -203,12 +206,12 @@ export const  longtermValueData = {
   tag: "Data Management",
   heading: "Custom Server \n Storage Solutions for Business ",
   highlightLast: 4 ,
-  subhead:
-    "The technologies that define every installation of Wi-Fi solution in Dubai.",
+  subhead: "", // the old line was about Wi-Fi; add a server and storage one here once supplied
  items: [
   {
     type: "image",
     image: "/assets/images/server-and-storage/data1.jpeg",
+    alt: "Two colleagues reviewing a laptop beside a server rack",
     title: "",
   },
   {
@@ -217,6 +220,7 @@ export const  longtermValueData = {
     label: "Small Offices Sharing Local Files",
     title: "Network-Attached Storage (NAS)",
     description: "Let multiple office devices open shared company files instantly.",
+    href: "/nas-solutions",
   },
   {
     type: "card",
@@ -242,12 +246,17 @@ export const  longtermValueData = {
   {
     type: "image",
     image: "/assets/images/server-and-storage/data2.jpeg",
+    alt: "IT professional using a laptop in a data center",
     title: "",
   },
 ],
 };
  
  
+
+// Client reviews shown on this page, by name. The Raha International School review is left out (an audiovisual project).
+// Add a server, storage or infrastructure client's name here once their quote is approved.
+export const reviewNames = ["Likhitha Sudarsanan", "Sreejesh Sasikumar"];
 
 export const recomData = {
     backgroundImage: "/assets/images/server-and-storage/cta-banner.jpeg", 
@@ -257,7 +266,8 @@ export const recomData = {
     highlightLast: 11,
   description: "Tell us about your environment and what you need your servers and storage to do. We'll get back with a server and storage solution sized to your actual workload.",
 
-  cta: "Book a free Audit", 
+  cta: "Book a free Audit",
+  ctaHref: "/contact-it-services-dubai",
 }; 
 export const grayboxData = {
  tag: "Why Choose Us",
@@ -311,7 +321,7 @@ export const grayboxData = {
     image: "",
     icon: "",
     title: "UAE Data Residency Compliance",
-    description: "Easily meet strict UAE Federal PDPL rules by keeping records safely inside local borders.",
+    description: "Support UAE PDPL requirements by keeping your records on infrastructure located inside the UAE.",
     href: "",
   },
 ],
@@ -331,11 +341,12 @@ export const faqHeaderData = {
   },
   {
     question: "Can GS IT help choose the right server storage solutions?",
-    answer: "Yes. We assess data volumes and access patterns before recommending NAS, SAN, DAS, or a hybrid configuration. The recommendation comes from your actual requirement rather than a product catalogue, making sure the server data storage solution fits from the start.",
+    answer: "Yes. We assess data volumes and access patterns before recommending NAS, SAN, DAS, or a hybrid configuration. The recommendation comes from your actual requirement rather than a product catalog, making sure the server data storage solution fits from the start.",
   },
   {
     question: "Do you offer small business server solutions?",
     answer: "Yes. Small business server solutions are a significant part of what we do. Tower servers and entry-level NAS systems are sized and configured for smaller environments, so you are not paying for enterprise-grade hardware your workload does not need.",
+    links: [{ text: "Tower servers and entry-level NAS systems are sized and configured for smaller environments", href: "/nas-solutions" }],
   },
   {
     question: "How do I determine how much server and storage capacity I need?",
@@ -356,6 +367,7 @@ export const faqHeaderData = {
   {
     question: "Can on-premises storage be connected to a cloud backup target?",
     answer: "Yes. We configure hybrid setups that link your storage system to a cloud destination, running backups automatically. Your business gets an off-site copy of critical data without separate backup software or manual intervention from your IT team.",
+    links: [{ text: "Your business gets an off-site copy of critical data without separate backup software", href: "/backup-as-a-service" }],
   },
   {
     question: "What industries does GS IT serve with server and storage solutions in the UAE?",
@@ -382,18 +394,21 @@ export const featuresData = {
       items: [
         { id: "1", label:"Small Offices with No Dedicated Server Room", title: "Tower", 
           description: "Cut upfront hardware costs and skip expensive cooling hardware.",
-               image: "/assets/images/server-and-storage/choice1.jpeg", },
+               image: "/assets/images/server-and-storage/choice1.jpeg",
+               alt: "Rows of server racks in a data center hall", },
         { id: "2", label:"Growing Businesses with Built-In IT Racks", title: "Rack", 
           description: "Stack systems centrally to save your workspace as teams expand.",
-               image: "/assets/images/server-and-storage/choice2.jpeg", },
+               image: "/assets/images/server-and-storage/choice2.jpeg",
+               alt: "Technician sliding a rack server into a server rack", },
         { id: "3", label:"High-Density Enterprise Operations", title: "Blade", 
           description: "Run hundreds of staff profiles smoothly from one central system.",
-               image: "/assets/images/server-and-storage/choice3.jpeg", },
+               image: "/assets/images/server-and-storage/choice3.jpeg",
+               alt: "Hand pulling a blade server out of a blade chassis", },
       ],
     },
     {
       id: "industrial",
-      label: "Growing Businesses with Built-In IT Racks",
+      label: "Cloud Deployment",
       items: [
         { id: "1", label:"Startups with No On-Premises Hardware", title: "Public Cloud",
            description: "Pay only for what you lease online, avoiding hardware maintenance.",     
