@@ -484,7 +484,7 @@ export const whygsData = {
 
 export const recomData = {
     backgroundImage: "/assets/images/digitalsignage/ctabanner.jpeg",
-  mobbanner: "/assets/images/digitalsignage/mobctabanner.jpg",
+  mobbanner: "/assets/images/digitalsignage/ctabanner.jpeg", // phones: the desktop photo, cropped to her side (zoomed out compared with mobctabanner.jpg)
   // One alt for both screen sizes, written from the photo (desktop and mobile show the same scene)
   backgroundImageAlt: "Smiling support agent on a desk phone with colleagues working in the background",
   tag: "Get in Touch",

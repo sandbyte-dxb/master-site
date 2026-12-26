@@ -1,10 +1,21 @@
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import SectionHeader from "../../common/Heading/SectionHeader";
 import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
 import ScrollNudge from "@/app/components/common/ScrollNudge";
 
 type Cell = { status: string; text: string };
+type FooterLink = { text: string; href: string }; // optional text link with an arrow under a footer card's text
+
+const FooterCardLink = ({ link }: { link?: FooterLink }) =>
+  link ? (
+    <Link href={link.href} className="mt-4 inline-flex items-center gap-2 text-18 text-primary hover:underline underline-offset-[3px]">
+      {link.text}
+      <ArrowRight aria-hidden="true" className="h-4 w-4" />
+    </Link>
+  ) : null;
 type ComparisonTableSectionProps = {
   subtitleClass?: string; // width of the subhead; defaults to 61ch
   footerHeading?: "h3" | "h4"; // heading level of the footer card titles (default h4)
@@ -22,8 +33,8 @@ type ComparisonTableSectionProps = {
       gsIt360: Cell & Pick<TextWithLinks, "links">; // links: phrases in the text that link to another page; status "text" shows the words without a tick
     }[];
     footers?: { // optional: no footer cards when left out
-      left: { value?: string; title: string; description: string };
-      right: { value?: string; title: string; description: string };
+      left: { value?: string; title: string; description: string; link?: FooterLink };
+      right: { value?: string; title: string; description: string; link?: FooterLink };
     };
   };
 };
@@ -300,6 +311,7 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
               <p className="m-0 text-18 leading-[1.4444] text-[#8188A0]">
                 {footers.left.description}
               </p>
+              <FooterCardLink link={footers.left.link} />
             </div>
           </div>
 
@@ -308,6 +320,7 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
             <p className="m-0 text-18 leading-[1.444] text-primary">
               {footers.right.description}
             </p>
+            <FooterCardLink link={footers.right.link} />
           </div>
         </div>
         )}

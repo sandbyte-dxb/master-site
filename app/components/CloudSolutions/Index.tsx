@@ -21,7 +21,7 @@ const Index = () => {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: cloudSolutionsJsonLd() }} />
-      <BannerMain bannerData={bannerData} descstyle="max-w-[56ch]" useMobbannerAlt />
+      <BannerMain bannerData={bannerData} descstyle="max-w-[56ch]" useMobbannerAlt mobileImageHeight={340} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={issuesData} variant={'default'}/>
       <Theproblem data={SectionHeaderData} variant={'subtitleBorder'} subtitleClass="max-w-[120ch]"  redtheme={true} />

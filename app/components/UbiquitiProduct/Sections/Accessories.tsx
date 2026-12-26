@@ -36,7 +36,7 @@ export default function Accessories({ data, variant = "defaultBorder", subtitleC
     <div className="flex min-w-0 flex-col items-start gap-2.5">
       {a.sku && <span className="rounded bg-bgF5F9FC px-2 py-0.5 text-[12.5px] text-primary">{a.sku}</span>}
       <h3 className={`${single ? "text-24" : "text-[19px] leading-[1.3]"} font-medium tracking-[-2%] text-[#1a1a1a]`}>{a.title}</h3>
-      <p className={`${single ? "max-w-[70ch] text-16 lg:text-18" : "text-[14.5px] leading-[1.55]"} text-paragraph`}>{a.text}</p>
+      <p className={`${single ? "max-w-[70ch] text-18" : "text-[14.5px] leading-[1.55]"} text-paragraph`}>{a.text}</p>
       {a.button && <CustomButton text={a.button.text} icon="" bgButton="bg-white" dark={false} href={a.button.href} className="mt-1" />}
     </div>
   );

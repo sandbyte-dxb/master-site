@@ -204,7 +204,7 @@ export default function ServicesGrid({ data, variant, subtitleClass, columns = 4
         )}
 
         {data.related && (
-          <p className="mt-5 text-[15px] text-paragraph">{linkify(data.related.text, data.related.links)}</p>
+          <p className="mt-5 text-18 text-paragraph">{linkify(data.related.text, data.related.links)}</p>
         )}
 
         {data.note && (
