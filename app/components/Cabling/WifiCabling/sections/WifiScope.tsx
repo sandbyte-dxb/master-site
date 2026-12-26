@@ -43,7 +43,7 @@ export default function WifiScope({ data }: { data: WifiScopeData }) {
         </ol>
 
         <div className="mt-52 border-t border-[#D3D3D3] pt-6">
-          <div className="grid gap-4 rounded-2xl bg-[#F2F7FE] md:grid-cols-[1fr_minmax(0,771px)] md:gap-[52px]">
+          <div className="grid gap-4 rounded-2xl bg-[#F2F7FE] md:grid-cols-2 xl:grid-cols-[1fr_minmax(0,771px)] xl:gap-[52px]">
             <div className="flex flex-col gap-4 p-4">
               <h3 className="text-24-medium text-primary">{data.covers.title}</h3>
               <p className="text-18 text-paragraph">{data.covers.description}</p>

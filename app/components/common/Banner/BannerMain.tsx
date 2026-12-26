@@ -137,6 +137,8 @@ interface BannerProps {
   // Phones, opt-in: a fixed height in px for the mobile photo (e.g. 340), cropped to fill the width; mobileImagePosition
   // picks the part kept. Left off: the photo at its own shape (at least 340px tall), or mobileImageRatio when set.
   mobileImageHeight?: number;
+  // Tablets (768–1279px), opt-in: button labels stay on one line and three stats sit in one row. Off by default.
+  tabletOneLine?: boolean;
 }
 // Partner badge: label above a logo on a white card
 function HeroBadge({
@@ -285,6 +287,7 @@ export default function BannerMain({
   mobileImageRatio,
   mobileImagePosition = "center",
   mobileImageHeight,
+  tabletOneLine = false,
 }: BannerProps) {
   const descW = parseMaxW(descstyle);
   // Dark on phones too, unless darkModeDesktopOnly keeps phones light
@@ -641,7 +644,7 @@ export default function BannerMain({
                 <div
                   className={`flex ${keypointsAfterButtons ? "flex-col" : "flex-col-reverse"} md:block`}
                 >
-                  <div className="flex flex-col md:flex-row items-center gap-4 pt-52">
+                  <div className={`flex flex-col md:flex-row items-center gap-4 pt-52 ${tabletOneLine ? "md:max-xl:[&>*]:shrink-0 md:max-xl:[&_.btntext]:whitespace-nowrap" : ""}`}>
                     {bannerData.buttons.map((btn, i) => (
                       <CustomButton
                         key={i}
@@ -675,7 +678,7 @@ export default function BannerMain({
 
                   {bannerData.points && bannerData.points.length > 1 && (
                     <div className="mt-52">
-                      <div className="w-full  grid grid-cols-2  xl:flex gap-4  xl:gap-7  3xl:gap-10.5">
+                      <div className={`w-full  grid grid-cols-2 ${tabletOneLine ? "md:max-xl:grid-cols-[repeat(3,auto)] md:max-xl:justify-between" : ""} xl:flex gap-4  xl:gap-7  3xl:gap-10.5`}>
                         {bannerData.points?.map((point, i) => (
                           <div key={i} className={`${classpointdes}`}>
                             <p
