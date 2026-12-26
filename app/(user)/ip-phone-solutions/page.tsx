@@ -1,9 +1,15 @@
+import type { Metadata } from "next";
 import Index from "@/app/components/CyberSolutions/IpPhoneSolutions/Index";
 import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { ipPhoneSolutions } from "@/app/components/CyberSolutions/IpPhoneSolutions/data";
+import type { CyberSolutionPage } from "@/app/components/CyberSolutions/types";
+import { ipPhoneSolutions as content } from "@/app/components/CyberSolutions/IpPhoneSolutions/data";
+import { pageSeo } from "@/app/components/CyberSolutions/IpPhoneSolutions/seo";
 
-export const metadata = solutionMetadata(ipPhoneSolutions);
+// Page content (data.ts) and this page's own SEO file (seo.ts): meta, OG/Twitter and schema
+const page: CyberSolutionPage = { ...content, ...pageSeo };
 
-const page = () => <Index />;
+export const metadata: Metadata = solutionMetadata(page);
 
-export default page;
+export default function Page() {
+  return <Index page={page} />;
+}

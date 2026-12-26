@@ -1,5 +1,5 @@
-import { CANONICAL_SITE, canonicalUrl } from "../common/site";
-import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
+import { CANONICAL_SITE } from "../common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Page address on the live domain (og:url, schema IDs)
 const URL = `${CANONICAL_SITE}/boardroom-av-solutions`;
@@ -53,25 +53,15 @@ export const seo = {
       "@id": `${URL}#faq`,
     },
     // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
+    serviceSchema({
+      path: "/boardroom-av-solutions",
       name: "Boardroom AV Solutions in Dubai",
       alternateName: "Executive Boardroom AV",
       serviceType: "Boardroom AV Integration",
       category: "Audio Visual Services",
-      url: canonicalUrl("/boardroom-av-solutions"),
       description:
         "GS IT designs, programs and supports executive boardroom AV in Dubai, covering displays, microphones, cameras, room control, cabling, network and security with one point of accountability.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType: "Businesses in Dubai and the UAE",
-      },
-    },
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+    }),
   ] as Record<string, unknown>[],
 };

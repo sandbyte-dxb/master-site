@@ -15,7 +15,7 @@ const data = fillPortfolio<CyberPageData>({
     backgroundImageAlt: "Glowing security shield over a network of data signals",
     mobbanner: "/assets/images/cybersecurity/security-pages/soc-hero-shield.webp",
     mobbannerAlt: "Glowing security shield over a network of data signals",
-    keypoints: [],
+    
     buttons: [
       {
         text: "Discuss Your Requirements",
