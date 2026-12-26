@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import MicrosoftPage from "@/app/components/MicrosoftPage/Index";
 import { microsoftMetadata } from "@/app/components/MicrosoftPage/metadata";
 import { page as data } from "@/app/components/MicrosoftPage/data/microsoft-sentinel";
+import { sentinelProduct } from "@/app/components/MicrosoftPage/seo/microsoft-sentinel";
 import { canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
@@ -27,6 +28,8 @@ export default function Page() {
           __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c"),
         }}
       />
+      {/* Product schema in its own script tag */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sentinelProduct).replace(/</g, "\\u003c") }} />
       <MicrosoftPage data={data} />
     </>
   );

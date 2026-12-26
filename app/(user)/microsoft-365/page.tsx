@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import MicrosoftPage from "@/app/components/MicrosoftPage/Index";
 import { microsoftMetadata } from "@/app/components/MicrosoftPage/metadata";
 import { page as data } from "@/app/components/MicrosoftPage/data/microsoft-365";
-import { m365Service } from "@/app/components/MicrosoftPage/seo/microsoft-365";
+import { m365Service, m365Collection } from "@/app/components/MicrosoftPage/seo/microsoft-365";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
@@ -36,6 +36,8 @@ export async function generateMetadata(): Promise<Metadata> {
 const jsonLd: Record<string, unknown>[] = [
   ...JSON.parse(JSON.stringify(withVisibleFaq(data.jsonLd, data.faq.faqData), schemaFilter)),
   m365Service,
+  // CollectionPage + ItemList from the "Video Product and Collection schema code - 25 Dec" doc
+  m365Collection,
 ];
 
 export default function Page() {
