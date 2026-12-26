@@ -1,28 +1,17 @@
-import type { Metadata } from "next";
 import CCTVCabling from "@/app/components/Cabling/CCTVCabling";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { cctvCablingData } from "@/app/components/Cabling/CCTVCabling/data";
-import { cctvCablingServiceJsonLd } from "@/app/components/Cabling/CCTVCabling/seo";
+import {
+  cctvCablingFaqJsonLd,
+  cctvCablingMetadata,
+  cctvCablingServiceJsonLd,
+} from "@/app/components/Cabling/CCTVCabling/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/cctv-cabling") },
-};
+export const generateMetadata = cctvCablingMetadata;
 
 export default function Page() {
   return (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd("/cctv-cabling", cctvCablingData.faq.faqData),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: cctvCablingServiceJsonLd() }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: cctvCablingFaqJsonLd() }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: cctvCablingServiceJsonLd() }} />
       <CCTVCabling />
     </>
   );

@@ -1,7 +1,7 @@
 // Generated word for word from the design handoff (pages/call-center-solutions.html).
-// Served at /integrated-call-center-solutions; the older design stays at /call-center-solutions.
+// Served at /call-center-solutions; the old slug /integrated-call-center-solutions redirects there (next.config.ts), and the older design is kept at /backup/integrated-call-center-solutions.
 import type { CyberSolutionPage } from "../types";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import {
   CLIENT_LOGOS,
@@ -12,7 +12,7 @@ import {
   partnerLogo,
 } from "../shared/it-infrastructure-shared";
 import type { FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
-import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 const QUOTE = "#call-center-quote";
 const CALL = {
   text: contactData.phone,
@@ -22,7 +22,7 @@ const CALL = {
 };
 
 export const callCenterSolutions: CyberSolutionPage = {
-  slug: "integrated-call-center-solutions",
+  slug: "call-center-solutions",
   seo: {
     title: "Call Center Solutions Dubai | Contact Centre Systems | GS IT",
     description:
@@ -1294,7 +1294,7 @@ export const callCenterSolutions: CyberSolutionPage = {
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      "@id": `${SITE}/integrated-call-center-solutions#breadcrumb`,
+      "@id": `${SITE}/call-center-solutions#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
@@ -1306,37 +1306,27 @@ export const callCenterSolutions: CyberSolutionPage = {
           "@type": "ListItem",
           position: 2,
           name: "Call Center Solutions",
-          item: `${SITE}/integrated-call-center-solutions`,
+          item: `${SITE}/call-center-solutions`,
         },
       ],
     },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": `${SITE}/integrated-call-center-solutions#faq`,
+      "@id": `${SITE}/call-center-solutions#faq`,
       mainEntity: [],
     },
     // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
+    serviceSchema({
+      path: "/call-center-solutions",
       name: "Call Center Solutions in Dubai",
       alternateName: "Contact Centre Systems",
       serviceType: "Call Center Systems",
       category: "Business Communication Services",
-      url: canonicalUrl("/call-center-solutions"),
       description:
         "GS IT sets up and supports call center solutions in Dubai, covering agent queues, omnichannel messaging, CRM integration, call recording and AI features.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType: "Businesses in Dubai and the UAE",
-      },
-    },
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+    }),
   ],
 };
 

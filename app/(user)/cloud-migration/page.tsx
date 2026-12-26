@@ -8,6 +8,7 @@ import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { cloudMigrationService } from "@/app/components/MicrosoftPage/seo/cloud-migration";
 
 // Content from ../data, SEO (meta, OG/Twitter, schema) from ../seo
 const data: MicrosoftPageData = { ...content, ...pageSeo };
@@ -39,7 +40,8 @@ export async function generateMetadata(): Promise<Metadata> {
 
 // Schema: the FAQPage, with its questions from the visible FAQ; schemaFilter leaves out the hidden BreadcrumbList
 export default function Page() {
-  const jsonLd = withVisibleFaq(data.jsonLd, data.faq.faqData);
+  // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards
+  const jsonLd = [...withVisibleFaq(data.jsonLd, data.faq.faqData), cloudMigrationService];
   return (
     <>
       <script

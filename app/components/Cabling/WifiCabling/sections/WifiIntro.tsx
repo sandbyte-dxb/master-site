@@ -57,8 +57,8 @@ export default function WifiIntro({ data }: { data: WifiIntroData }) {
     <section id="overview" className="relative isolate overflow-hidden rounded-2xl bg-white">
       {/* Desktop photo: a full-width image with the access point on the right and its own
           white fade on the left, so it covers the whole section, anchored right. */}
-      <div className="absolute inset-0 -z-10 hidden lg:block" aria-hidden="true">
-        <Image src={data.image} alt="" fill sizes="100vw" className="object-cover object-right" />
+      <div className="absolute inset-0 -z-10 hidden lg:block">
+        <Image src={data.image} alt={data.imageAlt} fill sizes="100vw" className="object-cover object-right" />
       </div>
 
       {/* Mobile / tablet photo */}

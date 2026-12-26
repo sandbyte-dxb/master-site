@@ -2,7 +2,7 @@
 import type { ElvPage } from "../types";
 import { portfolioData } from "@/app/components/common/data";
 import { ELV_ROUTES as ROUTES, callbackFields } from "./shared";
-import { seo, jsonLd, HERO_ALT, IMG } from "./seo/seo-ai-video-analytics-anpr";
+import { seo, jsonLd, service, HERO_ALT, IMG } from "./seo/seo-ai-video-analytics-anpr";
 
 const KICKER = "";
 
@@ -321,4 +321,5 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
     },
   ],
   jsonLd,
+  service,
 };

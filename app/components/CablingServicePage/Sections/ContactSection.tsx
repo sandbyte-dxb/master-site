@@ -66,8 +66,8 @@ export default function ContactSection({ data }: { data: ContactSectionData }) {
           {data.callLabel && (
             <p className="mt-7 text-[18px] leading-[1.45] text-paragraph">{data.callLabel}</p>
           )}
-          <Link href={data.phoneHref} className={`${data.callLabel ? "mt-3" : "mt-7"} inline-flex min-h-[58px] max-w-full items-center gap-3 rounded-full border border-primary px-8 py-4 text-[18px] leading-none text-primary sm:px-[52px] sm:text-[20px]`}>
-            <Phone size={22} strokeWidth={1.5} />{data.phone}
+          <Link href={data.phoneHref} className={`${data.callLabel ? "mt-3" : "mt-7"} inline-flex min-h-[58px] max-w-full items-center gap-3 rounded-full border border-primary px-8 py-4 text-[18px] leading-none whitespace-nowrap text-primary sm:px-[52px] sm:text-[20px] md:max-lg:px-8`}>
+            <Phone size={22} strokeWidth={1.5} className="shrink-0" />{data.phone}
           </Link>
         </div>
 

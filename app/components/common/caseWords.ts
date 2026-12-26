@@ -17,14 +17,14 @@ export const CASE_WORDS: string[] = [
   "GS IT", "GS AV", "UAE", "SIRA", "TDRA", "DIFC", "ADGM", "CBUAE", "NESA", "PDPL",
 
   // Services and business
-  "IT", "AV", "MEP", "AMC", "ELV", "SLA", "AI", "GenAI", "ML", "LLM", "NLP", "SOC", "NOC", "MSP", "ISP", "SME", "SMB",
+  "IT", "AV", "MEP", "AMC", "ELV", "SLA", "AI", "GenAI", "ML", "LLM", "NLP", "SOC", "NOC", "JAFZA", "MSP", "ISP", "SME", "SMB",
   "CEO", "CIO", "vCIO", "HR", "ERP", "CRM", "KPI", "OEM", "RMA", "BOQ", "POC", "BYOD", "BYOM", "VAPT", "CapEx", "OpEx", "DevOps",
   "SaaS", "BaaS", "DaaS", "DRaaS", "CCaaS", "FGaaS", "RTO", "RPO", "RMM", "HVAC", "BMS", "PMS", "POS", "ATM", "GIS",
   "SCADA", "CAD", "ISO", "IEEE", "FCC", "CE", "UL", "RoHS", "WEEE", "UKCA", "ETL", "CB", "VCCI", "BSMI", "RCM", "ISED", "SGCC", "KC", "NOM", "OT",
   "ID", "PIN", "QR", "CMS", "LMS", "KG", "STEM", "SCU", "TechMagic", "MultiBank", "SPC", "SVG", "DWG", "ICU", "AED",
 
   // Audio-visual and display
-  "CCTV", "IPTV", "VMS", "NVR", "PTZ", "ANPR", "ANP", "CTS", "AVIXA", "LPR", "DSP", "AEC", "AGC", "ANC", "EQ", "SPL", "MEMS", "XLR",
+  "CCTV", "IPTV", "VMS", "NVR", "DVR", "PTZ", "BNC", "CCA", "ANPR", "ANP", "CTS", "AVIXA", "LPR", "DSP", "AEC", "AGC", "ANC", "EQ", "SPL", "MEMS", "XLR",
   "HDMI", "HDBaseT", "SDVoE", "AVoIP", "AV-over-IP", "NDI", "Q-SYS", "QSC", "AMX", "JBL", "DisplayPort",
   "DisplayLink", "AirPlay", "LED", "LCD", "TFT", "HD", "UHD", "HDR", "CMOS", "RGB", "TV", "PC", "VESA", "KVM",
   "HFOV", "DFOV", "VFOV", "FoV", "DFoV", "HFoV", "WDR", "LiDAR", "tVOC", "EDLA", "MAXHUB", "SMART", "ClickShare", "IR", "CEC",
@@ -111,7 +111,7 @@ export const NAME_WORDS: string[] = [
   "Shure", "Sophos", "Synology", "Ubiquiti", "Veeam", "Yamaha", "Yealink", "Yeastar", "HP Poly", "Poly", "Neat",
   "Zoom Rooms", "Google Meet", "Google", "Android", "Apple", "Samsung", "Hikvision", "Dahua", "Bosch",
   "Honeywell", "Genetec", "Avigilon", "Kramer", "Dell", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom", "Chromebook",
-  "Hubware", "Mali", "Facebook", "Instagram", "Canva", "Bluetooth", "Cortex", "Dante",
+  "Hubware", "Mali", "Etisalat", "Facebook", "Instagram", "Canva", "Bluetooth", "Cortex", "Dante",
   "Zimbra", "Zoho", "Zoho Mail", "Plesk", "Gmail", "Google Workspace", "Exchange Online", "Sony", "Polywall", "Panoptec",
 
   // Product names made of everyday words, kept as whole phrases only ("Plan Teams calling", "Get a Cyber Protect

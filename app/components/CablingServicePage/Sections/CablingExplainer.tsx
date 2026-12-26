@@ -36,6 +36,7 @@ interface CablingExplainerData extends CablingExplainerCopy {
   image: string;
   imageMobile?: string;
   imageAlt: string;
+  desktopAlt?: boolean; // desktop photo also takes imageAlt (left off: decorative, empty alt)
   mobile?: CablingExplainerCopy;
 }
 
@@ -224,11 +225,11 @@ export default function CablingExplainer({
       {/* ───────── Desktop background image + white overlay ───────── */}
       <div
         className="absolute inset-0 -z-10 hidden lg:block"
-        aria-hidden="true"
+        aria-hidden={data.desktopAlt ? undefined : true}
       >
         <Image
           src={data.image}
-          alt=""
+          alt={data.desktopAlt ? data.imageAlt : ""}
           fill
           sizes="100vw"
           className="object-cover object-right"
