@@ -1,60 +1,16 @@
 // Generated word for word from the design handoff (pages/call-center-solutions.html).
 // Served at /integrated-call-center-solutions; the older design stays at /call-center-solutions.
-import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+import type { CyberSolutionContent } from "../types";
 import { contactData, portfolioData } from "@/app/components/common/data";
-import { CLIENT_LOGOS, CONTACTS, ROBOTS, ROUTES, SITE_NAME, partnerLogo } from "../shared/it-infrastructure-shared";
+import { CLIENT_LOGOS, CONTACTS, ROUTES, partnerLogo } from "../shared/it-infrastructure-shared";
 import type { FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
 const QUOTE = "#call-center-quote";
 const CALL = { text: contactData.phone, href: contactData.phoneHref, outline: true, icon: "Phone" };
 
-export const callCenterSolutions: CyberSolutionPage = {
-  slug: "integrated-call-center-solutions",
-  seo: {
-    title: "Call Center Solutions Dubai | Contact Centre Systems | GS IT",
-    description: "Call center solutions in Dubai from GS IT. Agent queues, omnichannel messaging, CRM integration, call recording and AI features, set up and supported.",
-    robots: ROBOTS,
-    ogSiteName: SITE_NAME,
-    ogLocale: "en_AE",
-    ogTitle: "Call Center Solutions in Dubai | Contact Centre Systems | GS IT",
-    ogDescription:
-      "Call and contact centre platforms for UAE businesses: agent queues, omnichannel messaging, CRM integration, recording and AI features, designed, installed and supported by GS IT.",
-    image: "/assets/images/unified-communications/call-center-solutions-og.jpg",
-    imageWidth: 1200,
-    imageHeight: 630,
-    imageAlt: "Call centre agent with a headset working at his desk in Dubai",
-    twitterTitle: "Call Center Solutions in Dubai | Contact Centre Systems | GS IT",
-    twitterDescription:
-      "Call and contact centre platforms for UAE businesses: agent queues, omnichannel messaging, CRM integration, recording and AI features, designed, installed and supported by GS IT.",
-  },
-  hero: {
-    tag: "Contact Centre Solutions Dubai",
-    heading: "Integrated Call Center Solutions\nin Dubai, UAE",
-    highlightLast: 3,
-    description:
-      "Give every customer a faster route to the right person. GS IT designs, supplies, installs, integrates and supports call center solutions in Dubai and across the UAE, from a ten-seat support desk to a multi-site contact centre handling voice, chat and messaging.",
-    keypoints: [
-      "Platform, licences, headsets & setup from one accountable team",
-      "Voice, chat & messaging in one agent workspace, linked to your CRM",
-      "Itemised quote, with every cost listed separately",
-    ],
-    buttons: [
-      { text: "Request a Call Centre Consultation", href: QUOTE, outline: false },
-      { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
-    ],
-    points: [
-      { value: `${portfolioData.years}+`, desc: "Years Experience" },
-      { value: "Smart Routing", desc: "Calls reach the right agent" },
-      { value: "Omnichannel", desc: "Voice, chat & messaging" },
-      { value: "Live Insight", desc: "Dashboards for supervisors" },
-    ],
-    image: {
-      src: "/assets/images/unified-communications/call-center-solutions-hero.webp",
-      alt: "Call centre agent wearing a headset at his desk in a Dubai office, with colleagues on calls behind him",
-      width: 1800,
-      height: 1197,
-    },
-  },
+// Page content only. SEO (meta, OG/Twitter, schema) is in ./seo.ts; app/(user)/call-center-solutions/page.tsx joins the two.
+// No `hero`: the banner on this page comes from callCenterBanner (below).
+export const callCenterSolutions: Omit<CyberSolutionContent, "hero"> = {
+  slug: "call-center-solutions",
   sections: [
     { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
     {
@@ -790,33 +746,6 @@ export const callCenterSolutions: CyberSolutionPage = {
     engineer: "unified communications engineer",
     submit: "Get Consultation",
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${SITE}/integrated-call-center-solutions#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: `${SITE}/`,
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Call Center Solutions",
-          item: `${SITE}/integrated-call-center-solutions`,
-        },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${SITE}/integrated-call-center-solutions#faq`,
-      mainEntity: [],
-    },
-  ],
 };
 
 // Banner (BannerMain): copied from /call-center-solutions (CallCenterSolutions/data.json bannerData).

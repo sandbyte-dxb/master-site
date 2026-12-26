@@ -4,7 +4,8 @@ import type { CyberSolutionPage } from "./types";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
 // Head tags for a cybersecurity solution page, from the handoff's <head>
-export const solutionMetadata = (page: CyberSolutionPage): Metadata => {
+// Neither helper reads `hero`, so a page whose banner comes from elsewhere can leave it out
+export const solutionMetadata = (page: Omit<CyberSolutionPage, "hero">): Metadata => {
   const s = page.seo;
   const url = `${SITE}/${page.slug}`;
   const image = {
@@ -40,7 +41,7 @@ export const solutionMetadata = (page: CyberSolutionPage): Metadata => {
 };
 
 // The handoff's five JSON-LD blocks; the FAQPage answers are rebuilt from the visible FAQ so the two always match
-export const solutionJsonLd = (page: CyberSolutionPage) => {
+export const solutionJsonLd = (page: Omit<CyberSolutionPage, "hero">) => {
   const faq = page.sections.find((s) => s.type === "faq");
   const blocks = page.jsonLd.map((b) =>
     b["@type"] === "FAQPage" && faq?.type === "faq"
