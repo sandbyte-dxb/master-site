@@ -4,6 +4,7 @@ import data from "@/app/components/CctvSolutions/data";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { cctvSolutionsServiceJsonLd } from "@/app/components/CctvSolutions/seo";
 
 const URL = `${SITE}/cctv-solutions`;
 // og:url on the live domain, same as the canonical
@@ -67,6 +68,7 @@ const jsonLd = {
 const page = () => (
     <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: cctvSolutionsServiceJsonLd() }} />
         <Index />
     </>
 );

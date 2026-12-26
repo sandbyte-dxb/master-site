@@ -1,10 +1,11 @@
 // Generated word for word from the design handoff (pages/call-center-solutions.html).
 // Served at /integrated-call-center-solutions; the older design stays at /call-center-solutions.
 import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { CLIENT_LOGOS, CONTACTS, ROBOTS, ROUTES, SITE_NAME, partnerLogo } from "../shared/it-infrastructure-shared";
 import type { FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
+import { businessRef } from "@/app/components/common/businessSchema";
 const QUOTE = "#call-center-quote";
 const CALL = { text: contactData.phone, href: contactData.phoneHref, outline: true, icon: "Phone" };
 
@@ -815,6 +816,23 @@ export const callCenterSolutions: CyberSolutionPage = {
       "@type": "FAQPage",
       "@id": `${SITE}/integrated-call-center-solutions#faq`,
       mainEntity: [],
+    },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Call Center Solutions in Dubai",
+      "alternateName": "Contact Centre Systems",
+      "serviceType": "Call Center Systems",
+      "category": "Business Communication Services",
+      "url": canonicalUrl("/call-center-solutions"),
+      "description": "GS IT sets up and supports call center solutions in Dubai, covering agent queues, omnichannel messaging, CRM integration, call recording and AI features.",
+      "provider": businessRef,
+      "areaServed": [
+        { "@type": "City", "name": "Dubai" },
+        { "@type": "Country", "name": "United Arab Emirates" },
+      ],
+      "audience": { "@type": "BusinessAudience", "audienceType": "Businesses in Dubai and the UAE" },
     },
   ],
 };

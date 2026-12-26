@@ -26,6 +26,8 @@ const Index = () => (
       customFade="none"
       tabletOverlay
       contentClass="md:!max-w-[75%]"
+      sideFadeVariant="light"
+      hideOverlayFrom={1400}
     />
     <TrustedBy TrustedbyData={TrustedbyData} />
     {/* Overview cards: on phones the grey of the card gradient starts top left (mirrored angle); tablet and up keep the default (top right) */}

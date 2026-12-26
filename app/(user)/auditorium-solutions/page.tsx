@@ -4,6 +4,7 @@ import { canonicalUrl } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/faqSchema";
 import rawData from "@/app/components/AuditoriumAvSolutions/data.json";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
+import { auditoriumServiceJsonLd } from "@/app/components/AuditoriumAvSolutions/seo";
 
 export const metadata: Metadata = {
     alternates: { canonical: canonicalUrl("/auditorium-solutions") },
@@ -17,6 +18,7 @@ const page = async () => {
         <>
             {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqPageJsonLd("/auditorium-solutions", fillPortfolio(rawData.faqHeaderData.faqData)) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: auditoriumServiceJsonLd() }} />
             <Index />
         </>
     );

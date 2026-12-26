@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Index from "@/app/components/AvControlRoomAutomation/Index";
 import { faqData, seo } from "@/app/components/AvControlRoomAutomation/data";
 import { canonicalUrl } from "@/app/components/common/site";
+import { avControlRoomService } from "@/app/components/AvControlRoomAutomation/seo";
 
 export const metadata: Metadata = {
   title: seo.title,
@@ -22,6 +23,8 @@ const jsonLd = [
       acceptedAnswer: { "@type": "Answer", text: f.answer },
     })),
   },
+  // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc
+  avControlRoomService,
 ];
 
 export default function Page() {

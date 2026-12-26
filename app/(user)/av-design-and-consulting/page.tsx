@@ -4,6 +4,7 @@ import rawData from "@/app/components/AvConsultingDesign/data.json";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { avDesignService } from "@/app/components/AvConsultingDesign/seo";
 
 // Same data the page renders ({years}-style tokens filled), so the schema matches what visitors see
 const data = fillPortfolio(rawData);
@@ -52,6 +53,8 @@ const jsonLd = [
             acceptedAnswer: { "@type": "Answer", text: f.answer },
         })),
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc
+    avDesignService,
 ];
 
 const page = () => (

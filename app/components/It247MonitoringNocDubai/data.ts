@@ -1,6 +1,7 @@
 // Generated word for word from the design handoff (ai-46 ganesh gsit-managed-it-handoff/pages/24-7-it-monitoring-noc-dubai.html).
 import type { ManagedItPage } from "@/app/components/ManagedIt/types";
-import { SITE } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 
 const IMG = "/assets/images/24-7-it-monitoring-noc-dubai";
@@ -579,6 +580,38 @@ export const it247MonitoringNocDubai: ManagedItPage = {
         name: f.question,
         acceptedAnswer: { "@type": "Answer", text: f.answer },
       })),
+    },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "24/7 IT Monitoring and NOC Services in Dubai",
+      "alternateName": "Managed NOC Services",
+      "serviceType": "IT Monitoring and Network Operations Center (NOC)",
+      "category": "Managed IT Services",
+      "url": canonicalUrl("/24-7-it-monitoring-noc-dubai"),
+      "description": "GS IT runs its own network operations center (NOC), staffed by engineers 24/7, monitoring networks, servers, cloud services, backups and business applications for businesses across the UAE and fixing most issues remotely.",
+      "provider": businessRef,
+      "areaServed": [
+        { "@type": "City", "name": "Dubai" },
+        { "@type": "Country", "name": "United Arab Emirates" },
+      ],
+      "audience": { "@type": "BusinessAudience", "audienceType": "Businesses in Dubai and the UAE" },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "IT Monitoring and NOC Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Firewalls, Switches & Wi-Fi", "description": "Availability, bandwidth, errors, CPU and configuration changes across the network devices in scope." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Internet Links & VPN", "description": "ISP uptime, latency and packet loss, plus site-to-site VPN tunnels between offices." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Servers & Virtual Machines", "description": "CPU, memory, disk, services and event logs on physical and virtual servers." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Storage, NAS & Backup Jobs", "description": "Capacity trends, disk health and the result of every scheduled backup." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Microsoft 365 & Azure", "description": "Service health, sign-in issues and Azure resource status for your tenant." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Websites & Business Apps", "description": "Website availability, SSL certificate expiry and line-of-business application status." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Printers & Office Devices", "description": "Printer status and connectivity, so print problems are caught before users call." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CCTV, Access Control & AV", "description": "NVRs, cameras, access controllers and meeting room devices, added where needed." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Security Alerts, Escalated", "description": "Security-related alerts are passed to our cybersecurity team for investigation." } },
+        ],
+      },
     },
   ],
 };

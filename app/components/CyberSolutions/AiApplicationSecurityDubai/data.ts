@@ -1,6 +1,7 @@
 // Generated word for word from the design handoff (pages/ai-application-security-dubai.html).
 import type { CyberSolutionPage } from "../types";
-import { CANONICAL_SITE as LIVE } from "@/app/components/common/site";
+import { CANONICAL_SITE as LIVE, canonicalUrl } from "@/app/components/common/site";
+import { businessRef } from "@/app/components/common/businessSchema";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { CLIENT_LOGOS, CONTACTS, CRUMBS, ROBOTS, partnerLogo } from "../shared/network-security-shared";
 const HERO = "/assets/images/cyber-security/cyber-ai-app-security-hero.webp";
@@ -566,6 +567,23 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         { "@type": "ListItem", position: 1, name: "Home", item: `${LIVE}/` },
         { "@type": "ListItem", position: 2, name: "AI Application Security in Dubai", item: PAGE_URL },
       ],
+    },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "AI Application Security Solutions in Dubai",
+      "alternateName": "AI Firewall",
+      "serviceType": "AI Application Security",
+      "category": "Cybersecurity Services",
+      "url": canonicalUrl("/ai-application-security-dubai"),
+      "description": "GS IT assesses AI applications in Dubai and the UAE, then deploys and tunes guardrails that can detect and block prompt injection and data leaks in chatbots, assistants and AI agents.",
+      "provider": businessRef,
+      "areaServed": [
+        { "@type": "City", "name": "Dubai" },
+        { "@type": "Country", "name": "United Arab Emirates" },
+      ],
+      "audience": { "@type": "BusinessAudience", "audienceType": "Businesses using AI chatbots, LLM applications and AI agents" },
     },
   ],
 };

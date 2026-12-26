@@ -5,6 +5,7 @@ import { CANONICAL_SITE as LIVE, canonicalUrl } from "@/app/components/common/si
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { withVisibleFaq } from "@/app/components/common/faqSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { cableRearrangementService } from "@/app/components/Cabling/CableRearrangement/seo";
 
 const SLUG = "cable-rearrangement-issue-fixing-and-maintenance";
 const PAGE_URL = canonicalUrl(`/${SLUG}`); // og:url and schema addresses on the live domain, same as the canonical
@@ -62,6 +63,8 @@ const jsonLd =
           { "@type": "ListItem", position: 3, name: "Cable Rearrangement, Repair and Maintenance in Dubai", item: PAGE_URL },
         ],
       },
+      // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc
+      cableRearrangementService,
     ],
     faqs,
   );
