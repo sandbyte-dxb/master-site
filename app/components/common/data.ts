@@ -124,7 +124,7 @@ export const testimonialsData = {
       role: "Jr. IT Administrator- ARAB EXPO",
       companyLogo: "/assets/images/icons/review1.svg",
       quote:
-        "GS IT has been excellent in supporting our company. The supporting engineers, have been very responsive, professional, and helpful. Their dedication and timely support have made a real positive impact on our operations. We truly appreciate their efforts and highly recommend their services.",
+        "GS IT has been excellent in supporting our company. The supporting engineers have been very responsive, professional, and helpful. Their dedication and timely support have made a real positive impact on our operations. We truly appreciate their efforts and highly recommend their services.",
     },
     {
       image: "/assets/images/home/us.jpg",
