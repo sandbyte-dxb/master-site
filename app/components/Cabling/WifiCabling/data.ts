@@ -20,7 +20,7 @@ const assetRoot = "/assets/images/cabling/wifi";
 
 export const wifiCablingAssets = {
   heroDesktop: `${assetRoot}/hero-desktop.webp`,
-  heroMobile: `${assetRoot}/hero-mobile.jpg`,
+  heroMobile: `${assetRoot}/wifi-cabling-hero-mobile.jpg`,
   intro: `${assetRoot}/wifi-access-point-ceiling.webp`,
   introMobile: `${assetRoot}/wifi-access-point-ceiling-mobile.jpg`,
   cables: {
@@ -30,7 +30,7 @@ export const wifiCablingAssets = {
   },
   relatedServices: `${assetRoot}/related-services-wifi-cabling.png`,
   contact: `${assetRoot}/wifi-cabling-request.webp`,
-  contactMobile: `${assetRoot}/wifi-cabling-request-mobile.jpg`,
+  contactMobile: `${assetRoot}/wifi-cabling-request-mobile-wide.jpg`,
 } as const;
 
 const arrowIcon = "/assets/images/icons/fullarrow.svg";
@@ -462,10 +462,7 @@ const reviews = {
     subhead:
       "Here is how UAE businesses reflect on their experience working with GS IT on their network and cabling projects.",
   } satisfies SectionHeaderData,
-  metrics: [
-    { value: `${portfolioData.google_score}/5`, label: "Google rating" },
-    { value: "98%", label: "Client Retention" },
-  ],
+ 
   testimonials,
 };
 

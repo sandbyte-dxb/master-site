@@ -9,7 +9,7 @@ const assetRoot = "/assets/images/cabling/cctv";
 
 export const cctvCablingAssets = {
   heroDesktop: `${assetRoot}/cctv-cabling-hero.webp`,
-  heroMobile: `${assetRoot}/hero-mobile.jpg`,
+  heroMobile: `${assetRoot}/cctv-cabling-hero-mobile.jpg`,
   explainer: `${assetRoot}/cctv-cabling-intro.webp`,
   explainerMobile: `${assetRoot}/cctv-cabling-explained-mobile.jpg`,
   services: {
@@ -28,6 +28,7 @@ export const cctvCablingAssets = {
   },
   relatedServices: `${assetRoot}/related-services-cctv-cabling-clean.png`,
   contact: `${assetRoot}/cctv-cabling-request-desktop.webp`,
+  contactMobile: `${assetRoot}/cctv-cabling-request-mobile.jpg`,
 } as const;
 
 const arrowIcon = "/assets/images/icons/fullarrow.svg";
@@ -511,11 +512,7 @@ const reviews = {
     highlightLast: 3,
     subhead:
       "Here is how UAE businesses describe working with GS IT on their IT, cabling and security projects.",
-  } satisfies SectionHeaderData,
-  metrics: [
-    { value: `${portfolioData.google_score}/5`, label: "Google rating" },
-    { value: "98%", label: "Client Retention" },
-  ],
+  } satisfies SectionHeaderData, 
   testimonials,
 };
 
@@ -630,6 +627,7 @@ const faq = {
 /* ───────────── Start with the layout (CTA) ───────────── */
 const contact = {
   image: cctvCablingAssets.contact,
+  mobileImage: cctvCablingAssets.contactMobile,
   imageAlt: "Installer fitting a dome CCTV camera to a ceiling and plugging in its network cable",
   desktopAlt: true,
   tag: "Start with the layout",

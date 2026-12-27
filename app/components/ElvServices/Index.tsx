@@ -76,7 +76,7 @@ function Block({ s }: { s: Section }) {
             data={{
               backgroundImage: s.image,
               mobbanner: s.mobileImage ?? s.image,
-              tag: "",
+              tag: s.tag ?? "",
               heading: s.heading,
               highlightLast: s.highlightLast,
               description: s.text,

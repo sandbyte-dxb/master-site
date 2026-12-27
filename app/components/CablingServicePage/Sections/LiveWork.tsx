@@ -18,7 +18,7 @@ export default function LiveWork({ data }: { data: LiveWorkSectionData }) {
               {rules.map((rule) => (
                 <li
                   key={rule}
-                  className="flex min-w-0 items-start gap-2 text-[clamp(16px,0.97vw,18px)] font-medium leading-[1.2] tracking-[-0.03em] text-paragraph"
+                  className="flex min-w-0 items-start gap-2  text-18 font-medium   tracking-[-0.03em] text-paragraph"
                 >
                   <span
                     aria-hidden="true"
