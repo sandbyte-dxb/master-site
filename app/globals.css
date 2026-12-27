@@ -355,10 +355,10 @@ body {
   }
 
   :root {
-    --text-24: 24px;
+    --text-24: 20px;
     --space-82: 50px;
     --text-32: 24px;
-    --text-26: 23px;
+    --text-26: 20px;
     --text-42: 26px;
   }
 }
