@@ -96,9 +96,9 @@ export default function RoomWalkthroughSection({
 
         <div className="mt-8 grid grid-cols-1 items-start gap-[clamp(28px,2.8vw,42px)] lg:mt-52 xl:grid-cols-[60%_auto] 3xl:grid-cols-[1009px_auto]">
           {/* Image stage + pins */}
-          <div className="xl:sticky xl:top-[100px] h-full">
+          <div className="xl:sticky xl:top-[100px] xl:h-full">
             <div
-              className="relative aspect-[1.6] xl:aspect-[1115/976] 3xl:aspect-[1345/976] w-full h-full overflow-hidden border border-[#E0E8F3] bg-[#F2F3F5] [--k:1.2812] xl:[--k:1]"
+              className="relative aspect-[1.6] xl:aspect-[1115/976] 3xl:aspect-[1345/976] w-full xl:h-full overflow-hidden border border-[#E0E8F3] bg-[#F2F3F5] [--k:1.2812] xl:[--k:1]"
               style={stageVars}
             >
               <Image
@@ -155,11 +155,11 @@ export default function RoomWalkthroughSection({
                 );
               })}
 
-              {/* Caption */}
+              {/* Caption: over the bottom of the photo from 1280px */}
               {current && (
                 <div
                   aria-live="polite"
-                  className="absolute inset-x-3.5 bottom-3.5 z-[3] flex items-center gap-2.5 rounded-xl bg-white/95 px-3 py-2 text-[13px] text-black shadow-[0_4px_14px_rgba(0,0,0,0.12)] min-[901px]:px-3.5 min-[901px]:py-2.5 min-[901px]:text-[14.5px]"
+                  className="absolute inset-x-3.5 bottom-3.5 z-[3] hidden items-center gap-2.5 rounded-xl bg-white/95 px-3 py-2 text-[13px] text-black shadow-[0_4px_14px_rgba(0,0,0,0.12)] min-[901px]:px-3.5 min-[901px]:py-2.5 min-[901px]:text-[14.5px] xl:flex"
                 >
                   <b className="font-bold text-primary">{pad(open! + 1)}</b>
                   <span>
@@ -168,6 +168,19 @@ export default function RoomWalkthroughSection({
                 </div>
               )}
             </div>
+
+            {/* Caption below 1280px: under the photo, so it never covers the pin numbers */}
+            {current && (
+              <div
+                aria-live="polite"
+                className="mt-3 flex items-center gap-2.5 rounded-xl border border-[#E0E8F3] bg-white px-3 py-2 text-[13px] text-black min-[901px]:px-3.5 min-[901px]:py-2.5 min-[901px]:text-[14.5px] xl:hidden"
+              >
+                <b className="font-bold text-primary">{pad(open! + 1)}</b>
+                <span>
+                  {current.label}: {current.title}
+                </span>
+              </div>
+            )}
 
              
           </div>

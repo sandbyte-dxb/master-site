@@ -82,6 +82,8 @@ interface ctaProps {
   plain?: boolean;
   /** Error messages float below the field instead of reserving a line under every field */
   floatingErrors?: boolean;
+  /** Phones, opt-in: the photo at the top as a block of this height in px (e.g. 340), cropped to fill the width */
+  mobileImageHeight?: number;
 
   /** No longer used: the phone photo now always fades into the copy below it. Kept so existing pages still compile. */
   mobileImageFade?: boolean;
@@ -146,6 +148,7 @@ export default function FooterCtaWithForm({
   note,
   plain = false,
   floatingErrors = false,
+  mobileImageHeight,
   mobileImageFade = false,
   customSubmit = true,
 }: ctaProps) {
@@ -443,14 +446,20 @@ export default function FooterCtaWithForm({
           It sits in the normal flow, so pages need no top padding to make room for it. */}
       {data.mobbanner && (
         <div className="relative w-full px-3 pt-3 md:hidden">
-          <Image
-            src={data.mobbanner}
-            alt={data.imageAlt ?? ""}
-            width={900}
-            height={900}
-            sizes="(max-width: 767px) 100vw, 1px"
-            className="h-auto w-full rounded-2xl"
-          />
+          {mobileImageHeight ? (
+            <div className="relative w-full overflow-hidden rounded-2xl" style={{ height: `${mobileImageHeight}px` }}>
+              <Image src={data.mobbanner} alt={data.imageAlt ?? ""} fill sizes="(max-width: 767px) 100vw, 1px" className="object-cover" />
+            </div>
+          ) : (
+            <Image
+              src={data.mobbanner}
+              alt={data.imageAlt ?? ""}
+              width={900}
+              height={900}
+              sizes="(max-width: 767px) 100vw, 1px"
+              className="h-auto w-full rounded-2xl"
+            />
+          )}
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-x-3 top-3 bottom-[-1px] bg-[linear-gradient(0deg,#fff_0%,#fff_3%,rgba(255,255,255,0.85)_12%,rgba(255,255,255,0.45)_24%,rgba(255,255,255,0.12)_34%,rgba(255,255,255,0)_42%)]"

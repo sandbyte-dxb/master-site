@@ -37,9 +37,10 @@ interface WhatWeOfferProps {
   // cropped to fill the width and fading into white; set spacey's top padding to match. Off: the photo fills the section, as before.
   mobileImageHeight?: number;
   mobileImagePosition?: string; // with mobileImageHeight: the part of the photo kept (CSS object-position, default "center")
+  hideMobileImage?: boolean; // phones, opt-in: no photo below 768px (white section, text only); give spacey phone padding to match
 }
 
-export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false, headingAs = "h1", mobileFadeRatio, strongOverlay = false, mobileImageHeight, mobileImagePosition = "center" }: WhatWeOfferProps) {
+export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false, headingAs = "h1", mobileFadeRatio, strongOverlay = false, mobileImageHeight, mobileImagePosition = "center", hideMobileImage = false }: WhatWeOfferProps) {
  
  
 
@@ -59,9 +60,9 @@ export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="m
 
   return (
     <section
-      className={`w-full bg-cover  rounded-2xl relative  overflow-hidden ${mobileImageHeight && imageAlt ? "max-md:bg-white" : ""} ${isMobile ? (mobileFit ? "bg-top bg-white bg-no-repeat" : "bg-top") : "bg-right"} ${imageAlt ? "isolate" : ""}`}
+      className={`w-full bg-cover  rounded-2xl relative  overflow-hidden ${(mobileImageHeight && imageAlt) || hideMobileImage ? "max-md:bg-white" : ""} ${isMobile ? (mobileFit ? "bg-top bg-white bg-no-repeat" : "bg-top") : "bg-right"} ${imageAlt ? "isolate" : ""}`}
     style={imageAlt ? undefined : {
-        backgroundImage: `url('${isMobile ? data.mobbanner : data.backgroundImage}')`,
+        backgroundImage: isMobile && hideMobileImage ? "none" : `url('${isMobile ? data.mobbanner : data.backgroundImage}')`,
         ...(isMobile && mobileFit ? { backgroundSize: "100% auto" } : {}),
       }}
     >
@@ -69,7 +70,7 @@ export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="m
       {imageAlt && (
         <>
           <Image src={data.backgroundImage} alt={imageAlt} fill sizes="100vw" className="-z-10 hidden md:block object-cover object-right" />
-          {mobileImageHeight ? (
+          {hideMobileImage ? null : mobileImageHeight ? (
             <div className="-z-10 md:hidden absolute inset-x-0 top-0 overflow-hidden rounded-t-2xl" style={{ height: `${mobileImageHeight}px` }}>
               <Image src={data.mobbanner} alt={data.mobbannerAlt ?? imageAlt} fill sizes="100vw" className="object-cover" style={{ objectPosition: mobileImagePosition }} />
               <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/4 bg-linear-to-b from-transparent to-white" />
@@ -85,7 +86,7 @@ export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="m
          ) : (
            <div className="hidden rounded-2xl md:block 3xl:hidden -left-13 md:left-0 absolute inset-0 md:max-w-[90%] 2xl:max-w-[75%] 3xl:max-w-[1222px] bg-[linear-gradient(270.05deg,rgba(227,226,228,0)_0.04%,rgba(255,255,255,0.8)_23.62%,#FFFFFF_55.84%,#FFFFFF_93.96%)]  " />
          )}
-          <div className="md:hidden absolute rounded-2xl bottom-[-1px] h-[70%] w-full bg-[linear-gradient(0deg,#fff_0%,#ffffffc7_50.61%,#ffffffc9_39.61%,#fff0_88.38%)]"
+          <div className={`${hideMobileImage ? "hidden" : "md:hidden"} absolute rounded-2xl bottom-[-1px] h-[70%] w-full bg-[linear-gradient(0deg,#fff_0%,#ffffffc7_50.61%,#ffffffc9_39.61%,#fff0_88.38%)]`}
      ></div>
       {/* Phones, opt-in: fade the bottom of the photo into the white below it */}
       {mobileFadeRatio && (

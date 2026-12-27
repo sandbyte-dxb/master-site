@@ -17,9 +17,9 @@ import { bannerData, recomData, faqHeaderData, overviewData, servicesData, insta
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} useMobbannerAlt desktopOverlay classpointdes="lg:max-w-[210px] 2xl:max-w-[216px]" descstyle="max-w-[59ch]" padding={'pt-[336px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
+      <BannerMain bannerData={bannerData} useMobbannerAlt desktopOverlay mobileImageHeight={340} classpointdes="lg:max-w-[210px] 2xl:max-w-[216px]" descstyle="max-w-[59ch]" padding={'pt-[336px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
-      <Overview data={overviewData} headingAs="h2" spacey="pt-[333px] pb-4 md:py-82 2xl:py-[152px] 3xl:py-[165px]" maxw="max-w-[64.3ch] md:max-w-[50.3ch]  lg:max-w-[64.3ch]" />
+      <Overview data={overviewData} headingAs="h2" hideMobileImage spacey="py-82 2xl:py-[152px] 3xl:py-[165px]" maxw="max-w-[64.3ch] md:max-w-[40ch] lg:max-w-[48ch] xl:max-w-[64.3ch]" />
       {/* The hero's "Explore our services" button scrolls here (#services) */}
       <div id="services" className="scroll-mt-8">
         <OurServices data={servicesData} gridcount={3} variant={'subtitleBorder'} subtitleClass="lg:max-w-full" />
@@ -33,7 +33,7 @@ const Index = () => {
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       {/* The hero's "Book a site assessment" button scrolls here (#contact) */}
       <div id="contact" className="scroll-mt-8">
-        <FooterCtaWithForm data={recomData} form={recomData.form} formKey="it_amc_footer_callback" floatingErrors customSubmit descclass="max-w-[74ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[171.5px]" />
+        <FooterCtaWithForm data={recomData} form={recomData.form} mobileImageHeight={340} formKey="it_amc_footer_callback" floatingErrors customSubmit descclass="max-w-[74ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[171.5px]" />
       </div>
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
     </>
