@@ -288,7 +288,7 @@ export const solutionstitleData = {
         description: "Displays and content spaces that showcase your brand.",
         image: "/assets/images/avsolution/specialistimmersive3.jpeg",
         alt: "Experience center with interactive display walls and lounge seating",
-        url: "/experience-centre-av-solutions",
+        url: "/experience-center-av",
         highlighted: false,
       },
       {

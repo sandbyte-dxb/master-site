@@ -1,29 +1,13 @@
-import type { Metadata } from "next";
-import Index from "../../components/SmartClassroomSolutions/Index";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { data } from "@/app/components/SmartClassroomSolutions/data";
-import { smartClassroomServiceJsonLd } from "@/app/components/SmartClassroomSolutions/seo";
+import Index from "@/app/components/SmartClassroomSolutions/Index";
+import { smartClassroomJsonLd, smartClassroomMetadata } from "@/app/components/SmartClassroomSolutions/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/smart-classroom-av-solutions") },
-};
+// Head tags and JSON-LD come from the page's SEO file (app/components/SmartClassroomSolutions/seo.ts).
+export const generateMetadata = smartClassroomMetadata;
 
-const page = async () => {
+const page = () => {
   return (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd(
-            "/smart-classroom-av-solutions",
-            data.faqHeaderData.faqData,
-          ),
-        }}
-      />
-      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: smartClassroomServiceJsonLd() }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: smartClassroomJsonLd() }} />
       <Index />
     </>
   );

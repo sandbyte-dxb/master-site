@@ -6,7 +6,7 @@ export interface WhyDataType {
   heading: string;
   highlightLast: number;
   subhead: string;
-  feature: {ferimg?: string; title: string; text: string; layers: { label: string; tag: string }[] };
+  feature: {ferimg?: string; ferimgAlt?: string /* optional alt for ferimg; falls back to the old fixed alt */; title: string; text: string; layers: { label: string; tag: string }[] };
   items: { title: string; description: string }[];
 }
 
@@ -44,7 +44,7 @@ export default function WhyChooseUs({ data, variant, subtitleClass, compactMobil
           <div className="flex flex-col justify-between rounded-2xl bg-primary  text-white/85">
            {feature.ferimg && (
            <div className="aspect-[4/2]">
-              <Image className="rounded-t-2xl h-full w-full  " alt="Classroom with a wraparound LED display wall" loading="lazy" src={feature.ferimg} width={400} height={300} />
+              <Image className="rounded-t-2xl h-full w-full  " alt={feature.ferimgAlt || "Classroom with a wraparound LED display wall"} loading="lazy" src={feature.ferimg} width={400} height={300} />
             </div> 
             )}
           <div className="p-4 lg:p-6">

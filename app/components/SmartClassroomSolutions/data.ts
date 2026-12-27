@@ -29,6 +29,7 @@ const bannerData: BannerData = {
   description: "GS IT delivers smart classroom systems for schools and universities across the UAE. Whether you are upgrading a single room or executing a full campus AV integration, we set up the audio-visual systems alongside the core network.",
   backgroundImage: "/assets/images/smartclassroom/banner.jpeg",
   mobbanner: "/assets/images/smartclassroom/13.jpeg",
+  backgroundImageAlt: "Teacher presenting beside a wall-mounted display in a bright smart classroom",
   buttons: [
     {
       text: "Environments we support",
@@ -37,8 +38,9 @@ const bannerData: BannerData = {
       bgButton: "bg-primary",
       dark: true,
       href: "#environments",
+      hideUrl: true,
     },
-    { text: "Book a free consultation", icon: "ArrowRight", bgButton: "bg-white", dark: false, href: "#contact" },
+    { text: "Book a free consultation", icon: "ArrowRight", bgButton: "bg-white", dark: false, href: "#contact", hideUrl: true },
   ],
   points: [
     { value: "{years}+ years", desc: "Of experience in AV & IT integration" },
@@ -58,6 +60,7 @@ const overviewData: ITArchitectureData = {
       type: "image",
       image: "/assets/images/smartclassroom/overview2.jpeg",
       title: "Teacher presenting beside a wall-mounted classroom display",
+      alt: "Student writing on a large interactive classroom display while classmates work at their desks",
     },
     {
       type: "card",
@@ -83,7 +86,12 @@ const overviewData: ITArchitectureData = {
       title: "Write & Save on Screen",
       description: "On-screen annotation enables live slide markup and instant export of handwritten board notes.",
     },
-    { type: "image", image: "/assets/images/smartclassroom/overview3.jpg", title: "Students in a smart classroom" },
+    {
+      type: "image",
+      image: "/assets/images/smartclassroom/overview3.jpg",
+      title: "Students in a smart classroom",
+      alt: "Teacher presenting a chart on a wall-mounted display to seated students",
+    },
   ],
 };
 
@@ -98,6 +106,7 @@ const environmentsData: EnvironmentTabsData = {
       label: "Lecture Theaters",
       title: "Lecture Theaters & Auditoriums",
       image: "/assets/images/smartclassroom/le1.jpeg",
+      alt: "Lecturer presenting at a lectern beside a projection screen in a tiered lecture hall",
       text: "In large halls our classroom AV solutions pair large-format displays with distributed speakers so back rows see and hear each lecture clearly.",
       items: [
         "Projector and screen",
@@ -112,6 +121,7 @@ const environmentsData: EnvironmentTabsData = {
       label: "Everyday Classrooms",
       title: "Everyday Classrooms",
       image: "/assets/images/smartclassroom/le2.jpeg",
+      alt: "Teacher pointing to a data chart on a wall-mounted interactive display in front of seated students",
       text: "Teachers can begin classes without setup friction because each smart classroom shares identical touch panel controls and screen interfaces.",
       items: [
         "Interactive flat panel",
@@ -126,7 +136,8 @@ const environmentsData: EnvironmentTabsData = {
       label: "Broadcast Classrooms",
       title: "Broadcast Classrooms",
       image: "/assets/images/smartclassroom/le3.jpeg",
-      text: "With a room camera and classroom microphones in place, AV solutions in smart classrooms let remote students see the board and join live discussion.",
+      alt: "Classroom display showing remote students on a video call while a teacher writes on a whiteboard",
+      text: "With a room camera and classroom microphones in place, remote students can see the board and join live discussion.",
       items: [
         "Auto-tracking PTZ camera",
         "Ceiling microphone arrays",
@@ -140,7 +151,8 @@ const environmentsData: EnvironmentTabsData = {
       label: "Collaboration Rooms",
       title: "Collaboration & Seminar Rooms",
       image: "/assets/images/smartclassroom/le4.jpeg",
-      text: "Group tables get quick screen sharing and microphones that pick up open discussion in an AV integrated classroom sized for smaller teams.",
+      alt: "Students working in groups at tables in a collaboration classroom with two wall displays",
+      text: "Group tables get quick screen sharing and microphones that pick up open discussion, sized for smaller teams.",
       items: [
         "Interactive displays",
         "Table microphones",
@@ -154,6 +166,7 @@ const environmentsData: EnvironmentTabsData = {
       label: "Campus Signage",
       title: "Campus Signage & Wayfinding",
       image: "/assets/images/smartclassroom/le5.jpeg",
+      alt: "Woman using a touchscreen wayfinding map kiosk",
       text: "Lobby and corridor screens managed from one system keep students and visitors updated on schedules and directions across campus.",
       items: [
         "Commercial signage displays",
@@ -167,9 +180,10 @@ const environmentsData: EnvironmentTabsData = {
   ],
   cta: {
     title: "Which Setup Suits Your Rooms?",
-    description: "Share your floor plans and class sizes, and we will get back with smart class setup plans per room.",
+    description: "Share your floor plans and class sizes, and we will send a smart classroom setup plan for each room.",
     button: "Connect with us",
     href: "#contact",
+    hideUrl: true,
   },
 };
 
@@ -276,7 +290,7 @@ const outcomesData: OutcomesData = {
   callout: {
     icon: "ShieldCheck",
     title: "Secure by Design",
-    text: "Classroom devices connect to isolated network segments with managed access permissions for authorized staff. GS IT integrates network security into AV solutions in smart classrooms right from the initial planning phase.",
+    text: "Classroom devices connect to isolated network segments with managed access permissions for authorized staff. GS IT builds network security into the AV design from the first planning stage.",
   },
   imagert: "/assets/images/smartclassroom/immersive-room.jpg",
 };
@@ -285,7 +299,7 @@ const reviewsData: FeaturedReviewData = {
   tag: "Client Reviews",
   heading: "Trusted by {clients_formatted}+ UAE Clients, \n From Classrooms to Boardrooms",
   highlightLast: 4,
-  subhead: "Clear timelines and a smooth handover are what schools mention most about our AV solutions for education.",
+  subhead: "Clear timelines and a smooth handover matter most when classrooms must be ready for the start of term.",
   feature: {
     clientLabel: "Education client",
     client: "Raha International School",
@@ -313,6 +327,7 @@ const whyData: WhyDataType = {
   subhead: "GS IT delivers AV for educational institutions with two priorities in mind: work that fits the academic calendar and rooms that perform well after handover.",
   feature: {
     ferimg: "/assets/images/smartclassroom/classroom.jpg",
+    ferimgAlt: "Teacher and students raising hands in a computer classroom with a projection screen",
     title: "One Partner for the Classroom & the Network Behind It",
     text: "AV, network and cabling specialists plan each room together under one project lead.",
     layers: [
@@ -379,7 +394,7 @@ const processData: ProcessData = {
     title: "Need Support After the Handover?",
     description: "Our AMC plans provide campus AV support with scheduled preventive visits and agreed fault response times.",
     button: "View AMC plans",
-    href: "/it-amc-dubai",
+    href: "/av-annual-maintenance-contract",
     background: "bg-[#F6F6F6]",
   },
 };
@@ -403,6 +418,7 @@ const costData: CostData = {
     description: "A short call with our team is enough to discuss a realistic budget range based on your room count and features.",
     button: "Request a callback",
     href: "#contact",
+    hideUrl: true,
     background: "bg-[#F6F6F6]",
   },
 };
@@ -414,19 +430,21 @@ const faqHeaderData = {
   faqData: [
     {
       question: "Can you reuse the displays and cabling we already have?",
-      answer: "Yes, existing cabling and hardware can often be repurposed if they pass site testing. Our team evaluates installed infrastructure to determine what remains usable. Most project upgrades focus on replacing outdated smart screens for classrooms, while existing infrastructure continues to support your broader classroom AV solutions.",
+      answer: "Yes, existing cabling and hardware can often be repurposed if they pass site testing. Our team evaluates installed infrastructure to determine what remains usable. Most upgrades replace outdated smart screens for classrooms, while the existing cabling and infrastructure keep supporting the new system.",
+      links: [{ text: "smart screens for classrooms", href: "/interactive-display-for-education" }],
     },
     {
       question: "Do you visit the campus before sending a quotation?",
-      answer: "Yes, pre-quote site visits are standard practice for every project. Engineers inspect room dimensions, power points, and network drops before finalizing prices. This evaluation allows us to quote college AV solutions customized to your physical space and reduces mid-project cost adjustments.",
+      answer: "Yes, pre-quote site visits are standard practice for every project. Engineers inspect room dimensions, power points, and network drops before finalizing prices. This evaluation lets us quote for your actual rooms and reduces mid-project cost changes.",
     },
     {
       question: "Can the rollout be phased across academic years?",
-      answer: "Yes. You can upgrade high-priority rooms first and expand your AV solutions for classroom setups as budgets become available. Each phase follows the same technical design, making sure teachers find familiar controls in every completed room.",
+      answer: "Yes. You can upgrade high-priority rooms first and add more classrooms as budgets become available. Each phase follows the same technical design, making sure teachers find familiar controls in every completed room.",
     },
     {
       question: "Do you work with universities as well as schools?",
-      answer: "Yes, we serve K-12 schools as well as colleges and universities. Our AV solutions for colleges follow the same planning process as our school projects. Lecture halls and hybrid rooms in our AV solutions for higher education can also incorporate advanced technologies like multi-screen setups and beamforming ceiling microphone arrays.",
+      answer: "Yes, we serve K-12 schools as well as colleges and universities. Our college and university projects follow the same planning process as our school projects. Lecture halls and hybrid rooms can also include multi-screen setups and beamforming ceiling microphone arrays.",
+      links: [{ text: "Lecture halls", href: "/auditorium-solutions" }],
     },
     {
       question: "Can installation happen outside school hours?",
@@ -434,15 +452,16 @@ const faqHeaderData = {
     },
     {
       question: "How long does a full campus rollout take?",
-      answer: "Single classrooms take one to three days. Larger deployments take several weeks as we work, building by building. Whether deploying a single campus AV solution or managing broader AV in colleges, every project includes a dedicated testing phase before final sign-off.",
+      answer: "Single classrooms take one to three days. Larger deployments take several weeks as we work, building by building. Whether you are upgrading one room or a whole campus, every project includes a dedicated testing phase before final sign-off.",
     },
     {
       question: "Will the rooms work with the video platform we already use?",
-      answer: "Yes. We install cameras and microphones certified for major platforms like Teams, Zoom, and Google Meet. Compatibility is verified during design, and we configure the room accounts and licenses each platform needs for your AV solutions in smart classrooms.",
+      answer: "Yes. We install cameras and microphones certified for major platforms like Teams, Zoom, and Google Meet. Compatibility is verified during design, and we configure the room accounts and licenses each platform needs.",
     },
     {
       question: "Is ongoing support included after installation?",
       answer: "No, ongoing support is provided only under an Annual Maintenance Contract (AMC). An AMC keeps your AV integrated smart classroom in good condition through preventive visits and SLA-backed responses. Irrespective of AMC, each project includes staff training and full documentation at handover.",
+      links: [{ text: "Annual Maintenance Contract (AMC)", href: "/av-annual-maintenance-contract" }],
     },
     {
       question: "What warranty covers the equipment?",
@@ -452,12 +471,17 @@ const faqHeaderData = {
       question: "Can you work with our in-house IT team?",
       answer: "Yes. Engineers coordinate network details with your IT team during the design phase, and your staff retains full admin control over all classroom AV solutions after handover.",
     },
+    {
+      question: "What is a smart classroom AV solution?",
+      answer: "A smart classroom AV solution combines displays or projectors, microphones, speakers and simple touch controls with the network behind them. Teachers start a lesson in one step, every student can see and hear, and options such as lecture capture or remote participation extend the lesson beyond the room.",
+    },
   ],
 };
 
 const ctaData: CtaData = {
   backgroundImage: "/assets/images/smartclassroom/ctabanner.jpeg",
   mobbanner: "/assets/images/smartclassroom/ctabanner.jpeg",
+  backgroundImageAlt: "Teacher holding a tablet and speaking to students working on laptops in front of a wall-mounted classroom display",
   tag: "Get in Touch",
   heading: "Planning New Classrooms \n or Upgrading Existing Ones?",
   highlightLast: 4,
@@ -478,7 +502,7 @@ const relatedData: IconGridData = {
   tag: "Related Services",
   heading: "Services That Support \n a Connected Learning Campus",
   highlightLast: 4,
-  subhead: "Beyond classroom AV, GS IT handles a broad range of educational technology needs with a few services listed below.",
+  subhead: "Beyond classroom AV, GS IT supports the wider campus with the services below.",
   servicesData: [
     {
       icon: "Cable",
@@ -499,7 +523,7 @@ const relatedData: IconGridData = {
       title: "Campus Surveillance",
       description: "Meets SIRA in Dubai and local emirate rules.",
       featured: false,
-      href: "/cctv-installation-and-maintenance",
+      href: "/cctv-for-schools-and-educational-institutions",
     },
     {
       icon: "Speaker",
