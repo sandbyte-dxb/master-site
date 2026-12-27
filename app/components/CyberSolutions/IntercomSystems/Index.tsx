@@ -25,7 +25,7 @@ const Index = async () => (
     <ChoicesSection s={section(page, 3, "choices")} /> {/* #how-intercom-works */}
     <GridSection s={section(page, 4, "grid")} /> {/* #intercom-integration */}
     <LogosSection s={section(page, 5, "logos")} />
-    <ProcedureSection s={section(page, 6, "procedure")} /> {/* #intercom-installation */}
+    <ProcedureSection s={section(page, 6, "procedure")} columns={3} /> {/* #intercom-installation */}
     <GridSection s={section(page, 7, "grid")} /> {/* #why-gs-it */}
     <FaqBlock s={section(page, 8, "faq")} /> {/* #intercom-faq */}
     <Enquiry page={page} />
