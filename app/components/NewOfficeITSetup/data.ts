@@ -6,14 +6,14 @@ export const BannerFormItem = {
   heading: "New Office IT Setup in Dubai",
   highlightLast: 3, // "Setup in Dubai" highlighted
   description:
-    "Turn your empty floor plan into a connected workspace. GS IT executes your new office setup in Dubai, deploying network, cabling, security, AV, ELV, and cloud as one unified system, so your team can log in and work without delay.",
+    "Turn your empty floor plan into a connected workspace. GS IT handles the technology side of your new office setup in Dubai, deploying network, cabling, security, AV, ELV, and cloud as one unified system, ready for your scheduled move-in.",
   backgroundImage: "/assets/images/new-office-it-setup/banner1.jpeg",
   mobbanner: "/assets/images/new-office-it-setup/new-office-mbl.webp",
   // One alt for every screen size; also the share (OG/Twitter) and schema image alt
   backgroundImageAlt: "Open-plan office workstations with desktop monitors",
   buttons: [
     {
-      text: "Explore our solutions",
+      text: "Explore our services",
       icon: "ArrowRight",
       bgButton: "bg-primary",
       dark: true,
@@ -21,30 +21,30 @@ export const BannerFormItem = {
       hideUrl: true,
     },
     {
-      text: "See How We Deliver",
+      text: "Book a consultation",
       icon: "ArrowRight",
       bgButton: "bg-transparent",
       dark: false,
-      href: "#how-we-work",
+      href: "#get-started",
       hideUrl: true,
       hoverScroll: true,
     },
   ],
   points: [
     { value: "Since 2013", desc: "Operating in Dubai" },
-    { value: "75+", desc: "IT & AV engineers" },
-    { value: "SIRA-approved", desc: "CCTV & ELV engineers" },
-    { value: "IT · AV · ELV", desc: "One project team" },
+    { value: "100+", desc: "Certified engineers" },
+    { value: "SIRA-approved", desc: "CCTV in Dubai" },
+    { value: "IT · AV · ELV", desc: "One project plan" },
   ],
 };
 
  export const officeSetupData = {
-  tag: "360° Technology Services for Your New Office",
+  tag: "360° Office Technology",
   heading: "One Plan. One Partner.\nEvery Technology Your Office Needs.",
   highlightLast: 5,
   paragraphs: [
-    "GS IT delivers the entire IT setup for new offices under one coordinated team. We combine IT infrastructure, networking, cloud, cybersecurity, AV, and ELV systems, including CCTV, access control, and communication, into a single integrated setup.",
-    "From <a href='/structured-cabling-company' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>structured cabling</a> and <a href='/endpoint-security' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>endpoint security</a> to <a href='/meeting-room-solutions' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>meeting room AV</a>, we precisely manage every project phase through planning, supply, installation, testing, and handover. Once live, our ongoing AMC plans protect your workplace with uninterrupted IT operations.",
+    "GS IT manages the entire IT setup for new offices under one coordinated plan. We combine IT infrastructure, networking, cloud, cybersecurity, AV, and ELV systems, including CCTV, access control, and communication, into a single integrated setup.",
+    "From <a href='/structured-cabling-company' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>structured cabling</a> and <a href='/endpoint-security' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>endpoint security</a> to <a href='/meeting-room-solutions' class='font-medium no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>meeting room AV</a>, we precisely manage every project phase through planning, supply, installation, testing, and handover. After go-live, an optional IT AMC plan provides maintenance and technical support for your workplace.",
   ],
   image: "/assets/images/new-office-it-setup/main.jpeg",
   imageAlt: "Open-plan office with rows of workstations, monitors and ergonomic chairs ready for staff",
@@ -54,7 +54,7 @@ export const servicesGridData = {
   heading: "Complete IT Services\nfor Your New Office",
   highlightLast: 4,
   subhead:
-    "Everything required to transform raw office space into a connected, fully operational workspace, managed by a single partner.",
+    "A new office runs best when its technology is planned as carefully as the space itself, and GS IT takes care of that, both before and after the move.",
   cards: [
     {
       title: "Office IT Planning & Design",
@@ -74,7 +74,7 @@ export const servicesGridData = {
       description:
         "Physical network pathways, server racks, and backup power units are installed in direct coordination with fit-out timelines.",
       items: [
-        "Structured Data & Fiber Cabling",
+        "Structured Copper & Fiber Cabling",
         "Data Outlets & Floor Boxes",
         "Network Racks & Patch Panels",
         "Cable Management & Labeling",
@@ -111,7 +111,7 @@ export const servicesGridData = {
     {
       title: "Meeting Rooms & AV Systems",
       description:
-        "Conference rooms are equipped with advanced AV, displays, and wireless sharing setups for seamless media playback and daily board meetings.",
+        "Conference rooms are equipped with displays, audio and wireless sharing for presentations, video calls and board meetings.",
       items: [
         "Meeting Rooms & Boardrooms",
         "Video Conferencing Systems",
@@ -152,7 +152,7 @@ export const servicesGridData = {
       description:
         "Keep your office supported with maintenance and technical assistance under an agreed scope and SLA.",
       items: [
-        "Remote & Onsite IT Support",
+        "Remote & On-Site IT Support",
         "Preventive Maintenance",
         "Network & System Monitoring",
         "Backup & Security Reviews",
@@ -160,16 +160,16 @@ export const servicesGridData = {
         "Service Reporting & Account Management",
       ],
       highlight: true,
-      cta: { text: "Explore IT AMC Plans", href: "/it-amc-dubai" },
+      cta: { text: "Explore IT AMC plans", href: "/it-amc-dubai" },
     },
   ],
 };
 export const businessEnvironmentsData = {
   tag: "Business Environments",
-  heading: "Office IT Setup for Every\nBusiness Size and Structure",
+  heading: "Office IT Setup for Every\nBusiness Size & Structure",
   highlightLast: 4,
   subhead:
-    "Whether establishing a standalone workplace or setting up a branch office in Dubai, GS IT delivers technology structured for your scale.",
+    "Whether establishing a standalone workplace or setting up a branch office in Dubai, GS IT provides technology structured for your scale.",
   data: [
     {
       icon: "Building2",
@@ -202,7 +202,7 @@ export const deliveryProcessData = {
   heading: "From Planning\nto Ongoing Support",
   highlightLast: 3,
   subhead:
-    "Complete transparency at every phase of our new office IT setup gives leadership total control over launch timelines.",
+    "Clear progress updates throughout your new office IT setup help leadership plan the launch and address delays early.",
   data: [
     { icon: "LandPlot", title: "Site Survey", description: "Assess your space and needs",url:""},
     { icon: "PanelsTopLeft", title: "IT Planning & Design", description: "Define systems and layout",url:"" },
@@ -210,8 +210,8 @@ export const deliveryProcessData = {
     { icon: "Wrench", title: "Installation", description: "Install cabling and systems",url:"" },
     { icon: "SlidersHorizontal", title: "Configuration & Integration", description: "Connect systems to work together",url:"" },
     { icon: "TextSearch", title: "Testing & Validation", description: "Verify performance and readiness",url:"" },
-    { icon: "Handshake", title: "Training, Handover & Go-Live", description: "Prepare your team and launch" ,url:""},
-    { icon: "Toolbox", title: "IT AMC & Ongoing Support", description: "Maintain and support your office",url:"/it-amc-dubai" },
+    { icon: "Handshake", title: "Handover & Go-Live", description: "Prepare your team and launch" ,url:""},
+    { icon: "Toolbox", title: "IT AMC & Ongoing Support", description: "Continue with an optional AMC plan",url:"/it-amc-dubai" },
   ],
 };
 export const whyGsitDeliversData = {
@@ -265,10 +265,10 @@ export const recomData = {
     backgroundImage: "/assets/images/new-office-it-setup/ctabanner.jpeg",
   mobbanner: "/assets/images/new-office-it-setup/mobctabanner-cropped.jpg",
   imageAlt: "Business professional in a suit on a phone call at a desk behind a glass office wall",
-  tag: "",
-  heading: "Your team should walk into a new \n office and start working, not wait for \n the IT to catch up.",
-  highlightLast: 21,
-  description:"Share your floor plan, headcount and move-in date. We will review the space and come back with a scoped plan for the whole technology environment.",
+  tag: "Get Started",
+  heading: "Moving into a New Office?\nLet's Plan Your IT Setup.",
+  highlightLast: 10, // whole heading blue, as in the handoff
+  description:"Request a call to discuss your floor plan, headcount and move-in date. We will review the space and come back with a scoped plan for the whole technology environment.",
   points:["Floor plan or drawings","Target move-in date","Headcount and growth plan","Equipment you want to reuse"],
   // Hidden: the form beside this section is the only action
   // cta: "Plan My office IT setup",
@@ -279,9 +279,9 @@ export const recomData = {
   form: {
     title: "Request a Call Back",
     titleAs: "p" as const,
-    subtitle: "Let's discuss your IT support needs",
-    submitText: "Request Call Back",
-    userOptions: ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"],
+    subtitle: "Tell us about your new office IT setup",
+    submitText: "Submit request",
+    userOptions: ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "101+"],
   },
  };
 
@@ -293,7 +293,7 @@ faqData: [
   {
     question: "What does a new office IT setup include?",
     answer:
-      "A complete new office IT setup covers planning and design, structured cabling, network switching, Wi-Fi, firewall and internet, servers or cloud services, laptops and other endpoints, IP telephony, meeting-room AV, and CCTV and access control where required. It also includes the configuration, integration, testing, documentation, and handover that turn installed equipment into a working office.",
+      "A complete new office IT setup starts with planning and design, followed by the structured cabling, network switching, Wi-Fi, firewall and internet that connect your team. Based on how your office operates, it can extend to servers or cloud services, laptops and other endpoints, IP telephony, meeting-room AV, CCTV, access control and business applications. It also includes the configuration, integration, testing, documentation, and handover that turn installed equipment into a working office.",
   },
   {
     question: "What should be planned before setting up IT for a new office?",
@@ -318,12 +318,12 @@ faqData: [
   {
     question: "What is the cost of setting up branch office IT in Dubai?",
     answer:
-      "The cost of setting up branch office IT in Dubai depends on user count, floor area, required hardware redundancy, and specific security or AV standards. When setting up a branch office in Dubai, specialized office IT solutions are tailored to your spatial layout, existing corporate standards, and operational scale.",
+      "The cost of setting up branch office IT in Dubai depends on user count, floor area, required hardware redundancy, and specific security or AV standards. GS IT reviews your office layout, existing corporate standards and operational scale, and provides a quote for the office IT solutions your branch needs.",
   },
   {
     question: "What are the key things required for new office IT setup projects?",
     answer:
-      "The primary things required for new office IT setup success include approved floor plans, ISP Internet delivery, structured network cabling, secure rack containment, endpoint hardware, and coordinated project management across all tech trades.",
+      "Up-to-date floor plans and an agreed date for ISP internet delivery come first in new office IT setup projects. The setup itself requires structured network cabling, secure network racks, cable containment and endpoint hardware, with coordinated project management across all tech trades.",
   },
   {
     question: "What should be tested before an office goes live?",
@@ -334,7 +334,7 @@ faqData: [
   {
     question: "What documentation do we receive at handover?",
     answer:
-      "A comprehensive handover pack with as-built drawings, rack layouts, the IP and VLAN plan, an asset register, configuration records, and admin credentials delivered securely. This ensures your team or a support partner can manage your new office IT setup smoothly following go-live.",
+      "You receive a comprehensive handover pack that includes as-built drawings, rack layouts, the IP and VLAN plan, an asset register, configuration records, test results and user guides, with admin credentials delivered securely. This ensures your team or a support partner can manage your new office IT setup smoothly following go-live.",
   },
   {
     question: "Is a new office IT setup different from IT relocation?",
@@ -345,7 +345,7 @@ faqData: [
   {
     question: "Do CCTV systems in a new Dubai office need SIRA approval?",
     answer:
-      "Depending on the type of premises, CCTV and security systems in Dubai may need to meet SIRA requirements. GS IT's SIRA-approved engineers design and install CCTV to those requirements where they apply, as part of the same project as the network.",
+      "Depending on the type of premises, CCTV and security systems in Dubai may need to meet SIRA requirements. GS IT designs and installs SIRA-approved CCTV in Dubai where those requirements apply, as part of the same project as the network.",
   },
   {
     question: "What happens after the office goes live?",
@@ -360,9 +360,9 @@ export const comparisonPartnerData = {
   heading: "Multiple Vendors vs\nOne Coordinated Partner",
   highlightLast: 3,
   subhead:
-    "Managing workplace technology under a single delivery team eliminates integration gaps across setup phases.",
+    "Managing workplace technology under one accountable partner keeps responsibilities clear across setup phases.",
   headers: {
-    area: "Project Area",
+    area: "Project area",
     typical: "With multiple vendors",
     gsitTitle: "With GS IT",
     gsitSub: "One coordinated team",
@@ -371,13 +371,13 @@ export const comparisonPartnerData = {
   rows: [
     { area: "Planning", typical: "Each vendor plans its own scope from its own drawings", gsit: "One architecture for every system, agreed before ordering" },
     { area: "Vendor coordination", typical: "Your team or the fit-out contractor chases each trade", gsit: "One project lead sequences cabling, network, AV and ELV" },
-    { area: "Infrastructure", typical: "Racks, power and containment sized for one package", gsit: "Space, power, cooling and containment sized for all systems and growth" },
-    { area: "Network", typical: "Configured without knowing what AV, voice or CCTV needs", gsit: "Network designed around every connected device: phones, cameras, AV and Wi-Fi" },
+    { area: "Infrastructure", typical: "Racks, power and containment sized for one package", gsit: "Space, power and cooling planned for all systems and future growth" },
+    { area: "Network", typical: "Configured without knowing what AV, voice or CCTV needs", gsit: "Network designed around every connected device: phones, cameras, AV and Wi-Fi access points" },
     { area: "AV", typical: "Rooms installed, then found to lack network points or platform integration", gsit: "Rooms designed with network, calendar and video platform from the start" },
     { area: "Security", typical: "Firewall, CCTV and access control treated as unrelated jobs", gsit: "Segmentation, firewall policy, CCTV and access control designed together" },
     { area: "Configuration", typical: "Default settings, mixed naming, scattered credentials", gsit: "One standard for naming, addressing and admin access across systems" },
-    { area: "Testing", typical: "Each vendor tests its own equipment", gsit: "End-to-end tests of how people will actually use the office" },
-    { area: "Documentation", typical: "Partial, in different formats, sometimes missing", gsit: "One as-built pack: drawings, IP plan, asset register, credentials" },
+    { area: "Testing", typical: "Each vendor tests its own equipment", gsit: "End-to-end tests across network, AV, voice and security" },
+    { area: "Documentation", typical: "Partial, in different formats, sometimes missing", gsit: "One handover pack: drawings, IP plan, asset register, configuration records and test results" },
     { area: "Handover", typical: "Several handovers and unclear ownership of issues", gsit: "One handover, one sign-off, one contact after go-live" },
   ],
 };
@@ -386,7 +386,7 @@ export const handoverCardsData = {
   heading: "A Complete Handover. A Confident Start.",
   highlightLast: 3,
   subhead:
-    "Receive the documentation, secure access and practical guidance to manage your new office.",
+    "Receive the documentation, secure access and practical guidance to run your workplace with confidence.",
   cards: [
     {
       title: "Know Your Office",
