@@ -1189,8 +1189,8 @@ export const itAmcFooterForm: CallbackFormData = {
 };
 export const parnerpoints = [
   {
-    title: "No Middleman Margins",
-    description: "Direct factory sourcing without any reseller margins.",
+    title: "Partner Sourcing",
+    description: "Products sourced through our authorized partner channels, with a clear written quote.",
   },
   {
     title: "Authentic Sourcing",

@@ -186,8 +186,8 @@ export const handoverData = {
         "Our team reviews and takes over your infrastructure records, asset inventory and system documentation. You will not need to start from scratch.",
       featured: false,
       whatWeDo: [
-        "Prepare the handover request to your outgoing provider, for you to authorise",
-        "Verify every asset, licence and admin account against your live environment",
+        "Prepare the handover request to your outgoing provider, for you to authorize",
+        "Verify every asset, license and admin account against your live environment",
         "Rebuild what is missing: network diagrams, asset register, renewal calendar",
       ],
       receive: {
@@ -339,8 +339,8 @@ export const logoData = [
 
 export const parnerpoints = [
   {
-    title: "No Middleman Margins",
-    description: "Direct factory sourcing without any reseller margins.",
+    title: "Partner Sourcing",
+    description: "Products sourced through our authorized partner channels, with a clear written quote.",
   },
   {
     title: "Authentic Sourcing",

@@ -56,7 +56,7 @@ export const CASE_WORDS: string[] = [
   "SentinelOne", "NinjaOne", "KuppingerCole", "SpiderLabs", "InsightVM", "TruRisk", "SecPod", "X-Ops", "VBSpam",
 
   // Compute, storage and cloud
-  "NAS", "SAN", "DAS", "QNAP", "NVIDIA", "NetApp", "RAID", "SSD", "HDD", "NVMe", "PCIe", "SATA", "iSCSI", "NFS", "eMMC", "ECC", "RAM", "DRAM", "CPU", "vCPU", "GPU",
+  "NAS", "SAN", "DAS", "QNAP", "NetApp", "RAID", "SSD", "HDD", "NVMe", "PCIe", "SATA", "iSCSI", "NFS", "eMMC", "ECC", "RAM", "DRAM", "CPU", "vCPU", "GPU",
   "NPU", "IOPS", "NTFS", "OS", "VM", "VMware", "VDI", "SCVMM", "vSphere", "ESXi", "Hyper-V", "XenServer", "AHV", "AWS", "vWAN",
   "ExpressRoute", "SQL", "MySQL", "MariaDB", "SAP", "HANA", "RHEL", "CentOS", "SDK", "API", "UI", "URL", "XML",
   "PDF", "cPanel", "IMAP", "PST", "SoC", "IBM", "AMD", "HP", "LG", "USB", "USB-A", "USB-B", "USB-C", "Type-A", "Type-B",
