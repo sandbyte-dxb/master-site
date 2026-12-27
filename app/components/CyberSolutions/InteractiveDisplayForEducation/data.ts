@@ -57,7 +57,10 @@ export const interactiveDisplayForEducation: CyberSolutionContent = {
     highlightLast: 4,
     description:
       "GS IT supplies, installs and supports interactive displays for schools, colleges and universities across Dubai and the UAE, so every lesson can be written on, shared and saved from the front of the room.",
-    buttons: [{ text: "Book a classroom survey", href: FORM, outline: false, hideUrl: true }],
+    buttons: [
+      { text: "Screen sizes", href: "#sizes", outline: false, hideUrl: true },
+      { text: "Book a classroom survey", href: FORM, outline: true, hideUrl: true },
+    ],
     points: [
       { value: `${portfolioData.years}+ Years`, desc: "Delivering IT and AV in the UAE" },
       { value: "500+", desc: "AV projects delivered" },

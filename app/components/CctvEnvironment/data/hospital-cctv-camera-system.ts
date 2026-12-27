@@ -211,7 +211,7 @@ export const data: EnvPageContent = {
         "heading": "CCTV Coverage Zones for\n Complete Hospital Visibility",
         "highlightLast": 3,
         "intro": {
-          "text": "Each zone gets the camera type it needs, and patient rooms and treatment areas stay camera-free."
+          "text": "Each zone gets the camera type it needs. Patient rooms and treatment areas stay camera-free, unless the rules allow it and your hospital documents a specific clinical or security need."
         }
       },
       "plan": {

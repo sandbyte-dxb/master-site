@@ -52,7 +52,7 @@ export const bannerData: FeatureItem = {
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "Delivering IT in the UAE" },
     { value: `${portfolioFormatted.clients}+`, desc: "UAE clients" },
-    { value: `${portfolioFormatted.employees}+`, desc: "IT specialists" },
+    { value: `${portfolioFormatted.employees}+`, desc: "In-house specialists" },
     { value: `${portfolioData.google_score}/5`, desc: "Google rating" },
   ],
 };

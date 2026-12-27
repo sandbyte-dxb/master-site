@@ -425,7 +425,7 @@ export const page: MicrosoftPageData = {
     highlightLast: 2,
     faqData: [
       {
-        question: "How much does Microsoft 365 cost in Dubai?",
+        question: "What decides the cost of Microsoft 365 in Dubai?",
         answer: "Microsoft 365 is priced per user, per month. The cost depends on the plan, the number of users and whether you choose an annual or monthly term. Tell us your user count and roles and we will send a quote for the right plan mix."
       },
       {
@@ -491,16 +491,16 @@ export const page: MicrosoftPageData = {
     tabs: [
       {
         value: "quote",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Microsoft 365 quote",
-        pickName: "New licences",
-        doneName: "new licences",
+        pickName: "New licenses",
+        doneName: "new licenses",
         modelField: "plan"
       },
       {
         value: "renewal",
         label: "Renewal or add users",
-        title: "Renew or change licences",
+        title: "Renew or change licenses",
         pickName: "Renewal or add users",
         doneName: "renewal or add users",
         modelField: "plan"

@@ -150,7 +150,7 @@ export const processData = {
   tag: "How We Deliver Your Solution",
   heading: "From Site Survey \nto First Payroll Run",
   highlightLast: 4,
-  subhead: "We size the deployment to your workforce and locations, fit it to your existing payroll, and stay on for the life of the system.",
+  subhead: "We size the system to your workforce and locations, connect it to your payroll, and support it under an annual maintenance contract.",
   data: [
     {
       number: "01",
@@ -175,7 +175,7 @@ export const processData = {
     {
       number: "05",
       title: "Support",
-      description: "Ongoing calibration, firmware updates, and a technical team on call as headcount and branches grow.",
+      description: "Calibration, firmware updates and fault response under an annual maintenance contract (AMC).",
     },
   ],
 };

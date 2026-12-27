@@ -316,7 +316,7 @@ export const itConsulting: ManagedItPage = {
             title: "Full IT Strategy",
             description: "Best for planning the next three years of IT spend and projects.",
             onsiteSupportTime: "Weeks",
-            resolutionApproachTitle: "Costed, prioritised roadmap",
+            resolutionApproachTitle: "Costed, prioritized roadmap",
             resolutionApproachDesc: "Assessment, leadership interviews and a roadmap with budget, timeline and options, presented to your team.",
           },
           {
@@ -416,7 +416,7 @@ export const itConsulting: ManagedItPage = {
           heading: "Large Consultancy\nor GS IT Consulting?",
           highlightLast: 4,
           subhead:
-            "Large advisory firms are built for enterprise-wide programmes. Most growing businesses need practical answers from people who know how the technology runs.",
+            "Large advisory firms are built for enterprise-wide programs. Most growing businesses need practical answers from people who know how the technology runs.",
         },
         columns: ["ASPECT", "LARGE CONSULTANCY", "GS IT Consulting"],
         badge: "Practical",
@@ -425,7 +425,7 @@ export const itConsulting: ManagedItPage = {
         rows: [
           { id: "built-for", coverageArea: "Built for", typicalITAMC: { status: "count", text: "Enterprise-wide transformation programs" }, gsIt360: { status: "covered", text: "SME and mid-market IT decisions" } },
           { id: "who", coverageArea: "Who you work with", typicalITAMC: { status: "count", text: "Large project teams" }, gsIt360: { status: "covered", text: "A small senior team you speak to directly" } },
-          { id: "output", coverageArea: "Output", typicalITAMC: { status: "count", text: "Strategy and governance reports" }, gsIt360: { status: "covered", text: "Costed, prioritised roadmap in plain language" } },
+          { id: "output", coverageArea: "Output", typicalITAMC: { status: "count", text: "Strategy and governance reports" }, gsIt360: { status: "covered", text: "Costed, prioritized roadmap in plain language" } },
           { id: "depth", coverageArea: "Hands-on depth", typicalITAMC: { status: "count", text: "Varies by engagement" }, gsIt360: { status: "covered", text: "Engineers across IT, AV, ELV and security" } },
           { id: "implementation", coverageArea: "Implementation", typicalITAMC: { status: "not-covered", text: "Often handed to another provider" }, gsIt360: { status: "covered", text: "Optional delivery by GS IT" } },
           { id: "size", coverageArea: "Engagement size", typicalITAMC: { status: "count", text: "Sized for large budgets and timelines" }, gsIt360: { status: "covered", text: "From a focused assessment of a few days" } },
@@ -451,7 +451,7 @@ export const itConsulting: ManagedItPage = {
         tag: "Why Choose GS IT",
         heading: "Advice Grounded in\nHow IT Really Runs",
         highlightLast: 4,
-        subhead: `GS IT has supported UAE businesses for ${portfolioData.years}+ years. Our consultants draw on 75+ engineers across IT, AV, ELV and security, so every recommendation is tested against real-world delivery.`,
+        subhead: `GS IT has supported UAE businesses for ${portfolioData.years}+ years. Our consultants draw on 100+ certified engineers across IT, AV, ELV and security, so every recommendation is tested against real-world delivery.`,
       },
       // Icons are Lucide names matching the handoff's inline SVGs
       teams: [

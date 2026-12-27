@@ -160,8 +160,8 @@ export const siraData: SiraTableData = {
         "Sites that SIRA does not regulate. This depends on your licensed activity and your building, so we check it first.",
       ],
     },
-    { label: "Technicians", values: ["SIRA-licensed technicians required", "Qualified technicians; no SIRA license required"] },
-    { label: "Preventive visits", values: ["At least 4 a year", "Set in your contract to suit the site"] },
+    { label: "Technicians", values: ["SIRA-licensed technicians required", "Qualified GS IT technicians"] },
+    { label: "Preventive visits", values: ["At least 4 a year", "At least 4 a year"] },
     { label: "Footage retention", values: ["31 days as standard; 90 days for high-risk sites such as banks", "Based on recorder capacity and your needs"] },
     { label: "System changes", values: ["Major changes may need SIRA approval or notification", "Handled internally as your business needs"] },
     { label: "Health monitoring", values: ["24/7 connection to SIRA's VideoGuard portal", "Private monitoring through apps or manual checks"] },
@@ -298,7 +298,7 @@ export const faqHeaderData = {
     {
       question: "What is a CCTV AMC and what does it include?",
       answer:
-        "A CCTV AMC (annual maintenance contract) is a yearly agreement for servicing your CCTV system on a set schedule and handling faults on agreed terms. A GS IT CCTV AMC includes scheduled preventive visits, fault visits, firmware and settings updates, and a written service report after every visit. Replacement parts are included in the comprehensive option.",
+        "A CCTV AMC (annual maintenance contract) is a yearly agreement for servicing your CCTV system on a set schedule and handling faults on agreed terms. Every GS IT CCTV AMC includes scheduled preventive visits, firmware and settings updates, and a written report after every visit. Fault visits and parts depend on the plan you choose. Replacement parts are included in the comprehensive option.",
     },
     {
       question: "What does CCTV maintenance include?",
@@ -338,7 +338,7 @@ export const faqHeaderData = {
     {
       question: "What does a CCTV maintenance proposal include?",
       answer:
-        "Before you sign, GS IT sends a CCTV maintenance proposal that lists the cameras, recorders and sites covered, the visit schedule, response times under the SLA, how parts are handled and the annual charges. A non-comprehensive quotation prices preventive servicing only, with replacement parts billed separately.",
+        "Before you sign, GS IT sends a CCTV maintenance proposal that lists the cameras, recorders and sites covered, the visit schedule, response times under the SLA, how parts are handled and the annual charges. A non-comprehensive quotation prices preventive visits, lists any included fault visits and the call-out rate, and bills replacement parts separately.",
     },
     {
       question: "How much does a CCTV AMC cost in Dubai?",

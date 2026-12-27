@@ -1271,7 +1271,7 @@ export const teamAccreditationData = {
     heading: "100+ Certified Engineers.\nEvery Layer of Your Technology.",
     highlightLast: 5,
     subhead:
-      "One accountable partner, staffed by named specialists in IT, networking, AV, cybersecurity, ELV (including SIRA-approved CCTV) and AI, backed by a 20+ remote support team.",
+      "One accountable partner, staffed by named specialists in IT, networking, AV, cybersecurity, ELV (including SIRA-approved CCTV) and AI, backed by a remote support team of 20+ engineers.",
   },
   teams: [
     {

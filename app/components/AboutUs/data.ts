@@ -34,7 +34,7 @@ export const drivesData = {
     { icon: "Lock", title: "Secure by Design", description: "Security is our first priority; built into every single technology layer we deploy." },
     { icon: "Zap", title: "Responsive & Reliable", description: "Fast support with strict SLAs, clear escalation, and defined response times." },
     { icon: "Handshake", title: "One Accountable Partner", description: "Trade chaotic, constant repair bills for a transparent, monthly rate." },
-    { icon: "TrendingUp", title: "Focused on Business Outcomes", description: "Over 150 IT experts, from 24/7 helpdesk to dedicated engineers." },
+    { icon: "TrendingUp", title: "Focused on Business Outcomes", description: "Over 150 specialists, from 24/7 helpdesk to dedicated engineers." },
   ],
 };
 
@@ -76,7 +76,7 @@ export const teamData = {
     { src: "/assets/images/about/team-4.jpeg", alt: "Colleagues at an indoor gathering" }, 
   ],
   stats: [
-    { value: "150+", desc: "Certified specialists across IT, cloud, security & AV" },
+    { value: "150+", desc: "Specialists across IT, cloud, security & AV, including 100+ certified engineers" },
     { value: "24/7", desc: "Remote helpdesk always-on-support" },
     { value: "L1–L3", desc: "Tiered engineers with right expertise" },
     { value: "UAE", desc: "Compliance-aligned with SIRA, TDRA & more" },
@@ -120,7 +120,7 @@ export const companiesData = {
 
 export const clientsData = {
   tag: "Clients",
-  heading: "Trusted by 1,500+\nUAE Organisations",
+  heading: "Trusted by 1,500+\nUAE Organizations",
   highlightLast: 2,
   stats: [
     { value: "98%", label: "of clients stay with us" },

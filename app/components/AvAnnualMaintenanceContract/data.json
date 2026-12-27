@@ -161,7 +161,7 @@
         "items": [
           {
             "title": "Inventory and labeling",
-            "text": "Every approved device recorded and labelled in an asset register."
+            "text": "Every approved device is labeled. Standard and Premium also include an inventory register."
           },
           {
             "title": "Monthly reports",
@@ -445,7 +445,7 @@
           ]
         },
         {
-          "label": "AV inventory and asset labeling",
+          "label": "Asset labeling",
           "values": [
             "✓",
             "✓",
@@ -542,7 +542,7 @@
           "onsite": "1 day"
         }
       ],
-      "note": "Remote response means acknowledgment and troubleshooting. Resolution depends on site access, device condition and spare part availability."
+      "note": "Remote response means acknowledgment and troubleshooting. Resolution depends on site access, device condition and spare part availability. On-site targets are counted in support hours for your plan."
     },
     "escalation": {
       "title": "Escalation path",

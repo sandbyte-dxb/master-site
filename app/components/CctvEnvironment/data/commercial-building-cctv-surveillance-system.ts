@@ -46,7 +46,7 @@ export const data: EnvPageContent = {
     "points": [
       {
         "value": "{years}+ years",
-        "desc": "5,000+ projects in the UAE"
+        "desc": "1,000+ CCTV projects in the UAE"
       },
       {
         "value": "SIRA approved",

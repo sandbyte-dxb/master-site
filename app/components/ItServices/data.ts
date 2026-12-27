@@ -214,7 +214,7 @@ export const whygsData = {
    {
     icon: "FilePenLine",
     title: "SLA-Backed Response Times",
-    description: "Every ticket gets a remote response within 0 to 10 minutes. Resolution targets for each priority level are set out in your contract.",
+    description: "IT AMC and managed IT tickets get a remote response within 0 to 10 minutes. Resolution targets for each priority level are set out in your contract.",
     href: "",
   },
    {
@@ -336,7 +336,7 @@ export const faqHeaderData = {
     },
     {
       question: "How quickly can GS IT respond to an IT issue?",
-      answer: "GS IT responds remotely within 0 to 10 minutes for all priority levels. Depending on the plan, an engineer is on-site within 1 to 4 hours when a total outage hits a core system, with same-day restoration as the target. Partial outages receive on-site support within 4 to 8 hours. All response times are written into your SLA, not verbal commitments.",
+      answer: "For clients on an IT AMC or managed IT plan, GS IT responds remotely within 0 to 10 minutes for all priority levels. Depending on the plan, an engineer is on-site within 1 to 4 hours when a total outage hits a core system, with same-day restoration as the target. Partial outages receive on-site support within 4 to 8 hours. All response times are written into your SLA, not verbal commitments.",
     },
     {
       question: "Do you subcontract any IT work to third parties?",

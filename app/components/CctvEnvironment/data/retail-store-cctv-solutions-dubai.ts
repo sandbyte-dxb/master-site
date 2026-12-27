@@ -346,7 +346,7 @@ export const data: EnvPageContent = {
             "Hunting equipment"
           ],
           "text": {
-            "text": "Cameras must record at least 1080p. Footage is kept 31 days at 10 fps or more, 90 days for gold & jewelry, and 75 days for ATMs."
+            "text": "Cameras must record at least 1080p. Footage is kept at least 31 days at 10 fps or more, and 75 days for ATMs."
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
@@ -571,7 +571,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "How long must retail CCTV footage be stored?",
-        "answer": "Standard retail stores must keep footage for at least 31 days at a minimum of 10 frames per second. Gold and jewelry stores must keep it for 90 days, and ATMs inside stores for at least 75 days. We size recording storage to the period that applies to your store."
+        "answer": "Standard retail stores must keep footage for at least 31 days at a minimum of 10 frames per second, and ATMs inside stores for at least 75 days. We size recording storage to the period that applies to your store."
       },
       {
         "question": "Are there special SIRA CCTV rules for stores with ATMs?",

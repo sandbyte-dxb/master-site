@@ -202,7 +202,7 @@ export const whyChooseData = {
   subhead:
     "GS IT, a brand of Global Surf IT Infrastructure, brings together cabling, switching and routing, Wi-Fi, CCTV, access control and AV expertise. That means fewer coordination gaps between your network infrastructure and the systems it needs to serve.",
   stats: [
-    { value: "1000+", label: "Data cabling projects" },
+    { value: "1,000+", label: "Structured cabling projects" },
     { value: "150+", label: "Fiber optic projects" },
     { value: "300+", label: "Network & server rooms" },
   ],
