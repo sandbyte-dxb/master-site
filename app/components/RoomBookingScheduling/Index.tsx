@@ -42,6 +42,7 @@ const Index = () => {
         variant={"defaultBorder"}
         subtitleClass="lg:max-w-[38ch] xl:max-w-[50ch]"
         imagePosition="center"
+        id="solutions"
       />
       <CalendarPlatforms data={platformsData} variant={"subtitle"} classdesc="max-w-[65ch]" />
       <SiteReadiness data={mountingData} variant={"subtitle"} />

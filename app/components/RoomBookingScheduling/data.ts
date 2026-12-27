@@ -11,17 +11,19 @@ export const bannerData = {
   bannercta: "",
   backgroundImage: "/assets/images/room-booking/banner.jpeg",
   mobbanner: "/assets/images/room-booking/banner.jpeg",
+  backgroundImageAlt: "Room scheduling panel showing an available meeting room beside a glass-walled conference room",
   buttons: [
     {
       text: "Explore the solutions",
-      href: "#",
+      href: "#solutions",
+      hideUrl: true,
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
     },
     {
-      text: "Book a consultation ",
-      href: "#",
+      text: "Book a consultation ",
+      href: "/contact-it-services-dubai",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
@@ -42,7 +44,7 @@ export const bannerData = {
     },
     {
       value: "One Console",
-      desc: "Whole panel fleet can be managed centrally ",
+      desc: "The whole panel fleet can be managed centrally",
     },
   ],
 };
@@ -51,7 +53,7 @@ export const overviewData = {
   tag: "Overview",
   heading: "Total Control Over Your\nRoom Assets & Schedules ",
   highlightLast: 4,
-  subhead: "Connect calendar resources with modern hardware panels to keep room schedules accurate and space accessible. ",
+  subhead: "A meeting room booking system turns each room into a bookable calendar resource and shows live availability on a panel at the door. It suits offices with shared meeting rooms, hot desks or hybrid teams that need fewer double bookings and clearer space-use data.",
   items: [
     {
       type: "card",
@@ -69,11 +71,13 @@ export const overviewData = {
       type: "image",
       image: "/assets/images/room-booking/overview1.jpeg",
       title: "",
+      alt: "Glass-walled office with a room scheduling panel at the entrance of a collaboration pod and staff working at desks",
     },
     {
       type: "image",
       image: "/assets/images/room-booking/overview2.jpeg",
       title: "",
+      alt: "Wall-mounted room scheduling panel with green status lights beside a meeting room door",
     },
     {
       type: "card",
@@ -96,7 +100,7 @@ export const solutionsData = {
   highlightLast: 4,
   subhead: "Each conference room booking system we deliver is scoped to the spaces and platforms already in place. ",
   image: "/assets/images/room-booking/solutions.jpeg",
-  imageAlt: "",
+  imageAlt: "Room scheduling display on a glass wall showing a conference room name and meeting time",
   leftItems: [
     {
       title: "Room Scheduling  Panel Deployment ",
@@ -150,7 +154,7 @@ export const platformsData = {
     {
       key1: "Microsoft 365 with Exchange Online",
       key2: "Each space is created as a resource mailbox in the tenant",
-      key3: "Booking directly from the desktop calendar client or physical panel ",
+      key3: "Booking directly from the Outlook desktop calendar, Microsoft Teams or the physical panel",
     },
     {
       key1: "Exchange Server on premises ",
@@ -177,6 +181,7 @@ export const platformsData = {
     title: "Want to see how these panel integrations fit your current setup? ",
     description: "We evaluate your existing infrastructure and provide hardware-neutral scheduling options built around your environment.",
     button: "Book a consultation",
+    href: "/contact-it-services-dubai",
     background: "bg-[#F5F9FC]",
   },
 };
@@ -279,7 +284,7 @@ export const whyChooseUsData = {
   points: [
     {
       title: "Panels Matched to Platform",
-      description: "Our hardware inventory aligns directly with official calendar platform standards.",
+      description: "Panel models are chosen to work with your calendar platform, whether Microsoft 365, Google Workspace or Zoom Rooms.",
     },
     {
       title: "Cabling Handled In-House",
@@ -287,7 +292,7 @@ export const whyChooseUsData = {
     },
     {
       title: "Clean Surface Finishing",
-      description: "Direct factory channels secure genuine commercial panels and shorten lead times.",
+      description: "Slim panels with concealed cabling give every door a neat, flush finish.",
     },
     {
       title: "Custom Display Interfaces",
@@ -295,11 +300,11 @@ export const whyChooseUsData = {
     },
     {
       title: "Emirates-Wide Rollouts",
-      description: "Regional branch sites deploy simultaneously under a unified project timetable.",
+      description: "Multi-site projects across the UAE follow one coordinated project timetable.",
     },
     {
       title: "IT Policy Compliance",
-      description: "Account settings follow strict access boundary guidelines set by your IT team.",
+      description: "Account and access settings follow the policies set by your IT team.",
     },
   ],
 };
@@ -311,38 +316,19 @@ export const partnersHeaderData = {
   subhead: "",
 };
 
+// Partner logos match the approved list in FAQ 9 (Crestron, Logitech, Yealink, Onelan). The Onelan logo is not in the repo yet.
 export const partnerslogoData = [
   {
     src: "/assets/images/room-booking/partner-yealink.svg",
-    alt: "",
-  },
-  {
-    src: "/assets/images/room-booking/partner-poly.svg",
-    alt: "",
-  },
-  {
-    src: "/assets/images/room-booking/partner-cisco.svg",
-    alt: "",
-  },
-  {
-    src: "/assets/images/room-booking/partner-qsys.svg",
-    alt: "",
-  },
-  {
-    src: "/assets/images/room-booking/partner-jbl.svg",
-    alt: "",
-  },
-  {
-    src: "/assets/images/room-booking/partner-jabra.svg",
-    alt: "",
+    alt: "Yealink",
   },
   {
     src: "/assets/images/room-booking/partner-crestron.svg",
-    alt: "",
+    alt: "Crestron",
   },
   {
     src: "/assets/images/room-booking/partner-logitech.svg",
-    alt: "",
+    alt: "Logitech",
   },
 ];
 
@@ -354,6 +340,7 @@ export const recomData = {
   highlightLast: 10,
   description: "Our team aligns physical touchscreens and calendar platforms to deliver clear availability across your entire office. ",
   cta: "Book a consultation",
+  ctaHref: "/contact-it-services-dubai",
   points: [
     "No-Obligation Site Walkthrough ",
     "Room-by-Room Panel Sizing ",
@@ -374,10 +361,11 @@ export const faqHeaderData = {
     {
       question: "How long does a rollout across twenty meeting rooms usually take?",
       answer: "Deploying a meeting room booking system across twenty rooms typically takes two to three weeks after hardware arrives. Initial surveys and calendar configuration take a few days, followed by floor-by-floor hardware setup to minimize disruption. Regional projects, such as a meeting room scheduling solution in Dubai, may require extra time for network cabling.",
+      links: [{ text: "network cabling", href: "/structured-cabling-company" }],
     },
     {
       question: "Do the panels still work if the internet connection drops?",
-      answer: "Yes, a digital meeting room booking system continues displaying the last synced schedule during network drops. On-screen room status stays visible, and new bookings made at the unit queue locally until connectivity returns. Local calendar deployments maintain sync paths internally, helping an office meeting room booking system run smoothly during internet outages.",
+      answer: "Yes, a digital meeting room booking system continues displaying the last synced schedule during network drops. On-screen room status stays visible, and new bookings sync once connectivity returns. Offline behavior depends on the panel model, which we confirm during the design phase. Local calendar deployments maintain sync paths internally, helping an office meeting room booking system run smoothly during internet outages.",
     },
     {
       question: "Can we restrict who is allowed to book certain rooms?",
@@ -385,7 +373,7 @@ export const faqHeaderData = {
     },
     {
       question: "Do the room panels support Arabic display?",
-      answer: "Yes, select models within a conference room booking system offer full Arabic interface support. Language availability depends on hardware firmware, which we verify during the design phase. Room names pull directly from your calendar entries in their original script, and sample units are available to demonstrate language options before deployment.",
+      answer: "Yes, select models within a conference room booking system offer full Arabic interface support. Language availability depends on hardware firmware, which we verify during the design phase. Room names pull directly from your calendar entries in their original script, and we confirm language options for the chosen panel model before deployment.",
     },
     {
       question: "What happens when someone books a room and does not turn up?",
@@ -401,11 +389,12 @@ export const faqHeaderData = {
     },
     {
       question: "Which manufacturers does GS IT supply for room scheduling hardware?",
-      answer: "We supply hardware from Crestron, Logitech, Yealink, Biamp, and Onelan. Hardware selection matches your calendar platform and room dimensions, as panel features and mounting formats vary. Operating across multiple vendor partnerships ensures your meeting room management system uses certified devices suited to your physical space.",
+      answer: "We supply hardware from Crestron, Logitech, Yealink, and Onelan. Hardware selection matches your calendar platform and room dimensions, as panel features and mounting formats vary. Operating across multiple vendor partnerships ensures your meeting room management system uses certified devices suited to your physical space.",
     },
     {
       question: "What happens once the installation is complete?",
       answer: "Project completion includes full room testing and admin console training. Manufacturer warranties cover panel hardware, while trained internal admins can push future firmware updates directly from the portal. Ongoing maintenance for meeting room management solutions can be managed through our team via separate support agreements.",
+      links: [{ text: "separate support agreements", href: "/av-annual-maintenance-contract" }],
     },
   ],
 };
