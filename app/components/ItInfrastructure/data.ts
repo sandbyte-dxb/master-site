@@ -106,7 +106,7 @@ export const ITArchitectureData = {
       icon: "HeartHandshake",
       title: "One Team from \nScoping to Handover",
       description:
-        "The engineers who scope your project remain responsible throughout installation, testing and final delivery.",
+        "One GS IT team stays responsible for your project, from scoping through installation, testing and handover.",
     },
     {
       type: "card",
@@ -179,7 +179,7 @@ export const infrastructureData = {
   heading: "The Core Layers \n We Design, Deploy & Support",
   highlightLast: 5,
   subhead:
-    "Networks, servers and business communications: the three layers most business systems depend on. We design, install and support all three as one connected infrastructure.",
+    "Networks, servers and business communications: the three layers most business systems depend on. We design, install and support all three as one connected ICT infrastructure.",
   cta: {
     title: "Looking for a specific IT infrastructure solution? ",
     description:
@@ -512,7 +512,7 @@ export const whygsData = {
   },
   {
     "title": "SLA-Backed Expert Assistance",
-    "description": "Ongoing support and maintenance available via SLA-backed AMC and managed services.",
+    "description": "You can add ongoing support and maintenance through an SLA-backed AMC or managed services agreement.",
     "url":""
   },
 ]
@@ -575,7 +575,7 @@ export const faqHeaderData = {
  faqData : [
   {
     question: "How long does office cabling take with IT infrastructure services in Dubai?",
-    answer: 'Most single-floor office cabling projects take three to four working days, including testing. Timelines depend on office size, point count and existing cable runs. Large-scale IT infrastructure solutions in Dubai, covering multiple floors or buildings can extend over several weeks.',
+    answer: 'Most single-floor office cabling projects take three to four working days, including testing. Timelines depend on office size, point count and existing cable runs. Large-scale IT infrastructure solutions in Dubai that cover multiple floors or buildings can take several weeks.',
   },
   {
     question: "Can GS IT redesign an existing network without replacing everything?",
@@ -618,6 +618,10 @@ export const faqHeaderData = {
   {
     question: "How is IT infrastructure management different from basic IT support?",
     answer: 'Basic IT support usually covers day-to-day user issues like devices and software. IT infrastructure management solutions focus on the underlying network, cabling and server systems those devices depend on. Knowing the difference helps businesses choose IT infrastructure management companies that match their operational needs.',
+  },
+  {
+    question: "What is the difference between IT and ICT infrastructure?",
+    answer: 'IT infrastructure usually means networks, servers and storage. ICT infrastructure also includes communications, such as IP telephony and contact center systems. GS IT has a separate team for each, and they work together when a project needs both.',
   },
 ]
 };
