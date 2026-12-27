@@ -27,6 +27,12 @@ export const bannerData = {
       href: "/contact-it-services-dubai",
     },
   ],
+   points: [
+      { value: `${portfolioData.years}+ `, desc: "Years experience" },
+      { value: "Cloud managed ", desc: "Infrastructure" },
+      { value: "AI & Automation", desc: "for business operations" },
+      { value: "AI-driven ", desc: "Business productivity" },
+    ],
 };
 export const issuesData = {
     tag: "OVERVIEW",

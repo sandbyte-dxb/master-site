@@ -24,6 +24,7 @@ export const dataCenterAssets = {
   overview: `${assetRoot}/data-center-overview.webp`,
   standards: `${assetRoot}/data-center-standards.webp`,
   contact: `${assetRoot}/contact.jpg`,
+  contactMobile: `${assetRoot}/data-center-contact-mobile.jpg`,
 };
 
 const heroData: FeatureItem = {
@@ -414,6 +415,7 @@ const faqData: FaqData = {
 
 const contactData: ContactSectionData = {
   image: dataCenterAssets.contact,
+  mobileImage: dataCenterAssets.contactMobile,
   imageAlt: "Engineer checking a tablet beside a server rack with blue patch cords",
   tag: "Request a survey",
   heading: "Tell Us About Your Data Room.\nWe Will Plan Every Link.",
@@ -433,7 +435,7 @@ const contactData: ContactSectionData = {
       "You receive a quote, a change plan and a proposed program.",
     ],
   ],
-  callLabel: "Prefer to call?",
+  callLabel: "",
   phone: siteContact.phone,
   phoneHref: siteContact.phoneHref,
   formTitle: "What do you need?",

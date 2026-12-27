@@ -9,10 +9,10 @@ import CablingProcessTimeline from "@/app/components/CablingServicePage/Sections
 import CablingHandover from "@/app/components/CablingServicePage/Sections/CablingHandover";
 import Pricing from "@/app/components/CablingServicePage/Sections/Pricing";
 import RelatedServicesMap from "@/app/components/CablingServicePage/Sections/RelatedServicesMap";
-import ClientTestimonials from "@/app/components/CablingServicePage/Sections/ClientTestimonials";
+import Testimonials from "@/app/components/common/Testimonials";
 import LayoutRequestCTA from "@/app/components/CablingServicePage/Sections/LayoutRequestCTA";
 import SiraCablingRules from "./sections/SiraCablingRules";
-import { TrustedbyData } from "../../common/data";
+import { TrustedbyData, testimonialsData } from "../../common/data";
 import { cctvCablingData as data } from "./data";
 
 export default function CCTVCabling() {
@@ -27,6 +27,7 @@ export default function CCTVCabling() {
         descriptionClassName="!font-normal !text-[18px] !leading-[1.444]"
         desktopOverlay
         tabletOneLine
+        mobileImageHeight={340}
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <CablingExplainer data={data.explainer} />
@@ -38,9 +39,9 @@ export default function CCTVCabling() {
       <CablingHandover data={data.handover} />
       <Pricing data={data.pricing} />
       <RelatedServicesMap data={data.relatedServices} />
-      <ClientTestimonials data={data.reviews} />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <FaqSection {...data.faq} />
-      <LayoutRequestCTA data={data.contact} />
+      <LayoutRequestCTA data={data.contact} mobileImageHeight={340} />
     </>
   );
 }

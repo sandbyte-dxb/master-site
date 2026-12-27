@@ -10,7 +10,7 @@ const assetRoot = "/assets/images/cabling/av-cabling";
 
 export const audioVideoCablingAssets = {
   heroDesktop: `${assetRoot}/av-cabling-hero.webp`,
-  heroMobile: `${assetRoot}/hero-mobile.jpg`,
+  heroMobile: `${assetRoot}/av-cabling-hero-mobile.jpg`,
   explainer: `${assetRoot}/av-cabling-explained-desktop.webp`,
   explainerMobile: `${assetRoot}/av-cabling-explained-mobile.jpg`,
   services: {
@@ -28,6 +28,7 @@ export const audioVideoCablingAssets = {
   },
   relatedServices: `${assetRoot}/av-cabling-related.webp`,
   contact: `${assetRoot}/av-cabling-request-desktop.webp`,
+  contactMobile: `${assetRoot}/av-cabling-request-mobile.jpg`,
 } as const;
 
 const arrowIcon = "/assets/images/icons/fullarrow.svg";
@@ -483,10 +484,7 @@ const whyChoose = {
     subhead:
       "Here is how UAE businesses describe working with GS IT on their IT, cabling and communications projects.",
   } satisfies SectionHeaderData,
-  metrics: [
-    { value: `${portfolioData.google_score}/5`, label: "Google rating" },
-    { value: "98%", label: "Client Retention" },
-  ],
+  
   testimonials,
 };
 
@@ -590,6 +588,7 @@ const faq = {
 
 const contact = {
   image: audioVideoCablingAssets.contact,
+  mobileImage: audioVideoCablingAssets.contactMobile,
   imageAlt: "Meeting room AV cable routes being planned on a room layout",
   desktopAlt: true,
   tag: "Start with the room",

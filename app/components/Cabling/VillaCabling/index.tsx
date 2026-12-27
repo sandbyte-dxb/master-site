@@ -8,13 +8,13 @@ import Pricing from "@/app/components/CablingServicePage/Sections/Pricing";
 import RelatedServices from "@/app/components/CablingServicePage/Sections/RelatedServices";
 import ContactSection from "@/app/components/CablingServicePage/Sections/ContactSection";
 import LucideIcon from "@/app/components/common/LucideIcon";
-import { TrustedbyData } from "../../common/data";
+import { TrustedbyData, testimonialsData } from "../../common/data";
 import { villaCablingData } from "./data";
 import CablingStandards from "../../CablingServicePage/Sections/CablingStandards";
 import CablingOverview from "../../CablingServicePage/Sections/CablingOverview";
 import PlanningSection from "./section/planning";
 import ProblemsSection from "./section/problem";
-import WhyChoose from "@/app/components/CablingServicePage/Sections/WhyChoose";
+import Testimonials from "@/app/components/common/Testimonials";
 
 export default function VillaCabling() {
   const data = villaCablingData;
@@ -28,6 +28,7 @@ export default function VillaCabling() {
         contentWidth3xl="60"
         contentClass="md:w-[65%]"
         desktopOverlay
+        mobileImageHeight={340}
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
 
@@ -50,10 +51,10 @@ export default function VillaCabling() {
       />
       <CablingHandover data={data.handover} />
       <Pricing data={data.pricing} />
-      <WhyChoose data={data.whyChoose} />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <RelatedServices data={data.relatedServices} loop={false} />
       <FaqSection {...data.faq} />
-      <ContactSection data={data.contact} />
+      <ContactSection data={data.contact} mobileImageHeight={340} />
     </>
   );
 }
