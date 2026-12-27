@@ -244,6 +244,7 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
       type: "callback",
       image: `${IMG}/ai-hero.webp`,
       imageRatio: 0.667,
+      imageFromLg: true, // no CTA photo on phones and tablets
       heading: "Find Out What\nYour Cameras Could Detect",
       highlightLast: 4,
       text: "Tell us about your gates, perimeter and existing cameras, and we’ll advise on the analytics that suit your site.",

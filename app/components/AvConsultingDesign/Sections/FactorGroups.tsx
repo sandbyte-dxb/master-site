@@ -37,7 +37,7 @@ export default function FactorGroups({ id, data, variant, subtitleClass, hideUrl
             <div key={g.label} className="flex min-w-0 flex-col gap-4 lg:gap-5 rounded-2xl bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)] p-4">
               <LabelTag className={`self-start uppercase rounded-sm bg-[#eef5ff] px-2 py-1 text-[15px] text-primary${groupHeadings ? " font-normal" : ""}`}>{g.label}</LabelTag>
               {g.items.map((it) => (
-                <div key={it.title} className="grid gap-3 lg:gap-5 lg:mt-5.5">
+                <div key={it.title} className="grid gap-3 3xl:gap-5 lg:mt-3 ">
                   <TitleTag className="text-24-medium   tracking-[-0.02em] text-primary">{it.title}</TitleTag>
                   <p className="text-18 text-paragraph">{it.text}</p>
                 </div>

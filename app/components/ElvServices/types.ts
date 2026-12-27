@@ -96,6 +96,7 @@ export type Section =
       imageRatio: number; // photo height ÷ width: sizes the space above the copy on phones, where the photo sits on top
       mobileImage?: string; // optional phone photo (default: image)
       mobileImageRatio?: number; // its height ÷ width; used instead of imageRatio when mobileImage is set
+      imageFromLg?: boolean; // opt-in: no photo on phones and tablets, only from lg (1024px) up
       heading: string;
       highlightLast: number;
       text: string;

@@ -42,8 +42,8 @@ const Index = () => (
     <TrustedBy TrustedbyData={clientLogos} label="Our clients" logoClass="h-[30px] w-[100px] lg:h-[38px] lg:w-[125px] object-contain mx-auto" />
     <Overview data={overviewData} />
     <div id="who" className="scroll-mt-4 rounded-2xl bg-white">
-      <RelatedCards data={whoData} variant="subtitle" gridClass="lg:grid-cols-4" />
-      <div className="container -mt-10 pb-82">
+      <RelatedCards data={whoData} variant="subtitle" gridClass="lg:grid-cols-3 2xl:grid-cols-4" />
+      <div className="container lg:-mt-6 3xl:-mt-10 pb-82">
         <p className="text-paragraph text-18">
           <Linked value={whoNote} />
         </p>
