@@ -24,7 +24,8 @@ export type ServiceSchemaInput = {
   /** The page path, e.g. "/bgm-solutions" (url becomes its live address) */
   path: string;
   name: string;
-  alternateName?: string;
+  /** One alternate name, or a list when the handoff gives several. */
+  alternateName?: string | string[];
   /** One service type, or a list when the handoff gives several. */
   serviceType: string | string[];
   category: string;

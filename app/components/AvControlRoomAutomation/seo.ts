@@ -46,15 +46,27 @@ export async function avControlRoomMetadata(): Promise<Metadata> {
   };
 }
 
-// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService).
+// Service schema: name, alternateName, serviceType and description from the 2026-12-27 SEO handoff; category and audience
+// kept from the "Service and OfferCatalog schema code - 25 Dec" doc (the handoff has none). url on the live domain,
+// provider points at the shared ProfessionalService.
 export const avControlRoomService = serviceSchema({
   path: PATH,
-  name: "AV Control and Room Automation Solutions in Dubai",
-  alternateName: "AV Control Systems",
-  serviceType: "AV Control and Room Automation",
+  name: "AV Control & Room Automation Solutions in Dubai",
+  alternateName: [
+    "AV Control Systems Dubai",
+    "Room Automation Solutions Dubai",
+    "Conference Room Automation",
+    "Meeting Room Automation",
+  ],
+  serviceType: [
+    "AV control system design",
+    "Meeting room automation",
+    "Conference room automation",
+    "Room control programming and integration",
+  ],
   category: "Audio Visual Services",
   description:
-    "GS IT designs and delivers AV control systems and room automation for Dubai and UAE workplaces, running displays, cameras, audio, lighting and blinds from one panel.",
+    "GS IT designs, installs and programs AV control systems and room automation for Dubai and UAE workplaces, linking displays, cameras, audio, lighting, blinds and room booking to one control panel.",
   audience: { audienceType: "Businesses in Dubai and the UAE" },
 });
 

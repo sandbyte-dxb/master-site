@@ -93,7 +93,6 @@ export const partnersHeaderData = {
 }
 export const partnerslogoData = [
   { src: "/assets/images/wi-fi-solutions/partner1.svg", alt: "Synology" },
-  { src: "/assets/images/wi-fi-solutions/partner2.svg", alt: "Buffalo" },
   { src: "/assets/images/wi-fi-solutions/partner3.svg", alt: "QNAP" },
   { src: "/assets/images/wi-fi-solutions/partner4.svg", alt: "NetApp" },
   { src: "/assets/images/wi-fi-solutions/partner5.svg", alt: "Hewlett Packard Enterprise" },
