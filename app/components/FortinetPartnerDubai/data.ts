@@ -28,7 +28,7 @@ export const bannerData = {
   tag: "Fortinet Partner in Dubai",
   heading: "Fortinet Partner in Dubai\n for firewalls, secure networks and zero trust",
   highlightLast: 7,
-  description: "GS IT is a Fortinet Authorized Partner, supplying genuine FortiGate firewalls, FortiSwitch, FortiAP and Fortinet security subscriptions across the UAE. We size them to your traffic, configure them to your policies and keep the licences current, so your protection never lapses quietly.",
+  description: "GS IT is a Fortinet Authorized Partner, supplying genuine FortiGate firewalls, FortiSwitch, FortiAP and Fortinet security subscriptions across the UAE. We size them to your traffic, configure them to your policies and keep the licenses current, so your protection never lapses quietly.",
   backgroundImage: BANNER,
   mobbanner: img("mob-fortinet-hero-banner.webp"),
   buttons: [
@@ -82,7 +82,7 @@ export const rangeData: FamilyGroupsData = {
   tag: "Fortinet products we supply",
   heading: "Fortinet across your network,\n one accountable partner",
   highlightLast: 3,
-  subhead: "From a single branch to a data centre. Every Fortinet family we supply, grouped by the job it does. Current models only: end-of-order hardware is replaced with its successor.",
+  subhead: "From a single branch to a data center. Every Fortinet family we supply, grouped by the job it does. Current models only: end-of-order hardware is replaced with its successor.",
   navLabel: "Fortinet product families",
   mediaClass: "aspect-[10/7]",
   data: [
@@ -98,7 +98,7 @@ export const rangeData: FamilyGroupsData = {
         { title: "Small office and branch", text: "FortiGate 30G, 40F, 50G and 70G / 71G, for offices up to a few dozen users.", links: [{ text: "40F", href: "/store/next-generation-firewall-products/fortinet/fortigate-40f" }] },
         { title: "Mid-size and large branch", text: "FortiGate 90G / 91G and 120G / 121G, with 10GE WAN and SP5 acceleration.", links: [{ text: "90G", href: "/store/next-generation-firewall-products/fortinet/fortigate-90g" }, { text: "120G", href: "/store/next-generation-firewall-products/fortinet/fortigate-120g" }] },
         { title: "Campus and enterprise edge", text: "FortiGate 200G / 201G, 400F and 900G, for head offices and campus cores.", links: [{ text: "900G", href: "/store/next-generation-firewall-products/fortinet/fortigate-900g" }] },
-        { title: "Data centre", text: "FortiGate 1800F, 2600F, 3000F, 3200F, 3500F and 3700F.", links: [{ text: "1800F", href: "/store/next-generation-firewall-products/fortinet/fortigate-1800f" }, { text: "2600F", href: "/store/next-generation-firewall-products/fortinet/fortigate-2600f" }, { text: "3000F", href: "/store/next-generation-firewall-products/fortinet/fortigate-3000f" }, { text: "3200F", href: "/store/next-generation-firewall-products/fortinet/fortigate-3200f" }, { text: "3500F", href: "/store/next-generation-firewall-products/fortinet/fortigate-3500f" }, { text: "3700F", href: "/store/next-generation-firewall-products/fortinet/fortigate-3700f" }] },
+        { title: "Data center", text: "FortiGate 1800F, 2600F, 3000F, 3200F, 3500F and 3700F.", links: [{ text: "1800F", href: "/store/next-generation-firewall-products/fortinet/fortigate-1800f" }, { text: "2600F", href: "/store/next-generation-firewall-products/fortinet/fortigate-2600f" }, { text: "3000F", href: "/store/next-generation-firewall-products/fortinet/fortigate-3000f" }, { text: "3200F", href: "/store/next-generation-firewall-products/fortinet/fortigate-3200f" }, { text: "3500F", href: "/store/next-generation-firewall-products/fortinet/fortigate-3500f" }, { text: "3700F", href: "/store/next-generation-firewall-products/fortinet/fortigate-3700f" }] },
         { title: "Hyperscale", text: "FortiGate 4200F, 4400F and 4800F, for service providers and very high throughput.", links: [{ text: "4200F", href: "/store/next-generation-firewall-products/fortinet/fortigate-4200f" }, { text: "4400F", href: "/store/next-generation-firewall-products/fortinet/fortigate-4400f" }, { text: "4800F", href: "/store/next-generation-firewall-products/fortinet/fortigate-4800f" }] },
         { title: "Chassis systems", text: "FortiGate 7081F and 7121F, scaling by blade instead of by box.", links: [{ text: "7081F", href: "/store/next-generation-firewall-products/fortinet/fortigate-7081f" }, { text: "7121F", href: "/store/next-generation-firewall-products/fortinet/fortigate-7121f" }] },
       ],
@@ -113,7 +113,7 @@ export const rangeData: FamilyGroupsData = {
       alt: "FortiGate-VM management console",
       tag: "Cloud",
       title: "Virtual and cloud firewalls",
-      lead: "The same FortiGate protection for private clouds, Azure, AWS and virtualised data centres.",
+      lead: "The same FortiGate protection for private clouds, Azure, AWS and virtualized data centers.",
       categories: [
         { title: "FortiGate VM", text: "Virtual next-generation firewalls for VMware, Hyper-V and public cloud workloads." },
         { title: "FortiGate CNF", text: "Cloud-native firewall delivered as a managed service, scaling with your cloud traffic." },
@@ -208,7 +208,7 @@ export const rangeData: FamilyGroupsData = {
       id: "eoo",
       tag: "Upgrades",
       title: "Replacing older Fortinet models?",
-      lead: "Several FortiGate, FortiSwitch and FortiAP models are now end of order. Installed units stay supported and licences can still be renewed. We plan the move to the current model when you are ready.",
+      lead: "Several FortiGate, FortiSwitch and FortiAP models are now end of order. Installed units stay supported and licenses can still be renewed. We plan the move to the current model when you are ready.",
       categories: [
         { title: "FortiGate 60F", text: "Last order date 13 January 2027. Successor: FortiGate 70G." },
         { title: "FortiGate 100F", text: "End of order 16 April 2026. Successor: FortiGate 120G." },
@@ -246,7 +246,7 @@ export const licensingData: BundleCardsData = {
     },
   ],
   button: primary("Get a bundle quote", enq("bundle", { src: "Licensing: Get a bundle quote", fields: { product_area: "FortiGate firewalls" } })),
-  secondaryButton: outline("Renew a licence", enq("renewal", { src: "Licensing: Renew a licence", fields: { product_area: "FortiGate firewalls" } })),
+  secondaryButton: outline("Renew a license", enq("renewal", { src: "Licensing: Renew a license", fields: { product_area: "FortiGate firewalls" } })),
 };
 
 // Same lucide icons as the Cisco partner page (assessment, supply, deployment, support)
@@ -274,7 +274,7 @@ export const servicesData = {
     {
       icon: "Headphones",
       title: "Support after go-live",
-      description: "Monitoring, firmware updates, policy reviews and renewals. Clients on a GS IT AMC contract get a 15-minute response on critical issues.",
+      description: "Monitoring, firmware updates, policy reviews and renewals. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
     },
   ],
 };
@@ -300,7 +300,7 @@ export const whyData = {
   subhead: "Your firewall protects your servers, cloud, cameras, meeting rooms and users. We support all of it, so a security issue has one owner instead of a chain of vendors.",
   data: [
     { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
-    { value: "15 min", title: "Critical response on AMC", text: "Response time on critical issues for clients on a GS IT AMC contract." },
+    { value: "10 min", title: "Critical remote response on AMC", text: "Remote response time on critical issues for clients on a GS IT AMC contract." },
     { value: `${portfolioData.employees}+`, title: "Specialists in-house", text: "Security, network, cloud and AV teams under one roof." },
   ],
 };
@@ -316,7 +316,7 @@ export const faqHeaderData = {
     },
     {
       question: "Which Fortinet products does GS IT supply?",
-      answer: "FortiGate firewalls from branch to data centre, FortiGate VM and CNF, FortiSwitch, FortiAP, FortiNAC, FortiAuthenticator, FortiToken, FortiPAM, FortiEDR, FortiDLP, FortiSASE, FortiManager Cloud, FortiAnalyzer Cloud and FortiFlex licensing.",
+      answer: "FortiGate firewalls from branch to data center, FortiGate VM and CNF, FortiSwitch, FortiAP, FortiNAC, FortiAuthenticator, FortiToken, FortiPAM, FortiEDR, FortiDLP, FortiSASE, FortiManager Cloud, FortiAnalyzer Cloud and FortiFlex licensing.",
     },
     {
       question: "Which FortiGate model do we need?",
@@ -328,10 +328,10 @@ export const faqHeaderData = {
     },
     {
       question: "Our FortiGate 60F, 80F, 100F or 200F is end of order. What now?",
-      answer: "Your unit keeps working and its licences can still be renewed until the last service extension date. When you are ready, we plan the move to its G-series successor, such as the 70G, 90G, 120G or 200G, and migrate your policies.",
+      answer: "Your unit keeps working and its licenses can still be renewed until the last service extension date. When you are ready, we plan the move to its G-series successor, such as the 70G, 90G, 120G or 200G, and migrate your policies.",
     },
     {
-      question: "Can you renew Fortinet licences on a device we bought elsewhere?",
+      question: "Can you renew Fortinet licenses on a device we bought elsewhere?",
       answer: "Yes. We renew FortiGuard and FortiCare subscriptions on existing devices, and can review the configuration while we do it.",
     },
     {
@@ -349,7 +349,7 @@ export const enquiryData: EnquiryTabsData = {
   highlightLast: 4,
   steps: [
     "Tell us your sites, users and the Fortinet products you need.",
-    "We assess your network and size the right models and licences.",
+    "We assess your network and size the right models and licenses.",
     "You get a proposal with the design, bill of materials, timeline and quote.",
   ],
   glance: { strong: "Fortinet Authorized Partner", text: `· ${portfolioData.clients}+ UAE clients · ${portfolioData.years}+ years. Supply, design, deployment and support from one accountable team.` },
@@ -357,7 +357,7 @@ export const enquiryData: EnquiryTabsData = {
   tabs: [
     { value: "quote", label: "New products", title: "Request a Fortinet quote", pickName: "New products", doneName: "Fortinet quote", modelField: "model" },
     { value: "upgrade", label: "Upgrade", title: "Plan your FortiGate upgrade", pickName: "Upgrade", doneName: "upgrade", modelField: "current_model" },
-    { value: "renewal", label: "Licence renewal", title: "Renew your Fortinet licence", pickName: "Licence renewal", doneName: "licence renewal", modelField: "current_model" },
+    { value: "renewal", label: "License renewal", title: "Renew your Fortinet license", pickName: "License renewal", doneName: "license renewal", modelField: "current_model" },
     { value: "bundle", label: "Protection bundle", title: "Get a protection bundle quote", pickName: "Protection bundle", doneName: "protection bundle", modelField: "model" },
   ],
   fields: [
@@ -366,7 +366,7 @@ export const enquiryData: EnquiryTabsData = {
     { name: "current_model", label: "Current FortiGate model", type: "select", show: ["upgrade", "renewal"], options: FG_CURRENT_MODELS },
     { name: "units", label: "Number of units", type: "number", show: ["upgrade"], placeholder: "1" },
     { name: "serial_numbers", label: "Serial number(s)", type: "text", show: ["renewal"], placeholder: "e.g. FGT60FTK…" },
-    { name: "licence_expiry", label: "Current licence expiry", type: "month", show: ["renewal"] },
+    { name: "licence_expiry", label: "Current license expiry", type: "month", show: ["renewal"] },
     { name: "bundle", label: "Protection bundle", type: "select", show: ["quote", "upgrade", "renewal", "bundle"], empty: "Not sure, recommend one", options: ["Unified Threat Protection (UTP)", "Enterprise Protection", "FortiCare only"], onlyWhen: { field: "product_area", values: ["FortiGate firewalls"], tabs: ["quote"] } },
     { name: "term", label: "Term", type: "select", show: ["quote", "upgrade", "renewal", "bundle"], empty: "Not sure yet", options: ["1 year", "3 years"] },
     { name: "users", label: "Users at the site", type: "select", show: ["quote", "upgrade"], options: ["Up to 25", "26 to 100", "101 to 500", "501 to 2,000", "Over 2,000"] },

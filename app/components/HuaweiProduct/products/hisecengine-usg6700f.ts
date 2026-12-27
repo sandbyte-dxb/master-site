@@ -17,7 +17,7 @@ const model = (name: string, desc: string, points: string[]) => ({
 // Generated from huawei-network-security-products/hisecengine-usg6700f/index.html
 export const hisecengineUsg6700f: LogitechProductData = {
   slug: "hisecengine-usg6700f",
-  seo: { title: "Huawei HiSecEngine USG6700F in Dubai | Firewalls | GS IT", description: "HiSecEngine USG6700F from GS IT, a Huawei partner in Dubai. AI firewalls for large enterprises and data centre edges, with up to 240 Gbps throughput." },
+  seo: { title: "Huawei HiSecEngine USG6700F in Dubai | Firewalls | GS IT", description: "HiSecEngine USG6700F from GS IT, a Huawei partner in Dubai. AI firewalls for large enterprises and data center edges, with up to 240 Gbps throughput." },
   name: "Huawei HiSecEngine USG6700F",
   image: `${IMG}/hisecengine-usg6700f.webp`,
   quals: fwQuals,
@@ -30,7 +30,7 @@ export const hisecengineUsg6700f: LogitechProductData = {
     tag: "Huawei large enterprise AI firewall",
     heading: "HiSecEngine\n USG6700F",
     highlightLast: 1,
-    description: "High-performance AI firewalls for large enterprises and data centre edges, with up to 240 Gbps firewall throughput.",
+    description: "High-performance AI firewalls for large enterprises and data center edges, with up to 240 Gbps firewall throughput.",
     pills: ["Up to 240 Gbps", "90 Gbps IPsec"],
     meta: [
       { label: "Brand", value: "Huawei" },
@@ -76,14 +76,14 @@ export const hisecengineUsg6700f: LogitechProductData = {
       { icon: fwIcons.link, title: "60 to 90 Gbps", description: "IPsec VPN." },
       { icon: fwIcons.lock, title: "Integrated protection", description: "Firewall, VPN, intrusion prevention, antivirus, bandwidth management, Anti-DDoS and URL filtering." },
       { icon: fwIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: fwIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: fwIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
     tag: "Overview",
     heading: "Where the USG6700F\n fits best",
     highlightLast: 2,
-    paragraphs: ["The USG6700F handles the busiest enterprise and data centre edges. It keeps full threat inspection running at tens of gigabits, and terminates large numbers of VPN and SD-WAN tunnels.", "GS IT sizes the right model, installs and configures it, then supports it after go-live."],
+    paragraphs: ["The USG6700F handles the busiest enterprise and data center edges. It keeps full threat inspection running at tens of gigabits, and terminates large numbers of VPN and SD-WAN tunnels.", "GS IT sizes the right model, installs and configures it, then supports it after go-live."],
     facts: [
       { value: "240 Gbps", label: "firewall (USG6725F)" },
       { value: "68 Gbps", label: "threat protection, HTTP 100K", dark: true },
@@ -133,10 +133,10 @@ export const hisecengineUsg6700f: LogitechProductData = {
     heading: "HiSecEngine USG6700F\n questions answered",
     highlightLast: 2,
     faqData: [
-      { question: "Who is the HiSecEngine USG6700F for?", answer: "Large enterprises and data centre edges. We confirm the model after reviewing your site, users and requirements." },
+      { question: "Who is the HiSecEngine USG6700F for?", answer: "Large enterprises and data center edges. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the HiSecEngine USG6700F a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing firewall?", answer: "Yes, from Huawei or another brand. We migrate every rule, NAT and VPN to the new firewall, test them and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the HiSecEngine USG6700F, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the HiSecEngine USG6700F, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
     ],
   },
   relatedData: {

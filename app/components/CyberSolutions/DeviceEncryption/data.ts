@@ -140,8 +140,8 @@ export const deviceEncryption: CyberSolutionContent = {
         {
           icon: "Eye",
           tag: "Risk 04",
-          title: "No Idea What Was Exposed",
-          text: "Without status records, you can’t tell what was on the device.",
+          title: "No Proof It Was Encrypted",
+          text: "Without status records, you can’t show whether the lost device was protected.",
           fix: stop("central encryption status & reports"),
         },
       ],

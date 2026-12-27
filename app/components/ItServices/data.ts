@@ -353,7 +353,7 @@ export const faqHeaderData = {
     },
     {
       question: "How much do IT services cost in Dubai?",
-      answer: "The cost of IT services in Dubai depends on the service you choose, along with your number of users and locations. Ongoing support such as managed IT, an IT AMC, or on-call coverage runs on an annual contract, while projects like a new office setup or IT relocation are quoted once.",
+      answer: "The cost of IT services in Dubai depends on the service you choose, along with your number of users and locations. Ongoing support such as managed IT or an IT AMC runs on an annual contract. On-call support is billed per approved request, with no fixed monthly fee. Projects like a new office setup or IT relocation are quoted once.",
     },
     {
       question: "How long does onboarding take?",

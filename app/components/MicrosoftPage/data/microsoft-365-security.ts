@@ -121,7 +121,7 @@ export const page: MicrosoftPageData = {
             title: "Access that checks the conditions",
             dim: "Entra Conditional Access",
             text: [
-              "Every sign-in is checked against the user, the device, the location and the risk.",
+              "Every sign-in is checked against the user, the device and the location. With Entra ID P2, it is also checked for risk.",
               "A login from an unmanaged laptop abroad can be blocked or asked for more proof, automatically.",
             ],
           },
@@ -133,7 +133,7 @@ export const page: MicrosoftPageData = {
       id: "products",
       data: {
         tag: "The products",
-        heading: "Six product families,\none security platform",
+        heading: "Seven product families,\none security platform",
         highlightLast: 3,
         subhead:
           "Start with the gap that matters most. Each family works on its own and shares signals with the others in the Defender portal.",
@@ -414,7 +414,7 @@ export const page: MicrosoftPageData = {
         data: [
           {
             title: "User signs in",
-            text: "Entra checks identity, MFA and the risk of the sign-in.",
+            text: "Entra checks identity and MFA, plus the risk of the sign-in with Entra ID P2.",
           },
           {
             title: "Device is checked",

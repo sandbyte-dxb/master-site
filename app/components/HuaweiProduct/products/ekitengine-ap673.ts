@@ -52,7 +52,7 @@ export const ekitengineAp673: LogitechProductData = {
       { icon: ekIcons.link, title: "5GE uplink", description: "Room for the full Wi-Fi 7 speed." },
       { icon: ekIcons.segments, title: "Smart antenna", description: "40 m optimal coverage." },
       { icon: ekIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: ekIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: ekIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
@@ -118,7 +118,7 @@ export const ekitengineAp673: LogitechProductData = {
       { question: "Who is the eKitEngine AP673 for?", answer: "Busy open-plan floors, hotel lobbies, lecture rooms and event spaces. We confirm the model after reviewing your site, users and current equipment." },
       { question: "Is the eKitEngine AP673 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing network equipment?", answer: "Yes, from Huawei or another brand. We survey the site, plan the replacement and swap the equipment over with minimal downtime." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the eKitEngine AP673, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the eKitEngine AP673, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
       { question: "Does 6 GHz work in the UAE?", answer: "Use of the 6 GHz band depends on local regulations and your devices. We confirm the current position and configure the radios to suit during the survey." },
       { question: "Can I manage it from my phone?", answer: "Yes. eKit devices are added and managed through the HUAWEI eKit app, with health checks and alerts. The eKit SNC cloud platform gives the same view in a browser." },
     ],

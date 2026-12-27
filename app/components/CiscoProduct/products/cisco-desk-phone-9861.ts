@@ -8,7 +8,7 @@ export const deskPhone9861: LogitechProductData = {
   seo: {
     title: "Buy Cisco Desk Phone 9861 in Dubai | GS IT",
     description:
-      "Buy the Cisco Desk Phone 9861 in Dubai: 5\" colour display, 10 line keys, up to 130 with KEMs, Wi-Fi, Bluetooth and an Arabic keypad option.",
+      "Buy the Cisco Desk Phone 9861 in Dubai: 5\" color display, 10 line keys, up to 130 with KEMs, Wi-Fi, Bluetooth and an Arabic keypad option.",
     ogTitle: "Cisco Desk Phone 9861 in Dubai | GS IT",
     ogDescription:
       "Cisco reception desk phone with Wi-Fi, Bluetooth and expansion modules, supplied and supported by GS IT in the UAE.",
@@ -33,15 +33,15 @@ export const deskPhone9861: LogitechProductData = {
     heading: "Cisco Desk Phone\n 9861",
     highlightLast: 1,
     description:
-      "A 5-inch colour desk phone with ten line keys, Wi-Fi, Bluetooth and up to three key expansion modules, for reception desks and managers.",
+      "A 5-inch color desk phone with ten line keys, Wi-Fi, Bluetooth and up to three key expansion modules, for reception desks and managers.",
     pills: ["Up to 130 line keys", "Arabic keypad available"],
     meta: [
       { label: "Brand", value: "Cisco" },
       { label: "Series", value: "Desk Phone 9800" },
-      { label: "Display", value: "5\" colour, backlit" },
+      { label: "Display", value: "5\" color, backlit" },
       { label: "Line keys", value: "10, up to 130 with 3 KEMs" },
       { label: "Wireless", value: "Wi-Fi and Bluetooth 5.2" },
-      { label: "Colours", value: "Carbon Black, First Light" },
+      { label: "Colors", value: "Carbon Black, First Light" },
     ],
     aboutTitle: "About this series",
     about: [
@@ -67,13 +67,13 @@ export const deskPhone9861: LogitechProductData = {
           {
             name: "DP-9861-K9= / DP-9861-L-K9=",
             desc: "Carbon Black or First Light, with Wi-Fi and Bluetooth",
-            points: ["5\" colour display", "10 line keys"],
+            points: ["5\" color display", "10 line keys"],
             enquireLabel: "Enquire about this option",
           },
           {
             name: "DP-9861-A-K9=",
             desc: "Arabic keypad layout",
-            points: ["5\" colour display", "10 line keys"],
+            points: ["5\" color display", "10 line keys"],
             enquireLabel: "Enquire about this option",
           },
           {
@@ -122,7 +122,7 @@ export const deskPhone9861: LogitechProductData = {
       {
         icon: phoneIcons.lock,
         title: "Built-in security",
-        description: "Secure boot, TLS 1.3 signalling and encrypted media on every model.",
+        description: "Secure boot, TLS 1.3 signaling and encrypted media on every model.",
       },
       {
         icon: phoneIcons.wifi,
@@ -136,13 +136,13 @@ export const deskPhone9861: LogitechProductData = {
     heading: "Built for reception\n and busy managers",
     highlightLast: 3,
     paragraphs: [
-      "The 9861 handles high call volumes. Ten line keys, a 5-inch colour display and up to three expansion modules let a receptionist see and transfer calls across the building.",
+      "The 9861 handles high call volumes. Ten line keys, a 5-inch color display and up to three expansion modules let a receptionist see and transfer calls across the building.",
       "GS IT supplies the phone and modules, registers them to your call platform and supports them after go-live.",
     ],
     facts: [
       { value: "10", label: "line keys" },
       { value: "130", label: "keys with 3 KEMs", dark: true },
-      { value: "5\"", label: "colour display" },
+      { value: "5\"", label: "color display" },
       { value: "Wi-Fi", label: "and Bluetooth 5.2" },
     ],
   },
@@ -157,7 +157,7 @@ export const deskPhone9861: LogitechProductData = {
         {
           title: "Display and keys",
           rows: [
-            { label: "Display", value: "5\" colour LCD, 800 × 480, backlit" },
+            { label: "Display", value: "5\" color LCD, 800 × 480, backlit" },
             { label: "Line keys", value: "10, up to 130 with key expansion modules" },
             { label: "Key expansion", value: "1 module on PoE Class 3, up to 3 with a power adapter" },
           ],
@@ -229,7 +229,7 @@ export const deskPhone9861: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

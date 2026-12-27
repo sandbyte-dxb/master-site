@@ -19,15 +19,9 @@ export const data: EnvPageContent = {
       }
     ],
     "tag": "CCTV Solutions · Villas & Homes",
-    "heading": "CCTV Camera for Home & Villa\n Installation in Dubai",
+    "heading": "Home & Villa CCTV Camera\n Installation in Dubai",
     "highlightLast": 3,
     "description": "Home security cameras deter crime, send instant alerts and give you evidence if something goes wrong. GS IT provides villa and home CCTV installation in Dubai for villas, townhouses and apartments, with night vision and live view on your phone. ",
-    "descriptionLinks": [
-      {
-        "text": "CCTV solutions in Dubai",
-        "href": "/cctv-solutions"
-      }
-    ],
     
     "backgroundImage": "/assets/images/cctv-home/villa-home-cctv-camera-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-home/villa-home-cctv-camera-dubai-mob-banner.jpeg",
@@ -132,7 +126,7 @@ export const data: EnvPageContent = {
           "icon": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"1.5\"/><path d=\"M7 20h10M12 16v4\"/>",
           "title": "Recording: NVR or Cloud",
           "text": {
-            "text": "Local recording on an NVR, cloud storage for remote access, or both, so footage is safe even if a recorder is stolen."
+            "text": "Local recording on an NVR, cloud storage for remote access, or both. With cloud storage, footage is safe even if the recorder is stolen."
           },
           "outcome": {
             "text": "You get: footage kept for as long as you need it."

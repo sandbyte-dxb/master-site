@@ -62,7 +62,7 @@ export const whyHuaweiData: BentoData = {
       title: "Enterprise and SME ranges",
       dim: "The same technology, sized down",
       text: [
-        "Huawei enterprise lines run campuses and data centres. The eKit range brings Huawei switching, Wi-Fi 7 and IdeaHub to single offices, with setup and monitoring from an app.",
+        "Huawei enterprise lines run campuses and data centers. The eKit range brings Huawei switching, Wi-Fi 7 and IdeaHub to single offices, with setup and monitoring from an app.",
         "You buy the scale you need now, without changing vendor when you grow.",
       ],
     },
@@ -87,13 +87,13 @@ export const rangeData: FamilyGroupsData = {
       alt: "Huawei enterprise networking equipment",
       tag: "Networking",
       title: "Huawei enterprise networking",
-      lead: "Switching, Wi-Fi, routing and firewalls for offices, campuses and data centres.",
+      lead: "Switching, Wi-Fi, routing and firewalls for offices, campuses and data centers.",
       categories: [
         { title: "Campus switches", text: "CloudEngine S series access, aggregation and core switches, including the S6730-H, S6750-H and S6780-H." },
         { title: "Wi-Fi 7 access points", text: "AirEngine dual-radio 5773 and triple-radio 6776 series, for open-plan offices and high-density spaces." },
         { title: "Enterprise routers and SD-WAN", text: "NetEngine AR series, from the AR650 for branches to the AR6000 and AR8000 for head offices." },
         { title: "AI firewalls", text: "HiSecEngine USG6000F series, with threat protection sized to your internet traffic." },
-        { title: "Data centre switching", text: "CloudEngine 8800, 9800 and 16800 series for server and storage networks." },
+        { title: "Data center switching", text: "CloudEngine 8800, 9800 and 16800 series for server and storage networks." },
       ],
       link: { text: "Learn more", href: "/huawei-enterprise-networking" },
       enquire: ask("Enterprise networking", "Range: Ask about Huawei networking"),
@@ -125,7 +125,7 @@ export const rangeData: FamilyGroupsData = {
       title: "Huawei IdeaHub collaboration",
       lead: "All-in-one boards for video meetings, wireless sharing and whiteboarding on one screen.",
       categories: [
-        { title: "IdeaHub S3 and ES3", text: "Flagship conference boards with AI image enhancement and a 24-mic array that picks up voices up to 15 metres away." },
+        { title: "IdeaHub S3 and ES3", text: "Flagship conference boards with AI image enhancement and a 24-mic array that picks up voices up to 15 meters away." },
         { title: "IdeaHub Board 2 Pro", text: "Interactive board for training rooms and classrooms." },
         { title: "IdeaHub B3", text: "One screen for the whole meeting in small offices and startup workspaces." },
       ],
@@ -145,7 +145,7 @@ export const rangeData: FamilyGroupsData = {
         { title: "eKitEngine switches", text: "S220S Gigabit and S310S 2.5GE access switches for desks, phones and access points." },
         { title: "Wi-Fi 6 and Wi-Fi 7 access points", text: "Ceiling, wall-plate and outdoor models for offices, rooms and shop floors." },
         { title: "All-in-one gateways", text: "AR180 and AR280, combining routing, Wi-Fi and VPN in one device." },
-        { title: "MiniFTTO optical", text: "Fibre to every room, for hotels and offices that want fewer cables and more bandwidth." },
+        { title: "MiniFTTO optical", text: "Fiber to every room, for hotels and offices that want fewer cables and more bandwidth." },
       ],
       foot: { label: "Managed via:", chips: ["HUAWEI eKit app", "SME Network Center"] },
       link: { text: "Learn more", href: "/huawei-ekit" },
@@ -168,8 +168,8 @@ export const rangeChoiceData: WaysDataType = {
     {
       icon: '<rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/>',
       title: "Huawei enterprise",
-      text: "For organisations that need central control across sites.",
-      points: ["Multiple sites or a campus", "Data centre or server rooms", "High-density Wi-Fi and strict security policy"],
+      text: "For organizations that need central control across sites.",
+      points: ["Multiple sites or a campus", "Data center or server rooms", "High-density Wi-Fi and strict security policy"],
     },
     {
       icon: '<path d="M4 20V9l8-5 8 5v11z"/><path d="M9 20v-6h6v6"/>',
@@ -195,9 +195,9 @@ export const servicesData = {
   subhead: "Good hardware still fails when it is sized wrong or configured in a hurry. We handle the design, the installation and the years after, so your Huawei investment keeps performing.",
   data: [
     { icon: "Search", title: "Survey and design", description: "We review your sites, users, data volumes and meeting rooms, then design the network, storage and room setup to match." },
-    { icon: "Package", title: "Genuine supply", description: "Genuine Huawei products with manufacturer warranty, supplied through authorised channels in the UAE." },
+    { icon: "Package", title: "Genuine supply", description: "Genuine Huawei products with manufacturer warranty, supplied through authorized channels in the UAE." },
     { icon: "Wrench", title: "Deployment and migration", description: "Our engineers install and configure switching, Wi-Fi and storage, migrate your data and set up IdeaHub boards in your rooms." },
-    { icon: "Headphones", title: "Training and support", description: "User training for IdeaHub, then monitoring, updates and on-site help. Clients on a GS IT AMC contract get a 15-minute response on critical issues." },
+    { icon: "Headphones", title: "Training and support", description: "User training for IdeaHub, then monitoring, updates and on-site help. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues." },
   ],
 };
 
@@ -222,7 +222,7 @@ export const whyData = {
   subhead: "Your Huawei network connects your servers, cloud, cameras, meeting rooms and users. We support all of it, so an issue has one owner instead of a chain of vendors.",
   data: [
     { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
-    { value: "15 min", title: "Critical response on AMC", text: "Response time on critical issues for clients on a GS IT AMC contract." },
+    { value: "10 min", title: "Critical remote response on AMC", text: "Remote response time on critical issues for clients on a GS IT AMC contract." },
     { value: `${portfolioData.employees}+`, title: "Specialists in-house", text: "Network, storage, security and AV teams under one roof." },
   ],
 };
@@ -234,7 +234,7 @@ export const faqHeaderData = {
   faqData: [
     { question: "Is GS IT an authorized Huawei partner in Dubai?", answer: "Yes. GS IT is an authorized Huawei partner in Dubai. We supply genuine Huawei products with manufacturer warranty, and we design, deploy and support what we deliver across the UAE." },
     { question: "Which Huawei products does GS IT supply?", answer: "Huawei CloudEngine switches, AirEngine Wi-Fi 7 access points, NetEngine routers, HiSecEngine firewalls, OceanStor Dorado and Pacific storage, OceanProtect backup, IdeaHub collaboration boards and the eKit range for small and mid-size businesses." },
-    { question: "What is the difference between Huawei enterprise and eKit?", answer: "Enterprise lines suit multi-site organisations, campuses and data centres that need central control. eKit suits single offices, hotels, shops and schools, with simpler setup and app-based management. We recommend the range after a site survey." },
+    { question: "What is the difference between Huawei enterprise and eKit?", answer: "Enterprise lines suit multi-site organizations, campuses and data centers that need central control. eKit suits single offices, hotels, shops and schools, with simpler setup and app-based management. We recommend the range after a site survey." },
     { question: "Can we see an IdeaHub before we buy?", answer: "Yes. Book a demo and we will show the IdeaHub working with your meeting setup, so you can judge the picture, audio and sharing before you commit." },
     { question: "Do you train our team on IdeaHub boards?", answer: "Yes. Every IdeaHub installation includes user training, so your team runs meetings, shares screens and uses the whiteboard from day one." },
     { question: "Do you support Huawei networks you did not install?", answer: "Yes. We audit existing Huawei deployments, fix configuration and firmware gaps, and take them into ongoing support." },

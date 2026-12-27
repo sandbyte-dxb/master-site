@@ -23,7 +23,7 @@ export const ideahubK3: LogitechProductData = {
     tag: "Huawei smart classroom display",
     heading: "IdeaHub\n K3",
     highlightLast: 1,
-    description: "Classroom display with a 4K eye-care screen, HD camera and 16 ms writing, at the centre of Huawei's AI classroom solution launched in 2026.",
+    description: "Classroom display with a 4K eye-care screen, HD camera and 16 ms writing, at the center of Huawei's AI classroom solution launched in 2026.",
     pills: ["Education", "TÜV eye-comfort certified"],
     meta: [
       { label: "Brand", value: "Huawei" },
@@ -54,7 +54,7 @@ export const ideahubK3: LogitechProductData = {
       { icon: ihIcons.pen, title: "Wireless sharing", description: "Wi-Fi Direct from PC, phone or tablet, no network needed." },
       { icon: ihIcons.segments, title: "Classroom ports", description: "Type-C and USB 3.0 on the front; HDMI, Type-B and 3.5 mm on the side." },
       { icon: ihIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: ihIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: ihIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
@@ -116,10 +116,10 @@ export const ideahubK3: LogitechProductData = {
     heading: "IdeaHub K3\n questions answered",
     highlightLast: 2,
     faqData: [
-      { question: "Who is the IdeaHub K3 for?", answer: "Schools, universities and training centres building digital or hybrid classrooms. We confirm the model after reviewing your rooms, seating and meeting platforms." },
+      { question: "Who is the IdeaHub K3 for?", answer: "Schools, universities and training centers building digital or hybrid classrooms. We confirm the model after reviewing your rooms, seating and meeting platforms." },
       { question: "Is the IdeaHub K3 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing meeting room screens?", answer: "Yes, from Huawei or another brand. We survey the room, remove the old screens and equipment, and install and configure the IdeaHub with minimal disruption." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the IdeaHub K3, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the IdeaHub K3, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
       { question: "Does it work with our teaching software?", answer: "The K3 runs a range of teaching apps and supports Windows through an OPS module. We check your learning platform and software before you order." },
     ],
   },

@@ -44,7 +44,7 @@ export const ekitengineAp772: LogitechProductData = {
     about: [
       { label: "6.45 Gbps outdoors", text: "4x4 on 5 GHz for busy open areas" },
       { label: "Long range", text: "up to 250 m optimal coverage on the AP772E" },
-      { label: "Fibre uplink", text: "10GE SFP+ on the AP772E for long runs" },
+      { label: "Fiber uplink", text: "10GE SFP+ on the AP772E for long runs" },
       { label: "High power", text: "30 dBm transmit power" },
     ],
     buttons: ekHeroButtons(NAME),
@@ -73,17 +73,17 @@ export const ekitengineAp772: LogitechProductData = {
     data: [
       { icon: ekIcons.wave, title: "6.45 Gbps outdoors", description: "4x4 on 5 GHz for busy open areas." },
       { icon: ekIcons.bolt, title: "Long range", description: "Up to 250 m optimal coverage on the AP772E." },
-      { icon: ekIcons.link, title: "Fibre uplink", description: "10GE SFP+ on the AP772E for long runs." },
+      { icon: ekIcons.link, title: "Fiber uplink", description: "10GE SFP+ on the AP772E for long runs." },
       { icon: ekIcons.segments, title: "High power", description: "30 dBm transmit power." },
       { icon: ekIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: ekIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: ekIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
     tag: "Overview",
     heading: "Where the AP772 and AP772E\n fit best",
     highlightLast: 2,
-    paragraphs: ["The AP772 and AP772E cover large outdoor areas where many people gather: school grounds, plazas, resorts and sports areas. The AP772E adds a 10GE fibre uplink for runs too long for copper.", "GS IT sizes the right model, installs and configures it, then supports it after go-live."],
+    paragraphs: ["The AP772 and AP772E cover large outdoor areas where many people gather: school grounds, plazas, resorts and sports areas. The AP772E adds a 10GE fiber uplink for runs too long for copper.", "GS IT sizes the right model, installs and configures it, then supports it after go-live."],
     facts: [
       { value: "6.45 Gbps", label: "device rate" },
       { value: "250 m", label: "coverage (AP772E)", dark: true },
@@ -145,7 +145,7 @@ export const ekitengineAp772: LogitechProductData = {
       { question: "Who is the eKitEngine AP772 and AP772E for?", answer: "Large outdoor areas such as school grounds, resorts, plazas and sports facilities. We confirm the model after reviewing your site, users and current equipment." },
       { question: "Is the eKitEngine AP772 and AP772E a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing network equipment?", answer: "Yes, from Huawei or another brand. We survey the site, plan the replacement and swap the equipment over with minimal downtime." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the eKitEngine AP772 and AP772E, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the eKitEngine AP772 and AP772E, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
       { question: "Can I manage it from my phone?", answer: "Yes. eKit devices are added and managed through the HUAWEI eKit app, with health checks and alerts. The eKit SNC cloud platform gives the same view in a browser." },
     ],
   },

@@ -14,7 +14,7 @@ export const fortiswitch1024E: LogitechProductData = {
     title: "FortiSwitch 1024E Switch in Dubai | Fortinet Partner | GS IT",
     description: "FortiSwitch 1024E switch from GS IT, a Fortinet Authorized Partner in Dubai. 24x 10GE SFP+, 2x 100GE QSFP28, data only PoE. Sizing, installation and support.",
     ogTitle: "FortiSwitch 1024E Switch in Dubai | Fortinet Partner | GS IT",
-    ogDescription: "A 24-port 10GE fibre switch with two 100GE uplinks and dual hot-swappable power supplies.",
+    ogDescription: "A 24-port 10GE fiber switch with two 100GE uplinks and dual hot-swappable power supplies.",
   },
   name: "FortiSwitch 1024E",
   image: `${IMG}/fortiswitch-1000-series.webp`,
@@ -26,8 +26,8 @@ export const fortiswitch1024E: LogitechProductData = {
     tag: "Fortinet aggregation switch",
     heading: "FortiSwitch\n 1024E",
     highlightLast: 1,
-    description: "A 24-port 10GE fibre switch with two 100GE uplinks and dual hot-swappable power supplies.",
-    pills: ["10GE fibre", "100GE uplinks"],
+    description: "A 24-port 10GE fiber switch with two 100GE uplinks and dual hot-swappable power supplies.",
+    pills: ["10GE fiber", "100GE uplinks"],
     meta: [
       { label: "Brand", value: "Fortinet" },
       { label: "Series", value: "FortiSwitch 1000 Series" },
@@ -39,7 +39,7 @@ export const fortiswitch1024E: LogitechProductData = {
     ],
     aboutTitle: "About this model",
     about: [
-      { label: "10GE fibre", text: "24x 10GE SFP+ ports" },
+      { label: "10GE fiber", text: "24x 10GE SFP+ ports" },
       { label: "100GE uplinks", text: "2x 100GE QSFP28" },
       { label: "Capacity", text: "880 Gbps switching" },
       { label: "Resilient", text: "dual hot-swappable AC power supplies" },
@@ -162,7 +162,7 @@ export const fortiswitch1024E: LogitechProductData = {
       },
       {
         question: "Which transceivers do the uplinks need?",
-        answer: "Fortinet FN-TRAN transceivers that match the uplink speed and the fibre or copper run. We include the right transceivers in the quote.",
+        answer: "Fortinet FN-TRAN transceivers that match the uplink speed and the fiber or copper run. We include the right transceivers in the quote.",
       },
       {
         question: "What support does it need?",
@@ -170,7 +170,7 @@ export const fortiswitch1024E: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure the FortiSwitch 1024E, migrate your VLANs from the old switches, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure the FortiSwitch 1024E, migrate your VLANs from the old switches, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -184,7 +184,7 @@ export const fortiswitch1024E: LogitechProductData = {
     items: [
       { title: "FortiSwitch 624F", text: "High-speed campus · Up to 1,440 W", image: `${IMG}/fortiswitch-600-series.webp`, href: `${FS_STORE}/fortiswitch-624F` },
       { title: "FortiSwitch 648F", text: "High-speed campus · Up to 1,800 W", image: `${IMG}/fortiswitch-600-series.webp`, href: `${FS_STORE}/fortiswitch-648F` },
-      { title: "FortiSwitch T1024E", text: "Data centre and core · Up to 1,440 W", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-T1024E` },
+      { title: "FortiSwitch T1024E", text: "Data center and core · Up to 1,440 W", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-T1024E` },
     ],
   },
   enquiryTabs: fsEnquiry({

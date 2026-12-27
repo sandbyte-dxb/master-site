@@ -32,10 +32,10 @@ export const mgaOptionLink = (option: string, sku: string) => enq("quote", { mod
 
 // "Why buy from GS IT" strip under the hero
 export const mgaQuals: QualItem[] = [
-  { icon: "ShieldCheck", title: "Genuine Fortinet licences" },
+  { icon: "ShieldCheck", title: "Genuine Fortinet licenses" },
   { icon: "RefreshCw", title: "FortiCare support and renewals" },
   { icon: "Gauge", title: "Sizing by a security engineer" },
-  { icon: "Wrench", title: "Deployment, enrolment and support" },
+  { icon: "Wrench", title: "Deployment, enrollment and support" },
 ];
 
 // CTA copy and tabbed quote form for a management and analytics product page.
@@ -44,23 +44,23 @@ export const mgaEnquiry = (o: { page: string; product: string; heading: string; 
   tag: "Get started",
   heading: o.heading,
   highlightLast: o.highlightLast,
-  steps: ["Tell us how many FortiGates and sites you run, and your log needs.", "We match the products, licence sizes and policies to it.", "You get a proposal with the design, bill of materials, timeline and quote."],
+  steps: ["Tell us how many FortiGates and sites you run, and your log needs.", "We match the products, license sizes and policies to it.", "You get a proposal with the design, bill of materials, timeline and quote."],
   note: "Clicked Enquire on an option? The form is already filled in with your choice.",
   legend: "What do you need?",
   tabs: [
     { value: "quote", label: "New deployment", title: "Request a management quote", pickName: "New deployment", doneName: "management quote", modelField: "model" },
-    { value: "expand", label: "Add devices or log capacity", title: "Add devices or log capacity", pickName: "Add devices or log capacity", doneName: "licence expansion", modelField: "model" },
-    { value: "renewal", label: "Licence renewal", title: "Renew your licence", pickName: "Licence renewal", doneName: "licence renewal", modelField: "model" },
+    { value: "expand", label: "Add devices or log capacity", title: "Add devices or log capacity", pickName: "Add devices or log capacity", doneName: "license expansion", modelField: "model" },
+    { value: "renewal", label: "License renewal", title: "Renew your license", pickName: "License renewal", doneName: "license renewal", modelField: "model" },
     { value: "expert", label: "Talk to an expert", title: "Talk to an expert", pickName: "Talk to an expert", doneName: "expert consultation" },
   ],
   fields: [
     { name: "model", label: "Product", type: "select", show: ["quote", "expand", "renewal"], full: true, empty: "Not sure, help me choose", options: o.products },
     { name: "fortigates", label: "Number of FortiGates", type: "number", show: ["quote", "expand"], placeholder: "e.g. 10" },
     { name: "logs_gb_per_day", label: "Logs per day (GB, if known)", type: "number", show: ["quote", "expand"], placeholder: "e.g. 5" },
-    { name: "deployment", label: "Where should it run?", type: "select", show: ["quote"], empty: "Not sure", options: ["Fortinet cloud", "On-premises appliance", "VM in our data centre", "Public cloud VM"] },
+    { name: "deployment", label: "Where should it run?", type: "select", show: ["quote"], empty: "Not sure", options: ["Fortinet cloud", "On-premises appliance", "VM in our data center", "Public cloud VM"] },
     { name: "fortigate_on_site", label: "Using FortiGate Cloud today?", type: "select", show: ["quote"], empty: "Not sure", options: ["Yes", "No", "Planning one"] },
-    { name: "serial_numbers", label: "Serial or licence number(s)", type: "text", show: ["expand", "renewal"], placeholder: "e.g. FMG-VM…" },
-    { name: "support_expiry", label: "Current licence expiry", type: "month", show: ["renewal"] },
+    { name: "serial_numbers", label: "Serial or license number(s)", type: "text", show: ["expand", "renewal"], placeholder: "e.g. FMG-VM…" },
+    { name: "support_expiry", label: "Current license expiry", type: "month", show: ["renewal"] },
     { name: "term", label: "Term", type: "select", show: ["quote", "expand", "renewal"], empty: "Not sure yet", options: ["1 year", "3 years", "5 years"] },
   ],
   detailsTitle: "Your details",

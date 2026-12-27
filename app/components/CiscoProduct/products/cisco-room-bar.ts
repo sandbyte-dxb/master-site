@@ -46,7 +46,7 @@ export const roomBar: LogitechProductData = {
       { label: "Camera", value: "12 MP, 120° field of view" },
       { label: "Microphones", value: "4-element beamforming array" },
       { label: "Displays", value: "Up to 2 at 4K" },
-      { label: "Colours", value: "First Light, Carbon" },
+      { label: "Colors", value: "First Light, Carbon" },
     ],
     aboutTitle: "About this series",
     about: [
@@ -62,7 +62,7 @@ export const roomBar: LogitechProductData = {
     tag: "Models",
     heading: "Room Bar\n models and add-ons",
     highlightLast: 3,
-    subhead: "Choose a colour, then add microphones if people sit more than 3 m from the bar.",
+    subhead: "Choose a color, then add microphones if people sit more than 3 m from the bar.",
     groups: [
       {
         label: "Models",
@@ -71,7 +71,7 @@ export const roomBar: LogitechProductData = {
         models: [
           {
             name: "Room Bar, First Light",
-            desc: "Light grey finish",
+            desc: "Light gray finish",
             points: ["12 MP camera", "Wi-Fi and Bluetooth"],
             enquireLabel: "Enquire about this option",
           },
@@ -160,7 +160,7 @@ export const roomBar: LogitechProductData = {
     heading: "A complete video room\n in one bar",
     highlightLast: 3,
     paragraphs: [
-      "The Room Bar turns a huddle room or focus room into a video room with one device. It works best for up to five people seated within 3 metres, and larger rooms can add a Table or Ceiling Microphone Pro.",
+      "The Room Bar turns a huddle room or focus room into a video room with one device. It works best for up to five people seated within 3 meters, and larger rooms can add a Table or Ceiling Microphone Pro.",
       "GS IT surveys the room, mounts the bar, registers it to your meeting platform and supports it after go-live.",
     ],
     facts: [
@@ -241,7 +241,7 @@ export const roomBar: LogitechProductData = {
     faqData: [
       {
         question: "How many people does it suit?",
-        answer: "Up to 5 people seated within 3 metres. For more, add a Table or Ceiling Microphone Pro.",
+        answer: "Up to 5 people seated within 3 meters. For more, add a Table or Ceiling Microphone Pro.",
       },
       {
         question: "Does it work with Microsoft Teams?",
@@ -257,7 +257,7 @@ export const roomBar: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

@@ -53,7 +53,7 @@ export const airengine577626: LogitechProductData = {
       { icon: wlIcons.link, title: "1,200 users", description: "600 per radio." },
       { icon: wlIcons.segments, title: "2.5GE uplink", description: "Plus a GE port." },
       { icon: wlIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: wlIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: wlIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
@@ -109,7 +109,7 @@ export const airengine577626: LogitechProductData = {
       { question: "Who is the AirEngine 5776-26 for?", answer: "SMB workplaces, schools and retail stores. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the AirEngine 5776-26 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing Wi-Fi?", answer: "Yes, from Huawei or another brand. We survey the site, plan coverage for the new access points and swap them over with minimal downtime." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the AirEngine 5776-26, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the AirEngine 5776-26, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
     ],
   },
   relatedData: {

@@ -43,7 +43,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       { value: `${portfolioData.years}+ Years`, desc: "Delivering IT in the UAE" },
       { value: `${portfolioFormatted.clients}+`, desc: "UAE clients" },
       { value: `${portfolioData.employees}+`, desc: "IT specialists" },
-      { value: "24/7", desc: "Remote support" },
+      { value: "Up to 24/7", desc: "Remote support, depending on your plan" },
     ],
     image: {
       src: HERO,

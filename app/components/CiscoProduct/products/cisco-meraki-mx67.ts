@@ -60,14 +60,14 @@ export const merakiMx67: LogitechProductData = {
   },
   modelsData: {
     tag: "Models",
-    heading: "MX67 licence editions\n for small branches",
+    heading: "MX67 license editions\n for small branches",
     highlightLast: 3,
-    subhead: "The hardware is the same; the licence edition decides which features run.",
+    subhead: "The hardware is the same; the license edition decides which features run.",
     groups: [
       {
-        label: "Licence editions",
-        title: "Meraki MX67 licence editions",
-        description: "The hardware is the same; the licence decides which features run.",
+        label: "License editions",
+        title: "Meraki MX67 license editions",
+        description: "The hardware is the same; the license decides which features run.",
         models: [
           {
             name: "Enterprise",
@@ -136,7 +136,7 @@ export const merakiMx67: LogitechProductData = {
     highlightLast: 3,
     paragraphs: [
       "The MX67 brings Meraki firewall, SD-WAN and VPN to small branches, shops and home offices, all managed from the Meraki dashboard.",
-      "GS IT sizes the right model and licence edition, then installs, configures and supports it after go-live.",
+      "GS IT sizes the right model and license edition, then installs, configures and supports it after go-live.",
     ],
     facts: [
       { value: "700 Mbps", label: "firewall throughput" },
@@ -221,9 +221,9 @@ export const merakiMx67: LogitechProductData = {
         answer: "Meraki recommends the MX67 for branches with up to 50 users. For more, the MX75 covers up to 200.",
       },
       {
-        question: "What licence does it need?",
+        question: "What license does it need?",
         answer:
-          "Every MX needs an active Meraki licence to run. Enterprise covers firewall, SD-WAN and VPN. Advanced Security adds intrusion prevention, malware protection and content filtering. Secure SD-WAN Plus adds internet and application health monitoring.",
+          "Every MX needs an active Meraki license to run. Enterprise covers firewall, SD-WAN and VPN. Advanced Security adds intrusion prevention, malware protection and content filtering. Secure SD-WAN Plus adds internet and application health monitoring.",
       },
       {
         question: "Do we need the Wi-Fi model?",
@@ -233,7 +233,7 @@ export const merakiMx67: LogitechProductData = {
       {
         question: "Do you install and support it?",
         answer:
-          "Yes. GS IT is a Cisco partner. We stage and configure the router, cut over outside working hours, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+          "Yes. GS IT is a Cisco partner. We stage and configure the router, cut over outside working hours, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

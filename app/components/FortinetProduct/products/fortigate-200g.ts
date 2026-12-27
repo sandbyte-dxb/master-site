@@ -14,7 +14,7 @@ export const fortigate200G: LogitechProductData = {
     title: "FortiGate 200G Next-Generation Firewall in Dubai | GS IT",
     description: "FortiGate 200G from GS IT, a Fortinet Authorized Partner in Dubai. 6 Gbps threat protection, 39 Gbps firewall. Get sizing, installation and support.",
     ogTitle: "FortiGate 200G Next-Generation Firewall in Dubai | GS IT",
-    ogDescription: "A 1RU firewall for head offices that need deep SSL inspection and fibre connectivity. The successor to the 200F.",
+    ogDescription: "A 1RU firewall for head offices that need deep SSL inspection and fiber connectivity. The successor to the 200F.",
   },
   name: "FortiGate 200G",
   image: `${IMG}/fortigate-200g-card.webp`,
@@ -26,7 +26,7 @@ export const fortigate200G: LogitechProductData = {
     tag: "Fortinet enterprise firewall",
     heading: "FortiGate\n 200G",
     highlightLast: 1,
-    description: "A 1RU firewall for head offices that need deep SSL inspection and fibre connectivity. The successor to the 200F.",
+    description: "A 1RU firewall for head offices that need deep SSL inspection and fiber connectivity. The successor to the 200F.",
     pills: ["NP7Lite and CP10", "1RU rack"],
     meta: [
       { label: "Brand", value: "Fortinet" },
@@ -40,7 +40,7 @@ export const fortigate200G: LogitechProductData = {
     aboutTitle: "About this series",
     about: [
       { label: "Threat protection", text: "6 Gbps on NP7Lite and CP10 processors" },
-      { label: "Fibre and multi-gig", text: "8x 10GE SFP+ and 8x 5GE RJ45" },
+      { label: "Fiber and multi-gig", text: "8x 10GE SFP+ and 8x 5GE RJ45" },
       { label: "Scale", text: "11 million concurrent sessions" },
       { label: "Local logs", text: "the 201G adds a 480 GB SSD" },
     ],
@@ -79,7 +79,7 @@ export const fortigate200G: LogitechProductData = {
     tag: "Features",
     heading: "Security that keeps pace\n with your network",
     highlightLast: 3,
-    subhead: "The 200G runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data centre.",
+    subhead: "The 200G runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data center.",
     data: [
       {
         icon: fgIcons.chip,
@@ -118,7 +118,7 @@ export const fortigate200G: LogitechProductData = {
     heading: "Where the 200G\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "The 200G pairs Fortinet's NP7Lite network processor with the CP10 content processor. It inspects encrypted traffic at head-office speeds and gives you 10GE fibre and 5GE copper in one 1RU unit.",
+      "The 200G pairs Fortinet's NP7Lite network processor with the CP10 content processor. It inspects encrypted traffic at head-office speeds and gives you 10GE fiber and 5GE copper in one 1RU unit.",
       "GS IT sizes the right model and FortiGuard bundle, migrates your existing rules, then installs and supports the firewall after go-live.",
     ],
     facts: [
@@ -231,7 +231,7 @@ export const fortigate200G: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 200G, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 200G, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

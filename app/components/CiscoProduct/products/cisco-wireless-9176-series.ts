@@ -70,7 +70,7 @@ export const wireless9176: LogitechProductData = {
         models: [
           {
             name: "CW9176I",
-            desc: "Internal omnidirectional antennas, for offices, lecture halls and conference centres",
+            desc: "Internal omnidirectional antennas, for offices, lecture halls and conference centers",
             points: [
               "Three 4x4 radios on UPOE",
               "1× 10G multigigabit uplink, console, USB 2.0",
@@ -186,7 +186,7 @@ export const wireless9176: LogitechProductData = {
           title: "Management and licensing",
           rows: [
             { label: "Management", value: "Meraki dashboard or Cisco Catalyst 9800 controller" },
-            { label: "Licence", value: "Cisco Networking Subscription, Wireless Essentials or Advantage" },
+            { label: "License", value: "Cisco Networking Subscription, Wireless Essentials or Advantage" },
           ],
         },
         {
@@ -220,13 +220,13 @@ export const wireless9176: LogitechProductData = {
         answer: "10G needs Cat6 or Cat6A cabling. Cat5e supports up to 5G.",
       },
       {
-        question: "What licence does it need?",
+        question: "What license does it need?",
         answer: "A Cisco Networking Subscription, Wireless Essentials or Advantage.",
       },
       {
         question: "Do you install and support it?",
         answer:
-          "Yes. GS IT is a Cisco partner. We survey your site, install and configure the access points, and support them after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+          "Yes. GS IT is a Cisco partner. We survey your site, install and configure the access points, and support them after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

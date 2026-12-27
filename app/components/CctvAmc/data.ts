@@ -157,7 +157,7 @@ export const siraData: SiraTableData = {
       label: "Applies to",
       values: [
         "Facilities classified under SIRA, such as hotels, malls, banks and certain commercial sites",
-        "Sites outside SIRA's mandate, such as small retail shops, residential apartments and offices",
+        "Sites that SIRA does not regulate. This depends on your licensed activity and your building, so we check it first.",
       ],
     },
     { label: "Technicians", values: ["SIRA-licensed technicians required", "Qualified technicians; no SIRA license required"] },

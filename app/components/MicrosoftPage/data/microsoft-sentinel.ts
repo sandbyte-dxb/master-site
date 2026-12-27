@@ -176,7 +176,7 @@ export const page: MicrosoftPageData = {
             points: [
               "Built-in rule templates mapped to MITRE ATT&CK",
               "Scheduled and near-real-time rules",
-              "User and entity behaviour analytics",
+              "User and entity behavior analytics",
               "Threat intelligence matching in the Defender portal"
             ],
             licence: {
@@ -299,9 +299,9 @@ export const page: MicrosoftPageData = {
       type: "steps",
       data: {
         tag: "How we deliver",
-        heading: "Rolled out in stages\nyour team can absorb",
-        highlightLast: 4,
-        subhead: "Security changes how people work, so every step is tested on a small group before it reaches everyone. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        heading: "Connected in stages,\nwith the cost known first",
+        highlightLast: 5,
+        subhead: "We connect the log sources that matter most first, check the cost and the alerts, then add the rest. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
         data: [
           {
             title: "Scope",
@@ -365,7 +365,7 @@ export const page: MicrosoftPageData = {
           {
             icon: "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect>",
             title: "All Microsoft security products",
-            description: "Compare the full range and what each licence includes.",
+            description: "Compare the full range and what each license includes.",
             link: {
               text: "Learn more",
               href: "/microsoft-365-security"
@@ -406,7 +406,7 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "Do we need Defender XDR or E5 to use Sentinel?",
-        answer: "No. Sentinel works in the Defender portal with or without Defender XDR or a Microsoft 365 E5 licence. With Defender XDR, incidents from both products are joined in one queue."
+        answer: "No. Sentinel works in the Defender portal with or without Defender XDR or a Microsoft 365 E5 license. With Defender XDR, incidents from both products are joined in one queue."
       }
     ]
   },
@@ -442,16 +442,16 @@ export const page: MicrosoftPageData = {
       },
       {
         value: "quote",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Sentinel quote",
-        pickName: "New licences",
-        doneName: "new licences",
+        pickName: "New licenses",
+        doneName: "new licenses",
         modelField: "product"
       },
       {
         value: "renewal",
         label: "Renewal or add users",
-        title: "Renew or change licences",
+        title: "Renew or change licenses",
         pickName: "Renewal or add users",
         doneName: "renewal or add users",
         modelField: "product"

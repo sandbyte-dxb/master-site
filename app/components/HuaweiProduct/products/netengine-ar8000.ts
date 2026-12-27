@@ -45,7 +45,7 @@ export const netengineAr8000: LogitechProductData = {
     about: [
       { label: "25 to 30 Gbps", text: "forwarding" },
       { label: "10GE WAN", text: "up to 10 x 10GE" },
-      { label: "Wi-Fi control", text: "32 APs without extra licences, up to 1,024 with them" },
+      { label: "Wi-Fi control", text: "32 APs without extra licenses, up to 1,024 with them" },
       { label: "Two models", text: "AR8140 and modular AR8700-8" },
     ],
     buttons: rtHeroButtons(NAME),
@@ -74,10 +74,10 @@ export const netengineAr8000: LogitechProductData = {
     data: [
       { icon: rtIcons.link, title: "25 to 30 Gbps", description: "Forwarding." },
       { icon: rtIcons.bolt, title: "10GE WAN", description: "Up to 10 x 10GE." },
-      { icon: rtIcons.wave, title: "Wi-Fi control", description: "32 APs without extra licences, up to 1,024 with them." },
+      { icon: rtIcons.wave, title: "Wi-Fi control", description: "32 APs without extra licenses, up to 1,024 with them." },
       { icon: rtIcons.lock, title: "Two models", description: "AR8140 and modular AR8700-8." },
       { icon: rtIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: rtIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: rtIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
@@ -89,7 +89,7 @@ export const netengineAr8000: LogitechProductData = {
       { value: "30 Gbps", label: "forwarding (max)" },
       { value: "10 x 10GE", label: "WAN ports", dark: true },
       { value: "1,024", label: "APs controlled" },
-      { value: "32", label: "APs licence-free" },
+      { value: "32", label: "APs license-free" },
     ],
   },
   specsData: {
@@ -112,7 +112,7 @@ export const netengineAr8000: LogitechProductData = {
           open: true,
           rows: [
             { label: "WAN", value: "Up to 10 x 10GE" },
-            { label: "Wi-Fi control", value: "32 APs free; up to 1,024 with licences" },
+            { label: "Wi-Fi control", value: "32 APs free; up to 1,024 with licenses" },
             { label: "Models", value: "AR8140, AR8700-8" },
           ],
         },
@@ -149,7 +149,7 @@ export const netengineAr8000: LogitechProductData = {
       { question: "Who is the NetEngine AR8000 for?", answer: "Enterprise headquarters and large campuses. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the NetEngine AR8000 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing routers?", answer: "Yes, from Huawei or another brand. We map your routing, NAT and VPN settings to the new router and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the NetEngine AR8000, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the NetEngine AR8000, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
     ],
   },
   relatedData: {

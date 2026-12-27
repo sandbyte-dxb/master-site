@@ -14,7 +14,7 @@ export const ipPhone8800: LogitechProductData = {
   seo: {
     title: "Buy Cisco IP Phone 8800 Series in Dubai | GS IT",
     description:
-      "Buy Cisco IP Phone 8841, 8851 and 8861 in Dubai: 5\" colour desk phones with Gigabit switch, Bluetooth, Wi-Fi and key expansion options.",
+      "Buy Cisco IP Phone 8841, 8851 and 8861 in Dubai: 5\" color desk phones with Gigabit switch, Bluetooth, Wi-Fi and key expansion options.",
     ogTitle: "Cisco IP Phone 8800 Series in Dubai | GS IT",
     ogDescription:
       "Cisco 8841, 8851 and 8861 desk phones to match existing 8800 fleets, supplied and supported by GS IT in the UAE.",
@@ -38,12 +38,12 @@ export const ipPhone8800: LogitechProductData = {
     heading: "Cisco IP Phone\n 8800 Series",
     highlightLast: 2,
     description:
-      "Cisco’s established 5-inch colour desk phones: the 8841, 8851 and 8861, for networks that already run the 8800 range.",
+      "Cisco’s established 5-inch color desk phones: the 8841, 8851 and 8861, for networks that already run the 8800 range.",
     pills: ["Webex Calling or Unified CM", "Matches existing 8800 fleets"],
     meta: [
       { label: "Brand", value: "Cisco" },
       { label: "Models", value: "8841, 8851, 8861" },
-      { label: "Display", value: "5\" colour, 800 × 480" },
+      { label: "Display", value: "5\" color, 800 × 480" },
       { label: "Line keys", value: "5 on every model" },
       { label: "Network", value: "2-port Gigabit, PoE" },
       { label: "Call control", value: "Webex Calling or Unified CM" },
@@ -53,7 +53,7 @@ export const ipPhone8800: LogitechProductData = {
       { label: "Same look as your fleet", text: "add phones that match the 8800s already on your desks" },
       { label: "Expand on 8851 and 8861", text: "key expansion modules for reception and assistants" },
       { label: "Wi-Fi on the 8861", text: "with Bluetooth on the 8851 and 8861" },
-      { label: "Unified CM licence", text: "8800 phones on Unified CM need an Enhanced User Connect Licence" },
+      { label: "Unified CM license", text: "8800 phones on Unified CM need an Enhanced User Connect License" },
     ],
     buttons: heroButtons,
     datasheet: DATASHEET,
@@ -63,12 +63,12 @@ export const ipPhone8800: LogitechProductData = {
     heading: "IP Phone 8800 models\n for every desk",
     highlightLast: 3,
     subhead:
-      "All three share the 5-inch colour display and Gigabit switch. They differ in USB, Bluetooth, Wi-Fi and expansion.",
+      "All three share the 5-inch color display and Gigabit switch. They differ in USB, Bluetooth, Wi-Fi and expansion.",
     groups: [
       {
         label: "8800 Series models",
         title: "8800 Series models",
-        description: "All three have a 5-inch colour display and a Gigabit switch.",
+        description: "All three have a 5-inch color display and a Gigabit switch.",
         models: [
           {
             name: "IP Phone 8841",
@@ -100,7 +100,7 @@ export const ipPhone8800: LogitechProductData = {
     data: [
       {
         icon: phoneIcons.desk,
-        title: "5-inch colour display",
+        title: "5-inch color display",
         description: "A wide 800 × 480 screen on every model, with four soft keys and a five-way navigator.",
         highlight: true,
       },
@@ -140,7 +140,7 @@ export const ipPhone8800: LogitechProductData = {
       "For new projects, we usually compare the 8800 Series with the current Desk Phone 9800 range first. GS IT supplies, configures and supports both.",
     ],
     facts: [
-      { value: "5\"", label: "colour display" },
+      { value: "5\"", label: "color display" },
       { value: "3", label: "models", dark: true },
       { value: "Up to 3", label: "KEMs on the 8861" },
       { value: "Gigabit", label: "2-port switch" },
@@ -157,7 +157,7 @@ export const ipPhone8800: LogitechProductData = {
         {
           title: "Display and keys",
           rows: [
-            { label: "Display", value: "5\" colour, 800 × 480, backlit" },
+            { label: "Display", value: "5\" color, 800 × 480, backlit" },
             { label: "Line keys", value: "5 on every model" },
             { label: "Key expansion", value: "8851: up to 2 modules. 8861: up to 3 modules" },
           ],
@@ -184,7 +184,7 @@ export const ipPhone8800: LogitechProductData = {
           title: "Call control",
           rows: [
             { label: "Platforms", value: "Cisco Unified CM, Webex Calling and approved third-party SIP platforms" },
-            { label: "Licensing", value: "Enhanced User Connect Licence on Unified CM" },
+            { label: "Licensing", value: "Enhanced User Connect License on Unified CM" },
           ],
         },
         {
@@ -208,8 +208,8 @@ export const ipPhone8800: LogitechProductData = {
         answer: "Choose the 8800 to match phones already on your desks. For new projects, we usually start with the 9800.",
       },
       {
-        question: "Do 8800 phones need a licence on Unified CM?",
-        answer: "Yes. Cisco requires an Enhanced User Connect Licence.",
+        question: "Do 8800 phones need a license on Unified CM?",
+        answer: "Yes. Cisco requires an Enhanced User Connect License.",
       },
       {
         question: "Which models take key expansion modules?",
@@ -221,7 +221,7 @@ export const ipPhone8800: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

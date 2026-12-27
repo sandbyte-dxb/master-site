@@ -22,12 +22,6 @@ export const data: EnvPageContent = {
     "heading": "Hospital CCTV\n Solutions in Dubai",
     "highlightLast": 3,
     "description": "Healthcare facilities can’t tolerate safety failures or privacy breaches. GS IT delivers hospital and clinic CCTV built for compliance, operational control and patient comfort.",
-    "descriptionLinks": [
-      {
-        "text": "CCTV solutions in Dubai",
-        "href": "/cctv-solutions"
-      }
-    ],
     
     "backgroundImage": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-mob-banner.jpeg",
@@ -689,7 +683,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "How often should hospital CCTV systems be serviced to remain compliant?",
-        "answer": "Regularly. Preventive maintenance confirms recording quality and storage integrity, keeps the system running without interruption and keeps it aligned with SIRA standards. We provide this through a CCTV AMC."
+        "answer": "At least four times a year. SIRA requires regulated facilities to have an annual maintenance contract with at least four preventive visits a year. Each visit checks the cameras, recording quality and storage. We provide this through a CCTV AMC."
       },
       {
         "question": "Can we upgrade our existing cameras in hospitals instead of replacing everything?",
@@ -697,7 +691,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "How long should we retain hospital video surveillance footage?",
-        "answer": "Healthcare facilities in Dubai must keep recordings for at least 31 days at high quality, covering common areas, corridors and clinical spaces, so authorities can review footage if needed. Check with your legal team about longer retention for areas such as emergency departments."
+        "answer": "Healthcare facilities in Dubai must keep recordings for at least 31 days at high quality, so authorities can review footage if needed. This covers entrances, common areas, corridors, and the entrances to pharmacies and critical care. Check with your legal team about longer retention for areas such as emergency departments."
       },
       {
         "question": "Can we use wireless cameras in existing hospital buildings to avoid construction?",

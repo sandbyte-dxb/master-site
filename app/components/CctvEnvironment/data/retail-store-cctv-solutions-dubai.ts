@@ -74,7 +74,7 @@ export const data: EnvPageContent = {
           "icon": "<path d=\"M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z\"/><path d=\"M9 4v14M15 6v14\"/>",
           "title": "SPC Drawings & Camera Plan",
           "text": {
-            "text": "Our SIRA-approved technicians survey the store and prepare SPC and SVG drawings that map every camera to its zone."
+            "text": "Our SIRA-approved technicians survey the store and prepare the Security Plan Certificate (SPC) drawings, which show every camera and its zone. After installation we prepare the SVG layouts that record where each camera was fitted."
           },
           "outcome": {
             "text": "You get: a layout ready for SIRA approval."
@@ -139,7 +139,7 @@ export const data: EnvPageContent = {
             "text": "On-demand site visits and 24/7 remote support after installation, so cameras keep recording through peak trading."
           },
           "outcome": {
-            "text": "You get: an annual maintenance contract if you want one.",
+            "text": "You get: an annual maintenance contract, which SIRA requires for regulated stores.",
             "links": [
               {
                 "text": "annual maintenance contract",

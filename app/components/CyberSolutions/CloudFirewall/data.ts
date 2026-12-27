@@ -424,7 +424,7 @@ export const cloudFirewall: CyberSolutionContent = {
         {
           question: "What is the difference between a cloud firewall and a next-generation firewall?",
           answer:
-            "The difference is where it runs, not how capable it is. A next-generation firewall (NGFW) adds application control, intrusion prevention and TLS inspection, and it can be a hardware box or software. A cloud firewall runs in the cloud. A virtual NGFW, for example, can run as a cloud firewall. For office hardware, see our next-generation firewall page.",
+            "The two names describe different things. “Next-generation firewall” (NGFW) describes what a firewall can do: application control, intrusion prevention and TLS inspection. “Cloud firewall” describes where it runs. A virtual NGFW can run as a cloud firewall, while some cloud-native services and lower tiers offer fewer features. For office hardware, see our next-generation firewall page.",
           // "our …": the phrase also appears earlier in the answer, and only the first match is linked
           links: [{ text: "our next-generation firewall", href: "/next-generation-firewall" }],
         },

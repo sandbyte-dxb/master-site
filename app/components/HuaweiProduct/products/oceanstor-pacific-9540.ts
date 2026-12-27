@@ -19,7 +19,7 @@ export const oceanstorPacific9540: LogitechProductData = {
     tag: "Huawei scale-out hybrid storage",
     heading: "OceanStor\n Pacific 9540",
     highlightLast: 2,
-    description: "Scale-out hybrid storage for video, archives and large file sets, with up to 864 TB per 4U node and 91.6% capacity utilisation.",
+    description: "Scale-out hybrid storage for video, archives and large file sets, with up to 864 TB per 4U node and 91.6% capacity utilization.",
     pills: ["Scale-out hybrid", "Up to 864 TB per node"],
     meta: [
       { label: "Brand", value: "Huawei" },
@@ -49,7 +49,7 @@ export const oceanstorPacific9540: LogitechProductData = {
       { icon: stIcons.segments, title: "Scale-out", description: "Add nodes as video and archives grow." },
       { icon: stIcons.chart, title: "Large data sets", description: "Video, archives and research data that keep growing." },
       { icon: stIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
@@ -60,7 +60,7 @@ export const oceanstorPacific9540: LogitechProductData = {
     facts: [
       { value: "864 TB", label: "per 4U node (max)" },
       { value: "22+2", label: "erasure coding", dark: true },
-      { value: "91.6%", label: "capacity utilisation" },
+      { value: "91.6%", label: "capacity utilization" },
       { value: "4U", label: "node" },
     ],
   },
@@ -89,7 +89,7 @@ export const oceanstorPacific9540: LogitechProductData = {
           open: true,
           rows: [
             { label: "Erasure coding", value: "Up to 22+2" },
-            { label: "Capacity utilisation", value: "Up to 91.6%" },
+            { label: "Capacity utilization", value: "Up to 91.6%" },
           ],
         },
       ],
@@ -117,7 +117,7 @@ export const oceanstorPacific9540: LogitechProductData = {
       { question: "Who is the OceanStor Pacific 9540 for?", answer: "Video surveillance, media, archive and research teams storing large and growing data sets. We confirm the model after reviewing your capacity, workloads and growth." },
       { question: "Is the OceanStor Pacific 9540 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing storage?", answer: "Yes, from Huawei or another brand. We plan the migration around your applications, move the data and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor Pacific 9540, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor Pacific 9540, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
     ],
   },
   relatedData: {

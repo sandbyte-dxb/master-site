@@ -53,14 +53,14 @@ export const cloudengineS5735LV2: LogitechProductData = {
       { icon: swIcons.lock, title: "Stacking", description: "2 x 12GE dedicated stack ports." },
       { icon: swIcons.chart, title: "PoE+", description: "Powers phones, cameras and Wi-Fi 6 access points." },
       { icon: swIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: swIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: swIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
     tag: "Overview",
     heading: "Where the S5735-L-V2\n fits best",
     highlightLast: 2,
-    paragraphs: ["The S5735-L-V2 is the everyday access switch for offices. The 2.5GE models give Wi-Fi 6 access points and newer laptops more than a Gigabit, while the GE and all-optical models cover standard desks and fibre-to-the-room designs.", "GS IT sizes the right model, installs and configures it, then supports it after go-live."],
+    paragraphs: ["The S5735-L-V2 is the everyday access switch for offices. The 2.5GE models give Wi-Fi 6 access points and newer laptops more than a Gigabit, while the GE and all-optical models cover standard desks and fiber-to-the-room designs.", "GS IT sizes the right model, installs and configures it, then supports it after go-live."],
     facts: [
       { value: "2.5GE", label: "access ports" },
       { value: "368 Gbps", label: "switching capacity (max)", dark: true },
@@ -95,7 +95,7 @@ export const cloudengineS5735LV2: LogitechProductData = {
           rows: [
             { label: "Gigabit", value: "GE access models" },
             { label: "2.5GE", value: "Multi-gigabit access models" },
-            { label: "All-optical", value: "Fibre access models" },
+            { label: "All-optical", value: "Fiber access models" },
           ],
         },
       ],
@@ -111,7 +111,7 @@ export const cloudengineS5735LV2: LogitechProductData = {
       { question: "Who is the CloudEngine S5735-L-V2 for?", answer: "Offices that need Layer 3 access, with 2.5GE where Wi-Fi 6 access points or faster devices connect. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the CloudEngine S5735-L-V2 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing switches?", answer: "Yes, from Huawei or another brand. We map every port and VLAN to the new switches and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the CloudEngine S5735-L-V2, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the CloudEngine S5735-L-V2, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
     ],
   },
   relatedData: {

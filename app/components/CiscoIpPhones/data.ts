@@ -69,7 +69,7 @@ export const catalogueData: FirewallCatalogueData = {
   tag: "Cisco phone range",
   heading: "Popular Cisco\n IP phone models",
   highlightLast: 3,
-  subhead: "Not sure which fits? We confirm the models and licences after reviewing your users and call platform.",
+  subhead: "Not sure which fits? We confirm the models and licenses after reviewing your users and call platform.",
   groups: [
     {
       title: "Desk phones",
@@ -92,11 +92,11 @@ export const catalogueData: FirewallCatalogueData = {
           tag: "Busy desk",
           title: "Cisco Desk Phone 9851",
           description:
-            "A colour desk phone for busier users, with one key expansion module. Cisco’s listed replacement for the IP Phone 7861.",
+            "A color desk phone for busier users, with one key expansion module. Cisco’s listed replacement for the IP Phone 7861.",
           image: `${IP_PHONE_IMG}/cisco-desk-phone-9851-card.webp`,
           href: `${IP_PHONE_STORE}/desk-phone-9851`,
           specs: [
-            { label: "Display", value: "3.7\" colour" },
+            { label: "Display", value: "3.7\" color" },
             { label: "Line keys", value: "6, up to 46 with 1 KEM" },
             { label: "Network", value: "Gigabit, PoE" },
           ],
@@ -105,11 +105,11 @@ export const catalogueData: FirewallCatalogueData = {
           tag: "Reception and managers",
           title: "Cisco Desk Phone 9861",
           description:
-            "A 5-inch colour desk phone with up to three key expansion modules, ideal for reception and assistants. Arabic keypad available.",
+            "A 5-inch color desk phone with up to three key expansion modules, ideal for reception and assistants. Arabic keypad available.",
           image: `${IP_PHONE_IMG}/cisco-desk-phone-9861-card.webp`,
           href: `${IP_PHONE_STORE}/desk-phone-9861`,
           specs: [
-            { label: "Display", value: "5\" colour" },
+            { label: "Display", value: "5\" color" },
             { label: "Line keys", value: "10, up to 130 with 3 KEMs" },
             { label: "Wireless", value: "Wi-Fi and Bluetooth" },
           ],
@@ -122,7 +122,7 @@ export const catalogueData: FirewallCatalogueData = {
           image: `${IP_PHONE_IMG}/cisco-desk-phone-9871-card.webp`,
           href: `${IP_PHONE_STORE}/desk-phone-9871`,
           specs: [
-            { label: "Display", value: "5\" colour touchscreen" },
+            { label: "Display", value: "5\" color touchscreen" },
             { label: "Lines", value: "32 on screen, up to 128 with KEMs" },
             { label: "Wireless", value: "Wi-Fi and Bluetooth" },
           ],
@@ -135,7 +135,7 @@ export const catalogueData: FirewallCatalogueData = {
           href: `${IP_PHONE_STORE}/ip-phone-8800-series`,
           specs: [
             { label: "Models", value: "8841, 8851, 8861" },
-            { label: "Display", value: "5\" colour" },
+            { label: "Display", value: "5\" color" },
             { label: "Expansion", value: "Up to 3 KEMs on the 8861" },
           ],
         },
@@ -153,7 +153,7 @@ export const catalogueData: FirewallCatalogueData = {
           image: `${IP_PHONE_IMG}/cisco-wireless-phone-9821-card.webp`,
           href: `${IP_PHONE_STORE}/wireless-phone-9821`,
           specs: [
-            { label: "Display", value: "2.4\" colour" },
+            { label: "Display", value: "2.4\" color" },
             { label: "Wi-Fi", value: "Wi-Fi 6E" },
             { label: "Durability", value: "IP54, MIL-STD-810G" },
           ],
@@ -225,7 +225,7 @@ export const procedureData = {
   subhead: "Every step ends with a clear output, from the first review to a documented handover.",
   data: [
     { title: "Assessment", text: "Users, roles, call platform, network and PoE capacity." },
-    { title: "Design and proposal", text: "Phone models, licences, numbering and call flows in one document.", highlight: true },
+    { title: "Design and proposal", text: "Phone models, licenses, numbering and call flows in one document.", highlight: true },
     { title: "Supply", text: "Genuine Cisco phones and accessories with manufacturer warranty." },
     { title: "Configure and deploy", text: "Provisioning, testing and desk-by-desk rollout." },
     { title: "Handover and support", text: "User guides, admin training and ongoing support." },
@@ -243,9 +243,9 @@ export const faqHeaderData = {
         "The 9800 Series, 8800 Series and Wireless Phone 9821 register to Webex Calling or Cisco Unified CM. The DECT 6800 works with Webex Calling and third-party SIP platforms. We check compatibility before you buy.",
     },
     {
-      question: "Do we need a licence for each phone?",
+      question: "Do we need a license for each phone?",
       answer:
-        "On Webex Calling, each user or device needs a Webex Calling licence. On Cisco Unified CM, each phone needs a user licence. We include the right licences in the quote.",
+        "On Webex Calling, each user or device needs a Webex Calling license. On Cisco Unified CM, each phone needs a user license. We include the right licenses in the quote.",
     },
     {
       question: "Can the phones run on our existing network?",
@@ -272,7 +272,7 @@ export const faqHeaderData = {
     {
       question: "Do you install and support Cisco phones?",
       answer:
-        "Yes. GS IT is a Cisco partner. We configure, deploy and support Cisco phones across the UAE. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        "Yes. GS IT is a Cisco partner. We configure, deploy and support Cisco phones across the UAE. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
     },
   ],
 };
@@ -284,7 +284,7 @@ export const ctaData = {
   image: CTA_BANNER,
   steps: [
     "Tell us your users, sites and current phone system.",
-    "We review your network and call platform, then recommend phones and licences.",
+    "We review your network and call platform, then recommend phones and licenses.",
     "You get a proposal with the design, bill of materials, timeline and quote.",
   ],
   button: { text: "Get a quote", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },

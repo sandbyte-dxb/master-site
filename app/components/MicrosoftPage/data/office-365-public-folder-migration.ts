@@ -223,7 +223,7 @@ export const page: MicrosoftPageData = {
           },
           {
             title: "Finalize",
-            text: "A short lock for the final sync, then users switched and checked.",
+            text: "The old folders are locked for the final sync, which can take 48 hours or more. Then users are switched and checked.",
           },
         ],
       },

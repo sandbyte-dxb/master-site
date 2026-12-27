@@ -23,7 +23,7 @@ export const bannerData = {
   tag: "Huawei enterprise networking",
   heading: "Huawei enterprise networking\n switches, Wi-Fi 7, routers and firewalls",
   highlightLast: 6,
-  description: "The current Huawei range for offices, campuses and data centres: CloudEngine switches, AirEngine Wi-Fi 7, NetEngine routers and HiSecEngine firewalls. GS IT designs the network, installs it and supports it after go-live.",
+  description: "The current Huawei range for offices, campuses and data centers: CloudEngine switches, AirEngine Wi-Fi 7, NetEngine routers and HiSecEngine firewalls. GS IT designs the network, installs it and supports it after go-live.",
   backgroundImage: BANNER,
   mobbanner: BANNER,
   buttons: [
@@ -61,7 +61,7 @@ export const whyData: BentoData = {
       variant: "dark",
       title: "New firewalls for 2026",
       dim: "HiSecEngine G series",
-      text: ["Desktop USG6500G models combine firewall, router and switch for branches. 2U USG6800G models protect head offices and data centres.", "Both launched in March 2026."],
+      text: ["Desktop USG6500G models combine firewall, router and switch for branches. 2U USG6800G models protect head offices and data centers.", "Both launched in March 2026."],
     },
   ],
 };
@@ -84,7 +84,7 @@ export const rangeData: FamilyGroupsData = {
       alt: "Huawei CloudEngine switches",
       tag: "Switching",
       title: "Huawei CloudEngine switches",
-      lead: "Access, aggregation and core switches for offices, campuses and data centres, ready for Wi-Fi 7.",
+      lead: "Access, aggregation and core switches for offices, campuses and data centers, ready for Wi-Fi 7.",
       categories: [
         { kicker: "Office access", title: "CloudEngine S5735-L-V2", text: "24 or 48 ports in GE, 2.5GE or all-optical versions, 4 x 10GE uplinks and PoE+." },
         { kicker: "Access and aggregation", title: "CloudEngine S5735-S-V2", text: "Enhanced Layer 3, 10GE uplinks, PoE+ or 90 W PoE on U models, redundant power on selected models." },
@@ -92,7 +92,7 @@ export const rangeData: FamilyGroupsData = {
         { kicker: "Aggregation and core", title: "CloudEngine S6730-H-V2", text: "48 x 25GE and 6 x 100GE, with VXLAN. Also in 10GE and PEN central versions." },
         { kicker: "Aggregation and core", title: "CloudEngine S6750-H", text: "48 x 25GE and 8 x 100GE in the 25GE model. Also in 10GE and 100GE versions." },
         { kicker: "Modular core", title: "CloudEngine S12700H", text: "4 or 8 line-card slots, GE to 100GE, with redundant control boards, power and fans." },
-        { kicker: "Data centre", title: "CloudEngine data centre switches", text: "CloudEngine 6800, 8800, 9800 and 16800 for leaf, spine and core, designed per project." },
+        { kicker: "Data center", title: "CloudEngine data center switches", text: "CloudEngine 6800, 8800, 9800 and 16800 for leaf, spine and core, designed per project." },
       ],
       foot: { label: "Managed via:", chips: ["iMaster NCE-Campus"] },
       link: { text: "Learn more", href: "/huawei-network-switches" },
@@ -142,12 +142,12 @@ export const rangeData: FamilyGroupsData = {
       alt: "Huawei HiSecEngine firewall illustration",
       tag: "Security",
       title: "Huawei HiSecEngine firewalls",
-      lead: "AI firewalls for branches, head offices and data centres, including the new G series launched in 2026.",
+      lead: "AI firewalls for branches, head offices and data centers, including the new G series launched in 2026.",
       categories: [
         { kicker: "Branch, new in 2026", title: "HiSecEngine USG6500G", text: "Desktop firewall, router and switch in one, with 5G and PoE options and up to 12 x GE and 4 x 10GE." },
         { kicker: "Small business", title: "HiSecEngine USG6500F", text: "Rack and desktop versions (USG6500F, -D, -DL) for small enterprises, branches and chain stores." },
-        { kicker: "Data centre edge", title: "HiSecEngine USG6600F", text: "USG6615F to USG6685F for head office and data centre edges, with IPv4 and IPv6 dual stack." },
-        { kicker: "HQ and data centre, new in 2026", title: "HiSecEngine USG6800G", text: "2U hub firewalls with 4 x 400GE, 4 x 100GE and 32 x 25GE, up to 135 Gbps threat protection." },
+        { kicker: "Data center edge", title: "HiSecEngine USG6600F", text: "USG6615F to USG6685F for head office and data center edges, with IPv4 and IPv6 dual stack." },
+        { kicker: "HQ and data center, new in 2026", title: "HiSecEngine USG6800G", text: "2U hub firewalls with 4 x 400GE, 4 x 100GE and 32 x 25GE, up to 135 Gbps threat protection." },
       ],
       foot: { label: "Protection:", chips: ["Firewall", "VPN", "IPS", "Antivirus", "URL filtering"] },
       link: { text: "Learn more", href: "/huawei-network-security-products" },
@@ -168,7 +168,7 @@ export const managementData: OptionCardsData = {
   subhead: "How you manage the network depends on its size. We set up the option that fits, and document it for your team.",
   data: [
     { kicker: "Larger networks", title: "iMaster NCE-Campus", text: "Huawei's campus management platform. Switches, Wi-Fi and routers are planned, deployed and monitored from one place, across every site." },
-    { kicker: "Small sites", title: "Router as Wi-Fi controller", text: "NetEngine routers can control access points directly. The AR8000 manages 32 APs without extra licences, and up to 1,024 with them." },
+    { kicker: "Small sites", title: "Router as Wi-Fi controller", text: "NetEngine routers can control access points directly. The AR8000 manages 32 APs without extra licenses, and up to 1,024 with them." },
     { kicker: "Large Wi-Fi", title: "AirEngine access controllers", text: "Dedicated controllers for buildings and campuses with many access points, roaming users and strict Wi-Fi policy." },
   ],
 };
@@ -184,7 +184,7 @@ export const useCasesData: FeatureGridData = {
     { icon: "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/>", title: "Multi-floor campuses", description: "Access, aggregation and core switches for head offices, universities and hospitals, under one management." },
     { icon: "<path d=\"M3 7h18v10H3z\"/><path d=\"M7 17v3M17 17v3M3 12h18\"/>", title: "Hotels and hospitality", description: "Room-by-room Wi-Fi with central control, so guests roam without dropping and staff systems stay separate." },
     { icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/>", title: "Secure internet edge", description: "HiSecEngine firewalls and NetEngine routers for head office egress, VPN and multi-link internet." },
-    { icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"6\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"6\" rx=\"1.5\"/><path d=\"M7 7h.01M7 17h.01\"/>", title: "Server rooms and data centres", description: "25GE and 100GE aggregation, CloudEngine data centre switching and data centre edge firewalls." },
+    { icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"6\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"6\" rx=\"1.5\"/><path d=\"M7 7h.01M7 17h.01\"/>", title: "Server rooms and data centers", description: "25GE and 100GE aggregation, CloudEngine data center switching and data center edge firewalls." },
   ],
 };
 
@@ -212,7 +212,7 @@ export const faqHeaderData = {
     { question: "Do we need a wireless controller?", answer: "Not always. Small sites can control access points from a NetEngine router or from iMaster NCE-Campus. Larger buildings and campuses with many access points usually get a dedicated AirEngine access controller." },
     { question: "What is the difference between the USG6500F and the USG6500G?", answer: "Both are branch and small-business firewalls. The G series launched in 2026 on new hardware, and its desktop models combine firewall, router and switch, with 5G and PoE options. The F series stays in Huawei's current range and suits rack-mounted and desktop deployments." },
     { question: "Can you replace our existing network?", answer: "Yes. We survey your current network, map every port, VLAN and firewall rule to the new equipment, then cut over outside working hours so your team is not disrupted." },
-    { question: "Do you install and support Huawei networking?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure the network, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+    { question: "Do you install and support Huawei networking?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure the network, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
   ],
 };
 
@@ -241,7 +241,7 @@ export const enquiryData: EnquiryTabsData = {
       full: true,
       empty: "Not sure, help me choose",
       groups: [
-        { label: "Switches", options: [notSure("Switches"), "CloudEngine S5735-L-V2", "CloudEngine S5735-S-V2", "CloudEngine S5755-H", "CloudEngine S6730-H-V2", "CloudEngine S6750-H", "CloudEngine S12700H", "CloudEngine data centre switches"] },
+        { label: "Switches", options: [notSure("Switches"), "CloudEngine S5735-L-V2", "CloudEngine S5735-S-V2", "CloudEngine S5755-H", "CloudEngine S6730-H-V2", "CloudEngine S6750-H", "CloudEngine S12700H", "CloudEngine data center switches"] },
         { label: "Wi-Fi", options: [notSure("Wi-Fi"), "AirEngine 5773 series", "AirEngine 5776-26", "AirEngine 6776 series", "AirEngine 8771-X1T", "AirEngine outdoor Wi-Fi 7", "AirEngine access controllers"] },
         { label: "Routers", options: [notSure("Routers"), "NetEngine AR6100", "NetEngine AR6700", "NetEngine AR8000"] },
         { label: "Firewalls", options: [notSure("Firewalls"), "HiSecEngine USG6500G", "HiSecEngine USG6500F", "HiSecEngine USG6600F", "HiSecEngine USG6800G"] },

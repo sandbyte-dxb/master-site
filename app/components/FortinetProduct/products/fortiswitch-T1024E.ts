@@ -120,7 +120,7 @@ export const fortiswitchT1024E: LogitechProductData = {
     heading: "Where the T1024E\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "The T1024E gives you 10GE over standard copper cabling, so servers and high-end access points connect at full speed without fibre runs.",
+      "The T1024E gives you 10GE over standard copper cabling, so servers and high-end access points connect at full speed without fiber runs.",
       "GS IT sizes the right version and support, maps your ports and VLANs, then installs and supports the switch after go-live.",
     ],
     facts: [
@@ -175,7 +175,7 @@ export const fortiswitchT1024E: LogitechProductData = {
       },
       {
         question: "Which transceivers do the uplinks need?",
-        answer: "Fortinet FN-TRAN transceivers that match the uplink speed and the fibre or copper run. We include the right transceivers in the quote.",
+        answer: "Fortinet FN-TRAN transceivers that match the uplink speed and the fiber or copper run. We include the right transceivers in the quote.",
       },
       {
         question: "What support does it need?",
@@ -183,7 +183,7 @@ export const fortiswitchT1024E: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure the FortiSwitch T1024E, migrate your VLANs from the old switches, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure the FortiSwitch T1024E, migrate your VLANs from the old switches, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -196,8 +196,8 @@ export const fortiswitchT1024E: LogitechProductData = {
     columns: 3,
     items: [
       { title: "FortiSwitch 648F", text: "High-speed campus · Up to 1,800 W", image: `${IMG}/fortiswitch-600-series.webp`, href: `${FS_STORE}/fortiswitch-648F` },
-      { title: "FortiSwitch 1024E", text: "Data centre and core · Data only", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-1024E` },
-      { title: "FortiSwitch 1048G", text: "Data centre and core · Data only", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-1048G` },
+      { title: "FortiSwitch 1024E", text: "Data center and core · Data only", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-1024E` },
+      { title: "FortiSwitch 1048G", text: "Data center and core · Data only", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-1048G` },
     ],
   },
   enquiryTabs: fsEnquiry({

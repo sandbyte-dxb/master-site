@@ -51,13 +51,13 @@ export const whyData: BentoData = {
       big: "SD-WAN",
       title: "Links that steer themselves",
       dim: "Multi-link traffic steering",
-      text: ["NetEngine routers balance traffic across fibre, broadband and mobile links, and fail over when one drops."],
+      text: ["NetEngine routers balance traffic across fiber, broadband and mobile links, and fail over when one drops."],
     },
     {
       variant: "light",
       title: "5G and LTE ready",
       dim: "A backup link that needs no cable",
-      text: ["Branch models take LTE or 5G, as a primary link for new sites or a backup for fibre."],
+      text: ["Branch models take LTE or 5G, as a primary link for new sites or a backup for fiber."],
     },
     {
       variant: "dark",
@@ -139,7 +139,7 @@ export const catalogueData: FilterCatalogueData = {
       description: "Fan-free gateways for small enterprises, with routing, switching, security, LTE and Wi-Fi in one box.",
       image: img("desktop-router"),
       href: store("netengine-ar650"),
-      specs: [{ label: "Forwarding", value: "1 Gbps, or 2 Gbps with Boost licence" }, { label: "IPsec", value: "2 Gbps (IMIX)" }, { label: "LAN", value: "8 x GE" }, { label: "Options", value: "LTE, Wi-Fi and PoE models" }],
+      specs: [{ label: "Forwarding", value: "1 Gbps, or 2 Gbps with Boost license" }, { label: "IPsec", value: "2 Gbps (IMIX)" }, { label: "LAN", value: "8 x GE" }, { label: "Options", value: "LTE, Wi-Fi and PoE models" }],
       filters: { site: ["soho", "branch"], wan: ["ge"], mob: ["lte", "none"] },
       enquireHref: enq("quote", { model: "NetEngine AR650 series", src: "Card: NetEngine AR650 series" }),
     },
@@ -215,8 +215,8 @@ export const useCasesData: FeatureGridData = {
   subhead: "Most projects start with one of these and extend to the rest of the site.",
   data: [
     { icon: "<path d=\"M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6\"/>", title: "Branch offices", description: "One router for internet, VPN to head office, LAN ports and Wi-Fi." },
-    { icon: "<path d=\"M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1\"/><path d=\"M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1\"/>", title: "Multi-site SD-WAN", description: "Traffic steered across fibre and mobile links, managed centrally." },
-    { icon: "<path d=\"M4 20v-3M9 20v-7M14 20v-11M19 20V4\"/>", title: "5G and LTE backup", description: "A mobile link that takes over when fibre goes down." },
+    { icon: "<path d=\"M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1\"/><path d=\"M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1\"/>", title: "Multi-site SD-WAN", description: "Traffic steered across fiber and mobile links, managed centrally." },
+    { icon: "<path d=\"M4 20v-3M9 20v-7M14 20v-11M19 20V4\"/>", title: "5G and LTE backup", description: "A mobile link that takes over when fiber goes down." },
     { icon: "<path d=\"M3 4h2l2.4 11h11l2-8H6.2\"/><circle cx=\"9\" cy=\"20\" r=\"1.5\"/><circle cx=\"18\" cy=\"20\" r=\"1.5\"/>", title: "Retail chains", description: "The same compact router at every store, configured from head office." },
     { icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"6\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"6\" rx=\"1.5\"/><path d=\"M7 7h.01M7 17h.01\"/>", title: "Head office egress", description: "High-throughput routing for headquarters and campus internet." },
     { icon: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>", title: "Pop-up and new sites", description: "5G as the primary link until fixed lines are in." },
@@ -247,7 +247,7 @@ export const faqHeaderData = {
     { question: "Can a router use 5G as a backup?", answer: "Yes. LTE and 5G models, or a 5G uplink unit, take over automatically when the fixed line goes down." },
     { question: "Do I still need a firewall with a Huawei router?", answer: "Routers include VPN and basic security. For full threat protection at head office or larger branches, we add a HiSecEngine firewall." },
     { question: "Why don't I see older Huawei routers here?", answer: "We list current series only, so you don't buy into a range being phased out. If you run older AR routers, we can still support them and plan the move." },
-    { question: "Do you install and support Huawei routers?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure your WAN, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+    { question: "Do you install and support Huawei routers?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure your WAN, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
   ],
 };
 

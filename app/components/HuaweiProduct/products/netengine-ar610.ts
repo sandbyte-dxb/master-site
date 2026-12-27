@@ -52,7 +52,7 @@ export const netengineAr610: LogitechProductData = {
       { icon: rtIcons.wave, title: "Options", description: "Wi-Fi (AR611W), LTE CAT4/CAT6, 2 x FXS voice." },
       { icon: rtIcons.lock, title: "5G ready", description: "5G uplink through the RU-201." },
       { icon: rtIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: rtIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: rtIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
@@ -108,7 +108,7 @@ export const netengineAr610: LogitechProductData = {
       { question: "Who is the NetEngine AR610 series for?", answer: "Small offices, shops and SOHO sites. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the NetEngine AR610 series a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing routers?", answer: "Yes, from Huawei or another brand. We map your routing, NAT and VPN settings to the new router and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the NetEngine AR610 series, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the NetEngine AR610 series, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
     ],
   },
   relatedData: {

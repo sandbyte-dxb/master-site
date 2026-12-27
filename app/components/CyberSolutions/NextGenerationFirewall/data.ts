@@ -263,7 +263,7 @@ export const data: CyberSolutionContent = {
               icon: "Cloud",
               dark: true,
               title: "Protecting cloud workloads?",
-              text: { text: "Servers and apps in Microsoft Azure need a firewall built for cloud networks." },
+              text: { text: "Servers and apps in Azure, AWS or a private cloud need a firewall built for cloud networks." },
               button: { text: "Cloud firewall solutions", href: "/cloud-firewall" },
             },
           ],

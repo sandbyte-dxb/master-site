@@ -84,7 +84,7 @@ export const fgEnquiry = (o: { page: string; heading: string; highlightLast: num
     tabs: [
       tab("quote", "New firewall", "Request a FortiGate quote", "New firewall", "firewall quote", "model"),
       tab("upgrade", "Upgrade", "Plan your FortiGate upgrade", "Upgrade", "upgrade", "current_model"),
-      tab("renewal", "Licence renewal", "Renew your Fortinet licence", "Licence renewal", "licence renewal", "current_model"),
+      tab("renewal", "License renewal", "Renew your Fortinet license", "License renewal", "license renewal", "current_model"),
       tab("bundle", "Protection bundle", "Get a protection bundle quote", "Protection bundle", "protection bundle", "model"),
       ...(o.fgaas ? [tab("fgaas", "As a service", "Ask about FortiGate as a Service", "FortiGate as a Service", "FortiGate as a Service", "model")] : []),
       tab("expert", "Talk to an expert", "Talk to an expert", "Talk to an expert", "expert consultation"),
@@ -102,7 +102,7 @@ export const fgEnquiry = (o: { page: string; heading: string; highlightLast: num
       { name: "current_model", label: "Current FortiGate model", type: "select", show: ["upgrade", "renewal"], options: FG_CURRENT_MODELS },
       { name: "units", label: "Number of units", type: "number", show: ["upgrade"], placeholder: "1" },
       { name: "serial_numbers", label: "Serial number(s)", type: "text", show: ["renewal"], placeholder: "e.g. FGT60FTK…" },
-      { name: "licence_expiry", label: "Current licence expiry", type: "month", show: ["renewal"] },
+      { name: "licence_expiry", label: "Current license expiry", type: "month", show: ["renewal"] },
       {
         name: "bundle",
         label: "Protection bundle",

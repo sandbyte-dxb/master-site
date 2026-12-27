@@ -511,7 +511,7 @@ export const intercomSystems: CyberSolutionPage = {
           text: "Intercoms can be included in our annual maintenance contract.",
           buttons: [
             { text: "Book a site survey", href: FORM, hideUrl: true },
-            { text: "IT AMC Dubai", href: ROUTES.vist, outline: true },
+            { text: "See maintenance contracts", href: "/it-amc-dubai", outline: true },
           ],
         },
       ],
@@ -556,7 +556,7 @@ export const intercomSystems: CyberSolutionPage = {
           title: "AMC Critical Response",
           description:
             "Intercoms covered by a GS IT annual maintenance contract receive a remote response to critical issues within 10 minutes of being reported.",
-          links: [{ text: "annual maintenance contract", href: ROUTES.vist }],
+          links: [{ text: "annual maintenance contract", href: "/it-amc-dubai" }],
         },
         {
           kicker: "Dubai-Based",
@@ -652,7 +652,7 @@ export const intercomSystems: CyberSolutionPage = {
           answer:
             "We do, for clients under a GS IT annual maintenance contract (AMC), which covers scheduled checks and fault response. Maintenance and ongoing support are not offered outside an AMC. Systems installed by other intercom suppliers in Dubai can be added to a contract after an initial inspection.",
           links: [
-            { text: "annual maintenance contract (AMC)", href: ROUTES.vist },
+            { text: "annual maintenance contract (AMC)", href: "/it-amc-dubai" },
           ],
         },
       ],

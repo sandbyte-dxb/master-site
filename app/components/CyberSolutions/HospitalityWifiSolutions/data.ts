@@ -43,7 +43,7 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
       { value: `${portfolioData.years}+ Years`, desc: "Serving businesses in the UAE" },
       { value: `${portfolioFormatted.clients}+ Clients`, desc: "Across the UAE" },
       { value: "10 Minutes", desc: "Remote critical response for AMC clients" },
-      { value: "24/7", desc: "Remote support" },
+      { value: "Up to 24/7", desc: "Remote support, depending on your plan" },
     ],
     image: { src: `${IMG}/hotel-wifi-hero.webp`, alt: HERO_ALT, width: 1886, height: 834 },
     mobileImage: `${IMG}/hotel-wifi-hero-960.webp`,

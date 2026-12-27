@@ -46,7 +46,7 @@ export const fortiap432FR: LogitechProductData = {
     tag: "What you order",
     heading: "How to buy\n FortiAP 432FR",
     highlightLast: 2,
-    subhead: "Each access point is ordered with FortiCare support. Add FortiGuard or cloud licences only if you need them.",
+    subhead: "Each access point is ordered with FortiCare support. Add FortiGuard or cloud licenses only if you need them.",
     groups: [
       {
         label: "What you order",
@@ -69,11 +69,11 @@ export const fortiap432FR: LogitechProductData = {
           },
           {
             tag: "FortiEdge Cloud",
-            name: "FortiEdge Cloud licence",
+            name: "FortiEdge Cloud license",
             desc: "Only needed if you manage the access point from the cloud.",
             points: ["Optional", "Per access point", "Not needed with FortiGate"],
             enquireLabel: "Enquire about this option",
-            href: fapOptionLink("FortiAP 432FR", "FortiEdge Cloud licence"),
+            href: fapOptionLink("FortiAP 432FR", "FortiEdge Cloud license"),
           },
         ],
       },
@@ -88,7 +88,7 @@ export const fortiap432FR: LogitechProductData = {
       {
         icon: fapIcons.fortigate,
         title: "Managed from your FortiGate",
-        description: "The wireless controller is built into every FortiGate, with no separate controller licence.",
+        description: "The wireless controller is built into every FortiGate, with no separate controller license.",
       },
       {
         icon: fapIcons.secure,
@@ -98,7 +98,7 @@ export const fortiap432FR: LogitechProductData = {
       {
         icon: fapIcons.scan,
         title: "Rogue AP detection",
-        description: "Detects rogue and neighbouring access points so they can be investigated.",
+        description: "Detects rogue and neighboring access points so they can be investigated.",
       },
       {
         icon: fapIcons.fortiswitch,
@@ -123,7 +123,7 @@ export const fortiap432FR: LogitechProductData = {
     highlightLast: 2,
     paragraphs: [
       "Industrial access points are built for harsh and hazardous locations such as plants, oil and gas sites and warehouses. We plan coverage around the site’s safety and access rules.",
-      "GS IT sizes the licence, designs the policies, deploys FortiAP 432FR with your FortiGate and directory, then supports it after go-live.",
+      "GS IT sizes the license, designs the policies, deploys FortiAP 432FR with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
       { value: "Wi-Fi 6", label: "standard" },
@@ -178,11 +178,11 @@ export const fortiap432FR: LogitechProductData = {
       },
       {
         question: "Does the FortiAP 432FR need a FortiGate?",
-        answer: "No, but most customers use one, because every FortiGate has a built-in wireless controller with no extra licence. The FortiAP 432FR can also be managed from FortiEdge Cloud.",
+        answer: "No, but most customers use one, because every FortiGate has a built-in wireless controller with no extra license. The FortiAP 432FR can also be managed from FortiEdge Cloud.",
       },
       {
-        question: "What licences does the FortiAP 432FR need?",
-        answer: "Each access point needs FortiCare support. A FortiEdge Cloud licence is only needed if you manage it from the cloud.",
+        question: "What licenses does the FortiAP 432FR need?",
+        answer: "Each access point needs FortiCare support. A FortiEdge Cloud license is only needed if you manage it from the cloud.",
       },
       {
         question: "How many access points do we need?",
@@ -190,7 +190,7 @@ export const fortiap432FR: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We survey the site, install and configure the access points, then support the Wi-Fi after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We survey the site, install and configure the access points, then support the Wi-Fi after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

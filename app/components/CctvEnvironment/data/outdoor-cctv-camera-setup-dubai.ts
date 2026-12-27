@@ -134,7 +134,7 @@ export const data: EnvPageContent = {
             "text": "Scheduled onsite maintenance to clear dust and check every view, plus 24/7 remote support when a camera goes offline."
           },
           "outcome": {
-            "text": "You get: an annual maintenance contract if you want one.",
+            "text": "You get: an annual maintenance contract, which SIRA requires for regulated sites.",
             "links": [
               {
                 "text": "annual maintenance contract",
@@ -548,7 +548,7 @@ export const data: EnvPageContent = {
       "id": "od-why",
       "head": {
         "tag": "Why GS IT",
-        "heading": "From Site Assessment to 24/7 Monitoring,\n All Under One Team",
+        "heading": "From Site Assessment to 24/7 Support,\n All Under One Team",
         "highlightLast": 4,
         "intro": {
           "text": "A poorly planned outdoor camera setup leaves critical areas unseen. We design every installation around your site and Dubai’s regulations."

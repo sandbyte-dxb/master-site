@@ -27,13 +27,13 @@ export const fortiai: LogitechProductData = {
       { label: "Category", value: "Generative AI assistant" },
       { label: "Also called", value: "FortiAI-Assist" },
       { label: "Works in", value: "FortiManager, FortiAnalyzer, and their cloud editions" },
-      { label: "Licensing", value: "Add-on licence with monthly tokens" },
-      { label: "FortiAnalyzer users", value: "3 FortiAI users per licence" },
+      { label: "Licensing", value: "Add-on license with monthly tokens" },
+      { label: "FortiAnalyzer users", value: "3 FortiAI users per license" },
       { label: "Intelligence", value: "FortiGuard Labs security data" },
     ],
     aboutTitle: "About FortiAI",
     about: [
-      { label: "Investigate", text: "summarises security events, impact and recommended remediation" },
+      { label: "Investigate", text: "summarizes security events, impact and recommended remediation" },
       { label: "Query", text: "writes log queries, reports and event handler rules" },
       { label: "Configure", text: "helps with scripts, VPN setup and IoT device analysis in FortiManager" },
       { label: "Learn", text: "answers product questions and points to the right Fortinet documentation" },
@@ -44,7 +44,7 @@ export const fortiai: LogitechProductData = {
     tag: "Licensing options",
     heading: "How to buy\n FortiAI",
     highlightLast: 1,
-    subhead: "FortiAI is an add-on licence for the FortiManager or FortiAnalyzer you already run, on-premises or in Fortinet’s cloud.",
+    subhead: "FortiAI is an add-on license for the FortiManager or FortiAnalyzer you already run, on-premises or in Fortinet’s cloud.",
     groups: [
       {
         label: "Licensing options",
@@ -113,10 +113,10 @@ export const fortiai: LogitechProductData = {
     highlightLast: 2,
     paragraphs: [
       "FortiAI suits lean IT and security teams that need to get more out of FortiManager and FortiAnalyzer without deep CLI or query skills. It handles the routine steps, so people can focus on decisions.",
-      "GS IT sizes the licence, designs the policies, deploys FortiAI with your FortiGate and directory, then supports it after go-live.",
+      "GS IT sizes the license, designs the policies, deploys FortiAI with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
-      { value: "3", label: "FortiAI users per FortiAnalyzer licence" },
+      { value: "3", label: "FortiAI users per FortiAnalyzer license" },
       { value: "Monthly", label: "token allowance", dark: true },
       { value: "2", label: "products: FortiManager and FortiAnalyzer" },
       { value: "Cloud and on-prem", label: "support" },
@@ -140,7 +140,7 @@ export const fortiai: LogitechProductData = {
         title: "Licensing facts",
         columns: ["Item", "Detail"],
         rows: [
-          { label: "Licence type", values: ["Add-on to FortiManager or FortiAnalyzer"] },
+          { label: "License type", values: ["Add-on to FortiManager or FortiAnalyzer"] },
           { label: "Users", values: ["3 FortiAI users on FortiAnalyzer"] },
           { label: "Usage", values: ["Monthly token entitlement shared by all FortiAI users"] },
           { label: "Who can use it", values: ["Local administrators enabled as FortiAI users"] },
@@ -157,15 +157,15 @@ export const fortiai: LogitechProductData = {
     faqData: [
       {
         question: "What can FortiAI do?",
-        answer: "In FortiAnalyzer it summarises incidents, suggests remediation and writes queries, reports and event handler rules. In FortiManager it helps with scripts, VPN configuration and IoT device troubleshooting.",
+        answer: "In FortiAnalyzer it summarizes incidents, suggests remediation and writes queries, reports and event handler rules. In FortiManager it helps with scripts, VPN configuration and IoT device troubleshooting.",
       },
       {
         question: "How is it licensed?",
-        answer: "As an add-on to FortiManager or FortiAnalyzer. The licence includes a monthly token allowance shared by all FortiAI users. On FortiAnalyzer, it covers three FortiAI users.",
+        answer: "As an add-on to FortiManager or FortiAnalyzer. The license includes a monthly token allowance shared by all FortiAI users. On FortiAnalyzer, it covers three FortiAI users.",
       },
       {
         question: "Does it work with FortiManager Cloud and FortiAnalyzer Cloud?",
-        answer: "Yes. Both cloud editions support FortiAI once the licence is registered on FortiCloud.",
+        answer: "Yes. Both cloud editions support FortiAI once the license is registered on FortiCloud.",
       },
       {
         question: "Who can use it?",
@@ -177,7 +177,7 @@ export const fortiai: LogitechProductData = {
       },
       {
         question: "Do you set it up and train our team?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We license and enable FortiAI, set up users and show your team how to use it day to day. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We license and enable FortiAI, set up users and show your team how to use it day to day. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

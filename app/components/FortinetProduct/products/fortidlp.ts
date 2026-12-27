@@ -34,7 +34,7 @@ export const fortidlp: LogitechProductData = {
     about: [
       { label: "Track", text: "Secure Data Flow follows data from its source, even when copied or changed" },
       { label: "Detect", text: "insider risk activity is sequenced and scored automatically" },
-      { label: "Control", text: "log, coach, require acknowledgement, block or isolate the endpoint" },
+      { label: "Control", text: "log, coach, require acknowledgment, block or isolate the endpoint" },
       { label: "Educate", text: "users learn in the moment, when they try something risky" },
     ],
     buttons: epsHeroButtons("FortiDLP"),
@@ -59,8 +59,8 @@ export const fortidlp: LogitechProductData = {
           {
             tag: "Insider risk",
             name: "Insider risk management",
-            desc: "Spots risky behaviour, such as a leaver copying files, and scores it.",
-            points: ["Activity sequencing", "MITRE insider TTP mapping", "Prioritised investigations"],
+            desc: "Spots risky behavior, such as a leaver copying files, and scores it.",
+            points: ["Activity sequencing", "MITRE insider TTP mapping", "Prioritized investigations"],
             enquireLabel: "Enquire about this option",
             href: epsOptionLink("Insider risk management", "Insider risk"),
           },
@@ -105,7 +105,7 @@ export const fortidlp: LogitechProductData = {
       {
         icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>",
         title: "Graduated actions",
-        description: "Log, require acknowledgement, block a transfer, or isolate or lock the endpoint.",
+        description: "Log, require acknowledgment, block a transfer, or isolate or lock the endpoint.",
       },
       {
         icon: "<path d=\"M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>",
@@ -119,8 +119,8 @@ export const fortidlp: LogitechProductData = {
     heading: "Where FortiDLP\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "FortiDLP suits organisations that hold client, financial or personal data and need to know where it goes, without a long data classification project first. It protects from day one, then sharpens as it learns your data flows.",
-      "GS IT sizes the licence, designs the policies, deploys FortiDLP with your FortiGate and directory, then supports it after go-live.",
+      "FortiDLP suits organizations that hold client, financial or personal data and need to know where it goes, without a long data classification project first. It protects from day one, then sharpens as it learns your data flows.",
+      "GS IT sizes the license, designs the policies, deploys FortiDLP with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
       { value: "4", label: "capabilities in one agent" },
@@ -140,7 +140,7 @@ export const fortidlp: LogitechProductData = {
         columns: ["Area", "What it does"],
         rows: [
           { label: "Data loss prevention", values: ["Tracks and controls sensitive data across endpoints and egress points"] },
-          { label: "Insider risk management", values: ["Detects, sequences and scores risky user behaviour"] },
+          { label: "Insider risk management", values: ["Detects, sequences and scores risky user behavior"] },
           { label: "SaaS data security", values: ["Visibility of sanctioned and unsanctioned SaaS use, ingress and egress"] },
           { label: "Risk-informed user education", values: ["Coaches users at the moment of risk"] },
         ],
@@ -150,7 +150,7 @@ export const fortidlp: LogitechProductData = {
         columns: ["Action", "Use it for"],
         rows: [
           { label: "Log activity", values: ["Visibility and investigation"] },
-          { label: "Require acknowledgement", values: ["Coaching users on borderline actions"] },
+          { label: "Require acknowledgment", values: ["Coaching users on borderline actions"] },
           { label: "Block transfer", values: ["Sensitive data leaving through the wrong channel"] },
           { label: "Isolate or lock the endpoint", values: ["Confirmed high-risk activity"] },
         ],
@@ -169,7 +169,7 @@ export const fortidlp: LogitechProductData = {
       },
       {
         question: "Does it block ChatGPT and other GenAI tools?",
-        answer: "It does not have to. FortiDLP lets staff use public GenAI tools while watching what data goes into them, so it can warn, ask for acknowledgement or block when sensitive information is involved.",
+        answer: "It does not have to. FortiDLP lets staff use public GenAI tools while watching what data goes into them, so it can warn, ask for acknowledgment or block when sensitive information is involved.",
       },
       {
         question: "Does it work when staff are off the network?",
@@ -185,7 +185,7 @@ export const fortidlp: LogitechProductData = {
       },
       {
         question: "Do you deploy and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We deploy the agent, start in monitoring mode, tune policies with your team and support FortiDLP after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We deploy the agent, start in monitoring mode, tune policies with your team and support FortiDLP after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

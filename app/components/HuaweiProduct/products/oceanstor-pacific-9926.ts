@@ -49,14 +49,14 @@ export const oceanstorPacific9926: LogitechProductData = {
       { icon: stIcons.segments, title: "Fast rebuild", description: "1 TB rebuilt in 10 minutes." },
       { icon: stIcons.chart, title: "More with compression", description: "About 4 PB per node at 2:1, per Huawei." },
       { icon: stIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
     tag: "Overview",
     heading: "Where the Pacific 9926\n fits best",
     highlightLast: 2,
-    paragraphs: ["The Pacific 9926 puts flash where businesses used to put disk: data lakes, archives and backup copies. It packs petabytes into 2U at low power, which saves rack space and running costs in UAE data centres.", "GS IT sizes the right model, installs and configures it, then supports it after go-live."],
+    paragraphs: ["The Pacific 9926 puts flash where businesses used to put disk: data lakes, archives and backup copies. It packs petabytes into 2U at low power, which saves rack space and running costs in UAE data centers.", "GS IT sizes the right model, installs and configures it, then supports it after go-live."],
     facts: [
       { value: "2.2 PB", label: "raw per 2U node" },
       { value: "0.25 W", label: "per TB", dark: true },
@@ -105,7 +105,7 @@ export const oceanstorPacific9926: LogitechProductData = {
       { question: "Who is the OceanStor Pacific 9926 for?", answer: "Businesses with large data lakes, archives or backup copies that want flash density at low power. We confirm the model after reviewing your capacity, workloads and growth." },
       { question: "Is the OceanStor Pacific 9926 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing storage?", answer: "Yes, from Huawei or another brand. We plan the migration around your applications, move the data and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor Pacific 9926, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor Pacific 9926, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
     ],
   },
   relatedData: {

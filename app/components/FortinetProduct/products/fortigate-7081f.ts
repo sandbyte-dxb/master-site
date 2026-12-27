@@ -14,7 +14,7 @@ export const fortigate7081F: LogitechProductData = {
     title: "FortiGate 7081F Next-Generation Firewall in Dubai | GS IT",
     description: "FortiGate 7081F from GS IT, a Fortinet Authorized Partner in Dubai. 312 Gbps threat protection, 1.89 Tbps firewall. Get sizing, installation and support.",
     ogTitle: "FortiGate 7081F Next-Generation Firewall in Dubai | GS IT",
-    ogDescription: "A chassis firewall that scales by adding blades, for large SD-WAN hubs, data centres and service providers.",
+    ogDescription: "A chassis firewall that scales by adding blades, for large SD-WAN hubs, data centers and service providers.",
   },
   name: "FortiGate 7081F",
   image: `${IMG}/fortigate-7081f-card.webp`,
@@ -26,7 +26,7 @@ export const fortigate7081F: LogitechProductData = {
     tag: "Fortinet chassis firewall",
     heading: "FortiGate\n 7081F",
     highlightLast: 1,
-    description: "A chassis firewall that scales by adding blades, for large SD-WAN hubs, data centres and service providers.",
+    description: "A chassis firewall that scales by adding blades, for large SD-WAN hubs, data centers and service providers.",
     pills: ["8-slot chassis", "NP7 and CP9"],
     meta: [
       { label: "Brand", value: "Fortinet" },
@@ -79,7 +79,7 @@ export const fortigate7081F: LogitechProductData = {
     tag: "Features",
     heading: "Security that keeps pace\n with your network",
     highlightLast: 3,
-    subhead: "The 7081F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data centre.",
+    subhead: "The 7081F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data center.",
     data: [
       {
         icon: fgIcons.chip,
@@ -94,7 +94,7 @@ export const fortigate7081F: LogitechProductData = {
       {
         icon: fgIcons.segments,
         title: "Internal segmentation",
-        description: "Separate server zones and business units inside the data centre, so one breach cannot spread freely.",
+        description: "Separate server zones and business units inside the data center, so one breach cannot spread freely.",
       },
       {
         icon: fgIcons.lock,
@@ -211,7 +211,7 @@ export const fortigate7081F: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 7081F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 7081F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -223,9 +223,9 @@ export const fortigate7081F: LogitechProductData = {
     linkLabel: "View product",
     columns: 3,
     items: [
-      { title: "FortiGate 4400F", text: "Data centre · 75 Gbps threat protection", image: `${IMG}/fortigate-4400f-card.webp`, href: `${FG_STORE}/fortigate-4400f` },
-      { title: "FortiGate 4800F", text: "Data centre · 75 Gbps threat protection", image: `${IMG}/fortigate-4800f-card.webp`, href: `${FG_STORE}/fortigate-4800f` },
-      { title: "FortiGate 7121F", text: "Data centre · 520 Gbps threat protection", image: `${IMG}/fortigate-7121f-card.webp`, href: `${FG_STORE}/fortigate-7121f` },
+      { title: "FortiGate 4400F", text: "Data center · 75 Gbps threat protection", image: `${IMG}/fortigate-4400f-card.webp`, href: `${FG_STORE}/fortigate-4400f` },
+      { title: "FortiGate 4800F", text: "Data center · 75 Gbps threat protection", image: `${IMG}/fortigate-4800f-card.webp`, href: `${FG_STORE}/fortigate-4800f` },
+      { title: "FortiGate 7121F", text: "Data center · 520 Gbps threat protection", image: `${IMG}/fortigate-7121f-card.webp`, href: `${FG_STORE}/fortigate-7121f` },
     ],
   },
   enquiryTabs: fgEnquiry({

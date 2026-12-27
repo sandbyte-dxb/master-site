@@ -14,7 +14,7 @@ export const fortigate1800F: LogitechProductData = {
     title: "FortiGate 1800F Next-Generation Firewall in Dubai | GS IT",
     description: "FortiGate 1800F from GS IT, a Fortinet Authorized Partner in Dubai. 15 Gbps threat protection, 198 Gbps firewall. Get sizing, installation and support.",
     ogTitle: "FortiGate 1800F Next-Generation Firewall in Dubai | GS IT",
-    ogDescription: "A 2RU firewall for the data centre edge and internal segmentation, with 100GE ports.",
+    ogDescription: "A 2RU firewall for the data center edge and internal segmentation, with 100GE ports.",
   },
   name: "FortiGate 1800F",
   image: `${IMG}/fortigate-1800f-card.webp`,
@@ -23,10 +23,10 @@ export const fortigate1800F: LogitechProductData = {
     crumbs: fgCrumbs("FortiGate 1800F"),
     gallery: [{ src: `${IMG}/fortigate-1800f-card.webp`, alt: "FortiGate 1800F next-generation firewall" }],
     badge: fgBadge,
-    tag: "Fortinet data centre firewall",
+    tag: "Fortinet data center firewall",
     heading: "FortiGate\n 1800F",
     highlightLast: 1,
-    description: "A 2RU firewall for the data centre edge and internal segmentation, with 100GE ports.",
+    description: "A 2RU firewall for the data center edge and internal segmentation, with 100GE ports.",
     pills: ["NP7 and CP9", "100GE ports"],
     meta: [
       { label: "Brand", value: "Fortinet" },
@@ -41,7 +41,7 @@ export const fortigate1800F: LogitechProductData = {
     about: [
       { label: "Firewall", text: "198 Gbps with NP7 acceleration" },
       { label: "100GE", text: "4x 100GE QSFP28 and 12x 25GE SFP28" },
-      { label: "Hyperscale option", text: "up to 40 million sessions with the Hyperscale licence" },
+      { label: "Hyperscale option", text: "up to 40 million sessions with the Hyperscale license" },
       { label: "Local logs", text: "the 1801F adds 2x 960 GB NVMe SSD" },
     ],
     buttons: fgHeroButtons("FortiGate 1800F"),
@@ -79,7 +79,7 @@ export const fortigate1800F: LogitechProductData = {
     tag: "Features",
     heading: "Security that keeps pace\n with your network",
     highlightLast: 3,
-    subhead: "The 1800F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data centre.",
+    subhead: "The 1800F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data center.",
     data: [
       {
         icon: fgIcons.chip,
@@ -94,12 +94,12 @@ export const fortigate1800F: LogitechProductData = {
       {
         icon: fgIcons.segments,
         title: "Internal segmentation",
-        description: "Separate server zones and business units inside the data centre, so one breach cannot spread freely.",
+        description: "Separate server zones and business units inside the data center, so one breach cannot spread freely.",
       },
       {
         icon: fgIcons.bars,
         title: "Hyperscale firewall",
-        description: "An optional Hyperscale licence raises session capacity and connection rates for service provider scale.",
+        description: "An optional Hyperscale license raises session capacity and connection rates for service provider scale.",
       },
       {
         icon: fgIcons.fabric,
@@ -118,7 +118,7 @@ export const fortigate1800F: LogitechProductData = {
     heading: "Where the 1800F\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "The 1800F is the entry point to Fortinet's data centre range. It separates server zones and protects the data centre edge, with 100GE ports for a modern spine.",
+      "The 1800F is the entry point to Fortinet's data center range. It separates server zones and protects the data center edge, with 100GE ports for a modern spine.",
       "GS IT sizes the right model and FortiGuard bundle, migrates your existing rules, then installs and supports the firewall after go-live.",
     ],
     facts: [
@@ -145,8 +145,8 @@ export const fortigate1800F: LogitechProductData = {
             { label: "Firewall throughput (1518 / 512 / 64 byte UDP)", value: "198 / 197 / 140 Gbps" },
             { label: "Firewall latency (64 byte UDP)", value: "3.22 μs" },
             { label: "Firewall throughput (packets per second)", value: "210 Mpps" },
-            { label: "Concurrent sessions (TCP)", value: "12 million (40 million with Hyperscale licence)" },
-            { label: "New sessions per second (TCP)", value: "750,000 (2 million with Hyperscale licence)" },
+            { label: "Concurrent sessions (TCP)", value: "12 million (40 million with Hyperscale license)" },
+            { label: "New sessions per second (TCP)", value: "750,000 (2 million with Hyperscale license)" },
             { label: "Firewall policies", value: "100,000" },
             { label: "IPsec VPN throughput (512 byte)", value: "55 Gbps" },
             { label: "Gateway-to-gateway IPsec VPN tunnels", value: "20,000" },
@@ -212,7 +212,7 @@ export const fortigate1800F: LogitechProductData = {
     faqData: [
       {
         question: "Who is the FortiGate 1800F for?",
-        answer: "It suits data centre edges and internal segmentation. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
+        answer: "It suits data center edges and internal segmentation. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
       },
       {
         question: "Does the FortiGate 1800F replace the FortiGate 1000F?",
@@ -232,7 +232,7 @@ export const fortigate1800F: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 1800F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 1800F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -246,7 +246,7 @@ export const fortigate1800F: LogitechProductData = {
     items: [
       { title: "FortiGate 400G", text: "Campus and enterprise edge · 13 Gbps threat protection", image: `${IMG}/fortigate-400g-card.webp`, href: `${FG_STORE}/fortigate-400g` },
       { title: "FortiGate 900G", text: "Campus and enterprise edge · 30 Gbps threat protection", image: `${IMG}/fortigate-900g-card.webp`, href: `${FG_STORE}/fortigate-900g` },
-      { title: "FortiGate 2600F", text: "Data centre · 25 Gbps threat protection", image: `${IMG}/fortigate-2600f-card.webp`, href: `${FG_STORE}/fortigate-2600f` },
+      { title: "FortiGate 2600F", text: "Data center · 25 Gbps threat protection", image: `${IMG}/fortigate-2600f-card.webp`, href: `${FG_STORE}/fortigate-2600f` },
     ],
   },
   enquiryTabs: fgEnquiry({

@@ -14,7 +14,7 @@ export const merakiMx85: LogitechProductData = {
   seo: {
     title: "Buy Cisco Meraki MX85 in Dubai | GS IT",
     description:
-      "Buy the Cisco Meraki MX85 in Dubai: rack-mount security and SD-WAN with SFP fibre for branches with up to 250 users.",
+      "Buy the Cisco Meraki MX85 in Dubai: rack-mount security and SD-WAN with SFP fiber for branches with up to 250 users.",
     ogTitle: "Cisco Meraki MX85 Security Appliance in Dubai | GS IT",
     ogDescription:
       "Cisco Meraki MX85 1U security and SD-WAN for small to medium branches in the UAE, supplied, installed and supported by GS IT.",
@@ -52,7 +52,7 @@ export const merakiMx85: LogitechProductData = {
     aboutTitle: "About this series",
     about: [
       { label: "Sized for medium branches", text: "Meraki recommends it for branches with up to 250 users" },
-      { label: "Fibre on WAN and LAN", text: "2 SFP WAN and 2 SFP LAN ports" },
+      { label: "Fiber on WAN and LAN", text: "2 SFP WAN and 2 SFP LAN ports" },
       { label: "More VPN tunnels", text: "up to 200 site-to-site tunnels" },
       { label: "Powers a cellular gateway", text: "PoE+ on WAN port 4" },
     ],
@@ -61,14 +61,14 @@ export const merakiMx85: LogitechProductData = {
   },
   modelsData: {
     tag: "Models",
-    heading: "MX85 licence editions\n for medium branches",
+    heading: "MX85 license editions\n for medium branches",
     highlightLast: 3,
-    subhead: "The hardware is the same; the licence edition decides which features run.",
+    subhead: "The hardware is the same; the license edition decides which features run.",
     groups: [
       {
-        label: "Licence editions",
-        title: "Meraki MX85 licence editions",
-        description: "The hardware is the same; the licence decides which features run.",
+        label: "License editions",
+        title: "Meraki MX85 license editions",
+        description: "The hardware is the same; the license decides which features run.",
         models: [
           {
             name: "Enterprise",
@@ -136,8 +136,8 @@ export const merakiMx85: LogitechProductData = {
     heading: "Rack-mount security\n for growing branches",
     highlightLast: 3,
     paragraphs: [
-      "The MX85 moves Meraki security into the rack, with fibre on both WAN and LAN and more VPN tunnels for hub-and-spoke designs.",
-      "GS IT sizes the right licence edition, then installs, configures and supports it after go-live.",
+      "The MX85 moves Meraki security into the rack, with fiber on both WAN and LAN and more VPN tunnels for hub-and-spoke designs.",
+      "GS IT sizes the right license edition, then installs, configures and supports it after go-live.",
     ],
     facts: [
       { value: "1 Gbps", label: "firewall throughput" },
@@ -214,25 +214,25 @@ export const merakiMx85: LogitechProductData = {
       {
         question: "Should we choose the MX75 or MX85?",
         answer:
-          "Both deliver 1 Gbps of firewall throughput. The MX85 adds rack mounting, SFP fibre on LAN, internal power and up to 200 VPN tunnels.",
+          "Both deliver 1 Gbps of firewall throughput. The MX85 adds rack mounting, SFP fiber on LAN, internal power and up to 200 VPN tunnels.",
       },
       {
         question: "How many people can it support?",
         answer: "Meraki recommends the MX85 for branches with up to 250 users. For more, the MX95 covers up to 500.",
       },
       {
-        question: "What licence does it need?",
+        question: "What license does it need?",
         answer:
-          "Every MX needs an active Meraki licence to run. Enterprise covers firewall, SD-WAN and VPN. Advanced Security adds intrusion prevention, malware protection and content filtering. Secure SD-WAN Plus adds internet and application health monitoring.",
+          "Every MX needs an active Meraki license to run. Enterprise covers firewall, SD-WAN and VPN. Advanced Security adds intrusion prevention, malware protection and content filtering. Secure SD-WAN Plus adds internet and application health monitoring.",
       },
       {
         question: "Can we use all four WAN ports at once?",
-        answer: "Up to two WAN links are active at the same time. The extra ports let you choose fibre or copper.",
+        answer: "Up to two WAN links are active at the same time. The extra ports let you choose fiber or copper.",
       },
       {
         question: "Do you install and support it?",
         answer:
-          "Yes. GS IT is a Cisco partner. We stage and configure the router, cut over outside working hours, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+          "Yes. GS IT is a Cisco partner. We stage and configure the router, cut over outside working hours, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

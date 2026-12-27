@@ -35,7 +35,7 @@ export const fortigateCloud: LogitechProductData = {
     about: [
       { label: "Provision", text: "zero-touch setup for new FortiGates from the cloud" },
       { label: "Manage", text: "central configuration, backup and restore" },
-      { label: "Analyse", text: "security analytics and pre-built reports" },
+      { label: "Analyze", text: "security analytics and pre-built reports" },
       { label: "Retain", text: "one year of hosted logs with a subscription" },
     ],
     buttons: mgaHeroButtons("FortiGate Cloud"),
@@ -121,7 +121,7 @@ export const fortigateCloud: LogitechProductData = {
     highlightLast: 2,
     paragraphs: [
       "FortiGate Cloud suits small businesses and branch offices running entry and mid-range FortiGates. It gives them management, reporting and a year of logs without buying or running FortiManager and FortiAnalyzer.",
-      "GS IT sizes the licence, designs the policies, deploys FortiGate Cloud with your FortiGate and directory, then supports it after go-live.",
+      "GS IT sizes the license, designs the policies, deploys FortiGate Cloud with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
       { value: "1 year", label: "hosted log retention" },
@@ -184,7 +184,7 @@ export const fortigateCloud: LogitechProductData = {
       },
       {
         question: "Do you set it up and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We register your FortiGates, set up reports and alerts, and support FortiGate Cloud as part of your FortiGate service. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We register your FortiGates, set up reports and alerts, and support FortiGate Cloud as part of your FortiGate service. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

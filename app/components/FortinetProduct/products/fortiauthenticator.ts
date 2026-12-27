@@ -44,7 +44,7 @@ export const fortiauthenticator: LogitechProductData = {
     tag: "Licensing options",
     heading: "How to buy\n FortiAuthenticator",
     highlightLast: 1,
-    subhead: "FortiAuthenticator runs as a VM or on a hardware appliance. The VM can be bought as a subscription or as a perpetual licence with user upgrades.",
+    subhead: "FortiAuthenticator runs as a VM or on a hardware appliance. The VM can be bought as a subscription or as a perpetual license with user upgrades.",
     groups: [
       {
         label: "Licensing options",
@@ -59,11 +59,11 @@ export const fortiauthenticator: LogitechProductData = {
           },
           {
             tag: "FAC-VM",
-            name: "VM perpetual licence",
-            desc: "Base VM licence with stackable user upgrades, plus FortiCare by user tier.",
+            name: "VM perpetual license",
+            desc: "Base VM license with stackable user upgrades, plus FortiCare by user tier.",
             points: ["Upgrades: FAC-VM-100-UG, 1000-UG, 10000-UG", "FortiCare tiers from 1 to 500 users", "Runs on common hypervisors and clouds"],
             enquireLabel: "Enquire about this option",
-            href: ztaOptionLink("VM perpetual licence", "FAC-VM"),
+            href: ztaOptionLink("VM perpetual license", "FAC-VM"),
           },
           {
             tag: "FAC hardware",
@@ -106,7 +106,7 @@ export const fortiauthenticator: LogitechProductData = {
       {
         icon: "<circle cx=\"12\" cy=\"9\" r=\"5\"/><path d=\"M9 13.5L8 21l4-2 4 2-1-7.5\"/>",
         title: "Certificate authority",
-        description: "Issue and manage certificates for VPN and Wi-Fi, with SCEP enrolment.",
+        description: "Issue and manage certificates for VPN and Wi-Fi, with SCEP enrollment.",
       },
       {
         icon: "<circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4 21c1-4 4-6 8-6s7 2 8 6\"/>",
@@ -120,8 +120,8 @@ export const fortiauthenticator: LogitechProductData = {
     heading: "Where FortiAuthenticator\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "FortiAuthenticator suits organisations that want one place to control sign-in across the network and their apps, without a separate cloud identity subscription. It sits alongside Active Directory or Entra ID and adds MFA, SSO and certificates on top.",
-      "GS IT sizes the licence, designs the policies, deploys FortiAuthenticator with your FortiGate and directory, then supports it after go-live.",
+      "FortiAuthenticator suits organizations that want one place to control sign-in across the network and their apps, without a separate cloud identity subscription. It sits alongside Active Directory or Entra ID and adds MFA, SSO and certificates on top.",
+      "GS IT sizes the license, designs the policies, deploys FortiAuthenticator with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
       { value: "MFA", label: "push, OTP, SMS, email and FIDO2" },
@@ -137,7 +137,7 @@ export const fortiauthenticator: LogitechProductData = {
     subhead: "Key licensing and sizing details. Need help reading them? Ask us.",
     tables: [
       {
-        title: "VM capacity by licence",
+        title: "VM capacity by license",
         columns: ["Capacity", "Base VM", "100-user upgrade", "1,000-user upgrade", "10,000-user upgrade", "100,000-user upgrade"],
         mobileLayout: { columnWidths: ["28%", "14.4%", "14.4%", "14.4%", "14.4%", "14.4%"], minWidth: 720, freezeFirst: true },
         rows: [
@@ -156,8 +156,8 @@ export const fortiauthenticator: LogitechProductData = {
     highlightLast: 2,
     faqData: [
       {
-        question: "Subscription or perpetual VM licence?",
-        answer: "From FortiAuthenticator 8.0, the VM can be licensed as a subscription by user tier, with FortiCare Elite included. The perpetual option is a base VM licence with stackable user upgrades and FortiCare bought by user tier. We price both.",
+        question: "Subscription or perpetual VM license?",
+        answer: "From FortiAuthenticator 8.0, the VM can be licensed as a subscription by user tier, with FortiCare Elite included. The perpetual option is a base VM license with stackable user upgrades and FortiCare bought by user tier. We price both.",
       },
       {
         question: "Does FortiAuthenticator replace Active Directory?",
@@ -177,7 +177,7 @@ export const fortiauthenticator: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We integrate FortiAuthenticator with your directory, FortiGate and apps, enrol users in phases and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We integrate FortiAuthenticator with your directory, FortiGate and apps, enroll users in phases and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -199,7 +199,7 @@ export const fortiauthenticator: LogitechProductData = {
     product: "FortiAuthenticator",
     heading: "Get a quote\n for FortiAuthenticator",
     highlightLast: 2,
-    products: ["FortiAuthenticator", "VM subscription, 100 to 999 users", "VM perpetual licence", "FortiAuthenticator appliance"],
+    products: ["FortiAuthenticator", "VM subscription, 100 to 999 users", "VM perpetual license", "FortiAuthenticator appliance"],
   }),
   footNote: ztaFootNote("FortiAuthenticator"),
 };

@@ -179,7 +179,7 @@ export const servicesData = {
     {
       icon: "Headphones",
       title: "Support after go-live",
-      description: "Firmware updates, remote monitoring, user handover and a 15-minute response on critical issues for clients on a support agreement.",
+      description: "Firmware updates, remote monitoring, user handover and a 10-minute remote response on critical issues for clients on a support agreement.",
     },
   ],
 };
@@ -233,7 +233,7 @@ export const procedureData = {
     { title: "Site survey", text: "Space size, ceiling, acoustics, network and how each zone is used." },
     { title: "On-site demo", text: "A working Bose Professional setup in your own space.", highlight: true },
     { title: "Proposal", text: "System design per zone, scope and timeline, agreed with you first." },
-    { title: "Install and programme", text: "Cabling, mounting, ControlSpace programming, network setup and tuning." },
+    { title: "Install and program", text: "Cabling, mounting, ControlSpace programming, network setup and tuning." },
     { title: "Handover and support", text: "System tests, user walkthrough, documentation and ongoing support." },
   ],
 };
@@ -246,7 +246,7 @@ export const whyData = {
     "A Bose Professional system depends on the network, the room, the meeting platform and the people using it. We support all four, so a fault has one owner.",
   data: [
     { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
-    { value: "15 min", title: "Critical response", text: "Response time on critical issues under our support agreements." },
+    { value: "10 min", title: "Critical remote response", text: "Remote response time on critical issues under our support agreements." },
     { value: `${portfolioData.employees}+`, title: "Specialists in-house", text: "Separate teams for AV installation, programming and network." },
   ],
 };
@@ -259,7 +259,7 @@ export const faqHeaderData = {
     {
       question: "Is GS IT an authorized Bose Professional reseller in Dubai?",
       answer:
-        "Yes. GS IT is an authorized Bose Professional (802 LABS) reseller and certified partner in the UAE. We supply genuine Bose Professional products with manufacturer warranty, and we design, install, programme and support the systems we deliver.",
+        "Yes. GS IT is an authorized Bose Professional (802 LABS) reseller and certified partner in the UAE. We supply genuine Bose Professional products with manufacturer warranty, and we design, install, program and support the systems we deliver.",
     },
     {
       question: "Which Bose Professional system is right for my space?",

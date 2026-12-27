@@ -81,7 +81,7 @@ export const fortigate900G: LogitechProductData = {
     tag: "Features",
     heading: "Security that keeps pace\n with your network",
     highlightLast: 3,
-    subhead: "The 900G runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data centre.",
+    subhead: "The 900G runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data center.",
     data: [
       {
         icon: fgIcons.chip,
@@ -120,7 +120,7 @@ export const fortigate900G: LogitechProductData = {
     heading: "Where the 900G\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "The 900G puts data centre class inspection into a 1RU unit. It suits large campuses that need high threat protection at the edge without the rack space of a 2RU firewall.",
+      "The 900G puts data center class inspection into a 1RU unit. It suits large campuses that need high threat protection at the edge without the rack space of a 2RU firewall.",
       "GS IT sizes the right model and FortiGuard bundle, migrates your existing rules, then installs and supports the firewall after go-live.",
     ],
     facts: [
@@ -233,7 +233,7 @@ export const fortigate900G: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 900G, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 900G, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -247,7 +247,7 @@ export const fortigate900G: LogitechProductData = {
     items: [
       { title: "FortiGate 200G", text: "Campus and enterprise edge · 6 Gbps threat protection", image: `${IMG}/fortigate-200g-card.webp`, href: `${FG_STORE}/fortigate-200g` },
       { title: "FortiGate 400G", text: "Campus and enterprise edge · 13 Gbps threat protection", image: `${IMG}/fortigate-400g-card.webp`, href: `${FG_STORE}/fortigate-400g` },
-      { title: "FortiGate 1800F", text: "Data centre · 15 Gbps threat protection", image: `${IMG}/fortigate-1800f-card.webp`, href: `${FG_STORE}/fortigate-1800f` },
+      { title: "FortiGate 1800F", text: "Data center · 15 Gbps threat protection", image: `${IMG}/fortigate-1800f-card.webp`, href: `${FG_STORE}/fortigate-1800f` },
     ],
   },
   enquiryTabs: fgEnquiry({

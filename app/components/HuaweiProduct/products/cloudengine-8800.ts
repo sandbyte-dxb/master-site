@@ -9,7 +9,7 @@ const DATASHEET = { text: "Download the CloudEngine 8800 datasheet (PDF)", href:
 // Generated from huawei-network-switches/cloudengine-8800/index.html
 export const cloudengine8800: LogitechProductData = {
   slug: "cloudengine-8800",
-  seo: { title: "Huawei CloudEngine 8800 in Dubai | Switches | GS IT", description: "CloudEngine 8800 from GS IT, a Huawei partner in Dubai. Data centre switches for spine and aggregation, with ports from 10GE to 400GE." },
+  seo: { title: "Huawei CloudEngine 8800 in Dubai | Switches | GS IT", description: "CloudEngine 8800 from GS IT, a Huawei partner in Dubai. Data center switches for spine and aggregation, with ports from 10GE to 400GE." },
   name: "Huawei CloudEngine 8800",
   image: `${IMG}/data-centre-switches.webp`,
   quals: swQuals,
@@ -19,17 +19,17 @@ export const cloudengine8800: LogitechProductData = {
       { src: `${IMG}/data-centre-switches.webp`, alt: "Huawei CloudEngine 8800" },
     ],
     badge: huaweiBadge,
-    tag: "Huawei data centre switch",
+    tag: "Huawei data center switch",
     heading: "CloudEngine\n 8800",
     highlightLast: 1,
-    description: "Data centre switches for spine and aggregation, with ports from 10GE to 400GE.",
+    description: "Data center switches for spine and aggregation, with ports from 10GE to 400GE.",
     pills: ["Up to 400GE", "VXLAN and BGP EVPN"],
     meta: [
       { label: "Brand", value: "Huawei" },
       { label: "Series", value: "CloudEngine 8800" },
-      { label: "Role", value: "Data centre spine and aggregation" },
+      { label: "Role", value: "Data center spine and aggregation" },
       { label: "Example model", value: "CE8855H: 32 x 100GE, 8 x 400GE" },
-      { label: "Virtualisation", value: "VXLAN, BGP EVPN" },
+      { label: "Virtualization", value: "VXLAN, BGP EVPN" },
       { label: "Reliability", value: "M-LAG" },
     ],
     aboutTitle: "About this series",
@@ -52,14 +52,14 @@ export const cloudengine8800: LogitechProductData = {
       { icon: swIcons.lock, title: "Fabric features", description: "VXLAN with BGP EVPN." },
       { icon: swIcons.chart, title: "One family", description: "Works with CloudEngine 16800, 6800 and 5800." },
       { icon: swIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: swIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: swIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
     tag: "Overview",
     heading: "Where the 8800\n fits best",
     highlightLast: 2,
-    paragraphs: ["The CloudEngine 8800 sits at the spine or aggregation layer of a data centre, connecting leaf switches to the core at 100GE and 400GE. It runs the same fabric features as the rest of the CloudEngine data centre family.", "GS IT sizes the right model, installs and configures it, then supports it after go-live."],
+    paragraphs: ["The CloudEngine 8800 sits at the spine or aggregation layer of a data center, connecting leaf switches to the core at 100GE and 400GE. It runs the same fabric features as the rest of the CloudEngine data center family.", "GS IT sizes the right model, installs and configures it, then supports it after go-live."],
     facts: [
       { value: "400GE", label: "ports" },
       { value: "64 x 100GE", label: "on CE8850-64CQ", dark: true },
@@ -87,7 +87,7 @@ export const cloudengine8800: LogitechProductData = {
           title: "Features",
           open: true,
           rows: [
-            { label: "Virtualisation", value: "VXLAN, BGP EVPN" },
+            { label: "Virtualization", value: "VXLAN, BGP EVPN" },
             { label: "Reliability", value: "M-LAG" },
             { label: "Family", value: "CloudEngine 16800, 6800, 5800" },
           ],
@@ -105,7 +105,7 @@ export const cloudengine8800: LogitechProductData = {
           ],
         },
         {
-          title: "Data centre features",
+          title: "Data center features",
           open: true,
           rows: [
             { label: "Overlay", value: "VXLAN routing and bridging, BGP EVPN" },
@@ -123,10 +123,10 @@ export const cloudengine8800: LogitechProductData = {
     heading: "CloudEngine 8800\n questions answered",
     highlightLast: 2,
     faqData: [
-      { question: "Who is the CloudEngine 8800 for?", answer: "Server rooms and data centres building a leaf-spine fabric. We confirm the model after reviewing your site, users and requirements." },
+      { question: "Who is the CloudEngine 8800 for?", answer: "Server rooms and data centers building a leaf-spine fabric. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the CloudEngine 8800 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing switches?", answer: "Yes, from Huawei or another brand. We map every port and VLAN to the new switches and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the CloudEngine 8800, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the CloudEngine 8800, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
     ],
   },
   relatedData: {

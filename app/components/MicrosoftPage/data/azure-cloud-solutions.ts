@@ -55,7 +55,7 @@ export const page: MicrosoftPageContent = {
       },
       {
         value: "Monthly",
-        desc: "Cost reviews by GS IT",
+        desc: "Cost reviews by GS IT under an AMC or managed IT plan",
       },
     ],
   },
@@ -372,7 +372,7 @@ export const page: MicrosoftPageContent = {
           },
           {
             title: "Ongoing Management",
-            text: "Monitoring, updates and backup checks continue after launch.",
+            text: "Under an AMC or managed IT plan, monitoring, updates and backup checks continue after launch.",
           },
         ],
       },
@@ -415,7 +415,7 @@ export const page: MicrosoftPageContent = {
       {
         question: "Do you manage Azure after migration?",
         answer:
-          "Yes. We monitor performance, apply updates, manage backups, make agreed changes and review costs every month. Clients on a GS IT AMC contract receive a 0–10 minute remote response on all priorities.",
+          "Yes, under an AMC or managed IT plan. We monitor performance, apply updates, manage backups, make agreed changes and review costs every month. Clients on a GS IT AMC contract receive a 0–10 minute remote response on all priorities.",
         links: [
           { text: "monitor performance", href: "/24-7-it-monitoring-noc-dubai" },
           { text: "GS IT AMC contract", href: "/it-amc-dubai" },

@@ -213,8 +213,8 @@ export const procedureData = {
   subhead: "Every step ends with a clear output, from the first site review to a documented handover.",
   data: [
     { title: "Assessment", text: "Sites, internet links, users, applications and VPN needs." },
-    { title: "Design and proposal", text: "Models, WAN design, failover and licences in one document.", highlight: true },
-    { title: "Supply", text: "Genuine Cisco routers and licences with manufacturer warranty." },
+    { title: "Design and proposal", text: "Models, WAN design, failover and licenses in one document.", highlight: true },
+    { title: "Supply", text: "Genuine Cisco routers and licenses with manufacturer warranty." },
     { title: "Deploy and configure", text: "Staging, configuration and cutover, planned around your working hours." },
     { title: "Handover and support", text: "Network documentation, monitoring and ongoing support." },
   ],
@@ -240,9 +240,9 @@ export const faqHeaderData = {
       answer: "Yes. Both run two links with automatic failover, and both can add a cellular backup.",
     },
     {
-      question: "Do we need a licence?",
+      question: "Do we need a license?",
       answer:
-        "Every Meraki MX needs an active Meraki licence. The ISR runs as a standard router out of the box; Catalyst SD-WAN and advanced features need a Cisco subscription.",
+        "Every Meraki MX needs an active Meraki license. The ISR runs as a standard router out of the box; Catalyst SD-WAN and advanced features need a Cisco subscription.",
     },
     {
       question: "Our ISR 1131 or 1161 is reaching end of sale. What now?",
@@ -261,7 +261,7 @@ export const faqHeaderData = {
     {
       question: "Do you install and support Cisco routers?",
       answer:
-        "Yes. GS IT is a Cisco partner. We stage and configure the routers, cut over outside working hours, and support them after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        "Yes. GS IT is a Cisco partner. We stage and configure the routers, cut over outside working hours, and support them after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
     },
   ],
 };
@@ -273,7 +273,7 @@ export const ctaData = {
   image: CTA_BANNER,
   steps: [
     "Tell us your sites, internet links and the number of users at each.",
-    "We review your network and size the routers, failover and licences.",
+    "We review your network and size the routers, failover and licenses.",
     "You get a proposal with the design, bill of materials, timeline and quote.",
   ],
   button: { text: "Get a quote", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },

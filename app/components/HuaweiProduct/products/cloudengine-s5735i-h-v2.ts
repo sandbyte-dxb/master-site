@@ -52,7 +52,7 @@ export const cloudengineS5735iHV2: LogitechProductData = {
       { icon: swIcons.lock, title: "Industrial I/O", description: "1 x DI/DO and 1 x RS485 port." },
       { icon: swIcons.chart, title: "Deterministic latency", description: "1588v2 and TSN for time-sensitive traffic." },
       { icon: swIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: swIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: swIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
@@ -80,7 +80,7 @@ export const cloudengineS5735iHV2: LogitechProductData = {
           open: true,
           rows: [
             { label: "Downlink", value: "8 x 10/100/1000BASE-T" },
-            { label: "Fibre", value: "4 x GE SFP" },
+            { label: "Fiber", value: "4 x GE SFP" },
             { label: "Uplink", value: "2 x 10GE SFP+" },
             { label: "Industrial I/O", value: "1 x DI/DO, 1 x RS485" },
           ],
@@ -110,7 +110,7 @@ export const cloudengineS5735iHV2: LogitechProductData = {
       { question: "Who is the CloudEngine S5735I-H-V2 for?", answer: "Utilities, factories, transport and outdoor cabinets. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the CloudEngine S5735I-H-V2 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing switches?", answer: "Yes, from Huawei or another brand. We map every port and VLAN to the new switches and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the CloudEngine S5735I-H-V2, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the CloudEngine S5735I-H-V2, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
     ],
   },
   relatedData: {

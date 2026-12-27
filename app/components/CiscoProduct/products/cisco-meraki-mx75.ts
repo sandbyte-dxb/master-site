@@ -51,7 +51,7 @@ export const merakiMx75: LogitechProductData = {
     aboutTitle: "About this series",
     about: [
       { label: "Sized for busy branches", text: "Meraki recommends it for branches with up to 200 users" },
-      { label: "Fibre or copper WAN", text: "1 SFP and 2 RJ-45 WAN ports" },
+      { label: "Fiber or copper WAN", text: "1 SFP and 2 RJ-45 WAN ports" },
       { label: "PoE+ on LAN", text: "power an access point or phone straight from the MX" },
       { label: "Threat protection", text: "1 Gbps with Advanced Security in detection mode" },
     ],
@@ -60,14 +60,14 @@ export const merakiMx75: LogitechProductData = {
   },
   modelsData: {
     tag: "Models",
-    heading: "MX75 licence editions\n for small branches",
+    heading: "MX75 license editions\n for small branches",
     highlightLast: 3,
-    subhead: "The hardware is the same; the licence edition decides which features run.",
+    subhead: "The hardware is the same; the license edition decides which features run.",
     groups: [
       {
-        label: "Licence editions",
-        title: "Meraki MX75 licence editions",
-        description: "The hardware is the same; the licence decides which features run.",
+        label: "License editions",
+        title: "Meraki MX75 license editions",
+        description: "The hardware is the same; the license decides which features run.",
         models: [
           {
             name: "Enterprise",
@@ -135,8 +135,8 @@ export const merakiMx75: LogitechProductData = {
     heading: "A flagship appliance\n for small branches",
     highlightLast: 3,
     paragraphs: [
-      "The MX75 gives small branches gigabit firewall and VPN performance, fibre WAN and PoE+, all managed from the Meraki dashboard.",
-      "GS IT sizes the right licence edition, then installs, configures and supports it after go-live.",
+      "The MX75 gives small branches gigabit firewall and VPN performance, fiber WAN and PoE+, all managed from the Meraki dashboard.",
+      "GS IT sizes the right license edition, then installs, configures and supports it after go-live.",
     ],
     facts: [
       { value: "1 Gbps", label: "firewall throughput" },
@@ -213,7 +213,7 @@ export const merakiMx75: LogitechProductData = {
       {
         question: "Can we use all three WAN ports at once?",
         answer:
-          "Up to two WAN links are active at the same time. The third port gives flexibility to choose fibre or copper.",
+          "Up to two WAN links are active at the same time. The third port gives flexibility to choose fiber or copper.",
       },
       {
         question: "How many people can it support?",
@@ -221,9 +221,9 @@ export const merakiMx75: LogitechProductData = {
           "Meraki recommends the MX75 for branches with up to 200 users. For more, the MX85 covers up to 250 and the MX95 up to 500.",
       },
       {
-        question: "What licence does it need?",
+        question: "What license does it need?",
         answer:
-          "Every MX needs an active Meraki licence to run. Enterprise covers firewall, SD-WAN and VPN. Advanced Security adds intrusion prevention, malware protection and content filtering. Secure SD-WAN Plus adds internet and application health monitoring.",
+          "Every MX needs an active Meraki license to run. Enterprise covers firewall, SD-WAN and VPN. Advanced Security adds intrusion prevention, malware protection and content filtering. Secure SD-WAN Plus adds internet and application health monitoring.",
       },
       {
         question: "Can it power our access point?",
@@ -232,7 +232,7 @@ export const merakiMx75: LogitechProductData = {
       {
         question: "Do you install and support it?",
         answer:
-          "Yes. GS IT is a Cisco partner. We stage and configure the router, cut over outside working hours, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+          "Yes. GS IT is a Cisco partner. We stage and configure the router, cut over outside working hours, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

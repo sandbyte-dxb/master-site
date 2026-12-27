@@ -51,7 +51,7 @@ export const BannerFormItem = {
     },
   ],
   points: [
-    { value: "24/7", desc: "Remote support" },
+    { value: "Up to 24/7", desc: "Remote support, depending on your plan" },
     { value: "0–10 Min", desc: "Remote response" },
     { value: "1–4 Hours", desc: "Critical on-site support" },
     { value: "360°", desc: "Service coverage" },
@@ -1056,7 +1056,7 @@ export const faqHeaderData = {
     {
       question: "What is the IT AMC response and resolution SLA?",
       answer:
-        "GS IT provides a 0–10 minute remote response time across all priority levels for ticket acknowledgement and initial troubleshooting. On-site support targets are 1–4 hours for high-priority outages, 4–8 hours for medium-priority issues, and 8–36 hours for low-priority requests. Resolution targets are defined separately, with same-day restoration for high-priority outages, same-day or next-business-day resolution for medium-priority issues, and queue-based resolution for low-priority requests. Actual resolution times depend on issue complexity, site access, approvals, parts availability, third-party dependencies, support availability and the agreed AMC scope.",
+        "GS IT provides a 0–10 minute remote response time across all priority levels for ticket acknowledgment and initial troubleshooting. On-site support targets are 1–4 hours for high-priority outages, 4–8 hours for medium-priority issues, and 8–36 hours for low-priority requests. Resolution targets are defined separately, with same-day restoration for high-priority outages, same-day or next-business-day resolution for medium-priority issues, and queue-based resolution for low-priority requests. Actual resolution times depend on issue complexity, site access, approvals, parts availability, third-party dependencies, support availability and the agreed AMC scope.",
     },
     {
       question: "Does GS IT provide a ticketing portal and support reports?",
@@ -1515,7 +1515,7 @@ export const slaEscalationData = {
   topBanner: {
     time: "0–10 minutes",
     description:
-      "Remote support for all priorities | Ticket acknowledgement and troubleshooting begins.",
+      "Remote support for all priorities | Ticket acknowledgment and troubleshooting begins.",
   },
   priorityLevels: [
     {

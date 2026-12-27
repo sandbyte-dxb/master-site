@@ -53,7 +53,7 @@ export const cloudengineS6750H: LogitechProductData = {
       { icon: swIcons.lock, title: "Redundant cooling", description: "Five pluggable, redundant fan modules." },
       { icon: swIcons.chart, title: "Campus core", description: "Fixed-form core for small and mid-size campuses." },
       { icon: swIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: swIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: swIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
@@ -115,7 +115,7 @@ export const cloudengineS6750H: LogitechProductData = {
           open: true,
           rows: [
             { label: "Power", value: "1+1 power backup" },
-            { label: "Virtualisation", value: "VXLAN, BGP EVPN" },
+            { label: "Virtualization", value: "VXLAN, BGP EVPN" },
             { label: "Security", value: "MACsec on ports" },
           ],
         },
@@ -132,7 +132,7 @@ export const cloudengineS6750H: LogitechProductData = {
       { question: "Who is the CloudEngine S6750-H for?", answer: "Large campus aggregation, and the core of small and mid-size campuses. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the CloudEngine S6750-H a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing switches?", answer: "Yes, from Huawei or another brand. We map every port and VLAN to the new switches and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the CloudEngine S6750-H, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the CloudEngine S6750-H, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
     ],
   },
   relatedData: {

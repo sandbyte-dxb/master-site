@@ -25,7 +25,7 @@ export const desktopAsAService: CyberSolutionContent = {
       { value: `${portfolioData.years}+ years`, desc: "Delivering IT in the UAE" },
       { value: "1,500+", desc: "UAE clients" },
       { value: "150+", desc: "Experts across all domains" },
-      { value: "24/7", desc: "Remote support" },
+      { value: "Up to 24/7", desc: "Remote support, depending on your plan" },
     ],
     image: {
       src: `${IMG}/daas-hero.webp`,

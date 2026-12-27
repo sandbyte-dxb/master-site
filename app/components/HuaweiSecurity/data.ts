@@ -14,7 +14,7 @@ const img = (slug: string) => `${FW_IMG}/${slug}.webp`;
 
 export const seo = {
   title: "Huawei Firewalls in Dubai | HiSecEngine AI Firewalls | GS IT",
-  description: "Huawei HiSecEngine AI firewalls from GS IT in Dubai, from branch desktop models to data centre firewalls, with policy design, installation and support.",
+  description: "Huawei HiSecEngine AI firewalls from GS IT in Dubai, from branch desktop models to data center firewalls, with policy design, installation and support.",
   image: "/assets/images/huawei/og/og-huawei-network-security-products.jpg", // 1200 x 630 social card
   imageAlt: "Huawei HiSecEngine AI firewalls, GS IT",
 };
@@ -25,7 +25,7 @@ export const bannerData = {
   tag: "Huawei network security",
   heading: "Huawei HiSecEngine\n AI firewalls",
   highlightLast: 2,
-  description: "Current Huawei HiSecEngine firewalls for branches, head offices and data centres, including the new G series launched in 2026. GS IT designs your security policy, installs the firewalls and supports them after go-live.",
+  description: "Current Huawei HiSecEngine firewalls for branches, head offices and data centers, including the new G series launched in 2026. GS IT designs your security policy, installs the firewalls and supports them after go-live.",
   backgroundImage: "/assets/images/huawei/security-hero-wide.webp",
   mobbanner: "/assets/images/huawei/mob-security-hero.webp",
   buttons: [
@@ -62,7 +62,7 @@ export const whyData: BentoData = {
       variant: "dark",
       title: "New for 2026",
       dim: "HiSecEngine G series",
-      text: ["Desktop USG6500G models combine firewall, router and switch for branches. 2U USG6800G models protect head offices and data centres.", "Both launched in March 2026."],
+      text: ["Desktop USG6500G models combine firewall, router and switch for branches. 2U USG6800G models protect head offices and data centers.", "Both launched in March 2026."],
     },
   ],
 };
@@ -89,7 +89,7 @@ export const catalogueData: FilterCatalogueData = {
     options: [
       { value: "branch", label: "Branch" },
       { value: "hq", label: "Head office" },
-      { value: "dc", label: "Data centre" },
+      { value: "dc", label: "Data center" },
     ],
   },
   groups: [
@@ -99,7 +99,7 @@ export const catalogueData: FilterCatalogueData = {
       options: [
         { value: "branch", label: "Branch and small business" },
         { value: "hq", label: "Head office" },
-        { value: "dc", label: "Data centre" },
+        { value: "dc", label: "Data center" },
       ],
     },
     {
@@ -143,7 +143,7 @@ export const catalogueData: FilterCatalogueData = {
     {
       tag: "Head office",
       title: "HiSecEngine USG6600F",
-      description: "AI firewalls for head office and data centre edges, with SD-WAN and IPv4/IPv6 dual stack.",
+      description: "AI firewalls for head office and data center edges, with SD-WAN and IPv4/IPv6 dual stack.",
       image: img("hisecengine-usg6600f"),
       href: store("hisecengine-usg6600f"),
       specs: [{ label: "Models", value: "USG6615F to USG6685F" }, { label: "Firewall", value: "15 to 80 Gbps" }, { label: "Threat protection", value: "From 4 Gbps (Enterprise Mix)" }, { label: "Latency", value: "18 µs" }],
@@ -153,7 +153,7 @@ export const catalogueData: FilterCatalogueData = {
     {
       tag: "Large enterprise",
       title: "HiSecEngine USG6700F",
-      description: "High-performance AI firewalls for large enterprises and data centre edges.",
+      description: "High-performance AI firewalls for large enterprises and data center edges.",
       image: img("hisecengine-usg6700f"),
       href: store("hisecengine-usg6700f"),
       specs: [{ label: "Models", value: "USG6710F, USG6715F, USG6725F" }, { label: "Firewall", value: "100 to 240 Gbps" }, { label: "Threat protection", value: "14 to 24 Gbps (Enterprise Mix)" }, { label: "IPsec VPN", value: "60 to 90 Gbps" }],
@@ -161,9 +161,9 @@ export const catalogueData: FilterCatalogueData = {
       enquireHref: enq("quote", { model: "HiSecEngine USG6700F", src: "Card: HiSecEngine USG6700F" }),
     },
     {
-      tag: "HQ and data centre, new in 2026",
+      tag: "HQ and data center, new in 2026",
       title: "HiSecEngine USG6800G",
-      description: "2U AI firewalls as hub gateways for headquarters, campuses and data centres.",
+      description: "2U AI firewalls as hub gateways for headquarters, campuses and data centers.",
       image: img("hisecengine-usg6800g"),
       href: store("hisecengine-usg6800g"),
       specs: [{ label: "Models", value: "USG6855G, USG6875G, USG6885G" }, { label: "Ports", value: "4 x 400GE, 4 x 100GE, 32 x 25GE" }, { label: "Threat protection", value: "Up to 135 Gbps (USG6885G)" }],
@@ -194,7 +194,7 @@ export const useCasesData: FeatureGridData = {
     { icon: "<path d=\"M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6\"/>", title: "Branch offices", description: "A desktop firewall with router and switch built in, for one box per branch." },
     { icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/>", title: "Head office edge", description: "Full inspection of internet traffic with IPS, antivirus and URL filtering." },
     { icon: "<path d=\"M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1\"/><path d=\"M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1\"/>", title: "Site-to-site VPN", description: "Encrypted links between branches, head office and cloud." },
-    { icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"6\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"6\" rx=\"1.5\"/><path d=\"M7 7h.01M7 17h.01\"/>", title: "Data centre edge", description: "High-throughput firewalls in front of servers and applications." },
+    { icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"6\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"6\" rx=\"1.5\"/><path d=\"M7 7h.01M7 17h.01\"/>", title: "Data center edge", description: "High-throughput firewalls in front of servers and applications." },
     { icon: "<path d=\"M3 4h2l2.4 11h11l2-8H6.2\"/><circle cx=\"9\" cy=\"20\" r=\"1.5\"/><circle cx=\"18\" cy=\"20\" r=\"1.5\"/>", title: "Retail chains", description: "The same firewall policy at every store, managed centrally." },
     { icon: "<rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/>", title: "Compliance", description: "Logged, documented rules that support your audit requirements." },
   ],
@@ -220,11 +220,11 @@ export const faqHeaderData = {
   highlightLast: 2,
   faqData: [
     { question: "How do I choose the right firewall size?", answer: "Size on threat protection throughput, not plain firewall throughput. Plain throughput drops sharply once IPS and antivirus are on. We size to your internet speed with every protection you need switched on." },
-    { question: "What is the difference between the F and G series?", answer: "The G series launched in March 2026 on new hardware. Desktop G models combine firewall, router and switch for branches, and 2U G models serve head offices and data centres. The F series remains in Huawei's current range." },
+    { question: "What is the difference between the F and G series?", answer: "The G series launched in March 2026 on new hardware. Desktop G models combine firewall, router and switch for branches, and 2U G models serve head offices and data centers. The F series remains in Huawei's current range." },
     { question: "Can you migrate rules from our existing firewall?", answer: "Yes, from Huawei or another brand. We map every rule, NAT and VPN to the new firewall, test them and cut over outside working hours." },
     { question: "Do Huawei firewalls support SD-WAN and VPN?", answer: "Yes. Current HiSecEngine firewalls support IPsec and SSL VPN, and F series models support secure SD-WAN." },
     { question: "Why don't I see older Huawei firewalls here?", answer: "We list current series only, so you don't buy into a range being phased out. If you run older USG firewalls, we can still support them and plan the move." },
-    { question: "Do you install and support Huawei firewalls?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure your firewalls, then support them after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+    { question: "Do you install and support Huawei firewalls?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure your firewalls, then support them after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
   ],
 };
 

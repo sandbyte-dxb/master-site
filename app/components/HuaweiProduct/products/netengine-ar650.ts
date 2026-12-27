@@ -28,13 +28,13 @@ export const netengineAr650: LogitechProductData = {
       { label: "Brand", value: "Huawei" },
       { label: "Series", value: "NetEngine AR650" },
       { label: "Role", value: "Small enterprise gateway" },
-      { label: "Forwarding", value: "1 Gbps (2 Gbps with Boost licence)" },
+      { label: "Forwarding", value: "1 Gbps (2 Gbps with Boost license)" },
       { label: "Options", value: "LTE and Wi-Fi models" },
       { label: "IPsec", value: "2 Gbps (IMIX)" },
     ],
     aboutTitle: "About this series",
     about: [
-      { label: "1 to 2 Gbps forwarding", text: "2 Gbps with the Boost licence" },
+      { label: "1 to 2 Gbps forwarding", text: "2 Gbps with the Boost license" },
       { label: "Strong VPN", text: "2 Gbps IPsec for site-to-site links" },
       { label: "All in one", text: "routing, switching, security, LTE and Wi-Fi" },
       { label: "Fan-free", text: "silent in the office" },
@@ -47,12 +47,12 @@ export const netengineAr650: LogitechProductData = {
     highlightLast: 3,
     subhead: "What the NetEngine AR650 series brings to your network, and what GS IT adds around it.",
     data: [
-      { icon: rtIcons.link, title: "1 to 2 Gbps forwarding", description: "2 Gbps with the Boost licence." },
+      { icon: rtIcons.link, title: "1 to 2 Gbps forwarding", description: "2 Gbps with the Boost license." },
       { icon: rtIcons.bolt, title: "Strong VPN", description: "2 Gbps IPsec for site-to-site links." },
       { icon: rtIcons.wave, title: "All in one", description: "Routing, switching, security, LTE and Wi-Fi." },
       { icon: rtIcons.lock, title: "Fan-free", description: "Silent in the office." },
       { icon: rtIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: rtIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: rtIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
@@ -61,7 +61,7 @@ export const netengineAr650: LogitechProductData = {
     highlightLast: 2,
     paragraphs: ["The AR650 steps up from the AR610 for small enterprises that need more throughput. It handles faster internet links and more VPN traffic, up to 2 Gbps IPsec, in the same quiet, fan-free format.", "GS IT sizes the right model, installs and configures it, then supports it after go-live."],
     facts: [
-      { value: "1 to 2 Gbps", label: "forwarding (Boost licence)" },
+      { value: "1 to 2 Gbps", label: "forwarding (Boost license)" },
       { value: "2 Gbps", label: "IPsec (IMIX)", dark: true },
       { value: "8 x GE", label: "LAN ports" },
       { value: "Fan-free", label: "design" },
@@ -87,7 +87,7 @@ export const netengineAr650: LogitechProductData = {
           title: "Performance",
           open: true,
           rows: [
-            { label: "Forwarding (NAT + ACL + QoS)", value: "1 Gbps; 2 Gbps with Boost licence" },
+            { label: "Forwarding (NAT + ACL + QoS)", value: "1 Gbps; 2 Gbps with Boost license" },
             { label: "IPsec", value: "2 Gbps (IMIX), 3.7 Gbps (1400 bytes)" },
           ],
         },
@@ -118,7 +118,7 @@ export const netengineAr650: LogitechProductData = {
       { question: "Who is the NetEngine AR650 series for?", answer: "Small enterprises and busy SOHO sites. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the NetEngine AR650 series a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing routers?", answer: "Yes, from Huawei or another brand. We map your routing, NAT and VPN settings to the new router and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the NetEngine AR650 series, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the NetEngine AR650 series, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
     ],
   },
   relatedData: {

@@ -56,7 +56,7 @@ export const overviewData = {
       title: "Certified for Leading Platforms",
       dim: "Teams, Zoom and Google Meet",
       text: [
-        "Logitech room systems are certified for Microsoft Teams Rooms, Zoom Rooms and Google Meet, so each room can run the service your organisation has standardised on.",
+        "Logitech room systems are certified for Microsoft Teams Rooms, Zoom Rooms and Google Meet, so each room can run the service your organization has standardized on.",
         "Rooms are monitored and updated remotely through Logitech Sync, Logitech's cloud device management portal.",
       ],
     },
@@ -150,7 +150,7 @@ export const featuresData = {
       icon: '<rect x="4" y="3" width="10" height="18" rx="1"/><path d="M14 9h5a1 1 0 0 1 1 1v11H14"/><path d="M7.5 7h3M7.5 11h3M7.5 15h3"/>',
       title: "Proven Enterprise Adoption",
       text: "According to Logitech's sales data, 94% of Fortune 500 companies use its products.",
-      outcome: "Large organisations use these devices.",
+      outcome: "Large organizations use these devices.",
     },
   ],
 };
@@ -170,12 +170,12 @@ export const servicesData = {
     {
       icon: "Network",
       title: "Network & Sync Onboarding",
-      description: "Our team prepares the network and enrols every device in Logitech Sync for remote monitoring.",
+      description: "Our team prepares the network and enrolls every device in Logitech Sync for remote monitoring.",
     },
     {
       icon: "Headphones",
       title: "Ongoing Support",
-      description: "AMC plans cover firmware updates, queries and fault handling, with a 15-minute response on critical issues.",
+      description: "AMC plans cover firmware updates, queries and fault handling, with a 10-minute remote response on critical issues.",
     },
   ],
 };
@@ -189,7 +189,7 @@ export const procedureData = {
     { title: "Site Survey", text: "We review room sizes, displays, cabling and network points." },
     { title: "Room Design", text: "We match each room to the right Logitech devices and platform." },
     { title: "Proposal", text: "You sign off on devices, scope and schedule per room." },
-    { title: "Install & Configure", text: "We mount, wire, set up platforms, and enrol in Sync." },
+    { title: "Install & Configure", text: "We mount, wire, set up platforms, and enroll in Sync." },
     { title: "Handover", text: "Authorized teams receive training and full documentation." },
   ],
 };
@@ -208,13 +208,13 @@ export const whyData = {
     { icon: "MapPin", title: "Multi-Site Rollouts", text: "Branches across the UAE get the same room setup, so staff use the same controls at each site." },
     {
       icon: "ClipboardList",
-      title: "Warranty & Licence Tracking",
+      title: "Warranty & License Tracking",
       text: "We keep a record of warranty and service plan dates for every device and remind you before they expire.",
     },
   ],
   stats: [
     { value: "98%", text: "client retention" },
-    { value: "15 min", text: "critical response for AMC clients" },
+    { value: "10 min", text: "critical remote response for AMC clients" },
     { value: `${portfolioData.employees}+`, text: "in-house specialists across disciplines" },
   ],
 };
@@ -242,12 +242,12 @@ export const faqHeaderData = {
     {
       question: "How much does a Logitech meeting room cost?",
       answer:
-        "The cost depends on how many rooms you have, the devices each room needs and the platform licences. After the site survey, we send a room-by-room proposal that sets out the devices, scope and cost for each room.",
+        "The cost depends on how many rooms you have, the devices each room needs and the platform licenses. After the site survey, we send a room-by-room proposal that sets out the devices, scope and cost for each room.",
     },
     {
-      question: "Do Logitech meeting rooms need software licences?",
+      question: "Do Logitech meeting rooms need software licenses?",
       answer:
-        "Yes. Each room that runs Microsoft Teams Rooms, Zoom Rooms or Google Meet needs a licence from that platform. Microsoft offers Teams Rooms Basic at no cost for up to 25 rooms. GS IT tracks licence dates for your rooms, sends reminders before they expire and handles renewals.",
+        "Yes. Each room that runs Microsoft Teams Rooms, Zoom Rooms or Google Meet needs a license from that platform. Microsoft offers Teams Rooms Basic at no cost for up to 25 rooms. GS IT tracks license dates for your rooms, sends reminders before they expire and handles renewals.",
     },
     {
       question: "How long will Logitech support the devices we buy?",
@@ -262,7 +262,7 @@ export const faqHeaderData = {
     {
       question: "Is an Annual Maintenance Contract required?",
       answer:
-        "No, the Annual Maintenance Contract (AMC) is optional. It covers firmware updates, user queries and fault resolution, with a 15-minute response on critical issues. Licence and warranty tracking, renewals and warranty claims are part of our standard service, whether or not you have an AMC.",
+        "No, the Annual Maintenance Contract (AMC) is optional. It covers firmware updates, user queries and fault resolution, with a 10-minute remote response on critical issues. License and warranty tracking, renewals and warranty claims are part of our standard service, whether or not you have an AMC.",
     },
   ],
 };

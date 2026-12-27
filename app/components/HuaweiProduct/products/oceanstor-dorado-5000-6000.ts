@@ -16,7 +16,7 @@ const model = (name: string, desc: string, points: string[]) => ({
 // Generated from huawei-data-storage-solutions/oceanstor-dorado-5000-6000/index.html
 export const oceanstorDorado50006000: LogitechProductData = {
   slug: "oceanstor-dorado-5000-6000",
-  seo: { title: "Huawei OceanStor Dorado 5000 and 6000 in Dubai | GS IT", description: "OceanStor Dorado 5000 and 6000 from GS IT, a Huawei partner in Dubai. Midrange all-flash for core databases and virtualisation, SAN and NAS active-active." },
+  seo: { title: "Huawei OceanStor Dorado 5000 and 6000 in Dubai | GS IT", description: "OceanStor Dorado 5000 and 6000 from GS IT, a Huawei partner in Dubai. Midrange all-flash for core databases and virtualization, SAN and NAS active-active." },
   name: "Huawei OceanStor Dorado 5000 and 6000",
   image: `${IMG}/oceanstor-dorado-5000-6000.webp`,
   quals: stQuals,
@@ -27,7 +27,7 @@ export const oceanstorDorado50006000: LogitechProductData = {
     tag: "Huawei midrange all-flash storage",
     heading: "OceanStor\n Dorado 5000 and 6000",
     highlightLast: 4,
-    description: "Midrange all-flash storage for core databases and virtualisation, with SAN and NAS active-active across controllers.",
+    description: "Midrange all-flash storage for core databases and virtualization, with SAN and NAS active-active across controllers.",
     pills: ["Midrange all-flash", "SAN and NAS active-active"],
     meta: [
       { label: "Brand", value: "Huawei" },
@@ -73,7 +73,7 @@ export const oceanstorDorado50006000: LogitechProductData = {
       { icon: stIcons.segments, title: "Scale out", description: "Up to 32 controllers." },
       { icon: stIcons.chart, title: "Two-site protection", description: "HyperMetro keeps data live across two sites." },
       { icon: stIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
@@ -136,10 +136,10 @@ export const oceanstorDorado50006000: LogitechProductData = {
     heading: "OceanStor Dorado 5000 and 6000\n questions answered",
     highlightLast: 2,
     faqData: [
-      { question: "Who is the OceanStor Dorado 5000 and 6000 for?", answer: "Mid-size and large businesses running core databases, ERP and virtualisation. We confirm the model after reviewing your capacity, workloads and growth." },
+      { question: "Who is the OceanStor Dorado 5000 and 6000 for?", answer: "Mid-size and large businesses running core databases, ERP and virtualization. We confirm the model after reviewing your capacity, workloads and growth." },
       { question: "Is the OceanStor Dorado 5000 and 6000 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing storage?", answer: "Yes, from Huawei or another brand. We plan the migration around your applications, move the data and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor Dorado 5000 and 6000, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor Dorado 5000 and 6000, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
       { question: "Do you migrate data from our current storage?", answer: "Yes, from Huawei or another brand. We plan the migration around your applications, move the data and cut over outside working hours." },
     ],
   },

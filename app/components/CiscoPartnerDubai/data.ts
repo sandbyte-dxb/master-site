@@ -81,7 +81,7 @@ export const rangeData = {
   heading: "Cisco across your network,\n one accountable partner",
   highlightLast: 3,
   subhead:
-    "From a single branch office to a multi-site campus or data centre. Every family we supply, grouped by the job it does on your network.",
+    "From a single branch office to a multi-site campus or data center. Every family we supply, grouped by the job it does on your network.",
   data: [
     {
       id: "ap",
@@ -121,7 +121,7 @@ export const rangeData = {
       id: "sw",
       jumpLabel: "Switches",
       image: `${IMG}/stack-of-cisco-nexus-data-centre-switches.webp`,
-      alt: "Stack of Cisco Nexus data centre switches",
+      alt: "Stack of Cisco Nexus data center switches",
       tag: "Switching",
       title: "Switches",
       lead: "The backbone that connects every user, device and server, sized to today's load with headroom for growth.",
@@ -129,11 +129,11 @@ export const rangeData = {
         { title: "Fixed switches", text: "Stackable access and aggregation switches for floors, branches and wiring closets." },
         {
           title: "Modular switches",
-          text: "Chassis platforms for campus cores and data centres that need to grow in line cards, not boxes.",
+          text: "Chassis platforms for campus cores and data centers that need to grow in line cards, not boxes.",
         },
         {
           title: "High-density and ultra-low-latency",
-          text: "Nexus data centre switches for virtualised workloads, storage traffic and trading-grade latency.",
+          text: "Nexus data center switches for virtualized workloads, storage traffic and trading-grade latency.",
         },
         {
           title: "Cloud-managed switches",
@@ -141,7 +141,7 @@ export const rangeData = {
         },
         {
           title: "Storage networking",
-          text: "MDS Fibre Channel switches that connect servers to SAN storage with high availability.",
+          text: "MDS Fiber Channel switches that connect servers to SAN storage with high availability.",
         },
       ],
       foot: { label: "Ranges:", chips: ["Catalyst", "Meraki", "Nexus", "MDS"] },
@@ -154,19 +154,19 @@ export const rangeData = {
       alt: "Cisco Secure Firewall appliance with Security Cloud Control dashboard on a laptop",
       tag: "Security",
       title: "Firewalls",
-      lead: "Next-generation firewalls that inspect traffic, stop threats and connect branches securely, from one office to a data centre.",
+      lead: "Next-generation firewalls that inspect traffic, stop threats and connect branches securely, from one office to a data center.",
       categories: [
         {
           title: "Branch firewalls",
           text: "Secure Firewall 200 and 1200 Series, the compact successors to the 1000 Series, with built-in SD-WAN.",
         },
         {
-          title: "Data centre firewalls",
-          text: "Secure Firewall 4200 and 9300 Series for high-throughput edges and data centres.",
+          title: "Data center firewalls",
+          text: "Secure Firewall 4200 and 9300 Series for high-throughput edges and data centers.",
         },
         {
           title: "Virtual firewalls",
-          text: "Secure Firewall Threat Defense Virtual for private clouds and virtualised environments.",
+          text: "Secure Firewall Threat Defense Virtual for private clouds and virtualized environments.",
         },
         {
           title: "Cloud-native firewalls",
@@ -274,7 +274,7 @@ export const servicesData = {
       icon: "Package",
       title: "Genuine supply and licensing",
       description:
-        "Authorized Cisco hardware with manufacturer warranty, plus the right subscriptions and licences, so nothing lapses unnoticed.",
+        "Authorized Cisco hardware with manufacturer warranty, plus the right subscriptions and licenses, so nothing lapses unnoticed.",
     },
     {
       icon: "Wrench",
@@ -286,7 +286,7 @@ export const servicesData = {
       icon: "Headphones",
       title: "Support after go-live",
       description:
-        "24/7 monitoring, firmware updates and team training. Clients on a GS IT AMC contract get a 15-minute response on critical issues.",
+        "24/7 monitoring, firmware updates and team training. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
     },
   ],
 };
@@ -346,7 +346,7 @@ export const procedureData = {
       text: "Cisco architecture, bill of materials, licensing, scope and timeline in one document.",
       highlight: true,
     },
-    { title: "Supply", text: "Genuine Cisco hardware and licences with manufacturer warranty." },
+    { title: "Supply", text: "Genuine Cisco hardware and licenses with manufacturer warranty." },
     {
       title: "Deploy and configure",
       text: "Installation, configuration, migration and testing, planned around your working hours.",
@@ -364,9 +364,9 @@ export const whyData = {
   data: [
     { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
     {
-      value: "15 min",
-      title: "Critical response on AMC",
-      text: "Response time on critical issues for clients on a GS IT AMC contract.",
+      value: "10 min",
+      title: "Critical remote response on AMC",
+      text: "Remote response time on critical issues for clients on a GS IT AMC contract.",
     },
     {
       value: `${portfolioData.employees}+`,
@@ -394,7 +394,7 @@ export const faqHeaderData = {
     {
       question: "Should we choose Meraki or Catalyst?",
       answer:
-        "Meraki suits teams that want simple cloud management across many sites. Catalyst suits organisations that need on-premises control or advanced campus features. Cisco's Wi-Fi 7 access points support both, and we recommend the fit after assessing your sites and team.",
+        "Meraki suits teams that want simple cloud management across many sites. Catalyst suits organizations that need on-premises control or advanced campus features. Cisco's Wi-Fi 7 access points support both, and we recommend the fit after assessing your sites and team.",
     },
     {
       question: "Can you replace our end-of-life Cisco equipment?",
@@ -409,12 +409,12 @@ export const faqHeaderData = {
     {
       question: "Do Cisco meeting room devices work with Microsoft Teams?",
       answer:
-        "Yes. Cisco Room and Board devices run Webex and Microsoft Teams Rooms, so you can use the platform your organisation already runs.",
+        "Yes. Cisco Room and Board devices run Webex and Microsoft Teams Rooms, so you can use the platform your organization already runs.",
     },
     {
       question: "Do you help with Cisco licensing and renewals?",
       answer:
-        "Yes. We size the right subscriptions and licences for your hardware, track renewal dates and renew before anything lapses.",
+        "Yes. We size the right subscriptions and licenses for your hardware, track renewal dates and renew before anything lapses.",
     },
   ],
 };

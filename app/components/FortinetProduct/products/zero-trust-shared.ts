@@ -32,10 +32,10 @@ export const ztaOptionLink = (option: string, sku: string) => enq("quote", { mod
 
 // "Why buy from GS IT" strip under the hero
 export const ztaQuals: QualItem[] = [
-  { icon: "ShieldCheck", title: "Genuine Fortinet licences" },
+  { icon: "ShieldCheck", title: "Genuine Fortinet licenses" },
   { icon: "RefreshCw", title: "FortiCare support and renewals" },
   { icon: "Gauge", title: "Sizing by a security engineer" },
-  { icon: "Wrench", title: "Deployment, enrolment and support" },
+  { icon: "Wrench", title: "Deployment, enrollment and support" },
 ];
 
 // CTA copy and tabbed quote form for a zero trust product page.
@@ -44,13 +44,13 @@ export const ztaEnquiry = (o: { page: string; product: string; heading: string; 
   tag: "Get started",
   heading: o.heading,
   highlightLast: o.highlightLast,
-  steps: ["Tell us your users, devices, directory and the access gap to close.", "We match the products, licence sizes and policies to it.", "You get a proposal with the design, bill of materials, timeline and quote."],
+  steps: ["Tell us your users, devices, directory and the access gap to close.", "We match the products, license sizes and policies to it.", "You get a proposal with the design, bill of materials, timeline and quote."],
   note: "Clicked Enquire on an option? The form is already filled in with your choice.",
   legend: "What do you need?",
   tabs: [
     { value: "quote", label: "New deployment", title: "Request a zero trust quote", pickName: "New deployment", doneName: "zero trust quote", modelField: "model" },
-    { value: "expand", label: "Add users or devices", title: "Add users or devices", pickName: "Add users or devices", doneName: "licence expansion", modelField: "model" },
-    { value: "renewal", label: "Licence renewal", title: "Renew your licence", pickName: "Licence renewal", doneName: "licence renewal", modelField: "model" },
+    { value: "expand", label: "Add users or devices", title: "Add users or devices", pickName: "Add users or devices", doneName: "license expansion", modelField: "model" },
+    { value: "renewal", label: "License renewal", title: "Renew your license", pickName: "License renewal", doneName: "license renewal", modelField: "model" },
     { value: "expert", label: "Talk to an expert", title: "Talk to an expert", pickName: "Talk to an expert", doneName: "expert consultation" },
   ],
   fields: [
@@ -59,8 +59,8 @@ export const ztaEnquiry = (o: { page: string; product: string; heading: string; 
     { name: "devices", label: "Number of devices", type: "number", show: ["quote", "expand"], placeholder: "e.g. 500" },
     { name: "directory", label: "User directory", type: "select", show: ["quote"], empty: "Not sure", options: ["Active Directory", "Microsoft Entra ID", "Both", "LDAP or other", "None yet"] },
     { name: "fortigate_on_site", label: "FortiGate on site?", type: "select", show: ["quote"], empty: "Not sure", options: ["Yes", "No", "Planning one"] },
-    { name: "serial_numbers", label: "Serial or licence number(s)", type: "text", show: ["expand", "renewal"], placeholder: "e.g. FAC-VM…" },
-    { name: "support_expiry", label: "Current licence expiry", type: "month", show: ["renewal"] },
+    { name: "serial_numbers", label: "Serial or license number(s)", type: "text", show: ["expand", "renewal"], placeholder: "e.g. FAC-VM…" },
+    { name: "support_expiry", label: "Current license expiry", type: "month", show: ["renewal"] },
     { name: "term", label: "Term", type: "select", show: ["quote", "expand", "renewal"], empty: "Not sure yet", options: ["1 year", "3 years", "5 years"] },
   ],
   detailsTitle: "Your details",

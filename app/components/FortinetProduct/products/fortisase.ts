@@ -44,7 +44,7 @@ export const fortisase: LogitechProductData = {
     tag: "Licensing options",
     heading: "How to buy\n FortiSASE",
     highlightLast: 1,
-    subhead: "Licensed per user in bands, on annual or multi-year terms. Each user licence covers up to 3 devices.",
+    subhead: "Licensed per user in bands, on annual or multi-year terms. Each user license covers up to 3 devices.",
     groups: [
       {
         label: "Licensing options",
@@ -128,11 +128,11 @@ export const fortisase: LogitechProductData = {
     heading: "Where FortiSASE\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "FortiSASE suits organisations with staff who work mostly away from the office, or offices too small for their own firewall. Traffic is inspected in the cloud close to the user, with the same policy you run on your FortiGate.",
-      "GS IT sizes the licence, designs the policies, deploys FortiSASE with your FortiGate and directory, then supports it after go-live.",
+      "FortiSASE suits organizations with staff who work mostly away from the office, or offices too small for their own firewall. Traffic is inspected in the cloud close to the user, with the same policy you run on your FortiGate.",
+      "GS IT sizes the license, designs the policies, deploys FortiSASE with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
-      { value: "3", label: "devices per user licence" },
+      { value: "3", label: "devices per user license" },
       { value: "3", label: "editions", dark: true },
       { value: "50+", label: "users, banded pricing" },
       { value: "1", label: "agent with FortiClient" },
@@ -179,11 +179,11 @@ export const fortisase: LogitechProductData = {
     faqData: [
       {
         question: "How is FortiSASE licensed?",
-        answer: "Per user, in Standard, Advanced or Comprehensive editions, with pricing bands from 50 users. Each user licence covers up to 3 devices.",
+        answer: "Per user, in Standard, Advanced or Comprehensive editions, with pricing bands from 50 users. Each user license covers up to 3 devices.",
       },
       {
         question: "Do we still need a FortiGate?",
-        answer: "For your offices and data centre, usually yes. FortiSASE secures users away from the office and connects them back to private apps behind your FortiGate.",
+        answer: "For your offices and data center, usually yes. FortiSASE secures users away from the office and connects them back to private apps behind your FortiGate.",
       },
       {
         question: "Is an agent required?",
@@ -199,7 +199,7 @@ export const fortisase: LogitechProductData = {
       },
       {
         question: "Do you deploy and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design policies, connect FortiSASE to your FortiGate, roll out FortiClient and support the service after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design policies, connect FortiSASE to your FortiGate, roll out FortiClient and support the service after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

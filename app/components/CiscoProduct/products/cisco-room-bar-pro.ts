@@ -46,7 +46,7 @@ export const roomBarPro: LogitechProductData = {
       { label: "Camera", value: "Dual 48 MP, 112° wide, 70° tele" },
       { label: "Microphones", value: "16-element array" },
       { label: "Displays", value: "Up to 3 at 4K" },
-      { label: "Colours", value: "First Light, Carbon Black" },
+      { label: "Colors", value: "First Light, Carbon Black" },
     ],
     aboutTitle: "About this series",
     about: [
@@ -62,7 +62,7 @@ export const roomBarPro: LogitechProductData = {
     tag: "Models",
     heading: "Room Bar Pro\n models and add-ons",
     highlightLast: 3,
-    subhead: "Choose a colour, then add microphones and a tracking camera to suit the room.",
+    subhead: "Choose a color, then add microphones and a tracking camera to suit the room.",
     groups: [
       {
         label: "Models",
@@ -71,7 +71,7 @@ export const roomBarPro: LogitechProductData = {
         models: [
           {
             name: "Room Bar Pro, First Light",
-            desc: "Light grey finish",
+            desc: "Light gray finish",
             points: ["Dual 48 MP cameras", "Wi-Fi 6E"],
             enquireLabel: "Enquire about this option",
           },
@@ -136,7 +136,7 @@ export const roomBarPro: LogitechProductData = {
       {
         icon: vcIcons.mic,
         title: "16-element microphone array",
-        description: "Optimised for people within 4 m, with AI noise removal.",
+        description: "Optimized for people within 4 m, with AI noise removal.",
       },
       {
         icon: vcIcons.speaker,
@@ -241,7 +241,7 @@ export const roomBarPro: LogitechProductData = {
     faqData: [
       {
         question: "What room size does it suit?",
-        answer: "Medium rooms with people seated within 4 metres. Beyond that, we add microphones.",
+        answer: "Medium rooms with people seated within 4 meters. Beyond that, we add microphones.",
       },
       {
         question: "How many extra microphones can it take?",
@@ -257,7 +257,7 @@ export const roomBarPro: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

@@ -506,7 +506,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
               icon: "Server",
               title: "Self-hosted gateway",
               text: {
-                text: "A gateway runs in your own data centre or cloud, between apps and models.",
+                text: "A gateway runs in your own data center or cloud, between apps and models.",
               },
               rows: [
                 {
@@ -560,7 +560,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         {
           kind: "checks",
           title: "What shapes the cost",
-          text: "Licensing is product-specific, usually a subscription or usage-based. We itemise licensing, setup and support separately.",
+          text: "Licensing is product-specific, usually a subscription or usage-based. We itemize licensing, setup and support separately.",
           checks: [
             "Number of AI applications and agents",
             "Volume of prompts or tokens inspected",
@@ -816,7 +816,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
           ],
           list: [
             "Monitor mode before blocking starts",
-            "Itemised licensing, setup and support",
+            "Itemized licensing, setup and support",
           ],
         },
         {
@@ -849,13 +849,13 @@ export const aiApplicationSecurity: CyberSolutionPage = {
           items: [
             {
               title: "Next-Generation Firewall",
-              text: "Protects your office and data centre edge with application control, intrusion prevention and VPN.",
+              text: "Protects your office and data center edge with application control, intrusion prevention and VPN.",
               href: "/next-generation-firewall",
               more: "Explore NGFW",
             },
             {
               title: "Cloud Firewall",
-              text: "Network security for workloads and traffic in Microsoft Azure.",
+              text: "Network security for servers, apps and traffic in Azure, AWS, private and hybrid cloud.",
               href: "/cloud-firewall",
               more: "Explore cloud firewall",
             },
@@ -954,7 +954,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         {
           question: "How much does AI application security cost in Dubai?",
           answer:
-            "Cost depends on the platform, the number of AI applications and agents, the volume of prompts or tokens inspected and the deployment model. Most platforms use subscription or usage-based licensing. GS IT reviews your requirements first, then provides an itemised quotation for licensing, setup and support.",
+            "Cost depends on the platform, the number of AI applications and agents, the volume of prompts or tokens inspected and the deployment model. Most platforms use subscription or usage-based licensing. GS IT reviews your requirements first, then provides an itemized quotation for licensing, setup and support.",
         },
         {
           question:
@@ -970,7 +970,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         {
           question: "What do you need from us to prepare a quote?",
           answer:
-            "Send a short list of your AI applications and agents, where the models are hosted, what data and tools they can reach, and your current firewall or WAF brand. GS IT reviews this and recommends an assessment or implementation, with an itemised quotation for licensing, setup and support.",
+            "Send a short list of your AI applications and agents, where the models are hosted, what data and tools they can reach, and your current firewall or WAF brand. GS IT reviews this and recommends an assessment or implementation, with an itemized quotation for licensing, setup and support.",
         },
         {
           question:
@@ -1014,7 +1014,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         text: "An assessment, or implementation of a specific platform.",
       },
       {
-        title: "You receive an itemised proposal",
+        title: "You receive an itemized proposal",
         text: "Licensing, setup and support are listed separately.",
       },
     ],

@@ -34,7 +34,7 @@ export const fortiedr: LogitechProductData = {
     aboutTitle: "About FortiEDR",
     about: [
       { label: "Discover", text: "finds rogue devices, IoT and applications, and their vulnerabilities" },
-      { label: "Protect", text: "behavioural engine blocks malicious activity at execution" },
+      { label: "Protect", text: "behavioral engine blocks malicious activity at execution" },
       { label: "Respond", text: "playbook-based incident response tailored to each endpoint group" },
       { label: "OT", text: "designed to keep running on OT systems during an incident" },
     ],
@@ -53,7 +53,7 @@ export const fortiedr: LogitechProductData = {
             tag: "Discover and Protect",
             name: "FortiEDR Discover and Protect",
             desc: "Endpoint protection with asset discovery and attack surface reduction.",
-            points: ["Also called EPP or EDR-Light", "Behavioural prevention", "Application control"],
+            points: ["Also called EPP or EDR-Light", "Behavioral prevention", "Application control"],
             enquireLabel: "Enquire about this option",
             href: epsOptionLink("FortiEDR Discover and Protect", "Discover and Protect"),
           },
@@ -94,7 +94,7 @@ export const fortiedr: LogitechProductData = {
       {
         icon: "<path d=\"M13 2L4 14h7l-1 8 9-12h-7z\"/>",
         title: "Real-time prevention",
-        description: "Blocks malicious behaviour at execution, including ransomware, before damage is done.",
+        description: "Blocks malicious behavior at execution, including ransomware, before damage is done.",
       },
       {
         icon: "<path d=\"M4 8h14l-3-3M20 16H6l3 3\"/>",
@@ -128,8 +128,8 @@ export const fortiedr: LogitechProductData = {
     heading: "Where FortiEDR\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "FortiEDR suits organisations that need to stop ransomware that slips past antivirus, and to keep running while an incident is handled. It covers modern and legacy systems, including OT, and can be fully managed by Fortinet if you have no SOC.",
-      "GS IT sizes the licence, designs the policies, deploys FortiEDR with your FortiGate and directory, then supports it after go-live.",
+      "FortiEDR suits organizations that need to stop ransomware that slips past antivirus, and to keep running while an incident is handled. It covers modern and legacy systems, including OT, and can be fully managed by Fortinet if you have no SOC.",
+      "GS IT sizes the license, designs the policies, deploys FortiEDR with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
       { value: "2026", label: "AV-Comparatives EDR certification" },
@@ -151,7 +151,7 @@ export const fortiedr: LogitechProductData = {
         rows: [
           { label: "Asset discovery and assessment", values: ["✓", "✓", "✓"] },
           { label: "Attack surface reduction and application control", values: ["✓", "✓", "✓"] },
-          { label: "Behavioural protection at execution", values: ["✓", "✓", "✓"] },
+          { label: "Behavioral protection at execution", values: ["✓", "✓", "✓"] },
           { label: "Automated incident response", values: ["-", "✓", "✓"] },
           { label: "Cross-Fabric detection and response", values: ["-", "-", "✓"] },
         ],
@@ -174,11 +174,11 @@ export const fortiedr: LogitechProductData = {
     faqData: [
       {
         question: "How is FortiEDR different from antivirus?",
-        answer: "Antivirus looks for known threats. FortiEDR watches behaviour at execution, so it can stop an unknown attack mid-way, contain the device and remediate what changed.",
+        answer: "Antivirus looks for known threats. FortiEDR watches behavior at execution, so it can stop an unknown attack mid-way, contain the device and remediate what changed.",
       },
       {
         question: "Which tier do we need?",
-        answer: "Discover and Protect suits teams that want prevention with asset visibility. Discover, Protect and Respond adds automated incident response, which most organisations choose for ransomware protection.",
+        answer: "Discover and Protect suits teams that want prevention with asset visibility. Discover, Protect and Respond adds automated incident response, which most organizations choose for ransomware protection.",
       },
       {
         question: "What does MDR add?",
@@ -194,7 +194,7 @@ export const fortiedr: LogitechProductData = {
       },
       {
         question: "Do you deploy and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We deploy in monitor mode first, tune policies, then enforce, and support FortiEDR after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We deploy in monitor mode first, tune policies, then enforce, and support FortiEDR after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

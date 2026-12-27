@@ -71,7 +71,7 @@ export const isr112x: LogitechProductData = {
       {
         label: "Ethernet WAN",
         title: "Ethernet WAN models",
-        description: "For fibre or Ethernet internet lines.",
+        description: "For fiber or Ethernet internet lines.",
         models: [
           {
             name: "C1121-4P",
@@ -160,7 +160,7 @@ export const isr112x: LogitechProductData = {
     heading: "Flexible branch routers\n that are still on sale",
     highlightLast: 5,
     paragraphs: [
-      "The ISR 112x covers the widest range of WAN connections in the ISR 1100 family, from fibre and Ethernet to DSL and G.SHDSL, with cellular backup on -LTEP models.",
+      "The ISR 112x covers the widest range of WAN connections in the ISR 1100 family, from fiber and Ethernet to DSL and G.SHDSL, with cellular backup on -LTEP models.",
       "GS IT sizes the right model, modules and subscriptions, then installs, configures and supports it after go-live.",
     ],
     facts: [
@@ -230,7 +230,7 @@ export const isr112x: LogitechProductData = {
       {
         question: "Which model fits our internet line?",
         answer:
-          "For fibre or Ethernet, the C1121. For ADSL or VDSL, the C1126 or C1127. For G.SHDSL, the C1128. We check your line type during the site review.",
+          "For fiber or Ethernet, the C1121. For ADSL or VDSL, the C1126 or C1127. For G.SHDSL, the C1128. We check your line type during the site review.",
       },
       {
         question: "Can it keep us online if the line fails?",
@@ -255,7 +255,7 @@ export const isr112x: LogitechProductData = {
       {
         question: "Do you install and support it?",
         answer:
-          "Yes. GS IT is a Cisco partner. We stage and configure the router, cut over outside working hours, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+          "Yes. GS IT is a Cisco partner. We stage and configure the router, cut over outside working hours, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

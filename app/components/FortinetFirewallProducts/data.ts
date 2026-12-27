@@ -21,10 +21,10 @@ const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg
 export const seo = {
   title: "Fortinet FortiGate Next-Gen Firewalls in Dubai | GS IT",
   description:
-    "Compare current FortiGate next-generation firewalls for branch, campus and data centre, with sizing, installation and support from GS IT in Dubai.",
+    "Compare current FortiGate next-generation firewalls for branch, campus and data center, with sizing, installation and support from GS IT in Dubai.",
   ogTitle: "Fortinet FortiGate Firewalls in Dubai | GS IT",
   ogDescription:
-    "Compare current FortiGate firewall models from branch to data centre, supplied, installed and supported by GS IT in Dubai.",
+    "Compare current FortiGate firewall models from branch to data center, supplied, installed and supported by GS IT in Dubai.",
   image: MOB_BANNER, // Share image: the page's mobile banner
 };
 
@@ -39,7 +39,7 @@ export const bannerData = {
   heading: "Fortinet FortiGate Firewalls\n in Dubai",
   highlightLast: 2,
   description:
-    "Current FortiGate next-generation firewalls, from a small office to a data centre. GS IT sizes each model to the traffic you need to inspect, then installs, licenses and supports it.",
+    "Current FortiGate next-generation firewalls, from a small office to a data center. GS IT sizes each model to the traffic you need to inspect, then installs, licenses and supports it.",
   backgroundImage: BANNER,
   mobbanner: MOB_BANNER,
   buttons: [
@@ -75,8 +75,8 @@ export const waysData = {
     },
     {
       kicker: "High end",
-      title: "Data centre",
-      text: "High-throughput firewalls and chassis for data centres and service providers.",
+      title: "Data center",
+      text: "High-throughput firewalls and chassis for data centers and service providers.",
       points: ["FortiGate 1800F to 3700F", "FortiGate 4200F, 4400F and 4800F", "FortiGate 7081F and 7121F chassis"],
     },
   ],
@@ -99,7 +99,7 @@ export const catalogueData: FilterCatalogueData = {
     options: [
       { value: "br", label: "Branch" },
       { value: "cp", label: "Campus" },
-      { value: "dc", label: "Data centre" },
+      { value: "dc", label: "Data center" },
     ],
   },
   groups: [
@@ -109,7 +109,7 @@ export const catalogueData: FilterCatalogueData = {
       options: [
         { value: "br", label: "Small office and branch" },
         { value: "cp", label: "Campus and enterprise edge" },
-        { value: "dc", label: "Data centre" },
+        { value: "dc", label: "Data center" },
       ],
     },
     {
@@ -214,7 +214,7 @@ export const catalogueData: FilterCatalogueData = {
     {
       tag: "Campus and enterprise edge",
       title: "FortiGate 200G",
-      description: "Head offices that need deep SSL inspection and fibre connectivity. Successor to the 200F.",
+      description: "Head offices that need deep SSL inspection and fiber connectivity. Successor to the 200F.",
       image: card("fortigate-200g-card.jpg"),
       href: store("fortigate-200g"),
       enquireHref: enq("quote", { model: "FortiGate 200G", src: "Card: FortiGate 200G" }),
@@ -253,9 +253,9 @@ export const catalogueData: FilterCatalogueData = {
       filters: { tier: ["cp"], tp: ["c"], ff: ["r1"], svc: ["fgaas"] },
     },
     {
-      tag: "Data centre",
+      tag: "Data center",
       title: "FortiGate 1800F",
-      description: "Data centre edge and internal segmentation with 100GE ports.",
+      description: "Data center edge and internal segmentation with 100GE ports.",
       image: card("fortigate-1800f-card.jpg"),
       href: store("fortigate-1800f"),
       enquireHref: enq("quote", { model: "FortiGate 1800F", src: "Card: FortiGate 1800F" }),
@@ -263,9 +263,9 @@ export const catalogueData: FilterCatalogueData = {
       filters: { tier: ["dc"], tp: ["c"], ff: ["r2"] },
     },
     {
-      tag: "Data centre",
+      tag: "Data center",
       title: "FortiGate 2600F",
-      description: "Data centres that need more threat inspection at the same firewall throughput.",
+      description: "Data centers that need more threat inspection at the same firewall throughput.",
       image: card("fortigate-2600f-card.jpg"),
       href: store("fortigate-2600f"),
       enquireHref: enq("quote", { model: "FortiGate 2600F", src: "Card: FortiGate 2600F" }),
@@ -273,9 +273,9 @@ export const catalogueData: FilterCatalogueData = {
       filters: { tier: ["dc"], tp: ["c"], ff: ["r2"] },
     },
     {
-      tag: "Data centre",
+      tag: "Data center",
       title: "FortiGate 3000F",
-      description: "Large enterprise and data centre firewalls with high port density.",
+      description: "Large enterprise and data center firewalls with high port density.",
       image: card("fortigate-3000f-card.jpg"),
       href: store("fortigate-3000f"),
       enquireHref: enq("quote", { model: "FortiGate 3000F", src: "Card: FortiGate 3000F" }),
@@ -283,9 +283,9 @@ export const catalogueData: FilterCatalogueData = {
       filters: { tier: ["dc"], tp: ["c"], ff: ["r2"] },
     },
     {
-      tag: "Data centre",
+      tag: "Data center",
       title: "FortiGate 3200F",
-      description: "Data centres moving to 400GE, in a 2RU appliance.",
+      description: "Data centers moving to 400GE, in a 2RU appliance.",
       image: card("fortigate-3200f-card.jpg"),
       href: store("fortigate-3200f"),
       enquireHref: enq("quote", { model: "FortiGate 3200F", src: "Card: FortiGate 3200F" }),
@@ -293,9 +293,9 @@ export const catalogueData: FilterCatalogueData = {
       filters: { tier: ["dc"], tp: ["c"], ff: ["r2"] },
     },
     {
-      tag: "Data centre",
+      tag: "Data center",
       title: "FortiGate 3500F",
-      description: "High-throughput data centre edge and segmentation.",
+      description: "High-throughput data center edge and segmentation.",
       image: card("fortigate-3500f-card.jpg"),
       href: store("fortigate-3500f"),
       enquireHref: enq("quote", { model: "FortiGate 3500F", src: "Card: FortiGate 3500F" }),
@@ -303,7 +303,7 @@ export const catalogueData: FilterCatalogueData = {
       filters: { tier: ["dc"], tp: ["d"], ff: ["r2"] },
     },
     {
-      tag: "Data centre",
+      tag: "Data center",
       extraTags: ["As a service"],
       title: "FortiGate 3501F",
       description: "The 3500F with onboard SSD storage for local logging. Also available as a service.",
@@ -314,9 +314,9 @@ export const catalogueData: FilterCatalogueData = {
       filters: { tier: ["dc"], tp: ["d"], ff: ["r2"], svc: ["fgaas"] },
     },
     {
-      tag: "Data centre",
+      tag: "Data center",
       title: "FortiGate 3700F",
-      description: "Data centres and latency-sensitive networks, with ultra-low-latency ports.",
+      description: "Data centers and latency-sensitive networks, with ultra-low-latency ports.",
       image: card("fortigate-3700f-card.jpg"),
       href: store("fortigate-3700f"),
       enquireHref: enq("quote", { model: "FortiGate 3700F", src: "Card: FortiGate 3700F" }),
@@ -324,9 +324,9 @@ export const catalogueData: FilterCatalogueData = {
       filters: { tier: ["dc"], tp: ["d"], ff: ["r2"] },
     },
     {
-      tag: "Data centre",
+      tag: "Data center",
       title: "FortiGate 4200F",
-      description: "Hyperscale firewall for service providers and very large data centres.",
+      description: "Hyperscale firewall for service providers and very large data centers.",
       image: card("fortigate-4200f-card.jpg"),
       href: store("fortigate-4200f"),
       enquireHref: enq("quote", { model: "FortiGate 4200F", src: "Card: FortiGate 4200F" }),
@@ -334,9 +334,9 @@ export const catalogueData: FilterCatalogueData = {
       filters: { tier: ["dc"], tp: ["c"], ff: ["r34"] },
     },
     {
-      tag: "Data centre",
+      tag: "Data center",
       title: "FortiGate 4400F",
-      description: "Data centre protection and SD-WAN hub at terabit scale.",
+      description: "Data center protection and SD-WAN hub at terabit scale.",
       image: card("fortigate-4400f-card.jpg"),
       href: store("fortigate-4400f"),
       enquireHref: enq("quote", { model: "FortiGate 4400F", src: "Card: FortiGate 4400F" }),
@@ -344,9 +344,9 @@ export const catalogueData: FilterCatalogueData = {
       filters: { tier: ["dc"], tp: ["d"], ff: ["r34"] },
     },
     {
-      tag: "Data centre",
+      tag: "Data center",
       title: "FortiGate 4800F",
-      description: "Data centre routing and segmentation at multi-terabit scale.",
+      description: "Data center routing and segmentation at multi-terabit scale.",
       image: card("fortigate-4800f-card.jpg"),
       href: store("fortigate-4800f"),
       enquireHref: enq("quote", { model: "FortiGate 4800F", src: "Card: FortiGate 4800F" }),
@@ -354,7 +354,7 @@ export const catalogueData: FilterCatalogueData = {
       filters: { tier: ["dc"], tp: ["d"], ff: ["r34"] },
     },
     {
-      tag: "Data centre",
+      tag: "Data center",
       title: "FortiGate 7081F",
       description: "Chassis system that scales by adding blades, for large SD-WAN hubs and service providers.",
       image: card("fortigate-7081f-card.jpg"),
@@ -364,7 +364,7 @@ export const catalogueData: FilterCatalogueData = {
       filters: { tier: ["dc"], tp: ["d"], ff: ["ch"] },
     },
     {
-      tag: "Data centre",
+      tag: "Data center",
       title: "FortiGate 7121F",
       description: "Fortinet's largest chassis, for the heaviest inspection loads.",
       image: card("fortigate-7121f-card.jpg"),
@@ -381,7 +381,7 @@ export const fgaasData: FgaasData = {
   heading: "A FortiGate without the hardware,\n hosted by Fortinet",
   highlightLast: 3,
   subhead:
-    "FortiGate as a Service (FGaaS) runs a real FortiGate appliance in a Fortinet data centre. You pay a subscription instead of buying hardware, and there is nothing to ship, install or replace.",
+    "FortiGate as a Service (FGaaS) runs a real FortiGate appliance in a Fortinet data center. You pay a subscription instead of buying hardware, and there is nothing to ship, install or replace.",
   points: [
     {
       icon: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',
@@ -409,7 +409,7 @@ export const fgaasData: FgaasData = {
     models: [
       { name: "FortiGate 91G", text: "SD-WAN hub and wireless controller for branch networks", href: store("fortigate-90g") },
       { name: "FortiGate 901G", text: "Central inspection and SD-WAN hub for larger networks", href: store("fortigate-900g") },
-      { name: "FortiGate 3501F", text: "Data centre scale inspection and segmentation", href: store("fortigate-3500f") },
+      { name: "FortiGate 3501F", text: "Data center scale inspection and segmentation", href: store("fortigate-3500f") },
     ],
     usesLabel: "Common uses:",
     uses: "SD-WAN hub, wireless controller for thin-edge sites, central web proxy and inspection, and securing OT networks.",
@@ -422,7 +422,7 @@ export const olderData: OlderModelsData = {
   heading: "Running an older FortiGate?\n Here is its successor",
   highlightLast: 4,
   subhead:
-    "These models are no longer sold new. Installed units keep working, and their licences can be renewed until Fortinet's last service extension date.",
+    "These models are no longer sold new. Installed units keep working, and their licenses can be renewed until Fortinet's last service extension date.",
   columns: ["Model", "Status", "Current replacement"],
   rows: [
     { model: "FortiGate 60F", status: "Last order date 13 January 2027", replacement: { text: "FortiGate 70G", href: store("fortigate-70g") } },
@@ -438,7 +438,7 @@ export const olderData: OlderModelsData = {
   note: "Still running one of these? We renew FortiGuard and FortiCare on installed units and plan the move to the successor when you are ready.",
   buttons: [
     quote("Plan your upgrade", enq("upgrade", { src: "Older models: Plan your upgrade" })),
-    outline("Renew your licence", enq("renewal", { src: "Older models: Renew your licence" })),
+    outline("Renew your license", enq("renewal", { src: "Older models: Renew your license" })),
   ],
 };
 
@@ -461,7 +461,7 @@ export const featuresData = {
     {
       icon: "Share2",
       title: "Secure SD-WAN built in",
-      description: "Traffic takes the best available link automatically, with no separate SD-WAN licence or appliance.",
+      description: "Traffic takes the best available link automatically, with no separate SD-WAN license or appliance.",
     },
     {
       icon: "Eye",
@@ -532,7 +532,7 @@ export const faqHeaderData = {
     {
       question: "How much does a FortiGate firewall cost?",
       answer:
-        "The price depends on the model, the protection bundle (UTP or Enterprise Protection) and the term (1 or 3 years). We size the firewall first, then send an itemised quote, so you only pay for the capacity and protection you will use.",
+        "The price depends on the model, the protection bundle (UTP or Enterprise Protection) and the term (1 or 3 years). We size the firewall first, then send an itemized quote, so you only pay for the capacity and protection you will use.",
     },
     {
       question: "What is the difference between the 70G and 71G, or 120G and 121G?",
@@ -542,12 +542,12 @@ export const faqHeaderData = {
     {
       question: "Our FortiGate 60F, 80F, 100F or 200F is end of order. What now?",
       answer:
-        "It keeps working, and its licences can still be renewed until Fortinet's last service extension date. When you are ready, we move you to the G-series successor, such as the 70G, 90G, 120G or 200G, and migrate your policies.",
+        "It keeps working, and its licenses can still be renewed until Fortinet's last service extension date. When you are ready, we move you to the G-series successor, such as the 70G, 90G, 120G or 200G, and migrate your policies.",
     },
     {
       question: "What is FortiGate as a Service?",
       answer:
-        "A FortiGate 91G, 901G or 3501F hosted in a Fortinet data centre and paid for as a subscription, monthly or annually. There is no hardware to ship, install or replace. You configure it like any FortiGate, and GS IT can set it up and manage it for you.",
+        "A FortiGate 91G, 901G or 3501F hosted in a Fortinet data center and paid for as a subscription, monthly or annually. There is no hardware to ship, install or replace. You configure it like any FortiGate, and GS IT can set it up and manage it for you.",
     },
     {
       question: "Will our network go down during installation?",
@@ -557,7 +557,7 @@ export const faqHeaderData = {
     {
       question: "What if the firewall fails?",
       answer:
-        "For sites that cannot afford downtime, we deploy two FortiGates in high availability, so the second takes over automatically. FortiCare Premium covers hardware replacement and firmware updates. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        "For sites that cannot afford downtime, we deploy two FortiGates in high availability, so the second takes over automatically. FortiCare Premium covers hardware replacement and firmware updates. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
     },
     {
       question: "Do we need in-house IT staff to manage a FortiGate?",
@@ -591,7 +591,7 @@ export const enquiryData: EnquiryTabsData = {
   tabs: [
     { value: "quote", label: "New firewall", title: "Request a FortiGate quote", pickName: "New firewall", doneName: "firewall quote", modelField: "model" },
     { value: "upgrade", label: "Upgrade", title: "Plan your FortiGate upgrade", pickName: "Upgrade", doneName: "upgrade", modelField: "current_model" },
-    { value: "renewal", label: "Licence renewal", title: "Renew your Fortinet licence", pickName: "Licence renewal", doneName: "licence renewal", modelField: "current_model" },
+    { value: "renewal", label: "License renewal", title: "Renew your Fortinet license", pickName: "License renewal", doneName: "license renewal", modelField: "current_model" },
     { value: "bundle", label: "Protection bundle", title: "Get a protection bundle quote", pickName: "Protection bundle", doneName: "protection bundle", modelField: "model" },
     { value: "fgaas", label: "As a service", title: "Ask about FortiGate as a Service", pickName: "FortiGate as a Service", doneName: "FortiGate as a Service", modelField: "model" },
   ],
@@ -608,7 +608,7 @@ export const enquiryData: EnquiryTabsData = {
     { name: "current_model", label: "Current FortiGate model", type: "select", show: ["upgrade", "renewal"], options: FG_CURRENT_MODELS },
     { name: "units", label: "Number of units", type: "number", show: ["upgrade"], placeholder: "1" },
     { name: "serial_numbers", label: "Serial number(s)", type: "text", show: ["renewal"], placeholder: "e.g. FGT60FTK…" },
-    { name: "licence_expiry", label: "Current licence expiry", type: "month", show: ["renewal"] },
+    { name: "licence_expiry", label: "Current license expiry", type: "month", show: ["renewal"] },
     {
       name: "bundle",
       label: "Protection bundle",

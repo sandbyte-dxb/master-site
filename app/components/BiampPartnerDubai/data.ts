@@ -4,12 +4,12 @@ const IMG = "/assets/images/biamp-partner-dubai";
 const CONTACT_URL = "/contact-it-services-dubai";
 
 export const bannerData = {
-  badge: { label: "Authorised dealer, UAE", logo: `${IMG}/badge-logo.webp`, alt: "Biamp" },
-  tag: "Authorised Biamp Dealer in the UAE",
+  badge: { label: "Authorized dealer, UAE", logo: `${IMG}/badge-logo.webp`, alt: "Biamp" },
+  tag: "Authorized Biamp Dealer in the UAE",
   heading: "Biamp Partner Dubai\n for meeting room audio",
   highlightLast: 4,
   description:
-    "GS IT is an authorised Biamp dealer in the UAE. We design, install and support Biamp audio systems across the country, from a single meeting room to a full building. We size each space to the right Biamp system, show it working in your room, and stay accountable after go-live.",
+    "GS IT is an authorized Biamp dealer in the UAE. We design, install and support Biamp audio systems across the country, from a single meeting room to a full building. We size each space to the right Biamp system, show it working in your room, and stay accountable after go-live.",
   backgroundImage: `${IMG}/banner.webp`,
   mobbanner: `${IMG}/mob-banner.jpeg`,
   buttons: [
@@ -152,7 +152,7 @@ export const servicesData = {
     {
       icon: "Headphones",
       title: "Support after go-live",
-      description: "Firmware updates, remote monitoring, user handover and a 15-minute response on critical issues for clients on a support agreement.",
+      description: "Firmware updates, remote monitoring, user handover and a 10-minute remote response on critical issues for clients on a support agreement.",
     },
   ],
 };
@@ -206,7 +206,7 @@ export const procedureData = {
     { title: "Room survey", text: "Room size, ceiling, acoustics, network and how each space is used." },
     { title: "On-site demo", text: "A working Biamp setup in your room, on your Teams or Zoom account.", highlight: true },
     { title: "Proposal", text: "System design per room, scope and timeline, agreed with you first." },
-    { title: "Install and programme", text: "Cabling, mounting, DSP programming, network setup and room tuning." },
+    { title: "Install and program", text: "Cabling, mounting, DSP programming, network setup and room tuning." },
     { title: "Handover and support", text: "Test calls, user walkthrough, documentation and ongoing support." },
   ],
 };
@@ -219,7 +219,7 @@ export const whyData = {
     "A Biamp room depends on the network, the display, the meeting platform and the room itself. We support all four, so a fault has one owner.",
   data: [
     { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
-    { value: "15 min", title: "Critical response", text: "Response time on critical issues under our support agreements." },
+    { value: "10 min", title: "Critical remote response", text: "Remote response time on critical issues under our support agreements." },
     { value: `${portfolioData.employees}+`, title: "Specialists in-house", text: "Separate teams for AV installation, programming and network." },
   ],
 };
@@ -230,9 +230,9 @@ export const faqHeaderData = {
   highlightLast: 2,
   faqData: [
     {
-      question: "Is GS IT an authorised Biamp dealer in Dubai?",
+      question: "Is GS IT an authorized Biamp dealer in Dubai?",
       answer:
-        "Yes. GS IT is an authorised Biamp dealer in the UAE. We design, install, programme and support Biamp audio systems for meeting rooms, training spaces and whole buildings, with genuine Biamp products and manufacturer warranty.",
+        "Yes. GS IT is an authorized Biamp dealer in the UAE. We design, install, program and support Biamp audio systems for meeting rooms, training spaces and whole buildings, with genuine Biamp products and manufacturer warranty.",
     },
     {
       question: "Which Biamp system is right for my meeting room?",

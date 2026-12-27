@@ -23,7 +23,7 @@ export const fortiswitch3032G: LogitechProductData = {
     crumbs: fsCrumbs("FortiSwitch 3032G"),
     gallery: [{ src: `${IMG}/fortiswitch-2000-3000-series.webp`, alt: "FortiSwitch 3000 Series switches" }],
     badge: fsBadge,
-    tag: "Fortinet data centre switch",
+    tag: "Fortinet data center switch",
     heading: "FortiSwitch\n 3032G",
     highlightLast: 1,
     description: "A 32-port 100GE spine switch with 6.4 Tbps of switching and dual power. The replacement for the 3032E.",
@@ -112,7 +112,7 @@ export const fortiswitch3032G: LogitechProductData = {
     heading: "Where the 3032G\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "The 3032G is the spine of a FortiSwitch data centre, connecting leaf switches such as the 2048F at 100GE.",
+      "The 3032G is the spine of a FortiSwitch data center, connecting leaf switches such as the 2048F at 100GE.",
       "GS IT sizes the right version and support, maps your ports and VLANs, then installs and supports the switch after go-live.",
     ],
     facts: [
@@ -154,7 +154,7 @@ export const fortiswitch3032G: LogitechProductData = {
     faqData: [
       {
         question: "Who is the FortiSwitch 3032G for?",
-        answer: "It suits data centre spines and 100GE cores. We confirm the model after reviewing your device count, power needs and uplinks.",
+        answer: "It suits data center spines and 100GE cores. We confirm the model after reviewing your device count, power needs and uplinks.",
       },
       {
         question: "Does the FortiSwitch 3032G replace the FortiSwitch 3032E?",
@@ -166,7 +166,7 @@ export const fortiswitch3032G: LogitechProductData = {
       },
       {
         question: "Which transceivers do the uplinks need?",
-        answer: "Fortinet FN-TRAN transceivers that match the uplink speed and the fibre or copper run. We include the right transceivers in the quote.",
+        answer: "Fortinet FN-TRAN transceivers that match the uplink speed and the fiber or copper run. We include the right transceivers in the quote.",
       },
       {
         question: "What support does it need?",
@@ -174,7 +174,7 @@ export const fortiswitch3032G: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure the FortiSwitch 3032G, migrate your VLANs from the old switches, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure the FortiSwitch 3032G, migrate your VLANs from the old switches, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -186,8 +186,8 @@ export const fortiswitch3032G: LogitechProductData = {
     linkLabel: "View product",
     columns: 3,
     items: [
-      { title: "FortiSwitch 1048G", text: "Data centre and core · Data only", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-1048G` },
-      { title: "FortiSwitch 2048F", text: "Data centre and core · Data only", image: `${IMG}/fortiswitch-2000-3000-series.webp`, href: `${FS_STORE}/fortiswitch-2048F` },
+      { title: "FortiSwitch 1048G", text: "Data center and core · Data only", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-1048G` },
+      { title: "FortiSwitch 2048F", text: "Data center and core · Data only", image: `${IMG}/fortiswitch-2000-3000-series.webp`, href: `${FS_STORE}/fortiswitch-2048F` },
       { title: "FortiSwitch Rugged", text: "Rugged · Up to 421 W", image: `${IMG}/fortiswitch-rugged-series.webp`, href: `${FS_STORE}/fortiswitch-rugged` },
     ],
   },

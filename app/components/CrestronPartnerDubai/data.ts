@@ -16,7 +16,7 @@ export const bannerData = {
   heading: "Crestron Partner Dubai\n for meeting rooms that just work",
   highlightLast: 6,
   description:
-    "GS IT is a Crestron Certified Integrated Partner in Dubai. We design, install, programme and support Crestron video conferencing, wireless presentation, room control and AV-over-IP for meeting rooms, boardrooms and training rooms. One touch starts the meeting. One partner owns the result.",
+    "GS IT is a Crestron Certified Integrated Partner in Dubai. We design, install, program and support Crestron video conferencing, wireless presentation, room control and AV-over-IP for meeting rooms, boardrooms and training rooms. One touch starts the meeting. One partner owns the result.",
   backgroundImage: `${IMG}/banner.webp`,
   mobbanner: `${IMG}/mobile-banner.webp`, // 716x350, cropped around the touch panel
   buttons: [
@@ -158,7 +158,7 @@ export const servicesData = {
     {
       icon: "TrendingUp",
       title: "System design",
-      description: "We specify control, displays, audio and network per room, and standardise the design so every room works the same way.",
+      description: "We specify control, displays, audio and network per room, and standardize the design so every room works the same way.",
     },
     {
       icon: "Wrench",
@@ -168,7 +168,7 @@ export const servicesData = {
     {
       icon: "Headphones",
       title: "Support after go-live",
-      description: "Firmware updates, XiO Cloud monitoring, user handover and a 15-minute response on critical issues for clients on a support agreement.",
+      description: "Firmware updates, XiO Cloud monitoring, user handover and a 10-minute remote response on critical issues for clients on a support agreement.",
     },
   ],
 };
@@ -222,7 +222,7 @@ export const procedureData = {
     { title: "Site survey", text: "Room use, existing equipment, network and integration points." },
     { title: "On-site demo", text: "A working Crestron setup in your own space.", highlight: true },
     { title: "Proposal", text: "Room-by-room design, scope and timeline, agreed with you first." },
-    { title: "Install and programme", text: "Cabling, mounting, interface programming, network setup and testing." },
+    { title: "Install and program", text: "Cabling, mounting, interface programming, network setup and testing." },
     { title: "Handover and support", text: "User walkthrough, documentation, XiO Cloud setup and ongoing support." },
   ],
 };
@@ -235,7 +235,7 @@ export const whyData = {
     "A Crestron room depends on the network, the meeting platform, the AV and the people using it. We support all four, so a fault has one owner.",
   data: [
     { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
-    { value: "15 min", title: "Critical response", text: "Response time on critical issues under our support agreements." },
+    { value: "10 min", title: "Critical remote response", text: "Remote response time on critical issues under our support agreements." },
     { value: `${portfolioData.employees}+`, title: "Specialists in-house", text: "Separate teams for AV installation, programming and network." },
   ],
 };
@@ -248,7 +248,7 @@ export const faqHeaderData = {
     {
       question: "Is GS IT a certified Crestron partner in Dubai?",
       answer:
-        "Yes. GS IT is a Crestron Certified Integrated Partner in Dubai. We supply genuine Crestron products with manufacturer warranty, and we design, install, programme and support the systems we deliver across the UAE.",
+        "Yes. GS IT is a Crestron Certified Integrated Partner in Dubai. We supply genuine Crestron products with manufacturer warranty, and we design, install, program and support the systems we deliver across the UAE.",
     },
     {
       question: "What can a Crestron system control?",

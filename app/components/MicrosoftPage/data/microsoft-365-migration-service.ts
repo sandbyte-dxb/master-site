@@ -80,7 +80,7 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "6",
+        value: "9",
         desc: "Migration types covered",
       },
       {

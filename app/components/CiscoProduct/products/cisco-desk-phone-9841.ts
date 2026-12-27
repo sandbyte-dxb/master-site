@@ -41,7 +41,7 @@ export const deskPhone9841: LogitechProductData = {
       { label: "Display", value: "3.5\" grayscale, backlit" },
       { label: "Line keys", value: "4" },
       { label: "Network", value: "2-port Gigabit, PoE Class 2" },
-      { label: "Colours", value: "Carbon Black, First Light" },
+      { label: "Colors", value: "Carbon Black, First Light" },
     ],
     aboutTitle: "About this series",
     about: [
@@ -55,9 +55,9 @@ export const deskPhone9841: LogitechProductData = {
   },
   modelsData: {
     tag: "Models",
-    heading: "Desk Phone 9841\n colour options",
+    heading: "Desk Phone 9841\n color options",
     highlightLast: 2,
-    subhead: "Same hardware in two finishes. Choose the colour that suits your office.",
+    subhead: "Same hardware in two finishes. Choose the color that suits your office.",
     groups: [
       {
         label: "9841 models",
@@ -110,7 +110,7 @@ export const deskPhone9841: LogitechProductData = {
       {
         icon: phoneIcons.lock,
         title: "Built-in security",
-        description: "Secure boot, TLS 1.3 signalling and encrypted media on every model.",
+        description: "Secure boot, TLS 1.3 signaling and encrypted media on every model.",
       },
       {
         icon: phoneIcons.leaf,
@@ -217,7 +217,7 @@ export const deskPhone9841: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

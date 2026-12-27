@@ -128,8 +128,8 @@ export const fortipam: LogitechProductData = {
     heading: "Where FortiPAM\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "FortiPAM suits any organisation where admin passwords are shared, rarely changed or used by outside vendors. It removes standing access to critical systems and gives auditors a full record of who did what, and when.",
-      "GS IT sizes the licence, designs the policies, deploys FortiPAM with your FortiGate and directory, then supports it after go-live.",
+      "FortiPAM suits any organization where admin passwords are shared, rarely changed or used by outside vendors. It removes standing access to critical systems and gives auditors a full record of who did what, and when.",
+      "GS IT sizes the license, designs the policies, deploys FortiPAM with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
       { value: "Video", label: "and keystroke session recording" },
@@ -201,7 +201,7 @@ export const fortipam: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We discover your privileged accounts, design the vault and approval rules, onboard admins and vendors, and support FortiPAM after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We discover your privileged accounts, design the vault and approval rules, onboard admins and vendors, and support FortiPAM after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
