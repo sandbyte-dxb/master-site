@@ -478,6 +478,13 @@ export const trackRecordData = {
   { src: "/assets/images/structured-cabling/partner8.svg", alt: "Siemon" },
   { src: "/assets/images/structured-cabling/partner9.svg", alt: "Schneider Electric" },
   { src: "/assets/images/structured-cabling/partner10.svg", alt: "CommScope" },
+  // Server and storage partners, same files as /server-and-storage
+  { src: "/assets/images/server-and-storage/partner1.svg", alt: "QNAP" },
+  { src: "/assets/images/server-and-storage/partner2.svg", alt: "Dell Technologies" },
+  { src: "/assets/images/server-and-storage/partner3.svg", alt: "Lenovo" },
+  { src: "/assets/images/server-and-storage/partner5.svg", alt: "Synology" },
+  { src: "/assets/images/server-and-storage/partner7.svg", alt: "NetApp" },
+  { src: "/assets/images/server-and-storage/partner8.svg", alt: "Hewlett Packard Enterprise" },
 ]  ;
 export const whygsData = {
   tag: "Why Choose Us",

@@ -108,7 +108,7 @@ export const NAME_WORDS: string[] = [
   "Absen", "Acronis", "Barco", "Biamp", "Bose", "Bose Professional", "Cisco", "Meraki", "Webex", "Clevertouch",
   "Crestron", "Extron", "Fortinet", "Huawei", "Jabra", "Logitech", "Microsoft", "Microsoft Teams", "Microsoft 365",
   "Teams Rooms", "Azure", "Intune", "Entra", "Copilot", "Mimecast", "Palo Alto Networks", "Microsoft Defender", "Falcon Insight", "Falcon Complete", "Qualys", "Active Directory", "Juniper", "Linux", "Telnet", "Safetica", "Sennheiser",
-  "Buffalo", "Shure", "Sophos", "Synology", "Ubiquiti", "Veeam", "Yamaha", "Yealink", "Yeastar", "Linkus", "Mitel", "HP Poly", "Poly", "Neat",
+  "Shure", "Sophos", "Synology", "Ubiquiti", "Veeam", "Yamaha", "Yealink", "Yeastar", "Linkus", "Mitel", "HP Poly", "Poly", "Neat",
   "Zoom Rooms", "Google Meet", "Google", "Android", "Apple", "Samsung", "Hikvision", "Dahua", "Bosch",
   "Honeywell", "Genetec", "Avigilon", "Kramer", "Dell", "Dell Technologies", "Hewlett Packard Enterprise", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom", "Chromebook",
   "Hubware", "Mali", "Etisalat", "Facebook", "Instagram", "Canva", "Bluetooth", "Cortex", "Dante",
