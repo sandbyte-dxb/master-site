@@ -150,8 +150,9 @@ export default function IconCardGrid({
               {data.ecosystemBadges.title}
             </p>
 
-            {/* Logos grouped with an even gap; they wrap onto a new line on narrow screens */}
-            <div className="flex flex-wrap items-center gap-x-8 gap-y-4 md:gap-x-8 xl:flex-nowrap xl:gap-x-[clamp(20px,4.6875vw,90px)]">
+            {/* Logos: two columns on phones, spread across the full width from 521px
+                until the title sits beside them (md), then grouped with an even gap */}
+            <div className="grid w-full grid-cols-2 items-center gap-x-8 gap-y-4 min-[521px]:flex min-[521px]:flex-wrap min-[521px]:justify-between md:w-auto md:justify-start xl:flex-nowrap xl:gap-x-[clamp(20px,4.6875vw,90px)]">
               {data.ecosystemBadges.platforms.map((item) => (
                 <div className="flex shrink-0 items-center" key={item.name}>
                   {/* Logo only; the platform name is carried by the alt text */}

@@ -3,12 +3,17 @@ import SectionHeader, {
   type SectionHeaderData,
 } from "@/app/components/common/Heading/SectionHeader";
 import LucideIcon from "@/app/components/common/LucideIcon";
+import HashButton from "@/app/components/common/HashButton";
+
+// The plan card's button (a link, or a HashButton for a same-page target with hideUrl)
+const CTA_CLASS =
+  "mt-auto flex h-[60px] items-center justify-center gap-2 rounded-full bg-primary text-[16px] font-medium text-white shadow-[0_8px_20px_rgba(17,74,159,0.25)] transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary";
 
 export interface SupportPlan {
   title: string;
   description: string;
   rows: { label: string; value: string }[];
-  cta: { text: string; href: string };
+  cta: { text: string; href: string; hideUrl?: boolean }; // hideUrl: optional, same-page "#…" target as a button, no address on hover (default off)
 }
 
 export interface SupportItem {
@@ -64,13 +69,17 @@ export default function SupportPlanSection({
               ))}
             </dl>
 
-            <a
-              href={plan.cta.href}
-              className="mt-auto flex h-[60px] items-center justify-center gap-2 rounded-full bg-primary text-[16px] font-medium text-white shadow-[0_8px_20px_rgba(17,74,159,0.25)] transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-            >
-              {plan.cta.text}
-              <ArrowRight className="h-5 w-5" strokeWidth={1.6} />
-            </a>
+            {plan.cta.hideUrl && plan.cta.href.startsWith("#") ? (
+              <HashButton href={plan.cta.href} className={`${CTA_CLASS} w-full`}>
+                {plan.cta.text}
+                <ArrowRight className="h-5 w-5" strokeWidth={1.6} />
+              </HashButton>
+            ) : (
+              <a href={plan.cta.href} className={CTA_CLASS}>
+                {plan.cta.text}
+                <ArrowRight className="h-5 w-5" strokeWidth={1.6} />
+              </a>
+            )}
           </div>
 
           {/* Support items */}

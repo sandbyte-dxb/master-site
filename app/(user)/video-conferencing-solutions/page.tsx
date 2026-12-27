@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Index from "../../components/VideoConferencing/Index";
 import { seo, faqHeaderData } from "@/app/components/VideoConferencing/data";
-import { videoConferencingService } from "@/app/components/VideoConferencing/seo";
+import { videoConferencingService, videoConferencingVideo } from "@/app/components/VideoConferencing/seo";
 import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
 import { CANONICAL_SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
@@ -49,6 +49,13 @@ const page = async () => {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c"),
+        }}
+      />
+      {/* VideoObject schema in its own script tag */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(videoConferencingVideo).replace(/</g, "\\u003c"),
         }}
       />
       <Index />
