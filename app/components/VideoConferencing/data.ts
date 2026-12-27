@@ -17,8 +17,8 @@ export const bannerData = {
   points: [
     { value: `Since 2013`, desc: "Deploying AV solutions in the UAE " },
     { value: "One-Touch", desc: "Join from the room controller" },
-    { value: "Multi-Platform ", desc: "Teams, Zoom & Webex certified " },
-    { value: "UAE Support ", desc: "Full AMC coverage across emirates " },
+    { value: "Multi-Platform ", desc: "Works with Teams, Zoom & Webex" },
+    { value: "UAE Support ", desc: "Full AMC coverage across the Emirates" },
   ],
   buttons: [
     {
@@ -67,7 +67,7 @@ export const rightFitData = {
       titleLine1: "Built for ",
       titleLine2: "Your Platform ",
       description:
-        "Runs natively on Teams, Zoom and Webex, with no extra apps for staff to download.",
+        "Your room runs natively on Teams, Zoom or Webex, with no extra apps for staff to download.",
       featured: false,
       pattern: false,
     },
@@ -75,7 +75,7 @@ export const rightFitData = {
       titleLine1: "Right Sized",
       titleLine2: "to Each Space",
       description:
-        "Displays, mics and cameras match the exact room size for optimal audio visuals. ",
+        "Displays, mics and cameras are sized to the room, so everyone can see and hear.",
       featured: false,
       pattern: false,
     },
@@ -91,7 +91,7 @@ export const rightFitData = {
       titleLine1: "Any Device, ",
       titleLine2: "Any Guest ",
       description:
-        "BYOD capabilities support visitors to join discussions from their own devices. ",
+        "BYOD lets visitors join the call from their own devices.",
       featured: false,
       pattern: false,
     },
@@ -677,7 +677,7 @@ export const serverChoicesData = {
   ],
 };
 export const partnersData = {
-  tag: "AUTHORISED PARTNERS",
+  tag: "TECHNOLOGY PARTNERS",
   heading: "Supported by \n Trusted Brand Networks",
   highlightLast: 3,
   imageSrc: "/assets/images/video-conf/GS.AV.svg",
@@ -916,7 +916,7 @@ export const whyChooseUsData = {
     {
       title: "Single-Vendor AV & Network",
       description:
-        "GS AV and GS IT handle room systems, network rules and firewalls under one contract.",
+        "GS AV (our Audio Visual Integration company) and GS IT handle room systems, network rules and firewalls under one contract.",
     },
     {
       title: "In-House Control Programming",
@@ -1025,7 +1025,7 @@ export const recomData = {
   secondaryCtaHref: contactData.emailHref,
   secondaryCtaIcon: "Mail",
   points: [
-    "Authorized partner sourcing",
+    "Sourced through authorized channels",
     "Platform-certified hardware",
     "Multi-room project capability",
     "UAE-wide AMC coverage",
