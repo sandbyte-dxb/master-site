@@ -63,7 +63,7 @@ export default function Hero({
         })),
         points: h.points,
       }}
-      descstyle="max-w-[60ch]"
+      descstyle="md:max-w-[47ch] lg:max-w-[60ch]"
       keypointsColumns={1}
       desktopOverlay={desktopOverlay}
       hideOverlayFrom={page.hideOverlayFrom}

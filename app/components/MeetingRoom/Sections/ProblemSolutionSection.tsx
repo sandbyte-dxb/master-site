@@ -66,7 +66,7 @@ export default function ProblemSolutionSection({
                   <span className="block text-16 !leading-[1.4] text-[#0A7A1E]">
                     {data.solutionLabel ?? "Our solution"}
                   </span>
-                  <p className="mt-3.5 max-w-[66ch] text-16 !leading-[1.45] text-paragraph md:mt-[22px] xl:text-18">
+                  <p className="mt-3.5 max-w-[66ch] text-paragraph md:mt-[22px] text-18">
                     {item.solution}
                   </p>
                 </div>

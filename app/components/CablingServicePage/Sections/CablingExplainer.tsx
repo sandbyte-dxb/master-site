@@ -215,8 +215,10 @@ function Paragraphs({
 }
 export default function CablingExplainer({
   data,
+  hideMobileImage = false,
 }: {
   data: CablingExplainerData;
+  hideMobileImage?: boolean; // opt-in: below 1024px leave out the photo above the text (default: shown, 374px tall)
 }) {
   const mobileData = data.mobile ?? data;
 
@@ -255,6 +257,7 @@ export default function CablingExplainer({
       </div>
 
       {/* ───────── Mobile / tablet image on top, fading into white ───────── */}
+      {!hideMobileImage && (
       <div className="relative h-[374px] lg:hidden">
         <Image
           src={data.imageMobile ?? data.image}
@@ -270,9 +273,10 @@ export default function CablingExplainer({
           }}
         />
       </div>
+      )}
 
       {/* ───────── Content ───────── */}
-      <div className="container relative z-10  w-[calc(100%-32px)]  pb-8  lg:mx-0 lg:w-full lg:max-w-none lg:py-[82px] lg:pb-[82px]">
+      <div className={`container relative z-10  w-[calc(100%-32px)] ${hideMobileImage ? "pt-82" : ""} pb-8  lg:mx-0 lg:w-full lg:max-w-none lg:py-[82px] lg:pb-[82px]`}>
         <header className="lg:border-b border-[#D3D3D3] pb-4 pt-3 lg:pb-6 lg:pt-0">
           <div className="lg:hidden">
             <CopyContent data={mobileData} mobile />
