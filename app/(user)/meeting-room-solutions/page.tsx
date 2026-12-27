@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Index from "../../components/MeetingRoom/Index";
 import { bannerData, faqHeaderData } from "@/app/components/MeetingRoom/data";
-import { seo, meetingRoomService } from "@/app/components/MeetingRoom/seo";
+import { seo, meetingRoomService, meetingRoomVideo } from "@/app/components/MeetingRoom/seo";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
@@ -48,6 +48,13 @@ const page = async () => {
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{
                     __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c"),
+                }}
+            />
+            {/* VideoObject schema in its own script tag */}
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{
+                    __html: JSON.stringify(meetingRoomVideo).replace(/</g, "\\u003c"),
                 }}
             />
             <Index />

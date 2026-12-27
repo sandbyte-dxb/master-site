@@ -150,9 +150,7 @@ export const partnersHeaderData = {
   { src: "/assets/images/server-and-storage/partner1.svg", alt: "QNAP" },
   { src: "/assets/images/server-and-storage/partner2.svg", alt: "Dell Technologies" },
   { src: "/assets/images/server-and-storage/partner3.svg", alt: "Lenovo" },
-  { src: "/assets/images/server-and-storage/partner4.svg", alt: "NVIDIA" },
   { src: "/assets/images/server-and-storage/partner5.svg", alt: "Synology" },
-  { src: "/assets/images/server-and-storage/partner6.svg", alt: "Buffalo" }, 
   { src: "/assets/images/server-and-storage/partner7.svg", alt: "NetApp" }, 
   { src: "/assets/images/server-and-storage/partner8.svg", alt: "Hewlett Packard Enterprise" }, 
 ]  ; 

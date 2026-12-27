@@ -20,6 +20,8 @@ interface ComparisonTableProps {
   scenarioColClass?: string;
   // Opt-in: the "Scenario" column label renders as a <p> instead of an <h3> (desktop and mobile). Off keeps the <h3>.
   scenarioAsText?: boolean;
+  // Opt-in: all three column labels (scenario, without, with) render as <p> instead of <h3> (desktop and mobile). Off keeps the <h3>.
+  headersAsText?: boolean;
   headers: {
     scenario: string;
     without: string;
@@ -34,8 +36,10 @@ export default function ComparisonTable({
   withFirstOnMobile = false,
   scenarioColClass = "w-[102px] sm:w-[200px]",
   scenarioAsText = false,
+  headersAsText = false,
 }: ComparisonTableProps) {
-  const ScenarioTag = scenarioAsText ? "p" : "h3";
+  const ScenarioTag = scenarioAsText || headersAsText ? "p" : "h3";
+  const ColumnTag = headersAsText ? "p" : "h3";
   // Refs to every `.rowheight` element, grouped by row index across all
   // three desktop columns (scenario / without / with).
   const rowRefs = useRef<HTMLDivElement[][]>(data.map(() => []));
@@ -119,6 +123,34 @@ export default function ComparisonTable({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // Re-measure when the table or its phone label column changes width, not only on a window resize (late layout
+  // shifts, column width changes, zoom). Height changes are ignored, so setting the row heights cannot loop.
+  const tableRef = useRef<HTMLDivElement>(null);
+  const scenarioColRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const els = [tableRef.current, scenarioColRef.current].filter((el): el is HTMLDivElement => !!el);
+    if (!els.length || typeof ResizeObserver === "undefined") return;
+    const widths = new Map(els.map((el) => [el, el.getBoundingClientRect().width]));
+    let frame = 0;
+    const ro = new ResizeObserver((entries) => {
+      let changed = false;
+      for (const entry of entries) {
+        const w = entry.contentRect.width;
+        if (widths.get(entry.target as HTMLDivElement) !== w) changed = true;
+        widths.set(entry.target as HTMLDivElement, w);
+      }
+      if (!changed) return;
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(equalizeAll);
+    });
+    els.forEach((el) => ro.observe(el));
+    return () => {
+      ro.disconnect();
+      cancelAnimationFrame(frame);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   // Phones: each time the table comes into view, the columns slide a little to the left and back, showing that
   // another column sits to the right. Runs again after the table leaves the screen and comes back; skipped when
   // the user has already swiped to the other column or prefers reduced motion.
@@ -150,9 +182,9 @@ export default function ComparisonTable({
   const withoutSlide = (
     <SwiperSlide key="without" style={{ width: 175, flexShrink: 0 }}>
       <div className="relative   rounded-2xl bg-[#F7FBFF] bg1">
-        <h3     ref={setHeaderRef} className=" text-[16px] lg:text-27    leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-[#909090]  md:font-medium   md:mb-6  px-2 md:px-5 pt-5 pb-5 md:pb-0">
+        <ColumnTag     ref={setHeaderRef} className=" text-[16px] lg:text-27    leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-[#909090]  md:font-medium   md:mb-6  px-2 md:px-5 pt-5 pb-5 md:pb-0">
           {headers.without}
-        </h3>
+        </ColumnTag>
         <hr className="mx-2   border-[#D3D3D3]" />
         <div className="divide-y divide-[#D3D3D3]">
           {data.map((row, i) => (
@@ -169,9 +201,9 @@ export default function ComparisonTable({
   const withSlide = (
     <SwiperSlide key="with" style={{ width: 197, flexShrink: 0 }}>
       <div className="relative rounded-2xl bg-[linear-gradient(135deg,#1A2E6E_0%,#1A3FA0_100%)] bg-2">
-        <h3     ref={setHeaderRef} className=" text-[16px] lg:text-27  leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-white  md:font-medium  md:mb-6 ps-2 md:px-5 pt-5 pb-5 md:pb-0">
+        <ColumnTag     ref={setHeaderRef} className=" text-[16px] lg:text-27  leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-white  md:font-medium  md:mb-6 ps-2 md:px-5 pt-5 pb-5 md:pb-0">
           {headers.with}
-        </h3>{" "}
+        </ColumnTag>{" "}
         <hr className="mx-2   border-[#D3D3D3]" />
         <div className="divide-y divide-[#d3d3d3]">
           {data.map((row, i) => (
@@ -185,10 +217,10 @@ export default function ComparisonTable({
   );
 
   return (
-    <div className="relative rounded-3xl bg-[#F3F6FB] p-2 md:p-6 mt-6 md:mt-52 overflow-auto">
+    <div ref={tableRef} className="relative rounded-3xl bg-[#F3F6FB] p-2 md:p-6 mt-6 md:mt-52 overflow-auto">
       {/* ── Mobile: fixed Scenario column + Swiper for Without/With ── */}
       <div ref={mobileRef} className="flex md:hidden gap-x-2">
-        <div className={`shrink-0 ${scenarioColClass}`}>
+        <div ref={scenarioColRef} className={`shrink-0 ${scenarioColClass}`}>
           <ScenarioTag     ref={setHeaderRef} className=" text-[16px] lg:text-27  leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-paragraph  md:font-medium md:mb-6 ps-2 pt-5 pb-5 md:px-4 md:py-6">
             {headers.scenario}
           </ScenarioTag>
@@ -247,12 +279,12 @@ export default function ComparisonTable({
         </div>
 
         <div className="relative   rounded-2xl bg-[#F7FBFF] bg-1">
-          <h3
+          <ColumnTag
             ref={setHeaderRef}
             className="text-[16px] lg:text-27 leading-[1.75] lg:leading-[1.2967] tracking-[-3%] text-[#909090] md:font-medium px-4 py-6 flex items-start border-b border-[#D3D3D3]"
           >
             {headers.without}
-          </h3>
+          </ColumnTag>
           <div className="divide-y divide-[#D3D3D3]">
             {data.map((row, i) => (
               <div
@@ -267,12 +299,12 @@ export default function ComparisonTable({
         </div>
 
         <div className="relative   rounded-2xl bg-2 bg-[linear-gradient(135deg,#1A2E6E_0%,#1A3FA0_100%)] shadow-[0_20px_40px_-12px_rgba(26,46,110,0.35)]">
-          <h3
+          <ColumnTag
             ref={setHeaderRef}
             className="text-[16px] lg:text-27 leading-[1.75] lg:leading-[1.2967] tracking-[-3%] md:font-medium text-white px-4 py-6 flex items-start border-b border-[#D3D3D3]"
           >
             {headers.with}
-          </h3>
+          </ColumnTag>
           <div className="divide-y divide-[#D3D3D3]">
             {data.map((row, i) => (
               <div

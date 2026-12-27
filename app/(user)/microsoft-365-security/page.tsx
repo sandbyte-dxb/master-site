@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import MicrosoftPage from "@/app/components/MicrosoftPage/Index";
 import { microsoftMetadata } from "@/app/components/MicrosoftPage/metadata";
 import { page as data } from "@/app/components/MicrosoftPage/data/microsoft-365-security";
-import { m365SecurityService } from "@/app/components/MicrosoftPage/seo/microsoft-365-security";
+import { m365SecurityService, m365SecurityCollection } from "@/app/components/MicrosoftPage/seo/microsoft-365-security";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
@@ -46,6 +46,8 @@ export default function Page() {
           __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c"),
         }}
       />
+      {/* CollectionPage schema in its own script tag */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(m365SecurityCollection).replace(/</g, "\\u003c") }} />
       <MicrosoftPage data={data} />
     </>
   );

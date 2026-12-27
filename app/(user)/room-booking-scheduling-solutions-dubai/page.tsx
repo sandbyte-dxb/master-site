@@ -1,40 +1,13 @@
-import type { Metadata } from "next";
-import Index from "../../components/RoomBookingScheduling/Index";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/RoomBookingScheduling/data";
-import { roomBookingServiceJsonLd } from "@/app/components/RoomBookingScheduling/seo";
+import Index from "@/app/components/RoomBookingScheduling/Index";
+import { roomBookingJsonLd, roomBookingMetadata } from "@/app/components/RoomBookingScheduling/seo";
 
-// Same metadata the CMS page had: its SEO fields were empty, so only the page name is used as the title
-// and the descriptions stay empty (no fallback to the site-wide default description).
-const title = "Room Booking & Scheduling Solutions";
+// Head tags and JSON-LD come from the page's SEO file (app/components/RoomBookingScheduling/seo.ts).
+export const generateMetadata = roomBookingMetadata;
 
-export const metadata: Metadata = {
-  title,
-  description: "",
-  alternates: {
-    canonical: canonicalUrl("/room-booking-scheduling-solutions-dubai"),
-  },
-  openGraph: { title, description: "" },
-  twitter: { title, description: "" },
-  robots: { index: false, follow: false },
-};
-
-const page = async () => {
+const page = () => {
   return (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd(
-            "/room-booking-scheduling-solutions-dubai",
-            faqHeaderData.faqData,
-          ),
-        }}
-      />
-      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: roomBookingServiceJsonLd() }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: roomBookingJsonLd() }} />
       <Index />
     </>
   );

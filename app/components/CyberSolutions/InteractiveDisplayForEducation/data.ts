@@ -1,9 +1,8 @@
 // Generated word for word from the design handoff (interactive-display-for-education.html, 22 Dec 2026), on the shared solution-page sections.
-import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
-import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
+// Visible content only: the head tags and JSON-LD are in ./seo.ts (AGENTS.md "SEO files: one per page").
+import type { CyberSolutionContent } from "../types";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
-import { CONTACTS, ROBOTS, SITE_NAME } from "../shared/it-infrastructure-shared";
+import { CONTACTS } from "../shared/it-infrastructure-shared";
 
 const SLUG = "interactive-display-for-education";
 const FORM = "#display-enquiry";
@@ -12,16 +11,12 @@ const HERO = `${IMG}/interactive-display-education-hero.webp`;
 const MOB_HERO = `${IMG}/interactive-display-education-mob-banner.jpg`; // crop of HERO for phones, 900×703
 
 // Handoff links → routes on this site
-const ROUTES = {
+export const ROUTES = {
   displays: "/interactive-display-solutions",
   smartClassroom: "/smart-classroom-av-solutions", // handoff /smart-classroom-solutions (redirects here)
   avAmc: "/av-annual-maintenance-contract",
+  enterpriseWifi: "/enterprise-wifi-solutions",
 } as const;
-
-const TITLE = "Interactive Display for Education in Dubai | GS IT";
-const DESCRIPTION =
-  "Interactive displays for schools and universities in Dubai. GS IT surveys, sizes, installs and supports classroom panels, with 24/7 remote support.";
-const OG_DESCRIPTION = "Classroom interactive displays for UAE schools and universities, surveyed, installed and supported by GS IT.";
 
 // Icons from the design (inner markup of 24×24 outline SVGs)
 const I = {
@@ -53,24 +48,8 @@ const size = (inch: number, hint: string, rooms: string, mounting: string, alt: 
   image: { src: `${IMG}/interactive-display-education-${inch}-inch.webp`, alt, width: 1200, height: 719 },
 });
 
-export const interactiveDisplayForEducation: CyberSolutionPage = {
+export const interactiveDisplayForEducation: CyberSolutionContent = {
   slug: SLUG,
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    robots: ROBOTS,
-    ogSiteName: SITE_NAME,
-    ogLocale: "en_AE",
-    ogTitle: TITLE,
-    ogDescription: OG_DESCRIPTION,
-    image: MOB_HERO, // share image: the page's mobile banner (its real size and type)
-    imageWidth: 900,
-    imageHeight: 703,
-    imageType: "image/jpeg",
-    imageAlt: "Student using a classroom interactive display while the teacher watches",
-    twitterTitle: TITLE,
-    twitterDescription: OG_DESCRIPTION,
-  },
   hero: {
     crumbs: [{ label: "Home", href: "/" }, { label: "Interactive Displays", href: ROUTES.displays }, { label: "Education" }],
     tag: "Interactive displays for schools · Dubai & UAE · Since 2013",
@@ -267,7 +246,7 @@ export const interactiveDisplayForEducation: CyberSolutionPage = {
       id: "faqs",
       type: "faq",
       head: { tag: "FAQs", heading: "Frequently Asked Questions", highlightLast: 3, subhead: "" },
-      left: 4,
+      left: 5,
       items: [
         {
           question: "What is an interactive display for education?",
@@ -277,7 +256,7 @@ export const interactiveDisplayForEducation: CyberSolutionPage = {
         {
           question: "Interactive display or projector: which is better for a classroom?",
           answer:
-            "For most classrooms, an interactive display. It stays bright with the lights on, has no lamps or filters to replace and never needs recalibrating. Projectors still suit very large halls that need an image bigger than 105 inches. We compare both options for your rooms during the survey.",
+            "For most classrooms, an interactive display. It stays bright with the lights on, has no lamps or filters to replace and rarely needs recalibrating. Projectors still suit very large halls that need an image bigger than 105 inches. We compare both options for your rooms during the survey.",
         },
         {
           question: "What size interactive display does a classroom need?",
@@ -293,6 +272,7 @@ export const interactiveDisplayForEducation: CyberSolutionPage = {
           question: "Can students share their screens from Chromebooks or iPads?",
           answer:
             "Yes. Most education displays support wireless sharing from Windows, Mac, Chromebook, iPad and Android devices over the school network. We configure the network side so that sharing works reliably and stays inside your school Wi-Fi rather than an open connection.",
+          links: [{ text: "school Wi-Fi", href: ROUTES.enterpriseWifi }],
         },
         {
           question: "Can you install displays without disrupting lessons?",
@@ -308,6 +288,12 @@ export const interactiveDisplayForEducation: CyberSolutionPage = {
           question: "How long do classroom displays last, and what support do you offer?",
           answer:
             "With regular care, an interactive display typically lasts 7 to 10 years. GS IT provides 24/7 remote support, and an optional AV maintenance contract adds preventive maintenance, firmware updates and on-site visits to keep every classroom running.",
+          links: [{ text: "AV maintenance contract", href: ROUTES.avAmc }],
+        },
+        {
+          question: "Can interactive displays work with the equipment our school already has?",
+          answer:
+            "Yes. Interactive displays connect to existing teacher laptops, classroom PCs and speakers, and the built-in computer covers the rest. During the survey we check your current equipment, cabling and network points, and we tell you what can stay and what needs replacing.",
         },
       ],
     },
@@ -334,31 +320,4 @@ export const interactiveDisplayForEducation: CyberSolutionPage = {
     engineer: "AV engineer",
     submit: "Request survey",
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Interactive Displays", item: `${SITE}${ROUTES.displays}` },
-        { "@type": "ListItem", position: 3, name: "Interactive Display for Education", item: `${SITE}/${SLUG}` },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
-    },
-    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
-    serviceSchema({
-      path: "/interactive-display-for-education",
-      name: "Interactive Displays for Education in Dubai",
-      alternateName: "Classroom Interactive Displays",
-      serviceType: "Interactive Display Installation",
-      category: "Audio Visual Services",
-      description:
-        "GS IT supplies, installs and supports interactive displays for schools, colleges and universities across Dubai and the UAE, so lessons can be written on, shared and saved from the front of the room.",
-      audience: { audienceType: "Schools, colleges and universities" },
-    }),
-  ],
 };

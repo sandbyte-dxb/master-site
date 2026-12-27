@@ -38,6 +38,7 @@ interface SixFeaturesGridProps {
   subtitleClass?: string;
   imagePosition?: ImagePosition;
   children?: ReactNode; // extra content under the grid, e.g. a related-services band
+  id?: string; // optional section anchor for same-page links, e.g. #solutions (default none)
 }
 
 function FeatureCard({
@@ -135,13 +136,14 @@ export default function SixFeaturesGrid({
   subtitleClass,
   imagePosition = "center",
   children,
+  id,
 }: SixFeaturesGridProps) {
   const leftItems = data.leftItems ?? [];
   const rightItems = data.rightItems ?? [];
   const gridItems = data.items ?? [...leftItems, ...rightItems];
 
   return (
-    <section className="bg-white py-82 rounded-2xl">
+    <section id={id} className={`bg-white py-82 rounded-2xl${id ? " scroll-mt-8" : ""}`}>
       <div className="container">
         <SectionHeader
           data={data}

@@ -20,7 +20,7 @@ import Designfactor, { type cddata }  from '@/app/components/common/Numbox/Numbe
 import SupportPlanSection from "@/app/components/common/AvSections/SupportPlanSection";
 
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
-import rawData from "./data.json";
+import rawData from "./data";
 import {
   logoList,
   videoRoomLogos,
@@ -32,12 +32,17 @@ import {
 
 const data = fillPortfolio(rawData);
 
-// Our Partners: card titles from data.json, each card's logos the full group from common/logos.ts
+// Our Partners: card titles from data.ts, each card's logos from the groups in common/logos.ts.
+// This page only: Clevertouch and OneScreen (classroom panels) are left out of Displays & LED, and Barco moves
+// from Cameras & Streaming to Displays & LED (SEO handoff). The shared groups stay as they are for other pages.
 const partnerGroups = {
   "audio-dsp": audioDspLogos,
-  "displays-led": displayLogos,
+  "displays-led": [
+    ...Object.values(displayLogos).filter((l) => l !== displayLogos.clevertouch && l !== displayLogos.oneScreen),
+    videoRoomLogos.barco,
+  ],
   control: controlSwitchingLogos,
-  "cameras-streaming": videoRoomLogos,
+  "cameras-streaming": Object.values(videoRoomLogos).filter((l) => l !== videoRoomLogos.barco),
 };
 const partnersCategories: CategoryLogos[] = data.partnersCategories.map((cat) => ({
   ...cat,
@@ -59,11 +64,13 @@ const Index = () => (
      
      <IconCardGrid data={data.formatsData as IconGridData} gridcount={4} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
     <ChallengesTable data={data.challengesData as ChallengesTableData} variant={"default"} subtitleClass="max-w-[40ch] lg:max-w-[52ch]" />
-    <WhyChooseUs data={data.whyData as WhyDataType} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[55ch]" />
+    {/* compactMobile: on phones the Why Choose Us cards fit their text (no tall empty gap between title and description) */}
+    <WhyChooseUs data={data.whyData as WhyDataType} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[55ch]" compactMobile />
     <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
     <Designfactor approachData={data.workData as cddata} gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-4  2xl:!gap-x-7.5   " 
         variant={'subtitleBorder'} subtitleClass="max-w[200ch]"  />
-    <HowWeWork data={data.deploymentData as DeploymentDataType} variant={"subtitle"} subtitleClass="" />
+    {/* listTitleTag h3: the "What happens" label in each stage panel is an <h3> (same look) */}
+    <HowWeWork data={data.deploymentData as DeploymentDataType} variant={"subtitle"} subtitleClass="" listTitleTag="h3" />
     <SupportPlanSection data={data.supportData} variant="default" subtitleClass="max-w-[53ch] lg:max-w-[53ch]" />
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">

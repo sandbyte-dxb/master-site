@@ -49,7 +49,7 @@ export const solutionsMenu = {
             { label: "Command & Control Centres", href: "/command-and-control-center-solutions" },
             { label: "Crisis Rooms", href: "/crisis-room-av-solutions" },
             { label: "Executive Boardrooms", href: "/boardroom-av-solutions" },
-            { label: "Experience Centres", href: "/experience-centre-av-solutions" },
+            { label: "Experience Centers", href: "/experience-center-av" },
             { label: "Home Cinemas", href: "/home-cinema-solution" },
             { label: "Immersive Rooms", href: "/immersive-room-av-solutions" },
             { label: "Meeting Rooms", href: "/meeting-room-solutions" },

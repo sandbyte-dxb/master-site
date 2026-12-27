@@ -6,14 +6,15 @@
     "description": "GS IT designs and installs immersive room solutions that turn walls and floors into one responsive space. Guests step into your story while your staff runs each visit via intuitive controls.",
     "backgroundImage": "/assets/images/immersive-room/banner.jpeg",
     "mobbanner": "/assets/images/immersive-room/20.jpeg",
-    "mobbannerAlt": "Three people standing before a purple-lit waterfall projection in an immersive room",
+    "backgroundImageAlt": "Visitors standing before a purple waterfall-style projection in an immersive room",
     "buttons": [
       {
         "text": "Explore room types",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#walkthrough"
+        "href": "#walkthrough",
+        "hideUrl": true
       },
       {
         "text": "Request a site survey",
@@ -21,7 +22,8 @@
         "hoverScroll": true,
         "bgButton": "bg-white",
         "dark": false,
-        "href": "#contact"
+        "href": "#contact",
+        "hideUrl": true
       }
     ],
     "points": [
@@ -45,8 +47,8 @@
   },
   "overviewData": {
     "tag": "Overview",
-    "heading": "Rooms That Respond \n to Your Navigating Guests",
-    "highlightLast": 4,
+    "heading": "Rooms That Respond \n to Your Guests",
+    "highlightLast": 3,
     "subhead": "GS IT's immersive room solutions account for the dimensions, lighting, and sound behavior of your space, so audio carries cleanly and visuals stay sharp with easy-to-use controls.",
     "items": [
       {
@@ -69,7 +71,7 @@
       {
         "type": "image",
         "image": "/assets/images/immersive-room/overview2.jpeg",
-        "title": "Visitors viewing colourful projections in an immersive room"
+        "title": "Visitors viewing colorful projections in an immersive room"
       },
       {
         "type": "card",
@@ -218,7 +220,8 @@
       "title": "Not sure which layout suits your space?",
       "description": "Share your floor plan and intended visitor experience, and we will outline the best layout options.",
       "button": "Talk to an AV specialist",
-      "href": "#contact"
+      "href": "#contact",
+      "hideUrl": true
     }
   },
   "equipmentData": {
@@ -494,7 +497,7 @@
       { "label": "Monitoring", "value": "Remote, where network allows" },
       { "label": "Spares", "value": "Critical spares plan agreed" }
     ],
-    "cta": { "text": "Ask about AV AMC", "href": "#enquiry" }
+    "cta": { "text": "Ask about AV AMC", "href": "#contact", "hideUrl": true }
   },
   "items": [
     {
@@ -599,6 +602,7 @@
     "heading": "Proven Technology \n Behind Each Room We Deliver",
     "highlightLast": 3,
     "imageSrc": "/assets/images/video-conf/GS.AV.svg",
+    "imageAlt": "GS AV",
     "rightDescription": "Our hardware choices bring together established AV brands suited to each immersive room's environment and ongoing operational needs."
   },
   "partnersCategories": [
@@ -612,11 +616,11 @@
         },
         {
           "src": "/assets/images/immersive-room/p2.svg",
-          "alt": ""
-        }, 
+          "alt": "Epson"
+        },
         {
           "src": "/assets/images/immersive-room/p3.svg",
-          "alt": ""
+          "alt": "BenQ"
         },
         {
           "src": "/assets/images/immersive-room/p4.svg",
@@ -646,7 +650,7 @@
         }, 
         {
           "src": "/assets/images/immersive-room/tp4.svg",
-          "alt": ""
+          "alt": "Unilumin"
         }
       ]
     },
@@ -677,15 +681,15 @@
         },
         {
           "src": "/assets/images/immersive-room/tp6.svg",
-          "alt": ""
+          "alt": "L-Acoustics"
         },
         {
           "src": "/assets/images/immersive-room/tp7.svg",
-          "alt": ""
+          "alt": "Audio-Technica"
         },
         {
           "src": "/assets/images/immersive-room/tp8.svg",
-          "alt": ""
+          "alt": "Meyer Sound"
         }
       ]
     },
@@ -867,9 +871,9 @@
     ],
     "after": {
       "title": "After handover", 
-      "text": "Immersive rooms integrate edge-blended projectors, playback servers, and interactive sensors that may drift over time. An <a href='/it-amc-dubai' class='font-semibold no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>AV AMC</a> is mandatory to maintain optical accuracy and protect your investment.",
+      "text": "Immersive rooms integrate edge-blended projectors, playback servers, and interactive sensors that may drift over time. An <a href='/av-annual-maintenance-contract' class='font-semibold no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>AV AMC</a> is strongly recommended to maintain optical accuracy and protect your investment.",
       "button": "Learn more about AV AMC",
-      "href": "#contact"
+      "href": "/av-annual-maintenance-contract"
     }
   },
   "faqHeaderData": {
@@ -886,29 +890,31 @@
         "answer": "Yes, our in-house team produces the visual media, custom software, and interactive applications tailored to your immersive room technology. When you already have a creative agency or internal team, we coordinate directly with them from the initial brief through final testing to verify smooth playback across all room surfaces."
       }, 
       {
-        "question": "What do you need from us before surveying immersive workspaces?",
-        "answer": "Please share a floor plan showing ceiling heights, site photos, and the goals for your immersive workspaces. Knowing your target launch window and maximum visitor capacity also helps our engineers prepare accurate measurements and light tests during the initial site visit."
-      }, 
+        "question": "What do you need from us before the site survey?",
+        "answer": "Please share a floor plan showing ceiling heights, site photos, and the goals for your immersive room. Knowing your target launch window and maximum visitor capacity also helps our engineers prepare accurate measurements and light tests during the initial site visit."
+      },
       {
-        "question": "Projection or LED: which immersive display solutions suit our space?",
-        "answer": "The right choice among immersive display solutions comes down to ambient light and viewing distance. Projection works well in dark spaces and across floors, while fine-pitch LED handles bright rooms and close viewing. Light readings taken at your survey guide the final mix for immersive and simulation display solutions."
-      }, 
+        "question": "Projection or LED: which suits our immersive room?",
+        "answer": "The right choice between projection and LED comes down to ambient light and viewing distance. Projection works well in dark spaces and across floors, while fine-pitch LED handles bright rooms and close viewing. Light readings taken at your survey guide the final mix of display technology.",
+        "links": [{ "text": "fine-pitch LED", "href": "/video-wall-solutions" }]
+      },
       {
-        "question": "What decides the hardware needed for an immersive video room?",
-        "answer": "Surface dimensions and target image clarity determine the hardware specification for an immersive video room. Larger walls or detailed visuals require higher-lumen projectors or finer LED pixel pitches, which we finalize during design based on your site survey and content goals."
-      }, 
+        "question": "What decides the hardware needed for an immersive room?",
+        "answer": "Surface dimensions and target image clarity determine the hardware specification for an immersive room. Larger walls or detailed visuals require higher-lumen projectors or finer LED pixel pitches, which we finalize during design based on your site survey and content goals."
+      },
       {
-        "question": "Can you add interaction or immersive virtual reality solutions?",
-        "answer": "Yes, depth cameras and LiDAR sensors turn walls and floors into responsive touch or motion surfaces, and we also integrate immersive virtual reality solutions when a project calls for headsets. Our engineers map sensor coverage during design and fine-tune tracking accuracy on site with real visitors."
-      }, 
+        "question": "Can you add touch or motion interaction to an immersive room?",
+        "answer": "Yes, depth cameras and LiDAR sensors turn walls and floors into responsive touch or motion surfaces. Our engineers map sensor coverage during design and fine-tune tracking accuracy on site with real visitors."
+      },
       {
-        "question": "Do we need a technician to run an immersive meeting room?",
-        "answer": "No, daily operation in an immersive meeting room needs no specialist technical skills. We program named presets that launch media, audio, and lighting from a single control tablet, enabling your sales or front-desk staff to host sessions confidently after brief handover training."
-      }, 
+        "question": "Do we need a technician to run an immersive room?",
+        "answer": "No, daily operation needs no specialist technical skills. We program named presets that launch media, audio, and lighting from a single control tablet, enabling your sales or front-desk staff to host sessions confidently after brief handover training."
+      },
       {
-        "question": "How often do immersive room projection solutions in Dubai need maintenance?",
-        "answer": "Quarterly or biannual maintenance works best for immersive room projection solutions in Dubai. Even with long-lasting laser projectors, scheduled AMC visits help maintain image blends and color accuracy while catching hardware wear early."
-      }, 
+        "question": "How often does an immersive room need maintenance?",
+        "answer": "Quarterly or biannual maintenance works best for an immersive room. Even with long-lasting laser projectors, scheduled AMC visits help maintain image blends and color accuracy while catching hardware wear early.",
+        "links": [{ "text": "scheduled AMC visits", "href": "/av-annual-maintenance-contract" }]
+      },
       {
         "question": "Can our team update content in the immersive room ourselves?",
         "answer": "Yes, you can upload and schedule new media independently inside your immersive room. We configure an intuitive content management workflow and train your staff during handover, allowing your marketing or operations team to launch fresh campaigns without booking a support visit."
@@ -922,6 +928,8 @@
   "ctaData": {
     "backgroundImage": "/assets/images/immersive-room/ctabanner.jpeg",
     "mobbanner": "/assets/images/immersive-room/mob-cta.jpeg",
+    "imageAlt": "Visitor and host in an immersive room lit by flowing aurora-style projections",
+    "altOnDesktop": true,
     "tag": "Start Your Project",
     "heading": "Ready to make your space \n the talk of the town?",
     "highlightLast": 10,
@@ -942,7 +950,7 @@
       "submitText": "Request Call Back",
       "fields": [
         { "name": "name", "label": "Name", "type": "text", "required": true, "autoComplete": "name" },
-        { "name": "email", "label": "Work email", "type": "email", "required": true, "autoComplete": "email", "half": true },
+        { "name": "email", "label": "Email", "type": "email", "required": true, "autoComplete": "email", "half": true },
         { "name": "phone", "label": "Phone number", "type": "tel", "required": true, "autoComplete": "tel", "half": true }, 
         {
           "name": "roomType",
@@ -969,7 +977,7 @@
       "tag": "Related Services",
       "heading": "Services That Pair With \n Immersive Rooms",
       "highlightLast": 2,
-      "subhead": "These services cover the wider AV and IT environment connected to an immersive meeting room or experience space.",
+      "subhead": "These services cover the wider AV and IT environment connected to an immersive room or experience space.",
       "data": [
         {
           "title": "Boardroom AV",
@@ -989,7 +997,7 @@
         {
           "title": "Network Infrastructure",
           "description": "Switching and Wi-Fi sized for heavy video traffic.",
-          "href": "/switching-and-routing-solutions"
+          "href": "/network-solutions"
         }
       ]
     },

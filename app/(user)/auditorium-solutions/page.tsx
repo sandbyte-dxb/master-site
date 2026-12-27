@@ -1,38 +1,14 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/AuditoriumAvSolutions/Index";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import rawData from "@/app/components/AuditoriumAvSolutions/data.json";
-import { fillPortfolio } from "@/app/components/common/fillPortfolio";
-import { auditoriumServiceJsonLd } from "@/app/components/AuditoriumAvSolutions/seo";
+import { auditoriumJsonLd, auditoriumMetadata } from "@/app/components/AuditoriumAvSolutions/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/auditorium-solutions") },
-  title: "Auditorium AV Solutions in Dubai | GS IT",
-  description:
-    "Auditorium AV solutions in Dubai from GS IT. Sound, displays, cameras, streaming and stage control sized to your seating, so every seat hears and sees clearly.",
-};
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts)
+export const generateMetadata = auditoriumMetadata;
 
-const page = async () => {
+export default function Page() {
   return (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd(
-            "/auditorium-solutions",
-            fillPortfolio(rawData.faqHeaderData.faqData),
-          ),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: auditoriumServiceJsonLd() }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: auditoriumJsonLd() }} />
       <Index />
     </>
   );
-};
-
-export default page;
+}

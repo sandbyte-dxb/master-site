@@ -283,6 +283,7 @@ const nextConfig: NextConfig = {
         ["/sennheiser", "/sennheiser-partner-dubai"],
         ["/shure", "/shure-partner-dubai"],
         ["/projector-solutions", "/projection-mapping"],
+        ["/experience-centre-av-solutions", "/experience-center-av"],
 
       ].map(([source, destination]) => ({
         source,

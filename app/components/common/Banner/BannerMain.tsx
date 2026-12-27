@@ -614,7 +614,7 @@ export default function BannerMain({
                   />
                   {bannerData.subheading && (
                     <p
-                      className={`${onDark("text-primary", "!text-white", "md:!text-white")} mt-2 text-[20px] leading-[1.4] tracking-[-0.02em] lg:text-24 ${subtitleClassName}`}
+                      className={`${onDark("text-primary", "!text-white", "md:!text-white")} banner-tablet-mw mt-2 text-[20px] leading-[1.4] tracking-[-0.02em] lg:text-24 ${subtitleClassName}`}
                     >
                       {bannerData.subheading}
                     </p>
@@ -630,7 +630,7 @@ export default function BannerMain({
                   </div>
                 )}
                 <p
-                  className={`${descW.rest} ${descW.hasMaxW ? "cms-maxw" : ""} ${onDark("text-paragraph", "!text-white", "md:!text-white")} lg:text-paragraph text-[16px]  lg:text-[18px] 3xl:text-[24px] leading-[1.625] lg:leading-[1.778] 3xl:leading-[1.334] tracking-[-3%] ${descriptionClassName}`}
+                  className={`${descW.rest} ${descW.hasMaxW ? "cms-maxw" : ""} banner-tablet-mw ${onDark("text-paragraph", "!text-white", "md:!text-white")} lg:text-paragraph text-[16px]  lg:text-[18px] 3xl:text-[24px] leading-[1.625] lg:leading-[1.778] 3xl:leading-[1.334] tracking-[-3%] ${descriptionClassName}`}
                   style={descW.style as React.CSSProperties}
                 >
                   <Linked value={{ text: bannerData.description, links: bannerData.descriptionLinks }} />
@@ -681,7 +681,13 @@ export default function BannerMain({
                   )}
 
                   {bannerData.points && bannerData.points.length > 1 && (
-                    <div className="mt-52">
+                    // Tablets (768–1023px): the stats are no wider than the description above them (banner-tablet-mw in
+                    // globals.css), so they line up with the copy instead of running across the photo. tabletOneLine keeps its own row.
+                    // text-[16px]: the description's size on tablets, so a descstyle width in ch measures the same here.
+                    <div
+                      className={`mt-52 ${tabletOneLine ? "" : "banner-tablet-mw md:max-lg:text-[16px]"}`}
+                      style={tabletOneLine ? undefined : (descW.style as React.CSSProperties)}
+                    >
                       <div className={`w-full  grid grid-cols-2 ${tabletOneLine ? "md:max-xl:grid-cols-[repeat(3,auto)] md:max-xl:justify-between" : ""} xl:flex gap-4  xl:gap-7  3xl:gap-10.5`}>
                         {bannerData.points?.map((point, i) => (
                           <div key={i} className={`${classpointdes}`}>

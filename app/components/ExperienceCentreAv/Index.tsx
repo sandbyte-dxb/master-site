@@ -15,7 +15,7 @@ import ContactCta, { type FeatureItem as CtaData } from "@/app/components/common
 import RelatedServicesSection, { type RelatedServicesData } from "@/app/components/common/AvSections/RelatedServicesSection";
 import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
-import rawData from "./data.json";
+import rawData from "./data";
 import { certificationLogos as certs } from "@/app/components/common/logos";
 
 const data = fillPortfolio(rawData);
@@ -24,11 +24,11 @@ const data = fillPortfolio(rawData);
 const certTitle = "Certifications Held by Our Engineers";
 const certifications = Object.values(certs); // every certification in common/logos.ts, in its order
 
-// Experience Centre AV Solutions page (new design). The older page is /experience-center-solutions.
+// Experience Center AV Solutions page (new design).
 // Hero buttons point to #contact (footer CTA) and #center-types (centre types section).
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch]" desktopOverlay />
+    <BannerMain bannerData={data.bannerData as BannerData} sideFadeVariant="light" descstyle="max-w-[62ch]" desktopOverlay />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <Overview data={data.overviewData as ITArchitectureData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
     <div id="center-types" className="scroll-mt-8">
@@ -46,7 +46,7 @@ const Index = () => (
     <ChallengesTable data={data.challengesData as ChallengesTableData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[45ch] 2xl:max-w-[56ch]" />
     <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
     <WhyChooseUs data={data.whyData as WhyDataType} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[45ch] 2xl:max-w-[56ch]" />
-    <HowWeWork data={data.deploymentData as DeploymentDataType} variant={"subtitle"} subtitleClass="" />
+    <HowWeWork data={data.deploymentData as DeploymentDataType} variant={"subtitle"} subtitleClass="" listTitleTag="h3" />
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">
       <ContactCta data={data.ctaData as CtaData} descclass="max-w-[65ch]" sectionspace="pt-[calc((100vw-32px)*0.764+16px)] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]" />

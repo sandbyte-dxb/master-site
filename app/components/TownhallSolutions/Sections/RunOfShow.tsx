@@ -132,7 +132,7 @@ export default function RunOfShow({ data, variant, subtitleClass }: Props) {
             <h3 className="text-24 font-medium tracking-[-0.03em] text-primary">{data.cta.title}</h3>
             <p className="mt-2 text-18 text-paragraph">{data.cta.description}</p>
           </div>
-          <CustomButton text={data.cta.button} icon="ArrowRight" bgButton="bg-primary" dark href={data.cta.href} className="shrink-0" />
+          <CustomButton text={data.cta.button} icon="ArrowRight" bgButton="bg-primary" dark href={data.cta.href} hideUrl className="shrink-0" />
         </div>
       </div>
     </section>
