@@ -13,7 +13,7 @@ import { type DeploymentDataType } from "@/app/components/common/AvSections/Depl
 import HowWeWork from "@/app/components/common/AvSections/HowWeWork";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import FooterCtaWithForm, { type FeatureItem as CtaData, type CallbackFormData } from "@/app/components/common/Banner/FooterCtaWithForm";
- 
+
 import RelatedServicesSection, { type RelatedServicesData } from "@/app/components/common/AvSections/RelatedServicesSection";
 
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
@@ -42,7 +42,7 @@ const partnerBrandsData: PartnerBrandsData = {
   highlightLast: data.partnersHeader.highlightLast,
   aside: {
     logo: data.partnersHeader.imageSrc,
-    logoAlt: "GS.AV",
+    logoAlt: data.partnersHeader.imageAlt,
     text: data.partnersHeader.rightDescription,
   },
   groups: data.partnersCategories.map((cat) => ({
@@ -55,7 +55,7 @@ const partnerBrandsData: PartnerBrandsData = {
 
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch]" desktopOverlay />
+    <BannerMain bannerData={data.bannerData as BannerData} sideFadeVariant="light" descstyle="max-w-[62ch]" desktopOverlay />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <Overview data={data.overviewData as ITArchitectureData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
     <div id="walkthrough" className="scroll-mt-8">
@@ -67,7 +67,7 @@ const Index = () => (
     <ChallengesTable data={data.challengesData as ChallengesTableData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] max-w-[67ch]" />
     <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
     <WhyChooseUs data={data.whyData as WhyDataType} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] max-w-[60ch]" />
-    <HowWeWork data={data.deploymentData as DeploymentDataType} variant={"subtitle"} subtitleClass="max-w-[110ch]" gridCols="lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1fr)]" />
+    <HowWeWork data={data.deploymentData as DeploymentDataType} variant={"subtitle"} subtitleClass="max-w-[110ch]" gridCols="lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1fr)]" listTitleTag="h3" />
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">
       <FooterCtaWithForm data={data.ctaData as CtaData} form={data.ctaData.form as CallbackFormData} descclass="max-w-[65ch]" sectionspace="pt-[calc((100vw-56px)*0.95)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]" />

@@ -344,7 +344,7 @@ export default function RunOfShowIllustration({ segment }: { segment: RunOfShowS
         ref={svgRef}
         viewBox="0 0 1300 740"
         role="img"
-        aria-label="Isometric illustration of a townhall space with stage, LED wall, cameras, microphones and seated audience, labelled by equipment"
+        aria-label="Isometric illustration of a townhall space with stage, LED wall, cameras, microphones and seated audience, labeled by equipment"
         className={`block h-auto w-full max-md:min-w-[720px] ${styles.svg}`}
       />
     </div>
