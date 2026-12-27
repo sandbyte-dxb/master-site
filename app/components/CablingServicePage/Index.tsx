@@ -10,7 +10,8 @@ import RackComparison from "./Sections/RackComparison";
 import RelatedServices from "./Sections/RelatedServices";
 import RepairProcess from "./Sections/RepairProcess";
 import Services from "./Sections/Services";
-import WhyChoose from "./Sections/WhyChoose";
+import Testimonials from "@/app/components/common/Testimonials";
+import { testimonialsData } from "@/app/components/common/data";
 import type {
   AttentionSectionData,
   ContactSectionData,
@@ -20,7 +21,6 @@ import type {
   RelatedServicesSectionData,
   RepairProcessSectionData,
   ServicesSectionData,
-  WhyChooseSectionData,
 } from "./types";
 
 type BannerProps = ComponentProps<typeof BannerMain>;
@@ -33,10 +33,10 @@ export type CablingPageSection =
   | { type: "liveWork"; data: LiveWorkSectionData }
   | { type: "repairProcess"; data: RepairProcessSectionData }
   | { type: "pricing"; data: PricingSectionData }
-  | { type: "whyChoose"; data: WhyChooseSectionData }
+  | { type: "testimonials" } // the shared Google reviews slider (common Testimonials)
   | { type: "relatedServices"; data: RelatedServicesSectionData }
   | { type: "faq"; data: FaqProps }
-  | { type: "contact"; data: ContactSectionData }
+  | { type: "contact"; data: ContactSectionData; mobileImageHeight?: number } // phones, opt-in: photo height in px
   | {
       type: "custom";
       id: string;
@@ -64,14 +64,14 @@ function renderSection(section: CablingPageSection, index: number) {
       return <RepairProcess key={index} data={section.data} />;
     case "pricing":
       return <Pricing key={index} data={section.data} />;
-    case "whyChoose":
-      return <WhyChoose key={index} data={section.data} />;
+    case "testimonials":
+      return <Testimonials key={index} data={testimonialsData.review} header={testimonialsData.Header} />;
     case "relatedServices":
       return <RelatedServices key={index} data={section.data} />;
     case "faq":
       return <FaqSection key={index} {...section.data} />;
     case "contact":
-      return <ContactSection key={index} data={section.data} />;
+      return <ContactSection key={index} data={section.data} mobileImageHeight={section.mobileImageHeight} />;
     case "custom": {
       const CustomSection = section.component;
       return <CustomSection key={section.id} data={section.data} />;

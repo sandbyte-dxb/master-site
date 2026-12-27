@@ -8,10 +8,10 @@ import CablingHandover from "@/app/components/CablingServicePage/Sections/Cablin
 import ContactSection from "@/app/components/CablingServicePage/Sections/ContactSection";
 import Pricing from "@/app/components/CablingServicePage/Sections/Pricing";
 import RelatedServices from "@/app/components/CablingServicePage/Sections/RelatedServices";
-import WhyChoose from "@/app/components/CablingServicePage/Sections/WhyChoose";
+import Testimonials from "@/app/components/common/Testimonials";
 import { warehouseCablingData } from "./data";
 import { WarehousePlanning } from "./Sections/WarehousePlanning";
-import { TrustedbyData } from "../../common/data";
+import { TrustedbyData, testimonialsData } from "../../common/data";
 
 
 export default function WarehouseCabling() {
@@ -27,10 +27,10 @@ export default function WarehouseCabling() {
       <CablingDelivery data={data.delivery} />
       <CablingHandover data={data.handover} />
       <Pricing data={data.pricing} />
-      <WhyChoose data={data.whyChoose} />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <RelatedServices data={data.relatedServices} />
       <FaqSection {...data.faq} />
-      <ContactSection data={data.contact} />
+      <ContactSection data={data.contact} mobileImageHeight={340} />
     </>
   );
 }

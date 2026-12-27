@@ -9,7 +9,7 @@ const assetRoot = "/assets/images/cabling/fiber-splicing";
 
 export const fiberSplicingAssets = {
   heroDesktop: `${assetRoot}/hero-desktop.jpg`,
-  heroMobile: `${assetRoot}/hero-mobile.jpg`,
+  heroMobile: `${assetRoot}/fiber-splicing-hero-mobile.jpg`,
   services: {
     fusion: `${assetRoot}/fusion-splicing.jpg`,
     termination: `${assetRoot}/fiber-termination.jpg`,
@@ -17,6 +17,7 @@ export const fiberSplicingAssets = {
     extending: `${assetRoot}/extending-rerouting.jpg`,
   },
   contact: `${assetRoot}/fiber-splicing-request.jpg`,
+  contactMobile: `${assetRoot}/fiber-splicing-request-mobile.jpg`,
 } as const;
 
 const arrowIcon = "/assets/images/icons/fullarrow.svg";
@@ -346,6 +347,7 @@ export const faqs = [
 /* ───────────── Request fiber work (shared contact section) ───────────── */
 export const contactData = {
   image: fiberSplicingAssets.contact,
+  mobileImage: fiberSplicingAssets.contactMobile,
   imageAlt: "Gloved hand feeding a yellow optical fiber into a blue splice-on connector",
   tag: "Request fiber work",
   heading: "Tell Us About Your Fiber.\nWe Will Splice and Test It.",
@@ -355,7 +357,7 @@ export const contactData = {
     ["Site check", "We inspect the route, splice points and existing panels."],
     ["Quotation and schedule", "You receive an itemized quote and a time to do the work."],
   ],
-  callLabel: "Prefer to call?",
+  callLabel: "",
   phone: siteContact.phone,
   phoneHref: siteContact.phoneHref,
   formTitle: "What do you need?",

@@ -51,7 +51,7 @@ export type Section =
       itemHeading?: "h3" | "h4"; // tag for the card titles (default h3); h4 sits them under the group titles
     })
   // Numbered photo cards with a small label, e.g. entry points from the gate to the critical zones
-  | (Base & { type: "coverage"; items: { image: Img; label: string; title: string; text: string }[] })
+  | (Base & { type: "coverage"; items: { image: Img; label?: string; title: string; text: string }[] }) // label optional: left off, no small line above the title
   // Tinted icon cards, the last a navy call-to-action card
   // cta.link.hideUrl: same-page target, no address on hover
   | (Base & { type: "features"; items: IconItem[]; cta?: { icon: string; title: string; link: Link & { hideUrl?: boolean } } })
@@ -91,6 +91,7 @@ export type Section =
   | {
       type: "callback";
       id: string;
+      tag?: string; // optional small tag above the heading
       image: string;
       imageRatio: number; // photo height ÷ width: sizes the space above the copy on phones, where the photo sits on top
       mobileImage?: string; // optional phone photo (default: image)

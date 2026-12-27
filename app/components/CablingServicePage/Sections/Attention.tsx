@@ -24,7 +24,7 @@ export default function Attention({ data }: { data: AttentionSectionData }) {
             <div key={text} className="flex min-w-0 items-start gap-2 lg:gap-4 pb-3 md:pb-6">
               <span aria-hidden="true" className="mt-2 size-[10px] shrink-0 bg-primary" />
               <div className="flex min-w-0 flex-col items-start gap-2">
-                <p className="text-[clamp(16px,0.97vw,18px)] leading-[26px] text-paragraph">{text}</p>
+                <p className="  text-18 text-paragraph">{text}</p>
                 <span
                   className={`inline-flex rounded-2xl text-[14px] leading-[26px] ${
                     label === "Repair"

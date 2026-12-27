@@ -11,8 +11,8 @@ import CablingHandover from "@/app/components/CablingServicePage/Sections/Cablin
 import ContactSection from "@/app/components/CablingServicePage/Sections/ContactSection";
 import Pricing from "@/app/components/CablingServicePage/Sections/Pricing";
 import RelatedServices from "@/app/components/CablingServicePage/Sections/RelatedServices";
-import WhyChoose from "@/app/components/CablingServicePage/Sections/WhyChoose";
-import { TrustedbyData } from "../../common/data";
+import Testimonials from "@/app/components/common/Testimonials";
+import { TrustedbyData, testimonialsData } from "../../common/data";
 import { dataCenterCablingData } from "./data";
 
 function PlanningSection({ data }: { data: typeof dataCenterCablingData.planning }) {
@@ -52,7 +52,7 @@ function PlanningSection({ data }: { data: typeof dataCenterCablingData.planning
                           <span className="flex h-7 w-6 shrink-0 items-center justify-center">
                             <CircleCheck aria-hidden="true" size={18} strokeWidth={2.5} className="fill-primary text-white" />
                           </span>
-                          <span className="min-w-0 2xl:whitespace-nowrap">{item}</span>
+                          <span className="min-w-0 ">{item}</span>
                         </li>
                       ))}
                     </ul>
@@ -81,10 +81,10 @@ export default function DataCenterCabling() {
       <CablingDelivery data={data.delivery} />
       <CablingHandover data={data.handover} />
       <Pricing data={data.pricing} />
-      <WhyChoose data={data.whyChoose} />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <RelatedServices data={data.relatedServices} />
       <FaqSection {...data.faq} />
-      <ContactSection data={data.contact} />
+      <ContactSection data={data.contact} mobileImageHeight={340} />
     </>
   );
 }

@@ -1,7 +1,7 @@
 import BannerMain from "@/app/components/common/Banner/BannerMain";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
-import { TrustedbyData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
 
 import Services from "@/app/components/CablingServicePage/Sections/Services";
 import Attention from "@/app/components/CablingServicePage/Sections/Attention";
@@ -9,7 +9,7 @@ import RackComparison from "@/app/components/CablingServicePage/Sections/RackCom
 import LiveWork from "@/app/components/CablingServicePage/Sections/LiveWork";
 import RepairProcess from "@/app/components/CablingServicePage/Sections/RepairProcess";
 import Pricing from "@/app/components/CablingServicePage/Sections/Pricing";
-import WhyChoose from "@/app/components/CablingServicePage/Sections/WhyChoose";
+import Testimonials from "@/app/components/common/Testimonials";
 import RelatedServices from "@/app/components/CablingServicePage/Sections/RelatedServices";
 import ContactSection from "@/app/components/CablingServicePage/Sections/ContactSection";
 
@@ -32,6 +32,7 @@ export default function CableRearrangement() {
         keypointsColumns={4}
         keypointTextClassName="!text-[18px] !leading-[1.3] !tracking-[-0.03em] font-medium"
         descriptionClassName="lg:!text-[18px] 3xl:!text-[18px] lg:!leading-[26px] 3xl:!leading-[26px] lg:!tracking-[0] 3xl:!tracking-[0]"
+        mobileImageHeight={340}
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
 
@@ -41,10 +42,10 @@ export default function CableRearrangement() {
       <LiveWork data={data.liveWork} />
       <RepairProcess data={data.repairProcess} />
       <Pricing data={data.pricing} />
-      <WhyChoose data={data.whyChoose} />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <RelatedServices data={data.relatedServices} />
       <FaqSection {...data.faq} />
-      <ContactSection data={data.contact} />
+      <ContactSection data={data.contact} mobileImageHeight={340} />
     </>
   );
 }

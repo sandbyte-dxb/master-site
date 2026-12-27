@@ -20,6 +20,7 @@ export const warehouseAssetPlaceholders = {
   overview: `${assetRoot}/warehouse-cabling-overview.webp`,
   protection: `${assetRoot}/warehouse-cabling-protection.webp`,
   survey: `${assetRoot}/warehouse-cabling-survey.webp`,
+  surveyMobile: `${assetRoot}/warehouse-cabling-survey-mobile.jpg`, // phones: the two workers and racks cut from the desktop photo, without the white fade
 };
 
 
@@ -180,6 +181,7 @@ const faqData: FaqData = {
 
 const contactData: ContactSectionData = {
   image: warehouseAssetPlaceholders.survey,
+  mobileImage: warehouseAssetPlaceholders.surveyMobile,
   imageAlt: "Warehouse cabling site survey",
   tag: "Request a site walk",
   heading: "Tell Us About Your Warehouse.\nWe Will Plan Every Zone.",
@@ -215,6 +217,7 @@ export const warehouseCablingData = {
     contentWidth3xl: "57",
     descstyle: "",
     desktopOverlay: true,
+    mobileImageHeight: 340, // phones: the banner photo as a 340px block
     tabletOverlay: true, // the copy runs over the photo on tablets, so it needs the tablet fade
     contentClass: "md:max-lg:w-[65%]",
     tabletOneLine: true, // button labels stay on one line on tablets

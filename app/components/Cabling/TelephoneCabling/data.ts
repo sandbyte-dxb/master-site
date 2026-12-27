@@ -28,7 +28,7 @@ export const telephoneCablingAssets = {
   },
   relatedServices: `${assetRoot}/related-services-telephone-cabling.png`,
   contact: `${assetRoot}/telephone-cabling-request-desktop.webp`,
-  contactMobile: `${assetRoot}/telephone-cabling-request-mobile.jpg`,
+  contactMobile: `${assetRoot}/telephone-cabling-request-mobile-wide.jpg`,
 } as const;
 
 const arrowIcon = "/assets/images/icons/fullarrow.svg";
@@ -496,11 +496,7 @@ const reviews = {
     subhead:
       "Here is how UAE businesses describe working with GS IT on their IT, cabling and communications projects.",
   } satisfies SectionHeaderData,
-  metrics: [
-    { value: `${portfolioData.google_score}/5`, label: "Google rating" },
-    { value: "98%", label: "Client Retention" },
-    { value: "15-minute", label: "remote critical response under AMC" },
-  ],
+  
   testimonials,
 };
 

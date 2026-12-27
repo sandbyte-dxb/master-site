@@ -13,10 +13,11 @@ const assetRoot = "/assets/images/cabling/office";
 
 export const officeAssets = {
   heroDesktop: `${assetRoot}/office-cabling-hero.webp`,
-  heroMobile: `${assetRoot}/hero-mobile.jpg`,
+  heroMobile: `${assetRoot}/office-cabling-hero-mobile.jpg`,
   overview: `${assetRoot}/overview.webp`,
   standards: `${assetRoot}/standards.jpg`,
   contact: `${assetRoot}/office-cabling-request.webp`,
+  contactMobile: `${assetRoot}/office-cabling-request-mobile.jpg`, // phones: the photo part of the desktop image (technician and panel), without the white fade
 };
 
 const hero: FeatureItem = {
@@ -472,6 +473,7 @@ const faq = {
 
 const contact: ContactSectionData = {
   image: officeAssets.contact,
+  mobileImage: officeAssets.contactMobile,
   imageAlt: "Technician fitting a square ceiling panel during a fit-out",
   tag: "Request a quote",
   heading: "Tell Us About Your Office.\nWe Will Plan the Cabling.",
@@ -489,7 +491,7 @@ const contact: ContactSectionData = {
     ],
     ["Itemized quotation", "You receive a clear quote and a proposed program."],
   ],
-  callLabel: "Prefer to call?",
+  callLabel: "",
   phone: contactData.phone,
   phoneHref: contactData.phoneHref,
   formTitle: "What do you need?",
