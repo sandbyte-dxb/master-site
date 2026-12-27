@@ -1,32 +1,18 @@
 import type { Metadata, Viewport } from "next";
 import Index from "@/app/components/CyberSolutions/BackupAsAService/Index";
 import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { backupAsAService } from "@/app/components/CyberSolutions/BackupAsAService/data";
-import { backupServiceJsonLd } from "@/app/components/CyberSolutions/BackupAsAService/service";
+import type { CyberSolutionPage } from "@/app/components/CyberSolutions/types";
+import { backupAsAService as content } from "@/app/components/CyberSolutions/BackupAsAService/data";
+import { pageSeo } from "@/app/components/CyberSolutions/BackupAsAService/seo";
 
-const base = solutionMetadata(backupAsAService);
-const s = backupAsAService.seo;
+// Page content (data.ts) and this page's own SEO file (seo.ts): meta, OG/Twitter and schema.
+// The share image is the page's own -og.jpg (set in seo.ts), not the mobile banner.
+const page: CyberSolutionPage = { ...content, ...pageSeo };
 
-// The shared head tags plus three from the handoff's <head>: og:image:type, twitter:site and theme-color
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/backup-as-a-service") },
-  ...base,
-  openGraph: {
-    ...base.openGraph,
-    images: [{ url: `${SITE}${s.image}`, type: "image/jpeg", width: s.imageWidth, height: s.imageHeight, alt: s.imageAlt }],
-  },
-  twitter: { ...base.twitter, site: "@gsituae" },
-};
+export const metadata: Metadata = solutionMetadata(page);
 
 export const viewport: Viewport = { themeColor: "#114a9f" };
 
-const page = () => (
-  <>
-    {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards */}
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: backupServiceJsonLd() }} />
-    <Index />
-  </>
-);
-
-export default page;
+export default function Page() {
+  return <Index page={page} />;
+}

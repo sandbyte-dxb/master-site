@@ -33,7 +33,7 @@ export interface RunOfShowData {
     }[];
   rules: { title: string; text: string }[];
   features?: { title: string; text: string }[];
-  cta: { title: string; description: string; button: string; href: string };
+  cta: { title: string; description: string; button: string; href: string; hideUrl?: boolean }; // hideUrl: optional, same-page "#…" target with no address on hover
 }
 
 interface Props {
@@ -96,7 +96,7 @@ export default function RunOfShow({ data, variant, subtitleClass }: Props) {
           <div className="flex min-w-0 flex-col gap-3 rounded-xl   bg-gradient-to-b from-white to-[#F7FAFE]  ">
              <div key={active} className={`flex min-w-0 flex-col ${styles.anim}`}>
             
-                  <div >  <Image  src={seg.image}  alt="Logo"  width={780} height={580} className=" h-full w-full" /> </div> 
+                  <div >  <Image  src={seg.image}  alt={seg.alt}  width={780} height={580} className=" h-full w-full" /> </div> 
             </div>
           </div>
 
@@ -151,7 +151,7 @@ export default function RunOfShow({ data, variant, subtitleClass }: Props) {
             <h3 className="text-24 font-medium tracking-[-0.03em] text-primary">{data.cta.title}</h3>
             <p className="mt-2 text-18 text-paragraph">{data.cta.description}</p>
           </div>
-          <CustomButton text={data.cta.button} icon="ArrowRight" bgButton="bg-primary" dark href={data.cta.href} className="shrink-0" />
+          <CustomButton text={data.cta.button} icon="ArrowRight" bgButton="bg-primary" dark href={data.cta.href} hideUrl={data.cta.hideUrl} className="shrink-0" />
         </div>
       </div>
     </section>

@@ -26,6 +26,9 @@ export interface FeatureItem {
   backgroundImage: string;
   mobbanner: string;
   imageAlt?: string; // optional alt for the photo (the phone image carries it); default empty, as before
+  // Opt-in, with imageAlt: the desktop photo (backgroundImage, 768px and up) is a real image with the same alt,
+  // in place of the CSS background. It looks the same (cover, right center). Default off: CSS background, no alt.
+  altOnDesktop?: boolean;
   tag: string;
   heading: string;
   highlightLast: number;
@@ -150,7 +153,9 @@ export default function FooterCtaWithForm({
   customSubmit = true,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
-  const fields = form ? form.fields ?? defaultFields(form.userOptions) : [];
+  // altOnDesktop (opt-in): the desktop photo as an <Image> with imageAlt instead of a CSS background
+  const desktopImg = !!(data.altOnDesktop && data.backgroundImage);
+  const fields =form ? form.fields ?? defaultFields(form.userOptions) : [];
   const [values, setValues] = useState<FormValues>(() => emptyValues(fields));
   const [submitting, setSubmitting] = useState(false);
   const [submitMessage, setSubmitMessage] = useState("");
@@ -432,13 +437,23 @@ export default function FooterCtaWithForm({
         isMobile ? "bg-top " : "bg-right"
       }`}
       style={{
-        backgroundImage: isMobile || !data.backgroundImage ? "none" : `url('${data.backgroundImage}')`,
+        backgroundImage: isMobile || !data.backgroundImage || desktopImg ? "none" : `url('${data.backgroundImage}')`,
         backgroundSize: "cover",
         backgroundPosition: "right center",
         backgroundRepeat: "no-repeat",
         backgroundColor: "#fff",
       }}
     >
+      {/* altOnDesktop: the desktop photo as a real image with its alt, behind the fades and the copy */}
+      {desktopImg && (
+        <Image
+          src={data.backgroundImage}
+          alt={data.imageAlt ?? ""}
+          fill
+          unoptimized
+          className="hidden object-cover object-[right_center] md:block"
+        />
+      )}
       {/* Phones: the photo as its own block at the top, fading into the white copy area below.
           It sits in the normal flow, so pages need no top padding to make room for it. */}
       {data.mobbanner && (

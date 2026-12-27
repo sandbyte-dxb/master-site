@@ -1,38 +1,18 @@
 // Generated word for word from the design handoff (html/gsit-cybersecurity-handoff/pages/backup-as-a-service.html).
+// Page content only: meta, OG/Twitter and schema are in ./seo.ts, joined by app/(user)/backup-as-a-service/page.tsx.
 // Images: public/assets/images/backup-as-a-service. Icons: lucide names where lucide has the same icon, otherwise the design's SVG.
-import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+import type { CyberSolutionContent } from "../types";
 import { contactData, portfolioData } from "@/app/components/common/data";
 const IMG = "/assets/images/backup-as-a-service";
-const URL = `${SITE}/backup-as-a-service`;
-const TITLE = "Backup as a Service in Dubai | Managed BaaS Provider | GS IT";
-const DESCRIPTION =
-  "Managed Backup as a Service (BaaS) in Dubai: monitored backups, immutable ransomware-resistant storage, tested restores and agreed RTO and RPO targets for UAE businesses, from GS IT.";
-const SHARE_TITLE = "Managed Backup as a Service in Dubai | GS IT";
-const SHARE_DESCRIPTION = "Monitored backups, immutable storage, tested restores and agreed RTO and RPO targets for UAE businesses.";
 const HERO_ALT = "IT professional checking backup systems on a laptop in a server room";
 const FORM = "#get-in-touch";
 
 // Shield with two lines (no matching lucide icon)
 const POLICY_ICON = '<path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="M9 11h6M9 14h4"/>';
 
-export const backupAsAService: CyberSolutionPage = {
+export const backupAsAService: CyberSolutionContent = {
   slug: "backup-as-a-service",
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-    ogSiteName: "GS IT",
-    ogLocale: "en_US",
-    ogTitle: SHARE_TITLE,
-    ogDescription: SHARE_DESCRIPTION,
-    image: `${IMG}/backup-as-a-service-og.jpg`,
-    imageWidth: 1200,
-    imageHeight: 630,
-    imageAlt: HERO_ALT,
-    twitterTitle: SHARE_TITLE,
-    twitterDescription: SHARE_DESCRIPTION,
-  },
+  pageName: "Backup as a Service", // the enquiry form's product_page (was the breadcrumb name, now in ./seo.ts)
   hero: {
     tag: "Managed Backup as a Service · Dubai, UAE",
     heading: "Backups You Can Actually Restore:\nBackup as a Service in Dubai",
@@ -40,8 +20,8 @@ export const backupAsAService: CyberSolutionPage = {
     description:
       "GS IT delivers fully managed Backup as a Service, covering scheduled protection, verified restores and on-call support, without adding IT overhead to your team.",
     buttons: [
-      { text: "Book a backup assessment", href: FORM, outline: false },
-      { text: "Explore what we manage", href: "#offer", outline: true },
+      { text: "Book a backup assessment", href: FORM, outline: false, hideUrl: true },
+      { text: "Explore what we manage", href: "#offer", outline: true, hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ Years`, desc: "As a Technology Service Provider in the UAE" },
@@ -70,7 +50,7 @@ export const backupAsAService: CyberSolutionPage = {
         title: "One team accountable",
         muted: "for every backup",
         text: "Backup as a Service is a managed offering in which a provider runs your backup operations and storage, monitors every job and restores your data to agreed recovery targets. GS IT covers the whole lifecycle, instead of separate vendors handing the problem around.",
-        link: { text: "Book a backup assessment", href: FORM },
+        link: { text: "Book a backup assessment", href: FORM, hideUrl: true },
       },
       caption: "How we deliver",
       steps: [
@@ -183,6 +163,30 @@ export const backupAsAService: CyberSolutionPage = {
       ],
     },
     {
+      // Types of BaaS, restored from the live page (SEO handoff); plain cards, no tag given in the handoff
+      id: "types",
+      type: "choices",
+      columns: 3,
+      head: {
+        tag: "",
+        heading: "Types of Backup as a Service\nWe Manage",
+        highlightLast: 2,
+        subhead: "The right approach depends on what you need to protect. GS IT confirms which of these apply during the backup assessment.",
+      },
+      groups: [
+        {
+          items: [
+            { title: "File-level BaaS", text: { text: "Backup and recovery of individual files and folders." } },
+            { title: "Server-level BaaS", text: { text: "Protection of entire servers so they can be restored after a failure." } },
+            { title: "Database-level BaaS", text: { text: "Backup and recovery for business databases." } },
+            { title: "Cloud-to-cloud BaaS", text: { text: "Backup of data held in one cloud, such as Microsoft 365, to a separate location." } },
+            { title: "Hybrid BaaS", text: { text: "One backup policy covering on-premises and cloud workloads." } },
+            { title: "Archival BaaS", text: { text: "Long-term retention for data that must be kept for compliance or reference." } },
+          ],
+        },
+      ],
+    },
+    {
       id: "compare",
       type: "compare",
       head: {
@@ -256,7 +260,7 @@ export const backupAsAService: CyberSolutionPage = {
           ["Rapid recovery when needed", ", with planned & tested restore processes"],
           ["Audit reports ready on demand", " for reviews & compliance documentation"],
           ["Internal IT time freed up", " from chasing failed backup jobs"],
-          ["Ransomware & disaster protection", " through off-site, protected copies"],
+          ["Ransomware and data-loss protection", " through off-site, protected copies"],
           ["Coverage that scales", " as you add systems, data & storage"],
         ].map(([bold, rest]) => ({ text: bold + rest, links: [{ text: bold }] })),
       },
@@ -295,7 +299,7 @@ export const backupAsAService: CyberSolutionPage = {
       image: { src: `${IMG}/baas-overview.webp`, alt: "Business user transferring files to a cloud backup from a laptop", width: 1000, height: 639 },
       title: "RPO & RTO, agreed for every workload",
       text: "The Recovery Point Objective (RPO) is the maximum amount of recent data you can afford to lose; it decides how often backups run. The Recovery Time Objective (RTO) is the target time to restore access; it decides which restore options you need. We confirm both during onboarding and document them in your service agreement.",
-      button: { text: "Book a backup assessment", shortText: "Book an assessment", href: FORM },
+      button: { text: "Book a backup assessment", shortText: "Book an assessment", href: FORM, hideUrl: true },
       checks: [
         "Targets set per workload, not one size for all",
         "Backup frequency matched to your RPO",
@@ -315,7 +319,7 @@ export const backupAsAService: CyberSolutionPage = {
       },
       items: [
         { number: "01", title: "Assessment", description: "We review your data, workloads, environments and network capacity." },
-        { number: "02", title: "Policy Design", description: "Backup frequency, retention per workload, storage locations and RTO and RPO targets." },
+        { number: "02", title: "Policy Design", description: "We agree backup frequency, retention, storage locations and RTO and RPO targets for each workload." },
         { number: "03", title: "Configuration", description: "Backup agents, schedules, encryption, immutable storage and alerts are set up." },
         { number: "04", title: "Initial Backup", description: "The first full copy of each workload is taken and checked." },
         { number: "05", title: "Recovery Testing", description: "A restore test confirms the data can be recovered, and results are documented." },
@@ -362,7 +366,7 @@ export const backupAsAService: CyberSolutionPage = {
       heading: "Protect your business data with\nmanaged backup services",
       highlightLast: 3,
       text: "Keep your critical business data protected with a managed backup solution designed around your infrastructure and recovery requirements.",
-      button: { text: "Book a backup assessment", href: FORM },
+      button: { text: "Book a backup assessment", href: FORM, hideUrl: true },
       checks: ["Workload & data review", "Retention & recovery targets", "Immutable storage options", "Tested, documented restores"],
     },
     {
@@ -416,11 +420,13 @@ export const backupAsAService: CyberSolutionPage = {
           question: "Is my data secure with Backup as a Service providers in Dubai?",
           answer:
             "Backup security depends on the provider’s controls and the selected solution. Important safeguards include encryption in transit and at rest, access controls and protected backup copies. Immutable storage can also help prevent backup copies from being modified or deleted during their retention period.",
+          links: [{ text: "encryption in transit and at rest", href: "/device-encryption" }],
         },
         {
           question: "What recovery time can I expect from an enterprise Backup as a Service solution?",
           answer:
             "Recovery time depends on the type and volume of data, the backup environment and the recovery method. File-level recovery may be faster than restoring an entire server or application. RTO and RPO targets should be agreed for each workload and documented in the service agreement.",
+          links: [{ text: "RTO and RPO targets", href: "/business-continuity-disaster-recovery-dubai" }],
         },
         {
           question: "How does BaaS protect against ransomware attacks?",
@@ -431,6 +437,7 @@ export const backupAsAService: CyberSolutionPage = {
           question: "What kinds of workloads can be covered by managed Backup as a Service?",
           answer:
             "Depending on the selected solution, coverage can include virtual machines, physical servers, databases, files, folders and supported SaaS platforms. Endpoint devices may also be included where business data is stored locally. The backup scope is set during the initial assessment.",
+          links: [{ text: "virtual machines", href: "/virtualization" }],
         },
         {
           question: "How are backup retention policies decided for Backup as a Service solutions?",
@@ -474,6 +481,7 @@ export const backupAsAService: CyberSolutionPage = {
     formTitle: "Book a Backup Assessment",
     formSub: "Tell us what you need to protect and we’ll review your current backups.",
     submit: "Book a Backup Assessment",
+    engineer: "backup specialist", // line under the button: "A GS IT backup specialist will review your request…"
     image: `${IMG}/baas-hero.webp`,
     narrowForm: true,
     steps: [
@@ -482,23 +490,4 @@ export const backupAsAService: CyberSolutionPage = {
       { title: "Receive a managed BaaS proposal", text: "Scope, storage options and monthly fee." },
     ],
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${URL}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Cybersecurity", item: `${SITE}/cyber-security-solutions-dubai` },
-        { "@type": "ListItem", position: 3, name: "Backup as a Service", item: URL },
-      ],
-    },
-    {
-      // mainEntity is rebuilt from the visible FAQ by solutionJsonLd, so the two always match
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${URL}#faq`,
-      mainEntity: [],
-    },
-  ],
 };
