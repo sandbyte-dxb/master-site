@@ -455,6 +455,7 @@ export interface CyberSolutionPage {
     narrowForm?: boolean; // optional: form card at most 542px wide, like the IT AMC page (BaaS)
     noImage?: boolean; // optional: photo layout on a plain white section, without the photo or its fade; default off
     steps?: { title: string; text: string }[];
+    ticks?: string[]; // photo layout, opt-in: ticked points under the text, in place of numbered steps
     fields?: EnquiryField[]; // more fields after the select, e.g. hosting
     messageLabel?: string;
     messagePlaceholder?: string;

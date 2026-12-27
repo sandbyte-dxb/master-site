@@ -18,7 +18,7 @@ export const CASE_WORDS: string[] = [
 
   // Services and business
   "IT", "AV", "MEP", "AMC", "ELV", "SLA", "QA", "AI", "GenAI", "ML", "LLM", "NLP", "SOC", "NOC", "JAFZA", "MSP", "ISP", "SME", "SMB",
-  "CEO", "CIO", "vCIO", "HR", "ERP", "CRM", "KPI", "OEM", "RMA", "BOQ", "POC", "BYOD", "BYOM", "VAPT", "VMDR", "CapEx", "OpEx", "DevOps",
+  "CEO", "CIO", "vCIO", "HR", "HRMS", "ERP", "CRM", "KPI", "OEM", "RMA", "BOQ", "POC", "BYOD", "BYOM", "VAPT", "VMDR", "CapEx", "OpEx", "DevOps",
   "SaaS", "SOCaaS", "BaaS", "DaaS", "DRaaS", "BCDR", "BCP", "BIA", "DR", "CCaaS", "FGaaS", "RTO", "RPO", "RMM", "HVAC", "BMS", "PMS", "POS", "ATM", "GIS",
   "SCADA", "CAD", "ISO", "IEEE", "FCC", "CE", "UL", "RoHS", "WEEE", "UKCA", "ETL", "CB", "VCCI", "BSMI", "RCM", "ISED", "SGCC", "KC", "NOM", "OT",
   "ID", "PIN", "QR", "CMS", "LMS", "KG", "STEM", "SCU", "TechMagic", "MultiBank", "SPC", "SVG", "DWG", "ICU", "AED",

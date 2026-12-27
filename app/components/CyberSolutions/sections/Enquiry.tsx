@@ -61,6 +61,7 @@ export const enquiry = (page: EnquiryPage): EnquiryTabsData => {
       highlightLast: c.highlightLast ?? 0,
       intro: c.text,
       steps: c.steps ?? [],
+      ...(c.ticks ? { ticks: c.ticks } : {}),
       note: "",
       image: c.image,
       ...(c.imageAlt ? { imageAlt: c.imageAlt } : {}),
