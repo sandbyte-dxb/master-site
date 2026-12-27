@@ -10,10 +10,10 @@ export const bannerData = {
   highlightLast: 3,
   description:
     "GS IT installs reliable video conferencing equipment scaled to your space across the UAE, helping teams collaborate clearly with authorized hardware on your chosen platform. ",
-  backgroundImage: "/assets/images/video-conf/banner.jpeg",
+  backgroundImage: "/assets/images/video-conf/banner.jpg",
   backgroundImageAlt:
     "Business meeting room with presentation display and integrated conference camera",
-  mobbanner: "/assets/images/video-conf/video-conf-mob1.jpeg",
+  mobbanner: "/assets/images/video-conf/video-conf-mob.jpg",
   points: [
     { value: `Since 2013`, desc: "Deploying AV solutions in the UAE " },
     { value: "One-Touch", desc: "Join from the room controller" },
@@ -818,43 +818,43 @@ export const AvCertificateData = {
 
       src: "/assets/images/video-conf/certificate/ce3.svg",
       alt: "Yealink Certificate",
-    }, 
+    },
     {
       id: "extron",
 
       src: "/assets/images/video-conf/certificate/ce4.svg",
       alt: "Extron Certificate",
-    }, 
+    },
     {
       id: "ce5",
 
       src: "/assets/images/video-conf/certificate/ce5.svg",
       alt: "",
-    }, 
+    },
     {
       id: "ce6",
 
       src: "/assets/images/video-conf/certificate/ce6.svg",
       alt: "",
-    }, 
+    },
     {
       id: "ce7",
 
       src: "/assets/images/video-conf/certificate/ce7.svg",
       alt: "",
-    }, 
+    },
     {
       id: "ce8",
 
       src: "/assets/images/video-conf/certificate/ce8.svg",
       alt: "",
-    }, 
+    },
     {
       id: "ce9",
 
       src: "/assets/images/video-conf/certificate/ce9.svg",
       alt: "",
-    }, 
+    },
   ],
 };
 // export const whyChooseUsData = {
@@ -1007,10 +1007,10 @@ export const challengesData = {
 };
 
 export const recomData = {
-  backgroundImage: "/assets/images/video-conf/ctabanner.jpeg",
+  backgroundImage: "/assets/images/video-conf/ctabanner.jpg",
   backgroundImageAlt:
     "Professional working at a computer and speaking on a phone",
-  mobbanner: "/assets/images/video-conf/mobctabanner-cropped.jpg",
+  mobbanner: "/assets/images/video-conf/Warm-toned.jpg",
   tag: "Get Started",
   heading: "Ready to upgrade your \n video conferencing setup? ",
   highlightLast: 8,
@@ -1131,7 +1131,7 @@ export const seo = {
     url: `${SITE}/video-conferencing-solutions`,
     // The mobile banner (716×686, its real size), not the desktop banner.jpeg
     image: {
-      url: `${SITE}/assets/images/video-conf/video-conf-mob1.jpeg`,
+      url: `${SITE}/assets/images/video-conf/video-conf-mob.jpg`,
       width: 716,
       height: 686,
       type: "image/jpeg",

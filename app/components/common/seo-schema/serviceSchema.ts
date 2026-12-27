@@ -25,7 +25,8 @@ export type ServiceSchemaInput = {
   path: string;
   name: string;
   alternateName?: string;
-  serviceType: string;
+  /** One service type, or a list when the handoff gives several. */
+  serviceType: string | string[];
   category: string;
   description: string;
   audience: { type?: "BusinessAudience" | "Audience"; audienceType: string };

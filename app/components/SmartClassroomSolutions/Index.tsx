@@ -19,7 +19,7 @@ import { data } from "./data";
 
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData} descstyle="max-w-[58ch]" desktopOverlay />
+    <BannerMain bannerData={data.bannerData} imageQuality={90} descstyle="max-w-[58ch]" sideFadeVariant="medium" />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <Overview data={data.overviewData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
     <EnvironmentTabs data={data.environmentsData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
@@ -35,7 +35,7 @@ const Index = () => (
       gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 2xl:!gap-x-7.5"
     />
     <div className="same-color">
-      <CostFactors competitorData={data.costData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
+      <CostFactors competitorData={data.costData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" headersAsText scenarioColClass="w-[136px] sm:w-[200px]" />
     </div>
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">
