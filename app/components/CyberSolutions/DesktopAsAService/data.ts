@@ -18,8 +18,8 @@ export const desktopAsAService: CyberSolutionContent = {
     description:
       "GS IT builds and manages secure desktop as a service for businesses across the UAE, helping teams log in from any location and pick up right where they left off.",
     buttons: [
-      { text: "Book a desktop assessment", href: START, outline: false, hideUrl: true },
-      { text: "Explore delivery models", href: "#models", outline: true, hideUrl: true },
+      { text: "Explore delivery models", href: "#models", outline: false, hideUrl: true },
+      { text: "Book a desktop assessment", href: START, outline: true, hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "Delivering IT in the UAE" },
