@@ -27,9 +27,10 @@ export default function TelephoneCabling() {
         descriptionClassName="!font-normal !text-[18px] !leading-[1.444]"
         desktopOverlay
         tabletOneLine
+        mobileImageHeight={340}
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
-      <CablingExplainer data={data.explainer} />
+      <CablingExplainer data={data.explainer} hideMobileImage />
       <Services data={data.services} />
       <CallRouteLayout data={data.callRoute} />
       <CablingReferenceTable data={data.phoneSystems} />

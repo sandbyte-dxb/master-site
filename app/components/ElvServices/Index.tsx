@@ -128,7 +128,7 @@ export default function ElvService({ page }: { page: ElvPage }) {
           })),
           points: h.points,
         }}
-        descstyle="max-w-[60ch]"
+        descstyle="md:max-w-[47ch] lg:max-w-[60ch]"
         desktopOverlay
         contentWidthLg="57"
       />
