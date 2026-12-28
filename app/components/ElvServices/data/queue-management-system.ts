@@ -246,6 +246,7 @@ export const queueManagementSystem: ElvPage = {
       tag: "Get Started",
       image: `${IMG}/qms-cta.webp`,
       imageRatio: 0.563,
+      tabletOverlay: true, // copy and form stay readable where they stack over the photo
       heading: "Discuss Your Queue\nManagement Requirements",
       highlightLast: 2,
       text: "Tell us about your services and busiest hours, and we’ll map the queue before you buy anything.",

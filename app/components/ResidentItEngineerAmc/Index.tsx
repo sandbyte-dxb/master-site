@@ -13,6 +13,10 @@ import ResidentitSupport from "@/app/components/common/BannerDesc";
 import DaytoDay from "@/app/components/common/PostDevelopmentSection";
 import HowItWorks from "../common/SupportLayerSection";
 import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import ComparisonSection from "@/app/components/ManagedIt/sections/ComparisonSection";
+import RelatedSection from "@/app/components/ManagedIt/sections/RelatedSection";
+import { section } from "@/app/components/ManagedIt/sections/pick";
+import { residentOnsiteEngineers } from "@/app/components/ResidentOnsiteEngineersDubai/data";
 import { bannerData, recomData, serverChoicesData, whyChooseUsData, knowwhenData, overviewData, sixFeaturesGridData, supportLayerData, partnersData, parnerpoints, logoData, faqHeaderData, servicesData } from "./data";
 const Index = () => {
   return (
@@ -26,7 +30,11 @@ const Index = () => {
       <Coverage data={serverChoicesData} cardType="two" linkCards bgColor="bg-[linear-gradient(103.31deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)] md:bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)]" variant={'subtitleBorder'} subtitleClass="" />
       <Continuity data={servicesData} gridcount={2} variant={'default'} subtitleClass="lg:max-w-[38ch] xl:max-w-[62ch]" />
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />
+      {/* Same comparison as /resident-onsite-engineers-dubai (its component and data) */}
+      <ComparisonSection s={section(residentOnsiteEngineers, 5, "comparison")} subtitleClass="max-w-[52ch]" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+      {/* Same related services as /resident-onsite-engineers-dubai (its component and data) */}
+      <RelatedSection s={section(residentOnsiteEngineers, 9, "related")} />
       {/* <TechPartners headerData={partnersData} variant={'defaultBorder'} subtitleClass="max-w-[44ch]" parnerpoints={parnerpoints} logo={logoData} imgheight=' 3xl:mt-[10px] 3xl:mb-6 h-[38px] lg:h-[50px] 2xl:h-[112px]' /> */}
       <FooterCta data={recomData} descclass="max-w-[70ch]" mobileFadeRatio="1433/1098"sectionspace="pt-[calc((100vw-32px)*0.766+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[182.5px]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
