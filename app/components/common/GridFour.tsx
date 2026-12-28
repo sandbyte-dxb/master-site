@@ -5,6 +5,7 @@ import Link from "next/link";
 import IconBox from "@/app/components/common/IconBox";
 import { ArrowUpRight } from "lucide-react";
 import LucideIcon from "@/app/components/common/LucideIcon";
+import HashButton from "@/app/components/common/HashButton";
 
 interface IndustryItem {
   icon: string;
@@ -16,6 +17,9 @@ interface IndustryCTAProps {
   title: string;
   description: string;
   href: string;
+  // Opt-in, for a same-page href ("#…"): the card is a button (common/HashButton), so no address shows on hover.
+  // Default off: a link, as before.
+  hideUrl?: boolean;
 }
 
 interface GridFourProps {
@@ -154,48 +158,58 @@ export default function GridFour({
           </div>
         </div>
       ))}
-      {industryCTA && (
-        <Link
-          href={industryCTA.href}
-          className={`group relative flex flex-col justify-end p-4 lg:p-6 bg-[linear-gradient(135deg,#1A2E6E_0%,#1A3FA0_100%)] overflow-hidden ${
+      {industryCTA && (() => {
+        const ctaClass = `group relative flex flex-col justify-end p-4 lg:p-6 bg-[linear-gradient(135deg,#1A2E6E_0%,#1A3FA0_100%)] overflow-hidden ${
             gap ? "rounded-2xl" : ""
-          } `}
-        >
-          {/* subtle shimmer overlay on hover/touch */}
-          <span
-            className={`absolute inset-0 opacity-0 group-hover:opacity-100 group-active:opacity-100 transition-opacity duration-500 `}
-          />
-          <div className="flex">
-            {/* content lifts up on hover/touch */}
-          <div className="relative z-10 transition-transform duration-300 group-hover:-translate-y-1 group-active:-translate-y-1">
-            <h3 className="text-[#E0E8F3]   mb-[12px] text-24 tracking-[-3%] font-medium ">
-              {industryCTA.title}
-            </h3>
-            <p className="text-[#DEDEDE] text-18 max-w-[20ch]">
-              {industryCTA.description}
-            </p>
-          </div>
-          {/* icon box */}
-          <div className="ms-auto  top-5 right-5 flex-shrink-0 transition-transform duration-300 group-hover:scale-110 group-active:scale-110">
-            <IconBox
-              icon={
-                <ArrowUpRight
-                  strokeWidth={1}
-                  className="w-[24px] h-[24px] 2xl:w-[32px] 2xl:h-[32px] text-primary group-active:rotate-45 group-hover:rotate-45 transition-transform duration-300"
+          } `;
+        const ctaInner = (
+          <>
+              {/* subtle shimmer overlay on hover/touch */}
+              <span
+                className={`absolute inset-0 opacity-0 group-hover:opacity-100 group-active:opacity-100 transition-opacity duration-500 `}
+              />
+              <div className="flex">
+                {/* content lifts up on hover/touch */}
+              <div className="relative z-10 transition-transform duration-300 group-hover:-translate-y-1 group-active:-translate-y-1">
+                <h3 className="text-[#E0E8F3]   mb-[12px] text-24 tracking-[-3%] font-medium ">
+                  {industryCTA.title}
+                </h3>
+                <p className="text-[#DEDEDE] text-18 max-w-[20ch]">
+                  {industryCTA.description}
+                </p>
+              </div>
+              {/* icon box */}
+              <div className="ms-auto  top-5 right-5 flex-shrink-0 transition-transform duration-300 group-hover:scale-110 group-active:scale-110">
+                <IconBox
+                  icon={
+                    <ArrowUpRight
+                      strokeWidth={1}
+                      className="w-[24px] h-[24px] 2xl:w-[32px] 2xl:h-[32px] text-primary group-active:rotate-45 group-hover:rotate-45 transition-transform duration-300"
+                    />
+                  }
+                  imgsize="w-[24px] h-[24px] md:w-[32px] md:h-[32px]"
+                  bgClass="bg-white rounded-[8px] lg:rounded-[12px]"
                 />
-              }
-              imgsize="w-[24px] h-[24px] md:w-[32px] md:h-[32px]"
-              bgClass="bg-white rounded-[8px] lg:rounded-[12px]"
-            />
-          </div>
-          </div>
+              </div>
+              </div>
 
-          
+              
 
-          {/* bottom accent line */}
-          <span className="absolute bottom-0 left-0 h-[3px] w-0 group-hover:w-full group-active:w-full bg-white/30 transition-all duration-500 ease-in-out" />
-        </Link>
-      )}
+              {/* bottom accent line */}
+              <span className="absolute bottom-0 left-0 h-[3px] w-0 group-hover:w-full group-active:w-full bg-white/30 transition-all duration-500 ease-in-out" />
+          </>
+        );
+        // hideUrl on a same-page target: a button with the target in data-href; otherwise a link, as before
+        return industryCTA.hideUrl && industryCTA.href.startsWith("#") ? (
+          <HashButton href={industryCTA.href} className={ctaClass}>
+            {ctaInner}
+          </HashButton>
+        ) : (
+          <Link href={industryCTA.href} className={ctaClass}>
+            {ctaInner}
+          </Link>
+        );
+      })()}
     </div>
   );
 }

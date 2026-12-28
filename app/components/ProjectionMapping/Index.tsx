@@ -22,8 +22,8 @@ const Index = () => {
       <BannerMain bannerData={bannerData} darkMode={true} darkModeDesktopOnly classpointdes="lg:w-[170px]  2xl:w-[198.75px]" descstyle="max-w-[59ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={overviewData} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[50ch]" />
-      <OurSolutions data={WifiServicesData} variant={'subtitle'} />
-      <ThrowDistanceGuide data={throwDistanceData} classdesc="max-w-[66ch]" variant={'subtitle'} subtitleClass="" />
+      <OurSolutions data={WifiServicesData} variant={'subtitle'} id="solutions" />
+      <ThrowDistanceGuide data={throwDistanceData} classdesc="max-w-[66ch]" variant={'subtitle'} subtitleClass="" freezeFirstColumn />
       <DeploymentWorkflow approachData={postdevelopmentData} variant={'subtitle'} subtitleClass="max-w-[240ch]" gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3   2xl:!gap-x-7.5   " />
       <Application data={IndustriesHeaderData} variant={'subtitle'} subtitleClass="max-w-[134ch]" />
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />

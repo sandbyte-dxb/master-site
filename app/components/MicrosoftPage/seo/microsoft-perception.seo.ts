@@ -3,6 +3,7 @@ import { CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/commo
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { page as data } from "../data/microsoft-perception";
 
 // Head tags and JSON-LD for /microsoft-perception, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -48,8 +49,8 @@ export async function microsoftPerceptionMetadata(): Promise<Metadata> {
 }
 
 // The handoff for this update has no schema, so the page keeps its existing blocks: the FAQPage, whose questions follow
-// the visible FAQ, and BreadcrumbList (hidden site-wide by schemaFilter for now). The Product block was removed on main
-// with the other page-level product and service schemas. The ProfessionalService block is printed site-wide by the
+// the visible FAQ, BreadcrumbList (hidden site-wide by schemaFilter for now) and the Service from the 27 Dec doc.
+// The Product block was removed on main with the other page-level product schemas. The ProfessionalService block is printed site-wide by the
 // shared layout (common/BusinessJsonLd.tsx).
 const blocks = withVisibleFaq(
   [
@@ -81,6 +82,18 @@ const blocks = withVisibleFaq(
         },
       ],
     },
+    // Service schema from the "Service and OfferCatalog schema code - 8 pages - 27 Dec" doc (url on the live domain,
+    // provider points at the shared ProfessionalService). Service only: the cards are parts of one Microsoft product.
+    serviceSchema({
+      path: PATH,
+      name: "Microsoft Perception Setup and Support in Dubai",
+      alternateName: "Project Perception",
+      serviceType: "Microsoft Perception Deployment",
+      category: "Microsoft Security Services",
+      description:
+        "GS IT checks your Microsoft 365 E5 or E7 licenses, sets up Microsoft Perception AI agents in the Microsoft Defender portal and keeps usage costs under control for businesses in Dubai and the UAE.",
+      audience: { audienceType: "Security teams using Microsoft 365 E5 or E7" },
+    }),
   ],
   data.faq.faqData,
 );

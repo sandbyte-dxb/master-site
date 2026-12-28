@@ -41,6 +41,8 @@ interface LearningEnvironmentsProps {
   classdesc,
   freezeFirstColumn = false
 }: LearningEnvironmentsProps) {
+  const fiveColumnLayout = freezeFirstColumn && data.tablecolumn.length === 5;
+
   return (
     <section className="bg-white py-82 rounded-2xl">
       <div className="container">
@@ -51,17 +53,27 @@ interface LearningEnvironmentsProps {
             className="overflow-x-auto"
             tabIndex={freezeFirstColumn ? 0 : undefined}
             role={freezeFirstColumn ? "region" : undefined}
-            aria-label={freezeFirstColumn ? "Zone planning table" : undefined}
+            aria-label={freezeFirstColumn ? (fiveColumnLayout ? `${data.tag} table` : "Zone planning table") : undefined}
           >
-            <table className={`w-full border-collapse ${freezeFirstColumn ? "min-w-[802px] table-fixed lg:min-w-[900px] lg:table-auto" : "min-w-[900px]"}`}>
-              {/* Below 1024px: column widths follow their content (narrow sticky name column, short zone counts,
-                  wide room for the two long text columns). From 1024px the table is as it was: auto widths, no frozen column */}
+            <table className={`w-full border-collapse ${freezeFirstColumn ? `${fiveColumnLayout ? "min-w-[720px]" : "min-w-[802px]"} table-fixed lg:min-w-[900px] lg:table-auto` : "min-w-[900px]"}`}>
               {freezeFirstColumn && (
                 <colgroup>
-                  <col className="w-[150px] lg:w-auto" />
-                  <col className="w-[132px] lg:w-auto" />
-                  <col className="w-[260px] lg:w-auto" />
-                  <col className="w-[260px] lg:w-auto" />
+                  {fiveColumnLayout ? (
+                    <>
+                      <col className="w-[17%] lg:w-auto" />
+                      <col className="w-[16%] lg:w-auto" />
+                      <col className="w-[16%] lg:w-auto" />
+                      <col className="w-[22%] lg:w-auto" />
+                      <col className="w-[29%] lg:w-auto" />
+                    </>
+                  ) : (
+                    <>
+                      <col className="w-[150px] lg:w-auto" />
+                      <col className="w-[132px] lg:w-auto" />
+                      <col className="w-[260px] lg:w-auto" />
+                      <col className="w-[260px] lg:w-auto" />
+                    </>
+                  )}
                 </colgroup>
               )}
               <thead>

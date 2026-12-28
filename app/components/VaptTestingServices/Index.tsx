@@ -17,7 +17,7 @@ const Index = () => {
   const scope = section(data, "vp-scope", "scope");
   const process = section(data, "vp-process", "steps");
   const report = section(data, "vp-report", "numbered");
-  const support = section(data, "vp-support", "steps"); 
+  const support = section(data, "vp-support", "steps");
   const outcomes = section(data, "vp-outcomes", "cards");
   const uae = section(data, "vp-uae", "text");
   const related = section(data, "vp-related", "related");
@@ -25,14 +25,14 @@ const Index = () => {
 
   return (
     <>
-      <BannerMain bannerData={data.hero} desktopOverlay />
+      <BannerMain bannerData={data.hero} sideFadeVariant="medium" sideFadeWide />
       <Overview data={overview} />
       <CardsSection data={risks} />
       <CardsSection data={services} />
       <ScopeCards data={scope} />
       <StepsSection data={process} />
       <NumberedCards data={report} />
-      <StepsSection data={support} /> 
+      <StepsSection data={support} />
       <CardsSection data={outcomes} />
       <TextBlock data={uae} />
       <RelatedSection data={related} />

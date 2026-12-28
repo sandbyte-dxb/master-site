@@ -125,7 +125,7 @@ export const scopeData = {
         {
           title: "Monitoring and Reporting",
           description: "You see what was reported, what was fixed and what keeps coming back.",
-          features: ["System and network monitoring", "Backup status", "Recurring issue review", "Monthly service reports"],
+          features: ["System and network monitoring, where scoped", "Backup status", "Recurring issue review", "Monthly service reports"],
         },
       ],
     },
@@ -193,7 +193,7 @@ export const limitsNote: CtaBandData = {
   text: "We diagnose it as far as remote access allows, then tell you what failed and what it needs. Your team or vendor can bring the right part the first time.",
 };
 
-// Compare (ComparisonTableSection, 3 columns: the highlighted column is this contract)
+// Compare (ComparisonTableSection, 3 columns: the highlighted column is this contract, shown first: highlightFirst in Index)
 const text = (t: string) => ({ status: "text", text: t });
 export const compareData = {
   header: {
@@ -248,7 +248,7 @@ export const processData = {
       id: "report",
       number: "01",
       title: "Report the issue",
-      description: "Your team raises a ticket through the portal or another agreed channel. We log it and set the priority.",
+      description: "Your team raises a ticket through the portal, by phone, email or chat. We log it and set the priority.",
     },
     {
       id: "diagnosis",
@@ -303,7 +303,7 @@ export const slaData = {
       onsiteSupportTime: "",
       resolutionApproachTitle: "Same-day restoration",
       resolutionApproachDesc:
-        "If the fault can be fixed remotely, we keep working until service is back or a workaround is live. When a vendor is involved, timing also depends on them.",
+        "If the fault can be fixed remotely, we keep working during your agreed support hours until service is back or a workaround is live. When a vendor is involved, timing also depends on them.",
     },
     {
       id: "medium-priority",
@@ -374,8 +374,8 @@ export const teamData = {
     partners: [
       { id: "ms-endpoint", name: "Microsoft 365 Certified: Endpoint Administrator Associate", imageSrc: "/assets/images/itamc/certificates/microsoft-365-endpoint-administrator.svg" },
       { id: "azure", name: "Microsoft Azure certification", imageSrc: "/assets/images/itamc/certificates/Frame 15.svg" },
-      { id: "fortinet", name: "Fortinet Certified Professional", imageSrc: "/assets/images/itamc/certificates/Frame-18.svg" },
-      { id: "sophos", name: "Sophos Endpoint and XDR certification", imageSrc: "/assets/images/itamc/certificates/Frame 13.svg" },
+      { id: "fortinet", name: "Fortinet Certified Professional, Secure Networking badge", imageSrc: "/assets/images/itamc/certificates/Frame-18.svg" },
+      { id: "sophos", name: "Sophos Endpoint and XDR Partner badge", imageSrc: "/assets/images/itamc/certificates/Frame 13.svg" },
       { id: "ccna", name: "Cisco Certified Network Associate", imageSrc: "/assets/images/itamc/certificates/Frame 12.svg" },
       { id: "isc2", name: "ISC2 Certified in Cybersecurity", imageSrc: "/assets/images/itamc/certificates/Frame 5.svg" },
     ],
@@ -509,11 +509,13 @@ export const faqHeaderData = {
       question: "What does the Remote IT Support AMC include?",
       answer:
         "It covers help desk support, remote troubleshooting, preventive checks, server and network support, Microsoft 365 and security administration, L1–L3 escalation, portal access and service reports. Other connected systems can be added if we can reach them over your network. The exact list is written into your agreed scope.",
+      links: [{ text: "Microsoft 365", href: "/microsoft-365" }],
     },
     {
       question: "Does this contract include on-site visits?",
       answer:
         "No. Troubleshooting, maintenance checks and reporting are all done remotely. If you want engineers to visit your office, the 360° IT AMC is the better choice. It has the same 0–10 minute remote response and adds on-site support, with visits planned around your contract and locations.",
+      links: [{ text: "360° IT AMC", href: "/it-amc-dubai" }],
     },
     {
       question: "What happens if an issue cannot be fixed remotely?",
@@ -544,11 +546,13 @@ export const faqHeaderData = {
       question: "Can you support Microsoft 365 and Azure remotely?",
       answer:
         "Yes. Both platforms are managed online, so they suit remote support well. We handle user accounts, licenses, mail flow, sign-in problems, Azure administration and cloud backup. Tell us which services you use and we will list them in your scope.",
+      links: [{ text: "Azure administration", href: "/azure-cloud-solutions" }],
     },
     {
       question: "Do you monitor our systems as well?",
       answer:
         "Your contract can include remote monitoring of systems, networks and security, along with backup checks. We agree on which systems are covered and how often they are checked. For continuous monitoring around the clock, ask about our 24/7 IT Monitoring and NOC service.",
+      links: [{ text: "24/7 IT Monitoring and NOC", href: "/24-7-it-monitoring-noc-dubai" }],
     },
     {
       question: "Can you work alongside our in-house IT team?",
@@ -567,7 +571,8 @@ export const faqHeaderData = {
 export const ctaData = {
   backgroundImage: `${IMG}/ctabanner.jpg`,
   mobbanner: `${IMG}/mob-ctabanner.jpg`,
-  imageAlt: "GS IT support specialist with a headset ready to take a call",
+  imageAlt: "Smiling support specialist wearing a headset and working on a laptop",
+  altOnDesktop: true, // the desktop photo carries the same alt
   tag: "Get started today",
   heading: "Tell Us What You Run.\nWe'll Scope the Support.",
   highlightLast: 4,

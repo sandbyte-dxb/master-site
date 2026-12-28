@@ -6,13 +6,15 @@
     "description": "Design acoustically balanced offices, meeting rooms, and open workspaces with room acoustic treatment and sound masking solutions planned around how your teams work and communicate.",
     "backgroundImage": "/assets/images/room-acoustics-solutions/banner.jpeg",
     "mobbanner": "/assets/images/room-acoustics-solutions/mob-banner.jpeg",
+    "backgroundImageAlt": "Two colleagues reviewing building plans beneath a perforated ceiling",
     "buttons": [
       {
         "text": "Explore our solutions",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#solutions"
+        "href": "#solutions",
+        "hideUrl": true
       },
       {
         "text": "Talk to an expert",
@@ -46,7 +48,7 @@
     "tag": "Room Acoustics & Sound Masking Solutions",
     "heading": "One Acoustic Environment \n for Every Space in Your Business",
     "highlightLast": 6,
-    "subhead": "Open offices, glass walled meeting rooms, and busy floor plans can make speech hard to control, whether that means too much noise or not enough privacy. GS IT combines room acoustic treatment with sound masking technology to help you manage both, without disrupting how your space looks or how your teams work.",
+    "subhead": "Open offices, glass-walled meeting rooms, and busy floor plans can make speech hard to control, whether that means too much noise or not enough privacy. GS IT combines room acoustic treatment with sound masking technology to help you manage both, without disrupting how your space looks or how your teams work.",
     "items": [
       {
         "image": "/assets/images/room-acoustics-solutions/masking-solutions1.jpeg",
@@ -68,7 +70,7 @@
       },
       {
         "image": "/assets/images/room-acoustics-solutions/masking-solutions4.jpeg",
-        "imageAlt": "Glass-walled meeting room with acoustic glazing and doors",
+        "imageAlt": "Woman standing in a glass-walled office room with frosted glass panels",
         "title": "Acoustic Glass & Doors",
         "description": "Acoustic glazing and doors where external noise control or room-to-room privacy is required."
       },
@@ -80,7 +82,7 @@
       },
       {
         "image": "/assets/images/room-acoustics-solutions/masking-solutions6.jpeg",
-        "imageAlt": "Acoustic consultant assessing an acoustic panel",
+        "imageAlt": "Man holding a dark textured panel sample in a showroom with oval wall panels",
         "title": "Acoustic Consultation & Assessment",
         "description": "Assessments to identify noise, echo, reverberation and speech privacy challenges before selecting suitable acoustic solutions."
       }
@@ -92,7 +94,7 @@
     "highlightLast": 6,
     "subhead": "A good acoustic environment is more than quiet walls. It should support how people work, meet, and communicate.",
     "image": "/assets/images/room-acoustics-solutions/main.jpeg",
-    "imageAlt": "Open office with suspended acoustic ceiling clouds and soft seating",
+    "imageAlt": "Open hall with suspended round acoustic ceiling panels, pleated acoustic curtains and lounge seating",
     "leftItems": [
       {
         "title": "Adaptive\nSound Masking",
@@ -159,7 +161,7 @@
     "tag": "Benefits",
     "heading": "Why Businesses Invest in \n Room Acoustics & Sound Masking",
     "highlightLast": 5,
-    "subhead": "Create quieter, more comfortable workspaces that support employee focus, clearer communication, privacy, productivity, and better everyday workplace experiences.",
+    "subhead": "Create quieter, more comfortable workspaces that support employee focus, clearer communication, and speech privacy.",
     "servicesData": [
       {
         "icon": "AudioLines",
@@ -192,7 +194,7 @@
       {
         "icon": "Headset",
         "title": "Support Compliance Requirements",
-        "description": "Address acoustic, privacy, and noise considerations across healthcare, financial, and other regulated environments.",
+        "description": "Support acoustic and speech privacy requirements across healthcare, financial, and other regulated environments.",
         "featured": false,
         "href": ""
       },
@@ -212,52 +214,53 @@
     "subhead": "Room acoustic treatment and sound masking can support businesses with quite different sound and privacy requirements.",
     "data": [
       {
-        "icon": "UserStar",
-        "title": "Public Safety & Policing",
-        "description": "Coordinate surveillance, incident monitoring, and emergency response communication. ",
+        "icon": "Users",
+        "title": "Open-Plan Offices",
+        "description": "Reduce speech carry between desks and improve focus with zone-based sound masking and ceiling or wall treatment.",
         "href": ""
       },
       {
-        "icon": "Siren",
-        "title": "Emergency Operations Centers",
-        "description": "Connect response teams and systems for coordinated emergency management. ",
+        "icon": "Presentation",
+        "title": "Meeting Rooms & Boardrooms",
+        "description": "Improve speech clarity and keep discussions private, including in glass-walled rooms.",
         "href": ""
       },
       {
-        "icon": "TrafficCone",
-        "title": "Traffic & Transport Operations",
-        "description": "Monitor traffic, coordinate transport networks, and manage operations. ",
+        "icon": "BriefcaseBusiness",
+        "title": "HR, Legal & Executive Offices",
+        "description": "Support confidential conversations with sound masking, soundproofing, and acoustic doors.",
         "href": ""
       },
       {
-        "icon": "Zap",
-        "title": "Utilities & Energy",
-        "description": "Monitor infrastructure, track services, and coordinate operational responses. ",
+        "icon": "Stethoscope",
+        "title": "Healthcare & Clinics",
+        "description": "Improve speech privacy in consultation rooms, reception areas, and administration offices.",
         "href": ""
       },
       {
-        "icon": "GlobeLock",
-        "title": "Network & Security Operations",
-        "description": "Centralize network monitoring, security alerts, and incident response.",
+        "icon": "Landmark",
+        "title": "Banks & Financial Services",
+        "description": "Support client privacy in advisory rooms and keep shared work areas calm and focused.",
         "href": ""
       },
       {
-        "icon": "Plane",
-        "title": "Airports & Logistics",
-        "description": "Coordinate airport operations, logistics, and communication across facilities.",
+        "icon": "Headset",
+        "title": "Call Centers & Support Teams",
+        "description": "Reduce background chatter and echo so agents and callers can hear each other clearly.",
         "href": ""
       },
       {
-        "icon": "HeartPulse",
-        "title": "Healthcare & Campus Facilities",
-        "description": "Manage facility monitoring, security, and communication across campuses.",
+        "icon": "GraduationCap",
+        "title": "Training Rooms & Learning Spaces",
+        "description": "Control echo and noise so presenters and participants can follow every word.",
         "href": ""
       }
     ],
     "industryCTA": {
       "title": "Your Environment",
       "description": "Have a specific acoustic challenge? Tell us about your space and requirements.",
-      "href": "#contact"
+      "href": "#contact",
+      "hideUrl": true
     }
   },
   "whyData": {
@@ -294,7 +297,7 @@
   },
   "reviewsHeader": {
     "tag": "Client Reviews",
-    "heading": "Trusted by \n {clients_formatted}+ Dubai Businesses",
+    "heading": "Trusted by \n {clients_formatted}+ UAE Businesses",
     "highlightLast": 3
   },
   "partnersHeader": {
@@ -326,8 +329,8 @@
     "tag": "",
     "heading": "Ready to Create a\nQuieter, More\nProductive Workspace?",
     "highlightLast": 8,
-    "description": "Get the right room acoustic and sound masking solution for your business with GS IT.", 
-     "cta": "{email}",
+    "description": "Get the right room acoustic and sound masking solution for your business with GS IT.",
+    "cta": "{email}",
     "ctaHref": "{email_href}"
   },
   "faqHeaderData": {

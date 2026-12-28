@@ -1,4 +1,4 @@
- import { portfolioData } from "../common/data";
+ import { portfolioData, testimonialsData } from "../common/data";
 
 export const bannerData = {
   tag: "HOSPITALITY & HEALTHCARE IPTV · DUBAI, UAE · SINCE 2013",
@@ -7,6 +7,7 @@ export const bannerData = {
   description: "GS IT delivers customized IPTV solutions, unifying guest and patient displays with your existing property management and clinical systems.",
   backgroundImage: "/assets/images/iptv-hospitality/banner.jpeg", 
   mobbanner: "/assets/images/iptv-hospitality/mob-banner.jpeg", 
+  backgroundImageAlt: "Guest relaxing on a hotel bed watching an in-room IPTV screen",
   points:[
    { value: `${portfolioData.years}+ Years`, desc:"of network & AV deployments in the UAE"},
    { value: `End-to-End`, desc:"Site survey & design to commissioning"},
@@ -19,7 +20,8 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      href: "#popup-quote",
+      hideUrl: true,
     }  
   ],
 };   
@@ -28,7 +30,7 @@ export const bannerData = {
   heading: "One Platform for \n Live TV, Services, & Screen Control",
     highlightLast: 6,
   subhead:
-    "GS IT plans healthcare and hospitality IPTV solutions around the way each property already runs.",
+    "GS IT plans hospitality and healthcare IPTV solutions around the way each property already runs. The platform delivers HD and 4K live TV, video on demand, promotional in-room channels and digital signage to smart TVs and set-top boxes, with guest service requests and viewing analytics managed from one central dashboard.",
 
   featured: {
     image: "/assets/images/iptv-hospitality/main.jpeg",
@@ -58,7 +60,7 @@ export const bannerData = {
 
   accentCard: {
     description:
-      "From network cabling and core switching to content management and end-user displays, GS IT's project team manages your entire IPTV hospitality solutions and clinical builds under one roof, ensuring total accountability from a single partner.",
+      "From network cabling and core switching to content management and end-user displays, GS IT's project team manages your entire hospitality and healthcare IPTV build under one roof, ensuring total accountability from a single partner.",
   },
 };
  export const zoneCoverageData = {
@@ -66,7 +68,7 @@ export const bannerData = {
   heading: "Zone-By-Zone \n IPTV Coverage",
   highlightLast: 2,
   subhead:
-    "IPTV for hospitality and healthcare zones are scoped area by area, so each space gets what it needs.",
+    "IPTV for hospitality and healthcare zones is scoped area by area, so each space gets what it needs.",
 
   columns: [
     {
@@ -80,7 +82,7 @@ export const bannerData = {
         {
           title: "Service Staff Stations",
           description:
-            "Staff mark a room as inspected and the front desk PMS updates instantly.",
+            "Staff mark a room as inspected and the front desk property management system (PMS) updates instantly.",
         },
         {
           title: "Extended Stay Residences",
@@ -105,7 +107,7 @@ export const bannerData = {
         {
           title: "Chemotherapy & Dialysis Bays",
           description:
-            "Sessions of four to six hours need secure casting and schedule tracking.",
+            "Four-to-six-hour sessions are supported with secure casting and schedule tracking.",
         },
         {
           title: "Maternity & Pediatric Units",
@@ -125,7 +127,7 @@ export const whyChooseUsData = {
   tag: "WHY CHOOSE US",
   heading: "Strengths We Bring to Your \n Hotel & Hospital IPTV Rollouts",
   highlightLast: 5,
-  subhead: `Single-vendor project management streamlines deployment across hotel and IPTV healthcare sites, removing third-party friction and keeping cabling schedules on track.`,
+  subhead: `Single-vendor project management streamlines IPTV deployment across hotel and healthcare sites, removing third-party friction and keeping cabling schedules on track.`,
   points: [
     {
       title: "Single Accountable Contract",
@@ -137,11 +139,11 @@ export const whyChooseUsData = {
     },
     {
       title: "Dubai-Based Engineering Team",
-      description: "IPTV deployments by our Dubai team, experienced in regional hotel and hospital rollouts.",
+      description: "Our Dubai team delivers each IPTV deployment, with experience in regional hotel and hospital rollouts.",
     },
     {
       title: "Data Handling Compliance",
-      description: "Patient and guest data handling follows UAE storage rules agreed before design sign-off.",
+      description: "Patient and guest data handling, including UAE data storage requirements, is agreed with your IT and compliance teams before design sign-off.",
     },
     {
       title: "Content Rights Guidance",
@@ -158,7 +160,7 @@ export const whyChooseUsData = {
   heading: "Connecting IPTV Platform \n with Systems Across the Site",
   highlightLast: 5,
   subhead:
-    "Integrating IPTV for hotels and medical wards directly to site platforms simplifies routine facility operations.",
+    "Integrating IPTV for hotels and medical wards directly with site platforms simplifies routine facility operations.",
 
   featured: {
     image: "/assets/images/iptv-hospitality/main2.jpeg",
@@ -184,7 +186,7 @@ export const whyChooseUsData = {
     {
       title: "Personal Device Casting",
       description:
-        "Personal media streams safely over isolated networks without data leaks.",
+        "Personal media streams over isolated networks that keep guest and patient data separate.",
     },
     {
       title: "Digital Signage Network",
@@ -202,6 +204,8 @@ export const whyChooseUsData = {
   title: "Worried your legacy platform won't integrate?",
   description:"Our team documents interface constraints early to outline a practical update path.",
   button:'Talk to an IPTV expert',
+  href: "#popup-quote",
+  hideUrl: true,
   background:"bg-[#F5F9FC]",
    
 }
@@ -212,7 +216,7 @@ export const BridgingData = {
   tag: "OWNERSHIP & SUPPORT",
   heading: "Post-Handover: \n What You Own & What We Deliver",
   highlightLast: 7,
-  subhead: "Project sign-off transfers total administrative control of IPTV for hotels or healthcare to your teams, backed by optional AMC plans.",
+  subhead: "Project sign-off transfers total administrative control of the IPTV system to your hotel or healthcare teams, backed by optional annual maintenance contract (AMC) plans.",
   headers: {
     scenario: "What Your Team Receives at Handover",
     with: "Available Under AMC",
@@ -245,8 +249,9 @@ export const BridgingData = {
   ],
   cta: {
     title: "Need long-term reliability without technical overhead?",
-    description: "GS IT's AMC plans protect IPTV setups through scheduled health checks, firmware updates, and SLA-backed responses.",
+    description: "GS IT's AMC plans protect IPTV setups through scheduled health checks, firmware updates, and agreed response times.",
     button: "Discover <uppercase>AMC</uppercase> Options",
+    href: "/av-annual-maintenance-contract",
     background: "bg-[#F5F9FC]",
   
   },
@@ -300,31 +305,37 @@ export const solutionData = {
   items: [
     {
       image: "/assets/images/iptv-hospitality/solution1.jpeg",
+      imageAlt: "IPTV headend encoder unit with coaxial inputs and network ports",
       title: "IPTV Headend & Distribution",
       description: "Encoders and streaming servers sized against the full channel count on the site.",
     },
     {
       image: "/assets/images/iptv-hospitality/solution2.jpeg",
+      imageAlt: "Wall-mounted welcome display in a hotel reception lounge",
       title: "Guest Room Television Systems",
-      description: "Commercial screens mounted and connected to hardware across all guest suites.",
+      description: "Commercial screens are mounted and connected to the IPTV platform across all guest rooms and suites.",
     },
     {
       image: "/assets/images/iptv-hospitality/solution3.jpeg",
+      imageAlt: "Patient using a bedside touchscreen terminal in a hospital bed",
       title: "Bedside Patient Terminals",
       description: "Arm-mounted touchscreens deployed per bed with handsets and pillow speakers.",
     },
     {
       image: "/assets/images/iptv-hospitality/solution4.jpeg",
+      imageAlt: "IPTV content management interface shown on a desktop monitor",
       title: "Interface Design & Branding",
       description: "Custom menu layouts and property branding applied across screens before launch.",
     },
     {
       image: "/assets/images/iptv-hospitality/solution5.jpeg",
+      imageAlt: "Person at a computer showing a protected padlock security screen",
       title: "Security & Session Isolation",
-      description: "VLAN segmentation protects local endpoints and wipes user data during checkout.",
+      description: "VLAN segmentation protects local endpoints and wipes user data at guest checkout or patient discharge.",
     },
     {
       image: "/assets/images/iptv-hospitality/solution6.jpeg",
+      imageAlt: "Hotel TV showing a language selection menu over a Dubai skyline",
       title: "Multilingual Content Setup",
       description: "Arabic and English interfaces with further languages matched to your guest profile.",
     },
@@ -338,22 +349,23 @@ export const solutionData = {
   highlightLast: 1 , 
   };
   export const logoData= [
-  { src: "/assets/images/iptv-hospitality/partner1.svg", alt: "" },
-  { src: "/assets/images/iptv-hospitality/partner2.svg", alt: "" },
-  { src: "/assets/images/iptv-hospitality/partner3.svg", alt: "" },
-  { src: "/assets/images/iptv-hospitality/partner4.svg", alt: "" },
-  { src: "/assets/images/iptv-hospitality/partner5.svg", alt: "" }, 
-  { src: "/assets/images/iptv-hospitality/partner5.svg", alt: "" }, 
+  { src: "/assets/images/iptv-hospitality/partner1.svg", alt: "Polywall" },
+  { src: "/assets/images/iptv-hospitality/partner2.svg", alt: "Logitech" },
+  { src: "/assets/images/iptv-hospitality/partner3.svg", alt: "Barco" },
+  { src: "/assets/images/iptv-hospitality/partner4.svg", alt: "HP Poly" },
+  { src: "/assets/images/iptv-hospitality/partner5.svg", alt: "VuWall" },
 ]  ; 
  
 export const recomData = {
     backgroundImage: "/assets/images/iptv-hospitality/ctabanner.jpeg", 
   mobbanner: "/assets/images/iptv-hospitality/mobctabanner.jpg", 
   tag: "",
-  heading: "Streamline patient care and elevate \n guest experience with IPTV.",
+  heading: "Elevate guest experience and \n streamline patient care with IPTV",
     highlightLast: 10,
   description: "Speak with our Dubai-based IPTV experts to evaluate your venue requirements and plan the deployment.",
- cta: "Book a consultaton",
+ cta: "Book a consultation",
+ ctaHref: "#popup-quote",
+ ctaHideUrl: true,
  points:["Room-by-Room Site Survey","Channel & Content Planning","PMS & HIS Integration Scope","Phased Cutover Without Closures"]
  }; 
  
@@ -368,6 +380,7 @@ export const faqHeaderData = {
   },
   {
     question: "How much bandwidth does each room need?",
+    links: [{ text: "Network planning", href: "/network-solutions" }],
     answer: "Each room requires 8 to 12 Mbps for HD streaming and up to 25 Mbps for 4K content. Exact requirements depend on chosen codecs. Network planning covering IPTV for hotels and clinical wards sizes core switch capacity and uplinks directly against total display counts.",
   },
   {
@@ -380,6 +393,7 @@ export const faqHeaderData = {
   },
   {
     question: "How long does a deployment take for a mid-size property?",
+    links: [{ text: "existing structured cabling", href: "/structured-cabling-company" }],
     answer: "A 150 to 250 room facility averages 8 to 14 weeks from survey to handover. Initial weeks focus on design and procurement, followed by phased floor installations. Properties with existing structured cabling complete this timeline faster.",
   },
   {
@@ -392,6 +406,7 @@ export const faqHeaderData = {
   },
   {
     question: "Do you provide monitoring and support once the system is live?",
+    links: [{ text: "available through an AMC", href: "/av-annual-maintenance-contract" }],
     answer: "Post-launch support for an IPTV hospital or hotel deployment is available through an AMC. Without an active agreement, project delivery ends at handover following technical training and documentation. Most operators opt for an AMC to cover long-term site health.",
   },
   {
@@ -404,4 +419,6 @@ export const faqHeaderData = {
   },
 ],
 };
- 
+// Client reviews: the shared list without the Raha International School quote (an AV and theatre lighting and sound job,
+// not IPTV). Add an approved hotel, hospital or IPTV quote here when GS IT supplies one.
+export const reviewData = testimonialsData.review.filter((r) => r.name !== "Mark Jestony Catolos");

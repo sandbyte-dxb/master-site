@@ -18,6 +18,7 @@ interface sectionSixData {
         title: string;
         description: string;
         href: string;
+        hideUrl?: boolean; // optional, same-page href ("#…"): a button, so no address shows on hover
     };
 
       cta?:{title: string;
