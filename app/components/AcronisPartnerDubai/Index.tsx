@@ -22,7 +22,7 @@ import {
 // Acronis partner page, built from the shared sections; every button opens the quote form at the bottom (id "get-started")
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData} descstyle="max-w-[60ch]" desktopOverlay mobileImageHeight={340} mobileImagePosition="right center" />
+    <BannerMain bannerData={bannerData} descstyle="max-w-[60ch]" desktopOverlay />
     <ProblemSolution data={problemData} variant={"defaultBorder"} subtitleClass="max-w-[69ch]" />
     <ServicesGrid data={capabilitiesData} variant={"defaultBorder"} subtitleClass="max-w-[69ch]" columns={3}>
       <CtaBand data={capabilitiesCta} />
