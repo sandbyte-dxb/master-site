@@ -57,3 +57,7 @@ export interface MicrosoftPageData {
   enquiry: EnquiryTabsData;
   footNote: string;
 }
+
+// Page content only, without seo and jsonLd: for a page whose head tags and JSON-LD live in its own SEO file,
+// MicrosoftPage/seo/<page-slug>.seo.ts (AGENTS.md "SEO files: one per page"). The shared Index takes either type.
+export type MicrosoftPageContent = Omit<MicrosoftPageData, "seo" | "jsonLd">;

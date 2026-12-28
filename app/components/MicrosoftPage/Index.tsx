@@ -16,7 +16,7 @@ import ListCards, { ListCardRow } from "@/app/components/common/Sections/ListCar
 import ArchitectureFlow from "@/app/components/common/Sections/ArchitectureFlow";
 import { WhyFigures } from "@/app/components/common/Sections/WhyMetrics";
 import { OptionTableBlock } from "@/app/components/common/Sections/OptionCards";
-import type { MicrosoftPageData, Section } from "./types";
+import type { MicrosoftPageContent, Section } from "./types";
 
 // Microsoft partner, category and product pages (and pages in the same design, e.g. /cloud-migration):
 // hero, the page's sections in order, FAQ and the enquiry form
@@ -106,7 +106,8 @@ function Block({ s }: { s: Section }) {
   }
 }
 
-const MicrosoftPage = ({ data }: { data: MicrosoftPageData }) => (
+// data: a full MicrosoftPageData, or its content only (MicrosoftPageContent, SEO in the page's own SEO file)
+const MicrosoftPage = ({ data }: { data: MicrosoftPageContent }) => (
   <>
     {data.heroPhoto ? (
       <BannerMain
