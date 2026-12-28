@@ -5,10 +5,10 @@ import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
 import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
-import rawData from "./data.json";
+import rawData from "./data";
 
 // Head tags and JSON-LD for /auditorium-solutions, from the SEO handoff (AGENTS.md "SEO files: one per page").
-// Visible page content, including the banner images and their alt text and the FAQs, stays in ./data.json.
+// Visible page content, including the banner images and their alt text and the FAQs, stays in ./data.ts.
 
 const data = fillPortfolio(rawData);
 const PATH = "/auditorium-solutions";

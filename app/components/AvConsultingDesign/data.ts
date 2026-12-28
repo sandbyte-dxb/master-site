@@ -1,0 +1,697 @@
+// Page content (moved from data.json). Tokens such as {years} or {clients_formatted} are filled in by fillPortfolio where the page uses it.
+const data = {
+  bannerData: {
+    tag: "Audio-visual consulting · Dubai & UAE",
+    heading: "AV Consulting & Design\nServices in Dubai",
+    highlightLast: 3,
+    description: "GS IT provides audio-visual consulting services throughout the UAE, planning AV environments around your spaces, users, existing IT and long-term objectives. You approve the full design in drawings before any equipment is purchased.",
+    backgroundImage: "/assets/images/av-consulting-design/banner.jpeg",
+    backgroundImageAlt: "AV consultant reviewing room design drawings in a modern meeting space",
+    mobbanner: "/assets/images/av-consulting-design/mobbanner1.jpeg",
+    buttons: [
+      {
+        text: "Explore our services",
+        icon: "ArrowRight",
+        bgButton: "bg-primary",
+        dark: true,
+        href: "#services",
+        hideUrl: true
+      },
+      {
+        text: "Talk to an expert",
+        icon: "ArrowRight",
+        bgButton: "bg-white",
+        dark: false,
+        href: "#enq=expert&src=Hero%3A+Talk+to+an+expert",
+        hideUrl: true
+      }
+    ],
+    points: [
+      {
+        value: "{years}+ years",
+        desc: "delivering across the UAE"
+      },
+      {
+        value: "500+",
+        desc: "AV projects"
+      },
+      {
+        value: "{av_engineers}+",
+        desc: "certified AV engineers"
+      },
+      {
+        value: "2D/3D",
+        desc: "drawings for approval"
+      }
+    ]
+  },
+  whyData: {
+    tag: "Why AV consulting matters",
+    heading: "Get the AV Plan Right\nBefore the Equipment Arrives",
+    highlightLast: 4,
+    subhead: "Many AV problems begin with decisions made before installation, such as a screen too small for the back row or a ceiling with no space for microphones. These issues are costly to correct once a room is built. AV consulting brings your space, people, technology and workflows into one plan before any equipment is chosen.",
+    layout: "five",
+    data: [
+      {
+        variant: "dark",
+        title: "Avoid Costly Design Gaps",
+        dim: "By Planning First",
+        text: [
+          "Unsuitable equipment, unnecessary purchases and last-minute changes are expensive to reverse once ceilings and walls are closed and furniture is in place. A design agreed early reduces all three."
+        ]
+      },
+      {
+        variant: "light",
+        title: "Start With the Space",
+        dim: "Its Layout & Acoustics",
+        text: [
+          "Layout, seating and acoustics are reviewed first, so the AV design suits the room as it will be built."
+        ]
+      },
+      {
+        variant: "light",
+        title: "Define What Users Need",
+        dim: "Based on How Teams Work",
+        text: [
+          "How your teams meet, present and collaborate in each space sets the requirement."
+        ]
+      },
+      {
+        variant: "light",
+        title: "Choose Technology That Fits",
+        dim: "Your Defined Requirements",
+        text: [
+          "Displays, microphones, speakers, cameras and control are selected for the size, layout and use of the room."
+        ]
+      },
+      {
+        variant: "light",
+        title: "Plan Around Your IT",
+        dim: "Network & Security First",
+        text: [
+          "Your network, security policies and collaboration tools shape the design from the start."
+        ]
+      }
+    ]
+  },
+  approachData: {
+    tag: "AV design approach",
+    heading: "AV Design Built Around\nHow Your Spaces Are Actually Used",
+    highlightLast: 6,
+    subhead: "As AV system design consultants in Dubai, we turn your business and user requirements into design concepts ready for review and approval.",
+    groups: [
+      {
+        label: "Room",
+        items: [
+          {
+            title: "Room Dimensions & Layout",
+            text: "Shapes display size, seating, sightlines and where equipment can be placed."
+          },
+          {
+            title: "User Capacity",
+            text: "Sets audio coverage, microphone count and how many people must see the screen clearly."
+          },
+          {
+            title: "Lighting",
+            text: "Glare on screens and lighting on faces, where it affects what cameras and viewers see."
+          }
+        ]
+      },
+      {
+        label: "Audio & Video",
+        items: [
+          {
+            title: "Display Requirements",
+            text: "Screen size, resolution and mounting height matched to viewing distance and content."
+          },
+          {
+            title: "Audio Coverage",
+            text: "Speaker type and placement planned so speech reaches each seat at a consistent level."
+          },
+          {
+            title: "Microphone Placement",
+            text: "Ceiling, table or wireless microphones chosen around how people sit and speak."
+          }
+        ]
+      },
+      {
+        label: "Conferencing & Control",
+        items: [
+          {
+            title: "Video Conferencing",
+            text: "Camera position and framing aligned with your platform, such as Microsoft Teams or Zoom."
+          },
+          {
+            title: "Collaboration Technology",
+            text: "Wireless sharing, interactive displays or whiteboarding where teams work on shared content."
+          },
+          {
+            title: "Control Requirements",
+            text: "How users start meetings, switch sources and adjust volume, agreed at the design stage."
+          }
+        ]
+      },
+      {
+        label: "Infrastructure",
+        items: [
+          {
+            title: "Connectivity",
+            text: "Table inputs, wireless options and network points for staff and guest devices."
+          },
+          {
+            title: "Cable Infrastructure",
+            text: "Routes, containment and termination points agreed before ceilings and furniture are final."
+          },
+          {
+            title: "Future Expansion",
+            text: "Spare capacity in cabling, network and control for later upgrades."
+          }
+        ]
+      }
+    ]
+  },
+  servicesData: {
+    tag: "Our services",
+    heading: "AV Guidance for\nEvery Project Stage",
+    highlightLast: 3,
+    subhead: "Whether you are fitting out a new space or upgrading existing rooms, GS IT’s audio-visual consulting services cover the decisions that determine how your AV performs, what it costs and how it scales.",
+    stages: [
+      {
+        label: "Assess",
+        title: "Understand the Starting Point",
+        services: [
+          {
+            title: "AV Needs Assessment",
+            text: "We review how your teams meet, present and collaborate to define what each space must support."
+          },
+          {
+            title: "Space & Room Assessment",
+            text: "Physical limits and existing cabling are surveyed, so we know what a room can accommodate."
+          },
+          {
+            title: "Upgrade & Modernization",
+            text: "We review existing AV, identify what can be kept and plan upgrades that fit your current infrastructure."
+          }
+        ],
+        button: {
+          text: "Ask about an assessment",
+          href: "#popup-quote"
+        }
+      },
+      {
+        label: "Design",
+        title: "Plan How Each Room Works",
+        services: [
+          {
+            title: "AV System Design",
+            text: "Design concepts, room layouts and system schematics showing how equipment, signals and control connect."
+          },
+          {
+            title: "Audio & Video Planning",
+            text: "Speaker coverage, microphone pickup, display sizing and viewing distances are planned together for clear sound and sightlines across the room."
+          },
+          {
+            title: "Video Conferencing Design",
+            text: "Setups designed around your platform, room size, camera framing and audio pickup."
+          },
+          {
+            title: "User Control Planning",
+            text: "Touch panels, presets and user flows defined early so control needs are clear."
+          }
+        ],
+        button: {
+          text: "Ask about a design",
+          href: "#popup-quote"
+        }
+      },
+      {
+        label: "Prepare",
+        title: "Get Ready to Implement",
+        services: [
+          {
+            title: "Technology Selection",
+            text: "Display, audio, conferencing and control options compared against your requirements and existing platforms."
+          },
+          {
+            title: "AV Infrastructure Planning",
+            text: "Cable routes, containment, network points, power and rack locations, planned early so fit-out teams can coordinate."
+          },
+          {
+            title: "IT Compatibility Planning",
+            text: "How the design works with your network, IT policies, room booking and collaboration tools."
+          }
+        ],
+        button: {
+          text: "Ask about planning",
+          href: "#popup-quote"
+        }
+      }
+    ]
+  },
+  spacesData: {
+    tag: "AV by environment",
+    heading: "AV Design Planned\nfor Each Type of Space",
+    highlightLast: 5,
+    subhead: "Room types are designed around their users and how they operate. Pick a space to start your request.",
+    linkText: "Plan this space",
+    spaces: [
+      {
+        title: "Huddle Spaces",
+        text: "Compact AV for quick calls and screen sharing.",
+        href: "#enq=new&src=Environment%3A+Huddle+spaces&f_space_type=Huddle+spaces"
+      },
+      {
+        title: "Meeting Rooms",
+        text: "Clear audio, well-sized displays and simple video conferencing.",
+        href: "#enq=new&src=Environment%3A+Meeting+rooms&f_space_type=Meeting+rooms"
+      },
+      {
+        title: "Conference Rooms",
+        text: "Larger meetings with even audio coverage and multiple displays.",
+        href: "#enq=new&src=Environment%3A+Conference+rooms&f_space_type=Conference+rooms"
+      },
+      {
+        title: "Boardrooms",
+        text: "Discreet equipment and refined audio pickup for formal meetings.",
+        href: "#enq=new&src=Environment%3A+Boardrooms&f_space_type=Boardrooms"
+      },
+      {
+        title: "Collaboration Spaces",
+        text: "Wireless sharing and interactive screens that help teams work together.",
+        href: "#enq=new&src=Environment%3A+Collaboration+spaces&f_space_type=Collaboration+spaces"
+      },
+      {
+        title: "Training Rooms",
+        text: "Presenter audio and content sharing for in-person or online sessions.",
+        href: "#enq=new&src=Environment%3A+Training+rooms&f_space_type=Training+rooms"
+      },
+      {
+        title: "Classrooms",
+        text: "Hybrid learning supported by interactive displays and lecture capture.",
+        href: "#enq=new&src=Environment%3A+Classrooms&f_space_type=Classrooms"
+      },
+      {
+        title: "Auditoriums",
+        text: "Stage control, sound reinforcement and LED or projection for events.",
+        href: "#enq=new&src=Environment%3A+Auditoriums&f_space_type=Auditoriums"
+      },
+      {
+        title: "Command & Control Rooms",
+        text: "Video walls and operator controls designed for live monitoring.",
+        href: "#enq=new&src=Environment%3A+Command+and+control+rooms&f_space_type=Command+and+control+rooms"
+      },
+      {
+        title: "Corporate Offices",
+        text: "One AV standard across rooms, floors and sites, easier to support.",
+        href: "#enq=multi&src=Environment%3A+Corporate+offices",
+        linkText: "Plan a standard"
+      }
+    ]
+  },
+  processData: {
+    tag: "Our AV design process",
+    heading: "How We Plan & Design\nYour AV System",
+    highlightLast: 3,
+    subhead: "Our AV design process turns your requirements into an approved design ready for implementation, with a clear output for you to review at every stage.",
+    outputLabel: "OUTPUT",
+    steps: [
+      {
+        title: "Understand requirements",
+        text: "Your objectives, users, workflows and preferred platforms, and what each space needs to achieve.",
+        output: "Project brief"
+      },
+      {
+        title: "Assess the space",
+        text: "We review drawings or visit the site to check dimensions, acoustics, lighting, sightlines and existing infrastructure.",
+        output: "Site findings"
+      },
+      {
+        title: "Define AV requirements",
+        text: "Findings become clear functional requirements for each room, agreed with your stakeholders before design begins.",
+        output: "Room-by-room requirements"
+      },
+      {
+        title: "Develop the design",
+        text: "Concepts, layouts and schematics showing equipment positions, signal flow, cabling and control. 2D drawings as standard, 3D on request.",
+        output: "Drawings for your approval"
+      },
+      {
+        title: "Select technologies",
+        text: "Recommended equipment and platforms, with the reasoning, trade-offs and alternatives behind each choice.",
+        output: "Equipment recommendations"
+      },
+      {
+        title: "Prepare for implementation",
+        text: "Drawings, equipment schedules and design documentation, so procurement and delivery can proceed with confidence.",
+        output: "Design documentation"
+      }
+    ]
+  },
+  benefitsData: {
+    tag: "Benefits",
+    heading: "The Business Value\nof AV Planning",
+    highlightLast: 3,
+    subhead: "Professional AV consulting and design improves how your rooms work today and reduces the cost of running and upgrading them over time.",
+    items: [
+      {
+        icon: "PanelsTopLeft",
+        title: "Better Use of Space",
+        text: "AV designed around room size and layout, so each space supports its intended use without wasted capacity."
+      },
+      {
+        icon: "MessageSquareText",
+        title: "Clearer Communication",
+        text: "Meetings run more clearly for in-room and remote participants, with audio, display sizing and camera placement planned for the space."
+      },
+      {
+        icon: "Cpu",
+        title: "Right-Fit Technology",
+        text: "Equipment selected against defined requirements, so you are not paying for features the room does not need."
+      },
+      {
+        icon: "Columns2",
+        title: "Stronger IT Alignment",
+        text: "Designing AV to your network and security standards makes it easier for your IT team to approve, secure and support."
+      },
+      {
+        icon: "CopyPlus",
+        title: "Easier Expansion",
+        text: "Rooms can be extended or upgraded later with less disruption and rework."
+      },
+      {
+        icon: "Recycle",
+        title: "Lifecycle Planning",
+        text: "Maintenance, upgrades and replacement are planned at the design stage, giving you a clear basis for long-term AV budgets."
+      }
+    ]
+  },
+  whyGsitData: {
+    tag: "Why GS IT",
+    heading: "One Partner\nAcross Your AV & IT",
+    highlightLast: 4,
+    subhead: "Modern AV systems run on the same network, cabling and security policies as the rest of your IT. As AV system design consultants with in-house IT and network teams, GS IT reviews AV designs against the infrastructure they rely on.",
+    points: [
+      {
+        title: "AV + IT",
+        kicker: "Unified AV & IT",
+        text: "One partner handles both AV and the network it runs on, so design questions are resolved without handoffs."
+      },
+      {
+        title: "Right-sized",
+        kicker: "Space-First Planning",
+        text: "Designs start from your space, workflows and users, with only the technology your space needs."
+      },
+      {
+        title: "Future-ready",
+        kicker: "Clear Direction, Built to Grow",
+        text: "A documented technical direction before implementation, so later upgrades follow an agreed plan."
+      }
+    ],
+    certs: {
+      title: "Certifications & Partnerships",
+      text: "Recognized AV industry credentials and manufacturer partnerships behind the systems GS IT designs and programs.",
+      logos: [
+        {
+          src: "/assets/images/av-consulting-design/partner5.svg",
+          alt: "AVIXA CTS"
+        },
+        {
+          src: "/assets/images/av-consulting-design/partner3.svg",
+          alt: "AVIXA ANP"
+        },
+        {
+          src: "/assets/images/av-consulting-design/partner4.svg",
+          alt: "AMX Certified Expert"
+        },
+        {
+          src: "/assets/images/av-consulting-design/partner2.svg",
+          alt: "Biamp Certified Technician"
+        },
+        {
+          src: "/assets/images/av-consulting-design/partner1.svg",
+          alt: "Certified Crestron Programmer"
+        },
+        {
+          src: "/assets/images/av-consulting-design/partner6.svg",
+          alt: "Crestron Certified Integrated Partner"
+        }
+      ]
+    }
+  },
+  faqHeaderData: {
+    tag: "FAQs",
+    heading: "AV Consulting Questions\nAnswered",
+    highlightLast: 1,
+    faqData: [
+      {
+        question: "What does an AV consultant do?",
+        answer: "An AV consultant assesses your spaces and requirements, plans the system, recommends suitable technology and develops a practical AV design. At GS IT, that design is documented in drawings and equipment schedules you approve before anything is bought."
+      },
+      {
+        question: "Why do I need AV consulting before installation?",
+        answer: "Once installation starts, changing room layouts, cabling or equipment becomes slow and expensive. AV consulting settles room, user, technology and infrastructure requirements while those decisions are still easy to make. Without it, the usual results are displays sized wrong, audio that misses seats and cabling or power added after the fit-out."
+      },
+      {
+        question: "What do AV consulting services in Dubai include?",
+        answer: "GS IT’s audio-visual consulting services include assessment, design and implementation planning for your AV project. We begin by assessing your AV needs and rooms, including any existing AV that could be upgraded. The design stage covers system layouts, audio and video, video conferencing and user control. Before implementation, we select suitable technology and plan the AV infrastructure and its compatibility with your IT."
+      },
+      {
+        question: "When should we involve an AV consultant?",
+        answer: "The best time to involve an AV consultant is during early design, before interior layouts are finalized. Room layouts, ceiling space, cable containment, power, data points and display walls can still be planned around the AV at that stage. Bringing in an AV engineer after the fit-out often leads to extra cabling and late changes."
+      },
+      {
+        question: "How do AV system design consultants in Dubai work with our fit-out team?",
+        answer: "Our AV system design consultants give your interior, MEP and fit-out teams the AV requirements they need to build in, including cable containment, power, data points and mounting positions. Agreeing these before ceilings and walls close reduces rework later."
+      },
+      {
+        question: "Can you design AV for existing spaces?",
+        answer: "Yes, many projects start with rooms that already have AV in place. We assess the current setup, identify equipment that can be kept, upgraded, replaced or integrated, and plan an upgrade that fits your existing infrastructure. Reusing suitable equipment often costs less than a full replacement."
+      },
+      {
+        question: "Will the AV design work with our existing IT?",
+        answer: "Yes, your network, security policies, room booking and collaboration platforms are reviewed as part of the design. Any changes your IT team needs to make are identified early, before equipment is ordered."
+      },
+      {
+        question: "How does room size affect AV design?",
+        answer: "Room size decides how large displays need to be and where they are mounted. Seating capacity, viewing distance, acoustics and layout also set the number and placement of microphones, speakers and cameras. A small huddle room may need one display and a camera bar, while a boardroom often needs multiple displays and ceiling microphones."
+      },
+      {
+        question: "Do you provide 3D drawings?",
+        answer: "Yes, 3D views are available on request, in addition to the 2D layouts included with the design. They help leadership and interior teams see the finished room before approving it."
+      },
+      {
+        question: "Can GS IT also install and support the system?",
+        answer: "Yes, GS IT has dedicated teams for AV installation and programming, with ongoing support after handover. Your design documentation carries straight into delivery, so details are not lost between teams. One partner stays accountable for the system from design to support."
+      }
+    ]
+  },
+  ctaData: {
+    tag: "Get started",
+    heading: "Plan an AV Environment\nThat Fits How You Work",
+    highlightLast: 5,
+    image: "/assets/images/av-consulting-design/ctabanner.jpeg",
+    steps: [
+      "Tell us about your spaces, users and timeline.",
+      "An AV consultant reviews your requirements and visits the site or checks drawings where needed.",
+      "You receive a proposal with the design scope, deliverables and timeline."
+    ],
+    glance: {
+      strong: "AV consulting services in Dubai",
+      text: "· {clients_formatted}+ UAE clients · {years}+ years. Design, delivery and support from one accountable team."
+    },
+    legend: "What do you need?",
+    tabs: [
+      {
+        value: "new",
+        label: "New space",
+        title: "Plan AV for a new space",
+        pickName: "New space",
+        doneName: "AV planning"
+      },
+      {
+        value: "upgrade",
+        label: "Upgrade existing",
+        title: "Plan an AV upgrade",
+        pickName: "Upgrade existing",
+        doneName: "AV upgrade"
+      },
+      {
+        value: "multi",
+        label: "Multi-site standard",
+        title: "Plan a multi-site AV standard",
+        pickName: "Multi-site standard",
+        doneName: "multi-site AV"
+      },
+      {
+        value: "expert",
+        label: "Talk to an expert",
+        title: "Talk to an AV consultant",
+        pickName: "Talk to an expert",
+        doneName: "consultation"
+      }
+    ],
+    fields: [
+      {
+        name: "space_type",
+        label: "Type of space",
+        type: "select",
+        show: [
+          "new",
+          "upgrade",
+          "multi"
+        ],
+        full: true,
+        halfIn: [
+          "multi"
+        ],
+        empty: "Not sure yet",
+        options: [
+          "Huddle spaces",
+          "Meeting rooms",
+          "Conference rooms",
+          "Boardrooms",
+          "Collaboration spaces",
+          "Training rooms",
+          "Classrooms",
+          "Auditoriums",
+          "Command and control rooms"
+        ]
+      },
+      {
+        name: "project_type",
+        label: "Project type",
+        type: "select",
+        show: [
+          "multi"
+        ],
+        noEmpty: true,
+        options: [
+          "New space",
+          "Upgrade existing"
+        ]
+      },
+      {
+        name: "rooms",
+        label: "Number of rooms",
+        type: "select",
+        show: [
+          "new",
+          "upgrade",
+          "multi"
+        ],
+        empty: "Select",
+        options: [
+          "1",
+          "2 to 5",
+          "6 to 15",
+          "16 to 50",
+          "Over 50"
+        ]
+      },
+      {
+        name: "sites",
+        label: "Number of sites",
+        type: "number",
+        show: [
+          "multi"
+        ],
+        placeholder: "2"
+      },
+      {
+        name: "project_stage",
+        label: "Project stage",
+        type: "select",
+        show: [
+          "new"
+        ],
+        empty: "Select",
+        options: [
+          "Early planning",
+          "Interior design underway",
+          "Fit-out underway"
+        ]
+      },
+      {
+        name: "platform",
+        label: "Meeting platform",
+        type: "select",
+        show: [
+          "new",
+          "upgrade",
+          "multi"
+        ],
+        empty: "Not sure yet",
+        options: [
+          "Microsoft Teams",
+          "Zoom",
+          "Webex",
+          "Google Meet",
+          "More than one"
+        ]
+      },
+      {
+        name: "drawings",
+        label: "Drawings available?",
+        type: "select",
+        show: [
+          "new",
+          "upgrade",
+          "multi"
+        ],
+        empty: "Select",
+        options: [
+          "Yes, floor plans",
+          "Yes, CAD drawings",
+          "Not yet"
+        ]
+      },
+      {
+        name: "timeline",
+        label: "Target completion",
+        type: "select",
+        show: [
+          "new",
+          "upgrade",
+          "multi"
+        ],
+        empty: "Not fixed yet",
+        options: [
+          "Within 3 months",
+          "3 to 6 months",
+          "6 to 12 months",
+          "Over 12 months"
+        ]
+      },
+      {
+        name: "current_issues",
+        label: "What is not working today?",
+        type: "textarea",
+        show: [
+          "upgrade"
+        ],
+        full: true,
+        placeholder: "e.g. echo on calls, display too small, hard to start meetings"
+      }
+    ],
+    linkFields: [
+      "space_type"
+    ],
+    initial: {
+      project_type: "New space"
+    },
+    detailsTitle: "YOUR DETAILS",
+    messageLabel: "Anything else we should know?",
+    messagePlaceholder: "Location, room sizes, users, existing equipment",
+    page: "av-consulting-design-services",
+    endpoint: "/api/lets-talk",
+    submitText: "Send request",
+    sendingText: "Sending…",
+    smallText: "A GS IT AV consultant will review your request and reply with next steps.",
+    errorText: "Sorry, your request did not send. Please try again, or call {phone}.",
+    doneTitle: "Thank you. Your request is in.",
+    engineer: "AV consultant",
+    againText: "Send another request"
+  }
+};
+
+export default data;

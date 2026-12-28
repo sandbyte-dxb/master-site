@@ -44,11 +44,11 @@ export const onCallItSupport: ManagedItContent = {
     points: [
       {
         value: `${portfolioData.years}+ Years`,
-        desc: "Serving businesses across the UAE",
+        desc: "Serving businesses \nacross the UAE",
       },
       { value: "100+", desc: "Certified engineers" },
-      { value: "Per Request", desc: "Billed per approved request" },
-      { value: "Multi-Domain", desc: "IT, network, security, AV and ELV" },
+      { value: "Per Request", desc: "Billed per approved \nrequest" },
+      { value: "Multi-Domain", desc: "IT, network, security, \nAV and ELV" },
     ],
     image: {
       ...HERO_IMAGE,

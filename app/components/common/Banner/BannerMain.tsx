@@ -8,6 +8,7 @@ import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import { parseMaxW } from "@/lib/utils/cmsMaxWidth";
 import Image from "next/image";
 import { Linked } from "@/app/components/common/TextLinks";
+import { keepCaseWords, startsWithKeptCase } from "@/app/components/common/KeepCase";
 
 export interface ButtonItem {
   text: string;
@@ -142,6 +143,8 @@ interface BannerProps {
   mobileImageHeight?: number;
   // Tablets (768–1279px), opt-in: button labels stay on one line and three stats sit in one row. Off by default.
   tabletOneLine?: boolean;
+  // Tablets (768–1279px), opt-in: each button label stays on one line; a button that doesn't fit beside the other moves under it. Off by default.
+  tabletButtonsNoWrap?: boolean;
 }
 // Partner badge: label above a logo on a white card
 function HeroBadge({
@@ -292,6 +295,7 @@ export default function BannerMain({
   mobileImagePosition = "center",
   mobileImageHeight,
   tabletOneLine = false,
+  tabletButtonsNoWrap = false,
 }: BannerProps) {
   const descW = parseMaxW(descstyle);
   // Dark on phones too, unless darkModeDesktopOnly keeps phones light
@@ -648,7 +652,7 @@ export default function BannerMain({
                 <div
                   className={`flex ${keypointsAfterButtons ? "flex-col" : "flex-col-reverse"} md:block`}
                 >
-                  <div className={`flex flex-col md:flex-row items-center gap-4 pt-52 ${tabletOneLine ? "md:max-xl:[&>*]:shrink-0 md:max-xl:[&_.btntext]:whitespace-nowrap" : ""}`}>
+                  <div className={`flex flex-col md:flex-row items-center gap-4 pt-52 ${tabletOneLine ? "md:max-xl:[&>*]:shrink-0 md:max-xl:[&_.btntext]:whitespace-nowrap" : ""} ${tabletButtonsNoWrap ? "md:max-xl:flex-wrap md:max-xl:[&>*]:shrink-0 md:max-xl:[&_.btntext]:whitespace-nowrap" : ""}`}>
                     {bannerData.buttons.map((btn, i) => (
                       <CustomButton
                         key={i}
@@ -697,9 +701,10 @@ export default function BannerMain({
                               {point.value}
                             </p>
                             <p
-                              className={`mt-2 ${onDark("text-paragraph", "!text-white", "md:!text-white")} text-16 font-medium lg:font-normal xl:!whitespace-pre-line`}
+                              className={`mt-2 ${onDark("text-paragraph", "!text-white", "md:!text-white")} text-16 lowercase ${startsWithKeptCase(point.desc ?? "", { names: true }) ? "" : "first-letter:uppercase"} font-medium lg:font-normal xl:!whitespace-pre-line`}
                             >
-                              {point.desc}
+                              {/* Sentence case: lowercase apart from the first letter; acronyms and names (UAE, IT, Azure) keep their case */}
+                              {keepCaseWords(point.desc ?? "", { names: true })}
                             </p>
                           </div>
                         ))}

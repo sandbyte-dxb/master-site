@@ -239,6 +239,7 @@ export const page: MicrosoftPageData = {
         subhead: "Copilot Chat relies mostly on web information, while the full license also uses your company's emails, files and meetings to give more relevant answers.",
         data: [],
         table: {
+          style: "compare", // same design as the Business plans table (/microsoft-365-pricing-plans); last column highlighted
           columns: [
             "Capability",
             "Copilot Chat",

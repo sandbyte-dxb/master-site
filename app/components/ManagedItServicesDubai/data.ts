@@ -116,7 +116,7 @@ export const managedItServicesDubai: ManagedItContent = {
     ],
     points: [
       { value: "24/7", desc: "Proactive monitoring" },
-      { value: "10 Min", desc: "Remote response on critical issues" },
+      { value: "10 Min", desc: "Remote response on \ncritical issues" },
       { value: "Virtual CIO", desc: "for IT strategy" },
       { value: "One", desc: "Fixed monthly fee" },
     ],

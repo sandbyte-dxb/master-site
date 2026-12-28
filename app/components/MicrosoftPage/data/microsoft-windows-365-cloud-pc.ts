@@ -199,6 +199,7 @@ export const page: MicrosoftPageContent = {
         subhead: "The difference is on the IT side. Users get the same Windows desktop in both.",
         data: [],
         table: {
+          style: "compare", // same design as the Business plans table (/microsoft-365-pricing-plans); last column highlighted
           columns: [
             "Capability",
             "Windows 365 Business",

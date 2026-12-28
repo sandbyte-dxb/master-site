@@ -120,6 +120,7 @@ const MicrosoftPage = ({ data }: { data: MicrosoftPageData }) => (
         customFade={data.heroNoFade ? "none" : undefined}
         tabletOverlay={data.heroTabletOverlay}
         mobileImageHeight={data.heroMobileImageHeight}
+        tabletButtonsNoWrap={data.heroTabletButtonsNoWrap}
         contentClass="md:!max-w-[65%]"
         // Dark hero only on pages with heroDark; phones keep the light hero
         darkMode={data.heroDark}
