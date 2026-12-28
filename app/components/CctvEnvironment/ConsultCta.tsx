@@ -87,13 +87,20 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
       {data.image && (
         <>
           {/* Mobile & tablet: the photo is a banner on top of the section, fading into white */}
-          <div className="relative h-[220px] sm:h-[280px] lg:hidden">
-            <img
-              src={data.image}
-              alt=""
-              loading="lazy"
-              className="absolute inset-0 h-full w-full object-cover object-right"
-            />
+          <div
+            className={`relative lg:hidden ${data.mobileImageHeight ? "" : "h-[220px] sm:h-[280px]"}`}
+            style={data.mobileImageHeight ? { height: data.mobileImageHeight } : undefined}
+          >
+            <picture>
+              {data.mobileImage && <source media="(max-width: 639px)" srcSet={data.mobileImage} />}
+              {data.tabletImage && <source media="(max-width: 1023px)" srcSet={data.tabletImage} />}
+              <img
+                src={data.image}
+                alt=""
+                loading="lazy"
+                className="absolute inset-0 h-full w-full object-cover object-right"
+              />
+            </picture>
             <div className="absolute inset-x-0 top-0 -bottom-2 bg-[linear-gradient(180deg,rgba(255,255,255,0)_35%,rgba(255,255,255,0.5)_62%,rgba(255,255,255,0.88)_82%,#fff_94%)]" />
           </div>
           {/* Desktop: the photo is the section background, faded behind the copy */}

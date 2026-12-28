@@ -10,7 +10,7 @@ export const page: MicrosoftPageData = {
   slug: "microsoft-365",
   seo: {
     title: "Microsoft 365 in Dubai | Licensing, Setup & Support | GS IT",
-    description: "Microsoft 365 is a complete solution that creates a seamless work environment, accessible anytime and on any device. Get free expert consulting in Dubai.",
+    description: "Microsoft 365 licensing, migration and support in Dubai. Compare Business, Enterprise and Frontline plans and get a quote for your team.",
     ogTitle: "Microsoft 365 for Dubai Businesses, Licensed by GS IT",
     ogDescription: "Match each user to the right Microsoft 365 plan. GS IT licenses, sets up and supports Business, Enterprise and Frontline for teams across the UAE.",
     // Share image: app/(user)/microsoft-365/page.tsx takes it from the banner (mobile banner, real size and type, banner alt)

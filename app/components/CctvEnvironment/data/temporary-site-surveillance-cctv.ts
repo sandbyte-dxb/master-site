@@ -1,19 +1,20 @@
 import type { EnvPageContent } from "../types";
 
-export const BANNER_ALT = "Construction site with a tower crane and apartment blocks under construction";
+export const BANNER_ALT = "CCTV camera on a pole beside a blue site fence and gate at a construction site with a crane";
 
 // Page content. The SEO (meta, OG, schema, Service) is in ../seo/temporary-site-surveillance-cctv.ts
 // Generated from the CCTV handoff page temporary-site-surveillance-cctv.html
 export const data: EnvPageContent = {
   "slug": "/temporary-site-surveillance-cctv",
+  "bannerMobileImageHeight": 340,
   "banner": { 
     "tag": "CCTV Solutions · Construction & Events",
     "heading": "Temporary Site CCTV\n Solutions in Dubai",
     "highlightLast": 3,
     "description": "Short-term projects face theft, safety risks and blind spots from day one. GS IT deploys temporary CCTV for construction sites, events, exhibitions and remote worksites, with flexible power and remote viewing. ",
      
-    "backgroundImage": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-hero.webp",
-    "mobbanner": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-mob-banner.jpeg",
+    "backgroundImage": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-hero-v2.webp",
+    "mobbanner": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-mob-banner-v3.jpg",
     "backgroundImageAlt": BANNER_ALT,
     "buttons": [
       {
@@ -736,7 +737,10 @@ export const data: EnvPageContent = {
     "heading": "Planning a Short-Term Project That\n Needs Surveillance?",
     "highlightLast": 2,
     "text": "Connect with our team to discuss temporary CCTV for your site. We’ll recommend cameras, power and connectivity that fit your dates and location.",
-    "image": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-cta-banner.webp",
+    "image": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-cta-banner-v2.webp",
+    "mobileImage": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-cta-mobile.jpg",
+    "tabletImage": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-cta-tablet.webp",
+    "mobileImageHeight": 340,
     "steps": [
       {
         "title": "Tell us about your site",

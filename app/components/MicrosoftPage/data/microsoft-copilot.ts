@@ -9,7 +9,7 @@ export const page: MicrosoftPageData = {
   slug: "microsoft-copilot",
   seo: {
     title: "Microsoft 365 Copilot in Dubai | Licensing & Setup | GS IT",
-    description: "GS IT offers Microsoft 365 Copilot in Dubai, including licensing, data readiness, secure deployment and user training to boost productivity. Get a quote.",
+    description: "Microsoft 365 Copilot in Dubai: choose the right license, fix file oversharing before rollout and train your team. Licensed and set up by GS IT.",
     ogTitle: "Microsoft 365 Copilot in Dubai, Set Up Safely | GS IT",
     ogDescription: "Choose the right Copilot license, fix oversharing before rollout and train your team. GS IT runs Microsoft 365 Copilot readiness checks and pilots in Dubai.",
     // Share image: replaced in page.tsx by the mobile banner (its real size, type and the banner alt)
