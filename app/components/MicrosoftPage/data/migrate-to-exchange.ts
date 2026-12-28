@@ -73,7 +73,7 @@ export const page: MicrosoftPageData = {
     heading: "On-premises Exchange to Exchange Online migration",
     highlightLast: 4,
     description:
-      "Exchange Server 2016 and 2019 reached end of support on 14 October 2025, so on-premises mail servers no longer receive security updates. GS IT moves your mailboxes to Exchange Online in Microsoft 365 (formerly Office 365) with the method that fits your size and setup, and retires the old server safely.",
+      "Exchange Server 2016 and 2019 reached end of support on 14 October 2025, so servers on those versions no longer receive security updates. GS IT moves your mailboxes to Exchange Online in Microsoft 365 (formerly Office 365) with the method that fits your size and setup, and retires the old server safely.",
     backgroundImage: "/assets/images/microsoft/microsoft-migration-banner1.jpg",
     backgroundImageAlt:
       "Laptop on a desk showing the Microsoft Exchange logo on screen",

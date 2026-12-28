@@ -42,8 +42,8 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
     points: [
       { value: `${portfolioData.years}+ Years`, desc: "Delivering IT in the UAE" },
       { value: `${portfolioFormatted.clients}+`, desc: "UAE clients" },
-      { value: `${portfolioData.employees}+`, desc: "IT specialists" },
-      { value: "24/7", desc: "Remote support" },
+      { value: `${portfolioData.employees}+`, desc: "In-house specialists" },
+      { value: "Up to 24/7", desc: "Remote support, depending on your plan" },
     ],
     image: {
       src: HERO,
@@ -206,7 +206,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         { number: "02", title: "Stage", description: "A full copy runs on the new server for your team to test." },
         { number: "03", title: "Cut Over", description: "DNS records are switched during a low-traffic window." },
         { number: "04", title: "Verify", description: "We check forms and HTTPS while the old host stays active." },
-        { number: "05", title: "Maintain", description: "Under a GS IT AMC, we monitor uptime and apply updates." },
+        { number: "05", title: "Maintain", description: "We monitor uptime and apply server updates as part of your hosting plan." },
       ],
       after: [
         {
@@ -315,7 +315,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           "GS IT has supported UAE businesses since 2013. As a web hosting company in Dubai that also manages networks, we can tell whether a slow site comes from the server, the code or the connection.",
       },
       metrics: [
-        { value: `${portfolioData.employees}+`, text: "IT specialists covering cloud platforms, networking and cybersecurity." },
+        { value: `${portfolioData.employees}+`, text: "In-house specialists, including teams for cloud platforms, networking and cybersecurity." },
         { value: `${portfolioFormatted.clients}+`, text: "Public and private sector clients supported across the Emirates." },
         { value: "98%", text: "Client retention, earned through support that continues after launch." },
         { value: "10 min", text: "Remote response on critical issues for clients with an AMC." },

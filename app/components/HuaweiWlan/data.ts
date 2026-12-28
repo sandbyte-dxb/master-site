@@ -246,7 +246,7 @@ export const faqHeaderData = {
     { question: "Do Wi-Fi 7 access points need new switches?", answer: "Often, yes. Faster models use 2.5GE, 5GE or 10GE uplinks and more power than older ones. Multi-GE switches such as the CloudEngine S5755-H provide both on one cable." },
     { question: "Do we need a wireless controller?", answer: "Not always. Small sites can use a router or iMaster NCE-Campus. Larger buildings usually get a dedicated AirEngine controller or a core switch that controls access points." },
     { question: "Why don't I see Wi-Fi 6 models here?", answer: "We list current Wi-Fi 7 models only, so you don't buy into a range being phased out. If you run older AirEngine access points, we can still support them and plan the upgrade." },
-    { question: "Do you install and support Huawei Wi-Fi?", answer: "Yes. GS IT is a Huawei partner in Dubai. We survey, design, install and configure your Wi-Fi, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+    { question: "Do you install and support Huawei Wi-Fi?", answer: "Yes. GS IT is a Huawei partner in Dubai. We survey, design, install and configure your Wi-Fi, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
   ],
 };
 

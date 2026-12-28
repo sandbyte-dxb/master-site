@@ -26,7 +26,7 @@ export const virtualization: CyberSolutionContent = {
         desc: "Delivering IT in the UAE",
       },
       { value: "1,500+", desc: "UAE clients" },
-      { value: "150+", desc: "IT specialists" },
+      { value: "150+", desc: "In-house specialists" },
       { value: "10 min", desc: "AMC remote critical response" },
     ],
     image: {
@@ -447,7 +447,7 @@ export const virtualization: CyberSolutionContent = {
             {
               title: "150+",
               text: {
-                text: "IT specialists covering servers, cloud platforms and security.",
+                text: "In-house specialists, including teams for servers, cloud platforms and security.",
               },
             },
             {

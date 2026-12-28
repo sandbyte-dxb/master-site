@@ -9,7 +9,7 @@ const description =
   "Looking for a structured cabling company in Dubai? GS IT provides network cabling design, installation, testing and maintenance for businesses. Get a quote.";
 
 export const seo = {
-  title: "Structured Cabling Company in Dubai | Cabeling Solutions | GS IT",
+  title: "Structured Cabling Company in Dubai | Cabling Solutions | GS IT",
   description,
   url: URL,
   social: {

@@ -14,7 +14,7 @@ export const fortigate4800F: LogitechProductData = {
     title: "FortiGate 4800F Next-Generation Firewall in Dubai | GS IT",
     description: "FortiGate 4800F from GS IT, a Fortinet Authorized Partner in Dubai. 75 Gbps threat protection, 3.1 Tbps firewall. Get sizing, installation and support.",
     ogTitle: "FortiGate 4800F Next-Generation Firewall in Dubai | GS IT",
-    ogDescription: "A 4RU firewall for data centre routing and segmentation at multi-terabit scale, with 400GE ports.",
+    ogDescription: "A 4RU firewall for data center routing and segmentation at multi-terabit scale, with 400GE ports.",
   },
   name: "FortiGate 4800F",
   image: `${IMG}/fortigate-4800f-card.webp`,
@@ -26,7 +26,7 @@ export const fortigate4800F: LogitechProductData = {
     tag: "Fortinet hyperscale firewall",
     heading: "FortiGate\n 4800F",
     highlightLast: 1,
-    description: "A 4RU firewall for data centre routing and segmentation at multi-terabit scale, with 400GE ports.",
+    description: "A 4RU firewall for data center routing and segmentation at multi-terabit scale, with 400GE ports.",
     pills: ["NP7 and CP9", "400GE ports"],
     meta: [
       { label: "Brand", value: "Fortinet" },
@@ -42,7 +42,7 @@ export const fortigate4800F: LogitechProductData = {
       { label: "Firewall", text: "3.1 Tbps with NP7 acceleration" },
       { label: "400GE", text: "8x 400GE QSFP-DD and 12x 200GE QSFP56" },
       { label: "VPN", text: "800 Gbps IPsec VPN" },
-      { label: "Hyperscale", text: "up to 1.8 billion sessions with the Hyperscale licence" },
+      { label: "Hyperscale", text: "up to 1.8 billion sessions with the Hyperscale license" },
     ],
     buttons: fgHeroButtons("FortiGate 4800F"),
     datasheet: DATASHEET,
@@ -79,7 +79,7 @@ export const fortigate4800F: LogitechProductData = {
     tag: "Features",
     heading: "Security that keeps pace\n with your network",
     highlightLast: 3,
-    subhead: "The 4800F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data centre.",
+    subhead: "The 4800F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data center.",
     data: [
       {
         icon: fgIcons.chip,
@@ -94,12 +94,12 @@ export const fortigate4800F: LogitechProductData = {
       {
         icon: fgIcons.segments,
         title: "Internal segmentation",
-        description: "Separate server zones and business units inside the data centre, so one breach cannot spread freely.",
+        description: "Separate server zones and business units inside the data center, so one breach cannot spread freely.",
       },
       {
         icon: fgIcons.bars,
         title: "Hyperscale firewall",
-        description: "An optional Hyperscale licence raises session capacity and connection rates for service provider scale.",
+        description: "An optional Hyperscale license raises session capacity and connection rates for service provider scale.",
       },
       {
         icon: fgIcons.fabric,
@@ -118,7 +118,7 @@ export const fortigate4800F: LogitechProductData = {
     heading: "Where the 4800F\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "The 4800F has the highest firewall throughput of any appliance in this range. It segments and routes traffic at multi-terabit speeds, so security keeps pace with a 400GE data centre.",
+      "The 4800F has the highest firewall throughput of any appliance in this range. It segments and routes traffic at multi-terabit speeds, so security keeps pace with a 400GE data center.",
       "GS IT sizes the right model and FortiGuard bundle, migrates your existing rules, then installs and supports the firewall after go-live.",
     ],
     facts: [
@@ -145,8 +145,8 @@ export const fortigate4800F: LogitechProductData = {
             { label: "Firewall throughput (1518 / 512 / 64 byte UDP)", value: "3.1 / 3.1 / 0.93 Tbps" },
             { label: "Firewall latency (64 byte UDP)", value: "3.6 μs" },
             { label: "Firewall throughput (packets per second)", value: "1,396 Mpps" },
-            { label: "Concurrent sessions (TCP)", value: "280 million (1.8 billion with Hyperscale licence)" },
-            { label: "New sessions per second (TCP)", value: "915,000 (25 million with Hyperscale licence)" },
+            { label: "Concurrent sessions (TCP)", value: "280 million (1.8 billion with Hyperscale license)" },
+            { label: "New sessions per second (TCP)", value: "915,000 (25 million with Hyperscale license)" },
             { label: "Firewall policies", value: "200,000" },
             { label: "IPsec VPN throughput (512 byte)", value: "800 Gbps" },
             { label: "Gateway-to-gateway IPsec VPN tunnels", value: "40,000" },
@@ -211,7 +211,7 @@ export const fortigate4800F: LogitechProductData = {
     faqData: [
       {
         question: "Who is the FortiGate 4800F for?",
-        answer: "It suits multi-terabit data centres. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
+        answer: "It suits multi-terabit data centers. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
       },
       {
         question: "What is the difference between the 4800F and 4801F?",
@@ -227,7 +227,7 @@ export const fortigate4800F: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 4800F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 4800F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -239,9 +239,9 @@ export const fortigate4800F: LogitechProductData = {
     linkLabel: "View product",
     columns: 3,
     items: [
-      { title: "FortiGate 4200F", text: "Data centre · 45 Gbps threat protection", image: `${IMG}/fortigate-4200f-card.webp`, href: `${FG_STORE}/fortigate-4200f` },
-      { title: "FortiGate 4400F", text: "Data centre · 75 Gbps threat protection", image: `${IMG}/fortigate-4400f-card.webp`, href: `${FG_STORE}/fortigate-4400f` },
-      { title: "FortiGate 7081F", text: "Data centre · 312 Gbps threat protection", image: `${IMG}/fortigate-7081f-card.webp`, href: `${FG_STORE}/fortigate-7081f` },
+      { title: "FortiGate 4200F", text: "Data center · 45 Gbps threat protection", image: `${IMG}/fortigate-4200f-card.webp`, href: `${FG_STORE}/fortigate-4200f` },
+      { title: "FortiGate 4400F", text: "Data center · 75 Gbps threat protection", image: `${IMG}/fortigate-4400f-card.webp`, href: `${FG_STORE}/fortigate-4400f` },
+      { title: "FortiGate 7081F", text: "Data center · 312 Gbps threat protection", image: `${IMG}/fortigate-7081f-card.webp`, href: `${FG_STORE}/fortigate-7081f` },
     ],
   },
   enquiryTabs: fgEnquiry({

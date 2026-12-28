@@ -110,7 +110,7 @@ export const data: EnvPageContent = {
           "icon": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"M12 4v14M3 11h18M9 21h6\"/>",
           "title": "AI Alerts & Multi-Camera Dashboard",
           "text": {
-            "text": "One dashboard across buildings and campuses, with AI alerts for loitering and unusual activity, and recording triggered by motion."
+            "text": "One dashboard across buildings and campuses, with continuous recording and motion-triggered AI alerts for loitering and unusual activity."
           },
           "outcome": {
             "text": "You get: faster response from your security team."

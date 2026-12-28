@@ -118,7 +118,7 @@ export const rangeData = {
     {
       media: "product",
       image: `${IMG}/ip-phone1.jpg`,
-      alt: "Yealink colour touchscreen IP desk phone",
+      alt: "Yealink color touchscreen IP desk phone",
       tag: "Desk telephony",
       title: "IP & DECT Phones",
       points: [
@@ -201,7 +201,7 @@ export const whyData = {
   ],
   stats: [
     { value: "98%", text: "of clients return after their first project" },
-    { value: "15 min", text: "response on critical issues under an AMC" },
+    { value: "10 min", text: "remote response on critical issues under an AMC" },
     { value: `${portfolioData.employees}+`, text: "in-house specialists in IT, AV, ELV and security" },
   ],
 };
@@ -257,7 +257,7 @@ export const faqHeaderData = {
     {
       question: "Is ongoing support included?",
       answer:
-        "Not by default. Ongoing support is available under an optional Annual Maintenance Contract (AMC). It covers firmware updates, user queries and fault resolution, with a 15-minute response on critical issues. AMC clients also get license and warranty tracking, with renewals handled for them.",
+        "Not by default. Ongoing support is available under an optional Annual Maintenance Contract (AMC). It covers firmware updates, user queries and fault resolution, with a 10-minute remote response on critical issues. AMC clients also get license and warranty tracking, with renewals handled for them.",
     },
   ],
 };

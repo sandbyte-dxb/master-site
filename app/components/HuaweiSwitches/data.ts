@@ -14,18 +14,18 @@ const img = (name: string) => `${SW_IMG}/${name}.webp`;
 
 export const seo = {
   title: "Huawei CloudEngine Switches in Dubai | GS IT",
-  description: "Huawei CloudEngine access, multi-GE, aggregation, core, industrial and data centre switches from GS IT in Dubai, with design, installation and support.",
+  description: "Huawei CloudEngine access, multi-GE, aggregation, core, industrial and data center switches from GS IT in Dubai, with design, installation and support.",
   image: "/assets/images/huawei/og/og-huawei-network-switches.jpg", // 1200 x 630 social card
-  imageAlt: "Huawei CloudEngine switches from desk to data centre, GS IT",
+  imageAlt: "Huawei CloudEngine switches from desk to data center, GS IT",
 };
 
 export const bannerData = {
   badge: { label: "Huawei partner in Dubai", logo: "/assets/images/huawei/huawei-logo.svg", alt: "Huawei" },
   
   tag: "Huawei network switches",
-  heading: "Huawei CloudEngine switches\n from desk to data centre",
+  heading: "Huawei CloudEngine switches\n from desk to data center",
   highlightLast: 5,
-  description: "Access, aggregation, core and data centre switches from Huawei's current CloudEngine range, ready for Wi-Fi 7 and 10 Gbps campuses. GS IT sizes them to your site, installs them and supports them after go-live.",
+  description: "Access, aggregation, core and data center switches from Huawei's current CloudEngine range, ready for Wi-Fi 7 and 10 Gbps campuses. GS IT sizes them to your site, installs them and supports them after go-live.",
   backgroundImage: "/assets/images/huawei/switches-hero-wide.webp",
   mobbanner: "/assets/images/huawei/mob-switches-hero.webp",
   buttons: [
@@ -89,7 +89,7 @@ export const catalogueData: FilterCatalogueData = {
     options: [
       { value: "acc", label: "Access" },
       { value: "core", label: "Core" },
-      { value: "dc", label: "Data centre" },
+      { value: "dc", label: "Data center" },
       { value: "ind", label: "Industrial" },
     ],
   },
@@ -101,7 +101,7 @@ export const catalogueData: FilterCatalogueData = {
         { value: "acc", label: "Access" },
         { value: "agg", label: "Aggregation" },
         { value: "core", label: "Campus core" },
-        { value: "dc", label: "Data centre" },
+        { value: "dc", label: "Data center" },
         { value: "ind", label: "Industrial" },
       ],
     },
@@ -248,12 +248,12 @@ export const catalogueData: FilterCatalogueData = {
       enquireHref: enq("quote", { model: "CloudEngine S5735I-H-V2", src: "Card: CloudEngine S5735I-H-V2" }),
     },
     {
-      tag: "Data centre",
+      tag: "Data center",
       title: "CloudEngine 8800",
-      description: "Data centre switches for spine and aggregation, with ports from 10GE to 400GE and flexible cards.",
+      description: "Data center switches for spine and aggregation, with ports from 10GE to 400GE and flexible cards.",
       image: img("data-centre-switches"),
       href: store("cloudengine-8800"),
-      specs: [{ label: "Example", value: "CE8855H: 32 x 100GE, 8 x 400GE" }, { label: "Switching", value: "Up to 19.2 Tbps" }, { label: "Virtualisation", value: "VXLAN, BGP EVPN, M-LAG" }, { label: "Works with", value: "CloudEngine 16800, 6800, 5800" }],
+      specs: [{ label: "Example", value: "CE8855H: 32 x 100GE, 8 x 400GE" }, { label: "Switching", value: "Up to 19.2 Tbps" }, { label: "Virtualization", value: "VXLAN, BGP EVPN, M-LAG" }, { label: "Works with", value: "CloudEngine 16800, 6800, 5800" }],
       filters: { layer: ["dc"], speed: ["x10", "x25", "x100"], poe: ["none"] },
       enquireHref: enq("quote", { model: "CloudEngine 8800", src: "Card: CloudEngine 8800" }),
     },
@@ -282,7 +282,7 @@ export const useCasesData: FeatureGridData = {
     { icon: "<path d=\"M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0\"/><circle cx=\"12\" cy=\"19\" r=\"1\"/>", title: "Wi-Fi 7 rollouts", description: "Multi-GE switches with 90 W ports, so each access point gets the speed and power it needs." },
     { icon: "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/>", title: "Multi-floor campuses", description: "Access, aggregation and modular core for head offices, universities and hospitals." },
     { icon: "<rect x=\"3\" y=\"7\" width=\"13\" height=\"10\" rx=\"2\"/><path d=\"M16 11l5-3v8l-5-3\"/>", title: "CCTV and IoT", description: "PoE for cameras and sensors, with each device type kept in its own network segment." },
-    { icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"6\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"6\" rx=\"1.5\"/><path d=\"M7 7h.01M7 17h.01\"/>", title: "Server rooms and data centres", description: "25GE and 100GE aggregation and CloudEngine 8800 spine switching with VXLAN." },
+    { icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"6\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"6\" rx=\"1.5\"/><path d=\"M7 7h.01M7 17h.01\"/>", title: "Server rooms and data centers", description: "25GE and 100GE aggregation and CloudEngine 8800 spine switching with VXLAN." },
     { icon: "<path d=\"M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>", title: "Industrial and outdoor", description: "Fanless S5735I-H-V2 switches for plants, utilities and roadside cabinets, rated to 75°C." },
   ],
 };
@@ -311,7 +311,7 @@ export const faqHeaderData = {
     { question: "Do I need a modular core switch?", answer: "Not usually for one office. Fixed switches such as the S6730-H-V2 or S6750-H handle the core of small and mid-size campuses. Modular S12700E, S12700H or S16700 chassis suit large campuses that need high port counts and room to grow." },
     { question: "Why don't I see older Huawei switches here?", answer: "This page lists current series only, so you don't buy into a range being phased out. If you run older Huawei switches, we can still support them and plan the move to their current replacements." },
     { question: "Can you replace our existing switches?", answer: "Yes, from Huawei or another brand. We survey your current network, map every port and VLAN to the new switches, then cut over outside working hours." },
-    { question: "Do you install and support Huawei switches?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure your switches, including optics and cabling, then support them after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+    { question: "Do you install and support Huawei switches?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure your switches, including optics and cabling, then support them after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
   ],
 };
 

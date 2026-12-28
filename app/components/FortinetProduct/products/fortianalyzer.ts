@@ -128,8 +128,8 @@ export const fortianalyzer: LogitechProductData = {
     heading: "Where FortiAnalyzer\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "FortiAnalyzer suits organisations that need to keep logs for audit, investigate incidents across sites, or give management regular security reports. It is the reporting and response layer of the Fortinet Security Fabric.",
-      "GS IT sizes the licence, designs the policies, deploys FortiAnalyzer with your FortiGate and directory, then supports it after go-live.",
+      "FortiAnalyzer suits organizations that need to keep logs for audit, investigate incidents across sites, or give management regular security reports. It is the reporting and response layer of the Fortinet Security Fabric.",
+      "GS IT sizes the license, designs the policies, deploys FortiAnalyzer with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
       { value: "GB/day", label: "licensing" },
@@ -191,7 +191,7 @@ export const fortianalyzer: LogitechProductData = {
       },
       {
         question: "Can logs stay in the UAE?",
-        answer: "Yes, with a FortiAnalyzer VM or appliance in your own data centre or a UAE cloud region. We design the deployment around your data residency rules.",
+        answer: "Yes, with a FortiAnalyzer VM or appliance in your own data center or a UAE cloud region. We design the deployment around your data residency rules.",
       },
       {
         question: "What is FortiAnalyzer with SOCaaS?",
@@ -199,7 +199,7 @@ export const fortianalyzer: LogitechProductData = {
       },
       {
         question: "Do you deploy and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We size and deploy FortiAnalyzer, connect your devices, build reports and alerts, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We size and deploy FortiAnalyzer, connect your devices, build reports and alerts, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

@@ -12,7 +12,7 @@ export const fortiswitch2048F: LogitechProductData = {
   slug: "fortiswitch-2048F",
   seo: {
     title: "FortiSwitch 2048F Switch in Dubai | Fortinet Partner | GS IT",
-    description: "FortiSwitch 2048F from GS IT in Dubai: 48x 25GE SFP28, 8x 100GE QSFP28 and 2x 10GE SFP+ for the data centre. Sizing, installation and support.",
+    description: "FortiSwitch 2048F from GS IT in Dubai: 48x 25GE SFP28, 8x 100GE QSFP28 and 2x 10GE SFP+ for the data center. Sizing, installation and support.",
     ogTitle: "FortiSwitch 2048F Switch in Dubai | Fortinet Partner | GS IT",
     ogDescription: "A 48-port 25GE core switch with eight 100GE ports and 4 Tbps of switching. Front-to-back or back-to-front airflow.",
   },
@@ -163,7 +163,7 @@ export const fortiswitch2048F: LogitechProductData = {
     faqData: [
       {
         question: "Who is the FortiSwitch 2048F for?",
-        answer: "It suits campus cores and data centre leaf layers. We confirm the model after reviewing your device count, power needs and uplinks.",
+        answer: "It suits campus cores and data center leaf layers. We confirm the model after reviewing your device count, power needs and uplinks.",
       },
       {
         question: "Which FortiSwitch 2048F version should we choose?",
@@ -175,7 +175,7 @@ export const fortiswitch2048F: LogitechProductData = {
       },
       {
         question: "Which transceivers do the uplinks need?",
-        answer: "Fortinet FN-TRAN transceivers that match the uplink speed and the fibre or copper run. We include the right transceivers in the quote.",
+        answer: "Fortinet FN-TRAN transceivers that match the uplink speed and the fiber or copper run. We include the right transceivers in the quote.",
       },
       {
         question: "What support does it need?",
@@ -183,7 +183,7 @@ export const fortiswitch2048F: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure the FortiSwitch 2048F, migrate your VLANs from the old switches, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure the FortiSwitch 2048F, migrate your VLANs from the old switches, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -195,9 +195,9 @@ export const fortiswitch2048F: LogitechProductData = {
     linkLabel: "View product",
     columns: 3,
     items: [
-      { title: "FortiSwitch T1024E", text: "Data centre and core · Up to 1,440 W", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-T1024E` },
-      { title: "FortiSwitch 1048G", text: "Data centre and core · Data only", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-1048G` },
-      { title: "FortiSwitch 3032G", text: "Data centre and core · Data only", image: `${IMG}/fortiswitch-2000-3000-series.webp`, href: `${FS_STORE}/fortiswitch-3032G` },
+      { title: "FortiSwitch T1024E", text: "Data center and core · Up to 1,440 W", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-T1024E` },
+      { title: "FortiSwitch 1048G", text: "Data center and core · Data only", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-1048G` },
+      { title: "FortiSwitch 3032G", text: "Data center and core · Data only", image: `${IMG}/fortiswitch-2000-3000-series.webp`, href: `${FS_STORE}/fortiswitch-3032G` },
     ],
   },
   enquiryTabs: fsEnquiry({

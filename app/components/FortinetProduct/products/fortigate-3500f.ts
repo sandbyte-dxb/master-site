@@ -14,7 +14,7 @@ export const fortigate3500F: LogitechProductData = {
     title: "FortiGate 3500F Next-Generation Firewall in Dubai | GS IT",
     description: "FortiGate 3500F from GS IT, a Fortinet Authorized Partner in Dubai. 63 Gbps threat protection, 595 Gbps firewall. Get sizing, installation and support.",
     ogTitle: "FortiGate 3500F Next-Generation Firewall in Dubai | GS IT",
-    ogDescription: "A 2RU firewall for high-throughput data centre edges and segmentation, with 32 25GE ports.",
+    ogDescription: "A 2RU firewall for high-throughput data center edges and segmentation, with 32 25GE ports.",
   },
   name: "FortiGate 3500F",
   image: `${IMG}/fortigate-3500f-card.webp`,
@@ -23,10 +23,10 @@ export const fortigate3500F: LogitechProductData = {
     crumbs: fgCrumbs("FortiGate 3500F"),
     gallery: [{ src: `${IMG}/fortigate-3500f-card.webp`, alt: "FortiGate 3500F next-generation firewall" }],
     badge: fgBadge,
-    tag: "Fortinet data centre firewall",
+    tag: "Fortinet data center firewall",
     heading: "FortiGate\n 3500F",
     highlightLast: 1,
-    description: "A 2RU firewall for high-throughput data centre edges and segmentation, with 32 25GE ports.",
+    description: "A 2RU firewall for high-throughput data center edges and segmentation, with 32 25GE ports.",
     pills: ["NP7 and CP9", "2RU rack"],
     meta: [
       { label: "Brand", value: "Fortinet" },
@@ -81,7 +81,7 @@ export const fortigate3500F: LogitechProductData = {
     tag: "Features",
     heading: "Security that keeps pace\n with your network",
     highlightLast: 3,
-    subhead: "The 3500F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data centre.",
+    subhead: "The 3500F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data center.",
     data: [
       {
         icon: fgIcons.chip,
@@ -96,12 +96,12 @@ export const fortigate3500F: LogitechProductData = {
       {
         icon: fgIcons.segments,
         title: "Internal segmentation",
-        description: "Separate server zones and business units inside the data centre, so one breach cannot spread freely.",
+        description: "Separate server zones and business units inside the data center, so one breach cannot spread freely.",
       },
       {
         icon: fgIcons.bars,
         title: "Hyperscale firewall",
-        description: "An optional Hyperscale licence raises session capacity and connection rates for service provider scale.",
+        description: "An optional Hyperscale license raises session capacity and connection rates for service provider scale.",
       },
       {
         icon: fgIcons.fabric,
@@ -120,7 +120,7 @@ export const fortigate3500F: LogitechProductData = {
     heading: "Where the 3500F\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "The 3500F gives you close to 600 Gbps of firewall and dense 25GE connectivity in 2RU. It suits data centre edges and segmentation where many servers connect at 25GE.",
+      "The 3500F gives you close to 600 Gbps of firewall and dense 25GE connectivity in 2RU. It suits data center edges and segmentation where many servers connect at 25GE.",
       "GS IT sizes the right model and FortiGuard bundle, migrates your existing rules, then installs and supports the firewall after go-live.",
     ],
     facts: [
@@ -147,8 +147,8 @@ export const fortigate3500F: LogitechProductData = {
             { label: "Firewall throughput (1518 / 512 / 64 byte UDP)", value: "595 / 590 / 420 Gbps" },
             { label: "Firewall latency (64 byte UDP)", value: "2.98 μs" },
             { label: "Firewall throughput (packets per second)", value: "630 Mpps" },
-            { label: "Concurrent sessions (TCP)", value: "140 million (348 million with Hyperscale licence)" },
-            { label: "New sessions per second (TCP)", value: "1 million (5 million with Hyperscale licence)" },
+            { label: "Concurrent sessions (TCP)", value: "140 million (348 million with Hyperscale license)" },
+            { label: "New sessions per second (TCP)", value: "1 million (5 million with Hyperscale license)" },
             { label: "Firewall policies", value: "200,000" },
             { label: "IPsec VPN throughput (512 byte)", value: "165 Gbps" },
             { label: "Gateway-to-gateway IPsec VPN tunnels", value: "40,000" },
@@ -211,7 +211,7 @@ export const fortigate3500F: LogitechProductData = {
     faqData: [
       {
         question: "Who is the FortiGate 3500F for?",
-        answer: "It suits high-throughput data centre edges. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
+        answer: "It suits high-throughput data center edges. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
       },
       {
         question: "What is the difference between the 3500F and 3501F?",
@@ -227,7 +227,7 @@ export const fortigate3500F: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 3500F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 3500F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -239,9 +239,9 @@ export const fortigate3500F: LogitechProductData = {
     linkLabel: "View product",
     columns: 3,
     items: [
-      { title: "FortiGate 3000F", text: "Data centre · 33 Gbps threat protection", image: `${IMG}/fortigate-3000f-card.webp`, href: `${FG_STORE}/fortigate-3000f` },
-      { title: "FortiGate 3200F", text: "Data centre · 45 Gbps threat protection", image: `${IMG}/fortigate-3200f-card.webp`, href: `${FG_STORE}/fortigate-3200f` },
-      { title: "FortiGate 3700F", text: "Data centre · 75 Gbps threat protection", image: `${IMG}/fortigate-3700f-card.webp`, href: `${FG_STORE}/fortigate-3700f` },
+      { title: "FortiGate 3000F", text: "Data center · 33 Gbps threat protection", image: `${IMG}/fortigate-3000f-card.webp`, href: `${FG_STORE}/fortigate-3000f` },
+      { title: "FortiGate 3200F", text: "Data center · 45 Gbps threat protection", image: `${IMG}/fortigate-3200f-card.webp`, href: `${FG_STORE}/fortigate-3200f` },
+      { title: "FortiGate 3700F", text: "Data center · 75 Gbps threat protection", image: `${IMG}/fortigate-3700f-card.webp`, href: `${FG_STORE}/fortigate-3700f` },
     ],
   },
   enquiryTabs: fgEnquiry({

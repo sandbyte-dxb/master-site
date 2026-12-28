@@ -215,7 +215,7 @@ export const page: MicrosoftPageContent = {
         tag: "Pricing model",
         heading: "How Security Copilot is billed,\nand how we keep it in check",
         highlightLast: 7,
-        subhead: "Security Copilot is billed by usage, not per user. We estimate the cost before you start and review it every month.",
+        subhead: "Security Copilot runs on capacity. Microsoft 365 E5 and E7 include a monthly allowance. Other customers buy capacity by the hour. We estimate what you need before you start and review it every month.",
         data: [
           {
             kicker: "Microsoft 365 E5 and E7",

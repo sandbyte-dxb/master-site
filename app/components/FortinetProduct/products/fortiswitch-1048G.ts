@@ -23,7 +23,7 @@ export const fortiswitch1048G: LogitechProductData = {
     crumbs: fsCrumbs("FortiSwitch 1048G"),
     gallery: [{ src: `${IMG}/fortiswitch-1000-series.webp`, alt: "FortiSwitch 1000 Series switches" }],
     badge: fsBadge,
-    tag: "Fortinet data centre switch",
+    tag: "Fortinet data center switch",
     heading: "FortiSwitch\n 1048G",
     highlightLast: 1,
     description: "A 48-port 10GE switch with six 100GE uplinks, MACsec and dual power. The replacement for the 1048E.",
@@ -39,7 +39,7 @@ export const fortiswitch1048G: LogitechProductData = {
     ],
     aboutTitle: "About this model",
     about: [
-      { label: "10GE fibre", text: "48x 10GE SFP+ ports" },
+      { label: "10GE fiber", text: "48x 10GE SFP+ ports" },
       { label: "100GE uplinks", text: "6x 100GE QSFP28" },
       { label: "Capacity", text: "2.16 Tbps switching" },
       { label: "MACsec", text: "with dual hot-swappable AC power" },
@@ -154,7 +154,7 @@ export const fortiswitch1048G: LogitechProductData = {
     faqData: [
       {
         question: "Who is the FortiSwitch 1048G for?",
-        answer: "It suits data centre top-of-rack and aggregation. We confirm the model after reviewing your device count, power needs and uplinks.",
+        answer: "It suits data center top-of-rack and aggregation. We confirm the model after reviewing your device count, power needs and uplinks.",
       },
       {
         question: "Does the FortiSwitch 1048G replace the FortiSwitch 1048E?",
@@ -166,7 +166,7 @@ export const fortiswitch1048G: LogitechProductData = {
       },
       {
         question: "Which transceivers do the uplinks need?",
-        answer: "Fortinet FN-TRAN transceivers that match the uplink speed and the fibre or copper run. We include the right transceivers in the quote.",
+        answer: "Fortinet FN-TRAN transceivers that match the uplink speed and the fiber or copper run. We include the right transceivers in the quote.",
       },
       {
         question: "What support does it need?",
@@ -174,7 +174,7 @@ export const fortiswitch1048G: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure the FortiSwitch 1048G, migrate your VLANs from the old switches, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure the FortiSwitch 1048G, migrate your VLANs from the old switches, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -186,9 +186,9 @@ export const fortiswitch1048G: LogitechProductData = {
     linkLabel: "View product",
     columns: 3,
     items: [
-      { title: "FortiSwitch 1024E", text: "Data centre and core · Data only", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-1024E` },
-      { title: "FortiSwitch T1024E", text: "Data centre and core · Up to 1,440 W", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-T1024E` },
-      { title: "FortiSwitch 2048F", text: "Data centre and core · Data only", image: `${IMG}/fortiswitch-2000-3000-series.webp`, href: `${FS_STORE}/fortiswitch-2048F` },
+      { title: "FortiSwitch 1024E", text: "Data center and core · Data only", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-1024E` },
+      { title: "FortiSwitch T1024E", text: "Data center and core · Up to 1,440 W", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-T1024E` },
+      { title: "FortiSwitch 2048F", text: "Data center and core · Data only", image: `${IMG}/fortiswitch-2000-3000-series.webp`, href: `${FS_STORE}/fortiswitch-2048F` },
     ],
   },
   enquiryTabs: fsEnquiry({

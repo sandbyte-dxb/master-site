@@ -411,7 +411,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           number: "03",
           title: "Authentication Enforcement",
-          description: "SPF, DKIM and DMARC records configured in enforcement mode to stop spoofing.",
+          description: "We set up SPF and DKIM, then start DMARC in monitoring mode. Once all your genuine senders pass, we move DMARC to quarantine or reject to stop spoofing.",
         },
         {
           number: "04",

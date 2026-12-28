@@ -9,7 +9,7 @@ export const portfolioData = {
   years: String(new Date().getFullYear() - FOUNDED_YEAR + 1),
   clients: "1,500",
   employees: "150",
-  projects: "4,500",
+  projects: "5,000",
   google_score: "4.8",
   av_engineers: "15",
 };

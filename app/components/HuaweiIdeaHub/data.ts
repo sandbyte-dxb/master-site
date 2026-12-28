@@ -226,7 +226,7 @@ export const faqHeaderData = {
     { question: "Which screen size fits my room?", answer: "It depends on the room depth and seating. 65-inch boards suit small rooms, and 75 or 86-inch boards suit larger meeting rooms and classrooms. We confirm the size during the room survey." },
     { question: "Can guests share their screen without joining our network?", answer: "Yes. IdeaHub boards support Wi-Fi Direct projection, so guests share from a phone or laptop without connecting to your company network." },
     { question: "Why don't I see the IdeaHub S2 here?", answer: "We list current series only, so you don't buy into a range being phased out. If you run IdeaHub S2 or ES2, we can still support it and plan the upgrade." },
-    { question: "Do you install and support IdeaHub?", answer: "Yes. GS IT is a Huawei partner in Dubai. We survey the room, install and configure the IdeaHub, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+    { question: "Do you install and support IdeaHub?", answer: "Yes. GS IT is a Huawei partner in Dubai. We survey the room, install and configure the IdeaHub, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
   ],
 };
 

@@ -161,7 +161,7 @@ export const servicesData = {
     { icon: "ShieldCheck", title: "Genuine Barco Supply", description: "Units come through Barco's official channel with full warranty." },
     { icon: "Monitor", title: "Room AV Integration", description: "We connect ClickShare to most room displays, cameras and audio." },
     { icon: "Network", title: "Network & Security Setup", description: "Our IT team sets up network access, security and guest sharing." },
-    { icon: "Headset", title: "Customized Support Plans", description: "AMC plans with firmware updates and 15-minute critical response." },
+    { icon: "Headset", title: "Customized Support Plans", description: "AMC plans with firmware updates and a 10-minute remote response on critical issues." },
   ],
 };
 
@@ -241,12 +241,12 @@ export const whyData = {
     {
       icon: "ClipboardList",
       title: "Licensing & Subscriptions",
-      description: "We track licence and warranty dates, remind you before expiry and handle every renewal.",
+      description: "We track license and warranty dates, remind you before expiry and handle every renewal.",
     },
   ],
   data: [
     { value: "98%", title: "Client retention after the first project" },
-    { value: "15 min", title: "Critical response time for AMC clients" },
+    { value: "10 min", title: "Critical remote response time for AMC clients" },
     { value: `${portfolioData.employees}+`, title: "In-house specialists across disciplines" },
   ],
 };
@@ -277,7 +277,7 @@ export const faqHeaderData = {
     {
       question: "Which ClickShare model is right for my room?",
       answer:
-        "ClickShare Present suits rooms used mainly for in-person presentations. ClickShare Conference suits rooms that run calls from laptops on Teams, Zoom or Webex. ClickShare Bar suits small rooms that need a camera, speakers and microphones in one device. A ClickShare Hub bundle suits rooms standardising on Microsoft Teams. We confirm the right fit during the on-site demo.",
+        "ClickShare Present suits rooms used mainly for in-person presentations. ClickShare Conference suits rooms that run calls from laptops on Teams, Zoom or Webex. ClickShare Bar suits small rooms that need a camera, speakers and microphones in one device. A ClickShare Hub bundle suits rooms standardizing on Microsoft Teams. We confirm the right fit during the on-site demo.",
     },
     {
       question: "Can we see ClickShare before we buy?",
@@ -292,7 +292,7 @@ export const faqHeaderData = {
     {
       question: "Do you support ClickShare after installation?",
       answer:
-        "Yes, through an optional Annual Maintenance Contract (AMC). It covers firmware updates, user queries and fault resolution, with a 15-minute response on critical issues.",
+        "Yes, through an optional Annual Maintenance Contract (AMC). It covers firmware updates, user queries and fault resolution, with a 10-minute remote response on critical issues.",
     },
   ],
 };

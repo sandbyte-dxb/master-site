@@ -306,7 +306,7 @@ export const page: MicrosoftPageContent = {
             button: true,
             tag: "Upgrades",
             title: "Still running older Microsoft software?",
-            lead: "Several on-premises Microsoft products no longer receive security updates. They keep working, but every new vulnerability stays open. We plan the move to the current version or its cloud replacement.",
+            lead: "Several on-premises Microsoft products no longer receive security updates, or will lose them soon. They keep working, but every new vulnerability stays open. We plan the move to the current version or its cloud replacement.",
             categories: [
               {
                 title: "Office 2016 and 2019",

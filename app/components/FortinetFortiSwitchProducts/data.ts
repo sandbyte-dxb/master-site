@@ -17,9 +17,9 @@ const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg
 
 export const seo = {
   title: "FortiSwitch Secure Switches in Dubai | Fortinet Partner | GS IT",
-  description: "FortiSwitch access, campus and data centre switches, with PoE up to 90 W per port and FortiGate management, from GS IT in Dubai.",
+  description: "FortiSwitch access, campus and data center switches, with PoE up to 90 W per port and FortiGate management, from GS IT in Dubai.",
   ogTitle: "FortiSwitch Secure Switches | GS IT",
-  ogDescription: "Secure access, campus and data centre switches, managed from your FortiGate. Sized, installed and supported by GS IT.",
+  ogDescription: "Secure access, campus and data center switches, managed from your FortiGate. Sized, installed and supported by GS IT.",
   image: MOB_BANNER, // Share image: the page's mobile banner
 };
 
@@ -29,7 +29,7 @@ export const bannerData = {
   tag: "Fortinet Authorized Partner",
   heading: "FortiSwitch\n secure switching",
   highlightLast: 2,
-  description: "Access, campus and data centre switches that you manage from your FortiGate, so the network and its security run from one console. GS IT designs, installs and supports them.",
+  description: "Access, campus and data center switches that you manage from your FortiGate, so the network and its security run from one console. GS IT designs, installs and supports them.",
   backgroundImage: BANNER,
   mobbanner: MOB_BANNER,
   buttons: [
@@ -103,7 +103,7 @@ export const catalogueData: FilterCatalogueData = {
     all: "All",
     options: [
       { value: "access", label: "Access" },
-      { value: "dc", label: "Data centre" },
+      { value: "dc", label: "Data center" },
       { value: "ru", label: "Rugged" },
     ],
   },
@@ -113,7 +113,7 @@ export const catalogueData: FilterCatalogueData = {
       title: "Where it goes",
       options: [
         { value: "access", label: "Office and campus access" },
-        { value: "dc", label: "Data centre and core" },
+        { value: "dc", label: "Data center and core" },
         { value: "ru", label: "Industrial (rugged)" },
       ],
     },
@@ -258,7 +258,7 @@ export const catalogueData: FilterCatalogueData = {
       enquireHref: enq("quote", { model: "FortiSwitch 648F", src: "Card: FortiSwitch 648F" }),
     },
     {
-      tag: "Data centre and core",
+      tag: "Data center and core",
       title: "FortiSwitch 1024E",
       description: "24-port 10GE SFP+ aggregation switch with two 100GE uplinks and dual power.",
       image: img("fortiswitch-1000-series.webp"),
@@ -268,7 +268,7 @@ export const catalogueData: FilterCatalogueData = {
       enquireHref: enq("quote", { model: "FortiSwitch 1024E", src: "Card: FortiSwitch 1024E" }),
     },
     {
-      tag: "Data centre and core",
+      tag: "Data center and core",
       title: "FortiSwitch T1024E",
       description: "24-port 10GBASE-T copper switch with 100GE uplinks. 802.3bt power on the T1024F-FPOE.",
       image: img("fortiswitch-1000-series.webp"),
@@ -278,7 +278,7 @@ export const catalogueData: FilterCatalogueData = {
       enquireHref: enq("quote", { model: "FortiSwitch T1024E", src: "Card: FortiSwitch T1024E" }),
     },
     {
-      tag: "Data centre and core",
+      tag: "Data center and core",
       title: "FortiSwitch 1048G",
       description: "48-port 10GE top-of-rack switch with six 100GE uplinks and MACsec. Replaces the 1048E.",
       image: img("fortiswitch-1000-series.webp"),
@@ -288,7 +288,7 @@ export const catalogueData: FilterCatalogueData = {
       enquireHref: enq("quote", { model: "FortiSwitch 1048G", src: "Card: FortiSwitch 1048G" }),
     },
     {
-      tag: "Data centre and core",
+      tag: "Data center and core",
       title: "FortiSwitch 2048F",
       description: "48-port 25GE core switch with eight 100GE ports and 4 Tbps of switching.",
       image: img("fortiswitch-2000-3000-series.webp"),
@@ -298,7 +298,7 @@ export const catalogueData: FilterCatalogueData = {
       enquireHref: enq("quote", { model: "FortiSwitch 2048F", src: "Card: FortiSwitch 2048F" }),
     },
     {
-      tag: "Data centre and core",
+      tag: "Data center and core",
       title: "FortiSwitch 3032G",
       description: "32-port 100GE spine switch with 6.4 Tbps of switching. Replaces the 3032E.",
       image: img("fortiswitch-2000-3000-series.webp"),
@@ -329,13 +329,13 @@ export const managementData: OptionCardsData = {
     {
       kicker: "Most common",
       title: "FortiGate with FortiLink",
-      text: "The FortiGate acts as the switch controller. Switches, security policy and network access control share one console, with no extra licence.",
+      text: "The FortiGate acts as the switch controller. Switches, security policy and network access control share one console, with no extra license.",
       highlight: true,
     },
     {
       kicker: "Cloud",
       title: "FortiEdge Cloud",
-      text: "Fortinet's cloud platform for switches without a FortiGate on site, alongside FortiAP and FortiExtender. One switch is free to manage; more need a FortiEdge Cloud licence.",
+      text: "Fortinet's cloud platform for switches without a FortiGate on site, alongside FortiAP and FortiExtender. One switch is free to manage; more need a FortiEdge Cloud license.",
     },
     {
       kicker: "Independent",
@@ -385,11 +385,11 @@ export const useCasesData: FeatureGridData = {
 };
 
 export const supportData: OptionCardsData = {
-  tag: "Support and licences",
+  tag: "Support and licenses",
   heading: "Covered from\n day one to renewal",
   highlightLast: 4,
   subhead:
-    "FortiLink management needs no extra licence on the FortiGate. What each switch does need is support, plus a cloud licence if you manage it from FortiEdge Cloud.",
+    "FortiLink management needs no extra license on the FortiGate. What each switch does need is support, plus a cloud license if you manage it from FortiEdge Cloud.",
   columns: 4,
   data: [
     {
@@ -404,13 +404,13 @@ export const supportData: OptionCardsData = {
       text: "Everything in Premium, with faster Fortinet response for networks where a switch failure stops the business.",
     },
     {
-      kicker: "Cloud licence",
+      kicker: "Cloud license",
       title: "FortiEdge Cloud",
       text: "Cloud management for each switch, with FortiCare Premium included. Licensed by switch series.",
     },
     {
       kicker: "Add-on",
-      title: "Advanced Features licence",
+      title: "Advanced Features license",
       text: "Unlocks additional switching features on supported models. We tell you if your design needs it.",
     },
   ],
@@ -460,9 +460,9 @@ export const faqHeaderData = {
         "Fast access points can use more than 1 Gbps and more than 30 W. A multi-gig switch with 802.3bt PoE, such as the 300 or 600 Series, gives them both. We match the switch to the access points you plan to deploy.",
     },
     {
-      question: "What support and licences do FortiSwitches need?",
+      question: "What support and licenses do FortiSwitches need?",
       answer:
-        "Each switch is covered by FortiCare Premium or Elite support, for 1 or 3 years. Switches managed from FortiEdge Cloud use a FortiEdge Cloud licence that includes FortiCare Premium. Some advanced features need an Advanced Features licence on supported models. We include the right support and licences in the quote.",
+        "Each switch is covered by FortiCare Premium or Elite support, for 1 or 3 years. Switches managed from FortiEdge Cloud use a FortiEdge Cloud license that includes FortiCare Premium. Some advanced features need an Advanced Features license on supported models. We include the right support and licenses in the quote.",
     },
     {
       question: "Is the FortiSwitch 400 Series still available?",
@@ -477,7 +477,7 @@ export const faqHeaderData = {
     {
       question: "Do you install and support FortiSwitch?",
       answer:
-        "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure your switches, including transceivers and cabling, then support them after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure your switches, including transceivers and cabling, then support them after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
     },
   ],
 };
@@ -553,7 +553,7 @@ export const enquiryData: EnquiryTabsData = {
       type: "select",
       show: ["quote", "replace", "renewal"],
       empty: "Not sure, recommend one",
-      options: ["FortiCare Premium", "FortiCare Elite", "FortiEdge Cloud licence"],
+      options: ["FortiCare Premium", "FortiCare Elite", "FortiEdge Cloud license"],
     },
     { name: "term", label: "Term", type: "select", show: ["quote", "replace", "renewal"], empty: "Not sure yet", options: ["1 year", "3 years"] },
   ],

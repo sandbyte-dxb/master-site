@@ -14,7 +14,7 @@ export const fortigate3000F: LogitechProductData = {
     title: "FortiGate 3000F Next-Generation Firewall in Dubai | GS IT",
     description: "FortiGate 3000F from GS IT, a Fortinet Authorized Partner in Dubai. 33 Gbps threat protection, 397 Gbps firewall. Get sizing, installation and support.",
     ogTitle: "FortiGate 3000F Next-Generation Firewall in Dubai | GS IT",
-    ogDescription: "A 2RU firewall for large enterprise and data centre networks, with high 100GE and 25GE port density.",
+    ogDescription: "A 2RU firewall for large enterprise and data center networks, with high 100GE and 25GE port density.",
   },
   name: "FortiGate 3000F",
   image: `${IMG}/fortigate-3000f-card.webp`,
@@ -23,10 +23,10 @@ export const fortigate3000F: LogitechProductData = {
     crumbs: fgCrumbs("FortiGate 3000F"),
     gallery: [{ src: `${IMG}/fortigate-3000f-card.webp`, alt: "FortiGate 3000F next-generation firewall" }],
     badge: fgBadge,
-    tag: "Fortinet data centre firewall",
+    tag: "Fortinet data center firewall",
     heading: "FortiGate\n 3000F",
     highlightLast: 1,
-    description: "A 2RU firewall for large enterprise and data centre networks, with high 100GE and 25GE port density.",
+    description: "A 2RU firewall for large enterprise and data center networks, with high 100GE and 25GE port density.",
     pills: ["NP7 and CP9", "2RU rack"],
     meta: [
       { label: "Brand", value: "Fortinet" },
@@ -79,7 +79,7 @@ export const fortigate3000F: LogitechProductData = {
     tag: "Features",
     heading: "Security that keeps pace\n with your network",
     highlightLast: 3,
-    subhead: "The 3000F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data centre.",
+    subhead: "The 3000F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data center.",
     data: [
       {
         icon: fgIcons.chip,
@@ -94,12 +94,12 @@ export const fortigate3000F: LogitechProductData = {
       {
         icon: fgIcons.segments,
         title: "Internal segmentation",
-        description: "Separate server zones and business units inside the data centre, so one breach cannot spread freely.",
+        description: "Separate server zones and business units inside the data center, so one breach cannot spread freely.",
       },
       {
         icon: fgIcons.bars,
         title: "Hyperscale firewall",
-        description: "An optional Hyperscale licence raises session capacity and connection rates for service provider scale.",
+        description: "An optional Hyperscale license raises session capacity and connection rates for service provider scale.",
       },
       {
         icon: fgIcons.fabric,
@@ -144,8 +144,8 @@ export const fortigate3000F: LogitechProductData = {
             { label: "Threat protection throughput", value: "33 Gbps" },
             { label: "Firewall throughput (1518 / 512 / 64 byte UDP)", value: "397 / 389 / 221 Gbps" },
             { label: "Firewall latency (64 byte UDP)", value: "3.92 μs" },
-            { label: "Concurrent sessions (TCP)", value: "70 million (230 million with Hyperscale licence)" },
-            { label: "New sessions per second (TCP)", value: "870,000 (3 million with Hyperscale licence)" },
+            { label: "Concurrent sessions (TCP)", value: "70 million (230 million with Hyperscale license)" },
+            { label: "New sessions per second (TCP)", value: "870,000 (3 million with Hyperscale license)" },
             { label: "IPsec VPN throughput (512 byte)", value: "105 Gbps" },
             { label: "Gateway-to-gateway IPsec VPN tunnels", value: "40,000" },
             { label: "Client-to-gateway IPsec VPN tunnels", value: "200,000" },
@@ -197,7 +197,7 @@ export const fortigate3000F: LogitechProductData = {
     faqData: [
       {
         question: "Who is the FortiGate 3000F for?",
-        answer: "It suits large enterprise cores and data centres. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
+        answer: "It suits large enterprise cores and data centers. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
       },
       {
         question: "What is the difference between the 3000F and 3001F?",
@@ -213,7 +213,7 @@ export const fortigate3000F: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 3000F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 3000F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -225,9 +225,9 @@ export const fortigate3000F: LogitechProductData = {
     linkLabel: "View product",
     columns: 3,
     items: [
-      { title: "FortiGate 1800F", text: "Data centre · 15 Gbps threat protection", image: `${IMG}/fortigate-1800f-card.webp`, href: `${FG_STORE}/fortigate-1800f` },
-      { title: "FortiGate 2600F", text: "Data centre · 25 Gbps threat protection", image: `${IMG}/fortigate-2600f-card.webp`, href: `${FG_STORE}/fortigate-2600f` },
-      { title: "FortiGate 3200F", text: "Data centre · 45 Gbps threat protection", image: `${IMG}/fortigate-3200f-card.webp`, href: `${FG_STORE}/fortigate-3200f` },
+      { title: "FortiGate 1800F", text: "Data center · 15 Gbps threat protection", image: `${IMG}/fortigate-1800f-card.webp`, href: `${FG_STORE}/fortigate-1800f` },
+      { title: "FortiGate 2600F", text: "Data center · 25 Gbps threat protection", image: `${IMG}/fortigate-2600f-card.webp`, href: `${FG_STORE}/fortigate-2600f` },
+      { title: "FortiGate 3200F", text: "Data center · 45 Gbps threat protection", image: `${IMG}/fortigate-3200f-card.webp`, href: `${FG_STORE}/fortigate-3200f` },
     ],
   },
   enquiryTabs: fgEnquiry({

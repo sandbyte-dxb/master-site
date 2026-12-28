@@ -39,7 +39,7 @@ export const bannerData = {
   points: [
     { value: "4", desc: "products for devices, users and admins" },
     { value: "1 tap", desc: "push approval with FortiToken Mobile" },
-    { value: "Perpetual", desc: "FortiToken Mobile user licences" },
+    { value: "Perpetual", desc: "FortiToken Mobile user licenses" },
   ],
 };
 
@@ -113,7 +113,7 @@ export const productsData: ProductCardsData = {
       title: "FortiToken Mobile",
       lead: "Turns staff phones into secure tokens, so a stolen password alone no longer opens your VPN, email or apps.",
       points: ["Push notification to approve or deny a sign-in with one tap", "Time-based (TOTP) and event-based (HOTP) one-time passwords", "Apps for iOS, Android and Windows", "Managed from your FortiGate or FortiAuthenticator", "Token seeds provisioned securely through FortiGuard", "Cannot read email, take photos or change phone settings"],
-      licence: { label: "Licensing", text: "Perpetual per-user licences in packs from 5 users, registered to one FortiGate or FortiAuthenticator. No annual subscription fee." },
+      licence: { label: "Licensing", text: "Perpetual per-user licenses in packs from 5 users, registered to one FortiGate or FortiAuthenticator. No annual subscription fee." },
       link: { text: "Learn more", href: store("fortitoken-mobile") },
       enquire: { text: "Ask about it", href: enq("quote", { model: "FortiToken Mobile", src: "Product: FortiToken Mobile" }) },
     },
@@ -132,16 +132,16 @@ export const productsData: ProductCardsData = {
 };
 
 export const supportData: OptionCardsData = {
-  tag: "Licences and support",
+  tag: "Licenses and support",
   heading: "Sized to your users\n and devices",
   highlightLast: 2,
-  subhead: "Each product is licensed differently. We size every licence from your user and device counts, so you pay for what you use.",
+  subhead: "Each product is licensed differently. We size every license from your user and device counts, so you pay for what you use.",
   columns: 4,
   data: [
     {
       kicker: "FortiNAC",
       title: "Concurrent endpoints",
-      text: "Plus or Pro licence by the number of devices online at once, on an appliance or VM.",
+      text: "Plus or Pro license by the number of devices online at once, on an appliance or VM.",
     },
     {
       kicker: "FortiAuthenticator",
@@ -160,7 +160,7 @@ export const supportData: OptionCardsData = {
     },
   ],
   buttons: [
-    primary("Renew a licence", enq("renewal", { src: "Support: Renew a licence" })),
+    primary("Renew a license", enq("renewal", { src: "Support: Renew a license" })),
     outline("Add users or devices", enq("expand", { src: "Support: Add users or devices" })),
   ],
 };
@@ -225,10 +225,10 @@ export const procedureData = {
   subhead: "Zero trust changes how people sign in, so we roll it out in stages your team can absorb.",
   data: [
     { title: "Assess", text: "Users, devices, directories, admin accounts and the access gaps that matter most." },
-    { title: "Design", text: "Products, licence sizes, policies and segments in one proposal." },
+    { title: "Design", text: "Products, license sizes, policies and segments in one proposal." },
     { title: "Deploy", text: "Installation and integration with your FortiGate, directory and switches." },
-    { title: "Enrol", text: "Phased user and device enrolment, starting in monitor mode before enforcement." },
-    { title: "Support", text: "Monitoring, updates, policy changes and licence renewal tracking." },
+    { title: "Enroll", text: "Phased user and device enrollment, starting in monitor mode before enforcement." },
+    { title: "Support", text: "Monitoring, updates, policy changes and license renewal tracking." },
   ],
 };
 
@@ -250,7 +250,7 @@ export const faqHeaderData = {
       answer: "Yes. FortiToken Mobile can be registered directly to a FortiGate to protect VPN and admin access. FortiAuthenticator is the right choice when you also need MFA for Wi-Fi, network devices, cloud apps or single sign-on.",
     },
     {
-      question: "Which FortiNAC licence do we need?",
+      question: "Which FortiNAC license do we need?",
       answer: "FortiNAC is licensed by concurrent endpoints. Plus covers device registration, scanning and access control. Pro adds automated threat response, so FortiNAC can isolate a device when your security tools raise an alert. We size the count from your device inventory.",
     },
     {
@@ -259,11 +259,11 @@ export const faqHeaderData = {
     },
     {
       question: "How is FortiPAM licensed?",
-      answer: "FortiPAM runs as a hardware appliance, a VM or in the public cloud. The VM is an annual subscription that sets your number of user seats and includes FortiCare support. A high-availability pair needs a licence on the backup unit too.",
+      answer: "FortiPAM runs as a hardware appliance, a VM or in the public cloud. The VM is an annual subscription that sets your number of user seats and includes FortiCare support. A high-availability pair needs a license on the backup unit too.",
     },
     {
       question: "Do you design, deploy and support it?",
-      answer: "Yes. GS IT is a Fortinet Authorized Partner. We assess your users, devices and admin accounts, design the policies, deploy and enrol users, then support the platform after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+      answer: "Yes. GS IT is a Fortinet Authorized Partner. We assess your users, devices and admin accounts, design the policies, deploy and enroll users, then support the platform after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
     },
   ],
 };
@@ -275,15 +275,15 @@ export const enquiryData: EnquiryTabsData = {
   highlightLast: 4,
   steps: [
     "Tell us your users, devices, directory and the access gap to close.",
-    "We match the products, licence sizes and policies to it.",
+    "We match the products, license sizes and policies to it.",
     "You get a proposal with the design, bill of materials, timeline and quote.",
   ],
-  note: "Clicked Ask about it on a product, or one of the licence buttons? The form is already filled in with what you picked.",
+  note: "Clicked Ask about it on a product, or one of the license buttons? The form is already filled in with what you picked.",
   legend: "What do you need?",
   tabs: [
     { value: "quote", label: "New deployment", title: "Request a zero trust quote", pickName: "New deployment", doneName: "zero trust quote", modelField: "model" },
-    { value: "expand", label: "Add users or devices", title: "Add users or devices", pickName: "Add users or devices", doneName: "licence expansion", modelField: "model" },
-    { value: "renewal", label: "Licence renewal", title: "Renew your licence", pickName: "Licence renewal", doneName: "licence renewal", modelField: "model" },
+    { value: "expand", label: "Add users or devices", title: "Add users or devices", pickName: "Add users or devices", doneName: "license expansion", modelField: "model" },
+    { value: "renewal", label: "License renewal", title: "Renew your license", pickName: "License renewal", doneName: "license renewal", modelField: "model" },
   ],
   fields: [
     { name: "model", label: "Product", type: "select", show: ["quote", "expand", "renewal"], full: true, empty: "Not sure, help me choose", options: ["FortiNAC", "FortiAuthenticator", "FortiToken Mobile", "FortiPAM", "Several of these"] },
@@ -291,8 +291,8 @@ export const enquiryData: EnquiryTabsData = {
     { name: "devices", label: "Number of devices", type: "number", show: ["quote", "expand"], placeholder: "e.g. 500" },
     { name: "directory", label: "User directory", type: "select", show: ["quote"], empty: "Not sure", options: ["Active Directory", "Microsoft Entra ID", "Both", "LDAP or other", "None yet"] },
     { name: "fortigate_on_site", label: "FortiGate on site?", type: "select", show: ["quote"], empty: "Not sure", options: ["Yes", "No", "Planning one"] },
-    { name: "serial_numbers", label: "Serial or licence number(s)", type: "text", show: ["expand", "renewal"], placeholder: "e.g. FAC-VM…" },
-    { name: "support_expiry", label: "Current licence expiry", type: "month", show: ["renewal"] },
+    { name: "serial_numbers", label: "Serial or license number(s)", type: "text", show: ["expand", "renewal"], placeholder: "e.g. FAC-VM…" },
+    { name: "support_expiry", label: "Current license expiry", type: "month", show: ["renewal"] },
     { name: "term", label: "Term", type: "select", show: ["quote", "expand", "renewal"], empty: "Not sure yet", options: ["1 year", "3 years", "5 years"] },
   ],
   detailsTitle: "Your details",

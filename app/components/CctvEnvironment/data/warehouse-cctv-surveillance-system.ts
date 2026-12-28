@@ -10,12 +10,6 @@ export const data: EnvPageContent = {
     "heading": "Warehouse CCTV Systems\n in Dubai",
     "highlightLast": 2,
     "description": "We survey, design, install and hand over CCTV surveillance for warehouses, from the gate and yard to loading bays and racking aisles.",
-    "descriptionLinks": [
-      {
-        "text": "CCTV solutions in Dubai",
-        "href": "/cctv-solutions"
-      }
-    ],
     "backgroundImage": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-hero.webp",
     "backgroundImageAlt": "Warehouse racking aisles stacked with boxed stock, with a forklift at the far end under a high steel roof",
     "mobbanner": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-mob-banner.jpeg",
@@ -144,7 +138,7 @@ export const data: EnvPageContent = {
             "text": "Quarterly preventive visits, cleaning and fault repairs, backed by 24/7 remote technicians for troubleshooting and emergency response."
           },
           "outcome": {
-            "text": "You get: an annual maintenance contract if you want one.",
+            "text": "You get: the annual maintenance contract that SIRA requires for regulated warehouses.",
             "links": [
               {
                 "text": "annual maintenance contract",
@@ -360,7 +354,7 @@ export const data: EnvPageContent = {
             "Air cargo"
           ],
           "text": {
-            "text": "Regulated sites keep recordings for at least 31 days. A small storeroom inside an office or shop follows the main premises."
+            "text": "Regulated sites keep recordings for at least 31 days, and self-storage facilities for 90 days. A small storeroom inside an office or shop follows the main premises."
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
@@ -652,7 +646,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "How long is warehouse CCTV footage stored?",
-        "answer": "We size the recorder to the retention period you need. SIRA-regulated warehouses must keep recordings for at least 31 days. Retention depends on the number of cameras, resolution, frame rate and whether recording is continuous or motion-based, so storage is calculated for your system. Footage is kept on an on-site recorder, with cloud storage available for off-site backup and long-term archives."
+        "answer": "We size the recorder to the retention period you need. SIRA-regulated warehouses must keep recordings for at least 31 days, and self-storage facilities for 90 days. Retention depends on the number of cameras, resolution, frame rate and whether recording is continuous or motion-based, so storage is calculated for your system. Footage is kept on an on-site recorder, with cloud storage available for off-site backup and long-term archives."
       },
       {
         "question": "Does my warehouse need SIRA approval?",

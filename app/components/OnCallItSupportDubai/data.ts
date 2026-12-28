@@ -26,7 +26,7 @@ export const onCallItSupport: ManagedItContent = {
     heading: "On-Call \nIT Support in Dubai",
     highlightLast: 4,
     description:
-      "GS IT provides on-call IT support to businesses across the UAE. Raise an issue when something stops working, and an engineer will assess it and confirm the scope and cost with you before starting the fix.",
+      "GS IT provides on-call IT support to businesses across the UAE. Raise an issue when something stops working, and an engineer will assess it and confirm the scope and cost with you before starting the fix. On-call hours: Monday to Friday, 8:30am to 5:30pm. After-hours help on request, subject to engineer availability and at a rate you approve first.",
     buttons: [
       {
         text: "Connect with us",
@@ -290,7 +290,7 @@ export const onCallItSupport: ManagedItContent = {
         heading: "From First Call {{to Fix}}",
         highlightLast: 2,
         subhead:
-          "Requests follow a set path, with your contact updated at each stage.",
+          "On-call hours: Monday to Friday, 8:30am to 5:30pm. After-hours help on request, subject to engineer availability and at a rate you approve first. Requests follow a set path, with your contact updated at each stage.",
         variant: "stackRule",
       },
       items: [

@@ -171,7 +171,7 @@ export const catalogueData: FilterCatalogueData = {
     {
       tag: "Outdoor, long range",
       title: "eKitEngine AP772 and AP772E",
-      description: "Higher-speed outdoor Wi-Fi 7 for large open areas, with a 10GE fibre uplink on the AP772E.",
+      description: "Higher-speed outdoor Wi-Fi 7 for large open areas, with a 10GE fiber uplink on the AP772E.",
       image: img("ekitengine-ap772"),
       href: store("ekitengine-ap772"),
       specs: [{ label: "Device rate", value: "6.45 Gbps" }, { label: "Coverage", value: "140 m (AP772), 250 m (AP772E)" }, { label: "Users", value: "130 recommended, 1,024 max" }, { label: "Uplink", value: "2.5GE; plus 10GE SFP+ on AP772E" }],
@@ -201,7 +201,7 @@ export const catalogueData: FilterCatalogueData = {
     {
       tag: "10GE core",
       title: "eKitEngine S620 series",
-      description: "10GE core switches for the centre of an SME network, with 25GE and 100GE options.",
+      description: "10GE core switches for the center of an SME network, with 25GE and 100GE options.",
       image: img("ekitengine-s620"),
       href: store("ekitengine-s620"),
       specs: [{ label: "S620-24T16X8Y2CZ", value: "24 x GE, 16 x 10GE, 8 x 25GE, 2 x 40/100GE" }, { label: "S620-16X8YZ", value: "16 x 10GE, 8 x 25GE" }, { label: "Switching", value: "Up to 1,568 Gbps" }],
@@ -308,11 +308,11 @@ export const faqHeaderData = {
   highlightLast: 2,
   faqData: [
     { question: "What is Huawei eKit?", answer: "eKit is Huawei's product range for small and mid-size businesses. It covers Wi-Fi, switches, routers, firewalls, storage and IdeaHub collaboration, with simpler setup and management through the eKit app." },
-    { question: "eKit or Huawei's enterprise range?", answer: "eKit suits offices, hotels, schools and shops that want simple setup and app management. Large campuses and data centres suit Huawei's CloudEngine, AirEngine and HiSecEngine ranges. We recommend the right range after a survey." },
+    { question: "eKit or Huawei's enterprise range?", answer: "eKit suits offices, hotels, schools and shops that want simple setup and app management. Large campuses and data centers suit Huawei's CloudEngine, AirEngine and HiSecEngine ranges. We recommend the right range after a survey." },
     { question: "Do I need a wireless controller?", answer: "Usually not. eKit access points are managed from the eKit app or SNC cloud platform, and the AR180 and AR280 routers can manage up to 8 and 16 access points." },
     { question: "Can I get 2.5GE speeds on my existing cabling?", answer: "In most buildings, yes. Huawei designs its Wi-Fi 7 and 2.5GE solution to run over existing Cat5e cabling. We test your cabling during the survey." },
     { question: "Can you extend our existing eKit Wi-Fi 6 network?", answer: "Yes. This page lists current Wi-Fi 7 models, but we can add to an existing eKit network and plan the move to Wi-Fi 7." },
-    { question: "Do you install and support Huawei eKit?", answer: "Yes. GS IT is a Huawei partner in Dubai. We survey, design, install and configure your eKit network, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+    { question: "Do you install and support Huawei eKit?", answer: "Yes. GS IT is a Huawei partner in Dubai. We survey, design, install and configure your eKit network, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
   ],
 };
 

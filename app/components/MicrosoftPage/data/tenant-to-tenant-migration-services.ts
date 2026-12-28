@@ -127,7 +127,7 @@ export const page: MicrosoftPageData = {
         heading: "Every workload,\nwith the right tool",
         highlightLast: 4,
         subhead:
-          "Microsoft's native tools move mailboxes and OneDrive. Shared Teams and SharePoint content needs specialist tools. We plan each workload separately.",
+          "Microsoft's native tools move mailboxes, OneDrive, and Teams chats and meetings. Shared Teams, channels and SharePoint sites need specialist tools. We plan each workload separately.",
         data: [
           {
             id: "mailboxes",
@@ -178,7 +178,7 @@ export const page: MicrosoftPageData = {
             points: [
               "SharePoint sites and libraries",
               "Teams, channels and their files",
-              "Chat history where the tool supports it",
+              "One-to-one and group chats, moved with Microsoft's migration orchestrator",
               "Planned with specialist third-party migration tools",
             ],
             licence: {

@@ -151,7 +151,7 @@ export const processData = {
   tag: "How We Deliver Your Solution",
   heading: "From Consultation \nto First Payroll Run",
   highlightLast: 4,
-  subhead: "GS IT sizes the deployment to your workforce, connects it to your existing payroll system and provides support after go-live.",
+  subhead: "We size the system to your workforce and locations, connect it to your payroll, and support it under an annual maintenance contract.",
   data: [
     {
       number: "01",
@@ -176,7 +176,7 @@ export const processData = {
     {
       number: "05",
       title: "Support",
-      description: "Firmware updates, device checks and technical assistance keep the system dependable over time.",
+      description: "Calibration, firmware updates and fault response under an annual maintenance contract (AMC).",
     },
   ],
 };

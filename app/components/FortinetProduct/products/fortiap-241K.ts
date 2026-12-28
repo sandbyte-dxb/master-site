@@ -46,7 +46,7 @@ export const fortiap241K: LogitechProductData = {
     tag: "What you order",
     heading: "How to buy\n FortiAP 241K",
     highlightLast: 2,
-    subhead: "Each access point is ordered with FortiCare support. Add FortiGuard or cloud licences only if you need them.",
+    subhead: "Each access point is ordered with FortiCare support. Add FortiGuard or cloud licenses only if you need them.",
     groups: [
       {
         label: "What you order",
@@ -77,11 +77,11 @@ export const fortiap241K: LogitechProductData = {
           },
           {
             tag: "FortiEdge Cloud",
-            name: "FortiEdge Cloud licence",
+            name: "FortiEdge Cloud license",
             desc: "Only needed if you manage the access point from the cloud.",
             points: ["Optional", "Per access point", "Not needed with FortiGate"],
             enquireLabel: "Enquire about this option",
-            href: fapOptionLink("FortiAP 241K", "FortiEdge Cloud licence"),
+            href: fapOptionLink("FortiAP 241K", "FortiEdge Cloud license"),
           },
         ],
       },
@@ -96,7 +96,7 @@ export const fortiap241K: LogitechProductData = {
       {
         icon: fapIcons.fortigate,
         title: "Managed from your FortiGate",
-        description: "The wireless controller is built into every FortiGate, with no separate controller licence.",
+        description: "The wireless controller is built into every FortiGate, with no separate controller license.",
       },
       {
         icon: fapIcons.secure,
@@ -131,7 +131,7 @@ export const fortiap241K: LogitechProductData = {
     highlightLast: 2,
     paragraphs: [
       "Indoor ceiling access points suit offices, schools, clinics and retail floors. We plan placement from a wireless survey so every area gets strong, even coverage.",
-      "GS IT sizes the licence, designs the policies, deploys FortiAP 241K with your FortiGate and directory, then supports it after go-live.",
+      "GS IT sizes the license, designs the policies, deploys FortiAP 241K with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
       { value: "Wi-Fi 7", label: "standard" },
@@ -186,15 +186,15 @@ export const fortiap241K: LogitechProductData = {
       },
       {
         question: "Does the FortiAP 241K need a FortiGate?",
-        answer: "No, but most customers use one, because every FortiGate has a built-in wireless controller with no extra licence. The FortiAP 241K can also be managed from FortiEdge Cloud or FortiSASE.",
+        answer: "No, but most customers use one, because every FortiGate has a built-in wireless controller with no extra license. The FortiAP 241K can also be managed from FortiEdge Cloud or FortiSASE.",
       },
       {
         question: "Can we use the 6 GHz band in the UAE?",
         answer: "Use of the 6 GHz band depends on approval from the local regulator, as Fortinet notes in its data sheet. We set each access point to the UAE regulatory domain and confirm the channels available at installation.",
       },
       {
-        question: "What licences does the FortiAP 241K need?",
-        answer: "Each access point needs FortiCare support. FortiGuard UTP is optional and adds application control and web filtering on the access point. A FortiEdge Cloud licence is only needed if you manage it from the cloud.",
+        question: "What licenses does the FortiAP 241K need?",
+        answer: "Each access point needs FortiCare support. FortiGuard UTP is optional and adds application control and web filtering on the access point. A FortiEdge Cloud license is only needed if you manage it from the cloud.",
       },
       {
         question: "How many access points do we need?",
@@ -202,7 +202,7 @@ export const fortiap241K: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We survey the site, install and configure the access points, then support the Wi-Fi after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We survey the site, install and configure the access points, then support the Wi-Fi after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

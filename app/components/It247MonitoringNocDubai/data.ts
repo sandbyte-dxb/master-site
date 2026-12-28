@@ -887,7 +887,7 @@ export const it247MonitoringNocDubai: ManagedItPage = {
         heading: "Monitoring Backed by\nEngineers Who Resolve Issues",
         highlightLast: 4,
         subhead:
-          "Your alerts are handled in GS IT’s own network operations center, backed by 100+ engineers across specialist teams that design, install and support networks, servers, cloud, AV and ELV systems for businesses across the UAE.",
+          "Your alerts are handled in GS IT’s own network operations center, backed by 100+ certified engineers across specialist teams that design, install and support networks, servers, cloud, AV and ELV systems for businesses across the UAE.",
       },
       // Icons are Lucide names matching the handoff's inline SVGs
       teams: [

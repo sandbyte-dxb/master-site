@@ -32,7 +32,7 @@ export const bannerData: FeatureItem = {
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
-    { value: `${portfolioData.years}+`, desc: "years serving UAE organisations" },
+    { value: `${portfolioData.years}+`, desc: "years serving UAE organizations" },
     { value: `${portfolioFormatted.clients}+`, desc: "clients across the UAE" },
     { value: `${portfolioData.employees}+`, desc: "specialists on our own staff" },
     { value: `${portfolioData.google_score}/5`, desc: "average Google review score" },
@@ -235,12 +235,12 @@ export const whyData: KpiTrustData = {
     {
       icon: "<path d=\"M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z\"/><path d=\"m9 12 2 2 4-4\"/>",
       title: "Warranty & Renewals Covered",
-      text: "We raise claims for units under manufacturer warranty, track licence dates and send renewal reminders.",
+      text: "We raise claims for units under manufacturer warranty, track license dates and send renewal reminders.",
     },
   ],
   trust: [
     { value: "98%", label: "client retention rate" },
-    { value: "15 min", label: "critical response time on AMC plans" },
+    { value: "10 min", label: "critical remote response time on AMC plans" },
     { value: "150+", label: "specialists across IT, AV and security" },
   ],
 };
@@ -280,7 +280,7 @@ export const faqHeaderData = {
     },
     {
       question: "Do I need an Annual Maintenance Contract?",
-      answer: "No, the Annual Maintenance Contract is optional. With an AMC, you get firmware updates, help with user queries and fault resolution, plus a 15-minute response on critical issues. Our standard service still tracks warranty and licence dates, sends reminders and handles renewals.",
+      answer: "No, the Annual Maintenance Contract is optional. With an AMC, you get firmware updates, help with user queries and fault resolution, plus a 10-minute remote response on critical issues. Our standard service still tracks warranty and license dates, sends reminders and handles renewals.",
     },
   ],
 };

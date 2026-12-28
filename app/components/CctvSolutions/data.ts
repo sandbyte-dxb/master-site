@@ -786,7 +786,7 @@ const data = {
         description: "SIRA approval, equipment and inspections affect regulated Dubai sites.",
       },
     ],
-    note: "Every proposal is itemised by these factors, so you can compare it line by line with any other quote.",
+    note: "Every proposal is itemized by these factors, so you can compare it line by line with any other quote.",
   },
   delivery: {
     tag: "How we deliver",
@@ -897,7 +897,7 @@ const data = {
     tag: "Recent projects",
     heading: "CCTV delivered for\n warehouses, hotels & retail",
     highlightLast: 4,
-    subhead: "GS IT has completed 120+ CCTV projects across the UAE for single stores and multi-building sites, including SIRA-regulated facilities in Dubai.",
+    subhead: "GS IT has completed 1,000+ CCTV projects across the UAE for single stores and multi-building sites, including SIRA-regulated facilities in Dubai.",
     items: [
       {
         category: "Warehouse & logistics",

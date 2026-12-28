@@ -37,7 +37,7 @@ export const servicesData = {
   tag: "OUR SOLUTIONS",
   heading: "Site-Wide BGM Solutions \n Integrated Across All Premises",
   highlightLast: 4,
-  subhead: "As a background music service provider, we maintain clear sound distribution across indoor and outdoor spaces from a central system.",
+  subhead: "As a BGM system integrator, we keep sound clear across indoor and outdoor areas from one central system.",
  servicesData: [
   {
     icon: "Grid2x2",
@@ -275,7 +275,7 @@ export const faqHeaderData = {
   },
   {
     question: "Do you supply music content or handle licensing?",
-    answer: "No, we function solely as a background music service provider focused on hardware supply, installation, and system configuration. Licensing duties and content subscriptions remain the client's responsibility. We make sure your BGM sound system easily accepts inputs from local media devices, radio tuners, or dedicated hardware for streaming.",
+    answer: "No. GS IT supplies, installs and sets up the equipment. You arrange the music subscription and any music license. We make sure your BGM system works with your media player, radio tuner or streaming device.",
   },
   {
     question: "Can maximum and minimum volume limits be set per zone?",

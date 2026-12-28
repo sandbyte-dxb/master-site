@@ -15,7 +15,7 @@ export const bannerData = {
   points:[
    { value:`${portfolioData.years}+`, desc:"Years securing UAE businesses"},
    { value:"15+", desc:"Certified security engineers"},
-   { value:"100+", desc:"Cybersecurity solutions deployed"},
+   { value:"100+", desc:"Cybersecurity projects delivered"},
    { value:"24/7", desc:"Remote support & SOC option"}
   ],
   buttons: [

@@ -585,7 +585,7 @@ export const workData = {
    {
     "number": "03", 
     "title": "SIRA & Authority Approvals",
-    "description": "Our team coordinates SIRA and other authority approvals before and during installation.",
+    "description": "Where SIRA applies, we get the security plan approved before installation. After testing, we attend the SIRA audit and request the final certificate before handover. We also coordinate other authority approvals your site needs.",
     "url":""
   }, 
    {

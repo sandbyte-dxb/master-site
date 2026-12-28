@@ -172,7 +172,7 @@ export const handoverData = {
       whatWeDo: [
         "Review servers, network, endpoints, security and backups",
         "Compare your current contract scope with what you actually use",
-        "Flag risks to fix before handover: expired licences, untested backups, single points of failure",
+        "Flag risks to fix before handover: expired licenses, untested backups, single points of failure",
       ],
       receive: {
         text: "A written assessment with findings, risks and a proposed AMC scope.",
@@ -374,7 +374,7 @@ export const parnerpoints = [
     { value: "0-10 mins", label: "Initial response time" },
     { value: "1-4 Hours", label: "Critical Onsite Support" },
     { value: "98%", label: "Client retention" },
-    { value: "15 min", label: "Critical response SLA" },
+    { value: "10 min", label: "Critical remote response SLA" },
     { value: `${portfolioData.clients}+`, label: "UAE clients supported" },
     { value: `${portfolioData.years}+ yrs`, label: "Supporting UAE businesses" },
   ],

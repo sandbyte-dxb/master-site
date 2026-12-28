@@ -506,8 +506,8 @@ export const intercomSystems: CyberSolutionPage = {
           title: "Need ongoing intercom support?",
           text: "Intercoms can be included in our annual maintenance contract.",
           buttons: [
-            { text: "IT AMC Dubai", href: ROUTES.amc },
-            { text: "Book a site survey", href: FORM, outline: true, hideUrl: true },
+            { text: "Book a site survey", href: FORM, hideUrl: true },
+            { text: "See maintenance contracts", href: "/it-amc-dubai", outline: true },
           ],
         },
       ],
@@ -551,8 +551,8 @@ export const intercomSystems: CyberSolutionPage = {
           icon: "Timer",
           title: "AMC Remote Response",
           description:
-            "Intercom issues reported under a GS IT annual maintenance contract receive a remote response within 0–10 minutes at all priority levels.",
-          links: [{ text: "annual maintenance contract", href: ROUTES.amc }],
+            "Intercoms covered by a GS IT annual maintenance contract receive a remote response to critical issues within 10 minutes of being reported.",
+          links: [{ text: "annual maintenance contract", href: "/it-amc-dubai" }],
         },
         {
           kicker: "Dubai-Based",
@@ -648,7 +648,7 @@ export const intercomSystems: CyberSolutionPage = {
           answer:
             "Yes, intercom maintenance is available under a GS IT annual maintenance contract (AMC), which covers scheduled checks and fault response. Maintenance and ongoing support are not offered outside an AMC. Systems installed by other intercom suppliers in Dubai can be added to a contract after an initial inspection.",
           links: [
-            { text: "annual maintenance contract (AMC)", href: ROUTES.amc },
+            { text: "annual maintenance contract (AMC)", href: "/it-amc-dubai" },
           ],
         },
       ],

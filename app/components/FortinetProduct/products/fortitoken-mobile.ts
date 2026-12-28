@@ -6,7 +6,7 @@ export const fortitokenMobile: LogitechProductData = {
   slug: "fortitoken-mobile",
   seo: {
     title: "FortiToken Mobile in Dubai | Fortinet Partner | GS IT",
-    description: "FortiToken Mobile from GS IT, a Fortinet partner in Dubai. One-tap push MFA on staff phones, with perpetual licences. Licensing, deployment and support.",
+    description: "FortiToken Mobile from GS IT, a Fortinet partner in Dubai. One-tap push MFA on staff phones, with perpetual licenses. Licensing, deployment and support.",
     ogTitle: "FortiToken Mobile in Dubai | Fortinet Partner | GS IT",
     ogDescription: "A one-time password and push approval app that turns staff phones into secure tokens, so a stolen password alone no longer opens your VPN or apps.",
   },
@@ -21,11 +21,11 @@ export const fortitokenMobile: LogitechProductData = {
     heading: "FortiToken\n Mobile",
     highlightLast: 1,
     description: "A one-time password and push approval app that turns staff phones into secure tokens, so a stolen password alone no longer opens your VPN or apps.",
-    pills: ["Perpetual licence", "iOS, Android and Windows", "Push and OTP"],
+    pills: ["Perpetual license", "iOS, Android and Windows", "Push and OTP"],
     meta: [
       { label: "Brand", value: "Fortinet" },
       { label: "Category", value: "MFA software token" },
-      { label: "Licence", value: "Perpetual, per user" },
+      { label: "License", value: "Perpetual, per user" },
       { label: "Pack sizes", value: "5 to 10,000 users" },
       { label: "Platforms", value: "iOS, Android, Windows" },
       { label: "Standards", value: "OATH TOTP and HOTP" },
@@ -44,7 +44,7 @@ export const fortitokenMobile: LogitechProductData = {
     tag: "Licensing options",
     heading: "How to buy\n FortiToken Mobile",
     highlightLast: 2,
-    subhead: "Licences are sold in packs and registered to one FortiGate or FortiAuthenticator. Larger packs cost less per user.",
+    subhead: "Licenses are sold in packs and registered to one FortiGate or FortiAuthenticator. Larger packs cost less per user.",
     groups: [
       {
         label: "Licensing options",
@@ -92,7 +92,7 @@ export const fortitokenMobile: LogitechProductData = {
           {
             tag: "FTM-ELIC-500",
             name: "500-user pack and larger",
-            desc: "Packs of 500, 1,000 and 10,000 users for large organisations.",
+            desc: "Packs of 500, 1,000 and 10,000 users for large organizations.",
             points: ["Perpetual", "Electronic delivery"],
             enquireLabel: "Enquire about this option",
             href: ztaOptionLink("500-user pack and larger", "FTM-ELIC-500"),
@@ -145,11 +145,11 @@ export const fortitokenMobile: LogitechProductData = {
     highlightLast: 2,
     paragraphs: [
       "FortiToken Mobile is the quickest way to add MFA if you already run a FortiGate. Staff install the app, scan an activation, and every VPN sign-in then needs their phone. It is often the first step in a zero trust roll-out.",
-      "GS IT sizes the licence, designs the policies, deploys FortiToken Mobile with your FortiGate and directory, then supports it after go-live.",
+      "GS IT sizes the license, designs the policies, deploys FortiToken Mobile with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
       { value: "1 tap", label: "push approval" },
-      { value: "Perpetual", label: "licence, no annual fee", dark: true },
+      { value: "Perpetual", label: "license, no annual fee", dark: true },
       { value: "3", label: "platforms: iOS, Android, Windows" },
       { value: "OATH", label: "compliant TOTP and HOTP" },
     ],
@@ -161,8 +161,8 @@ export const fortitokenMobile: LogitechProductData = {
     subhead: "Key licensing and sizing details. Need help reading them? Ask us.",
     tables: [
       {
-        title: "Licence packs",
-        columns: ["SKU", "Users", "Licence", "Delivery"],
+        title: "License packs",
+        columns: ["SKU", "Users", "License", "Delivery"],
         mobileLayout: { columnWidths: ["28%", "13%", "29.5%", "29.5%"], minWidth: 480 },
         rows: [
           { label: "FTM-ELIC-5", values: ["5", "Perpetual", "Electronic"] },
@@ -186,11 +186,11 @@ export const fortitokenMobile: LogitechProductData = {
     faqData: [
       {
         question: "Is FortiToken Mobile a subscription?",
-        answer: "No. Licences are perpetual and bought once per user, with no annual subscription fee.",
+        answer: "No. Licenses are perpetual and bought once per user, with no annual subscription fee.",
       },
       {
         question: "What happens when a user changes phone?",
-        answer: "The token can be transferred to the new device. Transfers are unlimited, so a new phone does not use another licence.",
+        answer: "The token can be transferred to the new device. Transfers are unlimited, so a new phone does not use another license.",
       },
       {
         question: "Do we need FortiAuthenticator?",
@@ -198,7 +198,7 @@ export const fortitokenMobile: LogitechProductData = {
       },
       {
         question: "Can one pack be split across two FortiGates?",
-        answer: "Each licence pack is registered to one FortiGate or FortiAuthenticator. If you run several firewalls, a FortiAuthenticator can manage tokens centrally for all of them.",
+        answer: "Each license pack is registered to one FortiGate or FortiAuthenticator. If you run several firewalls, a FortiAuthenticator can manage tokens centrally for all of them.",
       },
       {
         question: "What about users without a smartphone?",
@@ -206,7 +206,7 @@ export const fortitokenMobile: LogitechProductData = {
       },
       {
         question: "Do you set it up for us?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure MFA on your FortiGate or FortiAuthenticator, send activations to users and guide them through enrolment. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure MFA on your FortiGate or FortiAuthenticator, send activations to users and guide them through enrollment. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

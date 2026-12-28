@@ -197,7 +197,7 @@ export const roomKitEqx: LogitechProductData = {
           rows: [
             { label: "Amplifier", value: "16-channel, 200 W" },
             { label: "Output", value: "105 dB SPL max, 45 Hz to 20 kHz" },
-            { label: "Microphones", value: "Up to 8 Cisco IP microphones, more than 3 needs the AV Integrator licence" },
+            { label: "Microphones", value: "Up to 8 Cisco IP microphones, more than 3 needs the AV Integrator license" },
           ],
         },
       ],
@@ -251,7 +251,7 @@ export const roomKitEqx: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

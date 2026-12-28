@@ -74,7 +74,7 @@ export const data: EnvPageContent = {
           "icon": "<path d=\"M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z\"/><path d=\"M9 4v14M15 6v14\"/>",
           "title": "SPC Drawings & Camera Plan",
           "text": {
-            "text": "Our SIRA-approved technicians survey the store and prepare SPC and SVG drawings that map every camera to its zone."
+            "text": "Our SIRA-approved technicians survey the store and prepare the Security Plan Certificate (SPC) drawings, which show every camera and its zone. After installation we prepare the SVG layouts that record where each camera was fitted."
           },
           "outcome": {
             "text": "You get: a layout ready for SIRA approval."
@@ -139,7 +139,7 @@ export const data: EnvPageContent = {
             "text": "On-demand site visits and 24/7 remote support after installation, so cameras keep recording through peak trading."
           },
           "outcome": {
-            "text": "You get: an annual maintenance contract if you want one.",
+            "text": "You get: an annual maintenance contract, which SIRA requires for regulated stores.",
             "links": [
               {
                 "text": "annual maintenance contract",
@@ -346,7 +346,7 @@ export const data: EnvPageContent = {
             "Hunting equipment"
           ],
           "text": {
-            "text": "Cameras must record at least 1080p. Footage is kept 31 days at 10 fps or more, 90 days for gold & jewelry, and 75 days for ATMs."
+            "text": "Cameras must record at least 1080p. Footage is kept at least 31 days at 10 fps or more, and 75 days for ATMs."
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
@@ -571,7 +571,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "How long must retail CCTV footage be stored?",
-        "answer": "Standard retail stores must keep footage for at least 31 days at a minimum of 10 frames per second. Gold and jewelry stores must keep it for 90 days, and ATMs inside stores for at least 75 days. We size recording storage to the period that applies to your store."
+        "answer": "Standard retail stores must keep footage for at least 31 days at a minimum of 10 frames per second, and ATMs inside stores for at least 75 days. We size recording storage to the period that applies to your store."
       },
       {
         "question": "Are there special SIRA CCTV rules for stores with ATMs?",

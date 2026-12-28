@@ -188,7 +188,7 @@ export const wireless9174: LogitechProductData = {
           title: "Management and licensing",
           rows: [
             { label: "Management", value: "Meraki dashboard or Cisco Catalyst 9800 controller" },
-            { label: "Licence", value: "Cisco Networking Subscription, Wireless Essentials or Advantage" },
+            { label: "License", value: "Cisco Networking Subscription, Wireless Essentials or Advantage" },
           ],
         },
         {
@@ -223,13 +223,13 @@ export const wireless9174: LogitechProductData = {
         answer: "Either. The same hardware runs on the Meraki dashboard or a Catalyst 9800 controller.",
       },
       {
-        question: "What licence does it need?",
+        question: "What license does it need?",
         answer: "A Cisco Networking Subscription, Wireless Essentials or Advantage.",
       },
       {
         question: "Do you install and support it?",
         answer:
-          "Yes. GS IT is a Cisco partner. We survey your site, install and configure the access points, and support them after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+          "Yes. GS IT is a Cisco partner. We survey your site, install and configure the access points, and support them after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

@@ -135,7 +135,7 @@ export const data: EnvPageContent = {
             "text": "Onsite maintenance and 24/7 remote assistance after installation, with performance checks and troubleshooting."
           },
           "outcome": {
-            "text": "You get: an annual maintenance contract if you want one.",
+            "text": "You get: an annual maintenance contract, which SIRA requires for regulated sites.",
             "links": [
               {
                 "text": "annual maintenance contract",

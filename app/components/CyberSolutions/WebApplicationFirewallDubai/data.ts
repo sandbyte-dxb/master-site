@@ -427,7 +427,7 @@ export const webApplicationFirewall: CyberSolutionContent = {
           columns: 3,
           items: [
             { title: "Next-Generation Firewall", text: "Protects your office and data center edge with application control, intrusion prevention and VPN.", href: "/next-generation-firewall", more: "Explore NGFW" },
-            { title: "Cloud Firewall", text: "Network security for workloads and traffic in Microsoft Azure.", href: "/cloud-firewall", more: "Explore cloud firewall" },
+            { title: "Cloud Firewall", text: "Network security for servers, apps and traffic in Azure, AWS, private and hybrid cloud.", href: "/cloud-firewall", more: "Explore cloud firewall" },
             {
               title: "AI Application Security",
               text: "Protection for chatbots and AI-powered apps against risks such as prompt injection and data leaks.",

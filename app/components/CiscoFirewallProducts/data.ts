@@ -142,7 +142,7 @@ export const procedureData = {
   subhead: "Every step ends with a clear output, from the first review to a documented handover.",
   data: [
     { title: "Assessment", text: "Internet links, users, applications, VPN needs and your current firewall rules." },
-    { title: "Design and proposal", text: "Model, licences, high availability and security policy in one document.", highlight: true },
+    { title: "Design and proposal", text: "Model, licenses, high availability and security policy in one document.", highlight: true },
     { title: "Supply", text: "Genuine Cisco firewalls and subscriptions with manufacturer warranty." },
     { title: "Deploy and migrate", text: "Rule and VPN migration, testing and cutover, planned around your working hours." },
     { title: "Handover and support", text: "Policy documentation, updates and ongoing support." },
@@ -156,7 +156,7 @@ export const faqHeaderData = {
   faqData: [
     {
       question: "How much does a Cisco firewall cost?",
-      answer: "The price depends on three things: the model, the security subscriptions and their term (1, 3 or 5 years), and the Cisco support contract. A small office firewall and a head-office firewall can differ a lot in price. We size the firewall to your sites first, then send an itemised quote, so you only pay for the capacity and features you'll use.",
+      answer: "The price depends on three things: the model, the security subscriptions and their term (1, 3 or 5 years), and the Cisco support contract. A small office firewall and a head-office firewall can differ a lot in price. We size the firewall to your sites first, then send an itemized quote, so you only pay for the capacity and features you'll use.",
     },
     {
       question: "Which model do we need for our office?",
@@ -176,11 +176,11 @@ export const faqHeaderData = {
     },
     {
       question: "Can our staff work from home securely?",
-      answer: "Yes. Remote access VPN gives staff encrypted access to company systems from laptops and phones. It needs a Cisco Secure Client licence, sized to the number of remote users.",
+      answer: "Yes. Remote access VPN gives staff encrypted access to company systems from laptops and phones. It needs a Cisco Secure Client license, sized to the number of remote users.",
     },
     {
       question: "What if the firewall fails?",
-      answer: "For sites that can't afford downtime, we deploy two firewalls in high availability, so the second one takes over automatically. A Cisco support contract adds hardware replacement and software updates. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+      answer: "For sites that can't afford downtime, we deploy two firewalls in high availability, so the second one takes over automatically. A Cisco support contract adds hardware replacement and software updates. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
     },
     {
       question: "Do we need in-house IT staff to manage the firewall?",
@@ -196,7 +196,7 @@ export const ctaData = {
   image: `${CTABANNER}`,
   steps: [
     "Tell us your sites, internet links, users and remote access needs.",
-    "We review your current security and size the firewall and licences.",
+    "We review your current security and size the firewall and licenses.",
     "You get a proposal with the design, bill of materials, timeline and quote.",
   ],
   button: { text: "Get a quote", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },

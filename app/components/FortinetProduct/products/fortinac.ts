@@ -21,13 +21,13 @@ export const fortinac: LogitechProductData = {
     heading: "FortiNAC\n network access control",
     highlightLast: 3,
     description: "Network access control that identifies every device on your wired and wireless network, decides what it can reach, and responds automatically when one misbehaves.",
-    pills: ["Plus and Pro licences", "Appliance or VM", "Works with third-party switches"],
+    pills: ["Plus and Pro licenses", "Appliance or VM", "Works with third-party switches"],
     meta: [
       { label: "Brand", value: "Fortinet" },
       { label: "Product", value: "FortiNAC-F" },
       { label: "Category", value: "Network access control" },
       { label: "Licensed by", value: "Concurrent endpoints" },
-      { label: "Licence levels", value: "Plus, Pro" },
+      { label: "License levels", value: "Plus, Pro" },
       { label: "Deployment", value: "Hardware appliance or VM" },
       { label: "VM platforms", value: "VMware, Hyper-V, KVM, AWS, Azure" },
     ],
@@ -35,8 +35,8 @@ export const fortinac: LogitechProductData = {
     about: [
       { label: "See", text: "profiles and classifies every device, including headless IoT that cannot run an agent" },
       { label: "Control", text: "dynamic VLAN steering and segmentation on Fortinet and third-party switches and wireless" },
-      { label: "Respond", text: "the Pro licence isolates a compromised device automatically when your security tools raise an alert" },
-      { label: "Scale", text: "FortiNAC Manager shares endpoint licences across several FortiNAC servers" },
+      { label: "Respond", text: "the Pro license isolates a compromised device automatically when your security tools raise an alert" },
+      { label: "Scale", text: "FortiNAC Manager shares endpoint licenses across several FortiNAC servers" },
     ],
     buttons: ztaHeroButtons("FortiNAC"),
   },
@@ -44,7 +44,7 @@ export const fortinac: LogitechProductData = {
     tag: "Licensing options",
     heading: "How to buy\n FortiNAC",
     highlightLast: 1,
-    subhead: "You need a FortiNAC server, physical or virtual, plus endpoint licences at Plus or Pro level. We size the endpoint count from your device inventory.",
+    subhead: "You need a FortiNAC server, physical or virtual, plus endpoint licenses at Plus or Pro level. We size the endpoint count from your device inventory.",
     groups: [
       {
         label: "Licensing options",
@@ -53,25 +53,25 @@ export const fortinac: LogitechProductData = {
             tag: "FNC-CAX-VM",
             name: "FortiNAC Control and Application VM",
             desc: "The FortiNAC server as a virtual appliance, running FortiNAC-OS.",
-            points: ["VMware, Hyper-V, KVM, AWS or Azure", "Add endpoint licences to activate", "FortiCare for the VM sold separately"],
+            points: ["VMware, Hyper-V, KVM, AWS or Azure", "Add endpoint licenses to activate", "FortiCare for the VM sold separately"],
             enquireLabel: "Enquire about this option",
             href: ztaOptionLink("FortiNAC Control and Application VM", "FNC-CAX-VM"),
           },
           {
             tag: "LIC-FNAC-PLUS",
-            name: "FortiNAC Plus licence",
-            desc: "Perpetual licence for device registration, scanning and access control.",
+            name: "FortiNAC Plus license",
+            desc: "Perpetual license for device registration, scanning and access control.",
             points: ["Packs from 100 concurrent endpoints", "Includes all Base visibility features", "FortiCare per pack, matched to quantity"],
             enquireLabel: "Enquire about this option",
-            href: ztaOptionLink("FortiNAC Plus licence", "LIC-FNAC-PLUS"),
+            href: ztaOptionLink("FortiNAC Plus license", "LIC-FNAC-PLUS"),
           },
           {
             tag: "LIC-FNAC-PRO",
-            name: "FortiNAC Pro licence",
+            name: "FortiNAC Pro license",
             desc: "Everything in Plus, with automated threat response.",
             points: ["Packs from 100 concurrent endpoints", "Isolates compromised devices automatically", "FortiCare per pack, matched to quantity"],
             enquireLabel: "Enquire about this option",
-            href: ztaOptionLink("FortiNAC Pro licence", "LIC-FNAC-PRO"),
+            href: ztaOptionLink("FortiNAC Pro license", "LIC-FNAC-PRO"),
           },
           {
             tag: "FC-10-FNAC1",
@@ -129,10 +129,10 @@ export const fortinac: LogitechProductData = {
     highlightLast: 2,
     paragraphs: [
       "FortiNAC suits any network with devices IT does not manage: cameras, printers, medical and building systems, guest laptops and personal phones. It shows you what is connected, keeps each type in its own segment and removes the manual work of onboarding.",
-      "GS IT sizes the licence, designs the policies, deploys FortiNAC with your FortiGate and directory, then supports it after go-live.",
+      "GS IT sizes the license, designs the policies, deploys FortiNAC with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
-      { value: "Plus or Pro", label: "licence levels" },
+      { value: "Plus or Pro", label: "license levels" },
       { value: "70+", label: "switch and wireless vendors", dark: true },
       { value: "Concurrent", label: "endpoints licensed, not every device ever seen" },
       { value: "5", label: "VM platforms supported" },
@@ -171,11 +171,11 @@ export const fortinac: LogitechProductData = {
       },
       {
         question: "What does concurrent endpoints mean?",
-        answer: "It is the number of hosts, servers and devices online on your network at the same time, not every device FortiNAC has ever seen. We size the licence from your peak device count with room to grow.",
+        answer: "It is the number of hosts, servers and devices online on your network at the same time, not every device FortiNAC has ever seen. We size the license from your peak device count with room to grow.",
       },
       {
-        question: "Perpetual licence or subscription?",
-        answer: "Perpetual licences are bought once, with FortiCare purchased for each endpoint pack. Subscriptions bundle the licence and FortiCare 24x7 for a 1 to 5 year term. We price both so you can compare.",
+        question: "Perpetual license or subscription?",
+        answer: "Perpetual licenses are bought once, with FortiCare purchased for each endpoint pack. Subscriptions bundle the license and FortiCare 24x7 for a 1 to 5 year term. We price both so you can compare.",
       },
       {
         question: "Does FortiNAC need a FortiGate?",
@@ -187,7 +187,7 @@ export const fortinac: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We build the device inventory, design the segments, deploy FortiNAC in monitor mode first, then enforce and support it. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We build the device inventory, design the segments, deploy FortiNAC in monitor mode first, then enforce and support it. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -209,7 +209,7 @@ export const fortinac: LogitechProductData = {
     product: "FortiNAC",
     heading: "Get a quote\n for FortiNAC",
     highlightLast: 2,
-    products: ["FortiNAC", "FortiNAC Control and Application VM", "FortiNAC Plus licence", "FortiNAC Pro licence", "FortiNAC subscription"],
+    products: ["FortiNAC", "FortiNAC Control and Application VM", "FortiNAC Plus license", "FortiNAC Pro license", "FortiNAC subscription"],
   }),
   footNote: ztaFootNote("FortiNAC"),
 };

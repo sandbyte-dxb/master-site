@@ -46,7 +46,7 @@ export const data: EnvPageContent = {
     "points": [
       {
         "value": "{years}+ years",
-        "desc": "5,000+ projects in the UAE"
+        "desc": "1,000+ CCTV projects in the UAE"
       },
       {
         "value": "SIRA approved",
@@ -146,7 +146,7 @@ export const data: EnvPageContent = {
             "text": "Scheduled maintenance checks across every floor, with 24/7 support from our team to prevent operational delays."
           },
           "outcome": {
-            "text": "You get: an annual maintenance contract if you want one.",
+            "text": "You get: the annual maintenance contract that SIRA requires for regulated buildings.",
             "links": [
               {
                 "text": "annual maintenance contract",
