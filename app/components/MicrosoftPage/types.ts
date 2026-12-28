@@ -52,6 +52,7 @@ export interface MicrosoftPageData {
   heroDark?: boolean; // opt-in, photo banner: dark hero (navy fade, white text) from 768px up; phones keep the light hero
   heroDescWidth?: string; // opt-in: width of the banner description, e.g. "max-w-[54ch]" (default max-w-[60ch])
   heroMobileImageHeight?: number; // opt-in, photo banner: phone photo height in px (e.g. 340); left off: the banner default
+  heroTabletButtonsNoWrap?: boolean; // opt-in, photo banner: on tablets (768–1279px) button labels stay on one line; a button that doesn't fit moves to the next row
   heroTabletOverlay?: boolean; // opt-in: extra white fade from the left on tablets only (768–1279px), so the copy stays readable over the photo
   sections: Section[];
   // showAllOnMobile: opt-in, phones show every question with no "See All" button

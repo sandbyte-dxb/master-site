@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/AvConsultingDesign/Index";
-import rawData from "@/app/components/AvConsultingDesign/data.json";
+import rawData from "@/app/components/AvConsultingDesign/data";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";

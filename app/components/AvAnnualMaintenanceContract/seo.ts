@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import data from "./data.json";
+import data from "./data";
 import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Head tags and JSON-LD for /av-annual-maintenance-contract, from the SEO handoff

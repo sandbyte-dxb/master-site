@@ -132,6 +132,7 @@ export const page: MicrosoftPageContent = {
   slug: "cloud-migration",
   heroPhoto: true,
   heroMobileImageHeight: 340, // phones: banner photo 340px tall
+  heroTabletButtonsNoWrap: true, // tablets: button labels on one line; the second button moves under the first
   hero: {
     crumbs: [
       { label: "Home", href: "/" },
