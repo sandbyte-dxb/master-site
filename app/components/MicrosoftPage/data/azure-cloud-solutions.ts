@@ -8,6 +8,7 @@ export const page: MicrosoftPageContent = {
   slug: "azure-cloud-solutions",
   heroOverlay: true, // white fade on the left, behind the copy
   heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroMobileImageHeight: 340, // phones: banner photo 340px tall
   hero: {
     tag: "Microsoft Partner · Dubai & UAE",
     heading: "Azure Cloud Solutions in Dubai\nHosted in the UAE",

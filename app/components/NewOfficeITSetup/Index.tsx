@@ -20,7 +20,7 @@ import { BannerFormItem,handoverCardsData,comparisonPartnerData,whyGsitDeliversD
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={BannerFormItem} descstyle="max-w-[56ch]" desktopOverlay />
+      <BannerMain bannerData={BannerFormItem} descstyle="max-w-[56ch]" desktopOverlay mobileImageHeight={340} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <OfficeSetupSection data={officeSetupData} variant={'subtitle'} />
       {/* Banner "Explore our services" scrolls here */}
@@ -68,6 +68,7 @@ const Index = () => {
         form={recomData.form}
         formKey="new_office_hero_callback"
         descclass="max-w-[63ch]"
+        mobileImageHeight={340}
         sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]"
       />
       </div>
