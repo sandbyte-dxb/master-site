@@ -36,9 +36,10 @@ export const contactData = {
     "SIT Tower, Dubai Silicon Oasis",
     "P.O. Box 13653, Dubai, UAE",
   ],
-  hours: [
-    "Monday – Friday: 8:30am to 5:30pm",
-    "Remote Support: Available 24/7",
+  // Working hours as label and value (footer, Contact Us, ContactStrip)
+  workingHours: [
+    { label: "Mon - Fri", value: "8:30am to 5:30pm" },
+    { label: "Remote Support", value: "Available 24/7" },
   ],
 };
 export const statsData = [

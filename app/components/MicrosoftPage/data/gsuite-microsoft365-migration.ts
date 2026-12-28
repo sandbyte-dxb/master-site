@@ -66,6 +66,7 @@ export const page: MicrosoftPageData = {
     }),
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroMobileImageHeight: 340, // phones: banner photo 340px tall
   heroOverlay: true, // white fade on the left, behind the copy
   hero: {
     crumbs: [
@@ -91,7 +92,7 @@ export const page: MicrosoftPageData = {
     description: "GS IT moves businesses in Dubai and across the UAE from Google Workspace (formerly G Suite) to Microsoft 365 (formerly Office 365). Gmail, calendars, contacts and Google Drive move with Microsoft's own migration tools, Google files convert to Word, Excel and PowerPoint, and the final switch happens outside working hours.",
     backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpeg",
     backgroundImageAlt: "IT engineer moving files and folders between two monitors during a migration",
-    mobbanner: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
+    mobbanner: "/assets/images/microsoft/gsuite-microsoft365-migration-mob-banner.jpg",
     buttons: [
       {
         text: "See what moves",

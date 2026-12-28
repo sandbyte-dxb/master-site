@@ -13,9 +13,9 @@ export const page: MicrosoftPageContent = {
     heading: "Microsoft partner in Dubai\nfor Microsoft 365, security and Azure",
     highlightLast: 6,
     description: "GS IT is a Microsoft Solutions Partner supplying Microsoft 365, Microsoft security and Azure to businesses across the UAE. We license it, move your data across, secure it and support it after go-live. One partner from license to support.",
-    backgroundImage: "/assets/images/microsoft/microsoft-partner-dubai-banner.jpeg",
+    backgroundImage: "/assets/images/microsoft/microsoft-partner-dubai-banner-image.jpeg",
     backgroundImageAlt: "Professional working on a laptop in a bright Dubai office",
-    mobbanner: "/assets/images/microsoft/microsoft-partner-dubai-mob-banner.jpeg",
+    mobbanner: "/assets/images/microsoft/microsoft-partner-dubai-mob-banner.jpg",
     buttons: [
       {
         text: "Explore products",
