@@ -23,10 +23,7 @@ export const intro = {
   ],
   hours: {
     title: "Working Hours",
-    items: [
-      { label: "Mon - Fri", value: "8:30am to 5:30pm" },
-      { label: "Remote Support", value: "Available 24/7" },
-    ],
+    items: contactData.workingHours, // shared with the footer
   },
 };
 

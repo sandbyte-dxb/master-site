@@ -9,86 +9,100 @@ export default function Footer() {
 
       <div className="sm:mx-4 xl:mx-7.5">
         {/* Main footer */}
-      <div className="container pt-8 pb-[52px] md:pb-4 lg:py-[42px]">
-        <div className="grid grid-cols-1 2xl:grid-cols-[1fr_775px] 3xl:grid-cols-[1fr_855px] gap-6 lg:gap-8  ">
+      <div className="container pt-8 pb-[52px] md:pb-4 lg:py-10.5 ">
+        {/* Large screens: the details column on the left, link columns on the right (1920 design: 514px | 1106px) */}
+        <div className="grid grid-cols-1 gap-8 lg:gap-10 2xl:grid-cols-[1fr_900px] 2xl:gap-0 3xl:grid-cols-[1fr_1106px]">
 
-          {/* Left — logo, address, contact, social */}
-          <div className="flex flex-col md:flex-row 2xl:flex-col md:justify-between   lg:gap-10.5  ">
-            <div className="flex flex-col md:gap-8 ">
-            <Link href="/" className="w-fit">
-              <Image
-                src={footerData.logo}
-                alt="GS IT"
-                width={120}
-                height={48}
-                className="w-[106px] lg:w-[199px]   object-contain"
-              />
-            </Link>
+          {/* Left: logo, address, social, contact, working hours.
+              Tablet to xl: logo and address on the left, social and contact on the right, hours below */}
+          <div className="grid grid-cols-1 md:grid-cols-[1fr_auto] md:gap-x-8 2xl:grid-cols-1 2xl:content-start">
+            <div className="flex flex-col md:gap-8">
+              <Link href="/" className="w-fit">
+                <Image
+                  src={footerData.logo}
+                  alt="GS IT"
+                  width={120}
+                  height={48}
+                  className="w-[106px] lg:w-[199px] object-contain"
+                />
+              </Link>
 
-            <div className="flex flex-col pt-8 pb-6 md:pt-0 md:pb-0">
-              {footerData.address.map((line, i) => (
-                <p key={i} className="text-paragraph text-18 lg:!text-[17px] lg:!leading-[1.765]">{line}</p>
-              ))}
+              <div className="flex flex-col pt-8 pb-6 md:pt-0 md:pb-0">
+                {footerData.address.map((line, i) => (
+                  <p key={i} className="text-paragraph text-18 lg:!text-[17px] lg:!leading-[1.765]">{line}</p>
+                ))}
+              </div>
             </div>
-            </div>
 
-          <div className="flex flex-col md:gap-8 lg:gap-[22.59px] md:items-end  2xl:items-start ">
-
-            {/* Social */}
-            <div className="flex items-center gap-[11.29px]  ">
-              {footerData.social.map((s, i) => (
-                <a
-                  key={i}
-                  href={s.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-[39.53px] h-[39.53px] border border-[#E0E0E0] rounded-[2px] flex items-center justify-center hover:border-primary hover:bg-primary/5 transition-all duration-200"
-                >
-                  <Image src={s.icon} alt={s.alt} width={18} height={18} className={`${s.h} w-fit object-contain`} />
+            <div className="flex flex-col md:gap-8 lg:gap-[22.59px] md:items-end 2xl:items-start 2xl:mt-9">
+              {/* Social */}
+              <div className="flex items-center gap-[11.29px]">
+                {footerData.social.map((s, i) => (
+                  <a
+                    key={i}
+                    href={s.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={s.alt}
+                    className="w-[39.53px] h-[39.53px] border border-[#E0E0E0] rounded-[2px] flex items-center justify-center hover:border-primary hover:bg-primary/5 transition-all duration-200"
+                  >
+                    <Image src={s.icon} alt={s.alt} width={18} height={18} className={`${s.h} w-fit object-contain`} />
+                  </a>
+                ))}
+              </div>
+              {/* wraps on the smallest phones. The divider hangs off the phone link, centred in the gap;
+                  when the phone wraps to its own line the divider falls left of the row and overflow-hidden clips it */}
+              <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 overflow-hidden md:mt-0 lg:gap-x-14">
+                <a href={`mailto:${footerData.contact.email}`} className="flex items-center gap-2 lg:gap-4">
+                  <div className="py-[5.5px]">
+                    <Mail strokeWidth={1} />
+                  </div>
+                  <span className="text-paragraph text-18 !leading-[1.945] tracking-[-0.03em] hover:text-primary transition-colors duration-200 font-[500]">{footerData.contact.email}</span>
                 </a>
-              ))}
+                <a
+                  href={`tel:${footerData.contact.phone.replace(/\s/g, "")}`}
+                  className="relative flex items-center gap-2 lg:gap-4 before:absolute before:inset-y-0 before:-left-2 before:w-px before:bg-paragraph lg:before:-left-7"
+                >
+                  <div className="py-[5.5px]">
+                    <Phone strokeWidth={1} />
+                  </div>
+                  <span className="text-paragraph text-18 !leading-[1.945] tracking-[-0.03em] hover:text-primary transition-colors duration-200 font-[500]">{footerData.contact.phone}</span>
+                </a>
+              </div>
             </div>
-            {/* wraps on the smallest phones. The divider hangs off the phone link, centred in the gap;
-                when the phone wraps to its own line the divider falls left of the row and overflow-hidden clips it */}
-            <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 overflow-hidden md:mt-0 lg:gap-x-12">
-              <a
-                href={`mailto:${footerData.contact.email}`}
-                className="flex items-center gap-2 lg:gap-4 "
-              >
-                <div className="py-[5.5px]">
-               <Mail strokeWidth={1}/>
-                </div>
 
-                <span className="text-paragraph text-18 !leading-[1.945] hover:text-primary transition-colors duration-200 font-[500]">{footerData.contact.email}</span>
-              </a>
-              <a
-                href={`tel:${footerData.contact.phone.replace(/\s/g, "")}`}
-                className="relative flex items-center gap-2 lg:gap-4 before:absolute before:inset-y-0 before:-left-2 before:w-px before:bg-paragraph lg:before:-left-6"
-              >
-                <div className="py-[5.5px]">
-               
-               <Phone strokeWidth={1}/>
-                </div>
-
-                 <span className="text-paragraph text-18 !leading-[1.945] hover:text-primary transition-colors duration-200 font-[500]">{footerData.contact.phone}</span>
-              </a>
+            {/* Working hours */}
+            <div className="mt-8 md:col-start-1 2xl:mt-11">
+              <p className="text-primary text-[20px] lg:text-[24px] leading-[1.3] tracking-[-0.03em]">Working Hours</p>
+              <ul className="mt-2 lg:mt-[5px]">
+                {footerData.workingHours.map((h) => (
+                  <li key={h.label} className="text-paragraph text-[16px] md:text-[18px] leading-[30px] md:leading-[35px]">
+                    <span className="font-medium tracking-[-0.03em]">{h.label}</span> : {h.value}
+                  </li>
+                ))}
+              </ul>
             </div>
-           
-          </div>
           </div>
           {/* end Left */}
 
-          {/* Right — nav columns */}
-          <div className="grid grid-cols-1 md:grid-cols-3 2xl:grid-cols-[auto_auto_209px]  gap-8 md:gap-16 lg:gap-0">
-            {footerData.navColumns.map((col, i) => (
-              <div key={i} className="flex flex-col gap-2">
-                <p className="text-black text-27-medium  tracking-[-3%]">{col.title}</p>
-                <ul className="flex flex-col ">
-                  {col.links.map((link, j) => (
-                    <li key={j} className="md:my-[2px]">
+          {/* Right: link columns. The Company column (side) sits fourth in the first row from lg up, after a divider;
+              smaller screens list it last */}
+          <nav
+            aria-label="Footer"
+            className="grid grid-cols-2 gap-x-4 gap-y-8 md:grid-cols-3 md:gap-x-6 lg:grid-cols-4 lg:gap-y-10.5 2xl:grid-cols-[235px_240px_220px_1fr] 2xl:gap-x-0 3xl:grid-cols-[290px_290px_290px_1fr]"
+          >
+            {[...footerData.navColumns.filter((c) => !c.side), ...footerData.navColumns.filter((c) => c.side)].map((col) => (
+              <div
+                key={col.title}
+                className={col.side ? "lg:col-start-4 lg:row-start-1 lg:border-l lg:border-[#E6E6E6] lg:pl-6 3xl:ml-[11px]" : undefined}
+              >
+                <p className="text-black text-[18px] font-medium leading-[32px] tracking-[-0.03em]">{col.title}</p>
+                <ul className="pt-1 lg:pt-2">
+                  {col.links.map((link) => (
+                    <li key={link.href + link.label} className="py-[3px] text-[16px] leading-[24px] md:py-1 last:md:pb-0 xl:text-[18px] xl:leading-[30px]">
                       <Link
                         href={link.href}
-                        className="text-paragraph text-[16px] leading-[1.875] md:leading-[1.6255] lg:leading-[1.625] xl:leading-[1.445] md:text-18 hover:text-primary transition-colors duration-200"
+                        className="text-paragraph hover:text-primary transition-colors duration-200"
                       >
                         {link.label}
                       </Link>
@@ -97,7 +111,7 @@ export default function Footer() {
                 </ul>
               </div>
             ))}
-          </div>
+          </nav>
           {/* end Right */}
 
         </div>

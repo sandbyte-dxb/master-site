@@ -68,7 +68,7 @@ export const whatGsitData = {
     "Everything required to run, secure, and scale your IT environment. ",
   items: [
     {
-      icon: "Computer",
+      icon: "Projector",
       title: "AV Solutions",
       link: "/audio-video-solutions",
       description:
@@ -80,13 +80,20 @@ export const whatGsitData = {
       link: "/cyber-security-solutions-dubai",
       description:
         "Our next-gen firewalls and 24/7 SOC monitoring stop threats before they ever affect your business.",
+    }, 
+    {
+      icon: "Cctv",
+      title: "ELV & Physical Security",
+      link: "/elv-company-in-dubai",
+      description:
+        "Every door, camera, and access point secured to Dubai compliance standards and giving you unified control.",
     },
     {
-      icon: "Cpu",
-      title: "IT Services",
-      link: "/it-services-dubai",
+      icon: "Server",
+      title: "IT Infrastructure",
+      link: "/it-infrastructure",
       description:
-        "Think of us as your dedicated, 24/7 tech team, handling daily user tickets and system upkeep proactively.",
+        "The network, servers and communications your business runs on, designed, installed and supported as one.",
     },
     {
       icon: "Cloudy",
@@ -94,21 +101,13 @@ export const whatGsitData = {
       link: "/cloud-and-ai-solutions",
       description:
         "Scalable, secure cloud deployed and managed by certified engineers so your team can work from anywhere.",
-    },
-
+    }, 
     {
-      icon: "GlobeLock",
-      title: "ELV & Physical Security",
-      link: "/elv-company-in-dubai",
+      icon: "Headset",
+      title: "IT Support & Services",
+      link: "/it-services-dubai",
       description:
-        "Every door, camera, and access point secured to Dubai compliance standards and giving you unified control.",
-    },
-    {
-      icon: "Globe",
-      title: "IT Infrastructure",
-      link: "/it-infrastructure",
-      description:
-        "The network, servers and communications your business runs on, designed, installed and supported as one.",
+        "Think of us as your dedicated, 24/7 tech team, handling daily user tickets and system upkeep proactively.",
     },
   ],
 };

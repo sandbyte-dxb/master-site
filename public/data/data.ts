@@ -1,3 +1,5 @@
+import { contactData } from "@/app/components/common/data";
+
 export const footerData = {
   logo: "/assets/images/logo.svg",
   address: ["P.O.Box 13653, 901 – SIT Tower", "Dubai Silicon Oasis", "Dubai, UAE"],
@@ -11,37 +13,82 @@ export const footerData = {
     { icon: "/assets/images/icons/facebook.svg", alt: "Facebook", href: "https://www.facebook.com/gsituae/", h: "h-[20px]" },
     { icon: "/assets/images/icons/youtube.svg", alt: "YouTube", href: "https://www.youtube.com/channel/UCu6xx446e6CV8QnIcLX-Ewg", h: "h-[15px]" },
   ],
+  // Working hours under the contact row, from the shared contact details
+  workingHours: contactData.workingHours,
+  // Link columns. side: true is the Company column, set apart on the right with a divider on large screens
   navColumns: [
     {
-      title: "About GS IT",
+      title: "Managed IT",
       links: [
-        { label: "About Us", href: "/" },
-        { label: "Careers", href: "/" },
-        { label: "Blogs", href: "/" },
-        { label: "Case Studies", href: "/" },
-        { label: "Events & Webinars", href: "/" },
+        { label: "IT AMC", href: "/it-amc-dubai" },
+        { label: "IT Support", href: "/it-services-dubai" },
+        { label: "IT Outsourcing", href: "/it-outsourcing-dubai" },
+        { label: "New Office IT Setup", href: "/new-office-it-setup-dubai" },
+        { label: "IT Relocation", href: "/it-relocation" },
       ],
     },
     {
-      title: "Our Service",
+      title: "IT Infrastructure",
       links: [
         { label: "Structured Cabling", href: "/structured-cabling-company" },
-        { label: "Switching Routing", href: "/switching-routing" },
-        { label: "Managed WiFI", href: "/managed-wi-fi-solutions" },
-        { label: "VPN Solutions", href: "/" },
-        { label: "Proxy Services", href: "/" },
-        { label: "Work From Home", href: "/" },
+        { label: "Switching & Routing", href: "/switching-routing" },
+        { label: "Business & Managed Wi-Fi", href: "/managed-wi-fi-solutions" },
+        { label: "Server Solutions", href: "/server-and-storage" },
+        { label: "IP Telephony & PBX", href: "/ip-phone-solutions" },
       ],
     },
     {
-      title: "Solutions By Area ",
+      title: "Cloud & AI",
       links: [
-        { label: "AV Solutions", href: "/audio-video-solutions" },
-        { label: "ICT Solutions", href: "/" },
-        { label: "Cloud Solutions", href: "/cloud-and-ai-solutions" },
+        { label: "Microsoft 365", href: "/microsoft-365" },
+        { label: "Microsoft Security", href: "/microsoft-365-security" },
+        { label: "Microsoft Copilot", href: "/microsoft-copilot" },
+        { label: "Azure Cloud", href: "/azure-cloud-solutions" },
+        { label: "Cloud Migration", href: "/cloud-migration" },
       ],
     },
-  ],
+    {
+      title: "Company",
+      side: true,
+      links: [
+        { label: "About us", href: "/about-us" },
+        { label: "Technology partners", href: "/technology-partners" },
+        { label: "Careers", href: "/careers" },
+        { label: "Blog", href: "/blogs" },
+        { label: "Contact", href: "/contact-it-services-dubai" },
+      ],
+    },
+    {
+      title: "Cybersecurity",
+      links: [
+        { label: "Next-Generation Firewall", href: "/next-generation-firewall" },
+        { label: "Endpoint Security & EDR", href: "/endpoint-security" },
+        { label: "Email Security", href: "/email-security" },
+        { label: "IAM & MFA", href: "/microsoft-entra" },
+        { label: "Managed SOC & MDR", href: "/soc-as-a-service" },
+      ],
+    },
+    {
+      title: "ELV & Surveillance",
+      links: [
+        { label: "CCTV Installation", href: "/cctv-installation-and-maintenance" },
+        { label: "SIRA CCTV Solutions", href: "/cctv-solutions" },
+        { label: "Access Control", href: "/access-control-systems" },
+        { label: "Biometric Attendance", href: "/biometric-attendance-solutions-dubai" },
+        { label: "Intercom Systems", href: "/intercom-systems" },
+      ],
+    },
+    {
+      title: "Audio Visual",
+      links: [
+        { label: "Meeting Rooms", href: "/meeting-room-solutions" },
+        { label: "Executive Boardrooms", href: "/boardroom-av-solutions" },
+        { label: "Video Conferencing", href: "/video-conferencing-solutions" },
+        { label: "LED & LCD Video Walls", href: "/video-wall-solutions" },
+        { label: "Digital Signage", href: "/digital-signage-solutions" },
+      ],
+    },
+  ] as { title: string; side?: boolean; links: { label: string; href: string }[] }[],
   groupCompanies: [
     { logo: "/assets/images/gs-digital.svg", alt: "GS.Digital", href: "#" },
     { logo: "/assets/images/gs-it-security.svg", alt: "GS.IT Security", href: "#" },

@@ -79,7 +79,7 @@ export default function FaqSection({
             containertopline == true ? "border-t border-[#d3d3d3]" : ""
           }`}
         >
-          <SectionHeader data={faqHeaderData} variant={variant} {...(subtitleClass ? { subtitleClass } : {})} {...(faqHeaderData.contact ? { subheadNode: <FaqContact /> } : {})} />
+          <SectionHeader data={faqHeaderData} variant={variant} {...(subtitleClass ? { subtitleClass } : {})}  />
           {/* Mobile layout */}
           <div className="lg:hidden">
             {/* Always visible first 5 */}
@@ -206,20 +206,7 @@ export default function FaqSection({
               })}
             </div>
           </div>
-          {related && (
-            <nav aria-label={related.label} className="mt-8 flex flex-wrap items-center gap-2.5 lg:mt-10">
-              <span className="mr-2 text-[15px] font-medium text-[#111]">{related.label}</span>
-              {related.links.map((l) => (
-                <Link
-                  key={l.href}
-                  href={l.href}
-                  className="rounded-full border border-[#dce5f5] px-4 py-1.5 text-[14px] text-primary transition-colors duration-300 hover:border-primary"
-                >
-                  {l.text}
-                </Link>
-              ))}
-            </nav>
-          )}
+         
         </div>
       </div>
     </section>
