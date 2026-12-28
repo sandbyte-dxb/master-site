@@ -17,25 +17,27 @@ import VersatileMountingOptions from "../common/Throwdistanceguide";
 
 
 import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
-import { bannerData, recomData, WifiServicesData,servicesData, throwDistanceData, sixFeaturesGridData,IndustriesHeaderData, whyChooseUsData, postdevelopmentData, faqHeaderData, overviewData, partnersHeaderData, partnerslogoData } from "./data";
+import { bannerData, recomData, WifiServicesData,servicesData, throwDistanceData, sixFeaturesGridData,IndustriesHeaderData, whyChooseUsData, postdevelopmentData, faqHeaderData, overviewData, partnersHeaderData, partnerslogoData, hiddenReviewNames } from "./data";
 const Index = () => {
   return (
     <>
       <BannerMain bannerData={bannerData}   descstyle="max-w-[55ch]" />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={overviewData} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[50ch]" />
-      <OurSolutions data={servicesData} gridcount={3} variant={'subtitleBorder'} />
+      {/* id: target of the hero "Explore the solutions" button (#solutions) */}
+      <OurSolutions data={servicesData} gridcount={3} variant={'subtitleBorder'} id="solutions" />
       <VersatileMountingOptions data={throwDistanceData} variant={'subtitle'}  classdesc="max-w-[66ch]" />
      <SpeakerTypes data={WifiServicesData} variant={'subtitle'} />
       <PodcastRoomSolutions data={sixFeaturesGridData} variant={'defaultBorder'} imagePosition="left" subtitleClass="lg:max-w-[38ch] xl:max-w-[67ch]" />
        <DeploymentProcedure approachData={postdevelopmentData} variant={'subtitleBorder'} subtitleClass="max-w-[240ch]" gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3   2xl:!gap-x-7.5   " />
       <WhoWeSupport data={IndustriesHeaderData} variant={'subtitle'} subtitleClass="max-w-[134ch]" />
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+      <Testimonials data={testimonialsData.review.filter((r) => !hiddenReviewNames.includes(r.name))} header={testimonialsData.Header} />
       {/* every logo in the same box, scaled to fit, so wide (Sony) and square (JBL) logos look the same size (Bose and Shure: see partnerslogoData) */}
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} imgheight="h-[32px] w-[110px] max-w-full lg:h-[44px] lg:w-[150px] 2xl:h-[52px] 2xl:w-[170px] object-contain mx-auto" />
       <FooterCta data={recomData} descclass="max-w-[67ch]"   />
-      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
+      {/* showAllOnMobile: all 10 FAQs on tablet and mobile too, no "See All" button */}
+      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} showAllOnMobile />
 
 
 
