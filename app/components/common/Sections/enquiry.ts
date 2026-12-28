@@ -60,6 +60,7 @@ export interface EnquiryTabsData {
   detailsTitle: string; // "Your details"
   messageLabel: string;
   messagePlaceholder: string;
+  tallMessageOnPhones?: boolean; // optional (default off): below 640px the message box has room for 4 lines instead of 3
   initial?: Record<string, string>; // starting values, e.g. the product page's own model
   page: string; // hidden "page" field
   formKey?: "fortinet_tabbed_enquiry" | "service_tabbed_enquiry" | "security_partner_enquiry" | "cyber_service_enquiry" | "neat_enquiry" | "cctv_amc_enquiry"; // how leads are filed (default: Fortinet tabbed enquiry)

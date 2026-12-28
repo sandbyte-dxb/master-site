@@ -17,7 +17,7 @@ export const CASE_WORDS: string[] = [
   "GS IT", "GS AV", "UAE", "SIRA", "TDRA", "IA", "DESC", "DIFC", "ADGM", "CBUAE", "NESA", "PDPL",
 
   // Services and business
-  "IT", "AV", "MEP", "AMC", "ELV", "SLA", "QA", "AI", "GenAI", "ML", "LLM", "NLP", "SOC", "NOC", "JAFZA", "MSP", "ISP", "SME", "SMB",
+  "IT", "AV", "MEP", "AMC", "ELV", "SLA", "QA", "AI", "GenAI", "ML", "LLM", "MCP", "NLP", "SOC", "NOC", "JAFZA", "MSP", "ISP", "SME", "SMB",
   "CEO", "CIO", "vCIO", "HR", "HRMS", "ERP", "CRM", "KPI", "OEM", "RMA", "BOQ", "POC", "BYOD", "BYOM", "VAPT", "VMDR", "CapEx", "OpEx", "DevOps",
   "SaaS", "SOCaaS", "BaaS", "DaaS", "DRaaS", "BCDR", "BCP", "BIA", "DR", "CCaaS", "FGaaS", "FWaaS", "RTO", "RPO", "RMM", "HVAC", "BMS", "PMS", "POS", "ATM", "GIS",
   "SCADA", "CAD", "ISO", "IEEE", "FCC", "CE", "UL", "RoHS", "WEEE", "UKCA", "ETL", "CB", "VCCI", "BSMI", "RCM", "ISED", "SGCC", "KC", "NOM", "OT",
@@ -53,7 +53,7 @@ export const CASE_WORDS: string[] = [
   "MFA", "SSO", "SAML", "SCIM", "LDAP", "PKI", "TPM", "OTP", "TOTP", "HOTP", "OATH", "TLS", "S/MIME", "SSL", "SSH", "AES", "DMARC", "DKIM",
   "SPF", "BEC", "DoS", "DDoS", "MDM", "MAM", "UEM", "EMS", "EPP", "EPM", "LAPS", "AMSI", "DSPM", "KQL", "MITRE", "OpenID",
   "reCAPTCHA", "eDiscovery", "BitLocker", "FileVault", "TrustZone", "SnortML", "ESET", "CrowdStrike",
-  "SentinelOne", "NinjaOne", "KuppingerCole", "SpiderLabs", "InsightVM", "TruRisk", "SecPod", "X-Ops", "VBSpam",
+  "SentinelOne", "NinjaOne", "KuppingerCole", "SpiderLabs", "InsightVM", "TruRisk", "SecPod", "X-Ops", "VBSpam", "AIRS",
 
   // Compute, storage and cloud
   "NAS", "SAN", "DAS", "QNAP", "NetApp", "RAID", "SSD", "HDD", "NVMe", "PCIe", "SATA", "iSCSI", "NFS", "eMMC", "ECC", "RAM", "DRAM", "CPU", "vCPU", "GPU",
@@ -67,13 +67,13 @@ export const CASE_WORDS: string[] = [
 
   // Operating systems and software
   "macOS", "iOS", "iPadOS", "IOS", "ChromeOS", "webOS", "RoomOS", "CollabOS", "HarmonyOS", "VideoOS", "iPhone", "iPad",
-  "MacBook", "SharePoint", "OneDrive", "PowerPoint", "YouTube", "ChatGPT", "InfoPath",
+  "MacBook", "SharePoint", "OneDrive", "PowerPoint", "YouTube", "ChatGPT", "OpenAI", "InfoPath",
 
   // Fortinet
   "FortiGate", "FortiAP", "FortiSwitch", "FortiSwitchOS", "FortiOS", "FortiAnalyzer", "FortiManager", "FortiClient",
   "FortiCare", "FortiEdge", "FortiGuard", "FortiSASE", "FortiPAM", "FortiEDR", "FortiXDR", "FortiToken",
   "FortiAuthenticator", "FortiNAC", "FortiAI", "FortiFlex", "FortiDLP", "FortiLink", "FortiExtender",
-  "FortiCloud", "FortiPoints", "FortiSandbox",
+  "FortiCloud", "FortiPoints", "FortiSandbox", "FortiAIGate",
 
   // Sophos and Huawei
   "XGS", "SFOS", "CloudEngine", "AirEngine", "NetEngine", "HiSecEngine", "OceanStor", "OceanProtect", "IdeaHub",
@@ -107,7 +107,7 @@ export const NAME_WORDS: string[] = [
   // Brands (partner directory and product pages)
   "Absen", "Acronis", "Barco", "Biamp", "Bose", "Bose Professional", "Cisco", "Meraki", "Webex", "Clevertouch",
   "Crestron", "Extron", "Fortinet", "Huawei", "Jabra", "Logitech", "Microsoft", "Microsoft Teams", "Microsoft 365",
-  "Teams Rooms", "Azure", "Intune", "Entra", "Copilot", "Mimecast", "Barracuda", "Proofpoint", "Palo Alto Networks", "Microsoft Defender", "Falcon Insight", "Falcon Complete", "Qualys", "Active Directory", "Juniper", "Linux", "Telnet", "Safetica", "Sennheiser",
+  "Teams Rooms", "Azure", "Intune", "Entra", "Copilot", "Mimecast", "Barracuda", "Proofpoint", "Palo Alto Networks", "Prisma", "Cloudflare", "Kubernetes", "Python", "Microsoft Defender", "Falcon Insight", "Falcon Complete", "Qualys", "Active Directory", "Juniper", "Linux", "Telnet", "Safetica", "Sennheiser",
   "Shure", "Sophos", "Synology", "Ubiquiti", "Veeam", "Yamaha", "Yealink", "Yeastar", "Linkus", "Mitel", "HP Poly", "Poly", "Neat",
   "Zoom Rooms", "Google Meet", "Google", "Android", "Apple", "Samsung", "Hikvision", "Dahua", "Bosch",
   "Honeywell", "Genetec", "Avigilon", "Kramer", "Dell", "Dell Technologies", "Hewlett Packard Enterprise", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom", "Chromebook",

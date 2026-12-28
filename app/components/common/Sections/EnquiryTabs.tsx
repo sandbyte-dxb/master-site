@@ -692,7 +692,8 @@ export default function EnquiryTabs({
                     placeholder={data.messagePlaceholder}
                     value={values.message ?? ""}
                     onChange={(e) => set("message", e.target.value)}
-                    className={`${input} resize-y`}
+                    // tallMessageOnPhones: 4 lines of text plus the padding and border (py-3, 1px border)
+                    className={`${input} resize-y ${data.tallMessageOnPhones ? "max-sm:min-h-[calc(4lh+26px)]" : ""}`}
                   />
                 </div>
               </div>
