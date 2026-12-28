@@ -1,12 +1,7 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
-
-// og:url and schema IDs on the live domain; images stay on SITE, where the files are served
-const URL = `${CANONICAL_SITE}/microsoft-sentinel`;
-const IMAGE = `${SITE}/assets/images/microsoft/microsoft-sentinel-mob-banner.jpeg`;
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-sentinel",
@@ -23,47 +18,6 @@ export const page: MicrosoftPageData = {
     imageAlt: "Analyst in front of a wall of security maps and charts"
   },
   jsonLd: [
-    // From the SEO handoff. Its Organization item is the site-wide business entity (printed by the shared layout),
-    // so it is left out here and referenced with businessRef.
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebPage",
-          "@id": `${URL}#webpage`,
-          url: URL,
-          name: "Microsoft Sentinel in Dubai | Cloud SIEM Setup | GS IT",
-          image: IMAGE,
-          mainEntity: { "@id": `${URL}#service` }
-        },
-        {
-          "@type": "Product",
-          "@id": `${URL}#product`,
-          name: "Microsoft Sentinel",
-          brand: { "@type": "Brand", name: "Microsoft" },
-          category: "Cloud SIEM and Security Software",
-          url: URL,
-          image: IMAGE,
-          description: "Microsoft Sentinel provides cloud-based security information and event management, threat detection, investigation and automated response."
-        },
-        {
-          "@type": "Service",
-          "@id": `${URL}#service`,
-          name: "Microsoft Sentinel Services in Dubai",
-          serviceType: "Microsoft Sentinel Implementation and Managed SIEM Services",
-          url: URL,
-          description: "GS IT provides Microsoft Sentinel deployment, security log integration, detection rule configuration, automated response, monitoring and cost optimization services.",
-          image: IMAGE,
-          provider: businessRef,
-          mainEntityOfPage: { "@id": `${URL}#webpage` },
-          isRelatedTo: { "@id": `${URL}#product` },
-          areaServed: [
-            { "@type": "City", name: "Dubai" },
-            { "@type": "Country", name: "United Arab Emirates" }
-          ]
-        }
-      ]
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage"
@@ -91,7 +45,18 @@ export const page: MicrosoftPageData = {
           item: "https://www.gs-it.ae/microsoft-sentinel"
         }
       ]
-    }
+    },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/microsoft-sentinel",
+      name: "Microsoft Sentinel Services in Dubai",
+      alternateName: "Microsoft Sentinel Cloud SIEM",
+      serviceType: "Security Information and Event Management (SIEM)",
+      category: "Microsoft Security Services",
+      description:
+        "GS IT sets up and tunes Microsoft Sentinel in Dubai, designing the log sources, rules and retention for cloud SIEM with threat detection and automated response.",
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+    }),
   ],
   heroPhoto: true, // full-width photo banner (was a framed product shot)
   heroOverlay: true, // white fade on the left, behind the copy
@@ -211,7 +176,7 @@ export const page: MicrosoftPageData = {
             points: [
               "Built-in rule templates mapped to MITRE ATT&CK",
               "Scheduled and near-real-time rules",
-              "User and entity behaviour analytics",
+              "User and entity behavior analytics",
               "Threat intelligence matching in the Defender portal"
             ],
             licence: {
@@ -334,9 +299,9 @@ export const page: MicrosoftPageData = {
       type: "steps",
       data: {
         tag: "How we deliver",
-        heading: "Rolled out in stages\nyour team can absorb",
-        highlightLast: 4,
-        subhead: "Security changes how people work, so every step is tested on a small group before it reaches everyone. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        heading: "Connected in stages,\nwith the cost known first",
+        highlightLast: 5,
+        subhead: "We connect the log sources that matter most first, check the cost and the alerts, then add the rest. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
         data: [
           {
             title: "Scope",
@@ -400,7 +365,7 @@ export const page: MicrosoftPageData = {
           {
             icon: "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect>",
             title: "All Microsoft security products",
-            description: "Compare the full range and what each licence includes.",
+            description: "Compare the full range and what each license includes.",
             link: {
               text: "Learn more",
               href: "/microsoft-365-security"
@@ -441,7 +406,7 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "Do we need Defender XDR or E5 to use Sentinel?",
-        answer: "No. Sentinel works in the Defender portal with or without Defender XDR or a Microsoft 365 E5 licence. With Defender XDR, incidents from both products are joined in one queue."
+        answer: "No. Sentinel works in the Defender portal with or without Defender XDR or a Microsoft 365 E5 license. With Defender XDR, incidents from both products are joined in one queue."
       }
     ]
   },
@@ -477,16 +442,16 @@ export const page: MicrosoftPageData = {
       },
       {
         value: "quote",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Sentinel quote",
-        pickName: "New licences",
-        doneName: "new licences",
+        pickName: "New licenses",
+        doneName: "new licenses",
         modelField: "product"
       },
       {
         value: "renewal",
         label: "Renewal or add users",
-        title: "Renew or change licences",
+        title: "Renew or change licenses",
         pickName: "Renewal or add users",
         doneName: "renewal or add users",
         modelField: "product"

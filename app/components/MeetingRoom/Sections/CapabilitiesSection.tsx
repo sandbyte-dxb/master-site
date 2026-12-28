@@ -84,7 +84,7 @@ export default function CapabilitiesSection({
               {toTitleCase(platformStrip.title)}
             </h2>
 
-            <ul className="grid w-full grid-cols-2 items-center gap-4 min-[576px]:flex min-[576px]:w-auto min-[576px]:flex-wrap min-[576px]:justify-end min-[576px]:gap-x-[clamp(24px,4vw,56px)] max-[1420px]:min-[576px]:w-full max-[1420px]:min-[576px]:justify-start">
+            <ul className="grid w-full grid-cols-2 items-center gap-4 min-[576px]:flex min-[576px]:w-auto min-[576px]:flex-wrap min-[576px]:justify-end min-[576px]:gap-x-[clamp(24px,4vw,35px)] max-[1420px]:min-[576px]:w-full max-[1420px]:min-[576px]:justify-start">
               {platformStrip.platforms.map((platform, i) => (
                 <li key={i} className="flex items-center gap-2.5 min-[576px]:gap-3.5">
                   <Image

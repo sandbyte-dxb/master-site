@@ -76,7 +76,7 @@ function Block({ s }: { s: Section }) {
             data={{
               backgroundImage: s.image,
               mobbanner: s.mobileImage ?? s.image,
-              tag: "",
+              tag: s.tag ?? "",
               heading: s.heading,
               highlightLast: s.highlightLast,
               description: s.text,
@@ -91,6 +91,7 @@ function Block({ s }: { s: Section }) {
             form={s.form}
             formKey="elv_callback"
             descclass="max-w-[63ch]"
+            imageFromLg={s.imageFromLg}
             sectionspace="pt-[calc((100vw-56px)*var(--cta-ratio)+8px)] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]"
           />
         </div>
@@ -128,7 +129,7 @@ export default function ElvService({ page }: { page: ElvPage }) {
           })),
           points: h.points,
         }}
-        descstyle="max-w-[60ch]"
+        descstyle="md:max-w-[47ch] lg:max-w-[60ch]"
         desktopOverlay
         contentWidthLg="57"
       />

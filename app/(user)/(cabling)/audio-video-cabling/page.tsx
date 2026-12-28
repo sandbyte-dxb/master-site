@@ -1,11 +1,18 @@
-import type { Metadata } from "next";
 import AudioVideoCabling from "@/app/components/Cabling/AudioVideoCabling";
-import { canonicalUrl } from "@/app/components/common/site";
+import {
+  audioVideoCablingFaqJsonLd,
+  audioVideoCablingMetadata,
+  audioVideoCablingServiceJsonLd,
+} from "@/app/components/Cabling/AudioVideoCabling/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/audio-video-cabling") },
-};
+export const generateMetadata = audioVideoCablingMetadata;
 
 export default function Page() {
-  return <AudioVideoCabling />;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: audioVideoCablingFaqJsonLd() }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: audioVideoCablingServiceJsonLd() }} />
+      <AudioVideoCabling />
+    </>
+  );
 }

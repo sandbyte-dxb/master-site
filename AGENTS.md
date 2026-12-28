@@ -48,22 +48,38 @@ When a CTA's label is too long to fit on one line in its button, give it a short
 
 Whenever the user gives an SEO task for a page, bring that page's schema in line with these rules too, even if the task doesn't mention schema. Change only the page in the task; never roll this out to other pages unless the user asks.
 
-1. **ProfessionalService: every page has it, except the careers and blog pages.** It comes from `professionalServiceSchema` in `app/components/common/businessSchema.ts`, and the shared layout already prints it (`common/BusinessJsonLd.tsx`). So check that the page shows it exactly once:
+1. **ProfessionalService: every page has it, except blogs, careers, Contact Us and the store pages.** It comes from `professionalServiceSchema` in `app/components/common/seo-schema/businessSchema.ts`, and the shared layout already prints it (`common/BusinessJsonLd.tsx`). So check that the page shows it exactly once:
    - Don't paste the business block from the handoff. Use `businessRef` for `provider`, `publisher` or `about`.
-   - If the page has a business block of its own, remove it and point its references at `businessRef`. If that block has a rating or reviews, ask first.
-   - If the page is under a path in `BUSINESS_SCHEMA_EXCLUDED` (such as `/store`) and isn't a careers or blog page, add `professionalServiceSchema` to that page's own JSON-LD. Leave the shared list as it is.
-2. **FAQ: the FAQPage schema always comes from the visible FAQ**, through `app/components/common/faqSchema.ts`: `withVisibleFaq(blocks, faqData)`, or `mainEntity: faqQuestions(faqData)`. When FAQs are added, edited or removed, change the page's FAQ data and the schema follows.
+   - If the page has a business block of its own, remove it and point its references at `businessRef`. Don't add a rating or reviews (`aggregateRating`, `review`) for the business, even if the handoff has them.
+   - Pages under a path in `BUSINESS_SCHEMA_EXCLUDED` (`/blogs`, `/careers`, `/contact-it-services-dubai`, `/store`) never get the ProfessionalService schema: not from the layout, and not in their own JSON-LD. Keep that list as it is.
+2. **FAQ: the FAQPage schema always comes from the visible FAQ**, through `app/components/common/seo-schema/faqSchema.ts`: `withVisibleFaq(blocks, faqData)`, or `mainEntity: faqQuestions(faqData)`. When FAQs are added, edited or removed, change the page's FAQ data and the schema follows.
    - Never type or paste questions into the schema. If the page has a typed copy, replace it with the helper.
    - If the page shows an FAQ but has no `FAQPage` block, add one with the helper.
    - If the handoff's FAQ schema is worded differently from the visible FAQ, the visible FAQ wins. Say so in the report.
 3. **Check and report.** Open the page and confirm it has one ProfessionalService block, and one FAQPage block with the same questions and answers as the visible FAQ. List both in the status report.
+
+# SEO updates: Service schema
+
+When a page gets a Service schema (with or without an OfferCatalog), build it with the shared helper. Follow this on any branch. Change only the page in the task.
+
+1. **Use `serviceSchema()`** from `app/components/common/seo-schema/serviceSchema.ts`, in the page's SEO file. One Service block per page: if the page has a typed Service block, replace it with the helper.
+2. **Text fields come from the SEO handoff, word for word:** `name`, `alternateName`, `serviceType`, `category`, `description` and `audience`. Don't invent or reword them. If one is missing, ask.
+3. **The helper sets the rest; don't add them by hand.** `url` is the page's live address (`canonicalUrl(path)`), `provider` is `businessRef`, and `areaServed` is Dubai and the UAE. Never add the handoff's inline Organization or business block.
+4. **OfferCatalog offers come from the visible cards**, like the FAQ schema: `catalog: { name, offers: offersFrom(cards, (c) => c.title, (c) => c.desc) }`. Editing, adding, removing or reordering a card then updates the schema.
+   - Pass the card list itself, or find its section with `sectionById(sections, "<id>", path)`. Never pick a section by its position.
+   - ELV pages: set `service.catalog.fromSection` to the section id.
+   - Never type or paste offers into the schema. `offersFrom` strips tags (links, `<br />`) from the card text.
+   - If the handoff's offers are worded differently from the visible cards, the visible cards win. If the handoff lists offers the page doesn't show (or the other way round), don't add or drop cards: put it in NEEDS YOU.
+5. **A Service-only page leaves out `catalog`.** Adding it later shows the OfferCatalog; nothing else changes.
+6. **An empty or missing card section stops the page and the build with an error, on purpose.** Fix the section id or the card list; never add a fallback or a typed list to make it pass.
+7. **Check and report.** Open the page and confirm it has one Service block, with the same offers as the visible cards. List it in the status report.
 
 # SEO updates: images, links, spelling and schema details
 
 Follow these on every page's SEO update, on any branch, together with the other sections of this file.
 
 1. **Share image:** take it from the banner with `bannerShareImage(banner)` from `app/components/common/bannerShareImage.ts` (real width, height, type and the banner alt). Never type its address, size or alt by hand. The WebPage `primaryImageOfPage` and the Service `image` follow the same banner image.
-2. **Share image exceptions:** `/24-7-it-monitoring-noc-dubai`, `/it-outsourcing-dubai` and `/desktop-as-a-service` keep their own `-og.jpg`. On another page that has a dedicated OG file, ask first.
+2. **Share image exceptions:** `/24-7-it-monitoring-noc-dubai`, `/it-outsourcing-dubai`, `/desktop-as-a-service`, `/device-encryption`, `/dlp-solutions` and `/web-application-firewall-dubai` keep their own `-og.jpg`. On another page that has a dedicated OG file, ask first.
 3. **The mobile banner stays JPEG**, because it is also the share image and some platforms don't show WebP previews.
 4. **Banner alt:** one alt for every screen, in `backgroundImageAlt`, even when the handoff names only the mobile or the desktop file. The same alt goes on the share image.
 5. **Check every image by eye.** It must show what its section is about, and its alt must describe what it shows. If the banner or another image was replaced and the handoff alt describes the old picture, write the alt from the new picture and the page's topic, and say so in the report.
@@ -74,8 +90,13 @@ Follow these on every page's SEO update, on any branch, together with the other 
 10. **US spelling on the whole page**, whenever the page is updated, without asking. Code keys such as `licence:` stay as they are. WiFi and Wi-Fi are both intentional.
 11. **Breadcrumb schema** is switched off site-wide (`SHOW_BREADCRUMB_SCHEMA` in `app/components/common/schemaFilter.ts`). Still write the handoff's breadcrumb into the page data, but don't report it as missing and don't switch it on.
 12. **Robots:** the whole site is noindex until go-live. Any new robots setting uses `siteRobots()` from `app/components/common/site`.
-13. **Each page has its own SEO file.** Keep a page's meta title and description, OG/Twitter fields and schema (`jsonLd`, Service details) in a separate SEO file for that page, and have the page import it; the page content stays in its data file. For a component shared by several pages, use one file per page, for example `app/components/CctvEnvironment/seo/<page-slug>.ts` next to `data/<page-slug>.ts`. A component that serves only one page keeps its own `seo.ts`. Apply this from the next page you update; don't move existing pages unless asked.
+13. **Each page has its own SEO file.** Keep a page's meta title and description, OG/Twitter fields and schema (`jsonLd`, Service details) in a separate SEO file for that page, and have the page import it; the page content stays in its data file. For a component shared by several pages, use one file per page, for example `app/components/CctvEnvironment/seo/<page-slug>.ts` next to `data/<page-slug>.ts`. CCTV pages follow `/outdoor-cctv-camera-setup-dubai`: the SEO file exports `pageSeo` (type `EnvPageSeo`), the data file exports `data` (type `EnvPageContent`), and `page.tsx` joins them as `{ ...content, ...pageSeo }`. A component that serves only one page keeps its own `seo.ts`. Apply this from the next page you update; don't move existing pages unless asked.
 14. **Flag what you notice.** If something else on the page looks wrong (a link, schema, alt or content fit), report it as a short point. Don't fix it unless asked.
+15. **Check that the OG image is the same picture as the banners.** Open the desktop banner (`backgroundImage`), the mobile banner (`mobbanner`) and the OG image the page actually prints (`og:image`), and look at them; don't judge from file names.
+   - **Report in NEEDS YOU only when the OG image is a completely different picture** from the banners: another photo, another scene or subject.
+   - **The same picture at a different size or crop is fine.** Don't report differences in pixel size, shape (wide or tall) or crop.
+   - **Pages with their own `-og.jpg`** (see 2): if it's the same picture as the banner, just made at its own OG size, it's fine: don't report it. Report it only when it's a completely different picture.
+   - Name the files in the report. Don't replace or edit any image yourself; the user or the designer fixes it.
 
 # Banner layout: bullets, stat grid and CTAs
 
@@ -99,7 +120,7 @@ All of a page's SEO (head tags and JSON-LD) lives in its own SEO file, and the r
    - Folder with several pages: `app/components/<Folder>/seo/<page-slug>.seo.ts`, for example `app/components/CctvEnvironment/seo/retail-store-cctv-solutions-dubai.seo.ts`. The slug matches the route folder and the data file name.
 2. **What it exports.** `<pageName>Metadata` and `<pageName>JsonLd()`, for example `retailStoreCctvMetadata` and `retailStoreCctvJsonLd`. If the share image needs async work (`bannerShareImage`), export an async function for the metadata instead, and call it from the page's `generateMetadata`.
 3. **What goes where.**
-   - The SEO file: meta title and description, canonical, robots, OG and Twitter tags, the share image with its alt and size, the breadcrumb label, and all schema values and blocks. Page URLs and `@id`s use `canonicalUrl` (live domain), and the FAQPage uses the helper in `common/faqSchema.ts`.
+   - The SEO file: meta title and description, canonical, robots, OG and Twitter tags, the share image with its alt and size, the breadcrumb label, and all schema values and blocks. Page URLs and `@id`s use `canonicalUrl` (live domain), and the FAQPage uses the helper in `common/seo-schema/faqSchema.ts`.
    - The data file: only visible page content, including banner alt text and FAQs.
    - `page.tsx`: no SEO text or schema. It exports the metadata, prints the JSON-LD script and renders `Index`. Export the metadata from `page.tsx`, never from `Index.tsx`: Next.js reads it only from the route.
 4. **Reference.** `app/components/AvProgramming/seo.ts` with `app/(user)/av-programming/page.tsx` shows the structure; it is older, so take its URLs and FAQ schema from the rules here, not from it. For a folder with several pages, see the CCTV retail example in point 1.
@@ -115,15 +136,30 @@ When the user gives a page path (for example `/microsoft-365-migration-service`)
 
 1. **Update only that page.** Find the route under `app/(user)/<path>/page.tsx` and the data/SEO files it imports, and apply the given details there. Don't change other pages.
 2. **Never guess.** Use only the text, values, images and sizes the user gave or that can be read from the repo or the files themselves (for example image width and height). If something is missing or unclear, ask, or mark that item "Not completed" with the reason. Don't invent content, URLs, numbers or alt text.
-3. **Business schema: ProfessionalService only, never on the page itself.** GS IT is described once, as a `ProfessionalService` (a more specific kind of `LocalBusiness`, so it covers both), and the shared layout prints it on every page (`app/components/common/BusinessJsonLd.tsx`).
-   - If the handoff includes a `LocalBusiness` or `ProfessionalService` block, don't add it to the page. Never add a `LocalBusiness` block to a new page.
-   - Where the page's schema mentions the business (`provider`, `publisher`, `about`), point to the shared block with `businessRef` from `app/components/common/businessSchema`. Never copy the name, address or phone into the page.
-   - If an existing page still has a `LocalBusiness` block of its own, ask before removing it.
+3. **Business schema: ProfessionalService only, never on the page itself.** GS IT is described once, as a `ProfessionalService` (a more specific kind of `LocalBusiness`, so it covers both), and the shared layout prints it on every page except the excluded ones in rule 1 above (`app/components/common/BusinessJsonLd.tsx`).
+   - If the handoff includes a `LocalBusiness` or `ProfessionalService` block, don't add it to the page. No page has a `LocalBusiness` block, the home page included; never add one.
+   - Where the page's schema mentions the business (`provider`, `publisher`, `about`), point to the shared block with `businessRef` from `app/components/common/seo-schema/businessSchema`. Never copy the name, address or phone into the page.
+   - If a page still has a `LocalBusiness` block of its own (for example from another branch), remove it.
 4. **Never commit or push.** Leave every change uncommitted; the user commits and pushes.
 5. **Verify before reporting.** Run the checks that apply (at least `npx tsc --noEmit` on the project, and lint on the changed files) and re-read each changed value against the given details.
-6. **End with a status report**, one row per requested item:
-   - **Completed**: done, with the file it's in.
-   - **Not completed**: not done, with the reason (missing detail, unclear, blocked).
-   - **Error**: a check failed, with the error output.
-   - **Verification**: which checks ran and their result.
-   Then one overall line: **Status: Completed** only if every item is completed and every check passed; otherwise **Status: Error** or **Status: Not completed**.
+6. **End with a status report** in the format of "Status report: Done, Needs you, Skipped" below, one line per requested item.
+
+# Status report: Done, Needs you, Skipped
+
+End every content or SEO update (and any other finished task) with this report. Follow this on any branch.
+
+1. **Start with one status line:** `Status: Completed` only if every item is done and every check passed; otherwise `Status: Needs you` or `Status: Error`.
+2. **Then three separate lists, with these icons and headings:**
+   - **✅ DONE**: what was changed, with the file it's in. Include the checks that ran and passed (for example "Type check (0 errors)").
+   - **⚠️ NEEDS YOU**: anything the user must act on or decide, for example:
+     - questions and doubts: anything you aren't 100% sure of, asked instead of guessed;
+     - missing details: text, links, images or sizes the handoff doesn't give;
+     - conflicts: the handoff against the visible page (FAQ, offers, alt text), the handoff against these rules, or two rules against each other. Say which side you followed, or that you waited;
+     - failed checks, with the error output;
+     - items for the SEO or design team (banner bullets, a single CTA, image retouches, partner logos to confirm);
+     - things you noticed but didn't fix;
+     - steps such as restarting the dev server.
+   - **⏸️ SKIPPED**: what was not done, and why.
+3. **Keep the lists apart.** Never put a "needs you" item inside the DONE list or a paragraph. If a list is empty, write it anyway with "nothing" (for example "⚠️ NEEDS YOU: nothing").
+4. **One short line per item**, in plain English. No long explanations.
+5. **Items other rules send to the report** (removed banner bullets, single CTA, rewritten alt text, things you noticed) go in the matching list: removed items in DONE, items for the user or SEO team in NEEDS YOU.

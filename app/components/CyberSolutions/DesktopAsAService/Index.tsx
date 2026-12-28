@@ -6,10 +6,11 @@ import ChoicesSection from "../sections/ChoicesSection";
 import StepsSection from "../sections/StepsSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
-import { desktopAsAService as page } from "./data";
+import type { CyberSolutionPage } from "../types";
 
+// The page joined from ./data.ts (content) and ./seo.ts (meta and schema) by app/(user)/desktop-as-a-service/page.tsx.
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
-const Index = () => (
+const Index = ({ page }: { page: CyberSolutionPage }) => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
     <Hero page={page} />

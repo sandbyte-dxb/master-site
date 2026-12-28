@@ -1,16 +1,14 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/BallroomAvSolutions/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import { ballroomJsonLd, ballroomMetadata } from "@/app/components/BallroomAvSolutions/seo";
 
-export const metadata: Metadata = {
-    alternates: { canonical: canonicalUrl("/ballroom-av-solutions") },
-    title: "Ballroom AV Solutions in Dubai | GS IT",
-    description:
-        "Ballroom AV solutions in Dubai from GS IT: LED screens, projection, zoned speech-first audio and room combining for galas, banquets and formal events.",
-};
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts)
+export const generateMetadata = ballroomMetadata;
 
-const page = async () => {
-    return <Index />;
-};
-
-export default page;
+export default function Page() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ballroomJsonLd() }} />
+      <Index />
+    </>
+  );
+}

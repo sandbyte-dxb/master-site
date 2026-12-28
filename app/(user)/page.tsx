@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import Index from "../components/home/Index";
-import { whatGsitData, faqHeaderData } from "../components/home/data";
+import { faqHeaderData } from "../components/home/data";
 import { SITE, canonicalUrl } from "../components/common/site";
-import { businessNode } from "../components/common/businessSchema";
 
 const title = "IT Solutions Company in Dubai | Complete IT Services | GS IT";
 const description =
@@ -38,21 +37,6 @@ export const metadata: Metadata = {
 const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-        businessNode("LocalBusiness", { withRating: true, extra: { hasOfferCatalog: { "@id": `${SITE}/#services` } } }),
-        {
-            "@type": "OfferCatalog",
-            "@id": `${SITE}/#services`,
-            name: "GS IT Services & Solutions",
-            url: `${SITE}/`,
-            itemListElement: whatGsitData.items.map((service) => ({
-                "@type": "Offer",
-                itemOffered: {
-                    "@type": "Service",
-                    name: service.title,
-                    description: service.description,
-                },
-            })),
-        },
         {
             "@type": "FAQPage",
             "@id": `${SITE}/#faq`,

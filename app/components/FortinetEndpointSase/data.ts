@@ -38,7 +38,7 @@ export const bannerData = {
   ],
   points: [
     { value: "4", desc: "products for devices, data and remote users" },
-    { value: "3 devices", desc: "covered by each FortiSASE user licence" },
+    { value: "3 devices", desc: "covered by each FortiSASE user license" },
     { value: "25", desc: "endpoint packs for FortiClient and FortiEDR" },
   ],
 };
@@ -91,7 +91,7 @@ export const productsData: ProductCardsData = {
       kicker: "Endpoint agent and ZTNA",
       title: "FortiClient",
       lead: "One agent for VPN, zero trust access and endpoint protection, managed centrally from FortiClient EMS.",
-      points: ["SSL and IPsec VPN with multi-factor authentication", "Zero trust access with device posture checks on your FortiGate", "AI-powered next-generation antivirus with the EPP licence", "FortiClient Cloud Sandbox for unknown files", "Software inventory and vulnerability visibility", "EMS management on-premises or in the cloud"],
+      points: ["SSL and IPsec VPN with multi-factor authentication", "Zero trust access with device posture checks on your FortiGate", "AI-powered next-generation antivirus with the EPP license", "FortiClient Cloud Sandbox for unknown files", "Software inventory and vulnerability visibility", "EMS management on-premises or in the cloud"],
       licence: { label: "Licensing", text: "Per endpoint or per user, in VPN/ZTNA or EPP/APT editions, sold in 25-endpoint packs on annual or multi-year terms." },
       link: { text: "Learn more", href: store("forticlient") },
       enquire: { text: "Ask about it", href: enq("quote", { model: "FortiClient", src: "Product: FortiClient" }) },
@@ -103,7 +103,7 @@ export const productsData: ProductCardsData = {
       kicker: "Endpoint detection and response",
       title: "FortiEDR",
       lead: "Stops threats at the moment of execution and contains them automatically, on workstations, servers and OT systems.",
-      points: ["Behavioural protection that blocks threats before damage is done", "Automated containment and remediation after a detection", "Asset discovery and attack surface reduction", "Covers current and legacy operating systems, including OT", "Cloud, hybrid or on-premises management", "Optional managed detection and response from Fortinet"],
+      points: ["Behavioral protection that blocks threats before damage is done", "Automated containment and remediation after a detection", "Asset discovery and attack surface reduction", "Covers current and legacy operating systems, including OT", "Cloud, hybrid or on-premises management", "Optional managed detection and response from Fortinet"],
       licence: { label: "Licensing", text: "Per endpoint in packs of 25. Choose Discover and Protect, or Discover, Protect and Respond, with optional XDR and managed detection and response." },
       link: { text: "Learn more", href: store("fortiedr") },
       enquire: { text: "Ask about it", href: enq("quote", { model: "FortiEDR", src: "Product: FortiEDR" }) },
@@ -115,7 +115,7 @@ export const productsData: ProductCardsData = {
       kicker: "Data loss prevention",
       title: "FortiDLP",
       lead: "Tracks sensitive data from where it starts to where it goes, and stops it leaving through cloud drives, personal accounts or GenAI tools.",
-      points: ["Lightweight agent that protects data on and off the network", "Insider risk detection that scores high-risk activity chains", "Visibility of sanctioned and unsanctioned SaaS and GenAI apps", "Lets staff use public GenAI tools without leaking data", "Coaches users in the moment, with acknowledgements or blocks", "Detections mapped to the MITRE insider threat knowledge base"],
+      points: ["Lightweight agent that protects data on and off the network", "Insider risk detection that scores high-risk activity chains", "Visibility of sanctioned and unsanctioned SaaS and GenAI apps", "Lets staff use public GenAI tools without leaking data", "Coaches users in the moment, with acknowledgments or blocks", "Detections mapped to the MITRE insider threat knowledge base"],
       licence: { label: "Licensing", text: "Cloud-delivered subscription with a lightweight agent on each endpoint. We confirm sizing and term in your quote." },
       link: { text: "Learn more", href: store("fortidlp") },
       enquire: { text: "Ask about it", href: enq("quote", { model: "FortiDLP", src: "Product: FortiDLP" }) },
@@ -136,10 +136,10 @@ export const productsData: ProductCardsData = {
 };
 
 export const supportData: OptionCardsData = {
-  tag: "Licences and support",
+  tag: "Licenses and support",
   heading: "Sized to your users\n and endpoints",
   highlightLast: 2,
-  subhead: "Each product is licensed differently. We size every licence from your user and device counts, so you pay for what you use.",
+  subhead: "Each product is licensed differently. We size every license from your user and device counts, so you pay for what you use.",
   columns: 4,
   data: [
     {
@@ -164,7 +164,7 @@ export const supportData: OptionCardsData = {
     },
   ],
   buttons: [
-    primary("Renew a licence", enq("renewal", { src: "Support: Renew a licence" })),
+    primary("Renew a license", enq("renewal", { src: "Support: Renew a license" })),
     outline("Add users or devices", enq("expand", { src: "Support: Add users or devices" })),
   ],
 };
@@ -183,7 +183,7 @@ export const useCasesData: FeatureGridData = {
     {
       icon: "<path d=\"M3 11l9-7 9 7v9H3z\"/><path d=\"M9 20v-6h6v6\"/>",
       title: "Hybrid and remote work",
-      description: "FortiSASE gives home and travelling staff the same protection as the office.",
+      description: "FortiSASE gives home and traveling staff the same protection as the office.",
     },
     {
       icon: "<rect x=\"5\" y=\"10\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
@@ -215,7 +215,7 @@ export const howData = {
   subhead: "Each product protects a different layer. Together they share what they see, so one alert can trigger action everywhere.",
   data: [
     { title: "Device checked", text: "FortiClient reports patch level and protection status before the user connects." },
-    { title: "Threats stopped", text: "FortiEDR blocks malicious behaviour at execution and contains the device." },
+    { title: "Threats stopped", text: "FortiEDR blocks malicious behavior at execution and contains the device." },
     { title: "Data protected", text: "FortiDLP watches sensitive files and stops them leaving through the wrong channel." },
     { title: "Traffic inspected", text: "FortiSASE secures internet, SaaS and private app access in the cloud." },
     { title: "One record", text: "Logs flow into your FortiGate and FortiAnalyzer for a single view." },
@@ -229,10 +229,10 @@ export const procedureData = {
   subhead: "New agents touch every laptop, so we pilot first and roll out in stages.",
   data: [
     { title: "Assess", text: "Endpoints, remote users, sensitive data and the risks that matter most." },
-    { title: "Design", text: "Products, licence sizes and policies in one proposal." },
+    { title: "Design", text: "Products, license sizes and policies in one proposal." },
     { title: "Pilot", text: "A small group first, with policies tuned before wider roll-out." },
     { title: "Roll out", text: "Agents deployed in phases, starting in monitor mode where it applies." },
-    { title: "Support", text: "Monitoring, updates, policy changes and licence renewal tracking." },
+    { title: "Support", text: "Monitoring, updates, policy changes and license renewal tracking." },
   ],
 };
 
@@ -243,7 +243,7 @@ export const faqHeaderData = {
   faqData: [
     {
       question: "What is the difference between FortiClient and FortiEDR?",
-      answer: "FortiClient with the EPP licence is your everyday endpoint protection: antivirus, sandboxing, VPN and zero trust access in one agent. FortiEDR adds detection and response, so it can stop an attack that is already running, contain the device and remediate the damage. Many organisations run both.",
+      answer: "FortiClient with the EPP license is your everyday endpoint protection: antivirus, sandboxing, VPN and zero trust access in one agent. FortiEDR adds detection and response, so it can stop an attack that is already running, contain the device and remediate the damage. Many organizations run both.",
     },
     {
       question: "Do we need FortiSASE if we already have a FortiGate VPN?",
@@ -251,7 +251,7 @@ export const faqHeaderData = {
     },
     {
       question: "How is FortiSASE licensed?",
-      answer: "Per user, in Standard, Advanced or Comprehensive editions, with pricing bands from 50 users upward. Each user licence covers up to 3 devices. Advanced and Comprehensive add digital experience monitoring, and Comprehensive adds NOC and SOC integrations.",
+      answer: "Per user, in Standard, Advanced or Comprehensive editions, with pricing bands from 50 users upward. Each user license covers up to 3 devices. Advanced and Comprehensive add digital experience monitoring, and Comprehensive adds NOC and SOC integrations.",
     },
     {
       question: "How is FortiEDR licensed?",
@@ -259,7 +259,7 @@ export const faqHeaderData = {
     },
     {
       question: "Does FortiDLP block ChatGPT and other GenAI tools?",
-      answer: "It does not have to. FortiDLP lets your staff use public GenAI tools while watching what data goes into them, so it can warn, ask for acknowledgement or block when sensitive information is involved.",
+      answer: "It does not have to. FortiDLP lets your staff use public GenAI tools while watching what data goes into them, so it can warn, ask for acknowledgment or block when sensitive information is involved.",
     },
     {
       question: "Does FortiClient work with our FortiGate?",
@@ -267,7 +267,7 @@ export const faqHeaderData = {
     },
     {
       question: "Do you design, deploy and support it?",
-      answer: "Yes. GS IT is a Fortinet Authorized Partner. We assess your devices, data and remote access, run a pilot, roll out in phases and support the platform after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+      answer: "Yes. GS IT is a Fortinet Authorized Partner. We assess your devices, data and remote access, run a pilot, roll out in phases and support the platform after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
     },
   ],
 };
@@ -279,15 +279,15 @@ export const enquiryData: EnquiryTabsData = {
   highlightLast: 3,
   steps: [
     "Tell us your users, devices, directory and the risk you need to close.",
-    "We match the products, licence sizes and policies to it.",
+    "We match the products, license sizes and policies to it.",
     "You get a proposal with the design, bill of materials, timeline and quote.",
   ],
-  note: "Clicked Ask about it on a product, or one of the licence buttons? The form is already filled in with what you picked.",
+  note: "Clicked Ask about it on a product, or one of the license buttons? The form is already filled in with what you picked.",
   legend: "What do you need?",
   tabs: [
     { value: "quote", label: "New deployment", title: "Request an endpoint or SASE quote", pickName: "New deployment", doneName: "endpoint or SASE quote", modelField: "model" },
-    { value: "expand", label: "Add users or devices", title: "Add users or devices", pickName: "Add users or devices", doneName: "licence expansion", modelField: "model" },
-    { value: "renewal", label: "Licence renewal", title: "Renew your licence", pickName: "Licence renewal", doneName: "licence renewal", modelField: "model" },
+    { value: "expand", label: "Add users or devices", title: "Add users or devices", pickName: "Add users or devices", doneName: "license expansion", modelField: "model" },
+    { value: "renewal", label: "License renewal", title: "Renew your license", pickName: "License renewal", doneName: "license renewal", modelField: "model" },
   ],
   fields: [
     { name: "model", label: "Product", type: "select", show: ["quote", "expand", "renewal"], full: true, empty: "Not sure, help me choose", options: ["FortiClient", "FortiEDR", "FortiDLP", "FortiSASE", "Several of these"] },
@@ -295,8 +295,8 @@ export const enquiryData: EnquiryTabsData = {
     { name: "devices", label: "Number of devices", type: "number", show: ["quote", "expand"], placeholder: "e.g. 500" },
     { name: "directory", label: "Identity provider", type: "select", show: ["quote"], empty: "Not sure", options: ["Active Directory", "Microsoft Entra ID", "Both", "LDAP or other", "None yet"] },
     { name: "fortigate_on_site", label: "FortiGate on site?", type: "select", show: ["quote"], empty: "Not sure", options: ["Yes", "No", "Planning one"] },
-    { name: "serial_numbers", label: "Serial or licence number(s)", type: "text", show: ["expand", "renewal"], placeholder: "e.g. FAC-VM…" },
-    { name: "support_expiry", label: "Current licence expiry", type: "month", show: ["renewal"] },
+    { name: "serial_numbers", label: "Serial or license number(s)", type: "text", show: ["expand", "renewal"], placeholder: "e.g. FAC-VM…" },
+    { name: "support_expiry", label: "Current license expiry", type: "month", show: ["renewal"] },
     { name: "term", label: "Term", type: "select", show: ["quote", "expand", "renewal"], empty: "Not sure yet", options: ["1 year", "3 years", "5 years"] },
   ],
   detailsTitle: "Your details",

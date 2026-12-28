@@ -38,7 +38,7 @@ export default function Pricing({ data }: { data: PricingSectionData }) {
               </p>
               <div className="flex flex-col gap-4">
                 <h3 className="text-24-medium leading-[1.5] text-primary">{title}</h3>
-                <p className="text-[clamp(16px,0.97vw,18px)] leading-[26px] text-[#A9A9A9]">
+                <p className="text-18 leading-[26px] text-[#A9A9A9]">
                   {description}
                 </p>
               </div>

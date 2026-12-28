@@ -49,7 +49,7 @@ export const oceanstorDorado3000: LogitechProductData = {
       { icon: stIcons.segments, title: "Data protection", description: "Snapshots, clones, CDP, replication and metro." },
       { icon: stIcons.chart, title: "File locking", description: "HyperLock WORM keeps protected copies unchanged." },
       { icon: stIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
@@ -109,10 +109,10 @@ export const oceanstorDorado3000: LogitechProductData = {
     heading: "OceanStor Dorado 3000\n questions answered",
     highlightLast: 2,
     faqData: [
-      { question: "Who is the OceanStor Dorado 3000 for?", answer: "SMEs and branch data centres that want one all-flash system for databases, VMs and files. We confirm the model after reviewing your capacity, workloads and growth." },
+      { question: "Who is the OceanStor Dorado 3000 for?", answer: "SMEs and branch data centers that want one all-flash system for databases, VMs and files. We confirm the model after reviewing your capacity, workloads and growth." },
       { question: "Is the OceanStor Dorado 3000 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing storage?", answer: "Yes, from Huawei or another brand. We plan the migration around your applications, move the data and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor Dorado 3000, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor Dorado 3000, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
       { question: "Do you migrate data from our current storage?", answer: "Yes, from Huawei or another brand. We plan the migration around your applications, move the data and cut over outside working hours." },
     ],
   },

@@ -1,21 +1,21 @@
 import { FOUNDED_YEAR, portfolioData } from "@/app/components/common/data";
 // Mobile banner, imported so its size is known at build time: it is also the page's og:image / twitter:image (see page.tsx)
-import bannerMobImage from "@/public/assets/images/cybersecurity/bannermob3.jpeg";
+import bannerMobImage from "@/public/assets/images/cybersecurity/cybersecurity-banner.jpeg";
 export { bannerMobImage };
 
 export const bannerData = {
   tag: `Cybersecurity Solutions in Dubai & UAE · Since ${FOUNDED_YEAR}`,
   heading: "Cybersecurity Services in \n Dubai for Growing Businesses",
   highlightLast: 4,
-  description: "Stay ahead of threats with GS IT. As a trusted cybersecurity solutions provider, we secure your UAE business with reliable services customized to your specific risk profiles.",
-  backgroundImage: "/assets/images/cybersecurity/banner.jpeg",
-  backgroundImageAlt: "Hands typing on a laptop below a glowing shield and padlock icon",
+  description: "Stay ahead of threats with GS IT. As a trusted cybersecurity solutions provider, we secure your UAE business with reliable services customized to your specific risk profile.",
+  backgroundImage: bannerMobImage.src,
+  backgroundImageAlt: "Engineer in glasses studying a monitor with a hand on the chin, with colleagues working at computers in an office behind",
   mobbanner: bannerMobImage.src,
-  mobbannerAlt: "Hands typing on a laptop below a glowing shield and padlock icon",
+  mobbannerAlt: "Engineer in glasses studying a monitor with a hand on the chin, with colleagues working at computers in an office behind",
   points:[
    { value:`${portfolioData.years}+`, desc:"Years securing UAE businesses"},
    { value:"15+", desc:"Certified security engineers"},
-   { value:"100+", desc:"Cybersecurity solutions deployed"},
+   { value:"100+", desc:"Cybersecurity projects delivered"},
    { value:"24/7", desc:"Remote support & SOC option"}
   ],
   buttons: [
@@ -51,7 +51,7 @@ StatCard : [
   {
     stat: "14",
     statSuffix: "Days Median",
-    title: "Of hidden attacker access to your systems",
+    title: "Of hidden attacker access before detection",
     description:
       "According to Mandiant’s M-Trends 2026, the global median is 14 days, long enough to copy or encrypt business data.",
   },
@@ -60,7 +60,7 @@ StatCard : [
     statSuffix: "",
     title: "Average cost of a data breach in the Middle East",
     description:
-      "With a regional average of $8 million in IBM’s 2026 report, the aftermath of a breach always costs more than prevention.",
+      "With a regional average of $8 million in IBM’s 2026 report, the aftermath of a breach can cost far more than prevention.",
   },
 ]
 };
@@ -137,7 +137,7 @@ export const businessData = {
   tag: "Business Resilience",
   heading: "Recover as \n Well as You Defend",
   highlightLast: 4,
-  subhead: "Security is not just about stopping attacks, it is also about making sure your business can get back up quickly when the unexpected happens.",
+  subhead: "Security also means getting your business running again quickly when the unexpected happens.",
   table: [
    {
     icon: "Route",
@@ -160,7 +160,7 @@ export const businessData = {
    {
     icon: "FileLock",
     title: "Audit-Ready Compliance",
-    description: "Regular audits against UAE regulations and global frameworks find gaps before auditors do.",
+    description: "Regular internal reviews against UAE regulations and global frameworks find gaps before auditors do.",
     href: "",
   },
 ],
@@ -253,8 +253,8 @@ export const partnersHeaderData = {
   };
    export const ctabannermData = {
     // Own files: cta.jpeg / mobcta.jpg are also the fallback CTA for the other cyber security pages
-    backgroundImage: "/assets/images/cybersecurity/cyber-security-solutions-cta-banner.webp",
-  mobbanner: "/assets/images/cybersecurity/cyber-security-solutions-cta-mob.jpeg",
+    backgroundImage: "/assets/images/cybersecurity/cybersecurity-cta-banner.webp",
+  mobbanner: "/assets/images/cybersecurity/cybersecurity-cta-mob.jpeg",
   tag: "Get expert recommendations",
   heading: "Secure Your Business with GS IT. \n Talk to a Cybersecurity Expert Today. ",
   highlightLast: 13,

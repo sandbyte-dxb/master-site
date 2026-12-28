@@ -50,9 +50,9 @@ function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {
           )}
         </div>
       ) : null}
-      {c.partner && (
+      {/* {c.partner && (
         <span className={`self-start rounded-full px-3 py-0.5 text-[12px] ${d ? "bg-white/14 text-white" : "bg-[#eaf1fd] text-primary"}`}>{c.partner}</span>
-      )}
+      )} */}
       <Title
         className={`flex items-center gap-3 text-20 font-medium leading-[1.35] tracking-[-0.03em] lg:text-[22px] ${d ? "text-white" : "text-primary"} ${
           c.iconInline ? "border-b pb-4 " + (d ? "border-white/16" : "border-[#e3e8f0]") : ""
@@ -120,17 +120,43 @@ function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {
             </Link>
           );
         })()}
-      {c.button && (
-        <Link
-          href={c.button.href}
-          className={`group/more mt-auto inline-flex items-center gap-2 self-start rounded-full border px-5 py-2.5 text-16 font-medium transition-colors duration-300 ${
-            d ? "border-white bg-white text-primary hover:bg-white/90" : "border-primary bg-white text-primary hover:bg-primary hover:text-white"
-          }`}
-        >
-          {c.button.text}
-          <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
-        </Link>
+      {c.chips && (
+        <div className="flex flex-wrap gap-2">
+          {c.chips.map((l) => (
+            <Link
+              key={l.href}
+              href={l.href}
+              className={`rounded-full border px-3.5 py-1.5 text-[14px] transition-colors duration-300 ${
+                d ? "border-white/30 text-white hover:bg-white/10" : "border-[#d3d3d3] bg-white text-primary hover:border-primary hover:bg-[#eef5ff]"
+              }`}
+            >
+              {l.text}
+            </Link>
+          ))}
+        </div>
       )}
+      {c.button &&
+        (() => {
+          const cls = `group/more mt-auto inline-flex items-center gap-2 self-start rounded-full border px-5 py-2.5 text-16 font-medium transition-colors duration-300 ${
+            d ? "border-white bg-white text-primary hover:bg-white/90" : "border-primary bg-white text-primary hover:bg-primary hover:text-white"
+          }`;
+          const inner = (
+            <>
+              {c.button.text}
+              <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
+            </>
+          );
+          // hideUrl on a same-page "#…" target: a button, so no address shows on hover
+          return c.button.hideUrl && c.button.href.startsWith("#") && c.button.href.length > 1 ? (
+            <HashButton href={c.button.href} className={cls}>
+              {inner}
+            </HashButton>
+          ) : (
+            <Link href={c.button.href} className={cls}>
+              {inner}
+            </Link>
+          );
+        })()}
       {c.buttons && (
         <div className="mt-auto grid gap-3 pt-2">
           {c.buttons.map((b) => (

@@ -64,6 +64,10 @@ export default function Testimonials({ data, header }: TestimonialsProps) {
           }}
           onSlideChange={sync}
           onResize={sync}
+          // Auto-scroll when there are more cards than fit: one card every 4s, back to the first after the last,
+          // paused while the pointer is over the cards. When every card fits, Swiper locks the row and nothing moves.
+          autoplay={{ delay: 4000, disableOnInteraction: false, pauseOnMouseEnter: true }}
+          rewind
           slidesPerView={1}
           spaceBetween={24}
           breakpoints={{

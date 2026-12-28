@@ -1,13 +1,16 @@
-import type { Metadata } from "next";
-import Index from "../../components/PodcastRoomSolutions/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import Index from "@/app/components/PodcastRoomSolutions/Index";
+import { podcastRoomJsonLd, podcastRoomMetadata } from "@/app/components/PodcastRoomSolutions/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/podcast-room-av-solutions") },
-};
+// Head tags and JSON-LD come from the page's SEO file (app/components/PodcastRoomSolutions/seo.ts).
+export const generateMetadata = podcastRoomMetadata;
 
-const page = async () => {
-    return <Index />;
+const page = () => {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: podcastRoomJsonLd() }} />
+      <Index />
+    </>
+  );
 };
 
 export default page;

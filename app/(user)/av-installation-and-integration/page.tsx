@@ -3,8 +3,8 @@ import Index from "@/app/components/AvInstallationIntegration/Index";
 import rawData from "@/app/components/AvInstallationIntegration/data.json";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { avInstallationService } from "@/app/components/AvInstallationIntegration/seo";
 
 // Same data the page renders ({years}-style tokens filled), so the schema matches what visitors see
 const data = fillPortfolio(rawData);
@@ -46,27 +46,8 @@ export const metadata: Metadata = {
   },
 };
 
-// LocalBusiness, Service and FAQPage, as in the SEO handoff. The FAQ comes from the visible FAQ, so the two cannot drift.
-const areaServed = [
-    { "@type": "City", name: "Dubai" },
-    { "@type": "Country", name: "United Arab Emirates" },
-];
+// FAQPage (the business block is the shared ProfessionalService from the layout). The FAQ comes from the visible FAQ, so the two cannot drift.
 const jsonLd = [
-    businessSchema("LocalBusiness"),
-    {
-        "@context": "https://schema.org",
-        "@type": "Service",
-        "@id": `${URL}#service`,
-        name: "AV Installation & Integration Services in Dubai",
-        alternateName: "Audio Visual Installation and Integration",
-        serviceType: "AV Installation and Integration",
-        category: "Audio Visual Installation and Integration Services",
-        url: URL,
-        description:
-            "GS IT provides professional AV installation and integration services in Dubai, covering equipment mounting, interior modifications, structured cabling, device connectivity, signal routing, audio processing, control system programming, meeting platform integration, testing and handover.",
-        provider: businessRef,
-        areaServed,
-    },
     {
         "@context": "https://schema.org",
         "@type": "FAQPage",
@@ -79,6 +60,8 @@ const jsonLd = [
             acceptedAnswer: { "@type": "Answer", text: f.answer },
         })),
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc
+    avInstallationService,
 ];
 
 const page = () => (

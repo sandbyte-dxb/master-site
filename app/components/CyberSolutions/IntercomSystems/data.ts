@@ -2,7 +2,6 @@
 import type { CyberSolutionPage } from "../types";
 import { SITE, CANONICAL_SITE as LIVE } from "@/app/components/common/site";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 import { CONTACTS, ROBOTS } from "../shared/it-infrastructure-shared";
 
 const FORM = "#intercom-enquiry";
@@ -20,6 +19,7 @@ const ROUTES = {
   vist: "/visitor-management-system",
   accessControl: "/access-control-systems",
   cabling: "/structured-cabling-company",
+  amc: "/it-amc-dubai",
 } as const;
 
 const TITLE = "Intercom Systems in Dubai | Video Door Entry | GS IT";
@@ -60,18 +60,13 @@ export const intercomSystems: CyberSolutionPage = {
     description:
       "Know who is at the door before it opens. As trusted intercom service providers in the UAE, GS IT delivers end-to-end audio and video entry setups for commercial buildings, residences, and gated sites.",
     buttons: [
-      { text: "Book a site survey", href: FORM, outline: false, hideUrl: true },
-      {
-        text: "See intercom types",
-        href: "#intercom-types",
-        outline: true,
-        hideUrl: true,
-      },
+      { text: "See intercom types", href: "#intercom-types", outline: false, hideUrl: true },
+      { text: "Book a site survey", href: FORM, outline: true, hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "working in the UAE" },
       { value: `${portfolioFormatted.clients}+`, desc: "clients served" },
-      { value: `${portfolioData.employees}+`, desc: "in-house specialists" },
+      { value: `${portfolioData.employees}+`, desc: "experts across all domains" },
       { value: "One partner", desc: "intercom, access control and CCTV" },
     ],
     image: {
@@ -88,45 +83,45 @@ export const intercomSystems: CyberSolutionPage = {
       type: "problems",
       head: {
         tag: "Why Design Matters",
-        heading: "Entry Weak Points &\nHow We Resolve Them",
+        heading: "Entrance Problems\nResolved Through Careful Planning",
         highlightLast: 4,
         subhead:
-          "Most intercom complaints come from poor camera placement, weak cabling or calls that go unanswered. Our intercom solutions address these issues at the design stage.",
+          "Poor camera placement, background noise and unanswered calls often affect how well an intercom performs. Our intercom solutions address these issues at the design stage.",
       },
       problemLabel: "Common issue",
       solutionLabel: "How we design it",
       rows: [
         {
           problem: {
-            title: "Seeing the Visitor",
-            text: "Sun behind the visitor turns the face into a silhouette.",
+            title: "Limited Visitor Visibility",
+            text: "Strong sunlight behind visitors hides their faces on screen.",
           },
           solution: {
-            text: "Camera height and angle are planned for the entrance, with backlight compensation checked in daylight and after dark.",
+            text: "Camera height and angle are planned for the entrance, with backlight compensation checked at different times of day.",
           },
         },
         {
           problem: {
-            title: "Hearing the Visitor",
-            text: "Traffic and wind drown out the conversation.",
+            title: "Excessive Entrance Noise",
+            text: "Traffic and wind noise make visitors difficult to hear.",
           },
           solution: {
-            text: "Door stations with noise and echo cancellation keep voices clear, and speaker volume is tuned during commissioning.",
+            text: "Door stations with noise and echo cancellation help keep voices clear, and speaker volume is tuned during commissioning.",
           },
         },
         {
           problem: {
-            title: "Reaching Someone",
+            title: "Unanswered Calls",
             text: "The call rings an empty reception desk.",
           },
           solution: {
-            text: "Unanswered calls move to a second desk, the guard room or a mobile phone after a set time.",
+            text: "Unanswered calls move to a second desk, the guard room or, on supported systems, a mobile phone after a set time.",
           },
         },
         {
           problem: {
-            title: "Opening the Door",
-            text: "Staff answer the call, then walk over to open the door.",
+            title: "Delayed Door Release",
+            text: "Visitors wait while staff leave their desks to open the door.",
           },
           solution: {
             text: "Whoever takes the call can release that door or gate from the same screen or handset.",
@@ -134,8 +129,8 @@ export const intercomSystems: CyberSolutionPage = {
         },
         {
           problem: {
-            title: "Lasting Outdoors",
-            text: "Heat, dust and humidity wear out panels made for indoor use.",
+            title: "Outdoor Panel Damage",
+            text: "Heat, dust and humidity damage panels made for indoor use.",
           },
           solution: {
             text: "Outdoor stations are specified for UAE conditions, with rain hoods or recessed mounting where needed.",
@@ -148,8 +143,8 @@ export const intercomSystems: CyberSolutionPage = {
       type: "choices",
       head: {
         tag: "Where We Install",
-        heading: "Intercoms by\nProperty Type",
-        highlightLast: 2,
+        heading: "Intercom Types for\nDifferent Properties & Entrances",
+        highlightLast: 4,
         subhead:
           "An intercom in Dubai for a single villa gate needs very different equipment from one serving a 30-floor tower. Start with the setup closest to your property.",
       },
@@ -166,7 +161,7 @@ export const intercomSystems: CyberSolutionPage = {
               },
               title: "Office Intercom Systems",
               text: {
-                text: "Reception, server room and rear door calls reach the right person.",
+                text: "Reception, server room and rear door calls reach the right staff.",
               },
               link: { text: "Plan this system", href: FORM, hideUrl: true },
             },
@@ -221,7 +216,7 @@ export const intercomSystems: CyberSolutionPage = {
               icon: "ArrowUpDown",
               title: "Elevator Intercom Systems",
               description:
-                "A hands-free call point in the lift car connects passengers to a staffed desk.",
+                "A hands-free call point in the elevator connects passengers to a staffed desk.",
             },
             {
               icon: "Warehouse",
@@ -289,8 +284,8 @@ export const intercomSystems: CyberSolutionPage = {
           label: "Wireless Intercom",
           cells: [
             "Small sites and finished interiors",
-            "Power only; signal over Wi-Fi or radio",
-            "Quick to fit. Walls and interference limit range, which makes it a fit for sites with few doors.",
+            "Power and any lock wiring; signal over Wi-Fi or radio",
+            "Installs quickly and suits sites with few doors, though walls and interference can limit its range.",
           ],
         },
       ],
@@ -298,7 +293,7 @@ export const intercomSystems: CyberSolutionPage = {
         {
           kind: "band",
           title: "Replacing an older intercom in Dubai?",
-          text: "Tell us what is installed now and an engineer will recommend a suitable option.",
+          text: "Share details of your current system and an engineer will recommend a suitable option.",
           buttons: [
             { text: "Ask which system fits", href: FORM, hideUrl: true },
           ],
@@ -313,7 +308,7 @@ export const intercomSystems: CyberSolutionPage = {
         heading: "Call Routing\n& Door Release",
         highlightLast: 3,
         subhead:
-          "The diagram follows a visitor's call from the entrance panel to the person on duty, and then to the lock they release.",
+          "Planned call routing connects visitors with staff or residents, who can confirm their identity before releasing the door.",
       },
       columns: 3,
       groups: [
@@ -322,13 +317,13 @@ export const intercomSystems: CyberSolutionPage = {
             {
               icon: "DoorOpen",
               iconInline: true,
-              title: "A visitor calls from",
+              title: "Calls Come From",
               checks: [
                 { text: "Lobby or Reception Panel" },
                 { text: "Villa or Compound Gate" },
                 { text: "Car Park Barrier" },
                 { text: "Loading Bay" },
-                { text: "Lift Car" },
+                { text: "Elevator" },
               ],
             },
             {
@@ -336,13 +331,13 @@ export const intercomSystems: CyberSolutionPage = {
               dark: true,
               title: "Intercom Platform & Network",
               text: {
-                text: "Routes each call, passes it on when nobody answers and controls who can open which door. Call history is logged for later review.",
+                text: "Routes each call, passes it on when nobody answers and controls who can open which door. Networked systems also log call history for later review.",
               },
             },
             {
               icon: "MonitorSmartphone",
               iconInline: true,
-              title: "Your team answers on",
+              title: "Calls Are Answered On",
               checks: [
                 { text: "Indoor Wall Screen" },
                 { text: "Reception Desk Phone" },
@@ -358,7 +353,7 @@ export const intercomSystems: CyberSolutionPage = {
         {
           kind: "note",
           icon: "LockOpen",
-          title: "Door release",
+          title: "Door Release:",
           text: {
             text: "Once the caller is approved, the lock, gate or barrier opens from the same device that answered. Magnetic locks, electric strikes and barrier controllers are wired in and tested during installation. Entry points, answering devices and door release are confirmed for your building during design; app and phone answering depend on the system chosen.",
           },
@@ -370,7 +365,7 @@ export const intercomSystems: CyberSolutionPage = {
       type: "grid",
       head: {
         tag: "Integration",
-        heading: "Connected to the\nRest of Your Security",
+        heading: "Intercoms Connected to\nYour Wider Building Systems",
         highlightLast: 4,
         subhead:
           "We plan each intercom system in Dubai with the access control, cameras and phones on site, letting your team answer and admit visitors from fewer screens.",
@@ -381,7 +376,7 @@ export const intercomSystems: CyberSolutionPage = {
           icon: "IdCard",
           title: "Access Control",
           description:
-            "Staff enter with cards, PINs or biometrics while visitors are let in through the intercom, and both appear in the same entry record.",
+            "Staff enter with cards, PINs or biometrics and visitors through the intercom, with both in one entry record on compatible systems.",
           link: { text: "Access control systems", href: ROUTES.accessControl },
         },
         {
@@ -406,9 +401,9 @@ export const intercomSystems: CyberSolutionPage = {
         },
         {
           icon: "ArrowUpDown",
-          title: "Lift Control",
+          title: "Elevator Control",
           description:
-            "When a visitor is approved, compatible lifts can be sent to the lobby and limited to the floor that visitor is going to.",
+            "When a visitor is approved, compatible elevators can be sent to the lobby and limited to the floor that visitor is going to.",
         },
         {
           icon: "Monitor",
@@ -420,7 +415,7 @@ export const intercomSystems: CyberSolutionPage = {
       after: [
         {
           kind: "links",
-          title: "Related services",
+          title: "Related Services",
           columns: 3,
           plainFirst: true,
           items: [
@@ -430,13 +425,13 @@ export const intercomSystems: CyberSolutionPage = {
               href: ROUTES.bio,
             },
             {
-              title: "ELV systems in Dubai",
+              title: "ELV Systems in Dubai",
               text: "Low-voltage systems planned as one project",
               href: ROUTES.elv,
             },
             {
               title: "Visitor Management Systems",
-              text: "Quick check-in and clear visitor logs.",
+              text: "Quick check-in and clear visitor logs",
               href: ROUTES.vist,
             },
           ],
@@ -473,7 +468,7 @@ export const intercomSystems: CyberSolutionPage = {
         {
           title: "Site Survey",
           text: "We visit every entrance, test existing cable and note lighting, door hardware and who should answer.",
-          receive: { label: "Output", text: "Door-by-door requirements" },
+          receive: { label: "Output", text: "Requirements for each entrance" },
         },
         {
           title: "System Design",
@@ -500,7 +495,7 @@ export const intercomSystems: CyberSolutionPage = {
         },
         {
           title: "Training & Handover",
-          text: "Your team learns to answer calls, open doors and add or remove users before the system goes live.",
+          text: "Your team learns to answer calls, open doors and manage user access before going live.",
           receive: { label: "Output", text: "Documented system ready for use" },
           highlight: true,
         },
@@ -508,11 +503,11 @@ export const intercomSystems: CyberSolutionPage = {
       after: [
         {
           kind: "band",
-          title: "Need cover after handover?",
+          title: "Need ongoing intercom support?",
           text: "Intercoms can be included in our annual maintenance contract.",
           buttons: [
             { text: "Book a site survey", href: FORM, hideUrl: true },
-            { text: "IT AMC Dubai", href: ROUTES.vist, outline: true },
+            { text: "See maintenance contracts", href: "/it-amc-dubai", outline: true },
           ],
         },
       ],
@@ -522,10 +517,10 @@ export const intercomSystems: CyberSolutionPage = {
       type: "grid",
       head: {
         tag: "Why GS IT",
-        heading: "One Team for\nthe Whole Entrance",
-        highlightLast: 3,
+        heading: "Intercom Systems Backed by\nIT & Security Expertise",
+        highlightLast: 4,
         subhead:
-          "As an intercom system supplier in Dubai, GS IT also handles the network, phones and security systems a modern intercom depends on.",
+          "GS IT is an intercom system supplier in Dubai that also manages the network, phones and security systems a modern intercom depends on.",
       },
       columns: 3,
       items: [
@@ -534,13 +529,13 @@ export const intercomSystems: CyberSolutionPage = {
           icon: "Handshake",
           title: "Single Point of Contact",
           description:
-            "Intercom, access control, CCTV and network work is handled by one company, giving you a single contact from the first survey through to handover.",
+            "Dedicated specialists handle the intercom, access control, CCTV and network, with a single contact coordinating the project until handover.",
           highlight: true,
         },
         {
-          kicker: "IT + ELV",
+          kicker: "IT & ELV",
           icon: "ShieldCheck",
-          title: "Secured Like IT",
+          title: "Network-Level Protection",
           description:
             "IP intercoms are network devices, which is why we place them on a dedicated network segment, change default passwords and limit remote access.",
         },
@@ -552,24 +547,24 @@ export const intercomSystems: CyberSolutionPage = {
             "We work with several intercom brands and recommend equipment that suits the doors, cabling and budget, with reasons given in the proposal.",
         },
         {
-          kicker: "10 Minutes",
+          kicker: "0–10 Minutes",
           icon: "Timer",
-          title: "AMC Critical Response",
+          title: "AMC Remote Response",
           description:
             "Intercoms covered by a GS IT annual maintenance contract receive a remote response to critical issues within 10 minutes of being reported.",
-          links: [{ text: "annual maintenance contract", href: ROUTES.vist }],
+          links: [{ text: "annual maintenance contract", href: "/it-amc-dubai" }],
         },
         {
           kicker: "Dubai-Based",
           icon: "MapPin",
           title: "Local Engineers",
           description:
-            "Our engineers are based at Dubai Silicon Oasis and handle intercom installation in Dubai and the other emirates, from first survey to final testing.",
+            "Our engineers are based at Dubai Silicon Oasis and handle intercom installation in Dubai and the other emirates, including surveys and testing.",
         },
         {
           kicker: "Documented",
           icon: "FileText",
-          title: "Yours to Keep",
+          title: "Complete Project Records",
           description:
             "As-built drawings, user lists and admin logins are handed over at completion, making later changes or a move to another provider easier.",
         },
@@ -595,12 +590,12 @@ export const intercomSystems: CyberSolutionPage = {
         {
           question: "What types of intercom systems are available?",
           answer:
-            "IP video, 2-wire video, audio-only and wireless are the main types most intercom suppliers offer, and each suits different wiring and building sizes. Within those, the equipment changes with the location it serves, such as an office reception, an apartment lobby, a villa gate or a lift car. Door count and the cabling already installed usually narrow the options quickly.",
+            "We offer IP video, 2-wire video, audio-only and wireless intercom systems for offices, apartment buildings, villas, gates and elevators. IP video works well in new or larger buildings, while 2-wire video is a practical upgrade for older properties where the existing intercom wire can be reused. Audio-only units suit simple entrances, and wireless models help where new cabling is difficult to install. Our engineers recommend a suitable option after reviewing your door count and cabling.",
         },
         {
           question: "How much does an intercom system cost in Dubai?",
           answer:
-            "Pricing is set per project because the total depends on the number of doors and indoor screens, the choice of audio or video, and how much cabling can be reused. A single villa gate is a small job next to a tower with several hundred apartments. After the site survey, you receive an itemized quote that breaks the intercom installation price down into equipment, cabling and labor.",
+            "Pricing is set per project because the total depends on the number of doors and indoor screens, the choice of audio or video, and how much cabling can be reused. A villa with one gate costs far less to equip than a tower with several hundred apartments. After the site survey, you receive an itemized quote that breaks the intercom installation price down into equipment, cabling and labor.",
         },
         {
           question: "Can I upgrade my old intercom without rewiring?",
@@ -610,7 +605,7 @@ export const intercomSystems: CyberSolutionPage = {
         {
           question: "What should I check before hiring an intercom company?",
           answer:
-            "Look for intercom service providers who visit the site before quoting, test existing cabling and hand over drawings and admin access when the work is complete. Network experience matters too, since most video intercoms now run over IP and share switches with phones and cameras.",
+            "Look for intercom service providers who visit the site before quoting, test existing cabling and hand over drawings and admin access when the work is complete. Network experience matters too, since many video intercoms run over IP and share switches with phones and cameras.",
           links: [{ text: "existing cabling", href: ROUTES.cabling }],
         },
         {
@@ -631,12 +626,12 @@ export const intercomSystems: CyberSolutionPage = {
         {
           question: "Can you install an intercom system for a hotel?",
           answer:
-            "Yes. An intercom system for a hotel usually covers the main entrance, service and delivery doors, car park barriers and lift cars, with calls routed to the front desk or security office. We plan the intercom system installation around occupancy and schedule work in guest areas for quieter hours.",
+            "Yes. An intercom system for a hotel usually covers the main entrance, service and delivery doors, car park barriers and elevators, with calls routed to the front desk or security office. We plan the intercom system installation around occupancy and schedule work in guest areas for quieter hours.",
         },
         {
           question: "What happens to the intercom during a power cut?",
           answer:
-            "Most intercoms stop working without backup power, which is why we often recommend a UPS for the panels, network switch and door release. With one in place, the system keeps running for as long as the UPS battery is sized to last. Lock behavior during a power failure depends on the lock type and approved emergency egress design. We confirm the applicable fire and life safety requirements during design.",
+            "Most intercoms stop working without backup power, which is why we often recommend a UPS for the panels, network switch and door release. Battery capacity and connected load determine how long the system keeps running. Lock behavior during a power failure depends on the lock type and approved emergency egress design. We confirm the applicable fire and life safety requirements during design.",
         },
         {
           question: "Do I need SIRA approval for an intercom in Dubai?",
@@ -651,9 +646,9 @@ export const intercomSystems: CyberSolutionPage = {
         {
           question: "Do you maintain intercom systems after installation?",
           answer:
-            "We do, for clients under a GS IT annual maintenance contract (AMC), which covers scheduled checks and fault response. Maintenance and ongoing support are not offered outside an AMC. Systems installed by other intercom suppliers in Dubai can be added to a contract after an initial inspection.",
+            "Yes, intercom maintenance is available under a GS IT annual maintenance contract (AMC), which covers scheduled checks and fault response. Maintenance and ongoing support are not offered outside an AMC. Systems installed by other intercom suppliers in Dubai can be added to a contract after an initial inspection.",
           links: [
-            { text: "annual maintenance contract (AMC)", href: ROUTES.vist },
+            { text: "annual maintenance contract (AMC)", href: "/it-amc-dubai" },
           ],
         },
       ],
@@ -661,8 +656,10 @@ export const intercomSystems: CyberSolutionPage = {
   ],
   contact: {
     tag: "Get Started",
-    heading: "Tell Us About\nYour Entrances",
-    text: "Tell us what kind of building you have and how many doors need an intercom. We visit the site, check the cabling and agree who should answer each door, then send an itemized proposal with a drawing, equipment list, timeline and full intercom installation cost.",
+    heading: "Discuss Your\nIntercom Needs Today",
+    highlightLast: 3,
+    text: "Provide your building type and door count to arrange a site survey and receive an itemized intercom installation cost.",
+    ticks: ["Door and cabling check", "Agreed call routing plan", "Proposed layout drawing", "Clear installation timeline"],
     contacts: CONTACTS,
     image: ``, // photo layout (was the plain navy layout)
     noImage: true, // plain white section: the photo above is not shown
@@ -722,45 +719,12 @@ export const intercomSystems: CyberSolutionPage = {
       },
     ],
     engineer: "security systems engineer",
-    submit: "Request a site survey",
+    submit: "Submit request",
   },
   // Schema from the SEO handoff. The business (the handoff's Organization) is printed once by the site layout; BUSINESS_ID points to it.
   // The WebPage and Service images are added by Index.tsx from the share image (the mobile banner), so they follow the banner.
   // The FAQPage questions are filled from the visible FAQ (solutionJsonLd).
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${PAGE_URL}#webpage`,
-      url: PAGE_URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      publisher: { "@id": BUSINESS_ID },
-      mainEntity: { "@id": `${PAGE_URL}#service` },
-      inLanguage: "en",
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${PAGE_URL}#service`,
-      name: "Intercom Systems in Dubai",
-      serviceType:
-        "Intercom System Design, Supply, Installation and Maintenance",
-      description:
-        "GS IT designs, supplies, installs and maintains audio and video intercom systems for offices, towers, villas and gates, with integration into existing building security systems.",
-      url: PAGE_URL,
-      provider: { "@id": BUSINESS_ID },
-      mainEntityOfPage: { "@id": `${PAGE_URL}#webpage` },
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      alternateName: [
-        "Video Intercom Dubai",
-        "Office Intercom System Dubai",
-        "Intercom Installation Dubai",
-      ],
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",

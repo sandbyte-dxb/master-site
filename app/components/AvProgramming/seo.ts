@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { businessRef } from "@/app/components/common/businessSchema";
 import data from "./data.json";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Head tags and JSON-LD for /av-programming, from the SEO handoff
 const PATH = "/av-programming";
@@ -26,39 +26,24 @@ export const avProgrammingMetadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: canonicalUrl(PATH) },
-  openGraph: { type: "website", siteName: "GS IT", locale: "en_AE", url: URL, title: OG_TITLE, description: OG_DESCRIPTION, images: [IMAGE] },
-  twitter: { card: "summary_large_image", title: OG_TITLE, description: OG_DESCRIPTION, images: [{ url: IMAGE.url, alt: IMAGE.alt }] },
+  openGraph: {
+    type: "website",
+    siteName: "GS IT",
+    locale: "en_AE",
+    url: URL,
+    title: OG_TITLE,
+    description: OG_DESCRIPTION,
+    images: [IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: OG_TITLE,
+    description: OG_DESCRIPTION,
+    images: [{ url: IMAGE.url, alt: IMAGE.alt }],
+  },
 };
 
-const areaServed = [
-  { "@type": "City", name: "Dubai" },
-  { "@type": "Country", name: "United Arab Emirates" },
-];
-
 const blocks = [
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": `${URL}#service`,
-    name: "AV Programming Services in Dubai",
-    serviceType: "Audio Visual Programming",
-    url: URL,
-    description:
-      "Professional AV programming services covering control system programming, DSP configuration, custom touch panel interfaces, audio and video signal routing, meeting platform integration and existing AV system reprogramming.",
-    provider: businessRef,
-    areaServed,
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: "AV Programming Services",
-      itemListElement: [
-        "Control System Programming",
-        "Audio and DSP Programming",
-        "Video and Signal Routing",
-        "Platform and Building Integration",
-        "Existing AV System Reprogramming",
-      ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
-    },
-  },
   // Questions come from the visible FAQ so the two always match
   {
     "@context": "https://schema.org",
@@ -70,6 +55,27 @@ const blocks = [
       acceptedAnswer: { "@type": "Answer", text: f.answer.trim() },
     })),
   },
+  // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+  serviceSchema({
+    path: "/av-programming",
+    name: "AV Programming Services in Dubai",
+    alternateName: "AV Control System Programming",
+    serviceType: "AV Programming",
+    category: "Audio Visual Services",
+    description:
+      "GS IT delivers AV programming in Dubai and across the UAE, writing the control, audio and video logic behind touch panels and room systems so teams can start meetings and share content without waiting for technical support.",
+    audience: { audienceType: "Businesses in Dubai and the UAE" },
+    catalog: {
+      name: "AV Programming Services",
+      // Read from the visible "programming" section (installationData): each group heading is a main service,
+      // and the cards under it are its sub-services
+      groups: data.installationData.groups.map((g) => ({
+        name: g.label,
+        offers: offersFrom(g.items, (c) => c.title, (c) => c.text),
+      })),
+    },
+  }),
 ];
 
-export const avProgrammingJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const avProgrammingJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

@@ -1,16 +1,14 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/TownhallSolutions/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import { townhallJsonLd, townhallMetadata } from "@/app/components/TownhallSolutions/seo";
 
-export const metadata: Metadata = {
-    alternates: { canonical: canonicalUrl("/townhall-av-solutions") },
-    title: "Corporate Townhall AV Solutions Dubai",
-    description:
-        "Corporate townhall AV solutions in Dubai from GS IT. We design, install and support townhall audio, displays, cameras and streaming so every office hears and sees leadership clearly.",
-};
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts)
+export const generateMetadata = townhallMetadata;
 
-const page = async () => {
-    return <Index />;
-};
-
-export default page;
+export default function Page() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: townhallJsonLd() }} />
+      <Index />
+    </>
+  );
+}

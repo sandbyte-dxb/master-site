@@ -10,14 +10,14 @@ interface ExistingIssue {
 interface ExistingSystemIssuesData {
   header: SectionHeaderData;
   items: readonly ExistingIssue[];
-  buttons: readonly { text: string; href: string; style?: "primary" | "secondary" }[];
+  buttons: readonly { text: string; href: string; hideUrl?: boolean; style?: "primary" | "secondary" }[];
 }
 
 export default function ExistingSystemIssues({ data }: { data: ExistingSystemIssuesData }) {
   return (
     <section className="rounded-2xl bg-white py-82">
       <div className="container grid items-start gap-52 xl:grid-cols-2">
-        <div className="lg:sticky lg:top-10">
+        <div className="xl:sticky lg:top-10">
           <SectionHeader data={data.header} variant="subtitle" subtitleClass="max-w-full" />
           {data.buttons.length > 0 && (
             <div className="mt-6 flex flex-wrap gap-4 lg:mt-8">
@@ -28,6 +28,7 @@ export default function ExistingSystemIssues({ data }: { data: ExistingSystemIss
                     key={button.text}
                     text={button.text}
                     href={button.href}
+                    hideUrl={button.hideUrl}
                     icon="/assets/images/icons/fullarrow.svg"
                     bgButton={primary ? "bg-primary" : "bg-white"}
                     dark={primary}

@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
-import { SITE, CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
+import {
+  CANONICAL_SITE,
+  canonicalUrl,
+  siteRobots,
+} from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { ROUTES } from "../shared/it-infrastructure-shared";
 import { hospitalityWifiSolutions as page } from "./data";
 
@@ -17,8 +21,10 @@ const URL = canonicalUrl(PATH);
 const TITLE = "Wi-Fi for Hotels in Dubai | Hotel WiFi Solutions | GS IT";
 const DESCRIPTION =
   "Wi-Fi for hotels, resorts and serviced apartments in Dubai. GS IT designs, installs and supports guest, staff and event networks. Book a survey today.";
-const OG_TITLE = "Hotel Wi-Fi in Dubai: Guest, Staff and Event Networks | GS IT";
-const OG_DESCRIPTION = "Guest, staff and event Wi-Fi for hotels across the UAE, planned from a site survey and supported after opening.";
+const OG_TITLE =
+  "Hotel Wi-Fi in Dubai: Guest, Staff and Event Networks | GS IT";
+const OG_DESCRIPTION =
+  "Guest, staff and event Wi-Fi for hotels across the UAE, planned from a site survey and supported after opening.";
 // This page keeps its banner in hero.image (desktop) and hero.mobileImage (phones)
 const BANNER = {
   mobbanner: page.hero.mobileImage,
@@ -27,8 +33,6 @@ const BANNER = {
   // ceiling at the top right); it is also the hero's own alt
   backgroundImageAlt: page.hero.image.alt,
 };
-// Schema image: the page's mobile banner (960 × 425, read from the file), in place of the handoff's hotel-wifi-og.jpg
-const IMAGE = `${SITE}${BANNER.mobbanner ?? BANNER.backgroundImage}`;
 
 // Share image: follows the banner by itself (mobile banner, its real size and type, via bannerShareImage).
 // Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
@@ -53,7 +57,9 @@ export async function hospitalityWifiSolutionsMetadata(): Promise<Metadata> {
       site: "@gsituae",
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined,
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
     },
   };
 }
@@ -68,64 +74,46 @@ const blocks = withVisibleFaq(
   [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: { "@type": "WebSite", name: "GS IT", url: `${CANONICAL_SITE}/` },
-      publisher: businessRef,
-      about: { "@id": `${URL}#service` },
-      mainEntity: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      primaryImageOfPage: { "@type": "ImageObject", url: IMAGE, width: 960, height: 425 },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Hospitality Wi-Fi Solutions",
-      serviceType: "Hotel Wi-Fi design, installation and support",
-      description: DESCRIPTION,
-      url: URL,
-      image: IMAGE,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: { "@type": "BusinessAudience", name: "Hotels, resorts and serviced apartments in the UAE" },
-      isRelatedTo: [{ "@type": "Service", name: "Managed Wi-Fi", url: canonicalUrl(ROUTES.managedWifi) }],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Hospitality Wi-Fi services",
-        itemListElement: [
-          "Guest login and PMS link",
-          "Bandwidth control",
-          "Event and conference Wi-Fi",
-          "Content filtering",
-          "Cabling and switching",
-          "Monitoring and reports",
-        ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
-      },
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${CANONICAL_SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Wi-Fi Solutions", item: `${CANONICAL_SITE}${ROUTES.wifi}` },
-        { "@type": "ListItem", position: 3, name: "Hospitality Wi-Fi Solutions", item: URL },
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: `${CANONICAL_SITE}/`,
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Wi-Fi Solutions",
+          item: `${CANONICAL_SITE}${ROUTES.wifi}`,
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "Hospitality Wi-Fi Solutions",
+          item: URL,
+        },
       ],
     },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/hospitality-wifi-solutions",
+      name: "Wi-Fi for Hotels and Resorts in Dubai",
+      alternateName: "Hotel Wi-Fi Solutions",
+      serviceType: "Hospitality Wi-Fi",
+      category: "Wi-Fi and Wireless Services",
+      description:
+        "GS IT designs, installs and supports Wi-Fi for hotels, resorts and serviced apartments across the UAE, covering guest, staff and event networks.",
+      audience: { audienceType: "Hotels, resorts and serviced apartments" },
+    }),
   ],
   faq?.type === "faq" ? faq.items : [],
 );
 
-export const hospitalityWifiSolutionsJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const hospitalityWifiSolutionsJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

@@ -1,11 +1,18 @@
-import type { Metadata } from "next";
 import CCTVCabling from "@/app/components/Cabling/CCTVCabling";
-import { canonicalUrl } from "@/app/components/common/site";
+import {
+  cctvCablingFaqJsonLd,
+  cctvCablingMetadata,
+  cctvCablingServiceJsonLd,
+} from "@/app/components/Cabling/CCTVCabling/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/cctv-cabling") },
-};
+export const generateMetadata = cctvCablingMetadata;
 
 export default function Page() {
-  return <CCTVCabling />;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: cctvCablingFaqJsonLd() }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: cctvCablingServiceJsonLd() }} />
+      <CCTVCabling />
+    </>
+  );
 }

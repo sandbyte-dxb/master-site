@@ -14,7 +14,7 @@ export const fortigate3200F: LogitechProductData = {
     title: "FortiGate 3200F Next-Generation Firewall in Dubai | GS IT",
     description: "FortiGate 3200F from GS IT, a Fortinet Authorized Partner in Dubai. 45 Gbps threat protection, 387 Gbps firewall. Get sizing, installation and support.",
     ogTitle: "FortiGate 3200F Next-Generation Firewall in Dubai | GS IT",
-    ogDescription: "A 2RU data centre firewall with 400GE ports, for networks moving beyond 100GE.",
+    ogDescription: "A 2RU data center firewall with 400GE ports, for networks moving beyond 100GE.",
   },
   name: "FortiGate 3200F",
   image: `${IMG}/fortigate-3200f-card.webp`,
@@ -23,10 +23,10 @@ export const fortigate3200F: LogitechProductData = {
     crumbs: fgCrumbs("FortiGate 3200F"),
     gallery: [{ src: `${IMG}/fortigate-3200f-card.webp`, alt: "FortiGate 3200F next-generation firewall" }],
     badge: fgBadge,
-    tag: "Fortinet data centre firewall",
+    tag: "Fortinet data center firewall",
     heading: "FortiGate\n 3200F",
     highlightLast: 1,
-    description: "A 2RU data centre firewall with 400GE ports, for networks moving beyond 100GE.",
+    description: "A 2RU data center firewall with 400GE ports, for networks moving beyond 100GE.",
     pills: ["NP7 and CP9", "400GE ports"],
     meta: [
       { label: "Brand", value: "Fortinet" },
@@ -79,7 +79,7 @@ export const fortigate3200F: LogitechProductData = {
     tag: "Features",
     heading: "Security that keeps pace\n with your network",
     highlightLast: 3,
-    subhead: "The 3200F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data centre.",
+    subhead: "The 3200F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data center.",
     data: [
       {
         icon: fgIcons.chip,
@@ -94,7 +94,7 @@ export const fortigate3200F: LogitechProductData = {
       {
         icon: fgIcons.segments,
         title: "Internal segmentation",
-        description: "Separate server zones and business units inside the data centre, so one breach cannot spread freely.",
+        description: "Separate server zones and business units inside the data center, so one breach cannot spread freely.",
       },
       {
         icon: fgIcons.lock,
@@ -118,7 +118,7 @@ export const fortigate3200F: LogitechProductData = {
     heading: "Where the 3200F\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "The 3200F brings 400GE into a 2RU firewall. It suits data centres upgrading their spine, so the firewall does not become the slowest link.",
+      "The 3200F brings 400GE into a 2RU firewall. It suits data centers upgrading their spine, so the firewall does not become the slowest link.",
       "GS IT sizes the right model and FortiGuard bundle, migrates your existing rules, then installs and supports the firewall after go-live.",
     ],
     facts: [
@@ -211,7 +211,7 @@ export const fortigate3200F: LogitechProductData = {
     faqData: [
       {
         question: "Who is the FortiGate 3200F for?",
-        answer: "It suits data centres moving to 400GE. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
+        answer: "It suits data centers moving to 400GE. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
       },
       {
         question: "What is the difference between the 3200F and 3201F?",
@@ -227,7 +227,7 @@ export const fortigate3200F: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 3200F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 3200F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -239,9 +239,9 @@ export const fortigate3200F: LogitechProductData = {
     linkLabel: "View product",
     columns: 3,
     items: [
-      { title: "FortiGate 2600F", text: "Data centre · 25 Gbps threat protection", image: `${IMG}/fortigate-2600f-card.webp`, href: `${FG_STORE}/fortigate-2600f` },
-      { title: "FortiGate 3000F", text: "Data centre · 33 Gbps threat protection", image: `${IMG}/fortigate-3000f-card.webp`, href: `${FG_STORE}/fortigate-3000f` },
-      { title: "FortiGate 3500F", text: "Data centre · 63 Gbps threat protection", image: `${IMG}/fortigate-3500f-card.webp`, href: `${FG_STORE}/fortigate-3500f` },
+      { title: "FortiGate 2600F", text: "Data center · 25 Gbps threat protection", image: `${IMG}/fortigate-2600f-card.webp`, href: `${FG_STORE}/fortigate-2600f` },
+      { title: "FortiGate 3000F", text: "Data center · 33 Gbps threat protection", image: `${IMG}/fortigate-3000f-card.webp`, href: `${FG_STORE}/fortigate-3000f` },
+      { title: "FortiGate 3500F", text: "Data center · 63 Gbps threat protection", image: `${IMG}/fortigate-3500f-card.webp`, href: `${FG_STORE}/fortigate-3500f` },
     ],
   },
   enquiryTabs: fgEnquiry({

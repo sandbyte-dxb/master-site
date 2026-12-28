@@ -1,16 +1,14 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/AuditoriumAvSolutions/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import { auditoriumJsonLd, auditoriumMetadata } from "@/app/components/AuditoriumAvSolutions/seo";
 
-export const metadata: Metadata = {
-    alternates: { canonical: canonicalUrl("/auditorium-solutions") },
-    title: "Auditorium AV Solutions in Dubai | GS IT",
-    description:
-        "Auditorium AV solutions in Dubai from GS IT. Sound, displays, cameras, streaming and stage control sized to your seating, so every seat hears and sees clearly.",
-};
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts)
+export const generateMetadata = auditoriumMetadata;
 
-const page = async () => {
-    return <Index />;
-};
-
-export default page;
+export default function Page() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: auditoriumJsonLd() }} />
+      <Index />
+    </>
+  );
+}

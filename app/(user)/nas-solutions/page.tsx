@@ -1,13 +1,14 @@
-import type { Metadata } from "next";
-import Index from "../../components/NasStorage/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import Index from "@/app/components/NasStorage/Index";
+import { nasStorageJsonLd, nasStorageMetadata } from "@/app/components/NasStorage/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/nas-solutions") },
-};
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts)
+export const generateMetadata = nasStorageMetadata;
 
-const page = async () => {
-    return <Index />;
-};
-
-export default page;
+export default function Page() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: nasStorageJsonLd() }} />
+      <Index />
+    </>
+  );
+}

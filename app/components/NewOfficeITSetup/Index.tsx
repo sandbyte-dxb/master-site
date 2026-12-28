@@ -23,7 +23,7 @@ const Index = () => {
       <BannerMain bannerData={BannerFormItem} descstyle="max-w-[56ch]" desktopOverlay />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <OfficeSetupSection data={officeSetupData} variant={'subtitle'} />
-      {/* Banner "Explore our solutions" scrolls here */}
+      {/* Banner "Explore our services" scrolls here */}
       <div id="solutions" className="scroll-mt-4">
         <ServicesGridSection data={servicesGridData} variant={'default'} subtitleClass="lg:max-w-[38ch] xl:max-w-[53ch]"/>
       </div>
@@ -32,7 +32,7 @@ const Index = () => {
         variant={'subtitle'}
         subtitleClass="max-w-[133ch]"
       />
-      {/* Banner "See How We Deliver" scrolls here */}
+      {/* Delivery process section (#how-we-work) */}
       <div id="how-we-work" className="scroll-mt-4">
         <DeliveryProcessSection
           data={deliveryProcessData}
@@ -58,7 +58,9 @@ const Index = () => {
         variant={'default'}
         subtitleClass="max-w-[40ch]"
       />
-      {/* Callback form (moved here from the banner); keeps the same form key so submissions stay grouped in admin */}
+      {/* Callback form (moved here from the banner); keeps the same form key so submissions stay grouped in admin.
+          Banner "Book a consultation" scrolls here (#get-started). */}
+      <div id="get-started" className="scroll-mt-4">
       <FooterCtaWithForm
         data={recomData}
         extra={<TalkFirstLine />}
@@ -68,6 +70,7 @@ const Index = () => {
         descclass="max-w-[63ch]"
         sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]"
       />
+      </div>
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
 
     </>

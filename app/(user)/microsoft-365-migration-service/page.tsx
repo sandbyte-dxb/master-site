@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import MicrosoftPage from "@/app/components/MicrosoftPage/Index";
 import { microsoftMetadata } from "@/app/components/MicrosoftPage/metadata";
 import { page as data } from "@/app/components/MicrosoftPage/data/microsoft-365-migration-service";
+import { m365MigrationService } from "@/app/components/MicrosoftPage/seo/microsoft-365-migration-service";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 
 // og:url on the live domain, same as the canonical
 const URL = canonicalUrl(`/${data.slug}`);
@@ -14,23 +15,34 @@ const URL = canonicalUrl(`/${data.slug}`);
 export async function generateMetadata(): Promise<Metadata> {
   const base = microsoftMetadata(data);
   const shareImage = await bannerShareImage(data.hero);
-  const images = shareImage ? [{ ...shareImage, secureUrl: shareImage.url }] : undefined;
+  const images = shareImage
+    ? [{ ...shareImage, secureUrl: shareImage.url }]
+    : undefined;
   return {
     ...base,
     openGraph: { ...base.openGraph, locale: "en_US", url: URL, images },
-    twitter: { ...base.twitter, site: "@gsituae", images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined },
+    twitter: {
+      ...base.twitter,
+      site: "@gsituae",
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
+    },
   };
 }
 
 // The page's own schema from the handoff (IDs on the live domain); the FAQPage questions follow the visible FAQ
-const jsonLd = withVisibleFaq(data.jsonLd, data.faq.faqData);
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards
+const jsonLd = [...withVisibleFaq(data.jsonLd, data.faq.faqData), m365MigrationService];
 
 export default function Page() {
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c"),
+        }}
       />
       <MicrosoftPage data={data} />
     </>

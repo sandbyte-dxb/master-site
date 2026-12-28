@@ -39,7 +39,7 @@ export const bannerData = {
   heading: "FortiGate VM\n virtual and cloud firewalls",
   highlightLast: 4,
   description:
-    "The same FortiGate protection for your private cloud, Azure, AWS and Google Cloud workloads, as a VM you run or as Fortinet's managed CNF service. GS IT sizes it, picks the licence model that fits how you run it, then deploys and supports it.",
+    "The same FortiGate protection for your private cloud, Azure, AWS and Google Cloud workloads, as a VM you run or as Fortinet's managed CNF service. GS IT sizes it, picks the license model that fits how you run it, then deploys and supports it.",
   backgroundImage: BANNER,
   mobbanner: BANNER,
   buttons: [
@@ -47,7 +47,7 @@ export const bannerData = {
     outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })),
   ],
   points: [
-    { value: "1 to 32", desc: "vCPU licences, plus unlimited" },
+    { value: "1 to 32", desc: "vCPU licenses, plus unlimited" },
     { value: "50 Gbps", desc: "throughput on VM32" },
     { value: "5", desc: "public clouds supported" },
     { value: "3", desc: "ways to license" },
@@ -59,7 +59,7 @@ export const whyData: BentoData = {
   heading: "One firewall policy\n from office to cloud",
   highlightLast: 4,
   subhead:
-    "Workloads moved to the cloud. The security policy often did not follow. FortiGate VM runs the same FortiOS as your hardware firewalls, so one rule set protects the office, the data centre and every cloud.",
+    "Workloads moved to the cloud. The security policy often did not follow. FortiGate VM runs the same FortiOS as your hardware firewalls, so one rule set protects the office, the data center and every cloud.",
   data: [
     {
       variant: "light",
@@ -105,7 +105,7 @@ export const sizesData: OptionCardsData = {
     {
       kicker: "You run it",
       title: "FortiGate VM",
-      text: "A virtual FortiGate you deploy in your cloud or data centre, licensed by the number of vCPUs. Full control of the firewall, on any supported platform.",
+      text: "A virtual FortiGate you deploy in your cloud or data center, licensed by the number of vCPUs. Full control of the firewall, on any supported platform.",
       fit: { label: "Best for", text: "private clouds, multi-cloud and SD-WAN hubs." },
       link: { text: "See VM sizes", href: "#vmsizes" },
     },
@@ -117,9 +117,9 @@ export const sizesData: OptionCardsData = {
       link: { text: "Ask about FortiGate CNF", href: enq("quote", { model: "FortiGate CNF", src: "Options: Ask about CNF" }) },
     },
     {
-      kicker: "Points-based licence",
+      kicker: "Points-based license",
       title: "FortiFlex",
-      text: "Run your VMs on FortiFlex points instead of a fixed licence. Points are used daily according to each VM's vCPU count and services, so you can resize or add VMs without a new purchase.",
+      text: "Run your VMs on FortiFlex points instead of a fixed license. Points are used daily according to each VM's vCPU count and services, so you can resize or add VMs without a new purchase.",
       fit: { label: "Best for", text: "estates that grow or change often." },
       link: { text: "Ask about FortiFlex", href: enq("flex", { src: "Options: Ask about FortiFlex" }) },
     },
@@ -127,7 +127,7 @@ export const sizesData: OptionCardsData = {
   table: {
     id: "vmsizes",
     title: "FortiGate VM sizes",
-    columns: ["Licence", "vCPU", "Throughput", "Enquire"],
+    columns: ["License", "vCPU", "Throughput", "Enquire"],
     rows: [
       vmRow("FortiGate-VM01", "1", "12 Gbps"),
       vmRow("FortiGate-VM02", "2", "15 Gbps"),
@@ -137,26 +137,26 @@ export const sizesData: OptionCardsData = {
       vmRow("FortiGate-VM32", "32", "50 Gbps"),
       vmRow("FortiGate-VMUL", "Unlimited", "Sized on request"),
     ],
-    note: "Throughput as published by Fortinet. Real figures depend on the hypervisor or cloud instance, the CPU and the security services you enable. Each size is available as a standard or V-series licence. On FortiFlex, a VM is set up by vCPU count and uses points per day instead. FortiGate CNF is not sized by vCPU: Fortinet scales the service for you.",
+    note: "Throughput as published by Fortinet. Real figures depend on the hypervisor or cloud instance, the CPU and the security services you enable. Each size is available as a standard or V-series license. On FortiFlex, a VM is set up by vCPU count and uses points per day instead. FortiGate CNF is not sized by vCPU: Fortinet scales the service for you.",
   },
 };
 
 export const platformsData: PlatformChipsData = {
   tag: "Where it runs",
-  heading: "Public cloud or\n your own data centre",
+  heading: "Public cloud or\n your own data center",
   highlightLast: 4,
-  subhead: "One licence model and one policy, whichever platform your workloads sit on today, and wherever they move next.",
+  subhead: "One license model and one policy, whichever platform your workloads sit on today, and wherever they move next.",
   data: [
     {
       icon: '<path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 9.5 4 4 0 0 1 17.5 18z"/>',
       title: "Public clouds",
-      text: "Deploy from the cloud marketplace or bring your own licence.",
+      text: "Deploy from the cloud marketplace or bring your own license.",
       chips: ["Microsoft Azure", "AWS", "Google Cloud", "Oracle Cloud", "IBM Cloud"],
     },
     {
       icon: '<rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/>',
       title: "Private cloud and hypervisors",
-      text: "Protect virtualised data centres and segment traffic between workloads.",
+      text: "Protect virtualized data centers and segment traffic between workloads.",
       chips: ["VMware ESXi and vSphere", "VMware NSX-T", "Microsoft Hyper-V", "KVM", "Xen and XenServer", "Cisco CSP and ENCS"],
     },
   ],
@@ -190,7 +190,7 @@ export const useCasesData: FeatureGridData = {
     },
     {
       icon: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
-      title: "Data centre segmentation",
+      title: "Data center segmentation",
       description: "Separate virtual server zones on VMware, Hyper-V or KVM, so one breach cannot spread freely.",
     },
     {
@@ -209,9 +209,9 @@ export const licensingData: OptionCardsData = {
     "Steady workloads, short projects and fast-changing estates each suit a different model. We compare them against your usage before you commit.",
   data: [
     {
-      kicker: "Bring your own licence",
-      title: "Term or perpetual licence",
-      text: "Buy the VM licence from GS IT and run it on any supported cloud or hypervisor. Perpetual licences come as standard or V-series, and annual subscriptions as S-series.",
+      kicker: "Bring your own license",
+      title: "Term or perpetual license",
+      text: "Buy the VM license from GS IT and run it on any supported cloud or hypervisor. Perpetual licenses come as standard or V-series, and annual subscriptions as S-series.",
       fit: { label: "Best for", text: "long-running, predictable workloads." },
     },
     {
@@ -223,13 +223,13 @@ export const licensingData: OptionCardsData = {
     {
       kicker: "Cloud marketplace",
       title: "On-demand",
-      text: "Launch FortiGate VM from the Azure, AWS or Google Cloud marketplace and pay through your cloud bill, with no licence to buy upfront.",
+      text: "Launch FortiGate VM from the Azure, AWS or Google Cloud marketplace and pay through your cloud bill, with no license to buy upfront.",
       fit: { label: "Best for", text: "pilots, short projects and burst capacity." },
     },
   ],
   buttons: [
     primary("Ask about FortiFlex", enq("flex", { src: "Licensing: Ask about FortiFlex" })),
-    outline("Renew a VM licence", enq("renewal", { src: "Licensing: Renew a VM licence" })),
+    outline("Renew a VM license", enq("renewal", { src: "Licensing: Renew a VM license" })),
   ],
 };
 
@@ -237,7 +237,7 @@ export const bundlesData: BundleCardsData = {
   tag: "Protection bundles",
   heading: "Add the protection\n your traffic needs",
   highlightLast: 3,
-  subhead: "FortiGuard services run on top of the VM licence and keep your threat intelligence current.",
+  subhead: "FortiGuard services run on top of the VM license and keep your threat intelligence current.",
   data: [
     {
       icon: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
@@ -265,10 +265,10 @@ export const procedureData = {
   subhead: "Every step ends with a clear output, so you know where the project stands.",
   data: [
     { title: "Assessment", text: "Workloads, clouds, traffic flows, current firewall rules and compliance needs." },
-    { title: "Design and licensing", text: "VM size, licence model, protection bundle and high availability in one proposal." },
+    { title: "Design and licensing", text: "VM size, license model, protection bundle and high availability in one proposal." },
     { title: "Deploy", text: "Deployment from templates or the marketplace, with policies built to your design." },
     { title: "Migrate and test", text: "Rule migration from your current firewall, cutover and testing around your working hours." },
-    { title: "Support and renew", text: "Monitoring, firmware updates and renewal tracking for every VM licence." },
+    { title: "Support and renew", text: "Monitoring, firmware updates and renewal tracking for every VM license." },
   ],
 };
 
@@ -295,17 +295,17 @@ export const faqHeaderData = {
     {
       question: "How is FortiGate VM licensed?",
       answer:
-        "By the number of virtual CPUs: 1, 2, 4, 8, 16, 32 or unlimited. You can buy a perpetual licence (standard or V-series), an annual subscription (S-series), use FortiFlex points, or pay on demand through a cloud marketplace.",
+        "By the number of virtual CPUs: 1, 2, 4, 8, 16, 32 or unlimited. You can buy a perpetual license (standard or V-series), an annual subscription (S-series), use FortiFlex points, or pay on demand through a cloud marketplace.",
     },
     {
-      question: "Should we buy our own licence or use the marketplace?",
+      question: "Should we buy our own license or use the marketplace?",
       answer:
-        "Your own licence usually costs less for workloads that run all year. The marketplace suits pilots and short projects because you pay through your cloud bill. FortiFlex sits in between and suits estates that change often. We compare the options against your usage.",
+        "Your own license usually costs less for workloads that run all year. The marketplace suits pilots and short projects because you pay through your cloud bill. FortiFlex sits in between and suits estates that change often. We compare the options against your usage.",
     },
     {
       question: "What is FortiFlex?",
       answer:
-        "A points-based programme from Fortinet. You buy points, and each VM size and service uses a set number of points per day. You can resize, add or remove VMs without a new purchase, and use the same points for some hardware and cloud services.",
+        "A points-based program from Fortinet. You buy points, and each VM size and service uses a set number of points per day. You can resize, add or remove VMs without a new purchase, and use the same points for some hardware and cloud services.",
     },
     {
       question: "Which protection bundle do we need?",
@@ -319,7 +319,7 @@ export const faqHeaderData = {
     {
       question: "Do you deploy and support it?",
       answer:
-        "Yes. GS IT is a Fortinet Authorized Partner. We size, deploy and migrate your rules, then support the firewall after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        "Yes. GS IT is a Fortinet Authorized Partner. We size, deploy and migrate your rules, then support the firewall after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
     },
   ],
 };
@@ -333,14 +333,14 @@ export const enquiryData: EnquiryTabsData = {
   highlightLast: 4,
   steps: [
     "Tell us where your workloads run and the traffic you need to protect.",
-    "We size the VM and compare licence models against your usage.",
+    "We size the VM and compare license models against your usage.",
     "You get a proposal with the design, bill of materials, timeline and quote.",
   ],
   note: "Clicked Get a quote on a VM size, or one of the licensing buttons? The form is already filled in with what you picked.",
   legend: "What do you need?",
   tabs: [
     { value: "quote", label: "New deployment", title: "Request a FortiGate VM quote", pickName: "New deployment", doneName: "FortiGate VM", modelField: "model" },
-    { value: "renewal", label: "Licence renewal", title: "Renew your FortiGate VM licence", pickName: "Licence renewal", doneName: "licence renewal", modelField: "current_model" },
+    { value: "renewal", label: "License renewal", title: "Renew your FortiGate VM license", pickName: "License renewal", doneName: "license renewal", modelField: "current_model" },
     { value: "bundle", label: "Protection bundle", title: "Get a protection bundle quote", pickName: "Protection bundle", doneName: "protection bundle", modelField: "model" },
     { value: "flex", label: "FortiFlex", title: "Ask about FortiFlex", pickName: "FortiFlex", doneName: "FortiFlex", modelField: "model" },
   ],
@@ -366,16 +366,16 @@ export const enquiryData: EnquiryTabsData = {
       empty: "Not sure, help me size it",
       options: [...VM_SIZES, "FortiGate CNF"],
     },
-    { name: "current_model", label: "Current VM licence", type: "select", show: ["renewal"], options: [...VM_SIZES, "FortiGate-VM00", "Other or not sure"] },
+    { name: "current_model", label: "Current VM license", type: "select", show: ["renewal"], options: [...VM_SIZES, "FortiGate-VM00", "Other or not sure"] },
     { name: "serial_numbers", label: "Serial number(s)", type: "text", show: ["renewal"], placeholder: "e.g. FGVM02TM…" },
-    { name: "licence_expiry", label: "Current licence expiry", type: "month", show: ["renewal"] },
+    { name: "licence_expiry", label: "Current license expiry", type: "month", show: ["renewal"] },
     {
       name: "licence_model",
-      label: "Licence model",
+      label: "License model",
       type: "select",
       show: ["quote"],
       empty: "Not sure, compare for us",
-      options: ["Own licence (perpetual)", "Own licence (annual subscription)", "FortiFlex", "Cloud marketplace"],
+      options: ["Own license (perpetual)", "Own license (annual subscription)", "FortiFlex", "Cloud marketplace"],
     },
     {
       name: "bundle",

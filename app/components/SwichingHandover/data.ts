@@ -172,7 +172,7 @@ export const handoverData = {
       whatWeDo: [
         "Review servers, network, endpoints, security and backups",
         "Compare your current contract scope with what you actually use",
-        "Flag risks to fix before handover: expired licences, untested backups, single points of failure",
+        "Flag risks to fix before handover: expired licenses, untested backups, single points of failure",
       ],
       receive: {
         text: "A written assessment with findings, risks and a proposed AMC scope.",
@@ -186,8 +186,8 @@ export const handoverData = {
         "Our team reviews and takes over your infrastructure records, asset inventory and system documentation. You will not need to start from scratch.",
       featured: false,
       whatWeDo: [
-        "Prepare the handover request to your outgoing provider, for you to authorise",
-        "Verify every asset, licence and admin account against your live environment",
+        "Prepare the handover request to your outgoing provider, for you to authorize",
+        "Verify every asset, license and admin account against your live environment",
         "Rebuild what is missing: network diagrams, asset register, renewal calendar",
       ],
       receive: {
@@ -339,8 +339,8 @@ export const logoData = [
 
 export const parnerpoints = [
   {
-    title: "No Middleman Margins",
-    description: "Direct factory sourcing without any reseller margins.",
+    title: "Partner Sourcing",
+    description: "Products sourced through our authorized partner channels, with a clear written quote.",
   },
   {
     title: "Authentic Sourcing",
@@ -374,7 +374,7 @@ export const parnerpoints = [
     { value: "0-10 mins", label: "Initial response time" },
     { value: "1-4 Hours", label: "Critical Onsite Support" },
     { value: "98%", label: "Client retention" },
-    { value: "15 min", label: "Critical response SLA" },
+    { value: "10 min", label: "Critical remote response SLA" },
     { value: `${portfolioData.clients}+`, label: "UAE clients supported" },
     { value: `${portfolioData.years}+ yrs`, label: "Supporting UAE businesses" },
   ],

@@ -18,7 +18,7 @@ export const ROUTES = {
   sdWan: "/sd-wan-branch-connectivity-dubai",
   ipPhone: "/ip-phone-solutions",
   cloudPbx: "/cloud-pbx-dubai",
-  callCenter: "/integrated-call-center-solutions", // new design; the older page stays at /call-center-solutions
+  callCenter: "/call-center-solutions", // the old slug /integrated-call-center-solutions redirects here
   networkSolutions: "/network-solutions", // live /network-solutions
   wifi: "/wifi-solutions", // live /wifi-solutions
   cabling: "/structured-cabling-company", // live /structured-cabling-company

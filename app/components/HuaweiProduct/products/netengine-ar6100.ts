@@ -76,14 +76,14 @@ export const netengineAr6100: LogitechProductData = {
       { icon: rtIcons.wave, title: "5G uplink", description: "As primary or backup." },
       { icon: rtIcons.lock, title: "SD-WAN", description: "Traffic steering across links." },
       { icon: rtIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: rtIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: rtIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
     tag: "Overview",
     heading: "Where the AR6100\n fits best",
     highlightLast: 2,
-    paragraphs: ["The AR6100 gives each branch enough VPN throughput for fast fibre links, and a 5G uplink for new sites or backup. It runs SD-WAN so branch traffic takes the best path back to head office.", "GS IT sizes the right model, installs and configures it, then supports it after go-live."],
+    paragraphs: ["The AR6100 gives each branch enough VPN throughput for fast fiber links, and a 5G uplink for new sites or backup. It runs SD-WAN so branch traffic takes the best path back to head office.", "GS IT sizes the right model, installs and configures it, then supports it after go-live."],
     facts: [
       { value: "2 Gbps", label: "forwarding" },
       { value: "2 Gbps", label: "IPsec VPN", dark: true },
@@ -150,7 +150,7 @@ export const netengineAr6100: LogitechProductData = {
       { question: "Who is the NetEngine AR6100 for?", answer: "Branch offices on SD-WAN. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the NetEngine AR6100 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing routers?", answer: "Yes, from Huawei or another brand. We map your routing, NAT and VPN settings to the new router and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the NetEngine AR6100, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the NetEngine AR6100, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
     ],
   },
   relatedData: {

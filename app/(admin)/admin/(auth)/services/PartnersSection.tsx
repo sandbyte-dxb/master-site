@@ -206,10 +206,10 @@ const PartnersSection = ({ register, control, index, type, onRemove }: PartnersS
                   className="absolute right-2 top-2 cursor-pointer text-base text-red-500 z-10"
                   onClick={() => removePoint(pointIndex)}
                 />
-                <Input placeholder="No Middleman Margins" {...register(`sections.${index}.points.${pointIndex}.title`)} />
+                <Input placeholder="Partner Sourcing" {...register(`sections.${index}.points.${pointIndex}.title`)} />
                 <Textarea
                   rows={2}
-                  placeholder="Direct factory sourcing without any reseller margins."
+                  placeholder="Products sourced through our authorized partner channels, with a clear written quote."
                   {...register(`sections.${index}.points.${pointIndex}.description`)}
                 />
               </SortableCard>

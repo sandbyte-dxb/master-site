@@ -87,6 +87,9 @@ interface BannerProps {
   // Opt-in: hide every overlay over the photo (white or tone fade, tablet fade, black layer) from this screen width up,
   // in px, e.g. 1280 (xl) or 1340. Smaller screens keep it. Off by default.
   hideOverlayFrom?: number;
+  // Opt-in: image quality of the banner photos (mobile and desktop <Image>), e.g. 90. Must be listed in
+  // images.qualities in next.config.ts. Off by default: 75, as before.
+  imageQuality?: number;
   // Opt-in, with desktopOverlay (white): a soft fade in place of the default one, set per screen width in % of the banner.
   // solid: white up to here; end: fully clear from here; between them the white thins out smoothly.
   // from: screen width in px it applies from (leave out on the first entry), e.g.
@@ -94,6 +97,9 @@ interface BannerProps {
   overlayFade?: OverlayFadeStep[];
   // Opt-in, without desktopOverlay: keep the side fade behind the copy on wide screens (1715px+), where it is otherwise hidden
   sideFadeWide?: boolean;
+  // Opt-in, without desktopOverlay (white): look of the side fade behind the copy.
+  // "default": the current fade; "medium": between the two; "light": lighter, spread over the whole width so more of the photo shows
+  sideFadeVariant?: SideFadeVariant;
   // Opt-in, without desktopOverlay: white side fade only from 768px to 1299px, none from 1300px up,
   // for photos with their own fade baked in (default off)
   hideSideFade1300?: boolean;
@@ -109,6 +115,9 @@ interface BannerProps {
   keypointsAfterButtons?: boolean;
   keypointsStyle?: "check" | "bullet";
   keypointsColumns?: 1 | 2 | 4; // 1: a short stacked list, e.g. three ticks under a service hero
+  // Opt-in, with keypointsColumns 4: each point stays on one line; two by two up to 1439px, one row from 1440px.
+  // "3xl": for longer points, one row only from 1715px. Off by default.
+  keypointsOneLine?: boolean | "3xl";
   keypointTextClassName?: string;
   descriptionClassName?: string;
   // Show backgroundImage whole, in a framed box (right side on desktop, top on
@@ -128,6 +137,11 @@ interface BannerProps {
   // mobileImagePosition picks the part kept (CSS object-position, e.g. "center 25%"). Left off: the photo at its own shape.
   mobileImageRatio?: string;
   mobileImagePosition?: string;
+  // Phones, opt-in: a fixed height in px for the mobile photo (e.g. 340), cropped to fill the width; mobileImagePosition
+  // picks the part kept. Left off: the photo at its own shape (at least 340px tall), or mobileImageRatio when set.
+  mobileImageHeight?: number;
+  // Tablets (768–1279px), opt-in: button labels stay on one line and three stats sit in one row. Off by default.
+  tabletOneLine?: boolean;
 }
 // Partner badge: label above a logo on a white card
 function HeroBadge({
@@ -201,6 +215,15 @@ function HeroBadge({
   );
 }
 
+export type SideFadeVariant = "default" | "medium" | "light";
+
+// White side fade (image on the right -> copy on the left), one per variant
+const SIDE_FADES: Record<SideFadeVariant, string> = {
+  default: "linear-gradient(270.05deg, #e3e2e400 .04%, #ffffffad 28.62%, #fff 55.84% 93.96%)",
+  medium: "linear-gradient(270.05deg, #ffffff00 0%, #ffffff73 25%, #ffffffcc 50%, #fffffff2 75%, #fff 90%)",
+  light: "linear-gradient(270.05deg, #ffffff00 0%, #ffffff33 25%, #ffffff99 55%, #ffffffe6 85%, #fff 100%)",
+};
+
 export type OverlayFadeStep = { from?: number; solid: number; end: number };
 
 // The soft fade: white to --fade-solid, then thinning out on an ease curve until --fade-end (both set per width in CSS)
@@ -243,8 +266,10 @@ export default function BannerMain({
   darkTone,
   desktopOverlay = false,
   hideOverlayFrom,
+  imageQuality = 75,
   overlayFade,
   sideFadeWide = false,
+  sideFadeVariant = "default",
   hideSideFade1300 = false,
   blackOverlay = false,
   customFade,
@@ -254,6 +279,7 @@ export default function BannerMain({
   keypointsAfterButtons = false,
   keypointsStyle = "check",
   keypointsColumns = 2,
+  keypointsOneLine = false,
   keypointTextClassName = "",
   descriptionClassName = "",
   productShot = false,
@@ -264,6 +290,8 @@ export default function BannerMain({
   art,
   mobileImageRatio,
   mobileImagePosition = "center",
+  mobileImageHeight,
+  tabletOneLine = false,
 }: BannerProps) {
   const descW = parseMaxW(descstyle);
   // Dark on phones too, unless darkModeDesktopOnly keeps phones light
@@ -279,7 +307,7 @@ export default function BannerMain({
           keypointsColumns === 1
             ? "grid-cols-1 xl:mt-6.5 md:gap-y-3"
             : keypointsColumns === 4
-              ? "grid-cols-2 xl:mt-52 md:gap-x-6 md:gap-y-5 lg:grid-cols-4"
+              ? `grid-cols-2 xl:mt-52 md:gap-x-6 md:gap-y-5 ${keypointsOneLine === "3xl" ? "md:max-xl:grid-cols-[repeat(2,max-content)] 3xl:flex 3xl:flex-wrap md:[&>li]:whitespace-nowrap" : keypointsOneLine ? "2xl:flex 2xl:flex-wrap 3xl:gap-x-8 md:[&>li]:whitespace-nowrap" : "lg:grid-cols-4"}`
               : "grid-cols-1 xl:mt-52 md:gap-x-6 md:gap-y-5 md:grid-cols-2"
         }`}
       >
@@ -339,6 +367,22 @@ export default function BannerMain({
   // overlayFade: the soft white fade, its stops set per screen width (white desktopOverlay only)
   const fade = overlayFade?.length && desktopOverlay && !toneFade && !darkMode ? overlayFadeCss(overlayFade) : null;
 
+  // White ("bg-white") light buttons turn transparent wherever no overlay covers the photo behind the copy,
+  // so they don't sit on the photo as a white box. clearFrom: the screen width (px) from which that holds, 0 for never.
+  // Not on phones (the copy sits on a panel under the photo), dark banners, art or product shots.
+  const clearFrom = (() => {
+    if (art || productShot || darkMode) return 0;
+    let from: number;
+    if (customFade === "none") from = blackOverlay ? Infinity : tabletOverlay ? 1280 : 768; // tablet overlay: 768–1279px
+    else if (customFade || desktopOverlay || blackOverlay) from = Infinity;
+    else from = sideFadeWide ? Infinity : hideSideFade1300 ? 1300 : 1715; // default side fade ends at 3xl (1715px)
+    if (hidePx) from = Math.min(from, hidePx); // hideOverlayFrom removes every overlay from that width
+    // The tablet photo carries its own white fade up to xl (1280px), which hideOverlayFrom leaves in place
+    from = Math.max(from, bannerData.tabletImage ? 1280 : 768);
+    return Number.isFinite(from) ? from : 0;
+  })();
+  const clearCls = clearFrom ? `banner-btn-clear-${clearFrom}` : "";
+
   return (
     <section className={`rounded-2xl ${productShot ? "bg-white" : art ? "bg-white lg:bg-transparent" : ""}`}>
       {/* Phones: image on top, fading into the content below. Tablet and up use the background image. */}
@@ -359,10 +403,16 @@ export default function BannerMain({
             width={900}
             height={900}
             sizes="(max-width: 767px) 100vw, 1px"
-            quality={75}
+            quality={imageQuality}
             alt={(useMobbannerAlt ? bannerData.mobbannerAlt : undefined) ?? bannerData.backgroundImageAlt ?? ""}
-            className={`w-full rounded-t-2xl object-cover ${mobileImageRatio ? "" : "min-h-[340px]"}`}
-            style={mobileImageRatio ? { aspectRatio: mobileImageRatio, objectPosition: mobileImagePosition } : undefined}
+            className={`w-full rounded-t-2xl object-cover ${mobileImageRatio || mobileImageHeight ? "" : "min-h-[340px]"}`}
+            style={
+              mobileImageHeight
+                ? { height: `${mobileImageHeight}px`, objectPosition: mobileImagePosition }
+                : mobileImageRatio
+                ? { aspectRatio: mobileImageRatio, objectPosition: mobileImagePosition }
+                : undefined
+            }
           />
 
           <div
@@ -403,6 +453,7 @@ export default function BannerMain({
             alt={bannerData.backgroundImageAlt}
             fill
             sizes="100vw"
+            quality={imageQuality}
             className={`hidden rounded-2xl object-cover object-right ${bannerData.tabletImage ? "xl:block" : "md:block"}`}
           />
         )}
@@ -456,7 +507,7 @@ export default function BannerMain({
                 ? toneFade
                 : darkMode
                 ? "linear-gradient(270.05deg, #1253b400 .04%, #082c646b 28.62%, #0d418ea1 55.84% 93.96%)"
-                : "linear-gradient(270.05deg, #e3e2e400 .04%, #ffffffad 28.62%, #fff 55.84% 93.96%)",
+                : SIDE_FADES[sideFadeVariant],
             }}
           />
         )}
@@ -471,6 +522,10 @@ export default function BannerMain({
         {hideCls && (
           // React puts this in <head> once per width, however many banners use it
           <style href={hideCls} precedence="default">{`@media (min-width: ${hidePx}px) { .${hideCls} { display: none !important; } }`}</style>
+        )}
+        {clearCls && (
+          // Once per width, like the overlay one above; unlayered, so it wins over Tailwind's bg-white
+          <style href={clearCls} precedence="default">{`@media (min-width: ${clearFrom}px) { .${clearCls} { background-color: transparent; } }`}</style>
         )}
         {fade && (
           <style href={fade.cls} precedence="default">
@@ -559,7 +614,7 @@ export default function BannerMain({
                   />
                   {bannerData.subheading && (
                     <p
-                      className={`${onDark("text-primary", "!text-white", "md:!text-white")} mt-2 text-[20px] leading-[1.4] tracking-[-0.02em] lg:text-24 ${subtitleClassName}`}
+                      className={`${onDark("text-primary", "!text-white", "md:!text-white")} banner-tablet-mw mt-2 text-[20px] leading-[1.4] tracking-[-0.02em] lg:text-24 ${subtitleClassName}`}
                     >
                       {bannerData.subheading}
                     </p>
@@ -575,7 +630,7 @@ export default function BannerMain({
                   </div>
                 )}
                 <p
-                  className={`${descW.rest} ${descW.hasMaxW ? "cms-maxw" : ""} ${onDark("text-paragraph", "!text-white", "md:!text-white")} lg:text-paragraph text-[16px]  lg:text-[18px] 3xl:text-[24px] leading-[1.625] lg:leading-[1.778] 3xl:leading-[1.334] tracking-[-3%] ${descriptionClassName}`}
+                  className={`${descW.rest} ${descW.hasMaxW ? "cms-maxw" : ""} banner-tablet-mw ${onDark("text-paragraph", "!text-white", "md:!text-white")} lg:text-paragraph text-[16px]  lg:text-[18px] 3xl:text-[24px] leading-[1.625] lg:leading-[1.778] 3xl:leading-[1.334] tracking-[-3%] ${descriptionClassName}`}
                   style={descW.style as React.CSSProperties}
                 >
                   <Linked value={{ text: bannerData.description, links: bannerData.descriptionLinks }} />
@@ -593,7 +648,7 @@ export default function BannerMain({
                 <div
                   className={`flex ${keypointsAfterButtons ? "flex-col" : "flex-col-reverse"} md:block`}
                 >
-                  <div className="flex flex-col md:flex-row items-center gap-4 pt-52">
+                  <div className={`flex flex-col md:flex-row items-center gap-4 pt-52 ${tabletOneLine ? "md:max-xl:[&>*]:shrink-0 md:max-xl:[&_.btntext]:whitespace-nowrap" : ""}`}>
                     {bannerData.buttons.map((btn, i) => (
                       <CustomButton
                         key={i}
@@ -601,7 +656,7 @@ export default function BannerMain({
                         shortText={btn.shortText}
                         mobileText={btn.mobileText}
                         icon={btn.icon}
-                        bgButton={btn.bgButton}
+                        bgButton={clearCls && !btn.dark && btn.bgButton === "bg-white" ? `${btn.bgButton} ${clearCls}` : btn.bgButton}
                         dark={btn.dark}
                         href={btn.href}
                         hoverScroll={btn.hoverScroll}
@@ -626,8 +681,14 @@ export default function BannerMain({
                   )}
 
                   {bannerData.points && bannerData.points.length > 1 && (
-                    <div className="mt-52">
-                      <div className="w-full  grid grid-cols-2  xl:flex gap-4  xl:gap-7  3xl:gap-10.5">
+                    // Tablets (768–1023px): the stats are no wider than the description above them (banner-tablet-mw in
+                    // globals.css), so they line up with the copy instead of running across the photo. tabletOneLine keeps its own row.
+                    // text-[16px]: the description's size on tablets, so a descstyle width in ch measures the same here.
+                    <div
+                      className={`mt-52 ${tabletOneLine ? "" : "banner-tablet-mw md:max-lg:text-[16px]"}`}
+                      style={tabletOneLine ? undefined : (descW.style as React.CSSProperties)}
+                    >
+                      <div className={`w-full  grid grid-cols-2 ${tabletOneLine ? "md:max-xl:grid-cols-[repeat(3,auto)] md:max-xl:justify-between" : ""} xl:flex gap-4  xl:gap-7  3xl:gap-10.5`}>
                         {bannerData.points?.map((point, i) => (
                           <div key={i} className={`${classpointdes}`}>
                             <p

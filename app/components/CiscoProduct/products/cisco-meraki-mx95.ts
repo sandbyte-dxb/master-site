@@ -18,7 +18,7 @@ export const merakiMx95: LogitechProductData = {
       "Buy the Cisco Meraki MX95 in Dubai: 3 Gbps firewall, 10G SFP+ and SD-WAN for branches with up to 500 users.",
     ogTitle: "Cisco Meraki MX95 Security Appliance in Dubai | GS IT",
     ogDescription:
-      "Cisco Meraki MX95 1U security and SD-WAN with 10G fibre for large branches in the UAE, supplied and supported by GS IT.",
+      "Cisco Meraki MX95 1U security and SD-WAN with 10G fiber for large branches in the UAE, supplied and supported by GS IT.",
   },
   name: "Cisco Meraki MX95",
   sku: "MX95",
@@ -53,7 +53,7 @@ export const merakiMx95: LogitechProductData = {
     aboutTitle: "About this series",
     about: [
       { label: "Sized for large branches", text: "Meraki recommends it for branches with up to 500 users" },
-      { label: "10G fibre", text: "2 SFP+ WAN and 2 SFP+ LAN ports" },
+      { label: "10G fiber", text: "2 SFP+ WAN and 2 SFP+ LAN ports" },
       { label: "Multigigabit WAN", text: "2.5G RJ-45 WAN ports, with PoE+ on port 4" },
       { label: "Threat protection at speed", text: "1.5 Gbps with Advanced Security in prevention mode" },
     ],
@@ -62,14 +62,14 @@ export const merakiMx95: LogitechProductData = {
   },
   modelsData: {
     tag: "Models",
-    heading: "MX95 licence editions\n for large branches",
+    heading: "MX95 license editions\n for large branches",
     highlightLast: 3,
-    subhead: "The hardware is the same; the licence edition decides which features run.",
+    subhead: "The hardware is the same; the license edition decides which features run.",
     groups: [
       {
-        label: "Licence editions",
-        title: "Meraki MX95 licence editions",
-        description: "The hardware is the same; the licence decides which features run.",
+        label: "License editions",
+        title: "Meraki MX95 license editions",
+        description: "The hardware is the same; the license decides which features run.",
         models: [
           {
             name: "Enterprise",
@@ -128,7 +128,7 @@ export const merakiMx95: LogitechProductData = {
       {
         icon: rtIcons.pulse,
         title: "10G and multigigabit",
-        description: "SFP+ fibre and 2.5G copper for faster internet lines.",
+        description: "SFP+ fiber and 2.5G copper for faster internet lines.",
       },
     ],
   },
@@ -137,8 +137,8 @@ export const merakiMx95: LogitechProductData = {
     heading: "High-capacity security\n for large branches",
     highlightLast: 3,
     paragraphs: [
-      "The MX95 suits large branches and regional hubs, with 10G fibre, multigigabit WAN and up to 500 site-to-site VPN tunnels.",
-      "GS IT sizes the right licence edition, then installs, configures and supports it after go-live.",
+      "The MX95 suits large branches and regional hubs, with 10G fiber, multigigabit WAN and up to 500 site-to-site VPN tunnels.",
+      "GS IT sizes the right license edition, then installs, configures and supports it after go-live.",
     ],
     facts: [
       { value: "3 Gbps", label: "firewall throughput" },
@@ -221,9 +221,9 @@ export const merakiMx95: LogitechProductData = {
           "No. The MX95 has a single power supply. For dual power, Meraki offers larger models. For uptime, two MX95s can run in high availability.",
       },
       {
-        question: "What licence does it need?",
+        question: "What license does it need?",
         answer:
-          "Every MX needs an active Meraki licence to run. Enterprise covers firewall, SD-WAN and VPN. Advanced Security adds intrusion prevention, malware protection and content filtering. Secure SD-WAN Plus adds internet and application health monitoring.",
+          "Every MX needs an active Meraki license to run. Enterprise covers firewall, SD-WAN and VPN. Advanced Security adds intrusion prevention, malware protection and content filtering. Secure SD-WAN Plus adds internet and application health monitoring.",
       },
       {
         question: "Can it be a VPN hub for our branches?",
@@ -233,7 +233,7 @@ export const merakiMx95: LogitechProductData = {
       {
         question: "Do you install and support it?",
         answer:
-          "Yes. GS IT is a Cisco partner. We stage and configure the router, cut over outside working hours, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+          "Yes. GS IT is a Cisco partner. We stage and configure the router, cut over outside working hours, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

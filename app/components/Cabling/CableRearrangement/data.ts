@@ -415,7 +415,7 @@ export const cableRearrangementData = {
   },
   contact: {
     image: "/assets/images/cabling/rearrange-cable-footer.webp",
-    mobileImage: "/assets/images/cabling/rearrange-cable-footer-mbl.webp", // phones: own crop, blends into the copy below
+    mobileImage: "/assets/images/cabling/rearrange-cable-footer-mobile.jpg", // phones: the right side of the desktop photo (past its white fade)
     imageAlt: "Wires with ferrules fitted into terminal blocks in a control panel",
     ...contactData,
     phone: siteContact.phone,

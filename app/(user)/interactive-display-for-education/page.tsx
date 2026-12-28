@@ -1,9 +1,17 @@
 import Index from "@/app/components/CyberSolutions/InteractiveDisplayForEducation/Index";
-import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { interactiveDisplayForEducation } from "@/app/components/CyberSolutions/InteractiveDisplayForEducation/data";
+import {
+  interactiveDisplayForEducationJsonLd,
+  interactiveDisplayForEducationMetadata,
+} from "@/app/components/CyberSolutions/InteractiveDisplayForEducation/seo";
 
-export const metadata = solutionMetadata(interactiveDisplayForEducation);
+// Async: the share image is read from the banner file (bannerShareImage)
+export const generateMetadata = interactiveDisplayForEducationMetadata;
 
-const page = () => <Index />;
+const page = () => (
+  <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: interactiveDisplayForEducationJsonLd() }} />
+    <Index />
+  </>
+);
 
 export default page;

@@ -11,12 +11,12 @@ import { testimonials } from "../CableRearrangement/data";
 const assetRoot = "/assets/images/cabling/villa-cabling";
 
 export const villaAssets = {
-  heroDesktop: `${assetRoot}/hero-desktop.jpg`,
-  heroMobile: `${assetRoot}/hero-mobile.jpg`,
+  heroDesktop: `${assetRoot}/villa-cabling-hero.webp`,
+  heroMobile: `${assetRoot}/villa-cabling-hero-mobile.jpg`,
   overview: `${assetRoot}/overview.jpg`,
-  standards: `${assetRoot}/installation.jpg`,
-  contact: `${assetRoot}/contact.jpg`,
-  contactMobile: `${assetRoot}/villa-contact-mobile.jpg`,
+  standards: `${assetRoot}/villa-cabling-installation.webp`,
+  contact: `${assetRoot}/villa-contact-desktop.webp`,
+  contactMobile: `${assetRoot}/villa-contact-mobile-wide.jpg`, // phones: the sharp villa part of the desktop photo, near the 340px block's shape (less zoomed than the old tall villa-contact-mobile.jpg)
 };
 
 const hero: FeatureItem = {
@@ -28,9 +28,8 @@ const hero: FeatureItem = {
   description:
     "GS IT cables your home network from one tidy cabinet to every room, every floor and the gate outside. In new villas we cable before the walls close. In lived-in homes we work room by room.",
   backgroundImage: villaAssets.heroDesktop,
-  backgroundImageAlt: "Row of modern two-story villas in a Dubai community",
+  backgroundImageAlt: "Modern white villa with floor-to-ceiling windows and a landscaped entrance in Dubai",
   mobbanner: villaAssets.heroMobile,
-  mobbannerAlt: "Row of modern two-story villas in a Dubai community",
   bullets: [
     "New villas and fit-outs",
     "Lived-in villas",
@@ -44,6 +43,7 @@ const hero: FeatureItem = {
       bgButton: "bg-primary",
       dark: true,
       href: "#request",
+      hideUrl: true,
     },
     {
       text: "See what we install",
@@ -51,6 +51,7 @@ const hero: FeatureItem = {
       bgButton: "bg-white",
       dark: false,
       href: "#what-we-install",
+      hideUrl: true,
     },
   ],
 };
@@ -86,7 +87,7 @@ const overviewServices = [
   },
   {
     title: "Outdoor and annex links",
-    description: "Runs to the garden, majlis, maid’s room and annex.",
+    description: "Runs to the garden, majlis, maid's room and annex.",
   },
 ];
 const overviewOutcomes = [
@@ -301,7 +302,7 @@ const pricing: PricingSectionData = {
       "Whether we also supply the cabinet, switch and access points.",
     ],
   ],
-  button: { text: "Request a quote", href: "#request" },
+  button: { text: "Request a quote", href: "#request", hideUrl: true },
 };
 
 const whyChoose = {
@@ -343,7 +344,6 @@ const whyChoose = {
   metrics: [
     { value: `${portfolioData.google_score}/5`, label: "Google rating" },
     { value: "98%", label: "Client Retention" },
-    { value: "15-minute", label: "critical response under AMC" },
   ],
   testimonials,
 };
@@ -391,6 +391,7 @@ const faq = {
   },
   variant: "default" as const,
   numberOfListLeft: 5,
+  showAllOnMobile: true, // every question shows on phones and tablets, no "See All" button
   // Figma shows the first answer expanded. Answers for the collapsed items are not present in the supplied frame.
   faqData: [
     {
@@ -417,6 +418,7 @@ const faq = {
       question: "Will cabled access points fix weak Wi-Fi upstairs?",
       answer:
         "Usually, yes. Concrete floors and walls weaken Wi-Fi signals, so one router rarely covers a whole villa. A cabled access point in the ceiling of each floor gets the full internet speed through the cable, instead of relaying a weak signal the way a repeater does.",
+      links: [{ text: "cabled access point", href: "/villa-wifi-solutions" }],
     },
     {
       question: "Where should the network cabinet go?",
@@ -449,7 +451,7 @@ const faq = {
 const contact: ContactSectionData = {
   image: villaAssets.contact,
   mobileImage: villaAssets.contactMobile,
-  imageAlt: "Villa cabling walk-through",
+  imageAlt: "Villa exterior in a Dubai residential community",
   tag: "Book a walk-through",
   heading: "Tell Us About Your Villa.\nWe Will Plan Every Room.",
   description:
@@ -492,7 +494,7 @@ export const villaCablingData = {
   overview: {
     header: overviewHeader,
     image: villaAssets.overview,
-    imageAlt: "Color-coded cables ready for termination",
+    imageAlt: "White villa with glass doors opening onto a planted garden terrace",
     services: overviewServices,
     outcomesLabel: "What this means for you",
     outcomes: overviewOutcomes,

@@ -38,10 +38,10 @@ export const deskPhone9871: LogitechProductData = {
     meta: [
       { label: "Brand", value: "Cisco" },
       { label: "Series", value: "Desk Phone 9800" },
-      { label: "Display", value: "5\" colour touchscreen, 1280 × 720" },
+      { label: "Display", value: "5\" color touchscreen, 1280 × 720" },
       { label: "Lines", value: "32 on screen, up to 128 with KEMs" },
       { label: "Wireless", value: "Wi-Fi and Bluetooth 5.2" },
-      { label: "Colours", value: "Carbon Black, First Light" },
+      { label: "Colors", value: "Carbon Black, First Light" },
     ],
     aboutTitle: "About this series",
     about: [
@@ -122,7 +122,7 @@ export const deskPhone9871: LogitechProductData = {
       {
         icon: phoneIcons.lock,
         title: "Built-in security",
-        description: "Secure boot, TLS 1.3 signalling and encrypted media on every model.",
+        description: "Secure boot, TLS 1.3 signaling and encrypted media on every model.",
       },
       {
         icon: phoneIcons.wifi,
@@ -157,7 +157,7 @@ export const deskPhone9871: LogitechProductData = {
         {
           title: "Display and keys",
           rows: [
-            { label: "Display", value: "5\" colour touch LCD, 1280 × 720, backlit" },
+            { label: "Display", value: "5\" color touch LCD, 1280 × 720, backlit" },
             { label: "Line keys", value: "No physical line keys, 32 lines on screen, up to 128 with key expansion modules" },
             { label: "Key expansion", value: "1 module on PoE Class 3, up to 3 with a power adapter" },
           ],
@@ -229,7 +229,7 @@ export const deskPhone9871: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

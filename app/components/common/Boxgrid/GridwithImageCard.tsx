@@ -33,6 +33,7 @@ interface ITArchitectureOverviewProps {
   cardType?: string; 
   bgColor?:string;
   linkCards?: boolean; // opt-in: cards with an href become links (hover shadow + arrow)
+  compactImages?: boolean; // opt-in: phones (one column, below 640px) show image tiles wide and short (16:10) instead of square
 }
 
 export default function ITArchitectureOverview({
@@ -41,7 +42,8 @@ export default function ITArchitectureOverview({
   variant,
   cardType,
   bgColor,
-  linkCards = false
+  linkCards = false,
+  compactImages = false
 }: ITArchitectureOverviewProps) {
   return (
     <section className="bg-white rounded-2xl py-82">
@@ -59,7 +61,7 @@ export default function ITArchitectureOverview({
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-7.5 mt-52">
           {data.items.map((item, i) => (
-            <OverviewCell key={i} item={item} cardType={cardType} bgColor={bgColor} linkCard={linkCards} />
+            <OverviewCell key={i} item={item} cardType={cardType} bgColor={bgColor} linkCard={linkCards} compactImage={compactImages} />
           ))}
         </div>
       </div>
@@ -71,16 +73,18 @@ function OverviewCell({
   item,
   cardType,
   bgColor,
-  linkCard = false
+  linkCard = false,
+  compactImage = false
 }: {
   item: itemtype;
   cardType?: string;
   bgColor?:string;
   linkCard?: boolean;
+  compactImage?: boolean;
 }) {
   if (item.image) {
     return (
-      <div className="relative rounded-2xl overflow-hidden aspect-4/4 xl:aspect-5.4/4 md:aspect-auto sm:h-full md:min-h-[280px] xl:min-h-[353px]">
+      <div className={`relative rounded-2xl overflow-hidden ${compactImage ? "aspect-[16/10] sm:aspect-4/4" : "aspect-4/4"} xl:aspect-5.4/4 md:aspect-auto sm:h-full md:min-h-[280px] xl:min-h-[353px]`}>
         <Image
           src={item.image}
           alt={item.alt || item.title || "Office overview"}

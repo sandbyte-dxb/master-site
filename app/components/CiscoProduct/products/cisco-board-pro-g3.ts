@@ -130,7 +130,7 @@ export const boardProG3: LogitechProductData = {
       {
         icon: vcIcons.mic,
         title: "14-element microphones",
-        description: "Optimised for people within 4 m, with up to 8 IP microphones for more.",
+        description: "Optimized for people within 4 m, with up to 8 IP microphones for more.",
       },
       {
         icon: vcIcons.share,
@@ -249,7 +249,7 @@ export const boardProG3: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

@@ -169,7 +169,7 @@ export const fortiswitch648F: LogitechProductData = {
       },
       {
         question: "Which transceivers do the uplinks need?",
-        answer: "Fortinet FN-TRAN transceivers that match the uplink speed and the fibre or copper run. We include the right transceivers in the quote.",
+        answer: "Fortinet FN-TRAN transceivers that match the uplink speed and the fiber or copper run. We include the right transceivers in the quote.",
       },
       {
         question: "What support does it need?",
@@ -177,7 +177,7 @@ export const fortiswitch648F: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure the FortiSwitch 648F, migrate your VLANs from the old switches, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure the FortiSwitch 648F, migrate your VLANs from the old switches, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -191,7 +191,7 @@ export const fortiswitch648F: LogitechProductData = {
     items: [
       { title: "FortiSwitch 348G", text: "Multi-gig campus · Up to 1,560 W", image: `${IMG}/fortiswitch-300-series.webp`, href: `${FS_STORE}/fortiswitch-348G` },
       { title: "FortiSwitch 624F", text: "High-speed campus · Up to 1,440 W", image: `${IMG}/fortiswitch-600-series.webp`, href: `${FS_STORE}/fortiswitch-624F` },
-      { title: "FortiSwitch 1024E", text: "Data centre and core · Data only", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-1024E` },
+      { title: "FortiSwitch 1024E", text: "Data center and core · Data only", image: `${IMG}/fortiswitch-1000-series.webp`, href: `${FS_STORE}/fortiswitch-1024E` },
     ],
   },
   enquiryTabs: fsEnquiry({

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { SITE, CANONICAL_SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
-import { faqHeaderData } from "./data";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
+import { faqHeaderData, offerData } from "./data";
 
 // Head tags and JSON-LD for /elv-company-in-dubai, from the SEO handoff
 const PATH = "/elv-company-in-dubai";
@@ -30,49 +30,7 @@ export const elvCompanyMetadata: Metadata = {
   twitter: { card: "summary_large_image", site: "@gsituae", title: OG_TITLE, description: OG_DESCRIPTION, images: [{ url: IMAGE.url, alt: IMAGE.alt }] },
 };
 
-const offers: [string, string][] = [
-  ["CCTV Installation", "/cctv-solutions"],
-  ["SIRA CCTV Solutions", "/sira-approved-cctv-company-dubai"],
-  ["AI Video Analytics & ANPR", "/ai-video-analytics-anpr"],
-  ["CCTV AMC", "/cctv-amc-services-dubai"],
-  ["Access Control", "/access-control-systems"],
-  ["Biometric Time & Attendance", "/biometric-attendance-solutions-dubai"],
-  ["Intercom Systems", "/intercom-systems"],
-  ["Visitor Management", "/visitor-management-system"],
-  ["Queue Management", "/queue-management-system"],
-  ["IP Phone Solutions", "/ip-telephone-solutions-dubai"],
-  ["Cloud PBX & Cloud Telephony", "/cloud-pbx-dubai"],
-  ["PA Systems", "/professional-audio-pa-systems"],
-];
-
 const blocks = [
-  // Business entity: shared data in common/businessSchema.ts
-  businessSchema("ProfessionalService"),
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": `${URL}#service`,
-    name: "ELV and Physical Security Solutions in Dubai",
-    serviceType: "Extra Low Voltage (ELV) System Integration",
-    description:
-      "GS IT provides integrated ELV and physical security solutions, including CCTV, access control, intercom, biometric attendance, visitor management, queue management, IP telephony and PA systems.",
-    url: URL,
-    mainEntityOfPage: URL,
-    image: `${SITE}/assets/images/elv/banner.jpeg`,
-    provider: businessRef,
-    areaServed: [
-      { "@type": "City", name: "Dubai" },
-      { "@type": "Country", name: "United Arab Emirates" },
-    ],
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: "ELV and Physical Security Solutions",
-      itemListElement: offers.map(([name, path]) => ({
-        "@type": "Offer",
-        itemOffered: { "@type": "Service", name, url: `${SITE}${path}` },
-      })),
-    },
-  },
   // Questions come from the visible FAQ so the two always match
   {
     "@context": "https://schema.org",
@@ -85,6 +43,22 @@ const blocks = [
       acceptedAnswer: { "@type": "Answer", text: f.answer.trim() },
     })),
   },
+  // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+  // Offers: the visible "What We Offer" cards, grouped under their tab names; a card title is its two lines joined
+  serviceSchema({
+    path: PATH,
+    name: "ELV and Physical Security Solutions in Dubai",
+    alternateName: "ELV Company in Dubai",
+    serviceType: "Extra Low Voltage (ELV) Systems",
+    category: "ELV and Physical Security",
+    description:
+      "GS IT designs integrated ELV and security systems in Dubai and across the UAE, with CCTV, access control and communication technologies working together as one coordinated setup.",
+    audience: { audienceType: "Commercial, hospitality, retail, healthcare, education, residential and government sites" },
+    catalog: {
+      name: "ELV and Physical Security Solutions",
+      groups: offerData.cardData.map((tab) => ({ name: tab.label, offers: offersFrom(tab.cards, (c) => `${c.titleLine1} ${c.titleLine2}`, (c) => c.description) })),
+    },
+  }),
 ];
 
 export const elvCompanyJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

@@ -107,7 +107,7 @@ export const roomKitEq: LogitechProductData = {
             enquireLabel: "Enquire about this option",
           },
           {
-            name: "AV Integrator licence",
+            name: "AV Integrator license",
             desc: "For third-party audio",
             points: ["AES67 microphones and DSPs"],
             enquireLabel: "Enquire about this option",
@@ -211,7 +211,7 @@ export const roomKitEq: LogitechProductData = {
           title: "Audio",
           rows: [
             { label: "Microphone inputs", value: "3 analog, up to 8 Cisco IP microphones" },
-            { label: "Third-party audio", value: "AES67, with AV Integrator licence" },
+            { label: "Third-party audio", value: "AES67, with AV Integrator license" },
             { label: "Outputs", value: "Analog line out, HDMI, USB" },
           ],
         },
@@ -248,7 +248,7 @@ export const roomKitEq: LogitechProductData = {
       },
       {
         question: "Can it use third-party microphones?",
-        answer: "Yes, over AES67 with the AV Integrator licence.",
+        answer: "Yes, over AES67 with the AV Integrator license.",
       },
       {
         question: "What warranty does it have?",
@@ -256,7 +256,7 @@ export const roomKitEq: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

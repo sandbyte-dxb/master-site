@@ -170,7 +170,7 @@ export const fortiswitch624F: LogitechProductData = {
       },
       {
         question: "Which transceivers do the uplinks need?",
-        answer: "Fortinet FN-TRAN transceivers that match the uplink speed and the fibre or copper run. We include the right transceivers in the quote.",
+        answer: "Fortinet FN-TRAN transceivers that match the uplink speed and the fiber or copper run. We include the right transceivers in the quote.",
       },
       {
         question: "What support does it need?",
@@ -178,7 +178,7 @@ export const fortiswitch624F: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure the FortiSwitch 624F, migrate your VLANs from the old switches, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We design, install and configure the FortiSwitch 624F, migrate your VLANs from the old switches, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

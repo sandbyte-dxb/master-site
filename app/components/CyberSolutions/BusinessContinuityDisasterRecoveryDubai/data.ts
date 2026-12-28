@@ -1,55 +1,49 @@
 // Generated word for word from the design handoff (html/gsit-cybersecurity-handoff/pages/business-continuity-disaster-recovery-dubai.html).
+// Head tags and JSON-LD: this page's own SEO file, ./seo.ts
 // Images: public/assets/images/business-continuity-disaster-recovery-dubai. Icons: lucide names where lucide has the same icon, otherwise the design's SVG.
-import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+import type { CyberSolutionContent } from "../types";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { enquiryHref } from "@/app/components/common/Sections/enquiry";
-
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const SLUG = "business-continuity-disaster-recovery-dubai";
 const IMG = `/assets/images/${SLUG}`;
-const URL = `${SITE}/${SLUG}`;
 const NAME = "Business Continuity & Disaster Recovery";
-const TITLE = "Business Continuity & Disaster Recovery Dubai | GS IT";
-const DESCRIPTION =
-  "GS IT provides business continuity and disaster recovery solutions in Dubai: BCP consulting, IT disaster recovery and DRaaS. Book a BCDR assessment.";
-const SHARE_DESCRIPTION = "BCP consulting, IT disaster recovery and DRaaS for businesses in Dubai. Book a BCDR assessment.";
-const HERO_ALT = "IT team reviewing recovery dashboards in a modern office meeting room";
-const OG_IMAGE = `${IMG}/${SLUG}-og.jpg`;
+const HERO_ALT =
+  "IT team reviewing recovery dashboards in a modern office meeting room";
 const FORM = "#get-in-touch";
 // Form tabs: each service CTA opens the form on its own tab
 const TABS = [
-  { value: "bcp", label: "Business Continuity Planning (BCP)", title: "Get a Business Continuity & Disaster Recovery Assessment" },
-  { value: "disaster-recovery", label: "Disaster Recovery", title: "Get a Business Continuity & Disaster Recovery Assessment" },
-  { value: "draas", label: "Disaster Recovery as a Service (DRaaS)", title: "Get a Business Continuity & Disaster Recovery Assessment" },
+  {
+    value: "bcp",
+    label: "Business Continuity Planning (BCP)",
+    title: "Get a Business Continuity & Disaster Recovery Assessment",
+  },
+  {
+    value: "disaster-recovery",
+    label: "Disaster Recovery",
+    title: "Get a Business Continuity & Disaster Recovery Assessment",
+  },
+  {
+    value: "draas",
+    label: "Disaster Recovery as a Service (DRaaS)",
+    title: "Get a Business Continuity & Disaster Recovery Assessment",
+  },
 ];
 
 // No matching lucide icon: shield with two lines, and three linked nodes
-const POLICY_ICON = '<path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="M9 11h6M9 14h4"/>';
+const POLICY_ICON =
+  '<path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="M9 11h6M9 14h4"/>';
 const NETWORK_ICON =
   '<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5 6.5 17M12 11.5l5.5 5.5"/>';
 
 // "With a BCDR plan:" line with its bold phrase
-const plan = (bold: string, rest: string) => ({ label: "With a BCDR plan:", text: { text: `${bold}${rest}`, links: [{ text: bold }] } });
+const plan = (bold: string, rest: string) => ({
+  label: "With a BCDR plan:",
+  text: { text: `${bold}${rest}`, links: [{ text: bold }] },
+});
 
-export const businessContinuityDisasterRecovery: CyberSolutionPage = {
+export const businessContinuityDisasterRecovery: CyberSolutionContent = {
   slug: SLUG,
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    robots:
-      "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-    ogSiteName: "GS IT",
-    ogLocale: "en_US",
-    ogTitle: TITLE,
-    ogDescription: SHARE_DESCRIPTION,
-    image: OG_IMAGE,
-    imageWidth: 1200,
-    imageHeight: 630,
-    imageAlt: HERO_ALT,
-    twitterTitle: TITLE,
-    twitterDescription: SHARE_DESCRIPTION,
-  },
+  pageName: NAME, // page name sent with the enquiry form
   hero: {
     tag: "Business Continuity & Disaster Recovery · Dubai, UAE",
     heading:
@@ -58,20 +52,21 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
     description:
       "A server fails, a cyber attack locks your files or a key system goes offline. GS IT provides business continuity and disaster recovery solutions that keep essential work going and bring your IT systems back, with a plan built around how your business actually works.",
     buttons: [
-      { text: "Get a BCDR assessment", href: FORM, outline: false },
-      { text: "Explore our services", href: "#offer", outline: true },
+      { text: "Get a BCDR assessment", href: FORM, hideUrl: true, outline: false },
+      { text: "Explore our services", href: "#offer", hideUrl: true, outline: true },
     ],
+    // "\n" in desc: line break from 1280px up; smaller screens show it as a space
     points: [
       {
         value: `${portfolioData.years}+ Years`,
-        desc: "IT & Security Services Across the UAE",
+        desc: "IT & Security Services\nAcross the UAE",
       },
       {
         value: "BCP + DR",
-        desc: "Continuity Planning & IT Recovery, One Team",
+        desc: "Continuity Planning &\nIT Recovery, One Team",
       },
-      { value: "RTO & RPO", desc: "Agreed for Every Critical Function" },
-      { value: "Tested", desc: "Recovery Tests & Continuity Exercises" },
+      { value: "RTO & RPO", desc: "Agreed for Every\nCritical Function" },
+      { value: "Tested", desc: "Recovery Tests &\nContinuity Exercises" },
     ],
     image: {
       src: `${IMG}/bcdr-hero.webp`,
@@ -98,7 +93,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
         title: "One plan for people,",
         muted: "processes & IT systems",
         text: "Business continuity looks after people, processes and essential business functions. Disaster recovery looks after technology and IT infrastructure. GS IT brings both together, from the first assessment through to planning, implementation and ongoing recovery support.",
-        link: { text: "Get a BCDR assessment", href: FORM },
+        link: { text: "Get a BCDR assessment", href: FORM, hideUrl: true },
       },
       caption: "How we deliver",
       steps: [
@@ -297,6 +292,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
             text: "Discuss your business continuity requirements",
             shortText: "Get a consultation",
             href: enquiryHref("bcp"),
+            hideUrl: true,
           },
           list: [
             {
@@ -324,10 +320,10 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
         {
           image: {
             // src: `${IMG}/bcdr-dr-cloud.webp`,
-            src: `${IMG}/Cloud.jpg`,
-            alt: "Cloud recovery connecting business systems across a city",
-            width: 1000,
-            height: 639,
+            src: `${IMG}/bcdr-cloud-backup.webp`,
+            alt: "Laptop showing a cloud backup in progress beside a server with a security shield",
+            width: 1448,
+            height: 1086,
           },
           title: "Disaster Recovery Solutions",
           paragraphs: [
@@ -337,6 +333,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
             text: "Explore disaster recovery solutions",
             shortText: "Get a consultation",
             href: enquiryHref("disaster-recovery"),
+            hideUrl: true,
           },
           list: [
             {
@@ -348,8 +345,8 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
               text: "Set recovery priorities and procedures for business-critical servers, applications, databases and workloads.",
             },
             {
-              title: "Microsoft 365 & Google Workspace Backup",
-              text: "Protect email, files and collaboration data with independent backup, so you can restore it if it is deleted, corrupted or encrypted. This is about getting your data back, not keeping Microsoft or Google services online during their own outages.",
+              title: "Network & Identity Recovery",
+              text: "Plan how connectivity, directory and sign-in services are restored first, so staff can reach recovered systems.",
             },
             {
               title: "Ransomware Recovery Planning",
@@ -370,7 +367,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
           },
           title: "Disaster Recovery as a Service (DRaaS)",
           paragraphs: [
-            "DRaaS gives you disaster recovery as a managed service. It suits businesses that don’t want to run their own secondary site or manage the full recovery setup in-house. Depending on your architecture and the agreed scope, GS IT can help with:",
+            "DRaaS gives you disaster recovery as a managed service. It suits businesses that don’t want to run their own secondary site or manage the full recovery setup in-house.",
           ],
           note: {
             label: "Best for:",
@@ -380,6 +377,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
             text: "Get a DRaaS consultation",
             shortText: "Get a consultation",
             href: enquiryHref("draas"),
+            hideUrl: true,
           },
           checks: [
             "Recovery environment planning & setup",
@@ -389,6 +387,33 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
             "Scheduled recovery & failover testing",
             "Failback planning & support",
           ],
+        },
+      ],
+    },
+    {
+      id: "technology",
+      type: "partners",
+      columns: 2,
+      head: {
+        tag: "Technology partners",
+        heading: "Recovery Technology\nWe Work With",
+        highlightLast: 3,
+        subhead: "",
+      },
+      logos: [
+        {
+          src: "/assets/images/technology-partners/logos/acronis.webp",
+          alt: "Acronis logo",
+          width: 350,
+          height: 72,
+          href: "/acronis-advanced-backup",
+        },
+        {
+          src: "/assets/images/technology-partners/logos/veeam.webp",
+          alt: "Veeam logo",
+          width: 350,
+          height: 106,
+          href: "/veeam-partner-dubai",
         },
       ],
     },
@@ -456,7 +481,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
         },
       ],
       overlap: {
-        title: "What drives the cost of each option",
+        title: "What drives the cost of a BCDR engagement",
         items: [
           "Number of business functions & IT workloads in scope",
           "Your RTO & RPO targets",
@@ -610,8 +635,9 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
       heading: "Not sure which service\nyou need?",
       highlightLast: 2,
       text: "Tell us about your business and IT environment. We’ll assess your continuity and recovery needs and recommend a practical scope.",
-      button: { text: "Talk to GS IT", href: FORM },
-      image: `${IMG}/Collaborative Discussion in a Modern Office.png`,
+      button: { text: "Talk to GS IT", href: FORM, hideUrl: true },
+      image: `${IMG}/bcdr-office-discussion.webp`,
+      imageAlt: "Colleagues discussing work together at office computers",
       checks: [
         "Business impact & risk review",
         "Realistic RTO & RPO targets",
@@ -684,6 +710,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
             "What is the difference between backup & disaster recovery?",
           answer:
             "Backup makes copies of your data so it can be restored. Disaster recovery uses planned procedures and recovery infrastructure to bring IT systems and services back after an incident. Backup is an important part of most disaster recovery strategies, but on its own it is not a recovery plan.",
+          links: [{ text: "copies of your data", href: "/backup-as-a-service" }],
         },
         {
           question: "What are RTO & RPO in disaster recovery?",
@@ -724,6 +751,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
             "Can GS IT create a disaster recovery plan for our existing IT infrastructure?",
           answer:
             "Yes. We build disaster recovery plans around existing on-premises, cloud and hybrid environments. The scope depends on your current infrastructure, critical workloads, backup setup and recovery objectives.",
+          links: [{ text: "cloud and hybrid environments", href: "/cloud-and-ai-solutions" }],
         },
         {
           question:
@@ -776,108 +804,4 @@ export const businessContinuityDisasterRecovery: CyberSolutionPage = {
       },
     ],
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: { "@id": BUSINESS_ID },
-      },
-      publisher: { "@id": BUSINESS_ID },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      mainEntity: { "@id": `${URL}#service` },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${URL}#primaryimage`,
-        url: `${SITE}${OG_IMAGE}`,
-        width: 1200,
-        height: 630,
-        caption: HERO_ALT,
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${URL}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Cybersecurity",
-          item: `${SITE}/cyber-security-solutions-dubai`,
-        },
-        { "@type": "ListItem", position: 3, name: NAME, item: URL },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Business Continuity & Disaster Recovery Solutions in Dubai",
-      serviceType: "Business continuity and disaster recovery",
-      description:
-        "Business continuity planning, business impact analysis, risk assessment, IT disaster recovery across on-premises, cloud and hybrid environments, Disaster Recovery as a Service (DRaaS), RTO and RPO definition and recovery testing for businesses in Dubai and the UAE.",
-      url: URL,
-      image: `${SITE}${OG_IMAGE}`,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-      provider: { "@id": BUSINESS_ID },
-      areaServed: {
-        "@type": "City",
-        name: "Dubai",
-        containedInPlace: { "@type": "Country", name: "United Arab Emirates" },
-      },
-      audience: {
-        "@type": "BusinessAudience",
-        name: "Businesses in Dubai and the UAE",
-      },
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "Backup as a Service",
-          url: `${SITE}/backup-as-a-service`,
-        },
-        {
-          "@type": "Service",
-          name: "Data loss prevention (DLP)",
-          url: `${SITE}/dlp-solutions`,
-        },
-        {
-          "@type": "Service",
-          name: "Device and data encryption",
-          url: `${SITE}/device-encryption`,
-        },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Business continuity and disaster recovery services",
-        itemListElement: [
-          "Business Continuity Planning (BCP) Services",
-          "Disaster Recovery Solutions",
-          "Disaster Recovery as a Service (DRaaS)",
-        ].map((name) => ({
-          "@type": "Offer",
-          itemOffered: { "@type": "Service", name },
-        })),
-      },
-    },
-    {
-      // mainEntity is rebuilt from the visible FAQ by solutionJsonLd, so the two always match
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${URL}#faq`,
-      isPartOf: { "@id": `${URL}#webpage` },
-      mainEntity: [],
-    },
-  ],
 };

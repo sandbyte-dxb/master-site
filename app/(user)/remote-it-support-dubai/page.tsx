@@ -1,13 +1,18 @@
-import type { Metadata } from "next";
 import Index from "../../components/RemoteITSupportAmc/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import { remoteItSupportMetadata, remoteItSupportJsonLd } from "../../components/RemoteITSupportAmc/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/remote-it-support-dubai") },
-};
+// Meta, OG/Twitter and schema from the page's own SEO file. Async: the share image is read from the banner file.
+export const generateMetadata = remoteItSupportMetadata;
 
 const page = async () => {
-    return <Index />;
+  return (
+    <>
+      {remoteItSupportJsonLd().map((json, i) => (
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: json }} />
+      ))}
+      <Index />
+    </>
+  );
 };
 
 export default page;

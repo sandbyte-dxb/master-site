@@ -33,7 +33,7 @@ export const bannerData: FeatureItem = {
   mobbanner: mobileBanner(BANNER),
   buttons: [
     primaryButton("Get a DLP proposal", acronisEnq.managed("Acronis Advanced DLP", PRODUCT)),
-    outlineButton("Request an Acronis licence quote", acronisEnq.licence("Acronis licensing / co-managed")),
+    outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")),
   ],
   points: acronisPoints,
 };
@@ -72,7 +72,7 @@ export const capabilitiesData: ServicesDataType = {
   data: [
     { icon: "WandSparkles", title: "Automatic policy creation", description: "Observation mode maps real data flows and generates a baseline policy you validate.", cost: { label: "", text: "Policies match the business, not a guess." } },
     { icon: "Usb", title: "70+ controlled channels", description: "Removable storage, printers, clipboard, email, webmail, messengers, file sharing and social networks.", cost: { label: "", text: "Every common exit route is covered." } },
-    { icon: "ScanSearch", title: "Pre-built classifiers", description: "Detect personal data, health data, payment card data and confidential documents.", cost: { label: "", text: "Regulated data is recognised from day one." } },
+    { icon: "ScanSearch", title: "Pre-built classifiers", description: "Detect personal data, health data, payment card data and confidential documents.", cost: { label: "", text: "Regulated data is recognized from day one." } },
     { icon: "SlidersHorizontal", title: "Strict or adaptive enforcement", description: "Block anything not approved, or let users justify new transfers for review.", cost: { label: "", text: "Security without stopping work." } },
     { icon: "BellRing", title: "Alerts, logs and reports", description: "Real-time alerts, policy-based logging and compliance reports.", cost: { label: "", text: "Investigations and audits have the evidence." } },
   ],
@@ -89,7 +89,7 @@ export const capabilitiesCta: CtaBandData = {
 
 export const modelsData: TechMediumTableData = {
   tag: "Engagement models",
-  heading: "Licence It, \nor Have Us Run It",
+  heading: "License It, \nor Have Us Run It",
   highlightLast: 5,
   subhead:
     "Same Acronis Advanced DLP either way. The difference is who watches it every day and who acts when something goes wrong.",
@@ -105,7 +105,7 @@ export const modelsData: TechMediumTableData = {
     { feature: "Policy changes and exceptions", co: "Your IT team", managed: "GS IT, within SLA" },
     { feature: "Monthly plain-language report", co: "Console access", managed: "Included" },
     { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 10-minute critical response" },
-    { feature: "Billing", co: "Licence subscription", managed: "One predictable monthly fee" },
+    { feature: "Billing", co: "License subscription", managed: "One predictable monthly fee" },
   ],
   cta: { button: "Compare both options for my setup", href: acronisEnq.managed("Fully managed Acronis"), background: "!p-0" },
 };
@@ -118,7 +118,7 @@ export const relatedData: RelatedCardsData = {
     "Advanced DLP runs on the same agent and console as the rest of Acronis Cyber Protect Cloud. Add packs as your needs grow.",
   linkLabel: "Learn more",
   items: [
-    { title: "Acronis partner hub", text: "Managed or licence-only Acronis from GS IT", href: "/acronis-partner-dubai" },
+    { title: "Acronis partner hub", text: "Managed or license-only Acronis from GS IT", href: "/acronis-partner-dubai" },
     { title: "Cyber Protect Cloud", text: "The base platform: backup and security in one agent", href: "/acronis-cyber-protect-cloud" },
     { title: "Advanced Backup", text: "Continuous protection and database backup", href: "/acronis-advanced-backup" },
     { title: "Disaster Recovery", text: "Fail over to the cloud and keep working", href: "/acronis-disaster-recovery" },
@@ -135,7 +135,7 @@ export const faqHeaderData = {
   faqData: [
     { question: "How long does it take to set up?", answer: "Acronis recommends an observation period of about one to two months to learn your data flows. Reviewing and approving the generated policy then takes a few hours." },
     { question: "Will DLP block my team from working?", answer: "Not if it is set up well. The policy is built from how your team already shares data, and adaptive mode lets staff justify new transfers instead of being blocked outright." },
-    { question: "Which data does it recognise?", answer: "Pre-built classifiers detect personal data, health data, payment card data and documents marked confidential. Custom rules can be added for your own sensitive data." },
+    { question: "Which data does it recognize?", answer: "Pre-built classifiers detect personal data, health data, payment card data and documents marked confidential. Custom rules can be added for your own sensitive data." },
     { question: "Does it need separate software?", answer: "No. Advanced DLP runs on the same Acronis agent as backup and security, managed from the same console." },
   ],
 };
@@ -150,6 +150,6 @@ export const enquiryData = acronisEnquiry({
   steps: [
     { title: "Discovery call", text: "Tell us what you run, what you need to protect, and where your data must live." },
     { title: "Health review", text: "We check your current backup and security setup and show you the gaps." },
-    { title: "Your proposal", text: "Managed or licence-only, scoped to your environment, with the SLA in writing." },
+    { title: "Your proposal", text: "Managed or license-only, scoped to your environment, with the SLA in writing." },
   ],
 });

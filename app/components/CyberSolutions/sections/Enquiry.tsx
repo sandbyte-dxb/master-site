@@ -4,7 +4,7 @@ import { DARK } from "@/app/components/common/Sections/Solution/ui";
 import type { CyberSolutionContent, CyberSolutionPage } from "../types";
 
 // A page's data, with its JSON-LD (CyberSolutionPage) or without it (CyberSolutionContent, SEO in the page's own seo.ts)
-type EnquiryPage = CyberSolutionContent & { jsonLd?: CyberSolutionPage["jsonLd"] };
+type EnquiryPage = Omit<CyberSolutionContent, "hero"> & { jsonLd?: CyberSolutionPage["jsonLd"] };
 
 // Page name for the form's product_page: the page's pageName when set, else the structured-data breadcrumb,
 // e.g. "Endpoint Security", else the slug
@@ -39,6 +39,7 @@ export const enquiry = (page: EnquiryPage): EnquiryTabsData => {
     fields: [...(selectField ? [selectField] : []), ...(c.fields ?? [])],
     initial: !sel || sel.empty || first === undefined ? undefined : { [sel.name]: typeof first === "string" ? first : first.value },
     formSub: c.formSub,
+    ...(c.formSubAsParagraph && { formSubAsParagraph: true }),
     page: page.slug,
     formKey: "cyber_service_enquiry" as const,
     hidden: { product_page: pageName(page) },
@@ -60,6 +61,7 @@ export const enquiry = (page: EnquiryPage): EnquiryTabsData => {
       highlightLast: c.highlightLast ?? 0,
       intro: c.text,
       steps: c.steps ?? [],
+      ...(c.ticks ? { ticks: c.ticks } : {}),
       note: "",
       image: c.image,
       ...(c.imageAlt ? { imageAlt: c.imageAlt } : {}),

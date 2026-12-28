@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Index, { heroBanner } from "@/app/components/CyberSolutions/IotSolutionsDubai/Index";
 import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
 import { iotSolutionsDubai } from "@/app/components/CyberSolutions/IotSolutionsDubai/data";
+import { iotServiceJsonLd } from "@/app/components/CyberSolutions/IotSolutionsDubai/service";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 
@@ -20,6 +21,12 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-const page = () => <Index />;
+const page = () => (
+  <>
+    {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards */}
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: iotServiceJsonLd() }} />
+    <Index />
+  </>
+);
 
 export default page;

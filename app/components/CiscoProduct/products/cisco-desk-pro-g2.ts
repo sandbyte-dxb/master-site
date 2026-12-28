@@ -46,7 +46,7 @@ export const deskProG2: LogitechProductData = {
       { label: "Display", value: "27\" 4K touch" },
       { label: "Camera", value: "48 MP main, 14.5 MP 105° wide" },
       { label: "Microphones", value: "8-element array" },
-      { label: "Colour", value: "Carbon Black" },
+      { label: "Color", value: "Carbon Black" },
     ],
     aboutTitle: "About this series",
     about: [
@@ -119,7 +119,7 @@ export const deskProG2: LogitechProductData = {
       {
         icon: vcIcons.display,
         title: "27-inch 4K touch",
-        description: "A 4K display with 98% DCI-P3 colour, for meetings and everyday work.",
+        description: "A 4K display with 98% DCI-P3 color, for meetings and everyday work.",
         highlight: true,
       },
       {
@@ -176,7 +176,7 @@ export const deskProG2: LogitechProductData = {
           title: "Display",
           rows: [
             { label: "Panel", value: "27\", 3840 × 2160, 350 nits" },
-            { label: "Colour", value: "98% DCI-P3, 10-bit" },
+            { label: "Color", value: "98% DCI-P3, 10-bit" },
             { label: "Touch", value: "Multi-touch with palm rejection, optional stylus" },
           ],
         },
@@ -193,7 +193,7 @@ export const deskProG2: LogitechProductData = {
           title: "Audio",
           rows: [
             { label: "Microphones", value: "8-element beamforming array" },
-            { label: "Speakers", value: "Left, centre and right channels with dual woofers" },
+            { label: "Speakers", value: "Left, center and right channels with dual woofers" },
           ],
         },
       ],
@@ -251,7 +251,7 @@ export const deskProG2: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

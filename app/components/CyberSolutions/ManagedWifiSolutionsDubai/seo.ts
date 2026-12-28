@@ -1,0 +1,120 @@
+import type { Metadata } from "next";
+import {
+  CANONICAL_SITE,
+  canonicalUrl,
+  siteRobots,
+} from "@/app/components/common/site";
+import { bannerShareImage } from "@/app/components/common/bannerShareImage";
+import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
+import { ROBOTS, ROUTES } from "../shared/it-infrastructure-shared";
+import { managedWifiSolutionsDubai as page } from "./data";
+
+// Head tags and JSON-LD for /managed-wifi-solutions-dubai, from the SEO handoff (AGENTS.md "SEO files: one per page").
+// Visible page content, including the hero images and their alt text and the FAQs, stays in ./data.ts.
+// The shared CyberSolutions/seo.ts (solutionMetadata, solutionJsonLd) is left for the other solution pages.
+
+const PATH = `/${page.slug}`;
+// Page URL and @ids on the live domain, same as the canonical
+const URL = canonicalUrl(PATH);
+const TITLE = "Managed Wi-Fi Dubai | Business Wi-Fi Solutions | GS IT";
+const DESCRIPTION =
+  "Managed Wi-Fi in Dubai for offices, hotels, retail and warehouses. GS IT surveys, designs, deploys and monitors secure business Wi-Fi under an SLA.";
+const OG_TITLE = "Managed Wi-Fi Solutions in Dubai | GS IT";
+const OG_DESCRIPTION =
+  "Secure, consistent business Wi-Fi for employees, guests, voice devices and operational systems, designed, deployed and monitored by GS IT.";
+// This page keeps its banner in hero.image (desktop) and hero.mobbanner (phones); one alt for every screen.
+// The handoff's managed-wifi-dubai-og.jpg is the same file as the mobile banner, so the share image follows the mobile banner.
+const BANNER = {
+  mobbanner: page.hero.mobbanner,
+  backgroundImage: page.hero.image.src,
+  backgroundImageAlt: page.hero.image.alt,
+};
+
+// Share image: follows the banner by itself (mobile banner, its real size and type, via bannerShareImage).
+// Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
+export async function managedWifiSolutionsDubaiMetadata(): Promise<Metadata> {
+  const shareImage = await bannerShareImage(BANNER);
+  return {
+    title: TITLE,
+    description: DESCRIPTION,
+    robots: siteRobots(ROBOTS),
+    alternates: { canonical: URL },
+    openGraph: {
+      type: "website",
+      siteName: "GS IT",
+      locale: "en_AE",
+      url: URL,
+      title: OG_TITLE,
+      description: OG_DESCRIPTION,
+      images: shareImage ? [shareImage] : undefined,
+    },
+    twitter: {
+      card: "summary_large_image",
+      site: "@gsituae",
+      title: OG_TITLE,
+      description: OG_DESCRIPTION,
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
+    },
+  };
+}
+
+const faq = page.sections.find((s) => s.type === "faq");
+
+// The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it
+// with businessRef. The handoff's WebPage names its WebSite inline (no #website @id), so this page has no WebSite block.
+// BreadcrumbList is the page's earlier block on the live domain; schemaFilter hides it and the WebPage "breadcrumb" field for now.
+// The FAQPage questions follow the visible FAQ.
+const blocks = withVisibleFaq(
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": `${URL}#breadcrumb`,
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: `${CANONICAL_SITE}/`,
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Network Solutions",
+          item: canonicalUrl(ROUTES.networkSolutions),
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "Managed Wi-Fi Solutions in Dubai",
+          item: URL,
+        },
+      ],
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${URL}#faq`,
+      url: URL,
+    },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/managed-wifi-solutions-dubai",
+      name: "Managed Wi-Fi Solutions in Dubai",
+      alternateName: "Managed Wi-Fi Services",
+      serviceType: "Managed Wi-Fi",
+      category: "Wi-Fi and Wireless Services",
+      description:
+        "GS IT surveys, designs, deploys and monitors managed Wi-Fi for businesses in Dubai, giving employees, guests and operational systems secure, consistent coverage under a structured SLA.",
+      audience: { audienceType: "Offices, hotels, retail and warehouses" },
+    }),
+  ],
+  faq?.type === "faq" ? faq.items : [],
+);
+
+export const managedWifiSolutionsDubaiJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

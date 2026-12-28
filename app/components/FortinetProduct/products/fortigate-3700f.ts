@@ -14,7 +14,7 @@ export const fortigate3700F: LogitechProductData = {
     title: "FortiGate 3700F Next-Generation Firewall in Dubai | GS IT",
     description: "FortiGate 3700F from GS IT, a Fortinet Authorized Partner in Dubai. 75 Gbps threat protection, 589 Gbps firewall. Get sizing, installation and support.",
     ogTitle: "FortiGate 3700F Next-Generation Firewall in Dubai | GS IT",
-    ogDescription: "A 2RU firewall for data centres and latency-sensitive networks, with 400GE and ultra-low-latency ports.",
+    ogDescription: "A 2RU firewall for data centers and latency-sensitive networks, with 400GE and ultra-low-latency ports.",
   },
   name: "FortiGate 3700F",
   image: `${IMG}/fortigate-3700f-card.webp`,
@@ -23,10 +23,10 @@ export const fortigate3700F: LogitechProductData = {
     crumbs: fgCrumbs("FortiGate 3700F"),
     gallery: [{ src: `${IMG}/fortigate-3700f-card.webp`, alt: "FortiGate 3700F next-generation firewall" }],
     badge: fgBadge,
-    tag: "Fortinet data centre firewall",
+    tag: "Fortinet data center firewall",
     heading: "FortiGate\n 3700F",
     highlightLast: 1,
-    description: "A 2RU firewall for data centres and latency-sensitive networks, with 400GE and ultra-low-latency ports.",
+    description: "A 2RU firewall for data centers and latency-sensitive networks, with 400GE and ultra-low-latency ports.",
     pills: ["NP7 and CP9", "Ultra-low latency"],
     meta: [
       { label: "Brand", value: "Fortinet" },
@@ -79,7 +79,7 @@ export const fortigate3700F: LogitechProductData = {
     tag: "Features",
     heading: "Security that keeps pace\n with your network",
     highlightLast: 3,
-    subhead: "The 3700F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data centre.",
+    subhead: "The 3700F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data center.",
     data: [
       {
         icon: fgIcons.chip,
@@ -94,7 +94,7 @@ export const fortigate3700F: LogitechProductData = {
       {
         icon: fgIcons.segments,
         title: "Internal segmentation",
-        description: "Separate server zones and business units inside the data centre, so one breach cannot spread freely.",
+        description: "Separate server zones and business units inside the data center, so one breach cannot spread freely.",
       },
       {
         icon: fgIcons.lock,
@@ -118,7 +118,7 @@ export const fortigate3700F: LogitechProductData = {
     heading: "Where the 3700F\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "The 3700F is built for networks where microseconds matter, such as financial trading. Its ultra-low-latency ports sit beside 400GE ports for the data centre spine.",
+      "The 3700F is built for networks where microseconds matter, such as financial trading. Its ultra-low-latency ports sit beside 400GE ports for the data center spine.",
       "GS IT sizes the right model and FortiGuard bundle, migrates your existing rules, then installs and supports the firewall after go-live.",
     ],
     facts: [
@@ -211,7 +211,7 @@ export const fortigate3700F: LogitechProductData = {
     faqData: [
       {
         question: "Who is the FortiGate 3700F for?",
-        answer: "It suits latency-sensitive and 400GE data centres. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
+        answer: "It suits latency-sensitive and 400GE data centers. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
       },
       {
         question: "What is the difference between the 3700F and 3701F?",
@@ -227,7 +227,7 @@ export const fortigate3700F: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 3700F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 3700F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -239,9 +239,9 @@ export const fortigate3700F: LogitechProductData = {
     linkLabel: "View product",
     columns: 3,
     items: [
-      { title: "FortiGate 3200F", text: "Data centre · 45 Gbps threat protection", image: `${IMG}/fortigate-3200f-card.webp`, href: `${FG_STORE}/fortigate-3200f` },
-      { title: "FortiGate 3500F", text: "Data centre · 63 Gbps threat protection", image: `${IMG}/fortigate-3500f-card.webp`, href: `${FG_STORE}/fortigate-3500f` },
-      { title: "FortiGate 4200F", text: "Data centre · 45 Gbps threat protection", image: `${IMG}/fortigate-4200f-card.webp`, href: `${FG_STORE}/fortigate-4200f` },
+      { title: "FortiGate 3200F", text: "Data center · 45 Gbps threat protection", image: `${IMG}/fortigate-3200f-card.webp`, href: `${FG_STORE}/fortigate-3200f` },
+      { title: "FortiGate 3500F", text: "Data center · 63 Gbps threat protection", image: `${IMG}/fortigate-3500f-card.webp`, href: `${FG_STORE}/fortigate-3500f` },
+      { title: "FortiGate 4200F", text: "Data center · 45 Gbps threat protection", image: `${IMG}/fortigate-4200f-card.webp`, href: `${FG_STORE}/fortigate-4200f` },
     ],
   },
   enquiryTabs: fgEnquiry({

@@ -1,13 +1,16 @@
-import type { Metadata } from "next";
-import Index from "../../components/SmartClassroomSolutions/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import Index from "@/app/components/SmartClassroomSolutions/Index";
+import { smartClassroomJsonLd, smartClassroomMetadata } from "@/app/components/SmartClassroomSolutions/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/smart-classroom-av-solutions") },
-};
+// Head tags and JSON-LD come from the page's SEO file (app/components/SmartClassroomSolutions/seo.ts).
+export const generateMetadata = smartClassroomMetadata;
 
-const page = async () => {
-    return <Index />;
+const page = () => {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: smartClassroomJsonLd() }} />
+      <Index />
+    </>
+  );
 };
 
 export default page;

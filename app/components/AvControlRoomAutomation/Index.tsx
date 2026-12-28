@@ -28,13 +28,13 @@ import {
 const Index = () => (
   <>
     {/* Dark boardroom photo: charcoal fade instead of the default navy */}
-    <BannerMain bannerData={bannerData} darkMode darkTone="#22242c" desktopOverlay descstyle="max-w-[62ch]" />
+    <BannerMain bannerData={bannerData} darkMode darkModeDesktopOnly darkTone="#22242c" desktopOverlay descstyle="max-w-[62ch]" />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <ContrastTable data={compareData} variant="subtitleBorder" subtitleClass="max-w-[110ch]" />
-    <FactorGroups id="included" data={includedData} variant="subtitleBorder" subtitleClass="max-w-[110ch]" />
+    <FactorGroups id="included" data={includedData} hideUrls variant="subtitleBorder" subtitleClass="max-w-[110ch]" />
     <ControlFlow data={flowData} variant="subtitleBorder" subtitleClass="max-w-[110ch]" />
     <DayTimeline data={dayData} variant="subtitleBorder" subtitleClass="max-w-[110ch]" />
-    <SpaceCards data={spacesData} variant="default" subtitleClass="max-w-[60ch]" />
+    <SpaceCards data={spacesData} hideUrls variant="default" subtitleClass="max-w-[60ch]" />
     <ProcessOutputs data={processData} variant="subtitleBorder" subtitleClass="max-w-[110ch]" />
     <WhyCertified data={whyData} variant="default" subtitleClass="max-w-[60ch]" />
     <FaqSection faqHeaderData={faqData} faqData={faqData.faqData} variant="default" numberOfListLeft={5} />

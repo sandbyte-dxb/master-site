@@ -1,5 +1,5 @@
 // Shared GS IT phone number; this file has its own local contactData section
-import { contactData as siteContact } from "@/app/components/common/data";
+import { contactData as siteContact, portfolioData } from "@/app/components/common/data";
 import type { FeatureItem as HeroData } from "@/app/components/common/Banner/BannerMain";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
 import { testimonials } from "../CableRearrangement/data";
@@ -9,7 +9,7 @@ const assetRoot = "/assets/images/cabling/fiber-splicing";
 
 export const fiberSplicingAssets = {
   heroDesktop: `${assetRoot}/hero-desktop.jpg`,
-  heroMobile: `${assetRoot}/hero-mobile.jpg`,
+  heroMobile: `${assetRoot}/fiber-splicing-hero-mobile.jpg`,
   services: {
     fusion: `${assetRoot}/fusion-splicing.jpg`,
     termination: `${assetRoot}/fiber-termination.jpg`,
@@ -17,6 +17,7 @@ export const fiberSplicingAssets = {
     extending: `${assetRoot}/extending-rerouting.jpg`,
   },
   contact: `${assetRoot}/fiber-splicing-request.jpg`,
+  contactMobile: `${assetRoot}/fiber-splicing-request-mobile.jpg`,
 } as const;
 
 const arrowIcon = "/assets/images/icons/fullarrow.svg";
@@ -32,11 +33,10 @@ export const heroData: HeroData = {
   backgroundImage: fiberSplicingAssets.heroDesktop,
   backgroundImageAlt: "Fiber cleaver holding a stripped optical fiber, with a yellow fiber cable on a steel bench",
   mobbanner: fiberSplicingAssets.heroMobile,
-  mobbannerAlt: "Fiber cleaver holding a stripped optical fiber, with a yellow fiber cable on a steel bench",
   keypoints: ["Fusion splicing", "Termination", "Extending and rerouting", "Loss and OTDR testing"],
   buttons: [
-    { text: "Request splicing", icon: arrowIcon, bgButton: "bg-primary", dark: true, href: "#request" },
-    { text: "See our services", icon: arrowIcon, bgButton: "bg-white", dark: false, href: "#services" },
+    { text: "Request splicing", icon: arrowIcon, bgButton: "bg-primary", dark: true, href: "#request", hideUrl: true },
+    { text: "See our services", icon: arrowIcon, bgButton: "bg-white", dark: false, href: "#services", hideUrl: true },
   ],
 };
 
@@ -53,31 +53,36 @@ export const services = {
   services: [
     {
       image: fiberSplicingAssets.services.fusion,
-      imageAlt: "Fusion splicing",
+      imageAlt: "Technician splicing two fibers in a fusion splicer, with an OTDR on the bench beside it",
       title: "Fusion splicing",
       description: "Fibers welded together with an arc for the lowest possible loss.",
       jobs: ["New backbone and riser links", "Links between buildings", "Pigtails onto patch panels"],
     },
     {
       image: fiberSplicingAssets.services.termination,
-      imageAlt: "Termination",
+      imageAlt: "Fiber patch cords terminated with SC, ST and FC connectors",
       title: "Termination",
       description: "Connectors fitted to each fiber, ready for switches and panels.",
       jobs: ["New fiber cable in a rack", "Changing connector types", "Replacing damaged connectors"],
     },
     {
       image: fiberSplicingAssets.services.testing,
-      imageAlt: "Loss and OTDR testing",
+      imageAlt: "Technician holding a fiber test meter connected to a patch cord in a cabinet",
       title: "Loss and OTDR testing",
       description: "Loss tests and OTDR traces that prove each fiber meets its budget.",
       jobs: ["Handover of new fiber", "Checking an existing link", "Checks before a speed upgrade"],
     },
     {
       image: fiberSplicingAssets.services.extending,
-      imageAlt: "Extending and rerouting",
+      imageAlt: "Technician connecting a fiber patch cord to an OTDR beside a fusion splicer on site",
       title: "Extending and rerouting",
       description: "New cable spliced onto an existing link, then tested end to end.",
-      jobs: ["Moving a rack or comms room", "Changes after a fit-out", "Joining a new building to the link"],
+      jobs: [
+        "Moving a rack or comms room",
+        "Changes after a fit-out",
+        "Joining a new building to the link",
+        "Repairing a cut or damaged fiber",
+      ],
     },
   ],
 };
@@ -91,7 +96,7 @@ export const benefits = {
     subhead:
       "A splice disappears once the tray is closed. How well it was made decides how the link performs for years.",
   } satisfies SectionHeaderData,
-  button: { text: "Request splicing", href: "#request" },
+  button: { text: "Request splicing", href: "#request", hideUrl: true },
   items: [
     {
       number: "01",
@@ -177,7 +182,7 @@ export const splicePoints = {
       "Most links have splices at both ends, and some have joints along the route. Each one is protected in a tray, labeled and included in the link test.",
   } satisfies SectionHeaderData,
   buttons: [
-    { text: "Request splicing", href: "#request", primary: true },
+    { text: "Request splicing", href: "#request", primary: true, hideUrl: true },
     { text: siteContact.phone, href: siteContact.phoneHref },
   ],
   listTitle: "Three places we splice",
@@ -249,6 +254,12 @@ export const reasons = [
   },
 ];
 
+// No AMC response time here: it is not a commitment of the splicing service.
+export const metrics = [
+  { value: `${portfolioData.google_score}/5`, label: "Google rating" },
+  { value: "98%", label: "Client Retention" },
+];
+
 export { testimonials };
 
 /* ───────────── Related services (shared section) ───────────── */
@@ -308,11 +319,13 @@ export const faqs = [
     question: "Do you splice single-mode and multimode fiber?",
     answer:
       "Yes. We splice and terminate both single-mode (OS2) fiber, used for longer runs and links between buildings, and multimode (OM3 and OM4) fiber, used inside buildings and data rooms. Fibers of different types are not spliced together, because the mismatch causes high loss.",
+    links: [{ text: "data rooms", href: "/data-center-cabling" }],
   },
   {
     question: "Can you splice fiber that belongs to e& or du?",
     answer:
       "No. Fiber owned by a telecom operator is maintained by that operator, up to the termination point in your building. GS IT works on your own fiber: risers, links between floors and buildings, campus and warehouse sites, and data rooms.",
+    links: [{ text: "warehouse sites", href: "/warehouse-cabling" }],
   },
   {
     question: "What do I receive after the work?",
@@ -324,12 +337,18 @@ export const faqs = [
     answer:
       "It depends on the number of fibers and splices, the cable type, access to the splice locations, the number of splice locations and the level of testing. We price after reviewing the route, and the quotation lists splicing, materials and testing separately.",
   },
+  {
+    question: "How long does a fiber splice last?",
+    answer:
+      "A fusion splice is a permanent joint and normally lasts as long as the cable it is made in. The fibers are welded, protected by a heat-shrink sleeve and coiled in a closed tray, so there is no connector to loosen, collect dust or be unplugged. What shortens a link is damage to the cable itself, tight bends or water in an outdoor enclosure, which is why we record the loss on every fiber at handover and can retest it later.",
+  },
 ];
 
 /* ───────────── Request fiber work (shared contact section) ───────────── */
 export const contactData = {
   image: fiberSplicingAssets.contact,
-  imageAlt: "Gloved hand inserting a yellow fiber cleaning stick into a blue multi-fiber connector",
+  mobileImage: fiberSplicingAssets.contactMobile,
+  imageAlt: "Gloved hand feeding a yellow optical fiber into a blue splice-on connector",
   tag: "Request fiber work",
   heading: "Tell Us About Your Fiber.\nWe Will Splice and Test It.",
   description: "A route description or drawing helps, but it is not required.",
@@ -338,7 +357,7 @@ export const contactData = {
     ["Site check", "We inspect the route, splice points and existing panels."],
     ["Quotation and schedule", "You receive an itemized quote and a time to do the work."],
   ],
-  callLabel: "Prefer to call?",
+  callLabel: "",
   phone: siteContact.phone,
   phoneHref: siteContact.phoneHref,
   formTitle: "What do you need?",

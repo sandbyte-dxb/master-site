@@ -14,7 +14,7 @@ export const fortigate4200F: LogitechProductData = {
     title: "FortiGate 4200F Next-Generation Firewall in Dubai | GS IT",
     description: "FortiGate 4200F from GS IT, a Fortinet Authorized Partner in Dubai. 45 Gbps threat protection, 800 Gbps firewall. Get sizing, installation and support.",
     ogTitle: "FortiGate 4200F Next-Generation Firewall in Dubai | GS IT",
-    ogDescription: "A 3RU hyperscale firewall for service providers and very large data centres.",
+    ogDescription: "A 3RU hyperscale firewall for service providers and very large data centers.",
   },
   name: "FortiGate 4200F",
   image: `${IMG}/fortigate-4200f-card.webp`,
@@ -26,7 +26,7 @@ export const fortigate4200F: LogitechProductData = {
     tag: "Fortinet hyperscale firewall",
     heading: "FortiGate\n 4200F",
     highlightLast: 1,
-    description: "A 3RU hyperscale firewall for service providers and very large data centres.",
+    description: "A 3RU hyperscale firewall for service providers and very large data centers.",
     pills: ["NP7 and CP9", "Hyperscale ready"],
     meta: [
       { label: "Brand", value: "Fortinet" },
@@ -79,7 +79,7 @@ export const fortigate4200F: LogitechProductData = {
     tag: "Features",
     heading: "Security that keeps pace\n with your network",
     highlightLast: 3,
-    subhead: "The 4200F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data centre.",
+    subhead: "The 4200F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data center.",
     data: [
       {
         icon: fgIcons.chip,
@@ -94,12 +94,12 @@ export const fortigate4200F: LogitechProductData = {
       {
         icon: fgIcons.segments,
         title: "Internal segmentation",
-        description: "Separate server zones and business units inside the data centre, so one breach cannot spread freely.",
+        description: "Separate server zones and business units inside the data center, so one breach cannot spread freely.",
       },
       {
         icon: fgIcons.bars,
         title: "Hyperscale firewall",
-        description: "An optional Hyperscale licence raises session capacity and connection rates for service provider scale.",
+        description: "An optional Hyperscale license raises session capacity and connection rates for service provider scale.",
       },
       {
         icon: fgIcons.fabric,
@@ -118,7 +118,7 @@ export const fortigate4200F: LogitechProductData = {
     heading: "Where the 4200F\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "The 4200F handles the session counts of service providers and hyperscale data centres. With the Hyperscale licence it sets up 7 million new sessions a second.",
+      "The 4200F handles the session counts of service providers and hyperscale data centers. With the Hyperscale license it sets up 7 million new sessions a second.",
       "GS IT sizes the right model and FortiGuard bundle, migrates your existing rules, then installs and supports the firewall after go-live.",
     ],
     facts: [
@@ -145,8 +145,8 @@ export const fortigate4200F: LogitechProductData = {
             { label: "Firewall throughput (1518 / 512 / 64 byte UDP)", value: "800 / 788 / 400 Gbps" },
             { label: "Firewall latency (64 byte UDP)", value: "4 μs" },
             { label: "Firewall throughput (packets per second)", value: "600 Mpps" },
-            { label: "Concurrent sessions (TCP)", value: "220 million (450 million with Hyperscale licence)" },
-            { label: "New sessions per second (TCP)", value: "1.1 million (7 million with Hyperscale licence)" },
+            { label: "Concurrent sessions (TCP)", value: "220 million (450 million with Hyperscale license)" },
+            { label: "New sessions per second (TCP)", value: "1.1 million (7 million with Hyperscale license)" },
             { label: "Firewall policies", value: "200,000" },
             { label: "IPsec VPN throughput (512 byte)", value: "210 Gbps" },
             { label: "Gateway-to-gateway IPsec VPN tunnels", value: "40,000" },
@@ -211,7 +211,7 @@ export const fortigate4200F: LogitechProductData = {
     faqData: [
       {
         question: "Who is the FortiGate 4200F for?",
-        answer: "It suits service providers and hyperscale data centres. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
+        answer: "It suits service providers and hyperscale data centers. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
       },
       {
         question: "What is the difference between the 4200F and 4201F?",
@@ -227,7 +227,7 @@ export const fortigate4200F: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 4200F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 4200F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -239,9 +239,9 @@ export const fortigate4200F: LogitechProductData = {
     linkLabel: "View product",
     columns: 3,
     items: [
-      { title: "FortiGate 3500F", text: "Data centre · 63 Gbps threat protection", image: `${IMG}/fortigate-3500f-card.webp`, href: `${FG_STORE}/fortigate-3500f` },
-      { title: "FortiGate 3700F", text: "Data centre · 75 Gbps threat protection", image: `${IMG}/fortigate-3700f-card.webp`, href: `${FG_STORE}/fortigate-3700f` },
-      { title: "FortiGate 4400F", text: "Data centre · 75 Gbps threat protection", image: `${IMG}/fortigate-4400f-card.webp`, href: `${FG_STORE}/fortigate-4400f` },
+      { title: "FortiGate 3500F", text: "Data center · 63 Gbps threat protection", image: `${IMG}/fortigate-3500f-card.webp`, href: `${FG_STORE}/fortigate-3500f` },
+      { title: "FortiGate 3700F", text: "Data center · 75 Gbps threat protection", image: `${IMG}/fortigate-3700f-card.webp`, href: `${FG_STORE}/fortigate-3700f` },
+      { title: "FortiGate 4400F", text: "Data center · 75 Gbps threat protection", image: `${IMG}/fortigate-4400f-card.webp`, href: `${FG_STORE}/fortigate-4400f` },
     ],
   },
   enquiryTabs: fgEnquiry({

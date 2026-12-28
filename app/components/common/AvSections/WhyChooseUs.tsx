@@ -6,7 +6,7 @@ export interface WhyDataType {
   heading: string;
   highlightLast: number;
   subhead: string;
-  feature: {ferimg?: string; title: string; text: string; layers: { label: string; tag: string }[] };
+  feature: {ferimg?: string; ferimgAlt?: string /* optional alt for ferimg; falls back to the old fixed alt */; title: string; text: string; layers: { label: string; tag: string }[] };
   items: { title: string; description: string }[];
 }
 
@@ -14,6 +14,9 @@ interface Props {
   data: WhyDataType;
   variant: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   subtitleClass?: string;
+  // Opt-in: on phones (below 640px) the cards fit their text, with no minimum height and the description right
+  // under the title instead of pushed to the bottom. 640px and up stay as before. Default off.
+  compactMobile?: boolean;
 }
 
 // lg uses a 6-column track so cards are 1/3 wide (span 2). An incomplete last row fills the width:
@@ -27,7 +30,7 @@ function itemSpan(i: number, count: number) {
   return `${sm} ${lg}`;
 }
 
-export default function WhyChooseUs({ data, variant, subtitleClass }: Props) {
+export default function WhyChooseUs({ data, variant, subtitleClass, compactMobile = false }: Props) {
   const { feature } = data;
   const count = data.items.length;
 
@@ -41,7 +44,7 @@ export default function WhyChooseUs({ data, variant, subtitleClass }: Props) {
           <div className="flex flex-col justify-between rounded-2xl bg-primary  text-white/85">
            {feature.ferimg && (
            <div className="aspect-[4/2]">
-              <Image className="rounded-t-2xl h-full w-full  " alt="Classroom with a wraparound LED display wall" loading="lazy" src={feature.ferimg} width={400} height={300} />
+              <Image className="rounded-t-2xl h-full w-full  " alt={feature.ferimgAlt || "Classroom with a wraparound LED display wall"} loading="lazy" src={feature.ferimg} width={400} height={300} />
             </div> 
             )}
           <div className="p-4 lg:p-6">
@@ -58,11 +61,11 @@ export default function WhyChooseUs({ data, variant, subtitleClass }: Props) {
             </div>
           </div>
 
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 2xl:grid-cols-6">
+          <div className={`grid ${compactMobile ? "gap-4 sm:gap-6" : "gap-6"} sm:grid-cols-2 lg:grid-cols-4 2xl:grid-cols-6`}>
             {data.items.map((item, i) => (
               <div
                 key={item.title}
-                className={`flex min-h-60 flex-col justify-between rounded-2xl bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)] p-4 lg:p-6 ${
+                className={`flex flex-col rounded-2xl ${compactMobile ? "sm:min-h-60 sm:justify-between" : "min-h-60 justify-between"} bg-[linear-gradient(256.69deg,#F6F6F6_-142.56%,#FFFFFF_108.03%)] p-4 lg:p-6 ${
                   itemSpan(i, count)
                 }`}
               >

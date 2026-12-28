@@ -43,7 +43,7 @@ export const wirelessPhone9821: LogitechProductData = {
     pills: ["Wi-Fi 6E", "IP54, MIL-STD-810G"],
     meta: [
       { label: "Brand", value: "Cisco" },
-      { label: "Display", value: "2.4\" colour" },
+      { label: "Display", value: "2.4\" color" },
       { label: "Wi-Fi", value: "Wi-Fi 6E (2.4, 5 and 6 GHz)" },
       { label: "Battery", value: "Up to 11.5 h talk, 145 h standby" },
       { label: "Durability", value: "IP54, MIL-STD-810G" },
@@ -176,7 +176,7 @@ export const wirelessPhone9821: LogitechProductData = {
         {
           title: "Display and controls",
           rows: [
-            { label: "Display", value: "2.4\" IPS colour, 240 × 320" },
+            { label: "Display", value: "2.4\" IPS color, 240 × 320" },
             { label: "Buttons", value: "Action button, application button for push-to-talk, glove-friendly keys" },
           ],
         },
@@ -248,7 +248,7 @@ export const wirelessPhone9821: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

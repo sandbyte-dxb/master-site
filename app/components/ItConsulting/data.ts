@@ -1,9 +1,8 @@
 // Generated word for word from the design handoff (ai-46 ganesh gsit-managed-it-handoff/pages/it-consulting.html).
 import type { ManagedItPage } from "@/app/components/ManagedIt/types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
+import { CANONICAL_SITE } from "@/app/components/common/site";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 
-import { businessRef } from "@/app/components/common/businessSchema";
 const IMG = "/assets/images/it-consulting";
 const PATH = "/it-consulting";
 const PAGE = `${CANONICAL_SITE}${PATH}`; // page IDs and URLs on the live domain; images stay on SITE
@@ -317,7 +316,7 @@ export const itConsulting: ManagedItPage = {
             title: "Full IT Strategy",
             description: "Best for planning the next three years of IT spend and projects.",
             onsiteSupportTime: "Weeks",
-            resolutionApproachTitle: "Costed, prioritised roadmap",
+            resolutionApproachTitle: "Costed, prioritized roadmap",
             resolutionApproachDesc: "Assessment, leadership interviews and a roadmap with budget, timeline and options, presented to your team.",
           },
           {
@@ -417,7 +416,7 @@ export const itConsulting: ManagedItPage = {
           heading: "Large Consultancy\nor GS IT Consulting?",
           highlightLast: 4,
           subhead:
-            "Large advisory firms are built for enterprise-wide programmes. Most growing businesses need practical answers from people who know how the technology runs.",
+            "Large advisory firms are built for enterprise-wide programs. Most growing businesses need practical answers from people who know how the technology runs.",
         },
         columns: ["ASPECT", "LARGE CONSULTANCY", "GS IT Consulting"],
         badge: "Practical",
@@ -426,7 +425,7 @@ export const itConsulting: ManagedItPage = {
         rows: [
           { id: "built-for", coverageArea: "Built for", typicalITAMC: { status: "count", text: "Enterprise-wide transformation programs" }, gsIt360: { status: "covered", text: "SME and mid-market IT decisions" } },
           { id: "who", coverageArea: "Who you work with", typicalITAMC: { status: "count", text: "Large project teams" }, gsIt360: { status: "covered", text: "A small senior team you speak to directly" } },
-          { id: "output", coverageArea: "Output", typicalITAMC: { status: "count", text: "Strategy and governance reports" }, gsIt360: { status: "covered", text: "Costed, prioritised roadmap in plain language" } },
+          { id: "output", coverageArea: "Output", typicalITAMC: { status: "count", text: "Strategy and governance reports" }, gsIt360: { status: "covered", text: "Costed, prioritized roadmap in plain language" } },
           { id: "depth", coverageArea: "Hands-on depth", typicalITAMC: { status: "count", text: "Varies by engagement" }, gsIt360: { status: "covered", text: "Engineers across IT, AV, ELV and security" } },
           { id: "implementation", coverageArea: "Implementation", typicalITAMC: { status: "not-covered", text: "Often handed to another provider" }, gsIt360: { status: "covered", text: "Optional delivery by GS IT" } },
           { id: "size", coverageArea: "Engagement size", typicalITAMC: { status: "count", text: "Sized for large budgets and timelines" }, gsIt360: { status: "covered", text: "From a focused assessment of a few days" } },
@@ -452,7 +451,7 @@ export const itConsulting: ManagedItPage = {
         tag: "Why Choose GS IT",
         heading: "Advice Grounded in\nHow IT Really Runs",
         highlightLast: 4,
-        subhead: `GS IT has supported UAE businesses for ${portfolioData.years}+ years. Our consultants draw on 75+ engineers across IT, AV, ELV and security, so every recommendation is tested against real-world delivery.`,
+        subhead: `GS IT has supported UAE businesses for ${portfolioData.years}+ years. Our consultants draw on 100+ certified engineers across IT, AV, ELV and security, so every recommendation is tested against real-world delivery.`,
       },
       // Icons are Lucide names matching the handoff's inline SVGs
       teams: [
@@ -532,77 +531,8 @@ export const itConsulting: ManagedItPage = {
       },
     },
   ],
-  // The ProfessionalService block is printed site-wide by the shared layout (BusinessJsonLd); these blocks point at it with businessRef
+  // The ProfessionalService block is printed site-wide by the shared layout (BusinessJsonLd)
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${PAGE}#webpage`,
-      url: PAGE,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${CANONICAL_SITE}/#website`,
-        url: `${CANONICAL_SITE}/`,
-        name: "GS IT",
-        publisher: businessRef,
-      },
-      about: { "@id": `${PAGE}#service` },
-      mainEntity: { "@id": `${PAGE}#service` },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${PAGE}#primaryimage`,
-        url: `${SITE}${IMG}/it-consulting-og.jpg`,
-        width: 1200,
-        height: 630,
-        caption: HERO_ALT,
-      },
-      breadcrumb: { "@id": `${PAGE}#breadcrumb` },
-      publisher: businessRef,
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${PAGE}#service`,
-      name: "IT Consulting Services in Dubai",
-      alternateName: "IT Consultancy in Dubai",
-      serviceType: "IT consulting",
-      category: "IT strategy and advisory",
-      description:
-        "GS IT advises UAE businesses on IT strategy and roadmaps, infrastructure audits, cybersecurity risk reviews, compliance readiness against UAE PDPL, the UAE IA Standard and ISO 27001, cloud and Microsoft 365 strategy, disaster recovery planning, business software advisory and IT procurement reviews.",
-      url: PAGE,
-      image: `${SITE}${IMG}/it-consulting-og.jpg`,
-      mainEntityOfPage: { "@id": `${PAGE}#webpage` },
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: { "@type": "BusinessAudience", audienceType: "Small and mid-sized businesses and IT managers in the UAE" },
-      isRelatedTo: [
-        { "@type": "Service", name: "IT Outsourcing", url: `${CANONICAL_SITE}/it-outsourcing-dubai` },
-        { "@type": "Service", name: "IT AMC Services", url: `${CANONICAL_SITE}/it-amc-dubai` },
-        { "@type": "Service", name: "24/7 IT Monitoring (NOC)", url: `${CANONICAL_SITE}/24-7-it-monitoring-noc-dubai` },
-        { "@type": "Service", name: "Cybersecurity Solutions", url: `${CANONICAL_SITE}/cyber-security-solutions-dubai` },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "IT consulting services",
-        itemListElement: [
-          ["IT Strategy and Roadmap", "A three-year plan that links IT projects and budget to your business goals."],
-          ["IT Audit and Infrastructure Review", "Network, servers, devices, backups and licenses reviewed and risk-scored."],
-          ["Cybersecurity Risk Review", "Gaps in protection, access and backups found and ranked by risk."],
-          ["Compliance Readiness", "Gap assessments against UAE PDPL, the UAE IA Standard and ISO 27001."],
-          ["Cloud and Microsoft 365 Strategy", "What to move, what to keep on premises and how to migrate safely."],
-          ["Backup and Disaster Recovery Planning", "Recovery targets, backup design and a continuity plan you can test."],
-          ["Business Software Advisory", "Requirements and shortlists for ERP, CRM and line-of-business systems."],
-          ["IT Procurement and Contract Review", "Quotes, licenses and provider contracts checked before you sign."],
-          ["Advisory and Virtual CIO", "Planning sessions, budget input, project oversight and a second opinion on proposals as decisions come up."],
-        ].map(([name, description]) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name, description } })),
-      },
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -617,7 +547,6 @@ export const itConsulting: ManagedItPage = {
       "@type": "FAQPage",
       "@id": `${PAGE}#faq`,
       url: PAGE,
-      isPartOf: { "@id": `${PAGE}#webpage` },
       mainEntity: FAQS.map((f) => ({
         "@type": "Question",
         name: f.question,

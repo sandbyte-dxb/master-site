@@ -55,7 +55,7 @@ export const whyData: BentoData = {
       title: "No separate controller",
       dim: "The FortiGate is the controller",
       text: [
-        "Every FortiGate includes a wireless controller, so access points, SSIDs and security policy sit in one console, without a controller licence to buy.",
+        "Every FortiGate includes a wireless controller, so access points, SSIDs and security policy sit in one console, without a controller license to buy.",
       ],
     },
     {
@@ -325,10 +325,10 @@ export const managementData: OptionCardsData = {
 };
 
 export const supportData: OptionCardsData = {
-  tag: "Support and licences",
+  tag: "Support and licenses",
   heading: "Covered from\n day one to renewal",
   highlightLast: 4,
-  subhead: "The FortiGate controller needs no extra licence. Each access point needs support, plus optional cloud and security subscriptions.",
+  subhead: "The FortiGate controller needs no extra license. Each access point needs support, plus optional cloud and security subscriptions.",
   columns: 4,
   data: [
     {
@@ -343,7 +343,7 @@ export const supportData: OptionCardsData = {
       text: "Everything in Premium, with faster Fortinet response for sites where Wi-Fi downtime stops the business.",
     },
     {
-      kicker: "Cloud licence",
+      kicker: "Cloud license",
       title: "FortiEdge Cloud",
       text: "Cloud management and longer log retention for access points managed without a FortiGate.",
     },
@@ -422,8 +422,8 @@ export const faqHeaderData = {
       answer: "No, but most customers use one. Every FortiGate has a built-in wireless controller, so the access points are managed from the same console as your firewall. FortiAPs can also be managed from FortiEdge Cloud, or from FortiSASE on supported models.",
     },
     {
-      question: "Do we need a separate wireless controller licence?",
-      answer: "No. The wireless controller is built into the FortiGate, with no controller licence to buy. Each access point needs FortiCare support, and a FortiEdge Cloud licence only if you manage it from the cloud.",
+      question: "Do we need a separate wireless controller license?",
+      answer: "No. The wireless controller is built into the FortiGate, with no controller license to buy. Each access point needs FortiCare support, and a FortiEdge Cloud license only if you manage it from the cloud.",
     },
     {
       question: "Which FortiAP should we choose for Wi-Fi 7?",
@@ -438,12 +438,12 @@ export const faqHeaderData = {
       answer: "Use of the 6 GHz band depends on approval from the local regulator, as Fortinet notes in its data sheet. We set each access point to the UAE regulatory domain and confirm the channels available at installation.",
     },
     {
-      question: "What support and licences do FortiAPs need?",
-      answer: "Each access point is covered by FortiCare support. On supported G and K models, a FortiGuard UTP subscription adds application control and web filtering on the access point itself. We include the right support and licences in the quote.",
+      question: "What support and licenses do FortiAPs need?",
+      answer: "Each access point is covered by FortiCare support. On supported G and K models, a FortiGuard UTP subscription adds application control and web filtering on the access point itself. We include the right support and licenses in the quote.",
     },
     {
       question: "Do you survey, install and support the Wi-Fi?",
-      answer: "Yes. GS IT is a Fortinet Authorized Partner. We survey the site, plan access point placement, install and configure the network, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+      answer: "Yes. GS IT is a Fortinet Authorized Partner. We survey the site, plan access point placement, install and configure the network, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
     },
   ],
 };
@@ -474,7 +474,7 @@ export const enquiryData: EnquiryTabsData = {
     { name: "sites", label: "Number of floors or buildings", type: "number", show: ["quote", "replace"], placeholder: "1" },
     { name: "serial_numbers", label: "Serial number(s)", type: "text", show: ["renewal"], placeholder: "e.g. FP231K…" },
     { name: "support_expiry", label: "Current support expiry", type: "month", show: ["renewal"] },
-    { name: "support_level", label: "Support level", type: "select", show: ["quote", "replace", "renewal"], empty: "Not sure, recommend one", options: ["FortiCare Premium", "FortiCare Elite", "FortiEdge Cloud licence", "FortiGuard UTP on the AP"] },
+    { name: "support_level", label: "Support level", type: "select", show: ["quote", "replace", "renewal"], empty: "Not sure, recommend one", options: ["FortiCare Premium", "FortiCare Elite", "FortiEdge Cloud license", "FortiGuard UTP on the AP"] },
     { name: "term", label: "Term", type: "select", show: ["quote", "replace", "renewal"], empty: "Not sure yet", options: ["1 year", "3 years"] },
   ],
   detailsTitle: "Your details",

@@ -36,8 +36,12 @@ interface BannerProps {
   bannerData: FeatureItem; // single object, not an array
   padding:string;
   descstyle?:string;
+  // Opt-in: keep the "\n" line breaks in the keypoints from tablet (768px) up, not only from 1280px
+  keypointBreaksFromMd?: boolean;
+  // Opt-in: a small dot before each keypoint below 1280px (phones, tablets, lg); plain text from xl up
+  keypointBulletsBelowXl?: boolean;
 }
-export default function Banner({ bannerData,padding,descstyle }: BannerProps ) { 
+export default function Banner({ bannerData,padding,descstyle,keypointBreaksFromMd = false,keypointBulletsBelowXl = false }: BannerProps ) {
   
   const sourceRef = useRef<HTMLDivElement>(null);
   const descW = parseMaxW(descstyle);
@@ -109,8 +113,15 @@ export default function Banner({ bannerData,padding,descstyle }: BannerProps ) {
               </div>
               <div className="order-1 md:order-2 grid grid-cols-1 sm:grid-cols-[fit-content(50%)_fit-content(50%)] xl:flex flex-col md:flex-row gap-4 xl:gap-0 mt-3 md:mt-52">
                 {bannerData.keypoints.map((point, index) => (
-                  <div key={index} className="lg:w-[190px] 3xl:w-[262px]">
-                    <p className="text-primary text-18 !leading-[1.3] md:!leading-[1.3] lg:!leading-[1.625] 3xl:!leading-[1.445] 3xl:tracking-[-3%]  xl:!whitespace-pre-line">
+                  <div key={index} className={`lg:w-[190px] 3xl:w-[262px] ${keypointBulletsBelowXl ? "flex items-start gap-2 xl:block" : ""}`}>
+                    {keypointBulletsBelowXl && (
+                      // dot centred on the first line: half the line height (1.3em, 1.625em from lg) minus half the 6px dot
+                      <span
+                        aria-hidden="true"
+                        className="text-18 mt-[calc(0.65em-3px)] lg:mt-[calc(0.8125em-3px)] size-1.5 shrink-0 rounded-full bg-primary xl:hidden"
+                      />
+                    )}
+                    <p className={`text-primary text-18 !leading-[1.3] md:!leading-[1.3] lg:!leading-[1.625] 3xl:!leading-[1.445] 3xl:tracking-[-3%] ${keypointBreaksFromMd ? "md:!whitespace-pre-line" : "xl:!whitespace-pre-line"}`}>
                       {point}
                     </p>
                     {/* {index !== bannerData.keypoints.length - 1 && (

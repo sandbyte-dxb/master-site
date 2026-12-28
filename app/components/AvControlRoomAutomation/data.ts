@@ -23,13 +23,7 @@ const space = (title: string, text: string, tab = "new", linkText?: string, pick
   ...(linkText ? { linkText } : {}),
 });
 
-export const seo = {
-  title: "AV Control & Room Automation Solutions in Dubai | GS IT",
-  description:
-    "AV control systems and room automation in Dubai. GS IT links displays, audio, lighting, blinds and room booking to one panel, so rooms run without IT help.",
-  url: "https://www.gs-it.ae/av-control-room-automation",
-  image: "/assets/images/av-control-room-automation/banner.webp",
-};
+// Head tags and JSON-LD live in ./seo.ts; this file holds only the visible page content.
 
 export const bannerData: BannerData = {
   tag: "AV solutions · Dubai",
@@ -39,6 +33,7 @@ export const bannerData: BannerData = {
     "GS IT designs and delivers AV control systems and room automation for Dubai and UAE workplaces. Displays, cameras, audio, lighting and blinds run from one panel, wake for booked meetings and switch off when the room empties, so meetings start on time without a call to IT.",
   backgroundImage: "/assets/images/av-control-room-automation/banner.webp",
   mobbanner: "/assets/images/av-control-room-automation/banner.webp",
+  backgroundImageAlt: "Boardroom with a tabletop touch control panel and a wall panel with lighting, blinds and climate controls",
   buttons: [
     {
       text: "Plan your room control",
@@ -46,16 +41,18 @@ export const bannerData: BannerData = {
       bgButton: "bg-primary",
       dark: true,
       href: enquiryHref("new", { src: "Hero: Plan a controlled room" }),
+      hideUrl: true,
     },
     // outline button on the dark photo
     {
       text: "See what we automate",
       icon: "ArrowRight",
       hoverScroll: true,
-      bgButton: "bg-transparent !border-white/55",
+      bgButton: "bg-primary md:bg-transparent md:!border-white/55", // phones: light banner, so a solid blue button
       hoverBg: "bg-white/10",
       dark: true,
       href: "#included",
+      hideUrl: true,
     },
   ],
   points: [
@@ -117,7 +114,7 @@ export const includedData: FactorGroupsData = {
   heading: "Control, automation and integration,\n scoped to each room",
   highlightLast: 4,
   subhead:
-    "Meeting room automation is scoped room by room. A huddle room may need nothing more than automatic power and input switching. A boardroom or divisible training suite needs more. We scope each space to what it is used for, so you pay for the control your rooms actually need.",
+    "Meeting room automation systems are scoped room by room. A huddle room may need nothing more than automatic power and input switching. A boardroom or divisible training suite needs more. We scope each space to what it is used for, so you pay for the control your rooms actually need.",
   groups: [
     {
       label: "Room control",
@@ -142,7 +139,7 @@ export const includedData: FactorGroupsData = {
       items: [
         { title: "Occupancy sensing", text: "Rooms wake when people enter and power down after they leave." },
         { title: "Lighting scenes", text: "Presentation, video call and meeting scenes recalled with the room mode." },
-        { title: "Blinds and shades", text: "Motorised shades lower to cut screen glare and open when the meeting ends." },
+        { title: "Blinds and shades", text: "Motorized shades lower to cut screen glare and open when the meeting ends." },
         { title: "Climate and BMS", text: "Cooling eases in empty rooms, through your BMS where it offers a control interface." },
       ],
     },
@@ -261,7 +258,7 @@ export const spacesData: SpaceCardsData = {
     space("Meeting and huddle rooms", "Automatic power, input switching and calendar wake-up, with little or nothing to press."),
     space("Training and divisible rooms", "Rooms that combine and split from the panel, with audio, video and lighting following."),
     space("Auditoriums and townhalls", "Event presets for audio, projection, cameras and lighting, run by your events or facilities team."),
-    space("Experience centres and lobbies", "Scheduled content, daily start and shutdown, and show sequences started from a tablet."),
+    space("Experience centers and lobbies", "Scheduled content, daily start and shutdown, and show sequences started from a tablet."),
     space(
       "Multi-room and multi-site estates",
       "One control standard and one management view across floors, buildings and locations.",
@@ -376,6 +373,7 @@ export const faqData = {
       question: "How is conference room automation different from a video conferencing setup?",
       answer:
         "A video conferencing setup covers the camera, microphones and platform used to run a call. Conference room automation adds a control system on top, so one panel also manages displays, sources, lighting, blinds, climate and booking. The call works the same, but the whole room starts, runs and shuts down without anyone adjusting separate devices.",
+      links: [{ text: "video conferencing setup", href: "/video-conferencing-solutions" }],
     },
     {
       question: "Can existing AV hardware be reused with a new control system?",
@@ -401,7 +399,10 @@ export const faqData = {
       question: "Do automated meeting rooms need a dedicated IT team?",
       answer:
         "No. Once tested and handed over, automated meeting rooms run day to day from the control panel and scheduling system. Central device management lets your IT team monitor, troubleshoot and update rooms remotely when needed. GS IT trains your staff at handover, and an AV annual maintenance contract is available for ongoing support.",
-      links: [{ text: "AV annual maintenance contract", href: "/av-annual-maintenance-contract" }],
+      links: [
+        { text: "automated meeting rooms", href: "/meeting-room-solutions" },
+        { text: "AV annual maintenance contract", href: "/av-annual-maintenance-contract" },
+      ],
     },
     {
       question: "Can we monitor all our rooms from one place?",
@@ -426,7 +427,7 @@ const spaces = [
   "Meeting and huddle rooms",
   "Training and divisible rooms",
   "Auditoriums and townhalls",
-  "Experience centres and lobbies",
+  "Experience centers and lobbies",
 ];
 
 export const ctaData: EnquiryTabsData = {

@@ -49,7 +49,7 @@ export const oceanstorA600: LogitechProductData = {
       { icon: stIcons.segments, title: "NPU Direct Storage", description: "A direct path from NPUs to storage, 30% faster per Huawei." },
       { icon: stIcons.chart, title: "AI data paradigms", description: "NAS, object, vectors and a built-in vector retrieval engine for RAG." },
       { icon: stIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
@@ -127,7 +127,7 @@ export const oceanstorA600: LogitechProductData = {
       { question: "Who is the OceanStor A600 for?", answer: "Businesses running AI training or inference on their own infrastructure. We confirm the model after reviewing your capacity, workloads and growth." },
       { question: "Is the OceanStor A600 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing storage?", answer: "Yes, from Huawei or another brand. We plan the migration around your applications, move the data and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor A600, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor A600, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
     ],
   },
   relatedData: {

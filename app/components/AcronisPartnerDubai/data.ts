@@ -43,7 +43,7 @@ export const bannerData: FeatureItem = {
   mobbanner: mobileBanner(BANNER),
   buttons: [
     primaryButton("Get a managed backup proposal", acronisEnq.managed("Fully managed Acronis")),
-    outlineButton("Request an Acronis licence quote", acronisEnq.licence("Acronis licensing / co-managed")),
+    outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")),
   ],
   points: acronisPoints,
 };
@@ -70,7 +70,7 @@ export const problemData: ProblemsDataType = {
       solution: { text: "Because protection and backup share one agent, backups can be scanned for malware before recovery. You restore to a clean point instead of reinfecting the machine." },
     },
     {
-      problem: { title: "Endpoint bloat", text: "Four agents on every laptop compete for memory, clash on updates and slow your team down. Each one is another licence and another renewal date." },
+      problem: { title: "Endpoint bloat", text: "Four agents on every laptop compete for memory, clash on updates and slow your team down. Each one is another license and another renewal date." },
       solution: { text: "One lightweight agent covers backup, disaster recovery, endpoint security, data loss prevention and patching. One vendor, one console, one renewal." },
     },
   ],
@@ -115,7 +115,7 @@ export const capabilitiesData: ServicesDataType = {
       icon: "ShieldCheck",
       title: "AI-guided security",
       description:
-        "Behavioural anti-ransomware, EDR and XDR with automated containment, vulnerability assessment, and optional managed detection and response (MDR).",
+        "Behavioral anti-ransomware, EDR and XDR with automated containment, vulnerability assessment, and optional managed detection and response (MDR).",
       cost: { label: "", text: "An infected laptop is isolated before it spreads." },
       moreLinks: [{ text: "Advanced Security + EDR", href: "/acronis-security-edr" }],
     },
@@ -146,7 +146,7 @@ export const capabilitiesCta: CtaBandData = {
 
 export const modelsData: TechMediumTableData = {
   tag: "Engagement models",
-  heading: "Licence It, \nor Have Us Run It",
+  heading: "License It, \nor Have Us Run It",
   highlightLast: 5,
   subhead:
     "Both models run on the same Acronis platform. The difference is who checks the backups each morning, who answers the alert at 2am, and who proves recovery works.",
@@ -166,11 +166,11 @@ export const modelsData: TechMediumTableData = {
     { feature: "Disaster recovery testing", co: "On request", managed: "Quarterly, documented" },
     { feature: "Reporting", co: "Console access", managed: "Monthly plain-language report" },
     { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 10-minute critical response" },
-    { feature: "Billing", co: "Licence subscription", managed: "One predictable monthly fee" },
+    { feature: "Billing", co: "License subscription", managed: "One predictable monthly fee" },
     { feature: "Best for", co: "Teams with in-house capacity who want official licensing and a clean setup", managed: "Businesses that want backup and security off their plate" },
   ],
   cta: {
-    title: "Renewing an Acronis licence?",
+    title: "Renewing an Acronis license?",
     description: "Ask us to price both columns. Many teams find the managed plan replaces hours of weekly console work.",
     button: "Compare both options for my setup",
     href: acronisEnq.managed("Compare both models"),
@@ -207,7 +207,7 @@ export const dataResidencyData: ServicesDataType = {
   ],
   note: {
     label: "Need in-country cloud storage?",
-    text: "Acronis runs a Cyber Cloud data centre in Dubai, opened in 2024, and public cloud regions in the UAE are another option. We confirm which destination meets your requirements before anything is deployed.",
+    text: "Acronis runs a Cyber Cloud data center in Dubai, opened in 2024, and public cloud regions in the UAE are another option. We confirm which destination meets your requirements before anything is deployed.",
   },
   related: {
     text: "Related: NAS & server storage · Cyber security solutions",
@@ -235,7 +235,7 @@ export const whyData: WhyDataType = {
     {
       value: `${portfolioData.employees}+`,
       title: "Specialists",
-      text: "Engineers across backup, security, networking and cloud, including 20+ Acronis-certified engineers.",
+      text: "Specialists across backup, security, networking and cloud, including 20+ Acronis-certified engineers.",
     },
     { value: "10 min", title: "Critical response", text: "A contractual response target for critical incidents, written into your SLA." },
     { value: "98%", title: "Client retention", text: "Clients stay because the service holds up when it is tested." },
@@ -258,19 +258,19 @@ export const faqHeaderData = {
   subhead: "",
   faqData: [
     {
-      question: "Is GS IT an authorised Acronis partner in Dubai?",
+      question: "Is GS IT an authorized Acronis partner in Dubai?",
       answer:
-        "Yes. GS IT is an Acronis Gold Service Provider. We supply Acronis Cyber Protect Cloud licences, design and deploy the setup, and manage it for businesses across the UAE.",
+        "Yes. GS IT is an Acronis Gold Service Provider. We supply Acronis Cyber Protect Cloud licenses, design and deploy the setup, and manage it for businesses across the UAE.",
     },
     {
-      question: "What is the difference between an Acronis licence and managed Acronis?",
+      question: "What is the difference between an Acronis license and managed Acronis?",
       answer:
-        "The software is the same. With a licence, your IT team runs the console, checks jobs and handles failures, with GS IT available for escalation. With managed Acronis, our engineers do that work under an SLA, including patching, threat response and quarterly recovery tests, for one monthly fee.",
+        "The software is the same. With a license, your IT team runs the console, checks jobs and handles failures, with GS IT available for escalation. With managed Acronis, our engineers do that work under an SLA, including patching, threat response and quarterly recovery tests, for one monthly fee.",
     },
     {
       question: "Can my Acronis backups stay in the UAE?",
       answer:
-        "Yes, there are several ways. Backups can stay on NAS or SAN storage in your own office, run as a hybrid of local and cloud copies, or go to cloud storage. Acronis runs a data centre in Dubai, opened in 2024. We confirm the right destination for your compliance needs during discovery, before deployment.",
+        "Yes, there are several ways. Backups can stay on NAS or SAN storage in your own office, run as a hybrid of local and cloud copies, or go to cloud storage. Acronis runs a data center in Dubai, opened in 2024. We confirm the right destination for your compliance needs during discovery, before deployment.",
     },
     {
       question: "Does Acronis back up Microsoft 365 and Entra ID?",
@@ -294,6 +294,6 @@ export const enquiryData = acronisEnquiry({
   steps: [
     { title: "Discovery call", text: "Tell us what you run, how much downtime you can absorb, and where your data must live." },
     { title: "Backup health review", text: "We check your current jobs, retention and restore points, and show you the gaps." },
-    { title: "Your proposal", text: "Managed or licence-only, scoped to your environment, with the SLA in writing." },
+    { title: "Your proposal", text: "Managed or license-only, scoped to your environment, with the SLA in writing." },
   ],
 });

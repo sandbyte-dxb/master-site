@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { SITE, CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
+import { CANONICAL_SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { page as data } from "../data/microsoft-perception";
 
 // Head tags and JSON-LD for /microsoft-perception, from the SEO handoff (AGENTS.md "SEO files: one per page").
@@ -47,24 +47,12 @@ export async function microsoftPerceptionMetadata(): Promise<Metadata> {
   };
 }
 
-// The handoff for this update has no schema, so the page keeps its earlier blocks, moved here unchanged: Product and
-// BreadcrumbList (hidden site-wide by schemaFilter for now), and the FAQPage, whose questions follow the visible FAQ.
-// The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx).
+// The handoff for this update has no schema, so the page keeps its existing blocks: the FAQPage, whose questions follow
+// the visible FAQ, and BreadcrumbList (hidden site-wide by schemaFilter for now). The Product block was removed on main
+// with the other page-level product and service schemas. The ProfessionalService block is printed site-wide by the
+// shared layout (common/BusinessJsonLd.tsx).
 const blocks = withVisibleFaq(
   [
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      name: "Microsoft Perception",
-      brand: {
-        "@type": "Brand",
-        name: "Microsoft",
-      },
-      category: "Security software",
-      description: DESCRIPTION,
-      url: URL,
-      image: `${SITE}/assets/images/microsoft/microsoft-perception-banner.jpeg`,
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",

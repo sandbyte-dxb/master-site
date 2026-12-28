@@ -19,7 +19,7 @@ function ComparisonList({
         {items.map((item) => (
           <li
             key={item}
-            className="flex items-center gap-2 border-t border-[#D3D3D3] px-4 py-6 text-[clamp(16px,0.97vw,18px)] leading-[26px] text-paragraph"
+            className="flex items-center gap-2 border-t border-[#D3D3D3] px-4 py-6 text-18 text-paragraph"
           >
             <span aria-hidden="true" className="size-[10px] shrink-0" style={{ backgroundColor: color }} />
             {item}

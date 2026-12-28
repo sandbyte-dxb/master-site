@@ -19,9 +19,9 @@ import { testimonials } from "../CableRearrangement/data";
 const assetRoot = "/assets/images/cabling/wifi";
 
 export const wifiCablingAssets = {
-  heroDesktop: `${assetRoot}/hero-desktop.jpg`,
-  heroMobile: `${assetRoot}/hero-mobile.jpg`,
-  intro: `${assetRoot}/wifi-access-point-ceiling.jpg`,
+  heroDesktop: `${assetRoot}/hero-desktop.webp`,
+  heroMobile: `${assetRoot}/wifi-cabling-hero-mobile.jpg`,
+  intro: `${assetRoot}/wifi-access-point-ceiling.webp`,
   introMobile: `${assetRoot}/wifi-access-point-ceiling-mobile.jpg`,
   cables: {
     cat6: `${assetRoot}/cat6-copper.jpg`,
@@ -29,8 +29,8 @@ export const wifiCablingAssets = {
     fibre: `${assetRoot}/fiber-optic.jpg`,
   },
   relatedServices: `${assetRoot}/related-services-wifi-cabling.png`,
-  contact: `${assetRoot}/wifi-cabling-request.jpg`,
-  contactMobile: `${assetRoot}/wifi-cabling-request-mobile.jpg`,
+  contact: `${assetRoot}/wifi-cabling-request.webp`,
+  contactMobile: `${assetRoot}/wifi-cabling-request-mobile-wide.jpg`,
 } as const;
 
 const arrowIcon = "/assets/images/icons/fullarrow.svg";
@@ -40,7 +40,9 @@ const links = {
   structuredCabling: "/structured-cabling-company",
   wifiSolutions: "/wifi-solutions",
   officeCabling: "/office-cabling",
-  wifiSupport: "/managed-wi-fi-solutions",
+  warehouseCabling: "/warehouse-cabling",
+  contact: "/contact-it-services-dubai",
+  wifiSupport: "/managed-wifi-solutions-dubai",
 };
 
 /* ───────────── Hero ───────────── */
@@ -52,9 +54,8 @@ const hero: FeatureItem = {
   description:
     "GS IT installs the wired connections behind business Wi-Fi: access-point cable routes, copper links, PoE-ready network infrastructure and fiber uplinks where the site design requires them.",
   backgroundImage: wifiCablingAssets.heroDesktop,
-  backgroundImageAlt: "Technician connecting an Ethernet cable to a white Wi-Fi router",
+  backgroundImageAlt: "Technician connecting an Ethernet cable to a Wi-Fi access point",
   mobbanner: wifiCablingAssets.heroMobile,
-  mobbannerAlt: "Technician connecting an Ethernet cable to a white Wi-Fi router",
   buttons: [
     {
       text: "Discuss your floor plan",
@@ -62,6 +63,7 @@ const hero: FeatureItem = {
       bgButton: "bg-primary",
       dark: true,
       href: "#request",
+      hideUrl: true,
     },
     {
       text: "See how it works",
@@ -69,6 +71,7 @@ const hero: FeatureItem = {
       bgButton: "bg-white",
       dark: false,
       href: "#how-it-works",
+      hideUrl: true,
     },
   ],
 };
@@ -457,13 +460,9 @@ const reviews = {
     heading: `Trusted by\n ${portfolioFormatted.clients}+ Dubai Businesses`,
     highlightLast: 3,
     subhead:
-      "Here is how UAE businesses reflect on their experience working with GS IT to equip their corporate boardroom spaces.",
+      "Here is how UAE businesses reflect on their experience working with GS IT on their network and cabling projects.",
   } satisfies SectionHeaderData,
-  metrics: [
-    { value: `${portfolioData.google_score}/5`, label: "Google rating" },
-    { value: "98%", label: "Client Retention" },
-    { value: "15-minute", label: "critical response under AMC" },
-  ],
+ 
   testimonials,
 };
 
@@ -541,7 +540,7 @@ const faq = {
       question: "Do you cable outdoor and warehouse access points?",
       answer:
         "Yes. Outdoor positions use cable and enclosures rated for sun and weather, with sealed entries. Warehouses often need high-level mounting and longer distances, so a fiber-linked rack is placed closer to the access points. See our warehouse cabling page for more.",
-      link: { text: "warehouse cabling", href: "/warehouse-cabling" },
+      links: [{ text: "warehouse cabling page", href: links.warehouseCabling }],
     },
     {
       question: "Is fire-stopping needed where cables pass through walls?",
@@ -557,6 +556,7 @@ const faq = {
       question: "Do you install or configure Wi-Fi access points as well?",
       answer:
         "Wi-Fi cabling covers the physical infrastructure for the access points. Access-point supply, wireless configuration, RF optimization and managed Wi-Fi support are agreed as part of the project scope, through GS IT's Wi-Fi solutions and support services.",
+      links: [{ text: "managed Wi-Fi support", href: links.wifiSupport }],
     },
     {
       question: "What testing and documentation do we receive?",
@@ -580,7 +580,8 @@ const faq = {
 const contact = {
   image: wifiCablingAssets.contact,
   mobileImage: wifiCablingAssets.contactMobile,
-  imageAlt: "Adding Wi-Fi Access Points or Upgrading Your Wireless Network?",
+  imageAlt: "Ethernet patch cable beside the network ports of a Wi-Fi access point",
+  desktopAlt: true,
   tag: "Plan the wired foundation",
   heading: "Adding Wi-Fi Access Points\nor Upgrading Your Wireless Network?",
   highlightLast: 9,
@@ -593,7 +594,7 @@ const contact = {
     "Approximate access-point count",
     "Ceiling access and project timeline",
   ],
-  button: { text: "Explore Wi-Fi solutions", href: links.wifiSolutions },
+  button: { text: "Discuss your Wi-Fi cabling project", shortText: "Discuss your project", href: links.contact },
   phone: contactData.phone,
   phoneHref: contactData.phoneHref,
 };

@@ -9,10 +9,10 @@ import CablingProcessTimeline from "@/app/components/CablingServicePage/Sections
 import CablingHandover from "@/app/components/CablingServicePage/Sections/CablingHandover";
 import Pricing from "@/app/components/CablingServicePage/Sections/Pricing";
 import RelatedServicesMap from "@/app/components/CablingServicePage/Sections/RelatedServicesMap";
-import ClientTestimonials from "@/app/components/CablingServicePage/Sections/ClientTestimonials";
+import Testimonials from "@/app/components/common/Testimonials";
 import LayoutRequestCTA from "@/app/components/CablingServicePage/Sections/LayoutRequestCTA";
 import CallRouteLayout from "./sections/CallRouteLayout";
-import { TrustedbyData } from "../../common/data";
+import { TrustedbyData, testimonialsData } from "../../common/data";
 import { telephoneCablingData as data } from "./data";
 
 export default function TelephoneCabling() {
@@ -20,15 +20,17 @@ export default function TelephoneCabling() {
     <>
       <BannerMain
         bannerData={data.hero}
-        contentWidthLg="55"
-        contentWidth3xl="55"
-        contentClass="md:!max-w-[55.25%]"
+       contentWidthLg="60"
+        contentWidth3xl="60"
+        contentClass="md:w-[65%]"
         subtitleClassName="!font-medium"
         descriptionClassName="!font-normal !text-[18px] !leading-[1.444]"
         desktopOverlay
+        tabletOneLine
+        mobileImageHeight={340}
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
-      <CablingExplainer data={data.explainer} />
+      <CablingExplainer data={data.explainer} hideMobileImage />
       <Services data={data.services} />
       <CallRouteLayout data={data.callRoute} />
       <CablingReferenceTable data={data.phoneSystems} />
@@ -37,9 +39,9 @@ export default function TelephoneCabling() {
       <CablingHandover data={data.handover} />
       <Pricing data={data.pricing} />
       <RelatedServicesMap data={data.relatedServices} />
-      <ClientTestimonials data={data.reviews} />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <FaqSection {...data.faq} />
-      <LayoutRequestCTA data={data.contact} />
+      <LayoutRequestCTA data={data.contact} mobileImageHeight={340} overlayAllScreens />
     </>
   );
 }

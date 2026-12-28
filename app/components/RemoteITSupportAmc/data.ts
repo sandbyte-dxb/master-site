@@ -1,351 +1,602 @@
-import { portfolioData } from "../common/data";
+// /remote-it-support-dubai, from the Remote IT Support AMC handoff (pages/remote-it-support-dubai.html), word for word.
+// Page content only; the SEO (meta, OG/Twitter, schema) is in ./seo.ts. Model page: /it-amc-dubai.
+import { contactData } from "@/app/components/common/data";
+import { clientLogos } from "@/app/components/common/logos";
+import type { CallbackFormData } from "@/app/components/common/Banner/FooterCtaWithForm";
+import type { InfoTileGridData } from "@/app/components/common/Sections/InfoTileGrid";
+import type { CanCannotColumnsData } from "@/app/components/common/Sections/CanCannotColumns";
+import type { CtaBandData } from "@/app/components/common/Sections/CtaBand";
+import type { QuoteBandData } from "@/app/components/common/Sections/QuoteBand";
+import type { FactorTilesData } from "@/app/components/common/Sections/FactorTiles";
+import type { IconRoleItem } from "@/app/components/common/Sections/IconRoleGrid";
+import type { StepItem } from "@/app/components/ItAmcDubai/data";
 
+const IMG = "/assets/images/remote-it-support";
+const QUOTE = "#contact"; // the callback form at the end of the page
+const link = "text-primary underline underline-offset-[3px] hover:no-underline";
+
+// Hero (BannerMain). One alt for the banner on every screen; also the share image alt.
 export const bannerData = {
-  tag: "Remote Only Support AMC · Dubai",
-  heading: "Remote IT Support \n AMC in Dubai",
+  tag: "Remote-only IT AMC",
+  heading: "Remote IT Support\nAMC in Dubai",
   highlightLast: 3,
-  description: "A fully remote support model that keeps your business backed by responsive IT expertise, proactive checks and specialist escalation when needed.",
-  backgroundImage: "/assets/images/remoteitsupport/banner.jpeg",
-  mobbanner: "/assets/images/remoteitsupport/mob-banner.jpg",
+  description:
+    "GS IT provides remote IT support to businesses in Dubai and across the UAE on an annual contract. Report an issue and an engineer starts working on it within 0–10 minutes. Everything is handled remotely, so there are no site visits to arrange.",
+  backgroundImage: `${IMG}/banner.jpg`,
+  mobbanner: `${IMG}/mob-banner.jpg`,
+  backgroundImageAlt: "Remote IT support engineers with headsets working at a help desk",
+  buttons: [
+    { text: "Get a quote", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: QUOTE, hideUrl: true },
+    { text: "See what's covered", icon: "ArrowRight", bgButton: "bg-transparent", dark: false, href: "#scope", hoverScroll: true, hideUrl: true },
+  ],
   points: [
-    { value: `${portfolioData.years}+ Years`, desc: "IT Service & Consulting" },
-    { value: "0-15 Min", desc: "Target Initial Response" },
-    { value: '24/7', desc: "Helpdesk Support" },
-    { value: "L1 - L3", desc: "Remote Escalation Tiers" } 
+    { value: "0–10 min", desc: "Remote response" },
+    { value: "8×5 to 24×7", desc: "Support hours" },
+    { value: "L1–L3", desc: "Escalation" },
+    { value: "20+", desc: "Remote support engineers" },
   ],
-  buttons: [ 
+};
+
+// Trusted by: the five clients the handoff shows
+export const trustedByData = [clientLogos.inb, clientLogos.americanSchool, clientLogos.multiBankGroup, clientLogos.bayara, clientLogos.emaar];
+
+// What it is
+export const overviewData: InfoTileGridData = {
+  tag: "What it is",
+  heading: "Your IT Issues,\nFixed Remotely",
+  highlightLast: 2,
+  tiles: [
+    { type: "image", image: `${IMG}/amc-team.jpg`, alt: "GS IT support engineers at their desks" },
     {
-      text: "Explore solutions",
-      icon: "/assets/images/icons/fullarrow.svg",
-      bgButton: "bg-primary",
-      dark: true,
-      href: "/",
+      type: "text",
+      title: "One annual contract",
+      text: "A Remote IT Support AMC is an annual maintenance contract for your users, devices, servers, network and cloud platforms.",
     },
     {
-      text: "Talk to an expert",
-      icon: "/assets/images/icons/fullarrow.svg",
-      bgButton: "bg-white",
-      dark: false,
-      href: "/",
+      type: "text",
+      title: "No site visits",
+      text: "It follows the same model as our 360° IT AMC, but your IT issues are fixed without a site visit.",
+      links: [{ text: "360° IT AMC", href: "/it-amc-dubai" }],
+    },
+    {
+      type: "text",
+      title: "Who it suits",
+      text: "Companies with cloud-based systems, staff who work from several places, or an IT person on site who needs specialists to call on.",
+    },
+    { type: "text", title: "What you get", text: "A help desk, a response target and regular checks for the full year." },
+    { type: "image", image: `${IMG}/amc-team-2.jpg`, alt: "GS IT engineers handling support requests" },
+  ],
+};
+
+// What's covered (AmcScopeSection: tag = heading, heading = subhead, as on the IT AMC page)
+export const scopeData = {
+  sectionTag: "What's covered",
+  tag: "Remote IT Services,\nUnder One Contract",
+  heading: "The scope mirrors our IT AMC. Open each layer to see what our engineers handle from the help desk.",
+  highlightLast: 3,
+  defaultOpen: "remote-service-delivery",
+  footnote: "*Response applies within your agreed support hours and AMC scope.",
+  data: [
+    {
+      id: "remote-service-delivery",
+      number: "01",
+      title: "Remote Service Delivery",
+      description: "How your team reaches us, what we check through the year, and how each request is managed.",
+      cards: [
+        {
+          title: "Remote Help Desk",
+          description: "Day-to-day help for your users and devices. An engineer picks up the ticket and works on it over a remote session.",
+          features: ["Support hours from 8×5 to 24×7", "Remote troubleshooting and fixes", "User assistance", "Ticketing portal access"],
+        },
+        {
+          title: "Remote Preventive Maintenance",
+          description: "Scheduled checks done over remote access, so failing backups and missing updates are found early.",
+          features: ["System health checks", "Backup verification", "Firewall and endpoint portal checks", "Patch and update coordination"],
+        },
+        {
+          title: "SLA and Service Management",
+          description: "One team is accountable for your account, your response target and your reporting.",
+          features: ["0–10 minute remote response*", "Priority-based handling", "L1–L3 escalation", "Account coordination", "Service reports"],
+        },
+      ],
+    },
+    {
+      id: "core-it-operations",
+      number: "02",
+      title: "Core IT Operations",
+      description: "The devices, servers and network your staff depend on every working day.",
+      cards: [
+        {
+          title: "Users and Devices",
+          description: "An engineer shares the screen, with permission, and works through the fault while the user watches.",
+          features: [
+            "Desktops and laptops",
+            "Software and application faults",
+            "Password and access requests",
+            "Printer setup and driver issues",
+            "New user accounts and device settings",
+          ],
+        },
+        {
+          title: "Servers and Networks",
+          description: "We log in to the equipment you already run, find the fault and correct the configuration.",
+          features: ["Servers and storage", "Switches and routers", "Wi-Fi and VPN", "ISP coordination", "Backup and restore"],
+        },
+        {
+          title: "Monitoring and Reporting",
+          description: "You see what was reported, what was fixed and what keeps coming back.",
+          features: ["System and network monitoring", "Backup status", "Recurring issue review", "Monthly service reports"],
+        },
+      ],
+    },
+    {
+      id: "cloud-security-connected",
+      number: "03",
+      title: "Cloud, Security and Connected Systems",
+      description: "Platforms that already run online, plus connected systems we can reach over your network.",
+      cards: [
+        {
+          title: "Cloud and Microsoft 365",
+          description: "Administration of the accounts and services your staff sign in to.",
+          features: ["Microsoft 365 and Exchange Online", "Azure", "User identities and MDM", "Cloud backup"],
+        },
+        {
+          title: "Cybersecurity",
+          // HTML: the card renders its description as markup
+          description: `Remote administration of the controls that protect your <a href="/endpoint-security" class="${link}">endpoints</a>, <a href="/email-security" class="${link}">email</a> and <a href="/next-generation-firewall" class="${link}">firewall</a>.`,
+          features: ["Firewall rules and VPN access", "Endpoint protection", "Email security", "Security alerts and portal checks"],
+        },
+        {
+          title: "Connected Systems",
+          description: "Remote support for other office systems that are on your network and set up for remote access.",
+          features: ["Remote health checks", "Settings and configuration changes", "Fault diagnosis", "Vendor coordination"],
+        },
+      ],
     },
   ],
 };
- 
-export const servicesData = {
-  tag: "Technical Capability",
-  heading: "One Partner. \n Backed by Six Specialist Domains.",
+
+// Know the limits
+export const limitsData: CanCannotColumnsData = {
+  tag: "Know the limits",
+  heading: "What We Fix Remotely.\nWhat Needs Someone On Site.",
   highlightLast: 5,
-  subhead: "Your Remote AMC is supported by specialist teams across cybersecurity, cloud, ICT and network, managed IT, ELV, and AV, giving complex issues a clear path to the right expertise.",
-servicesData: [
-  {
-    icon: "ShieldCheck",
-    title: "Cybersecurity",
-    description: "Proactive threat detection and response to keep your business secure",
-    href: "#",
-    featured: true,
-  },
-  {
-    icon: "CloudCheck",
-    title: "Cloud",
-    description: "Flexible cloud infrastructure and migration support built for consistent performance.",
-    href: "#",
-    featured: true,
-  },
-  {
-    icon: "Network",
-    title: "Network & IT Infrastructure",
-    description: "Thoughtful network design and IT infrastructure for seamless connectivity everywhere.",
-    href: "#",
-    featured: true,
-  },
-  {
-    icon: "/assets/images/icons/squaretext.svg",
-    title: "Managed IT",
-    description: "End-to-end IT support and monitoring, so systems run smoothly.",
-    href: "#",
-    featured: true,
-  },
-  {
-    icon: "Cctv",
-    title: "ELV & Physical Security",
-    description: "Extra-low voltage systems design, integration, and maintenance for smart buildings.",
-    href: "#",
-    featured: true,
-  },
-  {
-    icon: "Cast",
-    title: "AV & Meeting Room",
-    description: "Audio-visual solutions engineered for immersive, seamless collaboration and communication spaces.",
-    href: "#",
-    featured: true,
-  },
-],
+  subhead: "Remote support covers a lot, but it can't replace a broken part. Check this list against the issues your office had last year.",
+  columns: [
+    {
+      title: "Fixed remotely",
+      tone: "yes",
+      items: [
+        { title: "Software errors and slow devices", text: "An engineer takes a remote session and works on the machine with the user." },
+        { title: "Locked accounts and access requests", text: "Password resets, permissions, shared folders and new starters." },
+        { title: "Email and Microsoft 365", text: "Mail flow, sync errors, licenses and sign-in issues." },
+        { title: "Network, VPN and firewall settings", text: "Configuration faults on equipment that is online and reachable." },
+        { title: "Servers and backups", text: "Stopped services, full disks and failed backup jobs." },
+      ],
+    },
+    {
+      title: "Not part of this contract",
+      tone: "no",
+      items: [
+        { title: "Failed hardware", text: "Dead power supplies, broken screens and faulty disks need a part and a pair of hands." },
+        { title: "Cabling and sockets", text: "Damaged cables, loose ports and rack work." },
+        { title: "Equipment that is fully offline", text: "If a device has no power or connection, nobody can log in to it." },
+        { title: "New installations", text: "Mounting, moving or fitting equipment is project work." },
+      ],
+    },
+  ],
 };
 
-
- 
-
-
-
-
-
-export const recomData = {
-  backgroundImage: "/assets/images/remoteitsupport/ctabanner.jpeg",
-  mobbanner: "/assets/images/remoteitsupport/mob-ctabanner.jpg",
-  tag: "",
-  heading: "Ready to give your IT team a remote \n backline?",
-  highlightLast: 10,
-  description: "Share your current setup and where support falls short. GS IT will assess your environment, identify the coverage gaps, and recommend a remote AMC plan built around your actual needs.",
-
-  cta: "Get a consultation ",
+export const limitsNote: CtaBandData = {
+  dark: true,
+  title: "When the fault turns out to be physical",
+  text: "We diagnose it as far as remote access allows, then tell you what failed and what it needs. Your team or vendor can bring the right part the first time.",
 };
 
- 
-  export const partnersData = {
-  tag: " Technology partners",
-  heading: "Genuine Products, \n From the Industry’s Best",
-  highlightLast: 4, 
-   };
-  export const logoData= [
-  { src: "/assets/images/itamc/pdt1.svg", alt: "Acronis Service Provider" }, 
-  { src: "/assets/images/itamc/pdt3.svg", alt: "Dell Technologies Partner" },
-  { src: "/assets/images/itamc/pdt5.svg", alt: "Microsoft Partner" }, 
-  { src: "/assets/images/itamc/pdt4.svg", alt: "Sophos MSP Partner" },
-  { src: "/assets/images/itamc/pdt2.svg", alt: "Huawei Enterprise Partner, Authorized" },
-] ; 
+// Compare (ComparisonTableSection, 3 columns: the highlighted column is this contract)
+const text = (t: string) => ({ status: "text", text: t });
+export const compareData = {
+  header: {
+    tag: "Compare",
+    heading: "Remote IT Support AMC\nor 360° IT AMC?",
+    highlightLast: 4,
+    subhead: "Both contracts use the same help desk and response target. The choice comes down to whether you need engineers at your office.",
+  },
+  columns: ["Coverage", "360° IT AMC", "Remote IT Support AMC"],
+  highlight: { title: "Remote IT Support AMC", sub: "" },
+  ariaLabel: "Remote IT Support AMC compared with 360° IT AMC",
+  rows: [
+    { id: "delivery", coverageArea: "How support is delivered", gsIt360: text("Remote only"), typicalITAMC: text("Remote and on-site") },
+    { id: "response", coverageArea: "Remote response", gsIt360: text("0–10 minutes, all priorities"), typicalITAMC: text("0–10 minutes, all priorities") },
+    { id: "hours", coverageArea: "Support hours", gsIt360: text("8×5 to 24×7"), typicalITAMC: text("8×5 to 24×7") },
+    { id: "escalation", coverageArea: "Escalation", gsIt360: text("L1–L3"), typicalITAMC: text("L1–L3") },
+    { id: "maintenance", coverageArea: "Preventive maintenance", gsIt360: text("Remote checks"), typicalITAMC: text("Remote checks and site visits") },
+    { id: "onsite", coverageArea: "On-site visits", gsIt360: text("Not included"), typicalITAMC: text("Included as scoped") },
+    { id: "repairs", coverageArea: "Hands-on repairs", gsIt360: text("Not included"), typicalITAMC: text("Included, based on AMC type") },
+    { id: "connected", coverageArea: "Connected systems", gsIt360: text("Supported remotely"), typicalITAMC: text("Supported remotely and on site") },
+    {
+      id: "fit",
+      coverageArea: "Best fit",
+      gsIt360: text("Offices with someone who can handle basic hands-on tasks"),
+      typicalITAMC: text("Offices that want an engineer on site when needed"),
+    },
+  ],
+  footers: {
+    left: {
+      title: "Need engineers on site?",
+      description: "The 360° IT AMC adds on-site support and planned visits.",
+      link: { text: "See 360° IT AMC", href: "/it-amc-dubai" },
+    },
+    right: {
+      title: "Not ready for a contract?",
+      description: "With on-call support, you approve the scope and cost of each request.",
+      link: { text: "See on-call IT support", href: "/oncall-it-support-dubai" },
+    },
+  },
+};
 
-  export const parnerpoints= [
+// How it works (GettingStartedSection, four steps)
+export const processData = {
+  header: {
+    tag: "How it works",
+    heading: "From Ticket to Fix,\nAll Online",
+    highlightLast: 2,
+    subhead: "Every issue follows the same four steps, whether it's one locked account or a server that has stopped responding.",
+  },
+  steps: [
     {
-      title: "No Middleman Margins",
-      description: "Direct factory sourcing without any reseller margins.",
+      id: "report",
+      number: "01",
+      title: "Report the issue",
+      description: "Your team raises a ticket through the portal or another agreed channel. We log it and set the priority.",
     },
     {
-      title: "Authentic Sourcing",
-      description: "100% genuine products with factory warranty.",
+      id: "diagnosis",
+      number: "02",
+      title: "Remote diagnosis",
+      description: "An engineer responds within 0–10 minutes, connects with your permission and starts troubleshooting.",
     },
     {
-      title: "One Accountable Team",
-      description: "One team handles both procurement and support.",
+      id: "fix",
+      number: "03",
+      title: "Fix or escalate",
+      description: "If the fix is straightforward, it happens in that session. Harder issues move to L2 or L3 with one clear owner.",
     },
     {
-      title: "Compatible Technology ",
-      description: "Hardware selected to match your existing tech stack. ",
+      id: "close",
+      number: "04",
+      title: "Close and record",
+      description: "You get a note of the cause and the fix. The ticket stays in your support history.",
+    },
+  ] as StepItem[],
+  switchBanner: {
+    title: "You control the access",
+    description: "Remote support only works if you trust who is connecting. These rules apply from day one.",
+    benefits: [
+      "We reach only the systems and portals you approve.",
+      "Engineers work within the permissions you grant.",
+      "Actions taken are recorded on the ticket.",
+      "A confidentiality form is signed with the agreement.",
+    ],
+  },
+};
+
+// Our commitment (SlaEscalationSection)
+export const slaData = {
+  header: {
+    tag: "Our commitment",
+    heading: "Remote Support SLA",
+    subhead: "Every ticket gets the same first response. Priority decides how we work on it from there.",
+    highlightLast: 1,
+  },
+  topBanner: {
+    time: "0–10 minutes",
+    description: "Remote response for all priorities. The ticket is acknowledged and troubleshooting begins.",
+  },
+  labels: { metric: "", approach: "Target resolution" },
+  priorityLevels: [
+    {
+      id: "high-priority",
+      priorityLabel: "HIGH PRIORITY",
+      title: "Total outage",
+      description: "Core network, server or firewall failure. A business-critical system is offline.",
+      onsiteSupportTime: "",
+      resolutionApproachTitle: "Same-day restoration",
+      resolutionApproachDesc:
+        "If the fault can be fixed remotely, we keep working until service is back or a workaround is live. When a vendor is involved, timing also depends on them.",
     },
     {
-      title: "Faster Procurement ",
-      description: "Direct partner ties skip delays and speed up delivery. ",
+      id: "medium-priority",
+      priorityLabel: "MEDIUM PRIORITY",
+      title: "Partial outage",
+      description: "A shared device, team or department is affected, or performance has dropped.",
+      onsiteSupportTime: "",
+      resolutionApproachTitle: "Same day or next business day",
+      resolutionApproachDesc: "Timing depends on remote access, approvals and third parties such as your ISP.",
     },
     {
-      title: "Vendor-Agnostic ",
-      description: "We pick the best brands to suit your exact needs. ",
+      id: "low-priority",
+      priorityLabel: "LOW PRIORITY",
+      title: "Single-user issue",
+      description: "A non-critical application, email or printer issue affecting one or two users.",
+      onsiteSupportTime: "",
+      resolutionApproachTitle: "Queue-based resolution",
+      resolutionApproachDesc: "Handled in ticket order within your support hours.",
     },
-  ];
- 
+  ],
+  disclaimer:
+    "Targets apply within your agreed support hours and AMC scope. Resolution depends on issue complexity, remote access, client approvals and vendor or ISP support. Faults that need physical work are outside this SLA.",
+  escalationHeader: { tag: "", heading: "Who Takes Over When It's Not Fixed", subhead: "", highlightLast: 4 },
+  escalationLevels: [
+    {
+      id: "level-1",
+      level: "Level 1",
+      role: "",
+      title: "Assigned engineer",
+      description: "Takes the ticket, runs the first diagnosis and fixes what can be fixed on the spot.",
+    },
+    {
+      id: "level-2",
+      level: "Level 2",
+      role: "",
+      title: "IT team lead",
+      description: "Brings in a specialist, coordinates the work and keeps you updated.",
+    },
+    {
+      id: "level-3",
+      level: "Level 3",
+      role: "",
+      title: "Department head",
+      description: "GS IT management takes over critical or unresolved cases.",
+    },
+  ],
+};
+
+// Our team (TeamAccreditationSection, three to a row)
+export const teamData = {
+  header: {
+    tag: "Our team",
+    heading: "The Engineers\nBehind Your Help Desk",
+    highlightLast: 4,
+    subhead: "Your ticket starts with the remote support team. When it needs a specialist, it moves to the right department inside GS IT.",
+  },
+  teams: [
+    { id: "remote-support", title: "Remote Support Team", description: "20+ engineers who take your tickets and run the remote sessions.", icon: "Headset" },
+    { id: "it-engineers", title: "IT Engineers", description: "Servers, storage and user devices.", icon: "User" },
+    { id: "network-engineers", title: "Network Engineers", description: "Switching, routing, Wi-Fi and VPN connections.", icon: "Network" },
+    { id: "cloud-engineers", title: "Cloud Engineers", description: "Microsoft 365 and Azure administration, including identity and backup.", icon: "Cloud" },
+    { id: "cybersecurity-engineers", title: "Cybersecurity Engineers", description: "15+ specialists in firewall, endpoint and email security.", icon: "ShieldCheck" },
+    { id: "av-elv-engineers", title: "AV and ELV Engineers", description: "Remote help with connected systems that can be managed over your network.", icon: "Monitor" },
+  ],
+  accreditationSection: {
+    title: "Certifications our engineers hold",
+    subtitle: "",
+    partners: [
+      { id: "ms-endpoint", name: "Microsoft 365 Certified: Endpoint Administrator Associate", imageSrc: "/assets/images/itamc/certificates/microsoft-365-endpoint-administrator.svg" },
+      { id: "azure", name: "Microsoft Azure certification", imageSrc: "/assets/images/itamc/certificates/Frame 15.svg" },
+      { id: "fortinet", name: "Fortinet Certified Professional", imageSrc: "/assets/images/itamc/certificates/Frame-18.svg" },
+      { id: "sophos", name: "Sophos Endpoint and XDR certification", imageSrc: "/assets/images/itamc/certificates/Frame 13.svg" },
+      { id: "ccna", name: "Cisco Certified Network Associate", imageSrc: "/assets/images/itamc/certificates/Frame 12.svg" },
+      { id: "isc2", name: "ISC2 Certified in Cybersecurity", imageSrc: "/assets/images/itamc/certificates/Frame 5.svg" },
+    ],
+  },
+};
+
+// Client review
+export const reviewData: QuoteBandData = {
+  tag: "Client review",
+  heading: "What Clients Say\nAbout Our Support",
+  highlightLast: 3,
+  rating: 5,
+  source: "Google review",
+  quote:
+    "GS IT has been excellent in supporting our company. The supporting engineers have been very responsive, professional, and helpful. Their dedication and timely support have made a real positive impact on our operations. We truly appreciate their efforts and highly recommend their services.",
+  name: "Likhitha Sudarsanan",
+  role: "Jr. IT Administrator, Arab Expo",
+};
+
+// How we quote
+export const costData: FactorTilesData = {
+  tag: "How we quote",
+  heading: "Scoped to Your Users,\nSystems and Hours",
+  highlightLast: 3,
+  subhead: "Two offices with the same headcount can need very different contracts. We look at these factors before we send a proposal.",
+  factors: [
+    "Number of users and devices",
+    "Servers, network and cloud platforms",
+    "Support hours, from 8×5 to 24×7",
+    "Office locations connected",
+    "Monitoring and reporting needs",
+    "Connected systems to include",
+  ],
+};
+
+export const costNote: CtaBandData = {
+  dark: true,
+  title: "Not sure remote-only is enough?",
+  text: "Tell us what broke in the past year. If most of it needed someone on site, we'll recommend a different AMC.",
+  buttons: [{ text: "Talk to an engineer", href: QUOTE, hideUrl: true }],
+};
+
+// Getting started (GettingStartedSection)
+export const startData = {
+  header: {
+    tag: "Getting started",
+    heading: "Set Up in 3 Steps",
+    highlightLast: 2,
+    subhead: "You can complete all three by phone and online, from Dubai or anywhere else in the UAE.",
+  },
+  steps: [
+    {
+      id: "consultation",
+      number: "01",
+      title: "Free consultation",
+      description: `Call ${contactData.phone} or send the form below. We go through your users, systems and support hours within one business day.`,
+      phoneLink: contactData.phoneTel,
+    },
+    {
+      id: "proposal",
+      number: "02",
+      title: "Written proposal",
+      description: "You get a scope, response targets and a quote within 24 hours of the consultation.",
+    },
+    {
+      id: "setup",
+      number: "03",
+      title: "Remote access setup",
+      description: "After you sign, we set up remote access and portal logins. Support is active within days.",
+    },
+  ] as StepItem[],
+  switchBanner: {
+    title: "Already with another provider?",
+    description:
+      "We plan the handover with you and time it to your current contract, so your users keep their support during the move.",
+    link: { text: "Switching IT AMC provider", href: "/switching-it-amc-provider-dubai" },
+  },
+};
+
+// Explore more (IconRoleGrid, four to a row)
+export const relatedHeader = {
+  tag: "Explore more",
+  heading: "Other Ways to Get Support",
+  highlightLast: 3,
+  subhead: "",
+};
+
+export const relatedData: IconRoleItem[] = [
+  {
+    id: "it-amc",
+    title: "360° IT AMC",
+    description: "Remote support plus on-site engineers and planned visits.",
+    icon: "User",
+    link: { text: "See 360° IT AMC", href: "/it-amc-dubai" },
+  },
+  {
+    id: "noc",
+    title: "24/7 IT Monitoring and NOC",
+    description: "Continuous monitoring of your network, servers, cloud and backups.",
+    icon: "Activity",
+    link: { text: "See 24/7 monitoring", href: "/24-7-it-monitoring-noc-dubai" },
+  },
+  {
+    id: "resident",
+    title: "Resident Engineer AMC",
+    description: "A GS IT engineer based at your office full time.",
+    icon: "Monitor",
+    link: { text: "See resident engineer AMC", href: "/resident-it-engineer-amc" },
+  },
+  {
+    id: "on-call",
+    title: "On-Call IT Support",
+    description: "No contract. Each request is scoped and approved on its own.",
+    icon: "Phone",
+    link: { text: "See on-call IT support", href: "/oncall-it-support-dubai" },
+  },
+];
+
+// FAQs (the FAQPage schema is built from this list)
 export const faqHeaderData = {
   tag: "FAQs",
   heading: "Frequently Asked Questions",
   highlightLast: 3,
- faqData: [
-  {
-    question: "What is included in a Remote IT Support AMC?",
-    answer: "GS IT's remote AMC includes helpdesk support, L1–L3 escalation, preventive checks on backup/firewall/antivirus, and monthly reporting, all delivered remotely through approved channels within the agreed scope.",
-  },
-  {
-    question: "What IT issues can be resolved remotely?",
-    answer: "Remote engineers troubleshoot approved users, systems, devices, applications, and platforms, software errors, access issues, and network problems within the scope of GS IT and the client agree upon.",
-  },
-  {
-    question: "Is remote IT support secure?",
-    answer: "Yes. Remote troubleshooting depends on secure, permissioned access to approved systems and portals, with GS IT's team working only within the access and tool permissions the client grants.",
-  },
-  {
-    question: "Can remote IT support monitor our systems?",
-    answer: "Yes. GS IT runs scheduled checks on backup, firewall, antivirus, and security portals, frequency scales by plan, from monthly on Basic to weekly on Premium.",
-  },
-  {
-    question: "Can a Remote IT AMC support multiple users and devices?",
-    answer: "Yes. GS IT's AMC covers an agreed number of approved end-users, devices, and network infrastructure, all routed through one centralized remote helpdesk and ticketing system.",
-  },
-  {
-    question: "Can remote engineers support Microsoft 365 and cloud services?",
-    answer: "Cloud and infrastructure specialists support cloud, server, and network platforms remotely where applicable. Coverage depends on what is listed in the approved scope of work.",
-  },
-  {
-    question: "Does a Remote IT AMC include proactive IT maintenance?",
-    answer: "Yes. GS IT runs scheduled preventive checks and, on Standard/Premium, adds IT audits, gap assessments, and quarterly reviews to catch issues before they disrupt operations.",
-  },
-  {
-    question: "How quickly will remote IT support respond to an issue?",
-    answer: "Response depends on priority and plan. GS IT targets 0–15 minutes for initial remote acknowledgement, with Premium adding 24/7 coverage for critical issues.",
-  },
-  {
-    question: "Can remote IT support help prevent recurring IT problems?",
-    answer: "Yes. Engineers can review recurring incidents, identify underlying causes, recommend corrective actions, and apply preventive measures to reduce repeated disruptions.",
-  },
-  {
-    question: "How are remote IT support requests tracked?",
-    answer: "Support requests can be logged and tracked through a centralized service desk, giving your business visibility into reported issues, actions taken, and resolution status.",
-  },
-],
-};
-export const slaData = {
-  tag: "SLA",
-  heading: "Service {{Level Agreement}}",
-  highlightLast: 2,
-  subhead: "",
-  note: "Response time refers to the initial remote acknowledgement of a ticket. Full resolution time depends on the nature of the issue, access availability, and any third-party dependencies involved.",
-  ths: ['Priority','Impact','Target Initial Remote Response'],
-  rows: [
-    { priority: "high" as const, impact: "Total network/internet/server down", response: "0 – 10 mins" },
-    { priority: "medium" as const, impact: "Partial system/shared device/key peripheral", response: "0 – 15 mins" },
-    { priority: "low" as const, impact: "1 to 2 users or non-critical peripheral issue", response: "0 – 30 mins" },
-  ], 
-};
-
-
- 
-export const whychooseData = {
-  tag: "Why GS IT",
-  heading: "The Specialists Behind \n Your Remote AMC",
-  highlightLast: 3,
-  subhead:
-    "Your remote AMC is backed by GS IT's wider technical team, bringing specialist expertise, structured escalation, and clear ownership when your IT needs more than first line support.",
-  items: [
-  {
-    type: "card",
-    title: "Qualified Helpdesk Engineers",
-    description: "Get the right technical person on the issue, without having to explain the same problem repeatedly.",
-  },
-  {
-    type: "card",
-    title: "Cybersecurity & Compliance Team",
-    description: "Security is handled alongside IT operations, so risks and compliance requirements don't become afterthoughts.",
-  },
-  {
-    type: "card",
-    title: "Cloud & Infrastructure Specialists",
-    description: "Keep your core IT environment stable with specialists who understand how your systems work together.",
-  },
-  {
-    type: "card",
-    title: "ELV & SIRA-Certified Engineers",
-    description: "Get ELV expertise backed by SIRA-certified engineers who understand both technical and regulatory requirements.",
-  },
-  {
-    type: "card",
-    title: "AV & Workplace Technology Team",
-    description: "Keep meeting rooms and workplace technology ready to work when your teams need them.",
-  },
-  {
-    type: "card",
-    title: "Account Ownership",
-    description: "One accountable team stays close to your business, tracks issues, and makes sure nothing gets lost between teams.",
-  },
-],
-};
-export const postdevelopmentData = {
-  tag: "How Support Works ",
-  heading: "Four Steps. \n One Clear Process.",
-  highlightLast: 3,
-  subhead:
-    "From the first ticket to final closure, every request follows a clear path with defined ownership, escalation, and documented resolution.",
- data: [
-  {
-    number: "01",
-    title: "Raise the Request",
-    description: "Raise your issue through an approved channel and put support in motion.",
-  },
-  {
-    number: "02",
-    title: "Remote Diagnosis",
-    description: "Our engineers assess the issue and work remotely toward a quick resolution.",
-  },
-  {
-    number: "03",
-    title: "Escalation",
-    description: "Complex issues move to the right specialist without losing ownership or momentum.",
-  },
-  {
-    number: "04",
-    title: "Closure & Report",
-    description: "The issue is closed with documented actions, resolution notes, and service visibility.",
-  }, 
-],
+  faqData: [
+    {
+      question: "What is remote IT support?",
+      answer:
+        "Remote IT support means an engineer connects to your device, server or cloud account over the internet and fixes the issue without traveling to your office. GS IT delivers it under an annual contract, so your team has a help desk to contact, preventive checks through the year and a record of every request.",
+    },
+    {
+      question: "What does the Remote IT Support AMC include?",
+      answer:
+        "It covers help desk support, remote troubleshooting, preventive checks, server and network support, Microsoft 365 and security administration, L1–L3 escalation, portal access and service reports. Other connected systems can be added if we can reach them over your network. The exact list is written into your agreed scope.",
+    },
+    {
+      question: "Does this contract include on-site visits?",
+      answer:
+        "No. Troubleshooting, maintenance checks and reporting are all done remotely. If you want engineers to visit your office, the 360° IT AMC is the better choice. It has the same 0–10 minute remote response and adds on-site support, with visits planned around your contract and locations.",
+    },
+    {
+      question: "What happens if an issue cannot be fixed remotely?",
+      answer:
+        "We tell you what we found and what needs to happen next, for example a failed disk to replace or a cable to repair. Your own team or the equipment vendor can then act on it. If this happens often, we will suggest moving to an AMC with on-site support.",
+    },
+    {
+      question: "Which IT issues can be fixed remotely?",
+      answer:
+        "Most software, email, account access, VPN, network configuration, server and cloud issues can be fixed remotely, provided the device is switched on and connected. Failed hardware, cabling faults and new installations need someone on site, so they fall outside this contract.",
+    },
+    {
+      question: "How quickly will an engineer respond?",
+      answer:
+        "Within 0–10 minutes for every priority level. That covers acknowledging your ticket and starting to troubleshoot, during your agreed support hours. The time to a full fix depends on the issue, remote access, your approvals and any third party involved, such as your internet provider.",
+    },
+    {
+      question: "Is remote support available 24/7?",
+      answer:
+        "Yes, if you choose it. Support hours range from 8×5 to 24×7, and we agree on them before the contract starts. An office that works standard hours may only need 8×5, while a hotel or a business with several shifts may need cover through the night.",
+    },
+    {
+      question: "Is remote access to our systems secure?",
+      answer:
+        "You decide which systems we can reach. Our engineers work only within the access and permissions you grant, and actions are recorded on the ticket. We also sign a confidentiality form as part of the agreement. You can ask us to change or remove access at any time.",
+    },
+    {
+      question: "Can you support Microsoft 365 and Azure remotely?",
+      answer:
+        "Yes. Both platforms are managed online, so they suit remote support well. We handle user accounts, licenses, mail flow, sign-in problems, Azure administration and cloud backup. Tell us which services you use and we will list them in your scope.",
+    },
+    {
+      question: "Do you monitor our systems as well?",
+      answer:
+        "Your contract can include remote monitoring of systems, networks and security, along with backup checks. We agree on which systems are covered and how often they are checked. For continuous monitoring around the clock, ask about our 24/7 IT Monitoring and NOC service.",
+    },
+    {
+      question: "Can you work alongside our in-house IT team?",
+      answer:
+        "Yes. Many companies keep one IT person on site and use remote support for extra depth. Your team looks after hands-on tasks, and our engineers take the tickets, checks or specialist work you hand over. Both sides see the same ticket history in the portal.",
+    },
+    {
+      question: "How do you work out the cost?",
+      answer:
+        "We quote after a free consultation. The main factors are your number of users and devices, the servers and cloud platforms you run, your support hours and how many offices are connected. You receive a written proposal within 24 hours of the consultation.",
+    },
+  ],
 };
 
- 
-
-export const sixFeaturesGridData = {
-    tag: "Overview ",
-  heading: "Six Features. \n One Accountable Remote Desk.",
+// Get started today (FooterCtaWithForm). The phone image carries the alt.
+export const ctaData = {
+  backgroundImage: `${IMG}/ctabanner.jpg`,
+  mobbanner: `${IMG}/mob-ctabanner.jpg`,
+  imageAlt: "GS IT support specialist with a headset ready to take a call",
+  tag: "Get started today",
+  heading: "Tell Us What You Run.\nWe'll Scope the Support.",
   highlightLast: 4,
-  subhead:
-    "Support through approved channels with priority based response targets, preventive portal checks, escalation, and a service desk for tracking and reporting. Everything works together as one accountable service, giving your team a clear path from request to resolution.",
- 
-  image: "/assets/images/remoteitsupport/main.jpeg",
-  imageAlt: "Remote support team assisting customers",
-  leftItems: [
-    {
-      icon: "Headset",
-      title: "Remote Helpdesk Support",
-      description: "Support through approved channels during plan coverage hours.",
-    },
-    {
-      icon: "ArrowUp10",
-      title: "Priority-Based Response",
-      description: "Initial response targets based on issue priority, plan coverage and access availability.",
-    },
-    {
-      icon: "MonitorCog",
-      title: "Remote Issue Troubleshooting",
-      description: "Remote diagnosis and troubleshooting for approved users, systems, devices, applications, and platforms.",
-    },
-  ],
-  rightItems: [
-    {
-      icon: "CalendarCheck",
-      title: "Preventive Health Checks",
-      description: "Scheduled checks for backup, firewall, endpoint and security portals as per the selected plan.",
-    },
-    {
-      icon: "/assets/images/icons/usershield.svg",
-      title: "Escalation Support",
-      description: "Access to L1–L3 technical escalation and specialist involvement where required.",
-    },
-    {
-      icon: "TicketCheck",
-      title: "Service Desk Portal",
-      description: "Ticket creation, tracking, reporting and complete support history.",
-    },
-  ],
-} ; 
+  description: "Share your user count and we'll call you back to go through your systems and support hours.",
+  cta: `Call ${contactData.phone}`,
+  ctaHref: contactData.phoneHref,
+  ctaIcon: "Phone",
+  secondaryCta: contactData.email,
+  secondaryCtaHref: contactData.emailHref,
+  secondaryCtaIcon: "Mail",
+};
 
-export const supportLayerData = {
-  tag: "THE VALUE OF REMOTE AMC",
-  heading: "The Support \n {{Layer Behind Your IT Team}}",
-  highlightLast: 5,
-  subhead:
-    "Give your IT team additional technical depth without adding headcount, while keeping support responsive, accountable, and easy to track. Designed to work alongside your existing IT setup rather than replace it, filling coverage gaps instead of duplicating effort already in place.",
-  data: [
+// Callback form: Name | Company, Phone | Email, then Number of users (same handler as the IT AMC page form)
+export const callbackForm: CallbackFormData = {
+  title: "Request a call back",
+  titleAs: "p",
+  submitText: "Request call back",
+  fields: [
+    { name: "name", label: "Name", type: "text", required: true, autoComplete: "name", half: true },
+    { name: "company", label: "Company", type: "text", autoComplete: "organization", half: true },
+    { name: "phone", label: "Phone number", type: "tel", required: true, autoComplete: "tel", half: true },
+    { name: "email", label: "Work email", type: "email", required: true, autoComplete: "email", half: true },
     {
-      label: "Risk",
-      title: "Controlled IT Risk",
-      description: "Preventive checks and escalation discipline catch issues before they become downtime.",
-    },
-    {
-      label: "Speed",
-      title: "Faster Remote Response",
-      description: "Defined response targets and clear channels replace ad-hoc, whoever's free troubleshooting.",
-    },
-    {
-      label: "Visibility",
-      title: "Better Accountability",
-      description: "Ticket history and reporting give every issue a trail and every fix an owner.",
-    },
-    {
-      label: "Team",
-      title: "Stronger Internal IT",
-      description: "L2/L3 remote support without duplicating or replacing your onsite team's duties.",
+      name: "users",
+      label: "Number of users",
+      type: "select",
+      required: true,
+      placeholder: "Select number of users",
+      options: ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"],
     },
   ],
 };

@@ -1,5 +1,6 @@
 import { portfolioFormatted } from "@/app/components/common/data";
 import { portfolioData, contactData } from "../common/data";
+import { itAmcClientLogos } from "../common/logos";
 import type { CallbackFormData } from "../common/Banner/FooterCtaWithForm";
 
 export interface ComparisonRow {
@@ -27,6 +28,8 @@ export const BannerFormItem = {
     "GS IT delivers a 360° IT AMC across the UAE that brings IT infrastructure, cybersecurity, cloud, AV and ELV under one accountable support framework. We help businesses get secure and reliable technology with fixed monthly pricing and SLA-backed support, including SIRA compliance for CCTV in Dubai.",
   backgroundImage: "/assets/images/itamc/banner.jpeg",
   mobbanner: "/assets/images/itamc/banner-mob1.jpeg",
+  backgroundImageAlt:
+    "Employee working at a desktop computer in a bright office, supported by GS IT's IT AMC services in Dubai",
   buttons: [
     {
       text: "Explore 360° <uppercase>IT AMC</uppercase>",
@@ -48,7 +51,7 @@ export const BannerFormItem = {
     },
   ],
   points: [
-    { value: "24/7", desc: "Remote support" },
+    { value: "Up to 24/7", desc: "Remote support, depending on your plan" },
     { value: "0–10 Min", desc: "Remote response" },
     { value: "1–4 Hours", desc: "Critical on-site support" },
     { value: "360°", desc: "Service coverage" },
@@ -666,7 +669,7 @@ export const sectionFiveData = {
         {
           icon: "MonitorSmartphone",
           title: "MDM & Mobile Management",
-          description: "Device enrolment, policy enforcement, remote wipe",
+          description: "Device enrollment, policy enforcement, remote wipe",
         },
       ],
     },
@@ -759,7 +762,7 @@ export const pricingData = [
   },
   {
     plan: "Enterprise 360 AMC",
-    subtitle: "For large or multi-site organisations",
+    subtitle: "For large or multi-site organizations",
     tags: ["100+ users"],
     dark: false,
     features: [
@@ -774,27 +777,9 @@ export const pricingData = [
     ],
   },
 ];
-export const TrustedbyData = [
-  { src: "/assets/images/itamc/partner1.svg", alt: "Tiger Group" },
-  { src: "/assets/images/itamc/partner2.svg", alt: "Geely" },
-  { src: "/assets/images/itamc/partner3.svg", alt: "Alef Education" },
-  { src: "/assets/images/itamc/partner4.svg", alt: "noon Minutes" },
-  { src: "/assets/images/itamc/partner5.svg", alt: "Marriott International" },
-  {
-    src: "/assets/images/itamc/partner6.svg",
-    alt: "Tasleeh Facilities Management",
-  },
-  { src: "/assets/images/itamc/partner7.svg", alt: "SEW Eurodrive" },
-  { src: "/assets/images/itamc/partner8.svg", alt: "Innovo" },
-  { src: "/assets/images/itamc/partner9.svg", alt: "Al-Futtaim" },
-  { src: "/assets/images/itamc/partner10.svg", alt: "Dubai Petroleum" },
-  { src: "/assets/images/itamc/partner11.svg", alt: "Seara" },
-  { src: "/assets/images/itamc/partner12.svg", alt: "Zajel" },
-  { src: "/assets/images/itamc/partner14.svg", alt: "SAIC" },
-  { src: "/assets/images/itamc/partner15.svg", alt: "ICBC" },
-  { src: "/assets/images/itamc/partner16.svg", alt: "Dubai Holding" },
-  { src: "/assets/images/itamc/tavira.svg", alt: "Tavira" },
-];
+// "Trusted by" strip: every IT AMC client logo, in order (the Cloud PBX page imports it too).
+// The logos and their alt text live in common/logos.ts.
+export const TrustedbyData = Object.values(itAmcClientLogos);
 export const costScopeData = {
   title: "Why your final cost is scoped",
   description:
@@ -811,7 +796,7 @@ export const costScopeData = {
   Cta: {
     title: "Not sure which plan fits your business?",
     description:
-      "Tell us your team size and we'll scope an exact monthly cost — free, no commitment, reply within 30 minutes.",
+      "Tell us your team size and we'll scope an exact monthly cost — free, no commitment, reply within one business day.",
     button: "Get a Free Consultation",
     href: "#get-a-quote",
     background: "bg-[#F5F9FC]",
@@ -841,7 +826,7 @@ export const sectionSevenData = {
       value: "24/7",
       title: "Helpdesk Availability",
       description:
-        "Our support centre is open 365 days including UAE public holidays and weekends.",
+        "Our support center is open 365 days including UAE public holidays and weekends.",
     },
     {
       value: "1 Day",
@@ -903,9 +888,9 @@ export const sectionEightData = {
       url: "#",
     },
     {
-      label: "Switching provider?",
+      label: "Structured Handover",
       dark: true,
-      title: "Structured Handover",
+      title: "Switching provider?",
       description:
         "Already under AMC elsewhere? GS IT runs the handover in 3 business days with no gap in coverage. <a class='font-medium text-primary'>How switching works.</a>",
       url: "#",
@@ -1071,7 +1056,7 @@ export const faqHeaderData = {
     {
       question: "What is the IT AMC response and resolution SLA?",
       answer:
-        "GS IT provides a 0–10 minute remote response time across all priority levels for ticket acknowledgement and initial troubleshooting. On-site support targets are 1–4 hours for high-priority outages, 4–8 hours for medium-priority issues, and 8–36 hours for low-priority requests. Resolution targets are defined separately, with same-day restoration for high-priority outages, same-day or next-business-day resolution for medium-priority issues, and queue-based resolution for low-priority requests. Actual resolution times depend on issue complexity, site access, approvals, parts availability, third-party dependencies, support availability and the agreed AMC scope.",
+        "GS IT provides a 0–10 minute remote response time across all priority levels for ticket acknowledgment and initial troubleshooting. On-site support targets are 1–4 hours for high-priority outages, 4–8 hours for medium-priority issues, and 8–36 hours for low-priority requests. Resolution targets are defined separately, with same-day restoration for high-priority outages, same-day or next-business-day resolution for medium-priority issues, and queue-based resolution for low-priority requests. Actual resolution times depend on issue complexity, site access, approvals, parts availability, third-party dependencies, support availability and the agreed AMC scope.",
     },
     {
       question: "Does GS IT provide a ticketing portal and support reports?",
@@ -1204,8 +1189,8 @@ export const itAmcFooterForm: CallbackFormData = {
 };
 export const parnerpoints = [
   {
-    title: "No Middleman Margins",
-    description: "Direct factory sourcing without any reseller margins.",
+    title: "Partner Sourcing",
+    description: "Products sourced through our authorized partner channels, with a clear written quote.",
   },
   {
     title: "Authentic Sourcing",
@@ -1286,7 +1271,7 @@ export const teamAccreditationData = {
     heading: "100+ Certified Engineers.\nEvery Layer of Your Technology.",
     highlightLast: 5,
     subhead:
-      "One accountable partner, staffed by named specialists in IT, networking, AV, cybersecurity, ELV (including SIRA-approved CCTV) and AI, backed by a 20+ remote support team.",
+      "One accountable partner, staffed by named specialists in IT, networking, AV, cybersecurity, ELV (including SIRA-approved CCTV) and AI, backed by a remote support team of 20+ engineers.",
   },
   teams: [
     {
@@ -1463,12 +1448,12 @@ export const coverageModelsData = {
     },
     {
       id: "demand-support",
-      href: "/oncall-it-support-dubai",
+      href: "/24-7-it-monitoring-noc-dubai",
       cue: "Learn more",
-      tag: "PAY PER INCIDENT",
-      title: "Demand & Issue-Based Support",
+      tag: "PROACTIVE MONITORING",
+      title: "24/7 IT Monitoring & NOC",
       description:
-        "Pay only when you need support. On-call assistance is billed per incident or visit, with no contract commitment.",
+        "Our in-house NOC watches your network, servers, cloud and backups, and fixes most issues remotely. Take it standalone or with your AMC.",
     },
     {
       id: "resident-engineer",
@@ -1530,7 +1515,7 @@ export const slaEscalationData = {
   topBanner: {
     time: "0–10 minutes",
     description:
-      "Remote support for all priorities | Ticket acknowledgement and troubleshooting begins.",
+      "Remote support for all priorities | Ticket acknowledgment and troubleshooting begins.",
   },
   priorityLevels: [
     {
@@ -1605,12 +1590,12 @@ export const slaEscalationData = {
 
 export const pricingPlansData = {
   tag: "Our IT AMC Plans",
-  heading: "How Much Does IT AMC \nCost in Dubai? 2026",
+  heading: "How Much Does IT AMC \nCost in Dubai?",
   highlightLast: 2,
   subhead:
-    "IT AMC pricing depends on your team size, device count, SLA tier, and compliance needs. Here's what to expect.",
+    "IT AMC pricing depends on your team size, device count, SLA tier, and compliance needs. Here's what to expect. Every plan includes a priority-based SLA with 0–10 minute remote response. Support hours and AV, ELV and SIRA coverage are scoped to your needs.",
   bannerText:
-    "Every plan includes a priority-based SLA with 0–10 minute remote response. Support hours and AV, ELV and SIRA coverage are scoped to your needs.",
+    "",
 
   plans: [
     {
@@ -1694,7 +1679,7 @@ export const pricingPlansData = {
   bottomBanner: {
     title: "Not sure which plan fits your business?",
     description:
-      "Tell us your team size and we'll scope a clear monthly cost for free, with no commitment and a reply within 30 minutes.",
+      "Tell us your team size and we'll scope a clear monthly cost for free, with no commitment and a reply within one business day.",
     buttonText: "Get a consultation",
     buttonHref: "#get-a-quote",
   },

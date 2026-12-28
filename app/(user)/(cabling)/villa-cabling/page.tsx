@@ -1,11 +1,15 @@
-import type { Metadata } from "next";
 import VillaCabling from "@/app/components/Cabling/VillaCabling";
-import { canonicalUrl } from "@/app/components/common/site";
+import { villaCablingJsonLd, villaCablingMetadata, villaCablingServiceJsonLd } from "@/app/components/Cabling/VillaCabling/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/villa-cabling") },
-};
+export const generateMetadata = villaCablingMetadata;
 
 export default function Page() {
-  return <VillaCabling />;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: villaCablingJsonLd() }} />
+      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: villaCablingServiceJsonLd() }} />
+      <VillaCabling />
+    </>
+  );
 }

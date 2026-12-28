@@ -73,13 +73,13 @@ export const ipDect6800: LogitechProductData = {
           {
             name: "IP DECT 6823",
             desc: "Essential handset",
-            points: ["1.7\" colour display", "3.5 mm headset jack"],
+            points: ["1.7\" color display", "3.5 mm headset jack"],
             enquireLabel: "Enquire about this option",
           },
           {
             name: "IP DECT 6825",
             desc: "Advanced handset",
-            points: ["2\" colour display, backlit keypad", "Bluetooth LE 4.1"],
+            points: ["2\" color display, backlit keypad", "Bluetooth LE 4.1"],
             enquireLabel: "Enquire about this option",
           },
           {
@@ -93,7 +93,7 @@ export const ipDect6800: LogitechProductData = {
       {
         label: "Base stations",
         title: "Base stations and repeaters",
-        description: "Each base station and repeater covers a 50-metre radius.",
+        description: "Each base station and repeater covers a 50-meter radius.",
         models: [
           {
             name: "DBS-110",
@@ -147,7 +147,7 @@ export const ipDect6800: LogitechProductData = {
       {
         icon: phoneIcons.lock,
         title: "Encrypted calls",
-        description: "SRTP media, TLS signalling and secure provisioning on the base stations.",
+        description: "SRTP media, TLS signaling and secure provisioning on the base stations.",
       },
       {
         icon: phoneIcons.bolt,
@@ -182,8 +182,8 @@ export const ipDect6800: LogitechProductData = {
         {
           title: "Handsets",
           rows: [
-            { label: "6823 display", value: "1.7\" colour, 128 × 160" },
-            { label: "6825 display", value: "2\" colour, 240 × 320" },
+            { label: "6823 display", value: "1.7\" color, 128 × 160" },
+            { label: "6825 display", value: "2\" color, 240 × 320" },
             { label: "Talk time", value: "17 h narrowband, 12 h wideband" },
             { label: "Idle time", value: "200 hours" },
             { label: "Rugged model", value: "6825 Ruggedized, IP65" },
@@ -246,7 +246,7 @@ export const ipDect6800: LogitechProductData = {
       },
       {
         question: "How far does one base reach?",
-        answer: "About a 50-metre radius. Repeaters extend coverage without new cabling.",
+        answer: "About a 50-meter radius. Repeaters extend coverage without new cabling.",
       },
       {
         question: "Is there a rugged handset?",
@@ -254,7 +254,7 @@ export const ipDect6800: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

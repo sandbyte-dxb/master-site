@@ -101,7 +101,7 @@ export const servicesData = {
   {
     icon: "UserCheck",
     title: "Engineer Replacement",
-    description: "If you are not satisfied with the assigned engineer, written notice initiates a review. A minimum three-month transition period supports continuity while a suitable replacement is arranged.",
+    description: "If you are not satisfied with the assigned engineer, tell us in writing. We review the case and arrange a suitable replacement within three months at most. The current engineer stays until the handover is done.",
     href: "#",
     featured: true,
   },
@@ -174,8 +174,8 @@ export const logoData = [
 
 export const parnerpoints = [
   {
-    title: "No Middleman Margins",
-    description: "Direct factory sourcing without any reseller margins.",
+    title: "Partner Sourcing",
+    description: "Products sourced through our authorized partner channels, with a clear written quote.",
   },
   {
     title: "Authentic Sourcing",

@@ -257,9 +257,9 @@ export const faqHeaderData = {
         "Yes. They run Microsoft Teams Rooms natively, or Cisco RoomOS for Webex, which can also join Teams and Zoom meetings.",
     },
     {
-      question: "Do we need a subscription or licence?",
+      question: "Do we need a subscription or license?",
       answer:
-        "Each device needs to be registered to a meeting platform. We include the right licences for your platform in the quote.",
+        "Each device needs to be registered to a meeting platform. We include the right licenses for your platform in the quote.",
     },
     {
       question: "Can we reuse our existing displays?",
@@ -282,7 +282,7 @@ export const faqHeaderData = {
     {
       question: "Do you install and support the systems?",
       answer:
-        "Yes. GS IT is a Cisco partner. We survey the room, install the system and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        "Yes. GS IT is a Cisco partner. We survey the room, install the system and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
     },
   ],
 };

@@ -1,35 +1,15 @@
 // Generated word for word from the design handoff (gsit-virtualization-handoff/virtualization.html).
-import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+// Visible page content only: meta, OG/Twitter and schema are in ./seo.ts.
+import type { CyberSolutionContent } from "../types";
 import { contactData, portfolioData } from "@/app/components/common/data";
-import { CONTACTS, ROBOTS } from "../shared/it-infrastructure-shared";
+import { CONTACTS } from "../shared/it-infrastructure-shared";
 
 const START = "#enquiry";
 const IMG = "/assets/images/virtualization";
-const SLUG = "virtualization";
-const TITLE = "Virtualization Services in Dubai | Server, Storage & VDI | GS IT";
-const DESCRIPTION =
-  "Virtualization services in Dubai and across the UAE. GS IT plans, builds and supports server, storage, network and desktop virtualization.";
-const OG_DESCRIPTION = "Turn underused servers into a shared pool of virtual machines that are easier to scale and quicker to recover.";
 
-export const virtualization: CyberSolutionPage = {
-  slug: SLUG,
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    robots: ROBOTS,
-    ogSiteName: "GS IT",
-    ogLocale: "en_AE",
-    ogTitle: TITLE,
-    ogDescription: OG_DESCRIPTION,
-    image: `${IMG}/virtualization-mobile.webp`,
-    imageWidth: 1086,
-    imageHeight: 1448,
-    imageType: "image/webp",
-    imageAlt: "Rows of server racks in a data centre",
-    twitterTitle: TITLE,
-    twitterDescription: OG_DESCRIPTION,
-  },
+export const virtualization: CyberSolutionContent = {
+  slug: "virtualization",
+  pageName: "Virtualization", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
     tag: "Server & desktop virtualization · Dubai & UAE · Since 2013",
     heading: "Virtualization Services\nin Dubai",
@@ -37,8 +17,8 @@ export const virtualization: CyberSolutionPage = {
     description:
       "GS IT turns underused servers into a shared pool of virtual machines that are easier to scale and quicker to recover. Our engineers plan, build and support these environments across the UAE.",
     buttons: [
-      { text: "Book a virtualization assessment", href: START, outline: false },
-      { text: "See what we virtualize", href: "#offer", outline: true },
+      { text: "Book a virtualization assessment", href: START, outline: false, hideUrl: true },
+      { text: "See what we virtualize", href: "#offer", outline: true, hideUrl: true },
     ],
     points: [
       {
@@ -46,12 +26,12 @@ export const virtualization: CyberSolutionPage = {
         desc: "Delivering IT in the UAE",
       },
       { value: "1,500+", desc: "UAE clients" },
-      { value: "150+", desc: "IT specialists" },
-      { value: "10 min", desc: "AMC critical response" },
+      { value: "150+", desc: "In-house specialists" },
+      { value: "10 min", desc: "AMC remote critical response" },
     ],
     image: {
       src: `${IMG}/virtualization-bnr.webp`,
-      alt: "Rows of server racks in a data centre",
+      alt: "Server racks in a data center with layered glowing panels representing virtual machines",
       width: 1983,
       height: 793,
     },
@@ -165,13 +145,13 @@ export const virtualization: CyberSolutionPage = {
           title: "Server Virtualization",
           description:
             "Business systems move onto fewer servers and continue to run independently.",
-          cost: { label: "Best for", text: "Ageing server rooms" },
+          cost: { label: "Best for", text: "Aging server rooms" },
         },
         {
           icon: '<ellipse cx="12" cy="5" rx="8" ry="2.5"/><path d="M4 5v6c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V5"/><path d="M4 11v6c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-6"/>',
           title: "Storage Virtualization",
           description:
-            "Storage virtualization solutions pool several devices into one growing resource.",
+            "Storage virtualization solutions pool several devices into one growing resource, including Synology storage that works with VMware and Microsoft SCVMM environments.",
           cost: { label: "Best for", text: "Growing file and data volumes" },
         },
         {
@@ -321,7 +301,7 @@ export const virtualization: CyberSolutionPage = {
           cells: [
             "Steady workloads and data that must stay on site",
             "Short projects and workloads with changing demand",
-            "Organisations moving to the cloud in phases",
+            "Organizations moving to the cloud in phases",
           ],
         },
         {
@@ -352,7 +332,7 @@ export const virtualization: CyberSolutionPage = {
           label: "Ongoing care",
           cells: [
             "Servers monitored and maintained by GS IT under an AMC",
-            "Data centre run by the cloud provider, with your systems managed by GS IT under an AMC",
+            "Data center run by the cloud provider, with your systems managed by GS IT under an AMC",
             "Both environments managed from one view where the tools allow",
           ],
         },
@@ -467,13 +447,13 @@ export const virtualization: CyberSolutionPage = {
             {
               title: "150+",
               text: {
-                text: "IT specialists covering servers, cloud platforms and security.",
+                text: "In-house specialists, including teams for servers, cloud platforms and security.",
               },
             },
             {
               title: "1,500+",
               text: {
-                text: "Organisations across the UAE supported with IT infrastructure.",
+                text: "Organizations across the UAE supported with IT infrastructure.",
               },
             },
             {
@@ -507,7 +487,7 @@ export const virtualization: CyberSolutionPage = {
           question:
             "What should we budget for virtualization services in Dubai?",
           answer:
-            "Your budget for virtualization services in Dubai depends mainly on how many servers are needed and which licences you already own. The level of backup and redundancy you choose also affects the total. After the assessment, you receive an itemised proposal covering hardware, licensing and labour.",
+            "Your budget for virtualization services in Dubai depends mainly on how many servers are needed and which licenses you already own. The level of backup and redundancy you choose also affects the total. After the assessment, you receive an itemized proposal covering hardware, licensing and labor.",
         },
         {
           question: "Can we reuse our existing servers and storage?",
@@ -517,7 +497,7 @@ export const virtualization: CyberSolutionPage = {
         {
           question: "Will our business applications work on virtual machines?",
           answer:
-            "Most business applications run unchanged, since a virtual machine behaves like a standard computer. Programs that depend on a USB licence key or specialist hardware are the usual exceptions. We test these during planning and connect the device to the virtual machine where possible.",
+            "Most business applications run unchanged, since a virtual machine behaves like a standard computer. Programs that depend on a USB license key or specialist hardware are the usual exceptions. We test these during planning and connect the device to the virtual machine where possible.",
         },
         {
           question: "How long does a virtualization project take?",
@@ -528,12 +508,12 @@ export const virtualization: CyberSolutionPage = {
           question: "Do we need new storage hardware?",
           answer:
             "Only if you want systems to move or restart automatically between servers. A single server can run from its own disks, though a hardware fault would then stop all of its systems. For multi-server setups, we either add a shared storage unit or use storage virtualization solutions to pool the drives your servers already have.",
-          links: [{ text: "shared storage unit", href: "/server-storage" }],
+          links: [{ text: "shared storage unit", href: "/server-and-storage" }],
         },
         {
           question: "Do you offer VDI solutions for remote and hybrid staff?",
           answer:
-            "Yes. We design and build VDI infrastructure that runs staff desktops on central servers, and employees open them as a virtual remote desktop from home or while travelling. Company data stays on central servers, and copying it to personal devices can be blocked. For a fully managed cloud option, our Desktop as a Service is also available.",
+            "Yes. We design and build VDI infrastructure that runs staff desktops on central servers, and employees open them as a virtual remote desktop from home or while traveling. Company data stays on central servers, and copying it to personal devices can be blocked. For a fully managed cloud option, our Desktop as a Service is also available.",
           links: [
             { text: "Desktop as a Service", href: "/desktop-as-a-service" },
           ],
@@ -542,6 +522,7 @@ export const virtualization: CyberSolutionPage = {
           question: "How is virtual desktop pricing worked out?",
           answer:
             "Virtual desktop pricing depends on the number of users and how much computing power their desktops need. On-site virtual desktop hosting involves a server purchase followed by ongoing support costs. Desktops hosted in the cloud are usually billed monthly, which spreads the cost over time.",
+          links: [{ text: "Desktops hosted in the cloud", href: "/desktop-as-a-service" }],
         },
         {
           question:
@@ -555,9 +536,10 @@ export const virtualization: CyberSolutionPage = {
             "In most cases, yes. Environments set up by other VDI solution providers can be moved to a new platform in planned groups. We review how the current setup is configured and test the move on a copy first. Users keep working in their current virtual desktop environment until the new one is confirmed.",
         },
         {
-          question: "Can we reuse the server licences we already own?",
+          question: "Can we reuse the server licenses we already own?",
           answer:
-            "In many cases you can, depending on the licence type and whether your support agreement is still active. Some server licences cover an unlimited number of virtual machines on one licensed server, which can make larger virtualization solutions more economical. Existing licences may also reduce the cost of running virtual machines in the cloud.",
+            "In many cases you can, depending on the license type and whether your support agreement is still active. Some server licenses cover an unlimited number of virtual machines on one licensed server, which can make larger virtualization solutions more economical. Existing licenses may also reduce the cost of running virtual machines in the cloud.",
+          links: [{ text: "cost of running virtual machines in the cloud", href: "/azure-cloud-solutions" }],
         },
       ],
     },
@@ -570,7 +552,7 @@ export const virtualization: CyberSolutionPage = {
       { title: "Number of servers and office locations", text: "" },
       { title: "Main business systems you rely on", text: "" },
       { title: "Age of your current hardware", text: "" },
-      { title: "Software licences already in place", text: "" },
+      { title: "Software licenses already in place", text: "" },
     ],
     links: [
       { text: "Prefer to talk? Call " },
@@ -610,59 +592,4 @@ export const virtualization: CyberSolutionPage = {
     engineer: "infrastructure engineer",
     submit: "Request assessment",
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "@id": `${SITE}/#organization`,
-      name: "GS IT",
-      legalName: "Global Surf IT Infrastructure",
-      url: `${SITE}/`,
-      telephone: contactData.phoneTel,
-      email: contactData.email,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "SIT Tower, Dubai Silicon Oasis",
-        postOfficeBoxNumber: "13653",
-        addressLocality: "Dubai",
-        addressCountry: "AE",
-      },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}/${SLUG}#service`,
-      name: "Virtualization Services",
-      serviceType: "Server, storage, network and desktop virtualization",
-      description:
-        "Virtualization services planned, built and supported by GS IT for businesses across the UAE.",
-      url: `${SITE}/${SLUG}`,
-      areaServed: { "@type": "Country", name: "United Arab Emirates" },
-      provider: { "@id": `${SITE}/#organization` },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "IT Infrastructure",
-          item: `${SITE}/ict-solutions-dubai`,
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Virtualization",
-          item: `${SITE}/${SLUG}`,
-        },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [],
-    },
-  ],
 };

@@ -69,7 +69,7 @@ export interface EnquiryTabsData {
   // optional dark navy section (Sophos pages): intro line under the heading, a line of text and links under the steps, art under them
   dark?: { sub?: string; links?: { text: string; href?: string }[]; buttons?: { text: string; href: string; icon?: string }[]; bg?: string; art?: string; artSolid?: boolean; inline?: boolean }; // buttons: pill buttons under the steps (icon: lucide name shown before the text), the first filled, the rest white; bg: background classes in place of the default navy; artSolid: softer edge fade (switch art); inline: heading lines run on in one line (Sophos category pages)
   intro?: string; // optional paragraph under the heading (background-photo layout)
-  ticks?: string[]; // optional ticked points under the intro (plain layout), e.g. what the assessment covers
+  ticks?: string[]; // optional ticked points under the intro (plain layout; photo layout too), e.g. what the assessment covers
   ticksAfterSteps?: boolean; // plain layout: show the ticks in a row under the steps instead of above them
   need?: { title: string; text: string }; // optional "Helpful to have ready" block under the ticks (plain layout)
   stepsTitle?: string; // optional title above the steps (plain layout), e.g. "What happens next"

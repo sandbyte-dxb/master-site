@@ -112,7 +112,7 @@ const MicrosoftPage = ({ data }: { data: MicrosoftPageContent }) => (
     {data.heroPhoto ? (
       <BannerMain
         bannerData={data.hero}
-        descstyle="max-w-[60ch]"
+        descstyle={data.heroDescWidth ?? "max-w-[60ch]"}
         desktopOverlay={data.heroOverlay}
         hideOverlayFrom={data.heroOverlayHideFrom}
         overlayFade={data.heroOverlayFade}
@@ -120,13 +120,14 @@ const MicrosoftPage = ({ data }: { data: MicrosoftPageContent }) => (
         contentWidthLg="60"
         customFade={data.heroNoFade ? "none" : undefined}
         tabletOverlay={data.heroTabletOverlay}
+        mobileImageHeight={data.heroMobileImageHeight}
         contentClass="md:!max-w-[65%]"
         // Dark hero only on pages with heroDark; phones keep the light hero
         darkMode={data.heroDark}
         darkModeDesktopOnly
       />
     ) : (
-      <BannerMain bannerData={data.hero} descstyle="max-w-[60ch]" productShot framed />
+      <BannerMain bannerData={data.hero} descstyle={data.heroDescWidth ?? "max-w-[60ch]"} productShot framed />
     )}
     {data.sections.map((s, i) => (
       <Block key={i} s={s} />

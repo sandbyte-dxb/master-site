@@ -53,7 +53,7 @@ export const airengine577321hw: LogitechProductData = {
       { icon: wlIcons.link, title: "Wi-Fi 7", description: "Dual-radio, 3.57 Gbps." },
       { icon: wlIcons.segments, title: "Central control", description: "Managed with the rest of your AirEngine network." },
       { icon: wlIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: wlIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 15-minute response under a GS IT AMC contract." },
+      { icon: wlIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
     ],
   },
   overviewData: {
@@ -119,7 +119,7 @@ export const airengine577321hw: LogitechProductData = {
       { question: "Who is the AirEngine 5773-21HW for?", answer: "Hotel rooms, dormitories and offices that need Wi-Fi and wired ports in each room. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the AirEngine 5773-21HW a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing Wi-Fi?", answer: "Yes, from Huawei or another brand. We survey the site, plan coverage for the new access points and swap them over with minimal downtime." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the AirEngine 5773-21HW, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the AirEngine 5773-21HW, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
     ],
   },
   relatedData: {

@@ -46,7 +46,7 @@ export const fortiap23JK: LogitechProductData = {
     tag: "What you order",
     heading: "How to buy\n FortiAP 23JK",
     highlightLast: 2,
-    subhead: "Each access point is ordered with FortiCare support. Add FortiGuard or cloud licences only if you need them.",
+    subhead: "Each access point is ordered with FortiCare support. Add FortiGuard or cloud licenses only if you need them.",
     groups: [
       {
         label: "What you order",
@@ -77,11 +77,11 @@ export const fortiap23JK: LogitechProductData = {
           },
           {
             tag: "FortiEdge Cloud",
-            name: "FortiEdge Cloud licence",
+            name: "FortiEdge Cloud license",
             desc: "Only needed if you manage the access point from the cloud.",
             points: ["Optional", "Per access point", "Not needed with FortiGate"],
             enquireLabel: "Enquire about this option",
-            href: fapOptionLink("FortiAP 23JK", "FortiEdge Cloud licence"),
+            href: fapOptionLink("FortiAP 23JK", "FortiEdge Cloud license"),
           },
         ],
       },
@@ -96,7 +96,7 @@ export const fortiap23JK: LogitechProductData = {
       {
         icon: fapIcons.fortigate,
         title: "Managed from your FortiGate",
-        description: "The wireless controller is built into every FortiGate, with no separate controller licence.",
+        description: "The wireless controller is built into every FortiGate, with no separate controller license.",
       },
       {
         icon: fapIcons.secure,
@@ -106,7 +106,7 @@ export const fortiap23JK: LogitechProductData = {
       {
         icon: fapIcons.scan,
         title: "Rogue AP detection",
-        description: "Detects rogue and neighbouring access points so they can be investigated.",
+        description: "Detects rogue and neighboring access points so they can be investigated.",
       },
       {
         icon: fapIcons.fortiswitch,
@@ -131,7 +131,7 @@ export const fortiap23JK: LogitechProductData = {
     highlightLast: 2,
     paragraphs: [
       "Wall-plate access points mount over a standard network outlet, giving each room its own Wi-Fi plus wired ports for TVs, phones or desks. They suit hotels, dorms, clinics and home offices.",
-      "GS IT sizes the licence, designs the policies, deploys FortiAP 23JK with your FortiGate and directory, then supports it after go-live.",
+      "GS IT sizes the license, designs the policies, deploys FortiAP 23JK with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
       { value: "Wi-Fi 7", label: "standard" },
@@ -186,15 +186,15 @@ export const fortiap23JK: LogitechProductData = {
       },
       {
         question: "Does the FortiAP 23JK need a FortiGate?",
-        answer: "No, but most customers use one, because every FortiGate has a built-in wireless controller with no extra licence. The FortiAP 23JK can also be managed from FortiEdge Cloud or FortiSASE.",
+        answer: "No, but most customers use one, because every FortiGate has a built-in wireless controller with no extra license. The FortiAP 23JK can also be managed from FortiEdge Cloud or FortiSASE.",
       },
       {
         question: "Can we use the 6 GHz band in the UAE?",
         answer: "Use of the 6 GHz band depends on approval from the local regulator, as Fortinet notes in its data sheet. We set each access point to the UAE regulatory domain and confirm the channels available at installation.",
       },
       {
-        question: "What licences does the FortiAP 23JK need?",
-        answer: "Each access point needs FortiCare support. FortiGuard UTP is optional and adds application control and web filtering on the access point. A FortiEdge Cloud licence is only needed if you manage it from the cloud.",
+        question: "What licenses does the FortiAP 23JK need?",
+        answer: "Each access point needs FortiCare support. FortiGuard UTP is optional and adds application control and web filtering on the access point. A FortiEdge Cloud license is only needed if you manage it from the cloud.",
       },
       {
         question: "How many access points do we need?",
@@ -202,7 +202,7 @@ export const fortiap23JK: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We survey the site, install and configure the access points, then support the Wi-Fi after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We survey the site, install and configure the access points, then support the Wi-Fi after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

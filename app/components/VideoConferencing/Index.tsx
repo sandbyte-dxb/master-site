@@ -4,7 +4,7 @@ import Overview from "./Sections/Overview";
 import OurCustomizedSolutions from "./Sections/OurCustomizedSolutions";
 import Deplyentprocedure from "@/app/components/common/Numbox/NumberBox";
 import TechnicalCapabilities from "@/app/components/common/IconCardGrid";
-import Testimonials from "../common/Testimonials"; 
+import Testimonials from "../common/Testimonials";
 // import Theproblem from "../common/IconCardGrid";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import TechnicalComponents from "../common/ServicesCard";
@@ -18,9 +18,9 @@ import {
   // probData,
   whyChooseUsData,
   smarterEquipmentData,
-  approachData, 
+  approachData,
   techData,
-  videoConferencingItems, 
+  videoConferencingItems,
   partnersData,
   recomData,
   faqHeaderData,
@@ -43,6 +43,7 @@ const Index = () => {
         descstyle="max-w-[52ch] lg:max-w-[1045px]"
         contentWidthLg="60"
         contentWidth3xl="60"
+        hideOverlayFrom={1300}
         contentClass="md:w-[65%]"
         classpointdes="lg:max-w-[200px] 2xl:max-w-[238px]"
         padding={

@@ -248,11 +248,11 @@ export const firewall1000: LogitechProductData = {
       },
       {
         question: "What subscriptions does it need?",
-        answer: "The base licence comes with the firewall. Intrusion prevention, Malware Defense and URL filtering are 1, 3 or 5-year subscriptions, and remote access VPN needs a Cisco Secure Client licence. We include the right combination in the quote.",
+        answer: "The base license comes with the firewall. Intrusion prevention, Malware Defense and URL filtering are 1, 3 or 5-year subscriptions, and remote access VPN needs a Cisco Secure Client license. We include the right combination in the quote.",
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We migrate your rules, install and configure the firewall outside working hours, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Cisco partner. We migrate your rules, install and configure the firewall outside working hours, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

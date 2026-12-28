@@ -1,11 +1,15 @@
-import type { Metadata } from "next";
 import WifiCabling from "@/app/components/Cabling/WifiCabling";
-import { canonicalUrl } from "@/app/components/common/site";
+import { wifiCablingJsonLd, wifiCablingMetadata, wifiCablingServiceJsonLd } from "@/app/components/Cabling/WifiCabling/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/wifi-cabling") },
-};
+export const generateMetadata = wifiCablingMetadata;
 
 export default function Page() {
-  return <WifiCabling />;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: wifiCablingJsonLd() }} />
+      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: wifiCablingServiceJsonLd() }} />
+      <WifiCabling />
+    </>
+  );
 }

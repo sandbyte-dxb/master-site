@@ -8,6 +8,7 @@ import type { ProcData } from "../types";
 // Optional (IAM "Still Sending MFA Codes by SMS?"): a section heading in place of the title, no caption, no checklist;
 // flush: no top margin when the panel is a section of its own
 export default function ProcPanel({ data, flush }: { data: ProcData; flush?: boolean }) {
+  const TitleTag = data.titleAs ?? "h3";
   return (
     <div className={`${flush ? "" : "mt-52 "}grid items-stretch gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]${data.heading ? " lg:gap-[30px]" : ""}`}>
       <figure className="m-0 flex flex-col overflow-hidden rounded-2xl bg-[#eef4fd]">
@@ -29,7 +30,7 @@ export default function ProcPanel({ data, flush }: { data: ProcData; flush?: boo
             {data.heading ? (
               <HeadingTag as="h2" text={data.heading.text} highlightLast={data.heading.highlightLast} />
             ) : (
-              <h3 className="text-24 font-medium !leading-[1.5] tracking-[-0.03em] text-primary">{data.title}</h3>
+              <TitleTag className="text-24 font-medium !leading-[1.5] tracking-[-0.03em] text-primary">{data.title}</TitleTag>
             )}
             <p className="mt-4 text-18 !leading-[1.445] text-paragraph">{data.text}</p>
           </div>
@@ -43,6 +44,7 @@ export default function ProcPanel({ data, flush }: { data: ProcData; flush?: boo
                 bgButton={b.outline ? "bg-white" : "bg-primary"}
                 dark={!b.outline}
                 href={b.href}
+                hideUrl={b.hideUrl}
               />
             ))}
           </div>

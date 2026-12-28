@@ -14,7 +14,7 @@ export const fortigate2600F: LogitechProductData = {
     title: "FortiGate 2600F Next-Generation Firewall in Dubai | GS IT",
     description: "FortiGate 2600F from GS IT, a Fortinet Authorized Partner in Dubai. 25 Gbps threat protection, 198 Gbps firewall. Get sizing, installation and support.",
     ogTitle: "FortiGate 2600F Next-Generation Firewall in Dubai | GS IT",
-    ogDescription: "A 2RU data centre firewall with more threat inspection than the 1800F at the same firewall throughput.",
+    ogDescription: "A 2RU data center firewall with more threat inspection than the 1800F at the same firewall throughput.",
   },
   name: "FortiGate 2600F",
   image: `${IMG}/fortigate-2600f-card.webp`,
@@ -23,10 +23,10 @@ export const fortigate2600F: LogitechProductData = {
     crumbs: fgCrumbs("FortiGate 2600F"),
     gallery: [{ src: `${IMG}/fortigate-2600f-card.webp`, alt: "FortiGate 2600F next-generation firewall" }],
     badge: fgBadge,
-    tag: "Fortinet data centre firewall",
+    tag: "Fortinet data center firewall",
     heading: "FortiGate\n 2600F",
     highlightLast: 1,
-    description: "A 2RU data centre firewall with more threat inspection than the 1800F at the same firewall throughput.",
+    description: "A 2RU data center firewall with more threat inspection than the 1800F at the same firewall throughput.",
     pills: ["NP7 and CP9", "100GE ports"],
     meta: [
       { label: "Brand", value: "Fortinet" },
@@ -79,7 +79,7 @@ export const fortigate2600F: LogitechProductData = {
     tag: "Features",
     heading: "Security that keeps pace\n with your network",
     highlightLast: 3,
-    subhead: "The 2600F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data centre.",
+    subhead: "The 2600F runs FortiOS, the same operating system as every FortiGate, so you get one set of features from branch to data center.",
     data: [
       {
         icon: fgIcons.chip,
@@ -94,12 +94,12 @@ export const fortigate2600F: LogitechProductData = {
       {
         icon: fgIcons.segments,
         title: "Internal segmentation",
-        description: "Separate server zones and business units inside the data centre, so one breach cannot spread freely.",
+        description: "Separate server zones and business units inside the data center, so one breach cannot spread freely.",
       },
       {
         icon: fgIcons.bars,
         title: "Hyperscale firewall",
-        description: "An optional Hyperscale licence raises session capacity and connection rates for service provider scale.",
+        description: "An optional Hyperscale license raises session capacity and connection rates for service provider scale.",
       },
       {
         icon: fgIcons.fabric,
@@ -118,7 +118,7 @@ export const fortigate2600F: LogitechProductData = {
     heading: "Where the 2600F\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "The 2600F suits data centres where the traffic volume is moderate but every flow needs full inspection. It adds threat protection headroom and 10GE copper ports for server-facing links.",
+      "The 2600F suits data centers where the traffic volume is moderate but every flow needs full inspection. It adds threat protection headroom and 10GE copper ports for server-facing links.",
       "GS IT sizes the right model and FortiGuard bundle, migrates your existing rules, then installs and supports the firewall after go-live.",
     ],
     facts: [
@@ -145,8 +145,8 @@ export const fortigate2600F: LogitechProductData = {
             { label: "Firewall throughput (1518 / 512 / 64 byte UDP)", value: "198 / 196 / 140 Gbps" },
             { label: "Firewall latency (64 byte UDP)", value: "3.41 μs" },
             { label: "Firewall throughput (packets per second)", value: "210 Mpps" },
-            { label: "Concurrent sessions (TCP)", value: "24 million (40 million with Hyperscale licence)" },
-            { label: "New sessions per second (TCP)", value: "1 million (2 million with Hyperscale licence)" },
+            { label: "Concurrent sessions (TCP)", value: "24 million (40 million with Hyperscale license)" },
+            { label: "New sessions per second (TCP)", value: "1 million (2 million with Hyperscale license)" },
             { label: "Firewall policies", value: "100,000" },
             { label: "IPsec VPN throughput (512 byte)", value: "55 Gbps" },
             { label: "Gateway-to-gateway IPsec VPN tunnels", value: "20,000" },
@@ -212,7 +212,7 @@ export const fortigate2600F: LogitechProductData = {
     faqData: [
       {
         question: "Who is the FortiGate 2600F for?",
-        answer: "It suits data centres that need full inspection. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
+        answer: "It suits data centers that need full inspection. We confirm the model after reviewing your internet links, user numbers and the traffic you need to inspect.",
       },
       {
         question: "What is the difference between the 2600F and 2601F?",
@@ -228,7 +228,7 @@ export const fortigate2600F: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 2600F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure and install the FortiGate 2600F, migrate your rules, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },
@@ -241,8 +241,8 @@ export const fortigate2600F: LogitechProductData = {
     columns: 3,
     items: [
       { title: "FortiGate 900G", text: "Campus and enterprise edge · 30 Gbps threat protection", image: `${IMG}/fortigate-900g-card.webp`, href: `${FG_STORE}/fortigate-900g` },
-      { title: "FortiGate 1800F", text: "Data centre · 15 Gbps threat protection", image: `${IMG}/fortigate-1800f-card.webp`, href: `${FG_STORE}/fortigate-1800f` },
-      { title: "FortiGate 3000F", text: "Data centre · 33 Gbps threat protection", image: `${IMG}/fortigate-3000f-card.webp`, href: `${FG_STORE}/fortigate-3000f` },
+      { title: "FortiGate 1800F", text: "Data center · 15 Gbps threat protection", image: `${IMG}/fortigate-1800f-card.webp`, href: `${FG_STORE}/fortigate-1800f` },
+      { title: "FortiGate 3000F", text: "Data center · 33 Gbps threat protection", image: `${IMG}/fortigate-3000f-card.webp`, href: `${FG_STORE}/fortigate-3000f` },
     ],
   },
   enquiryTabs: fgEnquiry({

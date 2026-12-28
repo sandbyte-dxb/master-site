@@ -164,7 +164,7 @@ export function Coverage({ s }: { s: Of<"coverage"> }) {
                 {String(i + 1).padStart(2, "0")}
               </span>
             </div>
-            <p className="mb-2 text-[13px] uppercase tracking-[0.06em] text-primary">{c.label}</p>
+            {c.label && <p className="mb-2 text-[13px] uppercase tracking-[0.06em] text-primary">{c.label}</p>}
             <h3 className="mb-2 text-[18px] font-medium leading-[1.5] tracking-[-0.03em] text-paragraph md:mb-3 md:text-20 md:leading-[1.75] lg:text-24 lg:leading-[1.5] xl:mb-3 xl:text-20 xl:leading-[1.4] 3xl:text-[22px]">
               {c.title}
             </h3>

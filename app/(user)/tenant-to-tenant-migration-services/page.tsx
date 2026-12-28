@@ -5,7 +5,7 @@ import { page as data } from "@/app/components/MicrosoftPage/data/tenant-to-tena
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 
 // og:url on the live domain, same as the canonical
 const URL = canonicalUrl(`/${data.slug}`);
@@ -14,45 +14,38 @@ const URL = canonicalUrl(`/${data.slug}`);
 export async function generateMetadata(): Promise<Metadata> {
   const base = microsoftMetadata(data);
   const shareImage = await bannerShareImage(data.hero);
-  const images = shareImage ? [{ ...shareImage, secureUrl: shareImage.url }] : undefined;
+  const images = shareImage
+    ? [{ ...shareImage, secureUrl: shareImage.url }]
+    : undefined;
   return {
     ...base,
     openGraph: { ...base.openGraph, locale: "en_US", url: URL, images },
-    twitter: { ...base.twitter, site: "@gsituae", images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined },
+    twitter: {
+      ...base.twitter,
+      site: "@gsituae",
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
+    },
   };
 }
 
-type ShareImage = Awaited<ReturnType<typeof bannerShareImage>>;
+// Schema: the FAQPage, with its questions from the visible FAQ; schemaFilter leaves out the hidden BreadcrumbList.
+const jsonLd: Record<string, unknown>[] = JSON.parse(
+  JSON.stringify(withVisibleFaq(data.jsonLd, data.faq.faqData), schemaFilter),
+);
 
-// The page's own schema blocks with the banner as their image; the FAQPage questions follow the visible FAQ.
-// schemaFilter leaves out the BreadcrumbList while breadcrumb schema is switched off site-wide.
-const buildJsonLd = (shareImage: ShareImage): Record<string, unknown>[] =>
-  JSON.parse(
-    JSON.stringify(
-      withVisibleFaq(data.jsonLd, data.faq.faqData).map((item) => {
-        if (!shareImage) return item;
-        if (item["@type"] === "WebPage")
-          return {
-            ...item,
-            primaryImageOfPage: { "@type": "ImageObject", url: shareImage.url, width: shareImage.width, height: shareImage.height, caption: shareImage.alt },
-          };
-        if (item["@type"] === "Service") return { ...item, image: shareImage.url };
-        return item;
-      }),
-      schemaFilter,
-    ),
-  );
-
-export default async function Page() {
-  const jsonLd = buildJsonLd(await bannerShareImage(data.hero));
+export default function Page() {
   return (
     <>
-      {/* One script per block: WebPage, Service, FAQPage */}
+      {/* One script per block: FAQPage (the BreadcrumbList is hidden site-wide) */}
       {jsonLd.map((item) => (
         <script
           key={String(item["@type"])}
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(item).replace(/</g, "\\u003c") }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(item).replace(/</g, "\\u003c"),
+          }}
         />
       ))}
       <MicrosoftPage data={data} />

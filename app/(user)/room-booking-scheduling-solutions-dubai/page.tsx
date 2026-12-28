@@ -1,22 +1,16 @@
-import type { Metadata } from "next";
-import Index from "../../components/RoomBookingScheduling/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import Index from "@/app/components/RoomBookingScheduling/Index";
+import { roomBookingJsonLd, roomBookingMetadata } from "@/app/components/RoomBookingScheduling/seo";
 
-// Same metadata the CMS page had: its SEO fields were empty, so only the page name is used as the title
-// and the descriptions stay empty (no fallback to the site-wide default description).
-const title = "Room Booking & Scheduling Solutions";
+// Head tags and JSON-LD come from the page's SEO file (app/components/RoomBookingScheduling/seo.ts).
+export const generateMetadata = roomBookingMetadata;
 
-export const metadata: Metadata = {
-  title,
-  description: "",
-  alternates: { canonical: canonicalUrl("/room-booking-scheduling-solutions-dubai") },
-  openGraph: { title, description: "" },
-  twitter: { title, description: "" },
-  robots: { index: false, follow: false },
-};
-
-const page = async () => {
-  return <Index />;
+const page = () => {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: roomBookingJsonLd() }} />
+      <Index />
+    </>
+  );
 };
 
 export default page;

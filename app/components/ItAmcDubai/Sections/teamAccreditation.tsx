@@ -189,9 +189,11 @@ export const TeamAccreditationSection: React.FC<
             <h3 className="mb-4 text-32 font-medium !leading-[1.2]  text-primary">
               {accreditationSection.title}
             </h3>
-            <p className="text-[16px] text-paragraph leading-[1.4]">
-              {accreditationSection.subtitle}
-            </p>
+            {accreditationSection.subtitle && (
+              <p className="text-[16px] text-paragraph leading-[1.4]">
+                {accreditationSection.subtitle}
+              </p>
+            )}
           </div>
 
           <AccreditationLogos partners={accreditationSection.partners} />

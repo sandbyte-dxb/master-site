@@ -1,8 +1,8 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
 
 // Schema IDs and URLs on the live domain
 const URL = `${CANONICAL_SITE}/tenant-to-tenant-migration-services`;
@@ -25,98 +25,7 @@ export const page: MicrosoftPageData = {
       "Monitor showing Microsoft 365 data moving between two tenants, with Teams, OneDrive, SharePoint and Outlook icons",
   },
   // Schema from the SEO handoff, each block printed as its own script by app/(user)/tenant-to-tenant-migration-services/page.tsx.
-  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
-  // primaryImageOfPage and the Service image are set from the banner in page.tsx.
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: "Microsoft 365 Tenant-to-Tenant Migration in Dubai | GS IT",
-      description:
-        "Microsoft 365 (Office 365) tenant-to-tenant migration in Dubai for mergers, acquisitions and divestitures: mailboxes, OneDrive, domains and devices, by GS IT.",
-      inLanguage: "en-US",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${CANONICAL_SITE}/#website`,
-        url: `${CANONICAL_SITE}/`,
-        name: "GS IT",
-        publisher: businessRef,
-      },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      publisher: businessRef,
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Microsoft 365 Tenant-to-Tenant Migration in Dubai",
-      serviceType: "Microsoft 365 tenant-to-tenant migration",
-      url: URL,
-      description:
-        "GS IT plans and runs Microsoft 365 tenant-to-tenant migrations in Dubai for mergers, acquisitions and divestitures: mailboxes, OneDrive, Teams, SharePoint sites, domains and devices. Data is pre-staged in the background and the domain is switched in one planned window outside working hours.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      audience: {
-        "@type": "BusinessAudience",
-        audienceType: "Companies merging, splitting or rebranding Microsoft 365 tenants",
-      },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Every Workload, with the Right Tool",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Mailboxes",
-              description:
-                "Email, calendars, contacts and tasks moved between tenants, pre-staged in the background before the switch.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "OneDrive",
-              description: "Each user's OneDrive moved to their new account.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Teams and SharePoint sites",
-              description:
-                "Team sites, channels and shared libraries moved with specialist third-party migration tools.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Domains and identities",
-              description:
-                "Email domains and user accounts moved to the target tenant, with user, group and permission mapping.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Devices and apps",
-              description:
-                "Laptops and phones re-enrolled in the target tenant, with Outlook, OneDrive and Teams reconnected.",
-            },
-          },
-        ],
-      },
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -152,6 +61,17 @@ export const page: MicrosoftPageData = {
         },
       ],
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/tenant-to-tenant-migration-services",
+      name: "Microsoft 365 Tenant-to-Tenant Migration in Dubai",
+      alternateName: "Office 365 Tenant-to-Tenant Migration",
+      serviceType: "Tenant-to-Tenant Migration",
+      category: "Microsoft Services",
+      description:
+        "GS IT moves mailboxes, OneDrive, Teams, SharePoint and domains between Microsoft 365 tenants for mergers, acquisitions and divestitures, and reconnects users and devices afterwards.",
+      audience: { audienceType: "Businesses going through mergers, acquisitions, divestitures or rebranding" },
+    }),
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   heroOverlay: true, // white fade on the left, behind the copy
@@ -207,7 +127,7 @@ export const page: MicrosoftPageData = {
         heading: "Every workload,\nwith the right tool",
         highlightLast: 4,
         subhead:
-          "Microsoft's native tools move mailboxes and OneDrive. Shared Teams and SharePoint content needs specialist tools. We plan each workload separately.",
+          "Microsoft's native tools move mailboxes, OneDrive, and Teams chats and meetings. Shared Teams, channels and SharePoint sites need specialist tools. We plan each workload separately.",
         data: [
           {
             id: "mailboxes",
@@ -258,7 +178,7 @@ export const page: MicrosoftPageData = {
             points: [
               "SharePoint sites and libraries",
               "Teams, channels and their files",
-              "Chat history where the tool supports it",
+              "One-to-one and group chats, moved with Microsoft's migration orchestrator",
               "Planned with specialist third-party migration tools",
             ],
             licence: {

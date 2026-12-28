@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
-import { bannerData, faqData } from "./data";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
+import { bannerData, faqData, includedData } from "./data";
 
 // Head tags and JSON-LD for /professional-audio-pa-systems, from the SEO handoff (AGENTS.md "SEO files: one per page").
 // Visible page content, including the banner and its alt text and the FAQs, stays in ./data.ts.
@@ -15,14 +15,13 @@ const URL = canonicalUrl(PATH);
 const TITLE = "Professional Audio & PA Systems in Dubai | GS IT";
 const DESCRIPTION =
   "Professional audio and PA systems in Dubai. GS IT designs, installs and tunes paging, background music, hall sound and meeting room audio for buildings.";
-const OG_TITLE = "Professional Sound & Public Address Systems for Dubai Businesses | GS IT";
+const OG_TITLE =
+  "Professional Sound & Public Address Systems for Dubai Businesses | GS IT";
 const OG_DESCRIPTION =
   "Plan a clear, well-tuned audio system with GS IT. We design and install paging, background music, sound reinforcement and meeting audio for commercial spaces.";
-const NAME = "Professional Audio & PA Systems in Dubai"; // WebPage and Service name from the handoff's schema
 // Share image alt: the handoff's alt, which describes the banner photo (the banner's own, longer alt stays on the page)
-const SHARE_ALT = "Event hall with a loudspeaker, digital mixing console, microphone and audio equipment rack";
-// Schema image: the page banner (banner.webp, 1672 × 941, read from the file), the same file on desktop and mobile
-const IMAGE = `${SITE}${bannerData.mobbanner}`;
+const SHARE_ALT =
+  "Event hall with a loudspeaker, digital mixing console, microphone and audio equipment rack";
 
 // Share image: follows the banner by itself (its real size and type, via bannerShareImage).
 // Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
@@ -47,63 +46,43 @@ export async function professionalAudioPaSystemsMetadata(): Promise<Metadata> {
       card: "summary_large_image",
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined,
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
     },
   };
 }
 
-// The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it
-// with businessRef. Every @id referenced below is on this page (#webpage, #service, #faq) or in the layout (#organization).
-// The handoff has no WebSite or BreadcrumbList block and refers to neither, so none is added.
-// The FAQPage questions follow the visible FAQ.
+// Page schema: FAQPage only, its questions follow the visible FAQ. The ProfessionalService block is printed
+// site-wide by the shared layout (common/BusinessJsonLd.tsx).
 const blocks = withVisibleFaq(
   [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: NAME,
-      description: DESCRIPTION,
-      inLanguage: "en-AE",
-      primaryImageOfPage: { "@type": "ImageObject", url: IMAGE, caption: SHARE_ALT, width: 1672, height: 941 },
-      publisher: businessRef,
-      mainEntity: { "@id": `${URL}#service` },
-      hasPart: { "@id": `${URL}#faq` },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: NAME,
-      alternateName: [
-        "PA Systems Dubai",
-        "Public Address System Dubai",
-        "Background Music Systems Dubai",
-        "Sound System Installation Dubai",
-        "Professional Audio Solutions UAE",
-      ],
-      serviceType: "Professional audio and public address system design and installation",
-      url: URL,
-      description: DESCRIPTION,
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" },
-      ],
-      image: IMAGE,
-      mainEntityOfPage: { "@id": `${URL}#webpage` },
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${URL}#faq`,
       url: URL,
-      isPartOf: { "@id": `${URL}#webpage` },
       inLanguage: "en-AE",
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    // Offers: the visible "included" groups, each heading with the item cards under it
+    serviceSchema({
+      path: "/professional-audio-pa-systems",
+      name: "Professional Audio and PA Systems in Dubai",
+      alternateName: "PA Systems in Dubai",
+      serviceType: "Professional Audio and PA Installation",
+      category: "Audio Visual Services",
+      description:
+        "GS IT designs, installs and tunes professional audio and PA systems in Dubai and across the UAE, covering paging, background music, hall sound and meeting room audio.",
+      audience: { audienceType: "Offices, hotels, retail, schools, auditoriums and places of worship" },
+      catalog: {
+        name: "Professional Audio and PA Solutions",
+        groups: includedData.groups.map((g) => ({ name: g.label, offers: offersFrom(g.items, (c) => c.title, (c) => c.text) })),
+      },
+    }),
   ],
   faqData.faqData,
 );
 
-export const professionalAudioPaSystemsJsonLd = () => JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
+export const professionalAudioPaSystemsJsonLd = () =>
+  JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");

@@ -1,16 +1,7 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
 import type { MicrosoftPageData } from "../types";
-import { SITE, CANONICAL_SITE } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
-
-const URL = `${CANONICAL_SITE}/microsoft-365-pricing-plans`;
-// Schema image: the page's mobile banner (980 × 817, read from the file)
-const IMAGE = `${SITE}/assets/images/microsoft/microsoft-365-mob-banner.jpeg`;
-const offer = (name: string, description: string) => ({
-  "@type": "Offer",
-  itemOffered: { "@type": "Service", name, description }
-});
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 export const page: MicrosoftPageData = {
   slug: "microsoft-365-pricing-plans",
@@ -27,65 +18,7 @@ export const page: MicrosoftPageData = {
     imageAlt: "Three colleagues working together on Microsoft 365 at a laptop and monitor"
   },
   // Schema from the SEO handoff (IDs on the live domain); the FAQPage questions follow the visible FAQ.
-  // The ProfessionalService block is printed site-wide by the shared layout (common/BusinessJsonLd.tsx); these point at it with businessRef.
   jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${URL}#webpage`,
-      url: URL,
-      name: "Microsoft 365 Pricing and Plans in Dubai, UAE | GS IT",
-      description: "Microsoft 365 pricing in Dubai: how per-user costs work, Business and Enterprise plans compared, annual or monthly terms and Copilot. Get a GS IT quote.",
-      inLanguage: "en-US",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${CANONICAL_SITE}/#website`,
-        url: `${CANONICAL_SITE}/`,
-        name: "GS IT",
-        publisher: businessRef
-      },
-      about: { "@id": `${URL}#service` },
-      breadcrumb: { "@id": `${URL}#breadcrumb` },
-      publisher: businessRef,
-      // The page's mobile banner, at its real size
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        url: IMAGE,
-        width: 980,
-        height: 817,
-        caption: "Three colleagues working together on Microsoft 365 at a laptop and monitor"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${URL}#service`,
-      name: "Microsoft 365 Licensing and Plan Advice in Dubai",
-      serviceType: "Microsoft 365 licensing and plan selection",
-      category: "Microsoft 365 licensing",
-      url: URL,
-      description: "GS IT compares Microsoft 365 Business, Enterprise and Frontline plans, recommends the plan mix and terms that fit your users, and sends a quote with every license itemized.",
-      provider: businessRef,
-      areaServed: [
-        { "@type": "City", name: "Dubai" },
-        { "@type": "Country", name: "United Arab Emirates" }
-      ],
-      audience: { "@type": "BusinessAudience", audienceType: "Businesses buying Microsoft 365 licenses" },
-      image: IMAGE,
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Microsoft 365 plans compared",
-        itemListElement: [
-          offer("Microsoft 365 Business Basic", "Web and mobile Office apps, business email, 1 TB OneDrive storage and Teams for up to 300 users."),
-          offer("Microsoft 365 Business Standard", "Adds the desktop Office apps and Teams webinars to Business Basic, for up to 300 users."),
-          offer("Microsoft 365 Business Premium", "Business Standard plus Defender for Business, Intune device management and Entra ID P1 Conditional Access."),
-          offer("Microsoft 365 E3", "Enterprise plan with Defender for Endpoint P1, Entra ID P1 and core Purview."),
-          offer("Microsoft 365 E5", "Enterprise plan with Defender for Endpoint P2, Entra ID P2, advanced Purview and Security Copilot."),
-          offer("Microsoft 365 E7", "Enterprise plan with Microsoft 365 Copilot, Entra Suite, advanced Purview and Security Copilot included."),
-          offer("Microsoft 365 Frontline F1 and F3", "Lower-cost plans for shift and field staff.")
-        ]
-      }
-    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage"
@@ -113,7 +46,18 @@ export const page: MicrosoftPageData = {
           item: "https://www.gs-it.ae/microsoft-365-pricing-plans"
         }
       ]
-    }
+    },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+    serviceSchema({
+      path: "/microsoft-365-pricing-plans",
+      name: "Microsoft 365 Licensing and Plan Advice in Dubai",
+      alternateName: "Microsoft 365 Pricing and Plans",
+      serviceType: "Microsoft 365 Licensing",
+      category: "Microsoft Services",
+      description:
+        "GS IT helps UAE businesses compare Microsoft 365 Business and Enterprise plans, understand per-user pricing and choose the plan that fits before asking for a quote.",
+      audience: { audienceType: "Businesses in Dubai and the UAE" },
+    }),
   ],
   heroOverlay: true, // white fade on the left, behind the copy
   heroPhoto: true, // full-width photo banner (was a framed illustration)
@@ -481,7 +425,7 @@ export const page: MicrosoftPageData = {
     highlightLast: 2,
     faqData: [
       {
-        question: "How much does Microsoft 365 cost in Dubai?",
+        question: "What decides the cost of Microsoft 365 in Dubai?",
         answer: "Microsoft 365 is priced per user, per month. The cost depends on the plan, the number of users and whether you choose an annual or monthly term. Tell us your user count and roles and we will send a quote for the right plan mix."
       },
       {
@@ -547,16 +491,16 @@ export const page: MicrosoftPageData = {
     tabs: [
       {
         value: "quote",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Microsoft 365 quote",
-        pickName: "New licences",
-        doneName: "new licences",
+        pickName: "New licenses",
+        doneName: "new licenses",
         modelField: "plan"
       },
       {
         value: "renewal",
         label: "Renewal or add users",
-        title: "Renew or change licences",
+        title: "Renew or change licenses",
         pickName: "Renewal or add users",
         doneName: "renewal or add users",
         modelField: "plan"

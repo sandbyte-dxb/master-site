@@ -25,6 +25,7 @@ export interface Btn {
   href: string;
   outline: boolean;
   shortText?: string; // shown instead of text when text would wrap in the button (ProcPanel)
+  hideUrl?: boolean; // optional, same-page "#…" target as a button, no address on hover (ProcPanel); default off
 }
 
 // Image beside a call-to-action panel with buttons and a checklist
@@ -33,6 +34,7 @@ export interface ProcData {
   image: Img;
   caption?: string;
   title?: string;
+  titleAs?: "h2" | "h3" | "p"; // tag of the title (default h3); same look
   heading?: { text: string; highlightLast: number };
   text: string;
   buttons: Btn[];
@@ -69,7 +71,8 @@ export type Section =
   | (Base & {
       type: "providers";
       cols?: 3; // three to a row on large screens instead of four
-      cards: { logo: Img; vendor: string; title: string; sub?: string; blocks: { label?: string; text: string }[]; links?: { href: string; text: string }[] }[];
+      // href: the whole card opens that page of this site (the link is on the title)
+      cards: { logo: Img; vendor: string; title: string; href?: string; sub?: string; blocks: { label?: string; text: string }[]; links?: { href: string; text: string }[] }[];
     })
   | (Base & { type: "related"; items: { href: string; image: string; title: string; text: string }[] })
   // head.contact: the shared "Can't find your question? Call … or email …" line as the subhead (FaqSection)

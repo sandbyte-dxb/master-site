@@ -1,4 +1,11 @@
 import { portfolioData } from "../common/data";
+import {
+  logoList,
+  videoRoomLogos,
+  audioDspLogos,
+  displayLogos,
+  controlSwitchingLogos,
+} from "../common/logos";
 
 export const bannerData = {
   tag: "Podcast Room Solutions · Dubai, UAE",
@@ -7,6 +14,7 @@ export const bannerData = {
   description: "Create a professional podcast room with integrated AV systems that bring audio, video, lighting, and control together around your recording workflow in Dubai.",
   backgroundImage: "/assets/images/podcast-room-solutions/banner.jpeg",
   mobbanner: "/assets/images/podcast-room-solutions/mob-banner.jpg",
+  backgroundImageAlt: "Podcast desk with microphones on boom arms, headphones and a laptop",
   points: [
     { value: `${portfolioData.years}+`, desc: "Years of Experience" },
     { value: "4K", desc: "Podcast Video" },
@@ -19,14 +27,15 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      href: "#solutions",
+      hideUrl: true,
     }, 
     {
       text: "Talk to experts",
       icon: "/assets/images/icons/fullarrow.svg",
-      bgButton: "bg-transparent border border-white",
-      dark: true,
-      href: "/",
+      bgButton: "bg-white",
+      dark: false,
+      href: "/contact-it-services-dubai",
     },
   ],
 };
@@ -121,19 +130,22 @@ export const partnersHeaderData = {
   heading: "Brands We Integrate ",
   highlightLast: 1,
 }
-export const partnerslogoData = [
-  { src: "/assets/images/podcast-room-solutions/partner1.svg", alt: "" },
-  { src: "/assets/images/podcast-room-solutions/partner2.svg", alt: "" },
-  { src: "/assets/images/podcast-room-solutions/partner3.svg", alt: "" },
-  { src: "/assets/images/podcast-room-solutions/partner4.svg", alt: "" },
-  { src: "/assets/images/podcast-room-solutions/partner5.svg", alt: "" },  
-  { src: "/assets/images/podcast-room-solutions/partner5.svg", alt: "" },  
-];
+// Our Partners: each logo picked one by one from common/logos.ts, in this order
+export const partnerslogoData = logoList([
+  controlSwitchingLogos.qsys,
+  controlSwitchingLogos.extron,
+  controlSwitchingLogos.crestron,
+  audioDspLogos.biamp,
+  audioDspLogos.shure,
+  audioDspLogos.sennheiser,
+  displayLogos.sony,
+  videoRoomLogos.aver,
+]);
 export const whyChooseUsData = {
   tag: "WHY GS IT",
   heading: "Built Around \n Your Recording Needs",
   highlightLast: 3,
-  subhead: `A consistent, onsite point of IT ownership, without the cost, hiring risk, and continuity gaps of a direct employee.`,
+  subhead: `One Dubai-based team to plan, integrate and support the audio, video, lighting and control systems in your podcast room.`,
  points: [
   {
     title: "Unified AV Integration",
@@ -170,6 +182,7 @@ export const recomData = {
   description: "Partner with GS IT for integrated podcast room AV solutions built around your recording goals, budget, and timeline.",
 
   cta: "Get a consultation ",
+  ctaHref: "/contact-it-services-dubai",
 };
 
 
@@ -217,6 +230,7 @@ export const faqHeaderData = {
   {
     question: "Does GS IT provide podcast room installation?",
     answer: "Yes. GS IT provides AV planning, equipment installation, system integration, configuration, testing, and technical support for podcast rooms.",
+    links: [{ text: "AV planning", href: "/audio-video-solutions" }],
   },
   {
     question: "How can I get a podcast room solution from GS IT?",
@@ -235,7 +249,7 @@ export const sixFeaturesGridData = {
     "Bring recording space, acoustic treatment, and AV equipment together with integrated solutions designed by GS IT to support professional podcasts, wherever you record in Dubai.",
 
   image: "/assets/images/podcast-room-solutions/main.jpeg",
-  imageAlt: "Record. Produce. Publish",
+  imageAlt: "Podcast studio room with armchairs, microphone stands and a wall display",
 leftItems: [
   {
     title: "Professional \n Audio Systems",
@@ -261,16 +275,16 @@ rightItems: [
   },
   {
     title: "AV Control & \n Integration",
-    description: "Centralised control of cameras, audio, displays, lighting, and other AV systems for a more efficient recording workflow.",
+    description: "Centralized control of cameras, audio, displays, lighting, and other AV systems for a more efficient recording workflow.",
   },
 ],
 };
 export const OurSolutionData = {
   tag: "OUR SOLUTIONS",  
-  heading: "Dynamic Surface \n Projection & Mapping Services",
+  heading: "Complete AV Systems \n for Every Podcast Room",
   highlightLast: 4 ,
   subhead:
-    "GS IT's projection mapping frameworks turn architectural spaces and physical objects into active visual channels.",
+    "GS IT designs and integrates the audio, video, acoustic, lighting, recording and control systems your podcast room needs to record, produce and publish with confidence.",
  items: [
   {
     image: "/assets/images/podcast-room-solutions/solutions1.jpeg",
@@ -285,7 +299,7 @@ export const OurSolutionData = {
   {
     image: "/assets/images/podcast-room-solutions/solutions3.jpeg",
     title: "Acoustic Solutions",
-    description: "Pan, tilt, zoom functionality with HD optical zoom capabilities help cover wide areas.",
+    description: "Acoustic panels and sound-control treatment that reduce echo and room noise for cleaner recordings.",
   },
   {
     image: "/assets/images/podcast-room-solutions/solutions4.jpeg",
@@ -300,7 +314,7 @@ export const OurSolutionData = {
   {
     image: "/assets/images/podcast-room-solutions/solutions6.jpeg",
     title: "AV Control & Integration",
-    description: "Centralised control of cameras, audio, displays, lighting, and other AV systems for a more efficient recording workflow.",
+    description: "Centralized control of cameras, audio, displays, lighting, and other AV systems for a more efficient recording workflow.",
   },
 ],
 };

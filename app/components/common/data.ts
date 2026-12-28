@@ -1,3 +1,5 @@
+import { clientLogos } from "./logos";
+
 // GS IT has delivered in the UAE since 2013. Years in business counts 2013 as year one
 // (14 in 2026) and goes up by one each January.
 export const FOUNDED_YEAR = 2013;
@@ -7,9 +9,9 @@ export const portfolioData = {
   years: String(new Date().getFullYear() - FOUNDED_YEAR + 1),
   clients: "1,500",
   employees: "150",
-  projects: "4,500",
+  projects: "5,000",
   google_score: "4.8",
-  av_engineers: "15",  
+  av_engineers: "15",
 };
 
 // The same counts with thousands separators, for use in text: `${portfolioFormatted.clients}+ clients` → "1,500+ clients".
@@ -119,35 +121,23 @@ export const testimonialsData = {
     {
       image: "/assets/images/home/us.jpg",
       name: "Likhitha Sudarsanan",
-      role: "Jr. IT Administrator- ARAB EXPO",
+      role: "Jr. IT Administrator, ARAB EXPO",
       companyLogo: "/assets/images/icons/review1.svg",
       quote:
-        "GS IT has been excellent in supporting our company. The supporting engineers, have been very responsive, professional, and helpful. Their dedication and timely support have made a real positive impact on our operations. We truly appreciate their efforts and highly recommend their services.",
+        "GS IT has been excellent in supporting our company. The supporting engineers have been very responsive, professional, and helpful. Their dedication and timely support have made a real positive impact on our operations. We truly appreciate their efforts and highly recommend their services.",
     },
     {
       image: "/assets/images/home/us.jpg",
       name: "Sreejesh Sasikumar",
-      role: "Senior IT Manager -Chestertons",
+      role: "Senior IT Manager, Chestertons",
       companyLogo: "/assets/images/icons/review3.svg",
       quote:
         "GS IT has proven to be an invaluable partner, far beyond the role of a mere vendor. They proactively address potential issues before they escalate, and swiftly manage any arising problems with remarkable efficiency. Special recognition goes to onsite support and the entire support engineering team for their outstanding responsiveness and meticulous attention to detail. Their unwavering dedication ensures smooth operations and exceptional service. Highly recommended.",
     },
   ],
 };
-export const TrustedbyData = [
-  { src: "/assets/images/itamc/client1.svg", alt: "INB" },
-  { src: "/assets/images/itamc/client2.svg", alt: "American School" },
-  { src: "/assets/images/itamc/client3.svg", alt: "MultiBank Group" },
-  { src: "/assets/images/itamc/client4.svg", alt: "Bayara" },
-  { src: "/assets/images/itamc/client5.svg", alt: "Emaar" },
-  { src: "/assets/images/itamc/client6.svg", alt: "Dubai Holding" },
-  { src: "/assets/images/itamc/client7.svg", alt: "Dubai Municipality" },
-  { src: "/assets/images/itamc/client8.svg", alt: "Pullman Hotels and Resorts" },
-  { src: "/assets/images/itamc/client9.svg", alt: "Swiss International" },
-  { src: "/assets/images/itamc/client10.svg", alt: "Dubai Health Authority" },
-  { src: "/assets/images/itamc/client11.svg", alt: "Thumbay" },
-  { src: "/assets/images/itamc/client12.svg", alt: "Sobha Construction" },
-];
+// "Trusted by" strip: every client logo, in order. The logos and their alt text live in common/logos.ts.
+export const TrustedbyData = Object.values(clientLogos);
 
 export const partnersData = [
   { src: "/assets/images/home/partners/client1.svg", alt: "" },

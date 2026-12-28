@@ -44,7 +44,7 @@ export const forticlient: LogitechProductData = {
     tag: "Licensing options",
     heading: "How to buy\n FortiClient",
     highlightLast: 1,
-    subhead: "Every FortiClient deployment needs a VPN/ZTNA licence for each endpoint to register with EMS. Add EPP/APT for full endpoint protection, or Managed for Fortinet to run it for you.",
+    subhead: "Every FortiClient deployment needs a VPN/ZTNA license for each endpoint to register with EMS. Add EPP/APT for full endpoint protection, or Managed for Fortinet to run it for you.",
     groups: [
       {
         label: "Licensing options",
@@ -77,7 +77,7 @@ export const forticlient: LogitechProductData = {
             tag: "FortiSASE add-on",
             name: "FortiSASE add-on",
             desc: "Extends FortiClient to cloud-delivered SASE security for remote users.",
-            points: ["Applies to EPP, ZTNA or SASE licences", "Same agent, no extra install", "See the FortiSASE page"],
+            points: ["Applies to EPP, ZTNA or SASE licenses", "Same agent, no extra install", "See the FortiSASE page"],
             enquireLabel: "Enquire about this option",
             href: epsOptionLink("FortiSASE add-on", "FortiSASE add-on"),
           },
@@ -104,12 +104,12 @@ export const forticlient: LogitechProductData = {
       {
         icon: "<path d=\"M13 2L4 14h7l-1 8 9-12h-7z\"/>",
         title: "Next-generation antivirus",
-        description: "AI-powered malware detection with the EPP/APT licence, on and off the network.",
+        description: "AI-powered malware detection with the EPP/APT license, on and off the network.",
       },
       {
         icon: "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
         title: "Ransomware protection",
-        description: "Detects and stops ransomware behaviour on the endpoint with EPP/APT.",
+        description: "Detects and stops ransomware behavior on the endpoint with EPP/APT.",
       },
       {
         icon: "<path d=\"M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>",
@@ -128,8 +128,8 @@ export const forticlient: LogitechProductData = {
     heading: "Where FortiClient\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "FortiClient suits any organisation that already runs FortiGate and wants one agent on every laptop for VPN, zero trust access and protection. It reports device health back to the firewall, so access decisions use live posture, not just a password.",
-      "GS IT sizes the licence, designs the policies, deploys FortiClient with your FortiGate and directory, then supports it after go-live.",
+      "FortiClient suits any organization that already runs FortiGate and wants one agent on every laptop for VPN, zero trust access and protection. It reports device health back to the firewall, so access decisions use live posture, not just a password.",
+      "GS IT sizes the license, designs the policies, deploys FortiClient with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
       { value: "1 agent", label: "for VPN, ZTNA and EPP" },
@@ -172,7 +172,7 @@ export const forticlient: LogitechProductData = {
       },
       {
         question: "Can we buy different quantities of EPP and ZTNA?",
-        answer: "Yes. For example, 100 EPP licences and 200 ZTNA licences. EMS applies a licence to each endpoint based on the features in its profile.",
+        answer: "Yes. For example, 100 EPP licenses and 200 ZTNA licenses. EMS applies a license to each endpoint based on the features in its profile.",
       },
       {
         question: "Is the free FortiClient VPN app enough?",
@@ -184,11 +184,11 @@ export const forticlient: LogitechProductData = {
       },
       {
         question: "How does FortiClient work with FortiSASE?",
-        answer: "The same FortiClient agent connects users to FortiSASE when you add a FortiSASE licence. There is no second agent to deploy.",
+        answer: "The same FortiClient agent connects users to FortiSASE when you add a FortiSASE license. There is no second agent to deploy.",
       },
       {
         question: "Do you deploy and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We set up EMS, build profiles, roll out the agent in phases and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We set up EMS, build profiles, roll out the agent in phases and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

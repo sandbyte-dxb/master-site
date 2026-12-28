@@ -451,6 +451,19 @@ export default function EnquiryTabs({
           {data.intro && <p className="max-w-[60ch] text-18 text-paragraph">{data.intro}</p>}
           {photo ? (
             <>
+              {/* Opt-in ticked points under the intro (e.g. the intercom page) */}
+              {data.ticks && (
+                <ul className="mt-1.5 grid list-none gap-2.5 p-0">
+                  {data.ticks.map((t) => (
+                    <li key={t} className="grid grid-cols-[22px_1fr] items-start gap-3 text-18 text-[#111]">
+                      <span className="mt-1 grid size-5 place-items-center rounded-full bg-[#eef5ff] text-primary">
+                        <Check aria-hidden="true" strokeWidth={2.6} className="size-[13px]" />
+                      </span>
+                      {t}
+                    </li>
+                  ))}
+                </ul>
+              )}
               {/* Large step numbers, then the note above a rule and a plain glance line */}
               {data.steps.length > 0 && (
               <ol className="mt-4 grid max-w-[46ch] list-none gap-5 p-0">
@@ -462,7 +475,7 @@ export default function EnquiryTabs({
                     ) : (
                       <span>
                         {step.title}
-                        <span className="mt-1 block text-16 text-paragraph">{step.text}</span>
+                        <span className="mt-1 block text-18 text-paragraph">{step.text}</span>
                       </span>
                     )}
                   </li>

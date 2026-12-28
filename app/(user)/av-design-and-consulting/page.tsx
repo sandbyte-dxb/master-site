@@ -3,8 +3,8 @@ import Index from "@/app/components/AvConsultingDesign/Index";
 import rawData from "@/app/components/AvConsultingDesign/data.json";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { businessSchema, businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { avDesignService } from "@/app/components/AvConsultingDesign/seo";
 
 // Same data the page renders ({years}-style tokens filled), so the schema matches what visitors see
 const data = fillPortfolio(rawData);
@@ -39,27 +39,8 @@ export const metadata: Metadata = {
     twitter: { card: "summary_large_image", title, description: socialDescription, images: [ogImage.url] },
 };
 
-// LocalBusiness, Service and FAQPage, as in the SEO handoff. The FAQ comes from the visible FAQ, so the two cannot drift.
-const areaServed = [
-    { "@type": "City", name: "Dubai" },
-    { "@type": "Country", name: "United Arab Emirates" },
-];
+// FAQPage (the business block is the shared ProfessionalService from the layout). The FAQ comes from the visible FAQ, so the two cannot drift.
 const jsonLd = [
-    businessSchema("LocalBusiness"),
-    {
-        "@context": "https://schema.org",
-        "@type": "Service",
-        "@id": `${URL}#service`,
-        name: "AV Consulting & Design Services in Dubai",
-        alternateName: "Audio Visual Consulting and System Design",
-        serviceType: "AV Consulting and Design",
-        category: "Audio Visual Consulting and Design Services",
-        url: URL,
-        description:
-            "GS IT provides professional AV consulting and design services in Dubai, covering needs assessment, space evaluation, technology selection, AV system design, audio and video planning, control system planning, infrastructure and IT compatibility, and design documentation for implementation.",
-        provider: businessRef,
-        areaServed,
-    },
     {
         "@context": "https://schema.org",
         "@type": "FAQPage",
@@ -72,6 +53,8 @@ const jsonLd = [
             acceptedAnswer: { "@type": "Answer", text: f.answer },
         })),
     },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc
+    avDesignService,
 ];
 
 const page = () => (

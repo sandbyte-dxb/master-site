@@ -34,9 +34,9 @@ export const aiAgentsAutomation: CyberSolutionPage = {
     ],
     points: [
       { value: `${portfolioData.years}+ Years`, desc: "Delivering IT in the UAE" },
-      { value: "1,500+", desc: "UAE clients" },
-      { value: "150+", desc: "Experts across domains" },
-      { value: "98%", desc: "Client retention" },
+      { value: "Intelligent", desc: "AI-powered agents" },
+      { value: "Automated", desc: "End-to-end workflows" },
+      { value: "Faster", desc: "Business execution" },
     ],
     image: { src: `${IMG}/ai-agents-automation-banner.webp`, alt: HERO_ALT, width: 1920, height: 791 },
     mobileImage: `${IMG}/ai-agents-automation-mob-banners.jpg`, // crop of the same photo around the AI graphic

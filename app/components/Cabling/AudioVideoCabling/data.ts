@@ -9,9 +9,9 @@ import { testimonials } from "../CableRearrangement/data";
 const assetRoot = "/assets/images/cabling/av-cabling";
 
 export const audioVideoCablingAssets = {
-  heroDesktop: `${assetRoot}/hero-desktop.jpg`,
-  heroMobile: `${assetRoot}/hero-mobile.jpg`,
-  explainer: `${assetRoot}/av-cabling-explained.jpg`,
+  heroDesktop: `${assetRoot}/av-cabling-hero.webp`,
+  heroMobile: `${assetRoot}/av-cabling-hero-mobile.jpg`,
+  explainer: `${assetRoot}/av-cabling-explained-desktop.webp`,
   explainerMobile: `${assetRoot}/av-cabling-explained-mobile.jpg`,
   services: {
     meetingVideoRoom: `${assetRoot}/meeting-video-room.jpg`,
@@ -26,8 +26,9 @@ export const audioVideoCablingAssets = {
     microphonesSpeakers: `${assetRoot}/cat-6 1-1.jpg`,
     tvRfLegacy: `${assetRoot}/cat-6 1-2.jpg`,
   },
-  relatedServices: `${assetRoot}/related-services-av-cabling.png`,
-  contact: `${assetRoot}/av-cabling-request.jpg`,
+  relatedServices: `${assetRoot}/av-cabling-related.webp`,
+  contact: `${assetRoot}/av-cabling-request-desktop.webp`,
+  contactMobile: `${assetRoot}/av-cabling-request-mobile.jpg`,
 } as const;
 
 const arrowIcon = "/assets/images/icons/fullarrow.svg";
@@ -39,11 +40,10 @@ const hero: FeatureItem = {
   subheading:
     "Every screen, camera and speaker cabled before the ceiling closes.",
   description:
-    "GS IT installs the cabling behind meeting rooms, boardrooms, video walls and audio systems: Cat6A, HDBaseT and AV-over-IP runs, table and floor boxes, speaker lines and the AV rack, labelled to your AV schematic and tested before the equipment arrives.",
+    "GS IT installs the cabling behind meeting rooms, boardrooms, video walls and audio systems: Cat6A, HDBaseT and AV-over-IP runs, table and floor boxes, speaker lines and the AV rack, labeled to your AV schematic and tested before the equipment arrives.",
   backgroundImage: audioVideoCablingAssets.heroDesktop,
-  backgroundImageAlt: "Audio and video cables with RCA, S-video and optical connectors",
+  backgroundImageAlt: "Audio video cabling run to a meeting room display, camera and AV rack",
   mobbanner: audioVideoCablingAssets.heroMobile,
-  mobbannerAlt: "Audio and video cables with RCA, S-video and optical connectors",
   buttons: [
     {
       text: "Send your room layout",
@@ -51,6 +51,7 @@ const hero: FeatureItem = {
       bgButton: "bg-primary",
       dark: true,
       href: "#request",
+      hideUrl: true,
     },
     {
       text: "See inside a cabled room",
@@ -58,6 +59,7 @@ const hero: FeatureItem = {
       bgButton: "bg-white",
       dark: false,
       href: "#inside-room",
+      hideUrl: true,
     },
   ],
   points: [
@@ -77,11 +79,12 @@ const explainer = {
   } satisfies SectionHeaderData,
   image: audioVideoCablingAssets.explainer,
   imageMobile: audioVideoCablingAssets.explainerMobile,
-  imageAlt: "Audio and video cables with RCA, S-video and optical connectors",
+  imageAlt: "Cat6A and HDMI cables terminated behind a meeting room display",
+  desktopAlt: true,
   paragraphs: [
-    "Audio video cabling is the cable, containment and termination that carries video, sound, control and power between displays, cameras, microphones, speakers and the AV rack. Most of it is now Cat6A inside walls and ceilings; HDMI and USB cover only the last few metres.",
+    "Audio video cabling is the cable, containment and termination that carries video, sound, control and power between displays, cameras, microphones, speakers and the AV rack. Most of it is now Cat6A inside walls and ceilings; HDMI and USB cover only the last few meters.",
     "Most AV faults that look like equipment problems, such as flickering screens, dropping cameras or humming speakers, start with a cable that is too long, too close to power or the wrong type.",
-    "GS IT cables new rooms during the fit-out, works to the AV integrator’s schematic, and re-cables rooms already in use. It sits within our structured cabling services.",
+    "GS IT cables new rooms during the fit-out, works to the AV integrator's schematic, and re-cables rooms already in use. It sits within our structured cabling services.",
   ],
   boldLead:
     "Audio video cabling is the cable, containment and termination that carries video, sound, control and power between displays, cameras, microphones, speakers and the AV rack.",
@@ -106,8 +109,8 @@ const explainer = {
         "Behind every clean meeting room is a set of runs, boxes and labels planned before the walls were finished.",
     },
     paragraphs: [
-      "Audio video cabling is the cable, containment and termination that carries video, sound, control and power between displays, cameras, microphones, speakers and the AV rack. Most of it is now Cat6A inside walls and ceilings; HDMI and USB cover only the last few metres. Most AV faults that look like equipment problems, such as flickering screens, dropping cameras or humming speakers, start with a cable that is too long, too close to power or the wrong type.",
-      "GS IT cables new rooms during the fit-out, works to the AV integrator’s schematic, and re-cables rooms already in use. It sits within our structured cabling services.",
+      "Audio video cabling is the cable, containment and termination that carries video, sound, control and power between displays, cameras, microphones, speakers and the AV rack. Most of it is now Cat6A inside walls and ceilings; HDMI and USB cover only the last few meters. Most AV faults that look like equipment problems, such as flickering screens, dropping cameras or humming speakers, start with a cable that is too long, too close to power or the wrong type.",
+      "GS IT cables new rooms during the fit-out, works to the AV integrator's schematic, and re-cables rooms already in use. It sits within our structured cabling services.",
     ],
     links: {
       structuredCabling: {
@@ -163,7 +166,7 @@ const services = {
     },
     {
       image: audioVideoCablingAssets.services.microphoneSpeaker,
-      imageAlt: "Microphone and speaker cable installation",
+      imageAlt: "Ceiling microphone and speaker cable terminated above a suspended ceiling",
       kind: "Audio",
       title: "Microphone & speaker cabling",
       description:
@@ -177,11 +180,11 @@ const services = {
       title: "AV rack & control cabling",
       description:
         "The rack or credenza every run returns to, with extenders, switch, amplifiers and control processor.",
-      includes: "Rack build, labelled panels, power and cooling space.",
+      includes: "Rack build, labeled panels, power and cooling space.",
     },
     {
       image: audioVideoCablingAssets.services.recablingRooms,
-      imageAlt: "Cabling repair in an occupied meeting room",
+      imageAlt: "Replacement AV cable run being pulled in an occupied meeting room",
       kind: "Existing rooms",
       title: "Re-cabling rooms in use",
       description:
@@ -225,7 +228,7 @@ const meetingRoomLayout = {
       title: "Table, floor & rack",
       chip: "Table & rack",
       description:
-        "A table box for guest HDMI or USB-C fed from a floor box, an under-floor duct to the credenza, and every run ending on a labelled panel in the AV rack.",
+        "A table box for guest HDMI or USB-C fed from a floor box, an under-floor duct to the credenza, and every run ending on a labeled panel in the AV rack.",
     },
   ],
 } as const;
@@ -236,7 +239,7 @@ const cableBySignal = {
     heading: "Which Cable Carries\n Video, Audio and Control?",
     highlightLast: 7,
     subhead:
-      "The signal and the distance decide the cable. Anything longer than a few metres moves onto Cat6A or fibre.",
+      "The signal and the distance decide the cable. Anything longer than a few meters moves onto Cat6A or fiber.",
   } satisfies SectionHeaderData,
   columns: ["Signal", "Cabling we install", "Limits we plan for"],
   rows: [
@@ -320,7 +323,7 @@ const existingIssues = {
     },
   ],
   buttons: [
-    { text: "Book a room check", href: "#request", style: "primary" as const },
+    { text: "Book a room check", href: "#request", hideUrl: true, style: "primary" as const },
   ],
 };
 
@@ -330,7 +333,7 @@ const delivery = {
     heading: "From AV Design\n to a Room Ready to Commission",
     highlightLast: 6,
     subhead:
-      "AV cabling is cheap at first fix and expensive after the ceiling closes, so we work to the fit-out programme.",
+      "AV cabling is cheap at first fix and expensive after the ceiling closes, so we work to the fit-out program.",
   } satisfies SectionHeaderData,
   steps: [
     {
@@ -349,7 +352,7 @@ const delivery = {
       label: "GS IT",
       title: "Cable pull & labels",
       description:
-        "Every run pulled to its device position and labelled with the schematic cable ID.",
+        "Every run pulled to its device position and labeled with the schematic cable ID.",
     },
     {
       label: "GS IT",
@@ -379,7 +382,7 @@ const handover = {
     "Speaker lines checked for shorts and impedance",
     "Cable schedule handed to the AV integrator",
     "HDBaseT and AV-over-IP runs checked where equipment is on site",
-    "Plates, boxes and rack panels labelled to the schematic",
+    "Plates, boxes and rack panels labeled to the schematic",
   ],
   schedule: {
     title: "Example · AV cable schedule",
@@ -418,7 +421,7 @@ const pricing: PricingSectionData = {
     [
       "03",
       "Cable type",
-      "Shielded Cat6A where the extender maker requires it, fibre for long links, speaker cable by load.",
+      "Shielded Cat6A where the extender maker requires it, fiber for long links, speaker cable by load.",
     ],
     [
       "04",
@@ -426,7 +429,7 @@ const pricing: PricingSectionData = {
       "Open ceilings are quickest. Rooms in daily use may need after-hours or weekend work.",
     ],
   ],
-  button: { text: "Request an itemised quote", href: "#request" },
+  button: { text: "Request an itemized quote", href: "#request", hideUrl: true },
 };
 
 const relatedServices = {
@@ -455,6 +458,7 @@ const relatedServices = {
       title: "AV cabling",
       description: "Every run between the AV devices and the rack",
       image: audioVideoCablingAssets.relatedServices,
+      imageAlt: "Cat6A AV cable terminated on a labelled rack patch panel",
       href: "/audio-video-cabling",
     },
     {
@@ -466,7 +470,7 @@ const relatedServices = {
     {
       category: "Infrastructure",
       title: "Structured cabling",
-      description: "Data, voice and fibre for the whole building.",
+      description: "Data, voice and fiber for the whole building.",
       href: "/structured-cabling-company",
     },
   ],
@@ -480,11 +484,7 @@ const whyChoose = {
     subhead:
       "Here is how UAE businesses describe working with GS IT on their IT, cabling and communications projects.",
   } satisfies SectionHeaderData,
-  metrics: [
-    { value: `${portfolioData.google_score}/5`, label: "Google rating" },
-    { value: "98%", label: "Client Retention" },
-    { value: "15-minute", label: "critical response under AMC" },
-  ],
+  
   testimonials,
 };
 
@@ -496,11 +496,13 @@ const faq = {
   },
   variant: "default" as const,
   numberOfListLeft: 8,
+  questionHeading: true, // each question is an <h3> around its button
+  showAllOnMobile: true, // every question shows on phones and tablets, no "See All" button
   faqData: [
     {
       question: "What is audio video cabling?",
       answer:
-        "Audio video cabling is the cable, containment and termination that carries video, sound, control and power between AV devices: displays, cameras, microphones, speakers, table connections and the AV rack. In modern rooms most of it is Cat6A inside walls and ceilings, with HDMI or USB only for the last few metres.",
+        "Audio video cabling is the cable, containment and termination that carries video, sound, control and power between AV devices: displays, cameras, microphones, speakers, table connections and the AV rack. In modern rooms most of it is Cat6A inside walls and ceilings, with HDMI or USB only for the last few meters.",
     },
     {
       question:
@@ -512,26 +514,28 @@ const faq = {
       question: "What cabling does a typical meeting room need?",
       answer:
         "A typical video meeting room needs Cat6A and power to the display, a camera and soundbar run, PoE runs to ceiling microphones and a touch panel, a table or floor box with HDMI or USB-C for guests, and a route back to the AV rack or credenza. Exact runs follow the AV design.",
+      links: [{ text: "video meeting room", href: "/meeting-room-solutions" }],
     },
     {
       question: "How far can an HDMI cable run?",
       answer:
-        "Passive HDMI is reliable over a few metres; at the highest 48 Gb/s speeds, cable makers recommend about 3 metres. Longer links use active or optical HDMI cables, or an HDBaseT or AV-over-IP extender over Cat6A, which is what we install inside walls and ceilings.",
+        "Passive HDMI is reliable over a few meters; at the highest 48 Gb/s speeds, cable makers recommend about 3 meters. Longer links use active or optical HDMI cables, or an HDBaseT or AV-over-IP extender over Cat6A, which is what we install inside walls and ceilings.",
     },
     {
       question: "What is HDBaseT and when is it used?",
       answer:
-        "HDBaseT sends video, audio, USB, control and power from one point to another over a single twisted-pair cable, up to 100 metres. It suits fixed links such as a rack to a display or a lectern to a projector. The extender maker specifies the cable, often shielded Cat6A.",
+        "HDBaseT sends video, audio, USB, control and power from one point to another over a single twisted-pair cable, up to 100 meters. It suits fixed links such as a rack to a display or a lectern to a projector. The extender maker specifies the cable, often shielded Cat6A.",
     },
     {
       question: "Should we use HDBaseT or AV over IP?",
       answer:
         "HDBaseT is a fixed point-to-point link and needs no network switch. AV over IP sends video over a network, so any source can reach any display, which suits video walls, signage and divisible rooms. AV over IP needs a suitable managed switch; both use Cat6A cabling to each device.",
+      links: [{ text: "video walls", href: "/video-wall-solutions" }],
     },
     {
       question: "How far can a USB camera be from the computer?",
       answer:
-        "Passive USB 2.0 cables are limited to about 5 metres and USB 3.0 to about 3 metres. When the room computer sits in a rack or credenza further away, the camera or speakerphone needs a USB extender over Cat6A or a network-based camera, which we plan into the cabling.",
+        "Passive USB 2.0 cables are limited to about 5 meters and USB 3.0 to about 3 meters. When the room computer sits in a rack or credenza further away, the camera or speakerphone needs a USB extender over Cat6A or a network-based camera, which we plan into the cabling.",
     },
     {
       question: "Can AV equipment use the office network cabling?",
@@ -561,34 +565,37 @@ const faq = {
     {
       question: "What do we receive at handover?",
       answer:
-        "You receive test results for each Cat6A link, a cable schedule that matches every cable ID to the AV schematic, labelled plates, boxes and rack panels, and marked-up drawings of the routes. The AV integrator uses the schedule to connect and commission equipment without tracing cables.",
+        "You receive test results for each Cat6A link, a cable schedule that matches every cable ID to the AV schematic, labeled plates, boxes and rack panels, and marked-up drawings of the routes. The AV integrator uses the schedule to connect and commission equipment without tracing cables.",
     },
     {
       question: "How long does AV cabling take?",
       answer:
-        "It depends on the number of rooms and the fit-out stage. A single meeting room is usually cabled in a day or two once containment is in place, while auditoriums and multi-room floors follow the fit-out programme. We agree the timing with the main contractor and the AV integrator.",
+        "It depends on the number of rooms and the fit-out stage. A single meeting room is usually cabled in a day or two once containment is in place, while auditoriums and multi-room floors follow the fit-out program. We agree the timing with the main contractor and the AV integrator.",
     },
     {
       question: "How much does AV cabling cost in Dubai?",
       answer:
-        "The main factors are the number of rooms and devices, cable lengths to the rack, how much containment and how many floor or table boxes are needed, whether runs need shielded Cat6A or fibre, and out-of-hours work. We price from the room layout and AV schematic and send an itemised quotation.",
+        "The main factors are the number of rooms and devices, cable lengths to the rack, how much containment and how many floor or table boxes are needed, whether runs need shielded Cat6A or fiber, and out-of-hours work. We price from the room layout and AV schematic and send an itemized quotation.",
     },
     {
       question: "Do you also supply and install the AV equipment?",
       answer:
         "This page covers the cabling. GS IT's audio visual team designs, supplies, installs and supports meeting room, boardroom, classroom, video wall and audio systems, so cabling and equipment can come from one company, or we can cable for your own AV integrator.",
+      links: [{ text: "boardroom", href: "/boardroom-av-solutions" }],
     },
   ],
 };
 
 const contact = {
   image: audioVideoCablingAssets.contact,
-  imageAlt: "Audio video cabling planning for a meeting room",
+  mobileImage: audioVideoCablingAssets.contactMobile,
+  imageAlt: "Meeting room AV cable routes being planned on a room layout",
+  desktopAlt: true,
   tag: "Start with the room",
   heading: "Send Us the Room Layout.\nWe Will Plan Every AV Run.",
   highlightLast: 11,
   description:
-    "New fit-out, extra rooms or a room that keeps failing: share what you have and we will come back with a cabling plan and an itemised quote.",
+    "New fit-out, extra rooms or a room that keeps failing: share what you have and we will come back with a cabling plan and an itemized quote.",
   points: [
     "Room layout or AV schematic",
     // Listed column by column (the CTA grid fills top-to-bottom), so on screen

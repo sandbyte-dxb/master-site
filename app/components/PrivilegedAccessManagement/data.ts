@@ -12,7 +12,7 @@ const data = fillPortfolio<CyberPageData>({
     description: "GS IT helps businesses across the UAE control admin access: passwords stay in a secure vault, admin rights are given only when needed, and every privileged session is recorded.",
     backgroundImage: "/assets/images/privileged-access-management-dubai/pam-hero.webp",
     backgroundImageAlt: "Two IT engineers reviewing privileged account activity on a monitor",
-    mobbanner: "/assets/images/privileged-access-management-dubai/Collaborative.jpg",
+    mobbanner: "/assets/images/privileged-access-management-dubai/pam-mobile-banner.jpg",
     mobbannerAlt: "Two IT engineers reviewing privileged account activity on a monitor",
     buttons: [
       {
@@ -22,6 +22,7 @@ const data = fillPortfolio<CyberPageData>({
         bgButton: "bg-primary",
         dark: true,
         href: "#ia-quote",
+        hideUrl: true,
       },
       {
         text: "View PAM Solutions",
@@ -29,6 +30,7 @@ const data = fillPortfolio<CyberPageData>({
         bgButton: "bg-white",
         dark: false,
         href: "#ia-solutions",
+        hideUrl: true,
       },
     ],
     points: [
@@ -278,7 +280,7 @@ const data = fillPortfolio<CyberPageData>({
       proc: {
         image: {
           src: "/assets/images/privileged-access-management-dubai/pam-account-review-meeting.webp",
-          alt: "Employee working securely on a tablet while admin access stays controlled",
+          alt: "Woman using a tablet while seated on a sofa",
           width: 1400,
           height: 1150,
         },
@@ -293,6 +295,7 @@ const data = fillPortfolio<CyberPageData>({
             shortText: "Book a Review",
             href: "#ia-quote",
             outline: false,
+            hideUrl: true,
           },
         ],
       },
@@ -393,6 +396,7 @@ const data = fillPortfolio<CyberPageData>({
           },
           vendor: "Fortinet",
           title: "Fortinet FortiPAM",
+          href: "/store/network-security/fortinet/fortipam",
           blocks: [
             {
               text: "Vault, rotation and session recording for servers and network devices, tied into the Fortinet Security Fabric.",
@@ -408,6 +412,7 @@ const data = fillPortfolio<CyberPageData>({
           },
           vendor: "Microsoft",
           title: "Microsoft Entra PIM & Windows LAPS",
+          href: "/microsoft-entra",
           blocks: [
             {
               text: "Time-limited Microsoft cloud admin roles and rotating local admin passwords inside Microsoft licensing.",
@@ -433,6 +438,7 @@ const data = fillPortfolio<CyberPageData>({
         {
           question: "PAM or IAM: which does a business need first?",
           answer: "Most businesses need IAM first and add PAM once admins manage servers, firewalls or regulated data directly. IAM controls how every user signs in, with MFA and SSO, while PAM adds tighter controls only for accounts that can change systems. Common triggers for adding PAM are an audit that asks who used a shared admin account, or an outside vendor that needs access to your servers.",
+          links: [{ text: "IAM controls how every user signs in", href: "/identity-and-access-management-solutions" }],
         },
         {
           question: "How much does privileged access management cost for a UAE business?",

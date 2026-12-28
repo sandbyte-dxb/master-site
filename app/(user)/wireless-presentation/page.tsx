@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Index from "../../components/WirelessPresentation/Index";
-import { faqHeaderData, overviewData } from "../../components/WirelessPresentation/data";
+import { faqHeaderData } from "../../components/WirelessPresentation/data";
+import { wirelessPresentationService } from "@/app/components/WirelessPresentation/seo";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/businessSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-
-const URL = `${SITE}/wireless-presentation`;
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 
 const socialTitle = "Wireless Screen Sharing for Dubai Meeting Rooms | GS IT";
 const socialDescription =
@@ -41,38 +40,22 @@ export const metadata: Metadata = {
   },
 };
 
-// Service and FAQPage, as in the SEO handoff (ProfessionalService comes from the shared layout).
-// The FAQ comes from the visible FAQ, so the two cannot drift.
-const jsonLd = [
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": `${URL}#service`,
-    name: "Wireless Presentation Systems",
-    serviceType: "Wireless Presentation System Design, Installation and Support",
-    url: URL,
-    description:
-      "GS IT designs, supplies, installs and supports wireless presentation systems for meeting rooms, boardrooms and training rooms across Dubai and the UAE.",
-    provider: businessRef,
-    areaServed: [
-      { "@type": "City", name: "Dubai" },
-      { "@type": "Country", name: "United Arab Emirates" },
-    ],
-    image: `${SITE}${overviewData.backgroundImage}`,
-    mainEntityOfPage: { "@type": "WebPage", "@id": URL },
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "@id": `${URL}#faq`,
-    url: URL,
-    mainEntity: faqHeaderData.faqData.map((f) => ({
-      "@type": "Question",
-      name: f.question.trim(),
-      acceptedAnswer: { "@type": "Answer", text: f.answer.trim() },
-    })),
-  },
-];
+// FAQPage (ProfessionalService comes from the shared layout); id and url on the live domain.
+// Its questions and answers are filled from the visible FAQ by the shared helper, so editing the FAQ updates the schema too.
+const PAGE_URL = canonicalUrl("/wireless-presentation");
+const jsonLd = withVisibleFaq<Record<string, unknown>>(
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${PAGE_URL}#faq`,
+      url: PAGE_URL,
+    },
+    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards
+    wirelessPresentationService,
+  ],
+  faqHeaderData.faqData,
+);
 
 const page = async () => {
     return (

@@ -150,7 +150,7 @@ export const catalogueData: FilterCatalogueData = {
     {
       tag: "Midrange all-flash",
       title: "OceanStor Dorado 5000 and 6000",
-      description: "Midrange all-flash for core databases and virtualisation, with SAN and NAS active-active.",
+      description: "Midrange all-flash for core databases and virtualization, with SAN and NAS active-active.",
       image: img("oceanstor-dorado-5000-6000"),
       href: store("oceanstor-dorado-5000-6000"),
       specs: [{ label: "Controllers", value: "Up to 32" }, { label: "Cache", value: "256 GB to 2 TB per enclosure" }, { label: "Front-end ports", value: "Up to 48 per enclosure" }, { label: "SSDs", value: "Up to 30.72 TB NVMe" }],
@@ -213,7 +213,7 @@ export const catalogueData: FilterCatalogueData = {
       description: "Scale-out hybrid storage for video, archives and large file sets that need capacity over speed.",
       image: img("oceanstor-pacific-9540"),
       href: store("oceanstor-pacific-9540"),
-      specs: [{ label: "Capacity", value: "216 to 864 TB per node" }, { label: "Node", value: "4U" }, { label: "Erasure coding", value: "Up to 22+2" }, { label: "Utilisation", value: "Up to 91.6%" }],
+      specs: [{ label: "Capacity", value: "216 to 864 TB per node" }, { label: "Node", value: "4U" }, { label: "Erasure coding", value: "Up to 22+2" }, { label: "Utilization", value: "Up to 91.6%" }],
       filters: { type: ["so", "hy"], scale: ["mid", "high"], wl: ["file", "bk"] },
       enquireHref: enq("quote", { model: "OceanStor Pacific 9540", src: "Card: OceanStor Pacific 9540" }),
     },
@@ -259,7 +259,7 @@ export const useCasesData: FeatureGridData = {
   subhead: "Most projects start with one workload and grow to cover the rest.",
   data: [
     { icon: "<ellipse cx=\"12\" cy=\"5\" rx=\"8\" ry=\"3\"/><path d=\"M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3\"/>", title: "Databases", description: "All-flash for ERP, finance and core systems that cannot wait." },
-    { icon: "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/>", title: "Virtualisation", description: "Shared storage for VMware, Hyper-V and private cloud." },
+    { icon: "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/>", title: "Virtualization", description: "Shared storage for VMware, Hyper-V and private cloud." },
     { icon: "<path d=\"M3 6a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z\"/>", title: "File sharing", description: "NAS for departments, branches and remote offices." },
     { icon: "<rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4\"/>", title: "AI and analytics", description: "Data lakes and AI storage for training and inference." },
     { icon: "<path d=\"M4 4v6h6\"/><path d=\"M4.5 15a8 8 0 1 0 1.9-8.3L4 10\"/>", title: "Backup and recovery", description: "Fast backup and restore, with ransomware protection." },
@@ -291,7 +291,7 @@ export const faqHeaderData = {
     { question: "Can one system serve both SAN and NAS?", answer: "Yes. Current Dorado models run block and file storage on the same system, so databases, VMs and file shares share one array." },
     { question: "Can you migrate data from our current storage?", answer: "Yes, from Huawei or another brand. We plan the migration, move the data and cut over outside working hours, so users keep working." },
     { question: "Why don't I see older Huawei storage here?", answer: "We list current series only, so you don't buy into a range being phased out. If you run Dorado V6 or OceanStor V5, we can still support it and plan the upgrade." },
-    { question: "Do you install and support Huawei storage?", answer: "Yes. GS IT is a Huawei partner in Dubai. We size, install and configure your storage and backup, then support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response." },
+    { question: "Do you install and support Huawei storage?", answer: "Yes. GS IT is a Huawei partner in Dubai. We size, install and configure your storage and backup, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
   ],
 };
 

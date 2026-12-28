@@ -1,4 +1,3 @@
-import { solutionJsonLd } from "../seo";
 import { section } from "../sections/pick";
 import Hero from "../sections/Hero";
 import LogosSection from "../sections/LogosSection";
@@ -13,11 +12,11 @@ import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
 import { interactiveDisplayForEducation as page } from "./data";
 
-// Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
+// Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type.
+// The head tags and JSON-LD are in ./seo.ts, printed by the route's page.tsx.
 const Index = () => (
   <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
-    <Hero page={page} desktopOverlay={false} />
+    <Hero page={page}  sideFadeVariant="light" />
     <LogosSection s={section(page, 0, "logos")} />
     <WhatSection s={section(page, 1, "what")} /> {/* #overview */}
     <SideCardsSection s={section(page, 2, "sideCards")} /> {/* #use-cases */}

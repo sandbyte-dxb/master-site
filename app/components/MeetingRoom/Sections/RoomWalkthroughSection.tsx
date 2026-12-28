@@ -80,6 +80,9 @@ export default function RoomWalkthroughSection({
     }, 360);
   };
 
+  // Below 1280px the stage is wider than the photo (1.6 against 2018×1616, about 1.25), so the photo fills the width and
+  // loses a little at the top and bottom; --k (1.6 / 1.2488) moves each pin and the spotlight by the same amount, so they
+  // stay on their spots. From 1280px --k is 1 and the photo is shown whole, as before.
   const stageVars = {
     "--x": `${pos.x}%`,
     "--y": `${pos.y}%`,
@@ -93,9 +96,9 @@ export default function RoomWalkthroughSection({
 
         <div className="mt-8 grid grid-cols-1 items-start gap-[clamp(28px,2.8vw,42px)] lg:mt-52 xl:grid-cols-[60%_auto] 3xl:grid-cols-[1009px_auto]">
           {/* Image stage + pins */}
-          <div className="xl:sticky xl:top-[100px] h-full">
+          <div className="xl:sticky xl:top-[100px] xl:h-full">
             <div
-              className="relative aspect-[1255/976] xl:aspect-[1115/976] 3xl:aspect-[1345/976] w-full h-full overflow-hidden border border-[#E0E8F3] bg-[#F2F3F5]"
+              className="relative aspect-[1.6] xl:aspect-[1115/976] 3xl:aspect-[1345/976] w-full xl:h-full overflow-hidden border border-[#E0E8F3] bg-[#F2F3F5] [--k:1.2812] xl:[--k:1]"
               style={stageVars}
             >
               <Image
@@ -103,7 +106,7 @@ export default function RoomWalkthroughSection({
                 alt={data.imageAlt}
                 fill
                 sizes="(min-width: 1024px) 60vw, 100vw"
-                className={`object-contain transition-opacity duration-300 ${
+                className={`object-cover xl:object-contain transition-opacity duration-300 ${
                   swapping ? "opacity-0" : "opacity-100"
                 }`}
               />
@@ -116,11 +119,11 @@ export default function RoomWalkthroughSection({
                 }`}
                 style={{
                   background:
-                    "radial-gradient(circle at var(--x) var(--y), rgba(17,74,159,0) 0, rgba(17,74,159,0) 70px, rgba(10,43,94,.42) 150px)",
+                    "radial-gradient(circle at var(--x) calc(50% + (var(--y) - 50%) * var(--k)), rgba(17,74,159,0) 0, rgba(17,74,159,0) 70px, rgba(10,43,94,.42) 150px)",
                 }}
               >
                 <span
-                  className="absolute left-[var(--x)] top-[var(--y)] h-20 w-20 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white shadow-[0_0_0_1px_rgba(17,74,159,0.4),0_0_0_8px_rgba(255,255,255,0.18)] min-[901px]:h-[120px] min-[901px]:w-[120px]"
+                  className="absolute left-[var(--x)] top-[calc(50%+(var(--y)-50%)*var(--k))] h-20 w-20 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white shadow-[0_0_0_1px_rgba(17,74,159,0.4),0_0_0_8px_rgba(255,255,255,0.18)] min-[901px]:h-[120px] min-[901px]:w-[120px]"
                 />
               </div>
 
@@ -134,7 +137,7 @@ export default function RoomWalkthroughSection({
                     onClick={() => onPinClick(i)}
                     aria-label={`Step ${i + 1}: ${step.label}`}
                     aria-pressed={on}
-                    style={{ left: `${step.x}%`, top: `${step.y}%` }}
+                    style={{ left: `${step.x}%`, top: `calc(50% + (${step.y}% - 50%) * var(--k))` }}
                     className={`absolute z-[2] grid h-6 w-6 -translate-x-1/2 -translate-y-1/2 cursor-pointer place-items-center rounded-full border-[1.5px] border-white p-0 text-[11px] font-semibold leading-none shadow-[0_2px_8px_rgba(0,0,0,0.18)] transition-all duration-200 hover:scale-110 min-[901px]:h-[30px] min-[901px]:w-[30px] min-[901px]:text-[12px] ${
                       on
                         ? "scale-[1.2] bg-primary text-white"
@@ -152,11 +155,11 @@ export default function RoomWalkthroughSection({
                 );
               })}
 
-              {/* Caption */}
+              {/* Caption: over the bottom of the photo from 1280px */}
               {current && (
                 <div
                   aria-live="polite"
-                  className="absolute inset-x-3.5 bottom-3.5 z-[3] flex items-center gap-2.5 rounded-xl bg-white/95 px-3 py-2 text-[13px] text-black shadow-[0_4px_14px_rgba(0,0,0,0.12)] min-[901px]:px-3.5 min-[901px]:py-2.5 min-[901px]:text-[14.5px]"
+                  className="absolute inset-x-3.5 bottom-3.5 z-[3] hidden items-center gap-2.5 rounded-xl bg-white/95 px-3 py-2 text-[13px] text-black shadow-[0_4px_14px_rgba(0,0,0,0.12)] min-[901px]:px-3.5 min-[901px]:py-2.5 min-[901px]:text-[14.5px] xl:flex"
                 >
                   <b className="font-bold text-primary">{pad(open! + 1)}</b>
                   <span>
@@ -165,6 +168,19 @@ export default function RoomWalkthroughSection({
                 </div>
               )}
             </div>
+
+            {/* Caption below 1280px: under the photo, so it never covers the pin numbers */}
+            {current && (
+              <div
+                aria-live="polite"
+                className="mt-3 flex items-center gap-2.5 rounded-xl border border-[#E0E8F3] bg-white px-3 py-2 text-[13px] text-black min-[901px]:px-3.5 min-[901px]:py-2.5 min-[901px]:text-[14.5px] xl:hidden"
+              >
+                <b className="font-bold text-primary">{pad(open! + 1)}</b>
+                <span>
+                  {current.label}: {current.title}
+                </span>
+              </div>
+            )}
 
              
           </div>

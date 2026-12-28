@@ -14,50 +14,50 @@
 //   AdminCustomButton, SectionTag, EnquiryTabs, DarkCta and the Sophos heroes.
 export const CASE_WORDS: string[] = [
   // Company and region
-  "GS IT", "UAE", "SIRA", "TDRA", "DIFC", "ADGM", "CBUAE", "NESA", "PDPL",
+  "GS IT", "GS AV", "UAE", "SIRA", "TDRA", "DESC", "DIFC", "ADGM", "CBUAE", "NESA", "PDPL",
 
   // Services and business
-  "IT", "AV", "MEP", "AMC", "ELV", "SLA", "AI", "GenAI", "ML", "LLM", "NLP", "SOC", "NOC", "MSP", "ISP", "SME", "SMB",
-  "CEO", "CIO", "vCIO", "HR", "ERP", "CRM", "KPI", "OEM", "RMA", "BOQ", "POC", "BYOD", "BYOM", "VAPT", "CapEx", "OpEx", "DevOps",
-  "SaaS", "BaaS", "DaaS", "DRaaS", "CCaaS", "FGaaS", "RTO", "RPO", "RMM", "HVAC", "BMS", "PMS", "POS", "ATM", "GIS",
+  "IT", "AV", "MEP", "AMC", "ELV", "SLA", "QA", "AI", "GenAI", "ML", "LLM", "NLP", "SOC", "NOC", "JAFZA", "MSP", "ISP", "SME", "SMB",
+  "CEO", "CIO", "vCIO", "HR", "HRMS", "ERP", "CRM", "KPI", "OEM", "RMA", "BOQ", "POC", "BYOD", "BYOM", "VAPT", "VMDR", "CapEx", "OpEx", "DevOps",
+  "SaaS", "SOCaaS", "BaaS", "DaaS", "DRaaS", "BCDR", "BCP", "BIA", "DR", "CCaaS", "FGaaS", "RTO", "RPO", "RMM", "HVAC", "BMS", "PMS", "POS", "ATM", "GIS",
   "SCADA", "CAD", "ISO", "IEEE", "FCC", "CE", "UL", "RoHS", "WEEE", "UKCA", "ETL", "CB", "VCCI", "BSMI", "RCM", "ISED", "SGCC", "KC", "NOM", "OT",
   "ID", "PIN", "QR", "CMS", "LMS", "KG", "STEM", "SCU", "TechMagic", "MultiBank", "SPC", "SVG", "DWG", "ICU", "AED",
 
   // Audio-visual and display
-  "CCTV", "IPTV", "VMS", "NVR", "PTZ", "ANPR", "ANP", "CTS", "AVIXA", "LPR", "DSP", "AEC", "AGC", "ANC", "EQ", "SPL", "MEMS", "XLR",
+  "CCTV", "IPTV", "VMS", "NVR", "DVR", "PTZ", "BNC", "CCA", "ANPR", "ANP", "CTS", "AVIXA", "LPR", "DSP", "AEC", "AGC", "ANC", "EQ", "SPL", "MEMS", "XLR",
   "HDMI", "HDBaseT", "SDVoE", "AVoIP", "AV-over-IP", "NDI", "Q-SYS", "QSC", "AMX", "JBL", "DisplayPort",
   "DisplayLink", "AirPlay", "LED", "LCD", "TFT", "HD", "UHD", "HDR", "CMOS", "RGB", "TV", "PC", "VESA", "KVM",
-  "HFOV", "DFOV", "VFOV", "FoV", "DFoV", "HFoV", "WDR", "LiDAR", "tVOC", "EDLA", "MAXHUB", "ClickShare", "IR", "CEC",
+  "HFOV", "DFOV", "VFOV", "FoV", "DFoV", "HFoV", "WDR", "LiDAR", "tVOC", "EDLA", "MAXHUB", "SMART", "ClickShare", "IR", "CEC",
   "RCA", "OPS", "AVC", "MP", "AR", "BSS", "HAC", "DLED", "NTSC", "VGA", "DP", "SPDIF", "TVOC", "SD", "COB", "RSS", "MPEG", "WMV", "MKV", "FLV", "TS", "MP3", "JPG", "JPEG",
   "HDCP", "RS-232", "AVB", "BGM", "PA", "VuWall",
   "BMP", "PNG", "GIF", "GOB", "SMD",
 
   // Networking and connectivity
-  "IP", "IPsec", "ANSI", "TIA", "EIA", "ICT", "Wi-Fi", "PoE", "UPOE", "GbE", "LAN", "WAN", "WLAN", "VLAN", "VXLAN", "EVPN", "VRF", "SD-WAN",
+  "IP", "IPsec", "ANSI", "TIA", "EIA", "MDF", "LC", "ICT", "Wi-Fi", "PoE", "UPOE", "GbE", "LAN", "WAN", "WLAN", "VLAN", "VXLAN", "EVPN", "VRF", "SD-WAN",
   "SD-RED", "SD-Access", "MPLS", "BGP", "OSPF", "EIGRP", "RIP", "IS-IS", "LACP", "LLDP-MED", "IGMP", "DHCP", "DNS",
   "NAT", "ARP", "TCP", "UDP", "QUIC", "HTTPS", "SNMP", "SNTP", "STUN", "RTSP", "DSCP", "QoS", "ToS", "ACL", "MAC",
   "MACsec", "RadSec", "RADIUS", "SSID", "BSSID", "PPSK", "MIMO", "MU-MIMO", "OFDMA", "DFS", "WPA3", "LTE", "RF",
-  "NFC", "RFID", "BLE", "GPS", "LoRaWAN", "IoT", "SFP", "SFP+", "QSFP+", "QSFP-DD", "RJ-45", "UTP", "CWDM", "OTDR",
+  "NFC", "RFID", "BLE", "GPS", "LoRaWAN", "IoT", "SFP", "SFP+", "QSFP+", "QSFP-DD", "RJ-45", "UTP", "SDI", "DVI", "CWDM", "OTDR",
   "PSE", "PSU", "UPS", "PHY", "DIN", "EtherChannel", "StackPower", "StackWise", "CleanAir", "UniFi", "CloudKey",
   "GE", "AP", "HA", "RPS", "ISR", "MX", "XG", "VDOM", "CLI", "MGMT", "DSL", "MAB", "REST", "RFC", "GPIO", "AC", "DC",
   "PD", "TX", "RX", "UBB", "FortiSwitches", "OTA", "OTG",
 
   // Unified communications
-  "VoIP", "PBX", "SIP", "SRTP", "PSTN", "ISDN", "EuroISDN", "BRI", "FXO", "FXS", "DECT", "IVR", "SMS", "SBC",
+  "VoIP", "PBX", "SIP", "SRTP", "PSTN", "ISDN", "EuroISDN", "BRI", "PRI", "FXO", "FXS", "DECT", "IVR", "ACD", "SMS", "SBC",
   "UC", "MTRoW", "BroadWorks", "BroadSoft", "GoToMeeting", "GoToRoom", "BlueJeans", "RingCentral", "CXone",
   "DingTalk", "WeLink", "VooV", "WhatsApp", "iLBC", "RDP", "PCMU", "PCMA", "AMR-WB", "AMR-NB", "DND", "DSS", "KEM",
   "VVX", "RoomMate",
 
   // Security
-  "VPN", "ZTNA", "SASE", "CASB", "NGFW", "WAF", "IPS", "XDR", "EDR", "MDR", "NDR", "SIEM", "DLP", "PAM", "IAM",
+  "VPN", "ZTNA", "SASE", "CASB", "NGFW", "WAF", "IPS", "XDR", "EDR", "MDR", "NDR", "SIEM", "DLP", "PAM", "PIM", "IAM",
   "MFA", "SSO", "SAML", "LDAP", "PKI", "TPM", "OTP", "TOTP", "HOTP", "TLS", "SSL", "SSH", "AES", "DMARC", "DKIM",
   "SPF", "BEC", "DoS", "DDoS", "MDM", "MAM", "UEM", "EMS", "EPP", "LAPS", "AMSI", "DSPM", "KQL", "MITRE", "OpenID",
   "reCAPTCHA", "eDiscovery", "BitLocker", "FileVault", "TrustZone", "SnortML", "ESET", "CrowdStrike",
   "SentinelOne", "NinjaOne", "KuppingerCole", "SpiderLabs", "InsightVM", "TruRisk", "SecPod", "X-Ops", "VBSpam",
 
   // Compute, storage and cloud
-  "NAS", "SAN", "RAID", "SSD", "HDD", "NVMe", "PCIe", "SATA", "iSCSI", "eMMC", "ECC", "RAM", "DRAM", "CPU", "vCPU", "GPU",
-  "NPU", "IOPS", "NTFS", "OS", "VM", "VMware", "vSphere", "ESXi", "Hyper-V", "XenServer", "AHV", "AWS", "vWAN",
+  "NAS", "SAN", "DAS", "QNAP", "NetApp", "RAID", "SSD", "HDD", "NVMe", "PCIe", "SATA", "iSCSI", "NFS", "eMMC", "ECC", "RAM", "DRAM", "CPU", "vCPU", "GPU",
+  "NPU", "IOPS", "NTFS", "OS", "VM", "VMware", "VDI", "SCVMM", "vSphere", "ESXi", "Hyper-V", "XenServer", "AHV", "AWS", "vWAN",
   "ExpressRoute", "SQL", "MySQL", "MariaDB", "SAP", "HANA", "RHEL", "CentOS", "SDK", "API", "UI", "URL", "XML",
   "PDF", "cPanel", "IMAP", "PST", "SoC", "IBM", "AMD", "HP", "LG", "USB", "USB-A", "USB-B", "USB-C", "Type-A", "Type-B",
   "Type-C", "PnP", "GB", "TB", "MB", "SIM", "TOPS", "ARM", "VPS",
@@ -107,11 +107,11 @@ export const NAME_WORDS: string[] = [
   // Brands (partner directory and product pages)
   "Absen", "Acronis", "Barco", "Biamp", "Bose", "Bose Professional", "Cisco", "Meraki", "Webex", "Clevertouch",
   "Crestron", "Extron", "Fortinet", "Huawei", "Jabra", "Logitech", "Microsoft", "Microsoft Teams", "Microsoft 365",
-  "Teams Rooms", "Azure", "Intune", "Entra", "Copilot", "Mimecast", "Palo Alto Networks", "Safetica", "Sennheiser",
-  "Shure", "Sophos", "Synology", "Ubiquiti", "Veeam", "Yamaha", "Yealink", "Yeastar", "HP Poly", "Poly", "Neat",
+  "Teams Rooms", "Azure", "Intune", "Entra", "Copilot", "Mimecast", "Palo Alto Networks", "Microsoft Defender", "Falcon Insight", "Falcon Complete", "Qualys", "Active Directory", "Juniper", "Linux", "Telnet", "Safetica", "Sennheiser",
+  "Shure", "Sophos", "Synology", "Ubiquiti", "Veeam", "Yamaha", "Yealink", "Yeastar", "Linkus", "Mitel", "HP Poly", "Poly", "Neat",
   "Zoom Rooms", "Google Meet", "Google", "Android", "Apple", "Samsung", "Hikvision", "Dahua", "Bosch",
-  "Honeywell", "Genetec", "Avigilon", "Kramer", "Dell", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom", "Chromebook",
-  "Hubware", "Mali", "Facebook", "Instagram", "Canva", "Bluetooth", "Cortex", "Dante",
+  "Honeywell", "Genetec", "Avigilon", "Kramer", "Dell", "Dell Technologies", "Hewlett Packard Enterprise", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom", "Chromebook",
+  "Hubware", "Mali", "Etisalat", "Facebook", "Instagram", "Canva", "Bluetooth", "Cortex", "Dante",
   "Zimbra", "Zoho", "Zoho Mail", "Plesk", "Gmail", "Google Workspace", "Exchange Online", "Sony", "Polywall", "Panoptec",
 
   // Product names made of everyday words, kept as whole phrases only ("Plan Teams calling", "Get a Cyber Protect

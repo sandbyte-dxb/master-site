@@ -3,7 +3,6 @@ import type { ManagedItPage } from "@/app/components/ManagedIt/types";
 import { SITE } from "@/app/components/common/site";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 const IMG = "/assets/images/resident-onsite-engineers";
 const TITLE = "Resident & On-Site IT Engineers in Dubai | GS IT";
 const DESCRIPTION =
@@ -192,7 +191,7 @@ export const residentOnsiteEngineers: ManagedItPage = {
         ],
         disclaimer:
           "Visit frequency, hours and locations are agreed in your proposal. You can move between models as your needs change. For urgent one-off faults, see",
-        disclaimerLink: { text: "On-Call & 24/7 IT Support", href: "/oncall-it-support-dubai" },
+        disclaimerLink: { text: "On-Call IT Support", href: "/oncall-it-support-dubai" },
       },
       cta: {
         title: "Not sure which model fits?",
@@ -458,8 +457,8 @@ export const residentOnsiteEngineers: ManagedItPage = {
         },
         {
           question: "What if we only need help when something breaks?",
-          answer: "If IT faults are occasional, GS IT’s On-Call & 24/7 IT Support may suit you better. It is billed per approved request, with on-site visits arranged when a fault needs them. A resident or scheduled engineer suits offices with steady, daily IT needs.",
-          links: [{ text: "On-Call & 24/7 IT Support", href: "/oncall-it-support-dubai" }],
+          answer: "If IT faults are occasional, GS IT’s On-Call IT Support may suit you better. It is billed per approved request, with on-site visits arranged when a fault needs them. A resident or scheduled engineer suits offices with steady, daily IT needs.",
+          links: [{ text: "On-Call IT Support", href: "/oncall-it-support-dubai" }],
         },
         {
           question: "Can an on-site engineer support multiple locations?",
@@ -520,44 +519,6 @@ export const residentOnsiteEngineers: ManagedItPage = {
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `${SITE}/resident-onsite-engineers-dubai#webpage`,
-      url: `${SITE}/resident-onsite-engineers-dubai`,
-      name: "Resident & On-Site IT Engineers in Dubai | GS IT",
-      description: "Resident and on-site IT engineers in Dubai, full-time or on set days. Backed by GS IT's L2/L3 team, with leave cover and full ticket visibility.",
-      inLanguage: "en",
-      isPartOf: {
-        "@type": "WebSite",
-        "@id": `${SITE}/#website`,
-        url: `${SITE}/`,
-        name: "GS IT",
-        publisher: {
-          "@id": BUSINESS_ID
-        }
-      },
-      publisher: {
-        "@id": BUSINESS_ID
-      },
-      about: {
-        "@id": `${SITE}/resident-onsite-engineers-dubai#service`
-      },
-      breadcrumb: {
-        "@id": `${SITE}/resident-onsite-engineers-dubai#breadcrumb`
-      },
-      mainEntity: {
-        "@id": `${SITE}/resident-onsite-engineers-dubai#service`
-      },
-      primaryImageOfPage: {
-        "@type": "ImageObject",
-        "@id": `${SITE}/resident-onsite-engineers-dubai#primaryimage`,
-        url: `${SITE}/assets/images/resident-onsite-engineers/resident-onsite-engineers-dubai-og.jpg`,
-        width: 1200,
-        height: 630,
-        caption: "GS IT on-site engineer supporting staff at their desks in a Dubai office"
-      }
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${SITE}/resident-onsite-engineers-dubai#breadcrumb`,
       itemListElement: [
@@ -583,181 +544,9 @@ export const residentOnsiteEngineers: ManagedItPage = {
     },
     {
       "@context": "https://schema.org",
-      "@type": "Service",
-      "@id": `${SITE}/resident-onsite-engineers-dubai#service`,
-      name: "Resident & On-Site IT Engineers in Dubai",
-      serviceType: [
-        "Resident IT engineer",
-        "On-site IT support",
-        "IT staff augmentation",
-        "Dedicated IT engineer"
-      ],
-      description: "GS IT places resident and on-site IT engineers at client offices in Dubai and the UAE, full-time, on scheduled days or on demand, backed by L2/L3 specialists, leave cover and full ticket visibility.",
-      url: `${SITE}/resident-onsite-engineers-dubai`,
-      image: `${SITE}/assets/images/resident-onsite-engineers/resident-onsite-engineers-dubai-og.jpg`,
-      mainEntityOfPage: {
-        "@id": `${SITE}/resident-onsite-engineers-dubai#webpage`
-      },
-      provider: {
-        "@id": BUSINESS_ID
-      },
-      areaServed: [
-        {
-          "@type": "City",
-          name: "Dubai"
-        },
-        {
-          "@type": "Country",
-          name: "United Arab Emirates"
-        }
-      ],
-      isRelatedTo: [
-        {
-          "@type": "Service",
-          name: "On-Call & 24/7 IT Support",
-          url: `${SITE}/oncall-it-support-dubai`
-        },
-        {
-          "@type": "Service",
-          name: "IT AMC",
-          url: `${SITE}/it-amc-dubai`
-        },
-        {
-          "@type": "Service",
-          name: "Managed IT Services",
-          url: `${SITE}/managed-it-services-dubai`
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": `${SITE}/resident-onsite-engineers-dubai#faq`,
-      isPartOf: {
-        "@id": `${SITE}/resident-onsite-engineers-dubai#webpage`
-      },
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "What is an on-site IT engineer?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "An on-site IT engineer provides hands-on technical support at your location, managing IT issues, maintenance, infrastructure, devices and user requests."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What is the difference between a resident engineer and an on-site engineer?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "A resident engineer works from your premises full-time during your business hours. An on-site engineer can also visit on scheduled days or be booked on demand for tasks, projects or leave cover. Both are GS IT employees backed by the same central team."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What does an on-site IT support engineer do?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Day to day, the engineer resolves user and device issues at the desk, keeps networks, Wi-Fi, printers and meeting rooms running, runs backup, antivirus and firewall checks, and maintains the IT asset register. Anything beyond on-site L1 is escalated to GS IT’s L2 and L3 team."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Does GS IT provide on-site IT support in Dubai?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. GS IT places resident and scheduled engineers at offices across Dubai and the wider UAE, and can book an engineer on demand for specific tasks. Every engineer is backed by GS IT’s central L2 and L3 team."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can I get a dedicated IT engineer for my office?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Under the resident model, a dedicated GS IT engineer works from your premises during your business hours and becomes your on-site IT owner. The engagement is billed as a fixed monthly fee, with leave cover set out in your proposal."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What systems can an on-site IT engineer support?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Our engineers support computers, servers, networks, Wi-Fi, meeting room technology, peripherals, operating systems and other workplace IT infrastructure."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can an on-site engineer work with our internal IT team?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Our engineers can work alongside your internal IT team, handling local support while coordinating specialist help and technical escalations."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How do I choose the right on-site IT support model?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Choose based on your workload, number of sites, business hours and response needs, and whether you need a resident, scheduled or on-demand engineer. We can recommend a model after a short assessment."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What if we only need help when something breaks?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "If IT faults are occasional, GS IT’s On-Call & 24/7 IT Support may suit you better. It is billed per approved request, with on-site visits arranged when a fault needs them. A resident or scheduled engineer suits offices with steady, daily IT needs."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Can an on-site engineer support multiple locations?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes, depending on your requirements. GS IT can cover multiple locations through dedicated engineers and coordinated support, with specialist teams available when more expertise is needed."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What happens when an on-site engineer cannot resolve an issue?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "The engineer escalates complex issues to the right GS IT specialist or technology partner, while keeping ownership of the ticket, communication and follow-up."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How quickly can an on-site IT engineer start?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Start dates are agreed in your proposal. Before day one, GS IT prepares site access, documentation, responsibilities and key contacts, so your engineer can begin work with the right context."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "Who employs the engineer placed at our office?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "The engineer remains a GS IT employee throughout. Employment, supervision, HR management and related responsibilities stay with GS IT, while the engineer works to your daily coordination."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "What happens when the engineer is on leave or absent?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "For planned leave, GS IT arranges a suitable replacement with prior notice. For unplanned absence, the central team provides support to keep your service running. Cover terms are set out in your proposal."
-          }
-        },
-        {
-          "@type": "Question",
-          name: "How much does a resident or on-site IT engineer cost in Dubai?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Cost depends on the engagement model, number of users and sites, business hours, the skill level required and the systems in scope. You receive a written proposal with a fixed monthly fee after a short assessment."
-          }
-        }
-      ]
+      // mainEntity is filled from the visible FAQ section by managedItJsonLd (ManagedIt/seo.ts)
     }
   ],
 };

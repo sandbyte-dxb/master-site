@@ -7,29 +7,41 @@ interface LayoutRequestCTAData {
   image: string;
   mobileImage?: string; // phones: own crop for the banner above the copy (defaults to image)
   imageAlt: string;
+  desktopAlt?: boolean; // tablet & desktop photo also takes imageAlt (left off: decorative, empty alt)
   tag: string;
   heading: string;
   highlightLast: number;
   description: string;
   points: readonly string[];
-  button: { text: string; href: string };
+  button: { text: string; shortText?: string; href: string }; // shortText: shown when text would wrap (see CustomButton)
   phone: string;
   phoneHref: string;
 }
 
 const CHECK_ICON = "/assets/images/cabling/av-cabling/cta-check.svg";
 
-export default function LayoutRequestCTA({ data }: { data: LayoutRequestCTAData }) {
+export default function LayoutRequestCTA({
+  data,
+  mobileImageHeight,
+  overlayAllScreens = false,
+}: {
+  data: LayoutRequestCTAData;
+  overlayAllScreens?: boolean; // opt-in: keep the white fade behind the copy on 3xl screens too (left off: no fade from 3xl, as before)
+  mobileImageHeight?: number; // phones, opt-in: photo height in px (e.g. 340); left off: 220px, 280px from 640px, as before
+}) {
   return (
     <section id="request" className="relative isolate overflow-hidden rounded-2xl bg-white">
       {/* Tablet & desktop: photo fills the section, faded to white behind the copy */}
-      <div aria-hidden="true" className="absolute inset-0 -z-10 hidden md:block">
-        <Image src={data.image} alt="" fill sizes="100vw" className="object-cover object-right" />
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#fff_0%,#fff_35%,rgba(255,255,255,0.85)_50%,rgba(255,255,255,0)_72%)] 3xl:bg-none" />
+      <div aria-hidden={data.desktopAlt ? undefined : true} className="absolute inset-0 -z-10 hidden md:block">
+        <Image src={data.image} alt={data.desktopAlt ? data.imageAlt : ""} fill sizes="100vw" className="object-cover object-right" />
+        <div className={`absolute inset-0 bg-[linear-gradient(to_right,#fff_0%,#fff_35%,rgba(255,255,255,0.85)_50%,rgba(255,255,255,0)_72%)] ${overlayAllScreens ? "" : "3xl:bg-none"}`} />
       </div>
 
       {/* Mobile: photo as a banner above the copy */}
-      <div className="relative h-[220px] sm:h-[280px] md:hidden">
+      <div
+        className={`relative md:hidden ${mobileImageHeight ? "" : "h-[220px] sm:h-[280px]"}`}
+        style={mobileImageHeight ? { height: `${mobileImageHeight}px` } : undefined}
+      >
         <Image src={data.mobileImage ?? data.image} alt={data.imageAlt} fill sizes="100vw" className={`object-cover ${data.mobileImage ? "object-center" : "object-[85%_center]"}`} />
         <div className="absolute inset-x-0 top-0 -bottom-2 bg-[linear-gradient(180deg,rgba(255,255,255,0)_35%,rgba(255,255,255,0.5)_62%,rgba(255,255,255,0.88)_82%,#fff_94%)]" />
       </div>
@@ -55,6 +67,7 @@ export default function LayoutRequestCTA({ data }: { data: LayoutRequestCTAData 
           <div className="flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
             <CustomButton
               text={data.button.text}
+              shortText={data.button.shortText}
               href={data.button.href}
               icon="/assets/images/icons/fullarrow.svg"
               bgButton="bg-primary"

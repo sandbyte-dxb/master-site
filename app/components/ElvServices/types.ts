@@ -1,5 +1,6 @@
 import type { CrumbItem } from "@/app/components/common/Banner/BannerMain";
 import type { CallbackFormData } from "@/app/components/common/Banner/FooterCtaWithForm";
+import type { ServiceSchemaInput } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Page data for the ELV & Surveillance service pages (/access-control-systems, /visitor-management-system,
 // /queue-management-system, /ai-video-analytics-anpr), from the "ai-40-ganesh-gsit-elv-surveillance-handoff" design.
@@ -50,7 +51,7 @@ export type Section =
       itemHeading?: "h3" | "h4"; // tag for the card titles (default h3); h4 sits them under the group titles
     })
   // Numbered photo cards with a small label, e.g. entry points from the gate to the critical zones
-  | (Base & { type: "coverage"; items: { image: Img; label: string; title: string; text: string }[] })
+  | (Base & { type: "coverage"; items: { image: Img; label?: string; title: string; text: string }[] }) // label optional: left off, no small line above the title
   // Tinted icon cards, the last a navy call-to-action card
   // cta.link.hideUrl: same-page target, no address on hover
   | (Base & { type: "features"; items: IconItem[]; cta?: { icon: string; title: string; link: Link & { hideUrl?: boolean } } })
@@ -90,10 +91,12 @@ export type Section =
   | {
       type: "callback";
       id: string;
+      tag?: string; // optional small tag above the heading
       image: string;
       imageRatio: number; // photo height ÷ width: sizes the space above the copy on phones, where the photo sits on top
       mobileImage?: string; // optional phone photo (default: image)
       mobileImageRatio?: number; // its height ÷ width; used instead of imageRatio when mobileImage is set
+      imageFromLg?: boolean; // opt-in: no photo on phones and tablets, only from lg (1024px) up
       heading: string;
       highlightLast: number;
       text: string;
@@ -133,4 +136,7 @@ export interface ElvPage {
   };
   sections: Section[];
   jsonLd: Record<string, unknown>[];
+  // Optional Service schema (common/seo-schema/serviceSchema), printed after jsonLd. Text from the SEO handoff; the offers are read
+  // from the visible cards of the section whose id is fromSection, so the section can move or be renamed freely.
+  service?: Omit<ServiceSchemaInput, "path" | "catalog"> & { catalog?: { name: string; fromSection: string } };
 }

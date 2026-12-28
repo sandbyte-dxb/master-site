@@ -6,7 +6,7 @@ import { portfolioData } from "../common/data";
 
 export const bannerData = {
   tag: "IT Services · Dubai & UAE · Since 2013",
-  heading: "Complete IT Services \nfor Dubai Businesses ",
+  heading: "Complete IT Support & Services \nfor Dubai Businesses ",
   highlightLast: 3,
   description: `GS IT is a trusted IT service company in Dubai, delivering end-to-end IT services across the UAE backed by ${portfolioData.years}+ years of experience, ${portfolioData.employees}+ experts, and written SLAs.`,
   backgroundImage: "/assets/images/itservice/banner.jpeg",
@@ -53,19 +53,19 @@ export const SectionHeaderData = {
     group: "Support & Maintenance",
     icon: "Cpu",
     title: "IT AMC",
-    description: "Predictable IT support with fixed monthly costs and guaranteed response times.",
+    description: "Predictable IT support under an annual contract, with guaranteed response times.",
     href: "/it-amc-dubai",
     featured: false,
   },
-  
+
   {
     group: "Support & Maintenance",
     icon: "Headset",
-    title: "On-Call & 24/7 IT Support",
-    description: "Our engineers resolve urgent IT issues through on-call support or 24/7 coverage.",
+    title: "On-Call IT Support",
+    description: "Help with urgent IT issues when you need it, billed per approved request.",
     href: "/oncall-it-support-dubai",
     featured: false,
-  }, 
+  },
   {
     group: "Support & Maintenance",
     icon: "Waypoints",
@@ -73,7 +73,7 @@ export const SectionHeaderData = {
     description: "Round-the-clock monitoring of networks and servers, with issues flagged early.",
     href: "/24-7-it-monitoring-noc-dubai",
     featured: false,
-  }, 
+  },
   {
     group: "Support & Maintenance",
     icon: "UserPlus",
@@ -89,7 +89,7 @@ export const SectionHeaderData = {
     description: "A dedicated engineer based at your site, plus on-site visits when you need them.",
     href: "/resident-it-engineer-amc",
     featured: false,
-  }, 
+  },
   {
     group: "Projects & Advisory",
     icon: "MonitorSmartphone",
@@ -97,7 +97,7 @@ export const SectionHeaderData = {
     description: "Reliable IT, fully set up before your team moves into the new office.",
     href: "/new-office-it-setup-dubai",
     featured: false,
-  }, 
+  },
   {
     group: "Projects & Advisory",
     icon: "MapPinPen",
@@ -105,7 +105,7 @@ export const SectionHeaderData = {
     description: "Safe relocation of your IT infrastructure with minimal disruption to business operations.",
     href: "/it-relocation",
     featured: false,
-  }, 
+  },
   {
     group: "Projects & Advisory",
     icon: "UserStar",
@@ -113,7 +113,7 @@ export const SectionHeaderData = {
     description: "Strategic guidance to align technology with your business goals.",
     href: "/it-consulting",
     featured: false,
-  }, 
+  },
 ]
 };
 export const rightFitData = {
@@ -214,7 +214,7 @@ export const whygsData = {
    {
     icon: "FilePenLine",
     title: "SLA-Backed Response Times",
-    description: "Every ticket gets a remote response within 0 to 10 minutes. Resolution targets for each priority level are set out in your contract.",
+    description: "IT AMC and managed IT tickets get a remote response within 0 to 10 minutes. Resolution targets for each priority level are set out in your contract.",
     href: "",
   },
    {
@@ -245,10 +245,10 @@ export const partnersData = {
   subhead: "Technology partners whose solutions have proven themselves in real deployments and continue to earn our trust.",
  };
  export const logoData =[
- {  src: "/assets/images/home/partners/client01.svg", alt: "Sophos MSP Partner", width: 88, height: 80 }, 
+ {  src: "/assets/images/home/partners/client01.svg", alt: "Sophos MSP Partner", width: 88, height: 80 },
   { src: "/assets/images/home/partners/client2.svg", alt: "Mimecast",width: 88, height: 80  },
   {
-    src: "/assets/images/home/partners/microsoft-partner.png",alt: "Gold Microsoft Partner",width: 88, height: 80 },  
+    src: "/assets/images/home/partners/microsoft-partner.png",alt: "Gold Microsoft Partner",width: 88, height: 80 },
   {
     src: "/assets/images/home/partners/client04.svg",alt: "Dell Technologies Partner",width: 88, height: 80
   },
@@ -328,7 +328,7 @@ export const faqHeaderData = {
     },
     {
       question: "What is the difference between Managed IT Services and an IT AMC?",
-      answer: "A Managed IT Service is a fully outsourced partnership where GS IT proactively monitors, manages, and operates your entire IT environment. An IT AMC (Annual Maintenance Contract) is a structured fixed-fee support agreement focused on maintenance, troubleshooting, and SLA-backed response for a defined set of devices. Both come with predictable monthly pricing, and higher plans add a dedicated engineer.",
+      answer: "A Managed IT Service is a fully outsourced partnership where GS IT proactively monitors, manages, and operates your entire IT environment. An IT AMC (Annual Maintenance Contract) is a structured fixed-fee support agreement focused on maintenance, troubleshooting, and SLA-backed response for a defined set of devices. Both run on an annual contract with the cost agreed upfront, and higher plans add a dedicated engineer.",
       links: [
         { text: "Managed IT Service", href: "/managed-it-services-dubai" },
         { text: "IT AMC", href: "/it-amc-dubai" },
@@ -336,7 +336,7 @@ export const faqHeaderData = {
     },
     {
       question: "How quickly can GS IT respond to an IT issue?",
-      answer: "GS IT responds remotely within 0 to 10 minutes for all priority levels. Depending on the plan, an engineer is on-site within 1 to 4 hours when a total outage hits a core system, with same-day restoration as the target. Partial outages receive on-site support within 4 to 8 hours. All response times are written into your SLA, not verbal commitments.",
+      answer: "For clients on an IT AMC or managed IT plan, GS IT responds remotely within 0 to 10 minutes for all priority levels. Depending on the plan, an engineer is on-site within 1 to 4 hours when a total outage hits a core system, with same-day restoration as the target. Partial outages receive on-site support within 4 to 8 hours. All response times are written into your SLA, not verbal commitments.",
     },
     {
       question: "Do you subcontract any IT work to third parties?",
@@ -353,11 +353,11 @@ export const faqHeaderData = {
     },
     {
       question: "How much do IT services cost in Dubai?",
-      answer: "The cost of IT services in Dubai depends on the service you choose, along with your number of users and locations. Ongoing support such as managed IT, an IT AMC, or on-call coverage is billed at a fixed monthly fee, while projects like a new office setup or IT relocation are quoted once. Pay-per-incident support is also available for occasional needs. We confirm the exact cost after a free review of your setup.",
+      answer: "The cost of IT services in Dubai depends on the service you choose, along with your number of users and locations. Ongoing support such as managed IT or an IT AMC runs on an annual contract. On-call support is billed per approved request, with no fixed monthly fee. Projects like a new office setup or IT relocation are quoted once.",
     },
     {
       question: "How long does onboarding take?",
-      answer: "Onboarding usually takes a few days for support contracts and two to three weeks for full managed IT. A free 30-minute consultation leads to a scoped proposal within 24 hours, and onboarding starts as soon as the contract is signed.",
+      answer: "Onboarding usually takes a few days for support contracts and two to three weeks for full managed IT. We hold a free 30-minute consultation within one business day of your enquiry and send a scoped proposal within 24 hours of that call. Onboarding starts as soon as the contract is signed.",
     },
     {
       question: "What are IT services used for?",
@@ -369,7 +369,7 @@ export const faqHeaderData = {
     },
     {
       question: "Do you offer IT services for small businesses and SMEs?",
-      answer: "Yes, we support SMEs with 5 to 200 users that need reliable IT support without the cost of a full in-house IT department. Our IT services for small businesses include remote support and network management, along with cybersecurity and cloud solutions. Fixed monthly pricing keeps costs predictable as the business grows. CCTV and AV support can be added to the same contract when needed.",
+      answer: "Yes, we support SMEs with 5 to 200 users that need reliable IT support without the cost of a full in-house IT department. Our IT services for small businesses include remote support and network management, along with cybersecurity and cloud solutions. An agreed annual cost keeps spending predictable as the business grows. CCTV and AV support can be added to the same contract when needed.",
       links: [
         { text: "remote support", href: "/remote-it-support-dubai" },
         { text: "cybersecurity", href: "/cyber-security-solutions-dubai" },
@@ -395,20 +395,20 @@ export const diffData = {
   {
     "number": "01",
     "title": "Free Consultation",
-    "description": "Tell us about your setup, team size, and goals in a short call or connect with us through the contact form.",
-    "tag": "DAY 1 · 30 MINUTES"
+    "description": "Tell us about your setup, team size, and goals by phone or contact form, and we will arrange a 30-minute consultation.",
+    "tag": "WITHIN 1 BUSINESS DAY"
   },
   {
     "number": "02",
     "title": "Custom Proposal",
-    "description": "We send a scoped proposal with a device list, service plan recommendation, and a fixed monthly cost within 24 hours.",
-    "tag": "WITHIN 24 HOURS"
+    "description": "You receive a clear scope of work, a recommended service plan, and the full cost of your annual contract or one-time project.",
+    "tag": "WITHIN 24 HOURS OF CONSULTATION"
   },
   {
     "number": "03",
     "title": "Go Live",
-    "description": "Sign the contract and we onboard your team, with a dedicated engineer and portal access ready at go-live.",
-    "tag": "Active Within Days"
+    "description": "Sign the contract and we onboard your team, set up portal access, and give you a single point of contact for support.",
+    "tag": "ACTIVE WITHIN DAYS"
   }
 ]
 };

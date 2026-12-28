@@ -8,6 +8,9 @@ const nextConfig: NextConfig = {
   },
   images: {
     dangerouslyAllowSVG: true,
+    // Allowed image qualities (required list since Next.js 16). 75 is the default for every image;
+    // 90 is opt-in for banner photos (BannerMain imageQuality).
+    qualities: [75, 90],
     // CMS uploads are Dropbox shared links rewritten to dl.dropboxusercontent.com (lib/utils/connectDropbox.ts).
     // Any path and query string (?rlkey=...) on that host, same as the deprecated `domains` setting allowed.
     remotePatterns: [{ protocol: "https", hostname: "dl.dropboxusercontent.com", pathname: "/**" }],
@@ -280,6 +283,7 @@ const nextConfig: NextConfig = {
         ["/sennheiser", "/sennheiser-partner-dubai"],
         ["/shure", "/shure-partner-dubai"],
         ["/projector-solutions", "/projection-mapping"],
+        ["/experience-centre-av-solutions", "/experience-center-av"],
 
       ].map(([source, destination]) => ({
         source,

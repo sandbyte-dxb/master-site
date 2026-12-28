@@ -36,6 +36,7 @@ interface CablingExplainerData extends CablingExplainerCopy {
   image: string;
   imageMobile?: string;
   imageAlt: string;
+  desktopAlt?: boolean; // desktop photo also takes imageAlt (left off: decorative, empty alt)
   mobile?: CablingExplainerCopy;
 }
 
@@ -214,8 +215,10 @@ function Paragraphs({
 }
 export default function CablingExplainer({
   data,
+  hideMobileImage = false,
 }: {
   data: CablingExplainerData;
+  hideMobileImage?: boolean; // opt-in: below 1024px leave out the photo above the text (default: shown, 374px tall)
 }) {
   const mobileData = data.mobile ?? data;
 
@@ -224,28 +227,28 @@ export default function CablingExplainer({
       {/* ───────── Desktop background image + white overlay ───────── */}
       <div
         className="absolute inset-0 -z-10 hidden lg:block"
-        aria-hidden="true"
+        aria-hidden={data.desktopAlt ? undefined : true}
       >
         <Image
           src={data.image}
-          alt=""
+          alt={data.desktopAlt ? data.imageAlt : ""}
           fill
           sizes="100vw"
           className="object-cover object-right"
         />
 
-        {/* lg → below 2xl: stronger, longer white overlay so text stays readable */}
+        {/* lg → below 3xl (including 2xl screens): stronger, longer white overlay so text stays readable */}
         <div
-          className="absolute inset-0 2xl:hidden"
+          className="absolute inset-0 3xl:hidden"
           style={{
             background:
               "linear-gradient(90deg, #fff 0%, rgba(255,255,255,.96) 50%, rgba(255,255,255,.8) 65%, rgba(255,255,255,.35) 80%, rgba(255,255,255,0) 100%)",
           }}
         />
 
-        {/* 2xl and up: original Figma fade */}
+        {/* 3xl and up: original Figma fade */}
         <div
-          className="absolute inset-0 hidden 2xl:block"
+          className="absolute inset-0 hidden 3xl:block"
           style={{
             background:
               "linear-gradient(90deg, #fff 0%, rgba(255,255,255,.92) 25%, rgba(255,255,255,.6) 45%, rgba(255,255,255,0) 65%)",
@@ -254,6 +257,7 @@ export default function CablingExplainer({
       </div>
 
       {/* ───────── Mobile / tablet image on top, fading into white ───────── */}
+      {!hideMobileImage && (
       <div className="relative h-[374px] lg:hidden">
         <Image
           src={data.imageMobile ?? data.image}
@@ -269,9 +273,10 @@ export default function CablingExplainer({
           }}
         />
       </div>
+      )}
 
       {/* ───────── Content ───────── */}
-      <div className="container relative z-10  w-[calc(100%-32px)]  pb-8  lg:mx-0 lg:w-full lg:max-w-none lg:py-[82px] lg:pb-[82px]">
+      <div className={`container relative z-10  w-[calc(100%-32px)] ${hideMobileImage ? "pt-82" : ""} pb-8  lg:mx-0 lg:w-full lg:max-w-none lg:py-[82px] lg:pb-[82px]`}>
         <header className="lg:border-b border-[#D3D3D3] pb-4 pt-3 lg:pb-6 lg:pt-0">
           <div className="lg:hidden">
             <CopyContent data={mobileData} mobile />

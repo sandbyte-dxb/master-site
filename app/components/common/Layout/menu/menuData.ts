@@ -49,7 +49,7 @@ export const solutionsMenu = {
             { label: "Command & Control Centres", href: "/command-and-control-center-solutions" },
             { label: "Crisis Rooms", href: "/crisis-room-av-solutions" },
             { label: "Executive Boardrooms", href: "/boardroom-av-solutions" },
-            { label: "Experience Centres", href: "/experience-centre-av-solutions" },
+            { label: "Experience Centers", href: "/experience-center-av" },
             { label: "Home Cinemas", href: "/home-cinema-solution" },
             { label: "Immersive Rooms", href: "/immersive-room-av-solutions" },
             { label: "Meeting Rooms", href: "/meeting-room-solutions" },
@@ -261,7 +261,7 @@ export const solutionsMenu = {
           items: [
             { label: "Managed IT Services", href: "/it-services-dubai" },
             { label: "IT AMC", href: "/it-amc-dubai" },
-            { label: "IT Support - On-Call & 24/7", href: "/oncall-it-support-dubai" },
+            { label: "On-Call IT Support", href: "/oncall-it-support-dubai" },
             { label: "24/7 IT Monitoring (NOC)" },
             { label: "IT Outsourcing" },
             { label: "Resident & On-Site Engineers", href: "/resident-onsite-engineers-dubai" },

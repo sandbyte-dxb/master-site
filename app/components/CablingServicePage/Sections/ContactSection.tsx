@@ -6,19 +6,31 @@ import SectionTag from "@/app/components/common/SectionTag";
 import type { ContactSectionData } from "../types";
 import CablingContactForm from "./CablingContactForm";
 
-export default function ContactSection({ data }: { data: ContactSectionData }) {
+export default function ContactSection({
+  data,
+  mobileImageHeight,
+  mobileImagePosition,
+}: {
+  data: ContactSectionData;
+  mobileImageHeight?: number; // phones, opt-in: photo height in px (e.g. 340); left off: 220px, 280px from 640px, as before
+  mobileImagePosition?: string; // phones, opt-in: the part of the photo the crop keeps (CSS object-position), e.g. "center 35%"
+}) {
   return (
     <section
       id="request"
       className="relative overflow-hidden rounded-2xl bg-white shadow-[0_2px_12px_rgba(0,0,0,0.06)]"
     >
-      <div className="relative h-[220px] sm:h-[280px] md:hidden">
+      <div
+        className={`relative md:hidden ${mobileImageHeight ? "" : "h-[220px] sm:h-[280px]"}`}
+        style={mobileImageHeight ? { height: `${mobileImageHeight}px` } : undefined}
+      >
         <Image
           src={data.mobileImage ?? data.image}
           alt={data.imageAlt}
           fill
           sizes="100vw"
           className={data.mobileImage ? "object-cover object-center" : "object-cover object-right"}
+          style={mobileImagePosition ? { objectPosition: mobileImagePosition } : undefined}
         />
         <div className="absolute inset-x-0 top-0 -bottom-2 bg-[linear-gradient(180deg,rgba(255,255,255,0)_35%,rgba(255,255,255,0.5)_62%,rgba(255,255,255,0.88)_82%,#fff_94%)]" />
       </div>
@@ -38,8 +50,8 @@ export default function ContactSection({ data }: { data: ContactSectionData }) {
           304px reCAPTCHA from stretching the column past the screen on mobile.
           From lg the form column never drops below 380px (two field columns and a
           full-size reCAPTCHA fit); on narrow desktops (1024–1200px) the copy column
-          gives up the width instead. Wider screens keep the 1.3fr / 0.7fr split. */}
-      <div className="container relative z-[1] grid grid-cols-1 gap-10 py-8 md:grid-cols-[minmax(0,1.3fr)_minmax(380px,0.7fr)] md:items-center lg:gap-8 lg:py-82 xl:gap-10">
+          gives up the width instead. Below lg the copy stacks on top and the form sits under it (full width from md; max 542px, centered, on phones); from lg they sit side by side, form a little over half the row. */}
+      <div className="container relative z-[1] grid grid-cols-1 gap-10 py-8 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] xl:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-center lg:gap-8 lg:py-82 xl:gap-10">
         <div className="min-w-0">
           <SectionTag text={data.tag} />
           <div className="mt-4 xl:mt-6.5">
@@ -66,12 +78,12 @@ export default function ContactSection({ data }: { data: ContactSectionData }) {
           {data.callLabel && (
             <p className="mt-7 text-[18px] leading-[1.45] text-paragraph">{data.callLabel}</p>
           )}
-          <Link href={data.phoneHref} className={`${data.callLabel ? "mt-3" : "mt-7"} inline-flex min-h-[58px] max-w-full items-center gap-3 rounded-full border border-primary px-8 py-4 text-[18px] leading-none text-primary sm:px-[52px] sm:text-[20px]`}>
-            <Phone size={22} strokeWidth={1.5} />{data.phone}
+          <Link href={data.phoneHref} className={`${data.callLabel ? "mt-3" : "mt-7"} inline-flex min-h-[58px] max-w-full items-center gap-3 rounded-full border border-primary px-8 py-4 text-[18px] leading-none whitespace-nowrap text-primary sm:px-[52px] sm:text-[20px] md:max-lg:px-8`}>
+            <Phone size={22} strokeWidth={1.5} className="shrink-0" />{data.phone}
           </Link>
         </div>
 
-        <div className="mx-auto w-full min-w-0 max-w-[542px] rounded-2xl border border-[#E8E8E8] bg-white p-4 sm:p-6 shadow-[0_3px_14px_rgba(0,0,0,0.08)] lg:border-white/80 lg:bg-white/90 lg:shadow-[0_8px_30px_rgb(0_0_0_/_0.12)] lg:backdrop-blur-md">
+        <div className="mx-auto w-full min-w-0 lg:max-w-[542px] md:max-w-none rounded-2xl border border-[#E8E8E8] bg-white p-4 sm:p-6 shadow-[0_3px_14px_rgba(0,0,0,0.08)] lg:border-white/80 lg:bg-white/90 lg:shadow-[0_8px_30px_rgb(0_0_0_/_0.12)] lg:backdrop-blur-md">
           <h3 className="text-[24px] font-medium leading-[1.35] tracking-[-0.03em] text-primary">{data.formTitle}</h3>
           {data.formSubtitle && (
             <p className="mt-1 text-[18px] leading-[1.45] text-paragraph">{data.formSubtitle}</p>

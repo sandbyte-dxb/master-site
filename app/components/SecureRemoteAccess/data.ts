@@ -9,11 +9,11 @@ const data = fillPortfolio<CyberPageData>({
     tag: "Secure Remote Access · Dubai, UAE",
     heading: "Secure Remote Access (VPN & ZTNA)\nSolutions in Dubai",
     highlightLast: 3,
-    description: "GS IT helps businesses across the UAE give staff safe access from anywhere: a business VPN, zero trust network access (ZTNA), or both, with every device checked first.",
+    description: "GS IT provides VPN solutions in Dubai and across the UAE, giving staff safe access from anywhere: a business VPN, zero trust network access (ZTNA), or both, with every device checked first.",
     backgroundImage: "/assets/images/secure-remote-access-dubai/sra-hero.webp",
-    backgroundImageAlt: "Employee working on a laptop over a secure business VPN connection",
+    backgroundImageAlt: "Employee working on a laptop at a desk in a bright office",
     mobbanner: "/assets/images/secure-remote-access-dubai/mobile-bnr.jpg",
-    mobbannerAlt: "Employee working on a laptop over a secure business VPN connection",
+    mobbannerAlt: "Employee working on a laptop at a desk in a bright office",
     buttons: [
       {
         text: "Book a Remote Access Review",
@@ -22,6 +22,7 @@ const data = fillPortfolio<CyberPageData>({
         bgButton: "bg-primary",
         dark: true,
         href: "#ia-quote",
+        hideUrl: true,
       },
       {
         text: "View Remote Access Solutions",
@@ -30,6 +31,7 @@ const data = fillPortfolio<CyberPageData>({
         bgButton: "bg-white",
         dark: false,
         href: "#ia-solutions",
+        hideUrl: true,
       },
     ],
     points: [
@@ -65,7 +67,7 @@ const data = fillPortfolio<CyberPageData>({
         "Secure remote access is the set of tools that lets staff reach company apps and files from home, client sites or abroad without exposing those systems to the internet. A VPN does this with an encrypted tunnel into the office network. Zero trust network access (ZTNA) goes further: it checks the user and the laptop on each connection, then opens a path to one approved app only. Most businesses run a mix of both while they move apps across.",
       ],
       callout: {
-        text: "GS IT looks first at what your remote staff actually open each day, and where those apps live: on an office server, in a data center or in the cloud. We then set up IPsec VPN or ZTNA on your FortiGate or Sophos firewall, add device checks, tune split tunneling so Microsoft 365 traffic doesn’t detour through the office, and test from real home connections before rollout.",
+        text: "Our VPN solutions connect remote users, branch offices and your head office to the apps they need. We look first at what your remote staff actually open each day, and where those apps live: on an office server, in a data center or in the cloud. We then set up IPsec VPN or ZTNA on your FortiGate or Sophos firewall, add device checks, tune split tunneling so Microsoft 365 traffic doesn’t detour through the office, and test from real home connections before rollout.",
       },
       image: {
         src: "/assets/images/secure-remote-access-dubai/sra-overview-home-worker.webp",
@@ -234,6 +236,7 @@ const data = fillPortfolio<CyberPageData>({
             shortText: "Book a Review",
             href: "#ia-quote",
             outline: false,
+            hideUrl: true,
           },
         ],
       },
@@ -288,7 +291,7 @@ const data = fillPortfolio<CyberPageData>({
       lead: {
         icon: "<circle cx=\"12\" cy=\"9\" r=\"6\"/><path d=\"m8.5 14-1.5 7 5-3 5 3-1.5-7\"/>",
         value: "14+",
-        title: "Years",
+        title: "Years of Experience",
         text: "Our engineers have configured VPNs on UAE firewalls long enough to know which settings break on the next upgrade.",
       },
       items: [
@@ -388,6 +391,10 @@ const data = fillPortfolio<CyberPageData>({
         {
           question: "How much does a secure remote access setup cost?",
           answer: "Most of the cost of a secure remote access setup comes from the number of remote users, whether your current firewall can carry the load, and whether you add ZTNA licenses. Remote access VPN is part of the Sophos Firewall base license, while Fortinet’s Universal ZTNA needs a FortiClient EMS license per endpoint or user. Site-to-site links and a second internet line for failover add to the scope. GS IT quotes after a firewall and VPN health check, because the existing hardware decides most of the cost.",
+          links: [
+            { text: "Sophos Firewall", href: "/sophos-firewall-products" },
+            { text: "Site-to-site links", href: "/sd-wan-branch-connectivity-dubai" },
+          ],
         },
         {
           question: "How long does a move from VPN to ZTNA take?",
@@ -396,6 +403,7 @@ const data = fillPortfolio<CyberPageData>({
         {
           question: "Our FortiGate uses SSL VPN. Do we need to change it?",
           answer: "Yes, if your FortiGate will run FortiOS 7.6.3 or later, because that release removed SSL VPN tunnel mode, which FortiClient uses. Fortinet says existing SSL VPN tunnel settings are not carried over during the upgrade, so users lose access unless you migrate first. The replacement is IPsec VPN, which can run on TCP port 443, or ZTNA. Automatic firmware upgrades are on by default from FortiOS 7.4.5 and 7.6.1, so we check that setting during the health check.",
+          links: [{ text: "FortiGate", href: "/fortinet-firewall-products" }],
         },
         {
           question: "Can we keep our existing firewall for ZTNA?",
@@ -408,6 +416,7 @@ const data = fillPortfolio<CyberPageData>({
         {
           question: "Does ZTNA replace our firewall?",
           answer: "No, ZTNA runs on or alongside your firewall rather than replacing it. On FortiGate and Sophos, the firewall itself acts as the ZTNA gateway that checks users and devices before opening an app. The same firewall still filters internet traffic, runs site-to-site VPNs and protects the office network. Replacing the firewall only makes sense if it’s too old to run ZTNA for your user count.",
+          links: [{ text: "your firewall", href: "/next-generation-firewall" }],
         },
         {
           question: "Does GS IT support remote access after setup?",

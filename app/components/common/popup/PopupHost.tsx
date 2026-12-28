@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { ArrowRight, X } from "lucide-react";
+import { X } from "lucide-react";
 import { popups, type PopupField } from "./popupConfig";
 import { submitFormElement } from "@/app/lib/form-submissions";
-import SendingText from "@/app/components/common/forms/SendingText";
+import CustomButton from "@/app/components/common/CustomButton";
 import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
@@ -201,7 +201,7 @@ export default function PopupHost() {
             type="button"
             onClick={close}
             aria-label="Close"
-            className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-lg bg-[#EAF2FF] text-primary"
+            className="absolute right-4 top-4 flex h-10 w-10 cursor-pointer items-center justify-center rounded-lg bg-[#EAF2FF] text-primary"
           >
             <X className="h-4 w-4" />
           </button>
@@ -238,14 +238,18 @@ export default function PopupHost() {
               ))}
 
               <RecaptchaCheckbox className="sm:col-span-2" />
-              <button
-                type="submit"
-                disabled={status === "sending"}
-                className="sm:col-span-2 flex h-[58px] w-full items-center justify-center gap-2 rounded-full bg-primary text-white text-[16px] transition-opacity hover:opacity-90 disabled:opacity-60"
-              >
-                {status === "sending" ? <SendingText /> : config.submitLabel}
-                <ArrowRight className="h-5 w-5" />
-              </button>
+              {/* Site button (cursor pointer; a wait cursor and faded while sending), full width under the fields */}
+              <div className="sm:col-span-2">
+                <CustomButton
+                  submit
+                  disabled={status === "sending"}
+                  text={status === "sending" ? "Sending…" : config.submitLabel}
+                  icon="/assets/images/icons/fullarrow.svg"
+                  dark
+                  bgButton="bg-primary"
+                  className="!w-full"
+                />
+              </div>
 
               {status === "error" && !Object.keys(fieldErrors).length && (
                 <p role="alert" className="sm:col-span-2 text-[14px] text-colorred">

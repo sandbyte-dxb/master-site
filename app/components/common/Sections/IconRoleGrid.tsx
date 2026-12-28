@@ -1,5 +1,6 @@
 import Image from "next/image";
-import type { LucideIcon } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, type LucideIcon } from "lucide-react";
 import LucideIconByName from "@/app/components/common/LucideIcon";
 
 export interface IconRoleItem {
@@ -7,6 +8,7 @@ export interface IconRoleItem {
   title: string;
   description: string; // may hold inline HTML
   icon?: string; // lucide name, raw SVG markup, or an image path starting with "/"
+  link?: { text: string; href: string }; // optional text link with an arrow under the text, e.g. "See 360° IT AMC"
 }
 
 // Open icon grid from the IT AMC "Our Team & Accreditation" section: a soft tinted icon square, blue title and
@@ -47,6 +49,12 @@ export default function IconRoleGrid({
               className="m-0 max-w-[339px] text-18 leading-[1.444] text-paragraph"
               dangerouslySetInnerHTML={{ __html: role.description }}
             />
+            {role.link && (
+              <Link href={role.link.href} className="mt-4 inline-flex items-center gap-2 text-18 text-primary underline-offset-[3px] hover:underline">
+                {role.link.text}
+                <ArrowRight aria-hidden="true" className="h-4 w-4" />
+              </Link>
+            )}
           </li>
         );
       })}

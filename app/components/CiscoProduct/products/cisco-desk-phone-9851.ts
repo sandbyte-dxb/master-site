@@ -8,10 +8,10 @@ export const deskPhone9851: LogitechProductData = {
   seo: {
     title: "Buy Cisco Desk Phone 9851 in Dubai | GS IT",
     description:
-      "Buy the Cisco Desk Phone 9851 in Dubai: 3.7\" colour display, 6 line keys and up to 46 with a key expansion module. Replaces the 7861.",
+      "Buy the Cisco Desk Phone 9851 in Dubai: 3.7\" color display, 6 line keys and up to 46 with a key expansion module. Replaces the 7861.",
     ogTitle: "Cisco Desk Phone 9851 in Dubai | GS IT",
     ogDescription:
-      "Colour Cisco desk phone for busy users on Webex Calling or Unified CM, supplied and supported by GS IT in the UAE.",
+      "Color Cisco desk phone for busy users on Webex Calling or Unified CM, supplied and supported by GS IT in the UAE.",
   },
   name: "Cisco Desk Phone 9851",
   sku: "DP-9851-K9=",
@@ -29,24 +29,24 @@ export const deskPhone9851: LogitechProductData = {
         alt: "Cisco Desk Phone 9851 in First Light",
       },
     ],
-    tag: "Cisco colour desk phone",
+    tag: "Cisco color desk phone",
     heading: "Cisco Desk Phone\n 9851",
     highlightLast: 1,
     description:
-      "A colour desk phone with six line keys and support for one key expansion module, for users who handle several lines.",
+      "A color desk phone with six line keys and support for one key expansion module, for users who handle several lines.",
     pills: ["Up to 46 line keys", "Replaces the IP Phone 7861"],
     meta: [
       { label: "Brand", value: "Cisco" },
       { label: "Series", value: "Desk Phone 9800" },
-      { label: "Display", value: "3.7\" colour, backlit" },
+      { label: "Display", value: "3.7\" color, backlit" },
       { label: "Line keys", value: "6, up to 46 with 1 KEM" },
       { label: "Network", value: "2-port Gigabit, PoE Class 3" },
-      { label: "Colours", value: "Carbon Black, First Light" },
+      { label: "Colors", value: "Carbon Black, First Light" },
     ],
     aboutTitle: "About this series",
     about: [
       { label: "More lines", text: "six line keys, or 46 with one key expansion module" },
-      { label: "Colour display", text: "3.7-inch colour screen for call status and contacts" },
+      { label: "Color display", text: "3.7-inch color screen for call status and contacts" },
       { label: "USB-A and USB-C", text: "for a headset or charging a mobile" },
       { label: "The 7861 replacement", text: "Cisco lists the 9851 as the successor to the IP Phone 7861" },
     ],
@@ -67,13 +67,13 @@ export const deskPhone9851: LogitechProductData = {
           {
             name: "DP-9851-K9=",
             desc: "Carbon Black finish",
-            points: ["3.7\" colour display", "6 line keys"],
+            points: ["3.7\" color display", "6 line keys"],
             enquireLabel: "Enquire about this option",
           },
           {
             name: "DP-9851-L-K9=",
             desc: "First Light finish",
-            points: ["3.7\" colour display", "6 line keys"],
+            points: ["3.7\" color display", "6 line keys"],
             enquireLabel: "Enquire about this option",
           },
           {
@@ -88,7 +88,7 @@ export const deskPhone9851: LogitechProductData = {
   },
   featuresData: {
     tag: "Features",
-    heading: "More lines\n on a colour screen",
+    heading: "More lines\n on a color screen",
     highlightLast: 4,
     subhead: "What the Desk Phone 9851 brings to a busy desk.",
     data: [
@@ -116,7 +116,7 @@ export const deskPhone9851: LogitechProductData = {
       {
         icon: phoneIcons.lock,
         title: "Built-in security",
-        description: "Secure boot, TLS 1.3 signalling and encrypted media on every model.",
+        description: "Secure boot, TLS 1.3 signaling and encrypted media on every model.",
       },
       {
         icon: phoneIcons.grid,
@@ -127,16 +127,16 @@ export const deskPhone9851: LogitechProductData = {
   },
   overviewData: {
     tag: "Overview",
-    heading: "A colour desk phone\n for busier users",
+    heading: "A color desk phone\n for busier users",
     highlightLast: 3,
     paragraphs: [
-      "The 9851 suits team leads, assistants and anyone who answers more than one line. It adds a colour display, six line keys and support for a key expansion module.",
+      "The 9851 suits team leads, assistants and anyone who answers more than one line. It adds a color display, six line keys and support for a key expansion module.",
       "GS IT supplies the phone, registers it to your call platform and supports it after go-live.",
     ],
     facts: [
       { value: "6", label: "line keys" },
       { value: "46", label: "keys with 1 KEM", dark: true },
-      { value: "3.7\"", label: "colour display" },
+      { value: "3.7\"", label: "color display" },
       { value: "Class 3", label: "PoE" },
     ],
   },
@@ -151,7 +151,7 @@ export const deskPhone9851: LogitechProductData = {
         {
           title: "Display and keys",
           rows: [
-            { label: "Display", value: "3.7\" colour LCD, 480 × 240, backlit" },
+            { label: "Display", value: "3.7\" color LCD, 480 × 240, backlit" },
             { label: "Line keys", value: "6, up to 46 with a key expansion module" },
             { label: "Key expansion", value: "1 module (PoE Class 3 or power adapter)" },
           ],
@@ -223,7 +223,7 @@ export const deskPhone9851: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

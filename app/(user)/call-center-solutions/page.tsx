@@ -1,10 +1,14 @@
 import Index from "@/app/components/CyberSolutions/CallCenterSolutions/Index";
-import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { callCenterSolutions } from "@/app/components/CyberSolutions/CallCenterSolutions/data";
+import { callCenterJsonLd, callCenterMetadata } from "@/app/components/CyberSolutions/CallCenterSolutions/seo";
 
-// Backup page: override the data's "index, follow" so it stays out of search results
-export const metadata = { ...solutionMetadata(callCenterSolutions), robots: { index: false } };
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts)
+export const metadata = callCenterMetadata;
 
-const page = () => <Index />;
-
-export default page;
+export default function Page() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: callCenterJsonLd() }} />
+      <Index />
+    </>
+  );
+}

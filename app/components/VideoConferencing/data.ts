@@ -10,15 +10,15 @@ export const bannerData = {
   highlightLast: 3,
   description:
     "GS IT installs reliable video conferencing equipment scaled to your space across the UAE, helping teams collaborate clearly with authorized hardware on your chosen platform. ",
-  backgroundImage: "/assets/images/video-conf/banner.jpeg",
+  backgroundImage: "/assets/images/video-conf/banner.jpg",
   backgroundImageAlt:
     "Business meeting room with presentation display and integrated conference camera",
-  mobbanner: "/assets/images/video-conf/video-conf-mob1.jpeg",
+  mobbanner: "/assets/images/video-conf/video-conf-mob.jpg",
   points: [
     { value: `Since 2013`, desc: "Deploying AV solutions in the UAE " },
     { value: "One-Touch", desc: "Join from the room controller" },
-    { value: "Multi-Platform ", desc: "Teams, Zoom & Webex certified " },
-    { value: "UAE Support ", desc: "Full AMC coverage across emirates " },
+    { value: "Multi-Platform ", desc: "Works with Teams, Zoom & Webex" },
+    { value: "UAE Support ", desc: "Full AMC coverage across the Emirates" },
   ],
   buttons: [
     {
@@ -67,7 +67,7 @@ export const rightFitData = {
       titleLine1: "Built for ",
       titleLine2: "Your Platform ",
       description:
-        "Runs natively on Teams, Zoom and Webex, with no extra apps for staff to download.",
+        "Your room runs natively on Teams, Zoom or Webex, with no extra apps for staff to download.",
       featured: false,
       pattern: false,
     },
@@ -75,7 +75,7 @@ export const rightFitData = {
       titleLine1: "Right Sized",
       titleLine2: "to Each Space",
       description:
-        "Displays, mics and cameras match the exact room size for optimal audio visuals. ",
+        "Displays, mics and cameras are sized to the room, so everyone can see and hear.",
       featured: false,
       pattern: false,
     },
@@ -91,7 +91,7 @@ export const rightFitData = {
       titleLine1: "Any Device, ",
       titleLine2: "Any Guest ",
       description:
-        "BYOD capabilities support visitors to join discussions from their own devices. ",
+        "BYOD lets visitors join the call from their own devices.",
       featured: false,
       pattern: false,
     },
@@ -677,7 +677,7 @@ export const serverChoicesData = {
   ],
 };
 export const partnersData = {
-  tag: "AUTHORISED PARTNERS",
+  tag: "TECHNOLOGY PARTNERS",
   heading: "Supported by \n Trusted Brand Networks",
   highlightLast: 3,
   imageSrc: "/assets/images/video-conf/GS.AV.svg",
@@ -818,43 +818,43 @@ export const AvCertificateData = {
 
       src: "/assets/images/video-conf/certificate/ce3.svg",
       alt: "Yealink Certificate",
-    }, 
+    },
     {
       id: "extron",
 
       src: "/assets/images/video-conf/certificate/ce4.svg",
       alt: "Extron Certificate",
-    }, 
+    },
     {
       id: "ce5",
 
       src: "/assets/images/video-conf/certificate/ce5.svg",
       alt: "",
-    }, 
+    },
     {
       id: "ce6",
 
       src: "/assets/images/video-conf/certificate/ce6.svg",
       alt: "",
-    }, 
+    },
     {
       id: "ce7",
 
       src: "/assets/images/video-conf/certificate/ce7.svg",
       alt: "",
-    }, 
+    },
     {
       id: "ce8",
 
       src: "/assets/images/video-conf/certificate/ce8.svg",
       alt: "",
-    }, 
+    },
     {
       id: "ce9",
 
       src: "/assets/images/video-conf/certificate/ce9.svg",
       alt: "",
-    }, 
+    },
   ],
 };
 // export const whyChooseUsData = {
@@ -916,7 +916,7 @@ export const whyChooseUsData = {
     {
       title: "Single-Vendor AV & Network",
       description:
-        "GS AV and GS IT handle room systems, network rules and firewalls under one contract.",
+        "GS AV (our Audio Visual Integration company) and GS IT handle room systems, network rules and firewalls under one contract.",
     },
     {
       title: "In-House Control Programming",
@@ -1007,10 +1007,10 @@ export const challengesData = {
 };
 
 export const recomData = {
-  backgroundImage: "/assets/images/video-conf/ctabanner.jpeg",
+  backgroundImage: "/assets/images/video-conf/ctabanner.jpg",
   backgroundImageAlt:
     "Professional working at a computer and speaking on a phone",
-  mobbanner: "/assets/images/video-conf/mobctabanner-cropped.jpg",
+  mobbanner: "/assets/images/video-conf/Warm-toned.jpg",
   tag: "Get Started",
   heading: "Ready to upgrade your \n video conferencing setup? ",
   highlightLast: 8,
@@ -1025,7 +1025,7 @@ export const recomData = {
   secondaryCtaHref: contactData.emailHref,
   secondaryCtaIcon: "Mail",
   points: [
-    "Authorized partner sourcing",
+    "Sourced through authorized channels",
     "Platform-certified hardware",
     "Multi-room project capability",
     "UAE-wide AMC coverage",
@@ -1131,7 +1131,7 @@ export const seo = {
     url: `${SITE}/video-conferencing-solutions`,
     // The mobile banner (716×686, its real size), not the desktop banner.jpeg
     image: {
-      url: `${SITE}/assets/images/video-conf/video-conf-mob1.jpeg`,
+      url: `${SITE}/assets/images/video-conf/video-conf-mob.jpg`,
       width: 716,
       height: 686,
       type: "image/jpeg",

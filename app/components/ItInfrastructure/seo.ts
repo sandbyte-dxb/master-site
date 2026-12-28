@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
-import { faqHeaderData } from "./data";
+import { faqHeaderData, infrastructureData } from "./data";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 
-import { BUSINESS_ID } from "@/app/components/common/businessSchema";
 // Head tags and JSON-LD for /it-infrastructure, from the handoff's <head> (ai49 IT infrastructure handoff)
 const PATH = "/it-infrastructure";
 const TITLE = "IT Infrastructure Solutions & Services in Dubai | GS IT";
@@ -28,44 +28,6 @@ const blocks: Record<string, unknown>[] =
 [
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "@id": `${SITE}/it-infrastructure#webpage`,
-    "url": `${SITE}/it-infrastructure`,
-    "name": TITLE,
-    "description": DESCRIPTION,
-    "inLanguage": "en",
-    "isPartOf": {
-      "@type": "WebSite",
-      "@id": `${SITE}/#website`,
-      "url": `${SITE}/`,
-      "name": "GS IT",
-      "publisher": {
-        "@id": BUSINESS_ID
-      }
-    },
-    "publisher": {
-      "@id": BUSINESS_ID
-    },
-    "about": {
-      "@id": `${SITE}/it-infrastructure#service`
-    },
-    "breadcrumb": {
-      "@id": `${SITE}/it-infrastructure#breadcrumb`
-    },
-    "mainEntity": {
-      "@id": `${SITE}/it-infrastructure#service`
-    },
-    "primaryImageOfPage": {
-      "@type": "ImageObject",
-      "@id": `${SITE}/it-infrastructure#primaryimage`,
-      "url": IMAGE.url,
-      "width": IMAGE.width,
-      "height": IMAGE.height,
-      "caption": "IT infrastructure for a modern business workspace"
-    }
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "@id": `${SITE}/it-infrastructure#breadcrumb`,
     "itemListElement": [
@@ -85,151 +47,26 @@ const blocks: Record<string, unknown>[] =
   },
   {
     "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": `${SITE}/it-infrastructure#service`,
-    "name": "IT Infrastructure Services",
-    "serviceType": "Structured cabling, networking, servers, storage and unified communications",
-    "description": "IT infrastructure services in Dubai from GS IT: structured cabling, switching, Wi-Fi, servers, storage and unified communications, designed, installed and supported across the UAE.",
-    "url": `${SITE}/it-infrastructure`,
-    "image": IMAGE.url,
-    "mainEntityOfPage": {
-      "@id": `${SITE}/it-infrastructure#webpage`
-    },
-    "provider": {
-      "@id": BUSINESS_ID
-    },
-    "areaServed": [
-      {
-        "@type": "City",
-        "name": "Dubai"
-      },
-      {
-        "@type": "Country",
-        "name": "United Arab Emirates"
-      }
-    ],
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "IT Infrastructure",
-      "itemListElement": [
-        {
-          "@type": "OfferCatalog",
-          "name": "Network & Connectivity",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Structured Cabling",
-                "url": `${SITE}/structured-cabling-company`
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Switching & Routing",
-                "url": `${SITE}/switching-and-routing-solutions`
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Business & Managed Wi-Fi",
-                "url": `${SITE}/managed-wifi-solutions-dubai`
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "SD-WAN & Branch Connectivity",
-                "url": `${SITE}/sd-wan-branch-connectivity-dubai`
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "IoT Solutions",
-                "url": `${SITE}/iot-services`
-              }
-            }
-          ]
-        },
-        {
-          "@type": "OfferCatalog",
-          "name": "Servers & Storage",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Server Solutions",
-                "url": `${SITE}/server-and-storage`
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "NAS & SAN Storage",
-                "url": `${SITE}/nas-solutions`
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Virtualization",
-                "url": `${SITE}/virtualization`
-              }
-            }
-          ]
-        },
-        {
-          "@type": "OfferCatalog",
-          "name": "Unified Communications",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "IP Telephony & PBX",
-                "url": `${SITE}/ip-phone-solutions`
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Cloud PBX",
-                "url": `${SITE}/cloud-pbx-dubai`
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Call & Contact Center Solutions",
-                "url": `${SITE}/call-center-solutions`
-              }
-            }
-          ]
-        }
-      ]
-    }
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "FAQPage",
     "@id": `${SITE}/it-infrastructure#faq`,
-    "isPartOf": {
-      "@id": `${SITE}/it-infrastructure#webpage`
-    },
     "mainEntity": []
-  }
+  },
+  // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
+  // Offers: the visible infrastructure cards, grouped under their tab names; a card title is its two lines joined
+  serviceSchema({
+    path: "/it-infrastructure",
+    name: "IT Infrastructure Services in Dubai",
+    alternateName: "IT Infrastructure Solutions",
+    serviceType: "IT Infrastructure",
+    category: "IT Infrastructure Services",
+    description:
+      "GS IT designs, installs and supports IT infrastructure in Dubai and across the UAE, covering business networks, structured cabling, switching and routing, Wi-Fi, SD-WAN, servers and storage.",
+    audience: { audienceType: "Businesses in Dubai and the UAE" },
+    catalog: {
+      name: "IT Infrastructure Services",
+      groups: infrastructureData.cardData.map((tab) => ({ name: tab.label, offers: offersFrom(tab.cards, (c) => `${c.titleLine1} ${c.titleLine2 ?? ""}`, (c) => c.description) })),
+    },
+  }),
 ];
 
 export const itInfrastructureJsonLd = () =>

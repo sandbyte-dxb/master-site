@@ -5,6 +5,7 @@ import { Check, ChevronDown, Fullscreen, HeartHandshake, Timer } from "lucide-re
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
 import type { DeploymentDataType } from "./DeploymentStages";
+import styles from "./RunOfShow.module.css"; // the same fade-up the Run of Show tabs use on each change
 
 interface Props {
   data: DeploymentDataType;
@@ -154,14 +155,25 @@ export default function HowWeWork({
                     </span>
                     <span className="min-w-0 flex-1">
                       <span className="flex flex-wrap items-center gap-2.5">
-                        <span className={`text-24 tracking-[-0.03em] ${selected ? "text-primary" : "text-paragraph"}`}>
+                        <span className={`text-24 tracking-[-0.03em] transition-colors duration-300 ${selected ? "text-primary" : "text-paragraph"}`}>
                           {s.title}
                         </span>
                         {s.gate && (
                           <span className="rounded-lg bg-[#F5F8FD] px-2 py-1 text-16 text-primary">{s.gate}</span>
                         )}
                       </span>
-                      {selected && <span className="mt-1 block text-18 text-primary">{s.summary}</span>}
+                      {/* Summary opens smoothly under the selected stage (CSS only). Every summary stays in the HTML;
+                          the closed ones are hidden from screen readers so each tab keeps its own name. */}
+                      <span
+                        aria-hidden={!selected}
+                        className={`grid transition-[grid-template-rows,opacity] duration-300 ease-in-out motion-reduce:transition-none ${
+                          selected ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+                        }`}
+                      >
+                        <span className="min-h-0 overflow-hidden">
+                          <span className="block pt-1 text-18 text-primary">{s.summary}</span>
+                        </span>
+                      </span>
                     </span>
                    </div>
                     {/* chevron: mobile only */}
@@ -211,10 +223,13 @@ export default function HowWeWork({
               ))}
             </div>
 
-            <h3 className="mt-6 text-24 tracking-[-0.03em] text-primary">{stage.title}</h3>
-            <p className="mt-3 text-18 text-paragraph">{stage.lead}</p>
+            {/* Fades up on each stage change (key restarts the CSS animation) */}
+            <div key={cur} className={styles.anim}>
+              <h3 className="mt-6 text-24 tracking-[-0.03em] text-primary">{stage.title}</h3>
+              <p className="mt-3 text-18 text-paragraph">{stage.lead}</p>
 
-            <div className="mt-6">{renderBody(stage)}</div>
+              <div className="mt-6">{renderBody(stage)}</div>
+            </div>
           </div>
         </div>
 

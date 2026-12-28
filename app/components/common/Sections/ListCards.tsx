@@ -38,7 +38,7 @@ export function ListCard({ item, white, children }: { item: ListCardItem; white?
       )}
       <h3 className={`text-[19px] font-medium leading-[1.35] tracking-[-0.02em] ${dark ? "text-white" : "text-[#111]"}`}>{item.title}</h3>
       {item.items && (
-        <ul className={`grid list-none gap-2 p-0 text-[15px] ${dark ? "" : "text-paragraph"}`}>
+        <ul className={`grid list-none gap-2 p-0 text-18 ${dark ? "" : "text-paragraph"}`}>
           {item.items.map((p, i) => (
             <li key={i} className="relative pl-5">
               <span aria-hidden="true" className={`absolute left-0 top-[9px] size-1.5 ${dark ? "bg-white" : "bg-primary"}`} />

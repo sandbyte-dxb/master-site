@@ -3,9 +3,10 @@
     "tag": "Audio Video System for Auditoriums · Dubai & UAE · Since 2013",
     "heading": "Auditorium AV \n Solutions in Dubai",
     "highlightLast": 3,
-    "description": "GS IT customizes auditorium audio visual solutions to match your venue's unique seating capacity and layout, delivering immersive experiences.",
+    "description": "GS IT customizes auditorium audio visual solutions to match your venue's unique seating capacity and layout, so every seat hears clearly and sees the stage.",
     "backgroundImage": "/assets/images/auditorium-solutions/banner.jpeg",
     "mobbanner": "/assets/images/auditorium-solutions/12.jpeg",
+    "backgroundImageAlt": "Auditorium with rows of blue seats rising toward the back of the hall and a dark stage curtain",
     "buttons": [
       {
         "text": "Size your auditorium",
@@ -13,14 +14,16 @@
         "hoverScroll": true,
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#sizing"
+        "href": "#sizing",
+        "hideUrl": true
       },
       {
         "text": "Book an AV consultation",
         "icon": "ArrowRight",
         "bgButton": "bg-white",
         "dark": false,
-        "href": "#contact"
+        "href": "#contact",
+        "hideUrl": true
       }
     ],
     "points": [
@@ -51,6 +54,7 @@
       {
         "type": "image",
         "image": "/assets/images/auditorium-solutions/overview2.jpeg",
+        "alt": "Close-up of curved, cushioned auditorium seats in rows on a wooden floor",
         "title": "Illustration of auditorium seating facing the stage"
       },
       {
@@ -80,6 +84,7 @@
       {
         "type": "image",
         "image": "/assets/images/auditorium-solutions/overview1.jpeg",
+        "alt": "Curved rows of blue auditorium seats stepping up toward the back of the hall",
         "title": "Illustration of speaker coverage across the seating"
       }
     ]
@@ -116,12 +121,12 @@
       {
         "label": "Up to 150 Seats",
         "image": "/assets/images/auditorium-solutions/as1.jpeg",
-        "alt": "Small raked lecture theatre with a projection screen, a lectern and wall-mounted speakers either side of the stage",
+        "alt": "Small raked lecture theater with a projection screen, a lectern and wall-mounted speakers either side of the stage",
         "snd": "Left and right speakers, a lectern mic and two wireless mics",
         "disp": "Laser projector and screen, sized to the back row",
         "cam": "One PTZ camera for lecture capture and recording",
         "ctl": "Wall touch panel with lecture and presentation scenes",
-        "fit": "lecture theatres and corporate training halls. One trained staff member can run all events.",
+        "fit": "lecture theaters and corporate training halls. One trained staff member can run all events.",
         "rules": [
           {
             "title": "Back-Row Legibility",
@@ -145,7 +150,7 @@
         "disp": "Large projection or an LED wall behind the stage",
         "cam": "Two PTZ cameras with presenter tracking",
         "ctl": "Touch panel plus a compact mixing position at the rear",
-        "fit": "school auditoriums, hotel ballrooms and corporate town halls.",
+        "fit": "school auditoriums, conference halls and corporate presentation halls.",
         "rules": [
           {
             "title": "Back-Row Legibility",
@@ -214,7 +219,8 @@
       "title": "Need an AV design customized specifically to your venue's layout?",
       "description": "Partner with GS IT to evaluate your room dimensions and design a fully integrated auditorium solution.",
       "button": "Connect with an AV expert",
-      "href": "#contact"
+      "href": "#contact",
+      "hideUrl": true
     }
   },
   "equipmentData": {
@@ -231,25 +237,29 @@
             "titleLine1": "Line Arrays & Main Speakers",
             "titleLine2": "",
             "description": "Even, intelligible sound across all seating blocks.",
-            "image": "/assets/images/auditorium-solutions/sr1.jpeg"
+            "image": "/assets/images/auditorium-solutions/sr1.jpeg",
+            "alt": "Black line array speaker cabinets mounted on a wall"
           },
           {
             "titleLine1": "Delay & Fill Speakers",
             "titleLine2": "",
             "description": "Rear rows and balconies kept in time with the stage.",
-            "image": "/assets/images/auditorium-solutions/sr2.jpeg"
+            "image": "/assets/images/auditorium-solutions/sr2.jpeg",
+            "alt": "Black loudspeaker mounted on a wall bracket"
           },
           {
             "titleLine1": "Lectern & Wireless Mics",
             "titleLine2": "",
             "description": "Gooseneck, handheld and headset mics for each format.",
-            "image": "/assets/images/auditorium-solutions/sr3.jpeg"
+            "image": "/assets/images/auditorium-solutions/sr3.jpeg",
+            "alt": "Gooseneck microphone mounted on a black lectern"
           },
           {
             "titleLine1": "DSP & Mixing",
             "titleLine2": "",
             "description": "Feedback control and room tuning, saved as presets.",
-            "image": "/assets/images/auditorium-solutions/sr4.jpeg"
+            "image": "/assets/images/auditorium-solutions/sr4.jpeg",
+            "alt": "Rack-mount digital audio processor with a display screen, control knobs and level meters"
           }
         ]
       },
@@ -261,25 +271,29 @@
             "titleLine1": "LED Video Walls",
             "titleLine2": "",
             "description": "Bright, bezel-free images that hold up under stage lighting.",
-            "image": "/assets/images/auditorium-solutions/vs1.jpeg"
+            "image": "/assets/images/auditorium-solutions/vs1.jpeg",
+            "alt": "Presenter speaking to a seated audience in an atrium below a large video wall"
           },
           {
             "titleLine1": "Laser Projection",
             "titleLine2": "",
             "description": "Large screens for halls where an LED wall won't fit.",
-            "image": "/assets/images/auditorium-solutions/vs2.jpeg"
+            "image": "/assets/images/auditorium-solutions/vs2.jpeg",
+            "alt": "Room with butterfly and flower images projected across the walls and reflected on a glossy floor"
           },
           {
             "titleLine1": "PTZ & Tracking Cameras",
             "titleLine2": "",
             "description": "Presenters followed for screens, streams and recordings.",
-            "image": "/assets/images/auditorium-solutions/vs3.jpeg"
+            "image": "/assets/images/auditorium-solutions/vs3.jpeg",
+            "alt": "White PTZ camera on a tabletop"
           },
           {
             "titleLine1": "Stage Lighting Control",
             "titleLine2": "",
             "description": "Lecture, ceremony and performance scenes at one touch.",
-            "image": "/assets/images/auditorium-solutions/vs4.jpeg"
+            "image": "/assets/images/auditorium-solutions/vs4.jpeg",
+            "alt": "Stage lights on overhead trusses casting purple beams through haze"
           }
         ]
       },
@@ -291,25 +305,29 @@
             "titleLine1": "Touch Panel Control",
             "titleLine2": "",
             "description": "Run the hall's sound, screens and lights from one panel.",
-            "image": "/assets/images/auditorium-solutions/csi1.jpeg"
+            "image": "/assets/images/auditorium-solutions/csi1.jpeg",
+            "alt": "Tabletop touch control panel showing a meeting schedule and call buttons"
           },
           {
             "titleLine1": "Streaming & Recording",
             "titleLine2": "",
             "description": "Live streams to your chosen platform with recordings saved.",
-            "image": "/assets/images/auditorium-solutions/csi2.jpeg"
+            "image": "/assets/images/auditorium-solutions/csi2.jpeg",
+            "alt": "Speaker at a lectern facing a row of video cameras on tripods"
           },
           {
             "titleLine1": "Cabling & AVoIP",
             "titleLine2": "",
             "description": "TIA-standard cabling, Fluke tested, to the rack.",
-            "image": "/assets/images/auditorium-solutions/csi3.jpeg"
+            "image": "/assets/images/auditorium-solutions/csi3.jpeg",
+            "alt": "Blue network cables plugged into a network switch"
           },
           {
             "titleLine1": "Network & Security",
             "titleLine2": "",
             "description": "AV traffic segmented and secured on your network.",
-            "image": "/assets/images/auditorium-solutions/csi4.jpeg"
+            "image": "/assets/images/auditorium-solutions/csi4.jpeg",
+            "alt": "Digital shield with a keyhole above a glowing network of padlock icons over the Earth"
           }
         ]
       }
@@ -529,125 +547,14 @@
     "heading": "Trusted Brands \n We Build With",
     "highlightLast": 3,
     "imageSrc": "/assets/images/video-conf/GS.AV.svg",
+    "imageAlt": "GS AV",
     "rightDescription": "Our auditorium AV setups are built using proven hardware from leading manufacturers, chosen for how reliably it works together in your environment."
   },
   "partnersCategories": [
-    {
-      "id": "audio-dsp",
-      "title": "Audio & DSP",
-      "logos": [
-        {
-          "src": "/assets/images/meetingroom/tecpartner2.svg",
-          "alt": "QSC"
-        },
-        {
-          "src": "/assets/images/video-conf/tech-partner/shure.svg",
-          "alt": "Shure"
-        },
-        {
-          "src": "/assets/images/video-conf/tech-partner/sennheiser.svg",
-          "alt": "Sennheiser"
-        },
-        {
-          "src": "/assets/images/video-conf/tech-partner/bose.svg",
-          "alt": "Bose"
-        },
-        {
-          "src": "/assets/images/meetingroom/tecpartner7.svg",
-          "alt": "Biamp"
-        },
-        {
-          "src": "/assets/images/video-conf/tech-partner/yamaha.svg",
-          "alt": "Yamaha"
-        },
-        {
-          "src": "/assets/images/video-conf/tech-partner/jbl.svg",
-          "alt": "JBL by Harman"
-        }
-      ]
-    },
-    {
-      "id": "displays-led",
-      "title": " Displays & Projection",
-      "logos": [
-        {
-          "src": "/assets/images/video-conf/tech-partner/clevertouch.svg",
-          "alt": "Clevertouch"
-        },
-        {
-          "src": "/assets/images/video-conf/tech-partner/onescreen.svg",
-          "alt": "OneScreen"
-        },
-        {
-          "src": "/assets/images/video-conf/tech-partner/samsung.svg",
-          "alt": "Samsung"
-        },
-        {
-          "src": "/assets/images/video-conf/tech-partner/lg.svg",
-          "alt": "LG"
-        },
-        {
-          "src": "/assets/images/video-conf/tech-partner/sony.svg",
-          "alt": "Sony"
-        },
-        {
-          "src": "/assets/images/video-conf/tech-partner/sharp-nec.svg",
-          "alt": "Sharp/NEC"
-        }
-      ]
-    },
-    {
-      "id": "control",
-      "title": "Control & Distribution",
-      "logos": [
-        {
-          "src": "/assets/images/video-conf/tech-partner/crestron.svg",
-          "alt": "Crestron"
-        },
-        {
-          "src": "/assets/images/video-conf/tech-partner/q-sys.svg",
-          "alt": "Q-SYS"
-        },
-        {
-          "src": "/assets/images/video-conf/tech-partner/extron.svg",
-          "alt": "Extron"
-        },
-        {
-          "src": "/assets/images/video-conf/tech-partner/amx.svg",
-          "alt": "AMX"
-        },
-        {
-          "src": "/assets/images/video-conf/tech-partner/kramer.svg",
-          "alt": "Kramer"
-        }
-      ]
-    },
-    {
-      "id": "cameras-streaming",
-      "title": "Cameras & Streaming",
-      "logos": [
-        {
-          "src": "/assets/images/meetingroom/tecpartner10.svg",
-          "alt": "Yealink"
-        },
-        {
-          "src": "/assets/images/meetingroom/tecpartner3.svg",
-          "alt": "Logitech"
-        },
-        {
-          "src": "/assets/images/meetingroom/tecpartner6.svg",
-          "alt": "Poly"
-        },
-        {
-          "src": "/assets/images/meetingroom/tecpartner9.svg",
-          "alt": "Barco"
-        },
-        {
-          "src": "/assets/images/meetingroom/tecpartner8.svg",
-          "alt": "Cisco"
-        }
-      ]
-    }
+    { "id": "audio-dsp", "title": "Audio & DSP" },
+    { "id": "displays-led", "title": " Displays & Projection" },
+    { "id": "control", "title": "Control & Distribution" },
+    { "id": "cameras-streaming", "title": "Cameras & Streaming" }
   ],
   "deploymentData": {
     "tag": "Project Execution",
@@ -785,9 +692,9 @@
     ],
     "after": {
       "title": "After handover",
-      "text": "Need dedicated support once your room goes live? GS IT's AV AMC covers scheduled health checks, updates, and priority fault response for your auditorium in the UAE.",
+      "text": "Need dedicated support once your hall goes live? GS IT's AV AMC covers scheduled health checks, updates, and priority fault response for your auditorium in the UAE.",
       "button": "Explore AV AMC",
-      "href": "#contact"
+      "href": "/av-annual-maintenance-contract"
     }
   },
   "faqHeaderData": {
@@ -801,7 +708,8 @@
       },
       {
         "question": "What does an auditorium sound system installation project usually include?",
-        "answer": "An auditorium sound system installation usually brings together speakers, a digital mixer and stage microphones under one control interface built for the room. Mounting hardware and cable routing get scoped into the same project instead of showing up as a later add-on. Displays and lighting control join the same scope when the hall's events need them."
+        "answer": "An auditorium sound system installation usually brings together speakers, a digital mixer and stage microphones under one control interface built for the room. Mounting hardware and cable routing get scoped into the same project instead of showing up as a later add-on. Displays and lighting control join the same scope when the hall's events need them.",
+        "links": [{ "text": "cable routing", "href": "/structured-cabling-company" }]
       },
       {
         "question": "How long does an auditorium AV system design project take from start to finish?",
@@ -817,7 +725,8 @@
       },
       {
         "question": "Does auditorium AV design account for hybrid or streamed events?",
-        "answer": "Yes. Camera placement, microphone pickup pattern and available network bandwidth all factor into an auditorium AV design meant for streaming. This differs from a system built only for an in-room audience since remote viewers depend entirely on captured audio quality. GS IT scopes this requirement as part of planning."
+        "answer": "Yes. Camera placement, microphone pickup pattern and available network bandwidth all factor into an auditorium AV design meant for streaming. This differs from a system built only for an in-room audience since remote viewers depend entirely on captured audio quality. GS IT scopes this requirement as part of planning.",
+        "links": [{ "text": "network bandwidth", "href": "/network-solutions" }]
       },
       {
         "question": "Why does auditorium sound system price vary between similarly sized halls?",
@@ -829,7 +738,8 @@
       },
       {
         "question": "Does GS IT provide ongoing monitoring after an auditorium AV system goes live?",
-        "answer": "Ongoing monitoring is not part of a standard project and gets offered separately through a managed services or AMC agreement. Standard projects include hands-on training, so in-house staff can run the system daily without outside help. Businesses that want continued oversight can add this as a separate arrangement."
+        "answer": "Ongoing monitoring is not part of a standard project and gets offered separately through a managed services or AMC agreement. Standard projects include hands-on training, so in-house staff can run the system daily without outside help. Businesses that want continued oversight can add this as a separate arrangement.",
+        "links": [{ "text": "AMC agreement", "href": "/av-annual-maintenance-contract" }]
       },
       {
         "question": "Can more than one control panel operate the same auditorium AV system at once?",

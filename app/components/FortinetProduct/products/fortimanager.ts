@@ -44,7 +44,7 @@ export const fortimanager: LogitechProductData = {
     tag: "Licensing options",
     heading: "How to buy\n FortiManager",
     highlightLast: 1,
-    subhead: "FortiManager is licensed by the number of devices it manages. Choose Fortinet’s cloud, a VM in your data centre or cloud, or a hardware appliance.",
+    subhead: "FortiManager is licensed by the number of devices it manages. Choose Fortinet’s cloud, a VM in your data center or cloud, or a hardware appliance.",
     groups: [
       {
         label: "Licensing options",
@@ -128,8 +128,8 @@ export const fortimanager: LogitechProductData = {
     heading: "Where FortiManager\n fits best",
     highlightLast: 2,
     paragraphs: [
-      "FortiManager suits any organisation with more than a handful of FortiGates, or several sites to keep consistent. It turns dozens of separate logins into one change process with a full audit trail.",
-      "GS IT sizes the licence, designs the policies, deploys FortiManager with your FortiGate and directory, then supports it after go-live.",
+      "FortiManager suits any organization with more than a handful of FortiGates, or several sites to keep consistent. It turns dozens of separate logins into one change process with a full audit trail.",
+      "GS IT sizes the license, designs the policies, deploys FortiManager with your FortiGate and directory, then supports it after go-live.",
     ],
     facts: [
       { value: "1", label: "console for every FortiGate" },
@@ -146,7 +146,7 @@ export const fortimanager: LogitechProductData = {
     tables: [
       {
         title: "How devices are counted",
-        columns: ["Situation", "Licences used"],
+        columns: ["Situation", "Licenses used"],
         rows: [
           { label: "FortiGate with VDOMs disabled", values: ["1 per FortiGate"] },
           { label: "FortiGate with VDOMs enabled", values: ["1 per VDOM"] },
@@ -166,7 +166,7 @@ export const fortimanager: LogitechProductData = {
         ],
       },
     ],
-    source: "Source: FortiManager administration guide (licence count rules) and FortiManager Cloud deployment guide (licensing). Exact SKUs and terms are confirmed in your quote.",
+    source: "Source: FortiManager administration guide (license count rules) and FortiManager Cloud deployment guide (licensing). Exact SKUs and terms are confirmed in your quote.",
   },
   faqHeaderData: {
     tag: "FAQs",
@@ -179,7 +179,7 @@ export const fortimanager: LogitechProductData = {
       },
       {
         question: "Cloud or VM?",
-        answer: "FortiManager Cloud needs no servers and starts at 3 devices. A VM suits larger estates or organisations that must keep management data in their own environment.",
+        answer: "FortiManager Cloud needs no servers and starts at 3 devices. A VM suits larger estates or organizations that must keep management data in their own environment.",
       },
       {
         question: "How are HA pairs counted?",
@@ -195,7 +195,7 @@ export const fortimanager: LogitechProductData = {
       },
       {
         question: "Do you deploy and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We deploy FortiManager, onboard your devices, build policy packages and support it after go-live. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We deploy FortiManager, onboard your devices, build policy packages and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
       },
     ],
   },

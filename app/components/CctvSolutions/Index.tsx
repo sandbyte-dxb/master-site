@@ -28,12 +28,12 @@ const chip = "rounded-full border border-[#d3d3d3] bg-white px-4 py-2 text-18 !l
 // CCTV Solutions page (/cctv-solutions). The "#contact" buttons across the page scroll to the Get started section.
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch]" desktopOverlay />
+    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[50ch] lg:max-w-[62ch]" desktopOverlay hideOverlayFrom={1715} mobileImageHeight={340} />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <SixFeaturesGrid data={data.solutionData as SixFeaturesData} variant={"subtitle"} imagePosition="left" subtitleClass="max-w-[120ch]">
       {/* Related ELV services */}
       <div className="mt-8 flex flex-col gap-4 rounded-2xl bg-[#f5f8fc] px-5 py-4 lg:mt-12 lg:flex-row lg:items-center lg:justify-between lg:px-6 2xl:py-5">
-        <p className="text-20 text-primary lg:text-24">
+        <p className="text-18 text-primary ">
           {data.elvBand.text}{" "}
           <Link href={data.elvBand.link.href} className="underline underline-offset-4 hover:no-underline">
             {data.elvBand.link.text}

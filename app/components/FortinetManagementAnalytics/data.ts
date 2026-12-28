@@ -123,8 +123,8 @@ export const productsData: ProductCardsData = {
       kicker: "AI assistant",
       title: "FortiAI",
       lead: "A generative AI assistant inside FortiManager and FortiAnalyzer that helps your team investigate, configure and troubleshoot in plain language.",
-      points: ["Summarises security events and suggests remediation", "Writes log queries, reports and event handler rules", "Helps build scripts and VPN configuration in FortiManager", "IoT device analysis and troubleshooting", "Uses FortiGuard Labs threat intelligence", "Available on cloud and on-premises FortiManager and FortiAnalyzer"],
-      licence: { label: "Licensing", text: "Add-on licence for FortiManager or FortiAnalyzer, including a monthly token allowance shared by FortiAI users." },
+      points: ["Summarizes security events and suggests remediation", "Writes log queries, reports and event handler rules", "Helps build scripts and VPN configuration in FortiManager", "IoT device analysis and troubleshooting", "Uses FortiGuard Labs threat intelligence", "Available on cloud and on-premises FortiManager and FortiAnalyzer"],
+      licence: { label: "Licensing", text: "Add-on license for FortiManager or FortiAnalyzer, including a monthly token allowance shared by FortiAI users." },
       link: { text: "Learn more", href: store("fortiai") },
       enquire: { text: "Ask about it", href: enq("quote", { model: "FortiAI", src: "Product: FortiAI" }) },
     },
@@ -132,16 +132,16 @@ export const productsData: ProductCardsData = {
 };
 
 export const supportData: OptionCardsData = {
-  tag: "Licences and support",
+  tag: "Licenses and support",
   heading: "Sized to your devices\n and log volume",
   highlightLast: 3,
-  subhead: "Each tool is licensed differently. We size every licence from your device count and log volume, so you pay for what you use.",
+  subhead: "Each tool is licensed differently. We size every license from your device count and log volume, so you pay for what you use.",
   columns: 4,
   data: [
     {
       kicker: "FortiManager",
       title: "Per managed device",
-      text: "One FortiGate or VDOM per licence. Cloud tiers start at 3 devices.",
+      text: "One FortiGate or VDOM per license. Cloud tiers start at 3 devices.",
     },
     {
       kicker: "FortiAnalyzer",
@@ -156,11 +156,11 @@ export const supportData: OptionCardsData = {
     {
       kicker: "FortiAI",
       title: "Add-on",
-      text: "Licence for FortiManager or FortiAnalyzer, with a monthly token allowance.",
+      text: "License for FortiManager or FortiAnalyzer, with a monthly token allowance.",
     },
   ],
   buttons: [
-    primary("Renew a licence", enq("renewal", { src: "Support: Renew a licence" })),
+    primary("Renew a license", enq("renewal", { src: "Support: Renew a license" })),
     outline("Add devices or log capacity", enq("expand", { src: "Support: Add devices or log capacity" })),
   ],
 };
@@ -213,7 +213,7 @@ export const howData = {
     { title: "Configure", text: "FortiManager pushes policies and firmware to every FortiGate." },
     { title: "Collect", text: "Every device sends its logs to FortiAnalyzer or FortiGate Cloud." },
     { title: "Detect", text: "Outbreak alerts and event handlers flag what needs attention." },
-    { title: "Investigate", text: "FortiAI summarises the incident and suggests next steps." },
+    { title: "Investigate", text: "FortiAI summarizes the incident and suggests next steps." },
     { title: "Fix", text: "The change goes out through FortiManager, with an audit trail." },
   ],
 };
@@ -225,10 +225,10 @@ export const procedureData = {
   subhead: "We onboard devices in stages, so nothing changes on your network until you approve it.",
   data: [
     { title: "Assess", text: "Devices, sites, log volume and retention needs." },
-    { title: "Design", text: "Cloud or on-premises, licence sizes and policy structure." },
+    { title: "Design", text: "Cloud or on-premises, license sizes and policy structure." },
     { title: "Onboard", text: "Devices imported with their current configuration intact." },
-    { title: "Standardise", text: "Shared policy packages, reports and alerts set up." },
-    { title: "Support", text: "Monitoring, updates, policy changes and licence renewal tracking." },
+    { title: "Standardize", text: "Shared policy packages, reports and alerts set up." },
+    { title: "Support", text: "Monitoring, updates, policy changes and license renewal tracking." },
   ],
 };
 
@@ -243,7 +243,7 @@ export const faqHeaderData = {
     },
     {
       question: "Cloud or on-premises?",
-      answer: "Both run the same software. FortiManager Cloud and FortiAnalyzer Cloud need no servers and are licensed per device. A VM or appliance suits organisations that must keep logs inside the UAE or need very large log volumes.",
+      answer: "Both run the same software. FortiManager Cloud and FortiAnalyzer Cloud need no servers and are licensed per device. A VM or appliance suits organizations that must keep logs inside the UAE or need very large log volumes.",
     },
     {
       question: "How is FortiManager licensed?",
@@ -259,11 +259,11 @@ export const faqHeaderData = {
     },
     {
       question: "What does FortiAI add?",
-      answer: "A plain-language assistant inside FortiManager and FortiAnalyzer. It can summarise incidents, write queries and reports, and help with configuration, so your team spends less time on routine work.",
+      answer: "A plain-language assistant inside FortiManager and FortiAnalyzer. It can summarize incidents, write queries and reports, and help with configuration, so your team spends less time on routine work.",
     },
     {
       question: "Do you set it up and run it?",
-      answer: "Yes. GS IT is a Fortinet Authorized Partner. We deploy FortiManager and FortiAnalyzer, onboard your devices, build policy packages and reports, and can monitor them for you. Under a GS IT AMC contract, critical issues get a 15-minute response.",
+      answer: "Yes. GS IT is a Fortinet Authorized Partner. We deploy FortiManager and FortiAnalyzer, onboard your devices, build policy packages and reports, and can monitor them for you. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
     },
   ],
 };
@@ -275,24 +275,24 @@ export const enquiryData: EnquiryTabsData = {
   highlightLast: 3,
   steps: [
     "Tell us how many FortiGates and sites you run, and your log needs.",
-    "We match the products, licence sizes and policies to it.",
+    "We match the products, license sizes and policies to it.",
     "You get a proposal with the design, bill of materials, timeline and quote.",
   ],
-  note: "Clicked Ask about it on a product, or one of the licence buttons? The form is already filled in with what you picked.",
+  note: "Clicked Ask about it on a product, or one of the license buttons? The form is already filled in with what you picked.",
   legend: "What do you need?",
   tabs: [
     { value: "quote", label: "New deployment", title: "Request a management quote", pickName: "New deployment", doneName: "management quote", modelField: "model" },
-    { value: "expand", label: "Add devices or log capacity", title: "Add devices or log capacity", pickName: "Add devices or log capacity", doneName: "licence expansion", modelField: "model" },
-    { value: "renewal", label: "Licence renewal", title: "Renew your licence", pickName: "Licence renewal", doneName: "licence renewal", modelField: "model" },
+    { value: "expand", label: "Add devices or log capacity", title: "Add devices or log capacity", pickName: "Add devices or log capacity", doneName: "license expansion", modelField: "model" },
+    { value: "renewal", label: "License renewal", title: "Renew your license", pickName: "License renewal", doneName: "license renewal", modelField: "model" },
   ],
   fields: [
     { name: "model", label: "Product", type: "select", show: ["quote", "expand", "renewal"], full: true, empty: "Not sure, help me choose", options: ["FortiManager", "FortiAnalyzer", "FortiGate Cloud", "FortiAI", "Several of these"] },
     { name: "fortigates", label: "Number of FortiGates", type: "number", show: ["quote", "expand"], placeholder: "e.g. 10" },
     { name: "logs_gb_per_day", label: "Logs per day (GB, if known)", type: "number", show: ["quote", "expand"], placeholder: "e.g. 5" },
-    { name: "deployment", label: "Where should it run?", type: "select", show: ["quote"], empty: "Not sure", options: ["Fortinet cloud", "On-premises appliance", "VM in our data centre", "Public cloud VM"] },
+    { name: "deployment", label: "Where should it run?", type: "select", show: ["quote"], empty: "Not sure", options: ["Fortinet cloud", "On-premises appliance", "VM in our data center", "Public cloud VM"] },
     { name: "fortigate_on_site", label: "Using FortiGate Cloud today?", type: "select", show: ["quote"], empty: "Not sure", options: ["Yes", "No", "Planning one"] },
-    { name: "serial_numbers", label: "Serial or licence number(s)", type: "text", show: ["expand", "renewal"], placeholder: "e.g. FMG-VM…" },
-    { name: "support_expiry", label: "Current licence expiry", type: "month", show: ["renewal"] },
+    { name: "serial_numbers", label: "Serial or license number(s)", type: "text", show: ["expand", "renewal"], placeholder: "e.g. FMG-VM…" },
+    { name: "support_expiry", label: "Current license expiry", type: "month", show: ["renewal"] },
     { name: "term", label: "Term", type: "select", show: ["quote", "expand", "renewal"], empty: "Not sure yet", options: ["1 year", "3 years", "5 years"] },
   ],
   detailsTitle: "Your details",

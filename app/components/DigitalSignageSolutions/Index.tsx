@@ -21,7 +21,7 @@ import { bannerData, recomData, faqHeaderData, techData, partnersData, logoData,
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} classpointdes="lg:w-[160px] 2xl:w-[188.25px]"  descstyle="max-w-[60ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[146px]'} />
+      <BannerMain bannerData={bannerData} classpointdes="lg:w-[160px] 2xl:w-[188.25px]"  descstyle="max-w-[60ch]" mobileImageHeight={340} padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[146px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={techData} gridcount={3} variant={'subtitleBorder'} subtitleClass="lg:max-w-full" />
       <DigitalSignage id="smart-digital-signage" data={digitalsignageData} gridcount="3" subtitleClass='max-w-[160ch]' variant={'subtitleBorder'} />
@@ -33,7 +33,7 @@ const Index = () => {
       <TechPartners headerData={partnersData} variant={'default'} logo={logoData} subtitleClass="max-w-[44ch]" />
       <WhyGsit data={whygsData} variant={'subtitleBorder'} subtitleClass="max-w[200ch]" minheight='min-h-[248px] xl:min-h-[318px]' />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
-      <ExpertRecommendations data={recomData} descclass="max-w-[45ch] xl:!max-w-[73ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[199.5px]" />
+      <ExpertRecommendations data={recomData} descclass="max-w-[45ch] xl:!max-w-[73ch]" mobileImageHeight={340} hideMobileFade sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[199.5px]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
 
     </>

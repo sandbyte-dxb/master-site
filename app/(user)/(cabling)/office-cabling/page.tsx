@@ -1,11 +1,15 @@
-import type { Metadata } from "next";
 import OfficeCabling from "@/app/components/Cabling/OfficeCabling";
-import { canonicalUrl } from "@/app/components/common/site";
+import { officeCablingJsonLd, officeCablingMetadata, officeCablingServiceJsonLd } from "@/app/components/Cabling/OfficeCabling/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/office-cabling") },
-};
+export const generateMetadata = officeCablingMetadata;
 
 export default function Page() {
-  return <OfficeCabling />;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: officeCablingJsonLd() }} />
+      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: officeCablingServiceJsonLd() }} />
+      <OfficeCabling />
+    </>
+  );
 }

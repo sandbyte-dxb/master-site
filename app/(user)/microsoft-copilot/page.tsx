@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import MicrosoftPage from "@/app/components/MicrosoftPage/Index";
 import { microsoftMetadata } from "@/app/components/MicrosoftPage/metadata";
 import { page as data } from "@/app/components/MicrosoftPage/data/microsoft-copilot";
+import { copilotService } from "@/app/components/MicrosoftPage/seo/microsoft-copilot";
 import { canonicalUrl } from "@/app/components/common/site";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
-import { withVisibleFaq } from "@/app/components/common/faqSchema";
+import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 
 // og:url on the live domain, same as the canonical
 const URL = canonicalUrl(`/${data.slug}`);
@@ -22,29 +23,18 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-type ShareImage = Awaited<ReturnType<typeof bannerShareImage>>;
+// Schema: the FAQPage, with its questions from the visible FAQ.
+// Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards
+const jsonLd = [...withVisibleFaq(data.jsonLd, data.faq.faqData), copilotService];
 
-// The page's own schema with the share image as its image; the FAQPage questions follow the visible FAQ
-const buildJsonLd = (shareImage: ShareImage) => [
-  ...withVisibleFaq(data.jsonLd, data.faq.faqData).map((item) => {
-    if (!shareImage) return item;
-    if (item["@type"] === "WebPage")
-      return {
-        ...item,
-        primaryImageOfPage: { "@type": "ImageObject", url: shareImage.url, width: shareImage.width, height: shareImage.height, caption: shareImage.alt },
-      };
-    if (item["@type"] === "Service") return { ...item, image: shareImage.url };
-    return item;
-  }),
-];
-
-export default async function Page() {
-  const jsonLd = buildJsonLd(await bannerShareImage(data.hero));
+export default function Page() {
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c"),
+        }}
       />
       <MicrosoftPage data={data} />
     </>

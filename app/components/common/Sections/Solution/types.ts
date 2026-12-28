@@ -81,12 +81,13 @@ export interface Choice {
   partner?: string; // small pill under the logo, e.g. "Authorized Partner"
   badge?: string; // small pill at the top right, e.g. "Most offices"
   title: string;
-  titleAs?: "h3" | "p"; // tag of the card title (default h3); "p" for a figure that is not a heading, e.g. "150+"
+  titleAs?: "h3" | "h4" | "p"; // tag of the card title (default h3, same look); "h4" for cards under a card group; "p" for a figure that is not a heading, e.g. "150+"
   text?: Rich;
   // label / value lines under a rule; checks: ticked lines; blue: highlighted value (e.g. "Often a fit when")
   rows?: { label: string; text?: string; checks?: string[]; blue?: boolean }[];
   link?: { text: string; href: string; hideUrl?: boolean }; // text link with an arrow at the bottom; hideUrl: same-page "#…" target as a button, no address on hover
-  button?: { text: string; href: string }; // outline pill button at the bottom
+  button?: { text: string; href: string; hideUrl?: boolean }; // outline pill button at the bottom; hideUrl: optional, same-page "#…" target as a button, no address on hover
+  chips?: LinkItem[]; // optional small outline link pills under the link (e.g. the Wi-Fi sub-pages on /network-solutions)
   dark?: boolean; // navy card
   checks?: Rich[]; // ticked lines under a rule (e.g. sector cards on the SD-WAN page)
   buttons?: { text: string; href: string }[]; // full-width outline pill buttons stacked at the bottom (e.g. two Cisco product pages)
@@ -137,7 +138,7 @@ export interface InfoPanel {
   dots?: string[];
   feats?: { icon: string; title: string; text: string }[];
   text?: Rich;
-  button?: { text: string; href: string };
+  button?: { text: string; href: string; hideUrl?: boolean }; // hideUrl: optional, same-page "#…" target as a button, no address on hover
 }
 
 // Small link card: title, a short line and an arrow
@@ -151,9 +152,9 @@ export interface LinkCard {
 // Blocks that can follow a section's main content
 export type Extra =
   // Light band with a question and buttons
-  | { kind: "band"; title: string; text?: string; buttons: CtaBandButton[] }
+  | { kind: "band"; title: string; text?: string; buttons: CtaBandButton[]; fitButtons?: boolean } // fitButtons: optional, long labels swap to shortText instead of overflowing on small screens
   // Light band with a title, an optional line beside a blue rule, ticked lines and a button
-  | { kind: "checks"; title: string; text?: string; checks: string[]; button?: { text: string; href: string } }
+  | { kind: "checks"; title: string; text?: string; checks: string[]; button?: { text: string; href: string; shortText?: string; hideUrl?: boolean } } // button.shortText / hideUrl: optional, as on CustomButton
   | { kind: "sample"; sample: Sample }
   // Info note with an icon
   | { kind: "note"; icon?: string; title?: string; text: Rich; tint?: boolean }
@@ -188,7 +189,8 @@ export interface RiskItem {
 }
 
 // Partner tile: a logo, or a brand name in text when there is no logo; href links the tile to the partner page
-export type PartnerTile = (Img | { text: string }) & { href?: string };
+// displayWidth (optional): the logo's width in px, to balance logos of different shapes (capped by the tile)
+export type PartnerTile = ((Img & { displayWidth?: number }) | { text: string }) & { href?: string };
 
 // One service on the "services" section
 export interface ServiceRow {
@@ -196,7 +198,7 @@ export interface ServiceRow {
   title: string;
   paragraphs: string[];
   note?: { label: string; text: string }; // e.g. "Best for: …"
-  button: LinkItem & { shortText?: string }; // shortText: shown instead of text when text would wrap in the button
+  button: LinkItem & { shortText?: string; hideUrl?: boolean }; // shortText: shown instead of text when text would wrap in the button; hideUrl: optional, same-page "#…" target with no address on hover
   list?: { title: string; text: string }[]; // ticked items with a title and a line
   checks?: string[]; // plain checklist instead of the list
 }
@@ -237,7 +239,7 @@ export type Section =
   // Dark summary card beside "How we deliver" steps
   | (Base & {
       type: "deliver";
-      card: { icon: string; title: string; muted: string; text: string; link?: LinkItem; titleAs?: "h3" | "p" }; // link optional; titleAs: optional card title tag (default h3)
+      card: { icon: string; title: string; muted: string; text: string; link?: LinkItem & { hideUrl?: boolean }; titleAs?: "h3" | "p" }; // link optional (hideUrl: optional, same-page "#…" link as a button, no address on hover); titleAs: optional card title tag (default h3)
       caption: string;
       steps: { icon: string; meta: string; title: string; text: string }[];
     })
@@ -257,7 +259,7 @@ export type Section =
       flush?: boolean; // navy panel inside the table, not rising above its top edge
       overlap?: { title: string; items: (string | Rich)[] }; // Rich: a line with linked or bold phrases
     })
-  
+
   // plain: no boxes, large number above each title, three to a row
   // columns 5: three to a row from 768px, five from 1280px (web hosting migration); 4: two from 768px, four from 1280px
   | (Base & { type: "steps"; plain?: boolean; columns?: 4 | 5; items: { number: string; title: string; description: string; links?: LinkItem[] }[] })
@@ -275,7 +277,7 @@ export type Section =
   // Large figure card beside four reasons
   | (Base & { type: "why"; lead: { value: string; title: string; text: string }; items: IconItem[] })
   // Photo beside a checklist panel; button: optional action under the text (e.g. "Book a backup assessment")
-  | (Base & { type: "platform"; image: Img; title: string; text: string; checks: string[]; button?: LinkItem & { shortText?: string }; imagePosition?: string })
+  | (Base & { type: "platform"; image: Img; title: string; text: string; checks: string[]; button?: LinkItem & { shortText?: string; hideUrl?: boolean }; imagePosition?: string })
   // Red-tagged risk cards with a "How we stop it" line (RiskCards; data protection pages)
   | (Base & { type: "risks"; items: RiskItem[] })
   // Photo beside a panel per service: title, text, button, then a two-column list of titled items or a checklist (ServiceRows)
@@ -284,8 +286,8 @@ export type Section =
   | (Base & { type: "audience"; items: (IconItem & { dark?: boolean })[]; columns?: 4 }) // columns 4: four cards (device encryption types), 1 → 2 (640px) → 4 (1280px)
   // "Why GS IT" cards on a light tint, dark: the navy lead card (RoleCards; data protection pages)
   | (Base & { type: "roles"; items: (IconItem & { dark?: boolean })[] })
-  // Brand logos in dashed tiles under a section heading, then optional partner page links (PartnerTiles)
-  | (Base & { type: "partners"; logos: PartnerTile[]; links?: { title: string; text: string; href: string }[] })
+  // Brand logos in dashed tiles under a section heading, then optional partner page links (PartnerTiles); columns 2: optional, two wide tiles in one row at every width, for a pair of brands (BCDR page)
+  | (Base & { type: "partners"; columns?: 2; logos: PartnerTile[]; links?: { title: string; text: string; href: string }[] })
   // Numbered channel cards joined by a dashed line (FlowCards)
   | (Base & { type: "flow"; items: { icon: string; title: string; text: string }[] })
   // Photo link cards to related service pages (RelatedCards)
@@ -298,16 +300,18 @@ export type Section =
       heading: string;
       highlightLast: number;
       text: string;
-      button: LinkItem;
+      button: LinkItem & { hideUrl?: boolean }; // hideUrl: optional, same-page "#…" target as a button, no address on hover
       checks: string[];
       image?: string; // optional background photo; empty or left off: the shared cybersecurity photo
       mobImage?: string; // optional phone photo; default: image, else the shared phone photo
+      imageAlt?: string; // optional alt for the photo; left off: decorative (alt=""), as before
     }
   | (Base & {
       type: "faq";
-      items: { question: string; answer: string; links?: { text: string; href?: string }[] }[];
+      items: { question: string; answer: string; links?: { text: string; href?: string; hideUrl?: boolean }[] }[];
       left?: number; // questions in the left column (default: half)
       related?: { label: string; links: { text: string; href: string }[] };
+      showAllOnMobile?: boolean; // optional: phones show every question, with no "See All" button (default off)
     })
   // Logo strip beside a label (TrustedBy)
   | { type: "logos"; label: string; logos: { src: string; alt: string; className?: string }[]; small?: boolean; logoClass?: string } // small: shorter logos, centred in their slots; logoClass: own logo height classes
@@ -318,13 +322,13 @@ export type Section =
   // Problem / solution rows (ProblemSolution)
   | (Base & { type: "problems"; problemLabel: string; solutionLabel: string; rows: ProblemRow[] })
   // Numbered steps as tabs beside a detail panel with what you receive
-  | (Base & { type: "stepTabs"; items: { title: string; text: string; receive: { label: string; text: string } }[] })
+  | (Base & { type: "stepTabs"; items: { title: string; text: string; receive: { label: string; text: string } }[]; allStepsInHtml?: boolean }) // allStepsInHtml: optional, every step's detail is in the page HTML, inactive ones hidden with CSS (default off)
   // Numbered steps in a list beside an example card
   | (Base & { type: "stepList"; items: { title: string; text: string; part?: { label: string; text: string } }[]; aside?: Sample })
   // Numbered step cards (ProcedureSteps)
   | (Base & { type: "procedure"; items: StepItem[] })
   // Definition: a bold lead, paragraphs, label / value facts and a diagram
-  | (Base & { type: "what"; lead?: { strong?: string; text?: string }; paragraphs: string[]; facts?: { label: string; text: string }[]; diagram?: "ngfw" | "cloud"; image?: { src: string; alt: string; width: number; height: number; caption?: string } })
+  | (Base & { type: "what"; lead?: { strong?: string; text?: string }; paragraphs: string[]; facts?: { label: string; text: string }[]; diagram?: "ngfw" | "cloud"; diagramScroll?: boolean; image?: { src: string; alt: string; width: number; height: number; caption?: string } }) // diagramScroll: optional, below 1024px the diagram card stays inside the screen and scrolls sideways with its slim bar
   // Option, brand or comparison cards, optionally in titled groups
   | (Base & { type: "choices"; columns?: 2 | 3 | 4 | 5; photo?: boolean /* 16:9 photo cards with a plain number (BaaS) */; groups: { title?: string; items: Choice[] }[] })
   // Ticked list beside a navy table of what a quote is made of
@@ -358,7 +362,7 @@ export type Section =
   // plain: no outer box, larger photo and title (interactive display screen sizes); initial: the tab open on load (default 0)
   | (Base & { type: "typeTabs"; label: string; items: TypeTab[]; plain?: boolean; initial?: number })
   // Bordered cards with an icon beside a title and text (SideIconCards); columns 2 or 3
-  | (Base & { type: "sideCards"; columns?: 2 | 3; compact?: boolean; items: IconItem[] })
+  | (Base & { type: "sideCards"; columns?: 2 | 3; compact?: boolean; stackOnPhone?: boolean; items: IconItem[] }) // stackOnPhone: optional, icon above the title and text up to 430px
   // Numbered rows: title, why it matters and a "points to" pill (FactorRows)
   | (Base & { type: "factorRows"; items: { title: string; text: string; fit: string }[] })
   // Layer cards with a tag and depth bars, over a navy panel with zone pills beside a light panel (LayerCards)
@@ -414,6 +418,7 @@ export interface CyberSolutionPage {
     twitterTitle: string;
     twitterDescription: string;
   };
+  hideOverlayFrom?: number; // optional: hide the fade over the hero photo from this screen width up, in px (e.g. 1400); smaller screens keep it
   hero: {
     crumbs?: CrumbItem[]; // breadcrumb above the tag; leave href off the current page
     tag: string;
@@ -439,6 +444,7 @@ export interface CyberSolutionPage {
     formId: string;
     formTitle: string;
     formSub: string;
+    formSubAsParagraph?: boolean; // optional: formSub as a <p> under the form title instead of inside its <h3> (default off)
     select?: { name: string; label: string; options: (string | { label: string; value: string })[]; empty?: string }; // empty: blank first option, e.g. "Select an option"; leave off for a form without one (call center)
     engineer?: string; // who replies, in the line under the button (default "security engineer"), e.g. "network engineer"
     submit: string;
@@ -449,6 +455,7 @@ export interface CyberSolutionPage {
     narrowForm?: boolean; // optional: form card at most 542px wide, like the IT AMC page (BaaS)
     noImage?: boolean; // optional: photo layout on a plain white section, without the photo or its fade; default off
     steps?: { title: string; text: string }[];
+    ticks?: string[]; // photo layout, opt-in: ticked points under the text, in place of numbered steps
     fields?: EnquiryField[]; // more fields after the select, e.g. hosting
     messageLabel?: string;
     messagePlaceholder?: string;

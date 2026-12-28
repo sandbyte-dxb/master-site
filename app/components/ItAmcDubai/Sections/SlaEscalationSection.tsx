@@ -26,7 +26,7 @@ type SlaEscalationSectionProps = {
     disclaimer: string; // empty: no disclaimer line
     disclaimerLink?: { text: string; href: string }; // appended to the disclaimer
     disclaimerLinks?: { text: string; href: string; after?: string }[]; // more links after disclaimerLink, each followed by its "after" text
-    escalationHeader?: { tag: string; heading: string; subhead: string }; // optional: levels can show without it
+    escalationHeader?: { tag: string; heading: string; subhead: string; highlightLast?: number }; // highlightLast: words in the accent colour (default 2) // optional: levels can show without it
     // titleLinks: phrases in the title that link to another page, styled as plain heading text (SEO links)
     escalationLevels?: { id: string; level: string; role: string; title: string; description: string; titleLinks?: TextWithLinks["links"] }[];
   };
@@ -140,7 +140,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
                     </span>
                     )}
 
-                    <h3 className="  text-[22px] font-medium leading-[1.2] lg:leading-[1.59] text-primary">
+                    <h3 className=" pt-3 lg:pt-0 text-[22px] font-medium leading-[1.2] lg:leading-[1.59] text-primary">
                       {item.titleLinks ? <Linked value={{ text: item.title, links: item.titleLinks }} className="" /> : item.title}
                     </h3>
                     <p className="text-18  text-paragraph">
@@ -231,7 +231,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
               tag: escalationHeader.tag,
               heading: escalationHeader.heading,
               subhead: escalationHeader.subhead,
-              highlightLast: 2,
+              highlightLast: escalationHeader.highlightLast ?? 2,
             }}
             variant="subtitle"
             className="!pt-6"

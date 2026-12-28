@@ -16,7 +16,7 @@ import { faqHeaderData, bannerData, BusinessImpactData, elvOverviewData, techBra
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 const Index = () => (
   <>
-    <Banner bannerData={bannerData} descstyle="max-w-[56ch]" padding={'pt-[280px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[145.5px]'} />
+    <Banner bannerData={bannerData} descstyle="max-w-[56ch]" keypointBreaksFromMd keypointBulletsBelowXl padding={'pt-[280px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[145.5px]'} />
    <TechPartner headerData={partnersHeaderData} variant={'subtitle'} logo={clientLogoData} />
    <WhatweOffer sectionId="what-we-offer" data={offerData} gridcount='4' variant={'subtitleBorder'} subtitleClass='max-w-[120ch]' />
     <OverviewGrid data={elvOverviewData as OverviewData} variant={'subtitle'} subtitleClass="max-w-[133ch]" />

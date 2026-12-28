@@ -26,6 +26,9 @@ export interface FeatureItem {
   backgroundImage: string;
   mobbanner: string;
   imageAlt?: string; // optional alt for the photo (the phone image carries it); default empty, as before
+  // Opt-in, with imageAlt: the desktop photo (backgroundImage, 768px and up) is a real image with the same alt,
+  // in place of the CSS background. It looks the same (cover, right center). Default off: CSS background, no alt.
+  altOnDesktop?: boolean;
   tag: string;
   heading: string;
   highlightLast: number;
@@ -58,7 +61,7 @@ export interface FormField {
 export interface CallbackFormData {
   title: string;
   titleAs?: "h2" | "p"; // tag of the form title (default h2)
-  subtitle: string;
+  subtitle?: string; // optional: no line under the title when left out
   submitText: string;
   fields?: FormField[]; // defaults to name, email, phone, number of users
   userOptions?: string[]; // options for the default "Number of users" select
@@ -82,6 +85,11 @@ interface ctaProps {
   plain?: boolean;
   /** Error messages float below the field instead of reserving a line under every field */
   floatingErrors?: boolean;
+  /** Phones, opt-in: the photo at the top as a block of this height in px (e.g. 340), cropped to fill the width */
+  mobileImageHeight?: number;
+
+  /** Opt-in: show the photo only from lg (1024px) up; phones and tablets get the copy and form on white */
+  imageFromLg?: boolean;
 
   /** No longer used: the phone photo now always fades into the copy below it. Kept so existing pages still compile. */
   mobileImageFade?: boolean;
@@ -146,11 +154,15 @@ export default function FooterCtaWithForm({
   note,
   plain = false,
   floatingErrors = false,
+  mobileImageHeight,
   mobileImageFade = false,
+  imageFromLg = false,
   customSubmit = true,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
-  const fields = form ? form.fields ?? defaultFields(form.userOptions) : [];
+  // altOnDesktop (opt-in): the desktop photo as an <Image> with imageAlt instead of a CSS background
+  const desktopImg = !!(data.altOnDesktop && data.backgroundImage);
+  const fields =form ? form.fields ?? defaultFields(form.userOptions) : [];
   const [values, setValues] = useState<FormValues>(() => emptyValues(fields));
   const [submitting, setSubmitting] = useState(false);
   const [submitMessage, setSubmitMessage] = useState("");
@@ -234,9 +246,11 @@ export default function FooterCtaWithForm({
                 <FormTitle className="text-primary text-24  leading-[1.333] tracking-[-0.03em]">
                   {FormTitle === "h2" ? toTitleCase(form.title) : form.title}
                 </FormTitle>
-                <p className="mt-1 text-paragraph text-18 leading-[1.444]">
-                  {form.subtitle}
-                </p>
+                {form.subtitle && (
+                  <p className="mt-1 text-paragraph text-18 leading-[1.444]">
+                    {form.subtitle}
+                  </p>
+                )}
               </div>
 
               <div className={`mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-3 ${floatingErrors ? "gap-y-5" : "gap-y-4"}`}>
@@ -360,7 +374,7 @@ export default function FooterCtaWithForm({
             )}
             {extra && !extraAfterPoints && <div className={`text-18 text-paragraph ${descclass ?? ""} mt-4`}>{extra}</div>}
             {data.points && data.points.length > 0 && (
-              <ul className="mt-7 grid max-w-[640px] grid-cols-1 gap-x-8 gap-y-6 md:grid-cols-2">
+              <ul className="mt-7  max-w-[640px]   flex flex-col gap-4">
                 {data.points.map((item) => (
                   <li key={item} className="flex gap-4 text-18 text-paragraph">
                     <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" className="h-6 w-6 lg:h-8 lg:w-8 shrink-0 text-primary">
@@ -430,25 +444,50 @@ export default function FooterCtaWithForm({
         isMobile ? "bg-top " : "bg-right"
       }`}
       style={{
-        backgroundImage: isMobile || !data.backgroundImage ? "none" : `url('${data.backgroundImage}')`,
+        backgroundImage: isMobile || !data.backgroundImage || desktopImg || imageFromLg ? "none" : `url('${data.backgroundImage}')`,
         backgroundSize: "cover",
         backgroundPosition: "right center",
         backgroundRepeat: "no-repeat",
         backgroundColor: "#fff",
       }}
     >
+      {/* altOnDesktop: the desktop photo as a real image with its alt, behind the fades and the copy */}
+      {imageFromLg && data.backgroundImage && (
+        <Image
+          src={data.backgroundImage}
+          alt={data.altOnDesktop ? data.imageAlt ?? "" : ""}
+          fill
+          unoptimized
+          className="hidden object-cover object-[right_center] lg:block"
+        />
+      )}
+      {desktopImg && !imageFromLg && (
+        <Image
+          src={data.backgroundImage}
+          alt={data.imageAlt ?? ""}
+          fill
+          unoptimized
+          className="hidden object-cover object-[right_center] md:block"
+        />
+      )}
       {/* Phones: the photo as its own block at the top, fading into the white copy area below.
           It sits in the normal flow, so pages need no top padding to make room for it. */}
-      {data.mobbanner && (
+      {data.mobbanner && !imageFromLg && (
         <div className="relative w-full px-3 pt-3 md:hidden">
-          <Image
-            src={data.mobbanner}
-            alt={data.imageAlt ?? ""}
-            width={900}
-            height={900}
-            sizes="(max-width: 767px) 100vw, 1px"
-            className="h-auto w-full rounded-2xl"
-          />
+          {mobileImageHeight ? (
+            <div className="relative w-full overflow-hidden rounded-2xl" style={{ height: `${mobileImageHeight}px` }}>
+              <Image src={data.mobbanner} alt={data.imageAlt ?? ""} fill sizes="(max-width: 767px) 100vw, 1px" className="object-cover" />
+            </div>
+          ) : (
+            <Image
+              src={data.mobbanner}
+              alt={data.imageAlt ?? ""}
+              width={900}
+              height={900}
+              sizes="(max-width: 767px) 100vw, 1px"
+              className="h-auto w-full rounded-2xl"
+            />
+          )}
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-x-3 top-3 bottom-[-1px] bg-[linear-gradient(0deg,#fff_0%,#fff_3%,rgba(255,255,255,0.85)_12%,rgba(255,255,255,0.45)_24%,rgba(255,255,255,0.12)_34%,rgba(255,255,255,0)_42%)]"
@@ -456,16 +495,16 @@ export default function FooterCtaWithForm({
         </div>
       )}
 
-      <div className="hidden md:block absolute inset-0 bg-[linear-gradient(90deg,#fff_0%,#fff_38%,rgba(255,255,255,0.9)_48%,rgba(255,255,255,0.55)_60%,rgba(255,255,255,0.2)_70%,rgba(255,255,255,0)_80%)]" />
+      <div className={`hidden ${imageFromLg ? "lg:block" : "md:block"} absolute inset-0 bg-[linear-gradient(90deg,#fff_0%,#fff_38%,rgba(255,255,255,0.9)_48%,rgba(255,255,255,0.55)_60%,rgba(255,255,255,0.2)_70%,rgba(255,255,255,0)_80%)]`} />
 
-      <div className="hidden md:block 3xl:hidden absolute inset-x-0 bottom-0 h-[55%] bg-[linear-gradient(0deg,#fff_0%,rgba(255,255,255,0.82)_38%,rgba(255,255,255,0)_100%)]" />
+      <div className={`hidden ${imageFromLg ? "lg:block" : "md:block"} 3xl:hidden absolute inset-x-0 bottom-0 h-[55%] bg-[linear-gradient(0deg,#fff_0%,rgba(255,255,255,0.82)_38%,rgba(255,255,255,0)_100%)]`} />
 
 
       <div className="container relative z-10">
-        <div className="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-10 lg:gap-8 max-md:pb-5">
+        <div className="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-6 lg:gap-8 max-md:pb-5">
           {/* ───────── Left content ───────── */}
           <div
-            className={`${sectionspace} py-12 md:py-20 lg:py-52 max-md:!pt-2 relative xl:w-fit`}
+            className={`${sectionspace} py-12 md:py-20 lg:py-52 ${imageFromLg ? "max-md:!pt-8" : "max-md:!pt-2"} relative xl:w-fit`}
           >
             <div className="relative flex flex-col gap-6 2xl:gap-6">
               <div>
