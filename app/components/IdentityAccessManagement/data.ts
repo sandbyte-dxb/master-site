@@ -6,7 +6,7 @@ import type { CyberPageData } from "@/app/components/CyberServices/types";
 const data = fillPortfolio<CyberPageData>({
   slug: "identity-and-access-management-solutions",
   hero: {
-    tag: "IAM & MFA Solutions · Dubai, UAE · Since 2013",
+    tag: "IAM & MFA Solutions · Dubai & UAE · Since 2013",
     heading: "Identity & Access Management Solutions \n with MFA & SSO",
     highlightLast: 3,
     description: "GS IT deploys identity and access management, multi-factor authentication and single sign-on that verify every user across cloud and on-premises systems for businesses across the UAE.",
@@ -15,38 +15,38 @@ const data = fillPortfolio<CyberPageData>({
     mobbanner: "/assets/images/identity-and-access-management-solutions/iam-mob-banner.jpg",
     buttons: [
       {
-        text: "Book an Access Review",
+        text: "View IAM & MFA solutions",
         icon: "ArrowRight",
         bgButton: "bg-primary",
         dark: true,
-        href: "#ia-quote",
+        href: "#ia-solutions",
         hideUrl: true,
       },
       {
-        text: "View IAM & MFA Solutions",
+        text: "Book a consultation",
         icon: "ArrowRight",
         bgButton: "bg-white",
         dark: false,
-        href: "#ia-solutions",
+        href: "#ia-quote",
         hideUrl: true,
       },
     ],
     points: [
       {
-        value: "{years}+ Years",
-        desc: "Securing UAE Businesses",
+        value: "{years}+ years",
+        desc: "Securing UAE businesses",
       },
       {
         value: "MFA + SSO",
-        desc: "One Verified Sign-In",
+        desc: "One verified sign-in",
       },
       {
-        value: "Cloud & On-Prem",
-        desc: "Entra ID and Active Directory",
+        value: "Cloud & on-prem",
+        desc: "Entra ID & Active Directory",
       },
       {
-        value: "UAE-Wide",
-        desc: "On-Site Deployment Coverage",
+        value: "UAE-wide",
+        desc: "On-site deployment coverage",
       },
     ],
   },
@@ -61,10 +61,10 @@ const data = fillPortfolio<CyberPageData>({
         subhead: "",
       },
       paragraphs: [
-        "Identity and access management (IAM) is a set of policies and tools that confirms who each user is and controls which systems they can reach. Multi-factor authentication (MFA) adds a second check, such as an app approval or a security key, so a stolen password alone doesn’t open an account. Single sign-on (SSO) lets that one verified login carry across Microsoft 365, your ERP and your cloud apps. GS IT brings this discipline to businesses across Dubai and the wider UAE and makes sure every access request lines up with what a user is actually authorized to use.",
+        "Identity and access management (IAM) is a set of policies and tools that confirms who each user is and controls which systems they can reach. It uses multi-factor authentication (MFA) to help protect accounts when passwords are stolen, and single sign-on (SSO) to give staff easier access to Microsoft 365, cloud apps and supported systems such as your ERP. With these controls in place, GS IT helps businesses across the UAE protect sensitive systems while giving employees the access their roles require.",
       ],
       callout: {
-        text: "Our role is to design and configure identity and access management systems based on how your teams log in day to day. We survey your directories and applications, map roles to Active Directory groups, configure MFA and SSO policies, test them with a pilot group and hand over documented settings. That means connecting single sign-on and multi-factor authentication into one identity and access management system instead of a set of disconnected logins.",
+        text: "Our role is to design and configure identity and access management systems based on how your teams log in day to day. We survey your directories and applications, map roles to Active Directory groups, configure MFA and SSO policies, test them with a pilot group and hand over documented settings. Bringing single sign-on and multi-factor authentication into one identity and access management system makes daily sign-ins simpler for staff and gives your IT team clearer control over access.",
       },
       image: {
         src: "/assets/images/identity-and-access-management-solutions/iam-overview-sign-in.webp",
@@ -80,12 +80,12 @@ const data = fillPortfolio<CyberPageData>({
         tag: "The problem",
         heading: "The Risks of Skipping\nAccess Management",
         highlightLast: 2,
-        subhead: "Without structured identity and access management and MFA, small access gaps may turn into real exposure.",
+        subhead: "Without structured identity and access management, supported by MFA, small access gaps can go unnoticed and expose your business data to attackers.",
       },
       items: [
         {
           title: "Account Sprawl",
-          text: "Unused and orphaned accounts pile up quietly, and each one becomes a possible entry point.",
+          text: "Unused and orphaned accounts build up over time, and each one is a possible entry point.",
         },
         {
           title: "Password-Only Logins",
@@ -93,7 +93,7 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           title: "MFA Prompt Fatigue",
-          text: "Repeated fake push prompts wear users down until someone taps Approve just to stop the alerts.",
+          text: "Repeated fake push prompts can lead a user to approve one by mistake or out of frustration.",
         },
         {
           title: "Compliance Exposure",
@@ -101,11 +101,11 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           title: "Operational Drag",
-          text: "IT staff lose real hours each week resetting passwords and manually granting basic access.",
+          text: "Password resets and manual access requests take IT staff away from higher-value projects.",
         },
         {
           title: "Credential Theft",
-          text: "A single leaked password can open every system still tied to that one unmanaged login.",
+          text: "Passwords reused from an outside breach can give attackers a working login to your systems.",
         },
       ],
     },
@@ -115,15 +115,15 @@ const data = fillPortfolio<CyberPageData>({
       columns: 4,
       head: {
         tag: "IAM fundamentals",
-        heading: "The Four Pillars Behind\nEvery IAM System",
-        highlightLast: 3,
-        subhead: "Identity and access management in cyber security rests on four functions working together at all times.",
+        heading: "Core Functions\nof an IAM System",
+        highlightLast: 4,
+        subhead: "Identity and access management in cybersecurity brings together the functions that confirm who users are, control what they can reach and record what they do.",
       },
       items: [
         {
           icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><circle cx=\"9\" cy=\"11\" r=\"2.2\"/><path d=\"M5.5 16a3.5 3.5 0 0 1 7 0M14 10h4M14 13h3\"/>",
           title: "Identity Administration",
-          text: "Creates and retires digital identities as people join, change roles, or leave.",
+          text: "Creates, updates and retires digital identities as people join, change roles or leave.",
         },
         {
           icon: "Lock",
@@ -138,7 +138,7 @@ const data = fillPortfolio<CyberPageData>({
         {
           icon: "<path d=\"M7 3h8l4 4v14H7z\"/><path d=\"M15 3v4h4M10 12h6M10 16h6\"/>",
           title: "Auditing",
-          text: "Logs every access event so activity can be reviewed during audits or investigations.",
+          text: "Records access activity across connected systems for review during audits or investigations.",
         },
       ],
     },
@@ -147,9 +147,9 @@ const data = fillPortfolio<CyberPageData>({
       type: "factors",
       head: {
         tag: "MFA fundamentals",
-        heading: "The Three Factors Behind\nMulti-Factor Authentication",
-        highlightLast: 2,
-        subhead: "MFA asks for proof from at least two different categories, so one stolen secret isn’t enough.",
+        heading: "How Multi-Factor\nAuthentication Verifies Users",
+        highlightLast: 3,
+        subhead: "MFA confirms a user’s identity with at least two different types of proof, which helps protect an account if one of them is stolen.",
       },
       items: [
         {
@@ -172,7 +172,7 @@ const data = fillPortfolio<CyberPageData>({
           text: "A fingerprint or face scan, checked on the device itself and never sent to the server.",
         },
       ],
-      rule: "A second password or a security question is still the same factor, so it doesn’t count as MFA.",
+      rule: "Two checks of the same type, such as a password and a security question, don’t count as MFA because both rely on something the user knows.",
     },
     {
       id: "ia-methods",
@@ -181,10 +181,8 @@ const data = fillPortfolio<CyberPageData>({
         tag: "MFA methods & SSO",
         heading: "Multi-Factor Authentication\nMethods & Where SSO Fits",
         highlightLast: 5,
-        subhead: "SSO cuts the number of logins, and MFA makes the one login that remains much harder to fake.",
+        subhead: "Single sign-on (SSO) lets staff open their work apps with one login, managed through an identity provider such as Microsoft Entra ID. Because that login reaches every connected app over SAML 2.0 or OpenID Connect, it needs strong protection, and MFA provides it. Some MFA methods resist phishing better than others, which is why we choose the right one for each user based on their role and level of risk.",
       },
-      lede: "With SSO, users sign in once to an identity provider such as Microsoft Entra ID, which then vouches for them to each connected app over SAML 2.0 or OpenID Connect. That single login becomes the key to everything, so we always put MFA in front of it. Without MFA, SSO concentrates risk on one password. With weak MFA, it concentrates risk on one text message.",
-      caption: "MFA methods differ in how well they hold up against phishing. We match the method to the user and the risk:",
       label: "MFA methods compared by phishing resistance",
       columns: [
         "MFA method",
@@ -200,8 +198,8 @@ const data = fillPortfolio<CyberPageData>({
             text: "Low",
             tone: "low",
           },
-          detail: "Codes can be phished or redirected through a SIM swap",
-          use: "Fallback only",
+          detail: "Codes can be phished, and SMS codes can be redirected through a SIM swap",
+          use: "Temporary fallback while moving to a stronger method",
         },
         {
           method: "Authenticator app code (TOTP)",
@@ -221,7 +219,7 @@ const data = fillPortfolio<CyberPageData>({
             tone: "mid",
           },
           detail: "Blocks blind approvals, not real-time phishing proxies",
-          use: "Default for most staff",
+          use: "Where passkeys are not supported or practical",
         },
         {
           method: "Hardware OATH token",
@@ -241,11 +239,11 @@ const data = fillPortfolio<CyberPageData>({
             tone: "high",
           },
           detail: "A look-alike domain gets nothing it can reuse",
-          use: "Admins, finance teams & executives",
+          use: "Preferred for staff and privileged users",
         },
         {
           method: "Windows Hello for Business or certificate-based sign-in",
-          how: "The login is tied to the laptop’s TPM chip plus a PIN or biometric",
+          how: "The login uses a key or certificate stored on the device, plus a PIN or biometric",
           level: {
             text: "High",
             tone: "high",
@@ -261,33 +259,33 @@ const data = fillPortfolio<CyberPageData>({
         tag: "IAM & MFA solutions",
         heading: "Managing Digital Identities\n& System Access",
         highlightLast: 3,
-        subhead: "Identity and access management tools that secure sign-ins and close open access points every day.",
+        subhead: "Identity and access management tools help secure sign-ins and limit access to approved users.",
       },
       items: [
         {
           icon: "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 3v6M12 15v6M3 12h6M15 12h6\"/><circle cx=\"12\" cy=\"3\" r=\"1\"/><circle cx=\"12\" cy=\"21\" r=\"1\"/><circle cx=\"3\" cy=\"12\" r=\"1\"/><circle cx=\"21\" cy=\"12\" r=\"1\"/>",
           title: "Single Sign-On (SSO)",
-          text: "One login that carries a verified identity across every application without repeated sign-ins.",
+          text: "Signing in once opens the apps your staff use every day, saving them time and leaving fewer passwords to remember.",
         },
         {
           icon: "<rect x=\"3\" y=\"10\" width=\"10\" height=\"10\" rx=\"2\"/><path d=\"M5.5 10V8a2.5 2.5 0 0 1 5 0v2\"/><rect x=\"15\" y=\"4\" width=\"6\" height=\"11\" rx=\"1.5\"/><path d=\"M17.5 12.5h1\"/>",
           title: "Multi-Factor Authentication (MFA)",
-          text: "A second verification step beyond passwords that blocks access even after credentials leak.",
+          text: "Extra proof at sign-in, such as an app approval, helps keep accounts safe even if a password is stolen.",
         },
         {
           icon: "<circle cx=\"9\" cy=\"9\" r=\"4\"/><path d=\"M3 21v-1a6 6 0 0 1 9-5.2\"/><circle cx=\"18\" cy=\"15\" r=\"2.5\"/><path d=\"M18 17.5V22M18 20h2\"/>",
           title: "Phishing-Resistant & Passwordless MFA",
-          text: "FIDO2 security keys, passkeys and Windows Hello tie each login to the real site, so phishing pages fail.",
+          text: "FIDO2 security keys, passkeys and Windows Hello work only with the genuine service, which helps block fake login pages.",
         },
         {
           icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"1.5\"/><path d=\"M8 20h8M12 16v4\"/><path d=\"M9.5 10.5V9a2.5 2.5 0 0 1 5 0v1.5\"/><rect x=\"9\" y=\"10.5\" width=\"6\" height=\"3.5\" rx=\".8\"/>",
           title: "MFA for VPN, RDP & Legacy Apps",
-          text: "RADIUS and agent-based connectors add MFA to VPN gateways, RDP servers and older apps without SAML support.",
+          text: "Your VPN, remote desktops and older business apps gain MFA protection, often without the cost of replacing them.",
         },
         {
           icon: "<path d=\"M4 6h10M4 12h7M4 18h10\"/><circle cx=\"17\" cy=\"6\" r=\"2\"/><circle cx=\"14\" cy=\"12\" r=\"2\"/><circle cx=\"17\" cy=\"18\" r=\"2\"/>",
           title: "Conditional Access Policies",
-          text: "Sign-in rules weigh user, device health and location before allowing access or asking for another factor.",
+          text: "Trusted users on secure devices get fewer prompts, while unfamiliar locations or devices trigger another check.",
         },
         {
           icon: "<path d=\"M3 12a9 9 0 1 0 3-6.7L3 8\"/><path d=\"M3 3v5h5\"/><path d=\"M12 8v4l3 2\"/>",
@@ -297,27 +295,27 @@ const data = fillPortfolio<CyberPageData>({
         {
           icon: "<path d=\"M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6z\"/>",
           title: "Identity Governance",
-          text: "Rules that decide who gets access to what and pull that access back the moment a role changes.",
+          text: "As responsibilities change, access rules update what people can open and lower the risk of leftover permissions.",
         },
         {
           icon: "Network",
           title: "Directory Services & Hybrid Identity",
-          text: "A central directory that every application checks before granting entry, synced between Active Directory and Entra ID.",
+          text: "Active Directory and Entra ID stay in sync, giving staff the same account for office systems and cloud applications.",
         },
         {
           icon: "Globe",
           title: "Customer Identity Management",
-          text: "Customer identity and access management for logins on client portals and public-facing apps.",
+          text: "Customer identity and access management gives clients a simple, secure login to portals and public apps.",
         },
       ],
-      note: "Admin password vaulting, session recording and just-in-time admin rights are covered on our Privileged Access Management (PAM) page. VPN and ZTNA design is covered on our Secure Remote Access page.",
+      note: "To protect admin accounts with password vaulting, session recording and just-in-time admin rights, explore Privileged Access Management (PAM). For VPN and ZTNA design, see Secure Remote Access.",
       noteLinks: [
         {
-          text: "Privileged Access Management (PAM) page",
+          text: "Privileged Access Management (PAM)",
           href: "/privileged-access-management-dubai",
         },
         {
-          text: "Secure Remote Access page",
+          text: "Secure Remote Access",
           href: "/secure-remote-access-dubai",
         },
       ],
@@ -329,45 +327,45 @@ const data = fillPortfolio<CyberPageData>({
       tint: true,
       head: {
         tag: "Core capabilities",
-        heading: "Technologies Determining\nAccess Decisions",
-        highlightLast: 2,
-        subhead: "Every approved login has already passed through several of these checks in the background.",
+        heading: "The Technology Behind\nSecure Access Decisions",
+        highlightLast: 3,
+        subhead: "These technologies work together to decide who gets access, apply your security policies at sign-in and keep a clear record of the outcome.",
       },
       items: [
         {
           icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M7 9h4M7 13h10M7 16h6\"/><circle cx=\"16\" cy=\"9\" r=\"1.5\"/>",
           title: "Role-Based Access Control",
-          text: "System access links directly to an employee’s job title for cleaner management.",
+          text: "System access follows the role assigned to each employee, which keeps permissions easier to manage.",
         },
         {
           icon: "<path d=\"M4 7h16M4 12h16M4 17h16\"/><circle cx=\"8\" cy=\"7\" r=\"2\" fill=\"#fff\"/><circle cx=\"15\" cy=\"12\" r=\"2\" fill=\"#fff\"/><circle cx=\"10\" cy=\"17\" r=\"2\" fill=\"#fff\"/>",
           title: "Attribute-Based Access Control",
-          text: "Entry decisions evaluate live variables like department, device type, or location at every sign-in.",
+          text: "Entry decisions evaluate live variables like department, device type or location at every sign-in.",
         },
         {
           icon: "Zap",
           title: "Adaptive Authentication",
-          text: "Login checks tighten automatically when a request looks unusual, such as a new country or an unmanaged device.",
+          text: "Login checks tighten when a request looks unusual, based on the risk and device signals your license supports.",
         },
         {
           icon: "<path d=\"M20 11a8 8 0 0 0-14.3-4.5L4 8\"/><path d=\"M4 3v5h5\"/><path d=\"M4 13a8 8 0 0 0 14.3 4.5L20 16\"/><path d=\"M20 21v-5h-5\"/>",
           title: "Automated Provisioning",
-          text: "HR updates trigger account creation or removal through SCIM, the standard user-sync protocol for cloud apps.",
+          text: "HR updates trigger account changes, and SCIM, the standard user-sync protocol, carries them to connected cloud apps.",
         },
         {
           icon: "Link",
           title: "SAML & OpenID Connect Federation",
-          text: "SAML 2.0 and OpenID Connect carry one verified login to Microsoft 365, ERP and SaaS apps.",
+          text: "Standard protocols let business apps trust your identity provider without storing separate passwords.",
         },
         {
           icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M7 10h2v4M12 10h2.5v2H12v2h2.5M18 10h-1.5v4H18M16.5 12H18\"/>",
           title: "Number Matching for Push MFA",
-          text: "Push prompts show a code the user must enter, which blocks blind approvals of fake prompts.",
+          text: "Users enter the number shown on screen, which helps prevent accidental approval of fake prompts.",
         },
         {
           icon: "Ban",
           title: "Legacy Authentication Blocking",
-          text: "Older protocols like POP, IMAP and basic SMTP skip MFA, so policy blocks them after cutover.",
+          text: "Older apps that sign in with only a username and password bypass MFA, so policy blocks them after cutover.",
         },
         {
           icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 9h18M7 13l2 2-2 2M12 17h5\"/>",
@@ -377,7 +375,7 @@ const data = fillPortfolio<CyberPageData>({
         {
           icon: "<path d=\"M7 3h8l4 4v14H7z\"/><path d=\"M15 3v4h4M10 12h6M10 16h6\"/>",
           title: "Sign-In Audit Logs",
-          text: "Every sign-in, MFA challenge and policy decision gets logged with user, device, location and result.",
+          text: "The platform logs sign-ins, MFA challenges and policy decisions with user, device, location and result.",
         },
       ],
     },
@@ -388,7 +386,7 @@ const data = fillPortfolio<CyberPageData>({
         tag: "Our approach",
         heading: "How We Roll Out\nIAM, MFA & SSO",
         highlightLast: 4,
-        subhead: "Policies get designed and tested on a pilot group before any user gets blocked or any new license is bought.",
+        subhead: "Policies are designed around your current setup and tested on a pilot group before they apply to all staff.",
       },
       items: [
         {
@@ -399,27 +397,27 @@ const data = fillPortfolio<CyberPageData>({
         {
           number: "02",
           title: "Design",
-          description: "We set roles, Conditional Access rules, MFA methods and break-glass emergency accounts on paper, then agree them with you.",
+          description: "Our design sets out roles, Conditional Access rules, MFA methods and break-glass emergency accounts for your approval.",
         },
         {
           number: "03",
           title: "Pilot",
-          description: "IT and a small user group run the new sign-in flow first, so problems surface before company-wide rollout.",
+          description: "Conditional Access runs in report-only mode while IT and a small user group test the new sign-in flow.",
         },
         {
           number: "04",
           title: "Enforce",
-          description: "MFA and SSO switch on in waves, usually outside business hours, with report-only mode before enforcement.",
+          description: "MFA and SSO switch on in waves, usually outside business hours.",
         },
         {
           number: "05",
           title: "Handover",
-          description: "We test joiner, mover and leaver flows, then hand over policy documentation and admin runbooks.",
+          description: "After testing access for new hires, role changes and departures, our engineers walk your team through the completed setup.",
         },
         {
           number: "06",
           title: "Support",
-          description: "Ongoing policy changes and monitoring continue only under an AMC or managed services contract.",
+          description: "Ongoing policy changes and monitoring are available under a managed services contract, or under an AMC where agreed in scope.",
         },
       ],
     },
@@ -435,9 +433,9 @@ const data = fillPortfolio<CyberPageData>({
       cards: [
         {
           icon: "<circle cx=\"8\" cy=\"15\" r=\"4\"/><path d=\"m10.8 12.2 8.2-8.2M16 7l2 2M14 9l2 2\"/>",
-          title: "What you own",
+          title: "What You Own",
           checks: [
-            "The identity platform tenant and its admin accounts",
+            "The identity platform and its admin accounts",
             "License subscriptions for Microsoft, Fortinet or Cisco Duo",
             "Policy documentation, role maps and admin runbooks",
             "Break-glass account credentials, held by your named owners",
@@ -445,8 +443,8 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           icon: "ShieldCheck",
-          title: "What we manage",
-          badge: "AMC or managed services only",
+          title: "What We Manage",
+          badge: "Managed services, or AMC by scope",
           dark: true,
           checks: [
             "Policy changes as roles and applications change",
@@ -479,7 +477,7 @@ const data = fillPortfolio<CyberPageData>({
           title: "Microsoft Entra ID",
           blocks: [
             {
-              text: "SSO, Conditional Access and passwordless sign-in for businesses already running on Microsoft 365.",
+              text: "SSO, Conditional Access and passwordless sign-in for Microsoft 365, plus External ID for customers.",
             },
           ],
         },
@@ -529,7 +527,7 @@ const data = fillPortfolio<CyberPageData>({
           text: "Still Sending\nMFA Codes by SMS?",
           highlightLast: 4,
         },
-        text: "We review your current sign-in methods and show which accounts still rely on a password or a text message alone. You get a written plan before any license is bought.",
+        text: "Our access review identifies accounts protected only by a password or an SMS code and gives you a written plan with clear priorities for moving them to stronger MFA.",
         buttons: [
           {
             text: "Book an Access Review",
@@ -548,7 +546,7 @@ const data = fillPortfolio<CyberPageData>({
         tag: "Why choose us",
         heading: "Securing Identity & Access\nAcross Your Enterprise",
         highlightLast: 3,
-        subhead: "What shapes our identity and access management approach for businesses operating across the UAE.",
+        subhead: "Businesses across the UAE trust GS IT to strengthen identity and access management with careful planning, practical platform advice and engineers who understand local requirements.",
       },
       lead: {
         icon: "<circle cx=\"12\" cy=\"9\" r=\"6\"/><path d=\"m8.5 14-1.5 7 5-3 5 3-1.5-7\"/>",
@@ -560,22 +558,22 @@ const data = fillPortfolio<CyberPageData>({
         {
           icon: "Zap",
           title: "Rollouts Without Disruption",
-          text: "We deploy behind the scenes, testing policies in report-only mode before any user gets blocked.",
+          text: "Checking policies against real sign-ins first lowers the risk of lockouts when changes go live.",
         },
         {
           icon: "<path d=\"M12 3v18M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z\"/>",
-          title: "Vendor-Neutral Integrations",
-          text: "We recommend the platform that fits your directory and licenses, not the one that suits our margin.",
+          title: "Recommendations Based on Your Setup",
+          text: "The systems and licenses you already own guide our advice, helping you avoid extra spending.",
         },
         {
           icon: "<path d=\"M7 3h8l4 4v14H7z\"/><path d=\"M15 3v4h4M10 12h6M10 16h6\"/>",
           title: "Compliance-Aware Services",
-          text: "Access policies and logs get mapped to UAE data protection rules and the controls your auditors check.",
+          text: "Access policies and logs support UAE data protection rules and the controls auditors check.",
         },
         {
           icon: "Network",
           title: "Access Scoped to Your Structure",
-          text: "We align user access rights with real-world internal reporting lines and daily duties.",
+          text: "Staff receive access that matches your reporting lines and their daily responsibilities.",
         },
       ],
     },
@@ -591,45 +589,45 @@ const data = fillPortfolio<CyberPageData>({
       items: [
         {
           question: "SSO or MFA: which does a business need first?",
-          answer: "Most businesses need both SSO and MFA, because SSO reduces how many passwords people use while MFA makes each sign-in harder to fake. If IT spends hours each week on password resets across many SaaS apps, SSO usually brings the quickest relief. If email or VPN accounts face the internet with passwords only, MFA should come first. SSO without MFA carries real risk, since one stolen password then opens every connected app. We usually switch on MFA for Microsoft 365 and remote access in the first phase, then add SSO apps in waves.",
+          answer: "Most businesses need both SSO and MFA, because SSO reduces how many passwords people use while MFA adds a second check to each sign-in. If IT spends hours each week on password resets across many SaaS apps, SSO usually brings the quickest relief. If email or VPN accounts face the internet with passwords only, MFA should come first. SSO without MFA carries real risk, since one stolen password then opens every connected app. We usually switch on MFA for Microsoft 365 and remote access in the first phase, then add SSO apps in waves.",
           links: [
             { text: "Microsoft 365", href: "/microsoft-365" },
             { text: "remote access", href: "/secure-remote-access-dubai" },
           ],
         },
         {
-          question: "How much does an identity & access management system cost for a UAE business?",
-          answer: "Most of the cost of an identity and access management system comes from the number of users, the licensing platform and the number of applications to connect. A small business connecting a handful of cloud applications pays far less than an enterprise managing hundreds of internal systems. Licensing matters early: Conditional Access in Microsoft Entra ID needs P1 licenses, which Microsoft 365 Business Premium already includes. Hardware security keys or tokens add a one-time cost per user when the design calls for them. GS IT gives a fixed project scope only after the initial access review, because that review shows what you already own.",
+          question: "How much does an identity and access management system cost for a UAE business?",
+          answer: "The cost of an identity and access management system depends on your user count, licensing platform and the number of applications to connect. Existing licenses can lower the cost, as Microsoft 365 Business Premium already includes the P1 licenses that Conditional Access in Microsoft Entra ID needs, while risk-based policies require P2. Hardware security keys or tokens are a one-time cost per user, and GS IT confirms a fixed project scope after the initial access review.",
           links: [
-            { text: "Microsoft Entra ID", href: "/microsoft-entra" },
             { text: "Microsoft 365 Business Premium", href: "/microsoft-365-pricing-plans" },
+            { text: "Microsoft Entra ID", href: "/microsoft-entra" },
           ],
         },
         {
-          question: "How long does an IAM & MFA rollout take?",
-          answer: "Most IAM and MFA rollouts for a mid-size business take three to six weeks from discovery through to go-live. Timeframes stretch or shrink depending on how many applications and directories need to connect to the new identity platform. Discovery and policy design happen first, so the system gets configured around real roles before enforcement begins. MFA goes live in waves, with a pilot group and report-only mode before every user gets prompted. Businesses with a simpler environment often move through the process faster than this average.",
+          question: "How long does an IAM and MFA rollout take?",
+          answer: "An IAM and MFA rollout for a mid-size business typically takes three to six weeks, with simpler environments often finishing sooner and larger numbers of applications or directories adding time. Discovery and policy design come first, followed by a pilot group and report-only testing before MFA goes live in waves.",
         },
         {
           question: "Is SMS still safe to use for MFA?",
-          answer: "No, SMS codes are the weakest MFA option, though they still beat a password alone. Text-message codes can be captured on a fake login page or redirected to an attacker’s phone through a SIM swap. The Central Bank of the UAE (CBUAE) Notice 2025/3057 required licensed financial institutions to phase out SMS and email OTP for customer authentication by March 31, 2026. For staff logins, we set authenticator app push with number matching as the default and keep SMS only as a fallback for users with no other option. Admins and finance teams get FIDO2 security keys or passkeys, which a look-alike site can’t reuse.",
+          answer: "SMS is no longer the safest choice for MFA, although it still protects accounts better than a password alone. Attackers can trick users into sharing text-message codes or take over the phone number that receives them. The Central Bank of the UAE (CBUAE) required licensed financial institutions to phase out SMS and email OTP for customer authentication by March 31, 2026, under Notice 2025/3057, and Microsoft plans to begin retiring its built-in SMS codes for Entra ID on February 1, 2027. For staff and privileged users, we recommend passkeys or FIDO2 security keys, with number matching in an authenticator app where passkeys are not supported or practical.",
         },
         {
           question: "What if some staff can’t use a smartphone for MFA?",
-          answer: "Most businesses cover staff without a smartphone with a hardware token or a FIDO2 security key. Hardware OATH tokens show a rotating code on a small keyring device, and both FortiToken and Microsoft Entra ID support them. FIDO2 keys plug into a USB port or tap over NFC and work without a phone at all. On managed company laptops, Windows Hello for Business uses the laptop’s own TPM chip with a PIN or fingerprint. Shared kiosks and front-desk PCs need their own policy, which we agree during the design step, because tokens add a one-time cost per user.",
+          answer: "Staff without a smartphone can use a hardware token or a FIDO2 security key, which plugs into a USB port or connects over NFC. Hardware OATH tokens show a changing code on a small keyring device and work with both FortiAuthenticator and Microsoft Entra ID. On managed company laptops, Windows Hello for Business offers another option with a PIN or fingerprint, while shared kiosks and front-desk PCs need their own policy because several people use the same device.",
         },
         {
           question: "Is MFA required for compliance in the UAE?",
-          answer: "No, UAE law doesn’t name MFA as a requirement for every private business, but the frameworks that apply to regulated sectors expect strong authentication and clear access records. UAE Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (PDPL) requires appropriate technical and organizational security measures, and MFA with access logs is one of the most direct ways to show them. The UAE Information Assurance Regulation, issued through TDRA, has an access control family (T5) for government entities and critical infrastructure operators. Dubai Government entities and critical non-government entities follow the Dubai Electronic Security Center (DESC) Information Security Regulation, which has its own access management domain. DIFC and ADGM free zones have separate data protection laws, so we check which rules apply to you before designing policies.",
+          answer: "No single UAE law requires MFA for every private business, but rules for certain regulated sectors expect or require strong authentication and clear access records. UAE Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (PDPL) requires appropriate technical and organizational security measures, which MFA and access logs help demonstrate. Government entities and critical infrastructure operators also follow access control requirements in the UAE Information Assurance (IA) Standard, while Dubai Government entities and critical non-government entities follow the Dubai Electronic Security Center (DESC) Information Security Regulation. Businesses in the DIFC and ADGM free zones have separate data protection laws, and we confirm which rules apply to you before designing policies.",
         },
         {
-          question: "Can we keep our existing Active Directory, tokens & firewalls?",
-          answer: "Yes, most existing Active Directory domains stay in place and become the source of identity for the new platform. We sync Active Directory to Microsoft Entra ID or connect it to FortiAuthenticator over LDAP, so users keep their current usernames. Existing hardware tokens can carry over if they support the OATH TOTP or HOTP standard and the new platform accepts them. FortiGate firewalls already in place can send VPN and admin logins for MFA over RADIUS or SAML. We check directory health, firmware versions and current license terms first, because outdated firmware sometimes blocks the integration.",
+          question: "Can we keep our existing Active Directory, tokens and firewalls?",
+          answer: "You can keep most Active Directory domains, tokens and FortiGate firewalls and connect them to the new platform. Active Directory syncs to Microsoft Entra ID or links to FortiAuthenticator over LDAP, and most users keep their current usernames. Hardware tokens carry over when the platform supports their standard, such as OATH TOTP for Microsoft Entra ID, and their setup keys are available. We check firmware versions and license terms early to identify anything that needs updating.",
           links: [
             { text: "FortiGate firewalls", href: "/fortinet-partner-in-dubai" },
           ],
         },
         {
-          question: "Does MFA work with VPN, RDP & older applications?",
+          question: "Does MFA work with VPN, RDP and older applications?",
           answer: "It can, if the VPN gateway, server or application supports RADIUS, SAML or an MFA agent. Most current firewall VPNs, including FortiGate, accept MFA through RADIUS or SAML without replacing the firewall. RDP and Windows logons get MFA through an agent such as Cisco Duo for Windows Logon, while the Microsoft Entra NPS extension adds it to RADIUS-based VPNs and RD Gateway. Older applications that only accept a plain username and password may need an application proxy or an upgrade before MFA can apply.",
           links: [
             { text: "VPN gateway", href: "/secure-remote-access-dubai" },
@@ -638,7 +636,7 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           question: "Does an IAM system replace a firewall or antivirus software?",
-          answer: "No, an IAM system works alongside a firewall and antivirus software rather than replacing them. A firewall and antivirus software defend the network and devices against outside threats before they get in. Identity and access management instead controls what happens when someone signs in with valid credentials, including stolen ones. MFA on Microsoft 365 and the VPN means a phished password isn’t enough on its own, even when the firewall sees nothing unusual. Since many breaches now involve stolen or misused accounts rather than external attacks alone, these layers work best together.",
+          answer: "No, an IAM system complements your firewall and antivirus software, and your business still needs all three. Firewalls filter network traffic and antivirus software blocks threats on devices, while identity and access management controls who can sign in and what they can open. MFA adds protection where the other tools may see nothing unusual, such as a login with a stolen password.",
           links: [
             { text: "firewall", href: "/next-generation-firewall" },
             { text: "antivirus software", href: "/endpoint-security" },
@@ -646,7 +644,7 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           question: "Does GS IT manage the IAM system after deployment is complete?",
-          answer: "Yes, GS IT manages the IAM system after deployment, but only for clients under a managed services or AMC contract. A standard deployment project ends with a tested handover and full documentation, including Conditional Access policies, role maps and break-glass account procedures. Businesses without an ongoing contract manage day-to-day policy changes internally using this documentation. Clients who want continued support can add one of our AMC support plans at any stage.",
+          answer: "Yes, GS IT manages the IAM system after deployment for clients under a managed services contract, or under an AMC where agreed in scope. A standard deployment project closes with full documentation, including Conditional Access policies, role maps and break-glass account procedures. Businesses without an ongoing contract manage day-to-day policy changes internally using this documentation. Clients who want continued support can add one of our AMC support plans at any stage.",
           links: [
             { text: "managed services", href: "/managed-it-services-dubai" },
             {
@@ -662,15 +660,15 @@ const data = fillPortfolio<CyberPageData>({
     id: "ia-quote",
     image: "/assets/images/identity-and-access-management-solutions/iam-hero-key-cabinet.webp",
     narrowForm: true,
-    tag: "",
-    heading: "Book an\nAccess Review",
-    highlightLast: 2,
+    tag: "Get Started",
+    heading: "Strengthen Your Sign-Ins\nwith an Access Review",
+    highlightLast: 4,
     lead: "",
     steps: [
-      "Full Identity & Access Review",
-      "Clear Policy Recommendation",
-      "Transparent Project Scope",
-      "Fast Response from Local Engineers",
+      "Full identity and access review",
+      "Clear policy recommendation",
+      "Transparent project scope",
+      "Fast response from local engineers",
     ],
     contacts: [
       {
@@ -682,8 +680,8 @@ const data = fillPortfolio<CyberPageData>({
         text: "hello@gs-it.ae",
       },
     ],
-    formTitle: "Book an Access Review",
-    formSub: "Tell us how your teams sign in today and we’ll come back with a written plan.",
+    formTitle: "Request an IAM & MFA Consultation",
+    formSub: "Tell us how your teams sign in today and what you would like to improve.",
     select: {
       name: "Service",
       label: "What do you need?",
@@ -699,7 +697,7 @@ const data = fillPortfolio<CyberPageData>({
     },
     messageLabel: "Tell us about your environment",
     messagePlaceholder: "About 150 users, Microsoft 365 Business Premium, FortiGate VPN, SMS codes today…",
-    submit: "Book an Access Review",
+    submit: "Submit request",
   },
 });
 
