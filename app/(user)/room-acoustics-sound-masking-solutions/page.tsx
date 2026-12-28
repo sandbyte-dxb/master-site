@@ -4,6 +4,7 @@ import { canonicalUrl } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import rawData from "@/app/components/RoomAcousticsSoundMasking/data.json";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
+import { roomAcousticsServiceJsonLd } from "@/app/components/RoomAcousticsSoundMasking/service";
 
 export const metadata: Metadata = {
   alternates: {
@@ -27,6 +28,8 @@ const page = () => {
           ),
         }}
       />
+      {/* Service schema from the "Service and OfferCatalog schema code - 8 pages - 27 Dec" doc, offers read from the visible cards */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: roomAcousticsServiceJsonLd() }} />
       <Index />
     </>
   );

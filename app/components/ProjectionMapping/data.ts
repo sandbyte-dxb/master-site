@@ -7,6 +7,7 @@ export const bannerData = {
   description: "From architectural facades to indoor environments, GS IT deploys frame-synced projection setups with specialized optics and media control across the UAE.",
   backgroundImage: "/assets/images/projection-mapping/banner.jpeg",
   mobbanner: "/assets/images/projection-mapping/mob-banner.jpg",
+  backgroundImageAlt: "Modern building at night with a colorful tree-branch projection mapped across its facade",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "Of AV delivery across \n the UAE" },
     { value: "Survey Led", desc: "Brightness set before quoting" },
@@ -19,14 +20,15 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/",
+      href: "#solutions",
+      hideUrl: true,
     },
     {
       text: "Talk to an expert",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary md:bg-transparent border md:border-white", // phones: light banner, so a solid blue button
       dark: true,
-      href: "/",
+      href: "/contact-it-services-dubai",
     },
   ],
 };
@@ -35,7 +37,7 @@ export const bannerData = {
   heading: "Dynamic Visual Narratives \n through Projection Mapping",
   highlightLast: 3 ,
   subhead:
-    "GS IT integrates specialized projection mapping solutions to transform physical structures into dynamic visual environments.",
+    "Projection mapping uses calibrated projectors to fit video onto the exact shape of a building, object or room, so the surface itself becomes the display. GS IT integrates specialized projection mapping solutions to transform physical structures into dynamic visual environments across Dubai and the UAE.",
  items: [
   {
     type: "card",
@@ -52,11 +54,13 @@ export const bannerData = {
   {
     type: "image",
     image: "/assets/images/projection-mapping/overview1.jpeg",
+    alt: "Wide-lens projector on a stand at an outdoor white-themed event setup",
     title: "",
   },
   {
     type: "image",
     image: "/assets/images/projection-mapping/overview2.jpeg",
+    alt: "Historic building facade at night covered by a gold and blue projection mapping animation",
     title: "",
   },
   {
@@ -77,7 +81,7 @@ export const whyChooseUsData = {
   tag: "WHY CHOOSE US",
   heading: "End-to-End \n Visual Engineering & System Reliability",
   highlightLast: 5,
-  subhead: `GS IT backs every projection installation with validated optical optics, authorized supply routes, and ongoing maintenance.`,
+  subhead: `GS IT backs every projection installation with validated lens calculations, authorized supply routes, and ongoing maintenance.`,
   points: [
     {
       title: "Optical Throw Validation",
@@ -114,7 +118,7 @@ export const throwDistanceData = {
   subhead:
     "Precise throw distance metrics guide lens selection based on available venue space and image dimensions.",
  tablecolumn: [
-  { key: "key1", label: "Priority" },
+  { key: "key1", label: "Lens Type" },
   { key: "key2", label: "Throw Ratio" },
   { key: "key3", label: "Distance for 6 m Wide Image" },
   { key: "key4", label: "Distance for 20 m Wide Image" },
@@ -161,7 +165,8 @@ cta: {
   title: "Not sure your site has the distance for the surface you want to cover?",
   description:"Connect with us to share the mounting positions you have, and we will get back the right lens options.",
   button:'Book a consultation',
-  background:"bg-[#F5F9FC]", 
+  href: "/contact-it-services-dubai",
+  background:"bg-[#F5F9FC]",
 }
 };
 
@@ -171,12 +176,11 @@ export const partnersHeaderData = {
   highlightLast: 1,
 }
 export const partnerslogoData = [
-  { src: "/assets/images/projection-mapping/partner1.svg", alt: "" },
-  { src: "/assets/images/projection-mapping/partner2.svg", alt: "" },
-  { src: "/assets/images/projection-mapping/partner3.svg", alt: "" },
-  { src: "/assets/images/projection-mapping/partner4.svg", alt: "" },
-  { src: "/assets/images/projection-mapping/partner5.svg", alt: "" },  
-  { src: "/assets/images/projection-mapping/partner5.svg", alt: "" },  
+  { src: "/assets/images/projection-mapping/partner1.svg", alt: "Polywall" },
+  { src: "/assets/images/projection-mapping/partner2.svg", alt: "Logitech" },
+  { src: "/assets/images/projection-mapping/partner3.svg", alt: "Barco" },
+  { src: "/assets/images/projection-mapping/partner4.svg", alt: "Poly" },
+  { src: "/assets/images/projection-mapping/partner5.svg", alt: "VuWall" },
 ];
 
 
@@ -191,7 +195,8 @@ export const recomData = {
   highlightLast: 10,
   description: "Speak with our display engineers to outline optical positioning, power needs, and media server requirements.",
 
-  cta: "Book a consultaton ",
+  cta: "Book a consultation",
+  ctaHref: "/contact-it-services-dubai",
 };
 
  
@@ -200,7 +205,7 @@ export const recomData = {
  
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Common Questions about \n Projection Solutions ",
+  heading: "Common Questions about \n Projection Mapping",
   highlightLast: 6,
   faqData: [
   {
@@ -238,10 +243,11 @@ export const faqHeaderData = {
   {
     question: "Do you support the system after handover?",
     answer: "Support after handover runs under an AMC agreement. Without AMC in place, we do not carry out ongoing monitoring or scheduled servicing on the installation. Manufacturer warranty on the hardware continues either way through the supply channel. Clients running a permanent immersive projection space usually take the AMC route.",
+    links: [{ text: "AMC agreement", href: "/av-annual-maintenance-contract" }],
   },
   {
     question: "Which projector ranges does GS IT supply for mapping work?",
-    answer: "We hold authorised partnerships with seven projector manufacturers covering installation and rental and simulation ranges. That spread lets us match a brief to laser units in the mid brightness class for interiors or to high output models for facade work. As a projection mapping company in UAE we recommend the range after the survey and not before it.",
+    answer: "We hold authorized partnerships with seven projector manufacturers covering installation and rental and simulation ranges. That spread lets us match a brief to laser units in the mid brightness class for interiors or to high output models for facade work. As a projection mapping company in UAE we recommend the range after the survey and not before it.",
   },
 ],
 };
@@ -275,6 +281,7 @@ export const WifiServicesData = {
     image: "/assets/images/projection-mapping/solutions4.jpeg",
     title: "Immersive Room Projection",
     description: "Perimeter wall and floor coverage surrounds viewers in a unified visual space.",
+    href: "/immersive-room-av-solutions",
   },
   {
     image: "/assets/images/projection-mapping/solutions5.jpeg",
@@ -341,7 +348,7 @@ export const IndustriesHeaderData = {
   industryCTA: {
     title: "Your Environment",
     description: "Unique layout? We customize projection mapping to any site in the UAE.",
-    href: "/",
+    href: "/contact-it-services-dubai",
   },
 };
 export const postdevelopmentData = {

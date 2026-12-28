@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { canonicalUrl, siteRobots } from "@/app/components/common/site";
-import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
 import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { bannerData, faqHeaderData } from "./data";
+import { bannerData, faqHeaderData, scopeData } from "./data";
 
 // SEO for /remote-it-support-dubai, from the handoff's <head> and schema: meta, OG/Twitter and JSON-LD.
 // Page URLs and @ids on the live domain (canonicalUrl). No BreadcrumbList: the handoff leaves it out.
@@ -41,21 +41,38 @@ export async function remoteItSupportMetadata(): Promise<Metadata> {
   };
 }
 
+// Cards in the "Remote IT Services, Under One Contract" section that describe contract terms, not a service
+// (the doc leaves them out of the catalog).
+const NOT_A_SERVICE = ["SLA and Service Management"];
+
 // Service, then the FAQPage with its questions from the visible FAQ
 const blocks: Record<string, unknown>[] = [
-  {
-    "@type": "Service",
-    "@id": `${URL}#service`,
-    name: "Remote IT Support AMC",
-    serviceType: "Remote IT support",
-    description: DESCRIPTION,
-    url: URL,
-    provider: businessRef,
-    areaServed: [
-      { "@type": "City", name: "Dubai" },
-      { "@type": "Country", name: "United Arab Emirates" },
-    ],
-  },
+  // Service schema from the "Service and OfferCatalog schema code - 8 pages - 27 Dec" doc (replaces the page's earlier
+  // Service block). Catalog read from the visible scope section: each group is a main service, its cards the sub-services.
+  serviceSchema({
+    path: PATH,
+    name: "Remote IT Support AMC in Dubai",
+    alternateName: "Remote-Only IT AMC",
+    serviceType: "Remote IT Support",
+    category: "IT Annual Maintenance Services",
+    description:
+      "GS IT provides remote IT support to businesses in Dubai and across the UAE on an annual contract, covering the help desk, preventive maintenance, servers, networks, Microsoft 365 and security, with a 0–10 minute remote response within agreed support hours and no site visits.",
+    audience: {
+      audienceType:
+        "Companies with cloud-based systems, staff in several places or an on-site IT person who needs specialist support",
+    },
+    catalog: {
+      name: "Remote IT Support Services",
+      groups: scopeData.data.map((g) => ({
+        name: g.title,
+        offers: offersFrom(
+          g.cards.filter((c) => !NOT_A_SERVICE.includes(c.title)),
+          (c) => c.title,
+          (c) => c.description,
+        ),
+      })),
+    },
+  }),
   {
     "@type": "FAQPage",
     "@id": `${URL}#faq`,

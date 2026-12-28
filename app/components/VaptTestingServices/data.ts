@@ -22,6 +22,7 @@ const data = fillPortfolio<CyberPageData>({
         bgButton: "bg-primary",
         dark: true,
         href: "#vp-quote",
+        hideUrl: true,
       },
       {
         text: "Call {phone}",
@@ -44,7 +45,7 @@ const data = fillPortfolio<CyberPageData>({
       },
       type: "overview",
       paragraphs: [
-        "A vulnerability assessment identifies and prioritizes known security weaknesses. Penetration testing goes further by safely testing selected weaknesses through an authorized engagement to understand their potential impact.",
+        "A vulnerability assessment identifies and prioritizes known security weaknesses. Penetration testing goes further by testing selected weaknesses under controlled conditions through an authorized engagement to understand their potential impact.",
       ],
       list: [
         {
@@ -110,17 +111,17 @@ const data = fillPortfolio<CyberPageData>({
       items: [
         {
           icon: "<rect x=\"3\" y=\"3\" width=\"18\" height=\"7\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"7\" rx=\"1.5\"/><path d=\"M7 6.5h.01M7 17.5h.01\"/>",
-          title: "Network & Infrastructure Testing",
+          title: "Network & Infrastructure Penetration Testing",
           text: "Assess agreed internal and external networks, servers, firewalls, routers and exposed network services for security weaknesses.",
         },
         {
           icon: "<path d=\"M8 8l-5 4 5 4M16 8l5 4-5 4M14 4l-4 16\"/>",
-          title: "Web Application Testing",
+          title: "Web Application Penetration Testing",
           text: "Test web applications for weaknesses involving authentication, access control, input validation and application security.",
         },
         {
           icon: "<rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2\"/><path d=\"M11 18h2\"/>",
-          title: "Mobile Application Testing",
+          title: "Mobile Application Penetration Testing",
           text: "Assess agreed Android and iOS applications and their supporting services for potential security weaknesses.",
         },
         {
@@ -135,7 +136,7 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           icon: "<path d=\"M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M12 19.5h.01\"/>",
-          title: "Wireless Network Testing",
+          title: "Wireless Network Penetration Testing",
           text: "Evaluate business Wi-Fi networks, authentication methods, encryption and wireless configurations.",
         },
       ],
@@ -274,24 +275,26 @@ const data = fillPortfolio<CyberPageData>({
         {
           number: "04",
           title: "Support coordination",
-          description: "Help discuss scope, timelines, reporting and retesting arrangements with the selected provider.",
+          description: "Coordinate discussions on scope, timelines, reporting and retesting arrangements with the selected provider.",
         },
       ],
       proc: {
         image: {
           src: "/assets/images/cybersecurity/security-pages/vapt-scoping-meeting.webp",
-          alt: "GS IT consultant reviewing a network diagram with a client to define the VAPT scope",
+          alt: "Two professionals reviewing a network diagram on a laptop to define the scope of a security test",
           width: 1536,
           height: 1024,
         },
         caption: "Scope first, then testing.",
-        title: "Discuss your VAPT requirements with GS IT",
+        title: "Ready to define your VAPT scope?",
+        titleAs: "p", // SEO: a paragraph, not a heading
         text: "Understand which systems need testing and explore suitable specialist providers for your vulnerability assessment and penetration testing requirements.",
         buttons: [
           {
             text: "Discuss Your Requirements",
             href: "#vp-quote",
             outline: false,
+            hideUrl: true,
           },
           {
             text: "Call {phone}",
@@ -433,7 +436,7 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           icon: "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>",
-          title: "Protect Applications",
+          title: "Assess Applications",
           text: "Assess applications and services that support business operations and handle information.",
         },
         {
@@ -466,6 +469,7 @@ const data = fillPortfolio<CyberPageData>({
           text: "Discuss Your Requirements",
           href: "#vp-quote",
           outline: false,
+          hideUrl: true,
         },
       ],
     },
@@ -541,6 +545,19 @@ const data = fillPortfolio<CyberPageData>({
         {
           question: "Does GS IT perform VAPT testing directly?",
           answer: "No. GS IT does not perform VAPT in-house. We help businesses understand their testing requirements and explore suitable specialist third-party providers for assessment delivery.",
+        },
+        {
+          question: "What affects the cost and timeline of a VAPT engagement?",
+          answer: "Cost and timeline depend on the number and type of systems in scope, such as networks, web or mobile applications, APIs and cloud environments, their size and complexity, whether testing is internal, external or both, and whether retesting is included. Scope is defined first, and the selected provider then confirms the quote and schedule.",
+        },
+        {
+          question: "Is VAPT safe for live business systems?",
+          answer: "Testing is carried out under written authorization and an agreed scope. Testing methods, exclusions, timing and escalation contacts are agreed before testing starts, so higher-risk checks can be limited or scheduled around business operations.",
+        },
+        {
+          question: "How is VAPT different from vulnerability management?",
+          answer: "VAPT is a scoped engagement that identifies weaknesses and tests selected ones to show their potential impact. Vulnerability management is an ongoing process of finding, prioritizing and tracking weaknesses over time. Many organizations use VAPT alongside vulnerability management.",
+          links: [{ text: "Vulnerability management", href: "/vulnerability-management" }],
         },
       ],
     },

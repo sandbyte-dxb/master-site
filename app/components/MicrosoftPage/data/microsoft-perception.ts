@@ -2,6 +2,7 @@ import { portfolioData, portfolioFormatted } from "@/app/components/common/data"
 // From the Microsoft Perception handoff (gsit-microsoft-perception-update, microsoft-perception.html), word for word.
 import type { MicrosoftPageData } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
+import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 
 // Canonical and schema links on the live domain; images stay on SITE, where the files are served
 const URL = `${CANONICAL_SITE}/microsoft-perception`;
@@ -33,7 +34,7 @@ export const page: MicrosoftPageData = {
     imageType: "image/jpeg",
     imageAlt: HERO_ALT,
   },
-  // Schema: FAQPage (questions follow the visible FAQ) and BreadcrumbList
+  // Schema: FAQPage (questions follow the visible FAQ), BreadcrumbList and Service
   jsonLd: [
     {
       "@context": "https://schema.org",
@@ -63,6 +64,18 @@ export const page: MicrosoftPageData = {
         },
       ],
     },
+    // Service schema from the "Service and OfferCatalog schema code - 8 pages - 27 Dec" doc (url on the live domain,
+    // provider points at the shared ProfessionalService). Service only: the cards are parts of one Microsoft product.
+    serviceSchema({
+      path: "/microsoft-perception",
+      name: "Microsoft Perception Setup and Support in Dubai",
+      alternateName: "Project Perception",
+      serviceType: "Microsoft Perception Deployment",
+      category: "Microsoft Security Services",
+      description:
+        "GS IT checks your Microsoft 365 E5 or E7 licenses, sets up Microsoft Perception AI agents in the Microsoft Defender portal and keeps usage costs under control for businesses in Dubai and the UAE.",
+      audience: { audienceType: "Security teams using Microsoft 365 E5 or E7" },
+    }),
   ],
   heroPhoto: true, // full-width photo banner
   heroOverlay: true, // white fade on the left, behind the copy

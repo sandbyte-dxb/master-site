@@ -1,7 +1,8 @@
 import Index from "@/app/components/VaptTestingServices/Index";
 import { vaptTestingServicesMetadata, vaptTestingServicesJsonLd } from "@/app/components/VaptTestingServices/seo";
 
-export const metadata = vaptTestingServicesMetadata;
+// Async: the share image is read from the banner file (bannerShareImage)
+export const generateMetadata = vaptTestingServicesMetadata;
 
 const page = () => (
   <>
