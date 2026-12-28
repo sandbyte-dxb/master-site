@@ -19,7 +19,7 @@ export const CASE_WORDS: string[] = [
   // Services and business
   "IT", "AV", "MEP", "AMC", "ELV", "SLA", "QA", "AI", "GenAI", "ML", "LLM", "NLP", "SOC", "NOC", "JAFZA", "MSP", "ISP", "SME", "SMB",
   "CEO", "CIO", "vCIO", "HR", "HRMS", "ERP", "CRM", "KPI", "OEM", "RMA", "BOQ", "POC", "BYOD", "BYOM", "VAPT", "VMDR", "CapEx", "OpEx", "DevOps",
-  "SaaS", "SOCaaS", "BaaS", "DaaS", "DRaaS", "BCDR", "BCP", "BIA", "DR", "CCaaS", "FGaaS", "RTO", "RPO", "RMM", "HVAC", "BMS", "PMS", "POS", "ATM", "GIS",
+  "SaaS", "SOCaaS", "BaaS", "DaaS", "DRaaS", "BCDR", "BCP", "BIA", "DR", "CCaaS", "FGaaS", "FWaaS", "RTO", "RPO", "RMM", "HVAC", "BMS", "PMS", "POS", "ATM", "GIS",
   "SCADA", "CAD", "ISO", "IEEE", "FCC", "CE", "UL", "RoHS", "WEEE", "UKCA", "ETL", "CB", "VCCI", "BSMI", "RCM", "ISED", "SGCC", "KC", "NOM", "OT",
   "ID", "PIN", "QR", "CMS", "LMS", "KG", "STEM", "SCU", "TechMagic", "MultiBank", "SPC", "SVG", "DWG", "ICU", "AED",
 
@@ -49,7 +49,7 @@ export const CASE_WORDS: string[] = [
   "VVX", "RoomMate",
 
   // Security
-  "VPN", "ZTNA", "SASE", "CASB", "NGFW", "WAF", "IPS", "XDR", "EDR", "MDR", "NDR", "SIEM", "DLP", "PAM", "PIM", "IAM",
+  "VPN", "VPC", "ZTNA", "SASE", "CASB", "NGFW", "WAF", "IPS", "XDR", "EDR", "MDR", "NDR", "SIEM", "DLP", "PAM", "PIM", "IAM",
   "MFA", "SSO", "SAML", "SCIM", "LDAP", "PKI", "TPM", "OTP", "TOTP", "HOTP", "OATH", "TLS", "S/MIME", "SSL", "SSH", "AES", "DMARC", "DKIM",
   "SPF", "BEC", "DoS", "DDoS", "MDM", "MAM", "UEM", "EMS", "EPP", "EPM", "LAPS", "AMSI", "DSPM", "KQL", "MITRE", "OpenID",
   "reCAPTCHA", "eDiscovery", "BitLocker", "FileVault", "TrustZone", "SnortML", "ESET", "CrowdStrike",
