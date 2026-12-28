@@ -122,7 +122,7 @@ export function OwnCards({ data }: { data: Extract<Section, { type: "own" }> }) 
             <Chip icon={c.icon} dark={c.dark} size="sm" />
             <h3 className={`text-24 font-medium leading-[1.35] tracking-[-0.02em] ${c.dark ? "text-white" : "text-primary"}`}>{c.title}</h3>
             {c.badge && (
-              <span className="-mt-2 self-start rounded-full bg-linear-to-b from-[#fee5b4] to-[#e9cf55] px-4 py-1 text-[15px] leading-[1.445] text-[#6b4505] shadow-[0_8px_8px_0_#f9d47733]">
+              <span className="-mt-2 self-start rounded-full bg-linear-to-b from-[#fee5b4] to-[#e9cf55] px-4 py-1 text-[15px] leading-[1.445] text-[#6b4505] shadow-[0_8px_8px_0_#f9d47733] text-center [text-wrap:balance]">
                 {c.badge}
               </span>
             )}

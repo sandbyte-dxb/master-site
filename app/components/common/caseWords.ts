@@ -50,7 +50,7 @@ export const CASE_WORDS: string[] = [
 
   // Security
   "VPN", "ZTNA", "SASE", "CASB", "NGFW", "WAF", "IPS", "XDR", "EDR", "MDR", "NDR", "SIEM", "DLP", "PAM", "PIM", "IAM",
-  "MFA", "SSO", "SAML", "LDAP", "PKI", "TPM", "OTP", "TOTP", "HOTP", "TLS", "SSL", "SSH", "AES", "DMARC", "DKIM",
+  "MFA", "SSO", "SAML", "SCIM", "LDAP", "PKI", "TPM", "OTP", "TOTP", "HOTP", "OATH", "TLS", "SSL", "SSH", "AES", "DMARC", "DKIM",
   "SPF", "BEC", "DoS", "DDoS", "MDM", "MAM", "UEM", "EMS", "EPP", "EPM", "LAPS", "AMSI", "DSPM", "KQL", "MITRE", "OpenID",
   "reCAPTCHA", "eDiscovery", "BitLocker", "FileVault", "TrustZone", "SnortML", "ESET", "CrowdStrike",
   "SentinelOne", "NinjaOne", "KuppingerCole", "SpiderLabs", "InsightVM", "TruRisk", "SecPod", "X-Ops", "VBSpam",
