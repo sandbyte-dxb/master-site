@@ -255,7 +255,7 @@ export const page: MicrosoftPageContent = {
         tag: "Works with",
         heading: "Perception works best\nalongside these",
         highlightLast: 2,
-        subhead: "Microsoft security products share signals. Each one makes the others more accurate.",
+        subhead: "Perception's agents work from the signals these products collect.",
         data: [
           {
             icon: shield,

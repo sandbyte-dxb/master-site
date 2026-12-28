@@ -28,7 +28,7 @@ export const m365Collection = {
   "@type": "CollectionPage",
   name: "Microsoft 365 in Dubai | Licensing, Setup & Support | GS IT",
   description:
-    "Microsoft 365 is a complete solution that creates a seamless work environment, accessible anytime and on any device. Get free expert consulting in Dubai.",
+    "Microsoft 365 licensing, migration and support in Dubai. Compare Business, Enterprise and Frontline plans and get a quote for your team.",
   url: canonicalUrl("/microsoft-365"),
   inLanguage: "en-US",
   publisher: businessRef,

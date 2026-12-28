@@ -197,7 +197,7 @@ export const page: MicrosoftPageData = {
             points: [
               "File servers and NAS",
               "Box, Dropbox and Google Drive",
-              "SharePoint Server 2013, 2016 and 2019"
+              "SharePoint Server 2010, 2013, 2016 and 2019"
             ],
             licence: {
               label: "Licensing",
@@ -205,7 +205,7 @@ export const page: MicrosoftPageData = {
             },
             link: {
               text: "Learn more",
-              href: "/onedrive-sharepoint-file-migration"
+              href: "/sharepoint-migration"
             },
             enquire: {
               text: "Ask about it",
@@ -278,7 +278,7 @@ export const page: MicrosoftPageData = {
           },
           {
             title: "Migrate",
-            text: "Existing content moved and organised in the new structure."
+            text: "Existing content moved and organized in the new structure."
           },
           {
             title: "Adopt",

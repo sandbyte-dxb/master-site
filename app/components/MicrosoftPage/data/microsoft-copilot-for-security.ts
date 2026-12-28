@@ -257,7 +257,7 @@ export const page: MicrosoftPageContent = {
         tag: "How we deliver",
         heading: "Rolled out in stages\nyour team can absorb",
         highlightLast: 4,
-        subhead: "Security changes how people work, so every step is tested on a small group before it reaches everyone. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        subhead: "We set up access first, then switch on and test the agents with your team. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
         data: [
           {
             title: "Check",
@@ -289,7 +289,7 @@ export const page: MicrosoftPageContent = {
         tag: "Works with",
         heading: "Security Copilot works best\nalongside these",
         highlightLast: 2,
-        subhead: "Microsoft security products share signals. Each one makes the others more accurate.",
+        subhead: "Security Copilot works from the alerts and logs these products collect.",
         data: [
           {
             icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"></path>",

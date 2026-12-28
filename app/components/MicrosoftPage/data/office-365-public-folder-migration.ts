@@ -140,7 +140,7 @@ export const page: MicrosoftPageData = {
             points: [
               "Batch migration with Microsoft's migration scripts",
               "Modern public folders from Exchange 2013, 2016 and 2019",
-              "Legacy public folders from Exchange 2010",
+              "Exchange 2010 public folders, moved through a newer Exchange version first",
               "Large folders split across public folder mailboxes automatically",
             ],
             licence: {
@@ -333,7 +333,7 @@ export const page: MicrosoftPageData = {
       {
         question: "Can you migrate public folders from Exchange 2010?",
         answer:
-          "Yes. Exchange 2010 uses legacy public folders, which follow a different Microsoft procedure from Exchange 2013 and later. We assess the source version first and use the right method.",
+          "Yes, in two steps. Since 1 October 2025, Microsoft has blocked direct public folder migrations from Exchange 2010 to Exchange Online. We move the folders to a newer Exchange Server version first, then to Exchange Online.",
       },
       {
         question: "Are public folder permissions kept?",

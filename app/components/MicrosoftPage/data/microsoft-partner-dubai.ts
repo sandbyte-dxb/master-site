@@ -168,7 +168,7 @@ export const page: MicrosoftPageContent = {
             alt: "Microsoft Defender protection on a Windows laptop and a phone",
             tag: "Security",
             title: "Microsoft security",
-            lead: "Protection for identities, devices, email and data, run from one Defender portal.",
+            lead: "Protection for identities, devices, email and data, set up to work together.",
             categories: [
               {
                 title: "Microsoft Defender",
@@ -282,7 +282,7 @@ export const page: MicrosoftPageContent = {
               },
               {
                 title: "Copilot Chat",
-                text: "Secure AI chat for work, available to Microsoft 365 users at no extra license cost."
+                text: "Secure AI chat for work, included with eligible Microsoft 365 plans at no extra cost."
               },
               {
                 title: "Agents",

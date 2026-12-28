@@ -132,7 +132,7 @@ export const page: MicrosoftPageData = {
         tag: "What moves",
         heading: "Everything your team\nworks with every day",
         highlightLast: 4,
-        subhead: "Mail and calendars move to Exchange Online. Drive files move to OneDrive and SharePoint, with their sharing and version history where Google allows it.",
+        subhead: "Mail and calendars move to Exchange Online. Drive files move to OneDrive and SharePoint. We map sharing permissions, and can include older file versions if you ask before the move.",
         data: [
           {
             id: "gmail",
@@ -165,7 +165,7 @@ export const page: MicrosoftPageData = {
               "Files and folder structure",
               "Google Docs, Sheets and Slides converted to Office formats",
               "Sharing permissions mapped to Microsoft 365 users",
-              "Version history where available"
+              "Older file versions, if agreed before the move"
             ],
             licence: {
               label: "Method",
@@ -234,7 +234,7 @@ export const page: MicrosoftPageData = {
           },
           {
             title: "Prepare",
-            text: "Microsoft 365 tenant, domain, licences and user accounts set up."
+            text: "Microsoft 365 tenant, domain, licenses and user accounts set up."
           },
           {
             title: "Pre-sync",
