@@ -351,7 +351,7 @@ export const page: MicrosoftPageData = {
         tag: "How we deliver",
         heading: "Rolled out in stages\nyour team can absorb",
         highlightLast: 4,
-        subhead: "Security changes how people work, so every step is tested on a small group before it reaches everyone. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        subhead: "We run Defender policies in audit mode on a test group first, then replace the old antivirus. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
         data: [
           {
             title: "Review",
@@ -383,7 +383,7 @@ export const page: MicrosoftPageData = {
         tag: "Works with",
         heading: "Defender works best\nalongside these",
         highlightLast: 2,
-        subhead: "Microsoft security products share signals. Each one makes the others more accurate.",
+        subhead: "Defender works with sign-in data from Entra and device compliance from Intune, and shares its incidents with Sentinel.",
         data: [
           {
             icon: "<circle cx=\"12\" cy=\"8\" r=\"4\"></circle><path d=\"M4 21c1-4 4-6 8-6s7 2 8 6\"></path>",

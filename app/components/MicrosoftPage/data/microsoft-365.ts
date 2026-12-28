@@ -129,7 +129,7 @@ export const page: MicrosoftPageData = {
             dim: "Copilot Chat and Microsoft 365 Copilot",
             dimAsText: true,
             text: [
-              "Every user gets Copilot Chat for secure AI chat at work.",
+              "Eligible plans include Copilot Chat for secure AI chat at work.",
               "Add Microsoft 365 Copilot for the teams that will use it most, and expand once the results are clear."
             ]
           }
@@ -498,7 +498,7 @@ export const page: MicrosoftPageData = {
           {
             kicker: "Right-sizing",
             title: "Seats that get used",
-            text: "We compare assigned licenses with real sign-ins and remove the ones nobody uses."
+            text: "We compare assigned licenses with real sign-ins and remove unused ones at renewal."
           },
           {
             kicker: "Support",

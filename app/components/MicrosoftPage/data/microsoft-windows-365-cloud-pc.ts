@@ -363,7 +363,7 @@ export const page: MicrosoftPageContent = {
             description: "Shared, multi-session desktops billed by usage.",
             link: {
               text: "Learn more",
-              href: "/azure-cloud-solutions"
+              href: "/desktop-as-a-service"
             }
           },
           {
@@ -431,7 +431,7 @@ export const page: MicrosoftPageContent = {
       },
       {
         question: "Is Windows 365 Link available in the UAE?",
-        answer: "Not yet. Microsoft sells the Windows 365 Link device in 22 countries, and the UAE is not one of them at the moment. Users connect to their Cloud PC from Windows, Mac, iOS and Android devices or a web browser."
+        answer: "Not yet. The UAE is not on Microsoft's list of countries for the Windows 365 Link device. Users connect to their Cloud PC from Windows, Mac, iOS and Android devices or a web browser."
       },
       {
         question: "Do users need a powerful laptop for a Cloud PC?",

@@ -127,7 +127,7 @@ export const page: MicrosoftPageData = {
         heading: "Every workload,\nwith the right tool",
         highlightLast: 4,
         subhead:
-          "Microsoft's native tools move mailboxes, OneDrive, and Teams chats and meetings. Shared Teams, channels and SharePoint sites need specialist tools. We plan each workload separately.",
+          "Microsoft's native tools move mailboxes, OneDrive, and Teams chats and meetings. Teams channels need specialist tools, and so do most SharePoint site moves. We plan each workload separately.",
         data: [
           {
             id: "mailboxes",
@@ -174,7 +174,7 @@ export const page: MicrosoftPageData = {
             icon: '<circle cx="9" cy="8" r="3.2"></circle><circle cx="17" cy="9.5" r="2.5"></circle><path d="M3 20c.6-3.3 2.9-5 6-5s5.4 1.7 6 5M15 15.3c2.6-.3 4.6 1.2 5.2 4.7"></path>',
             kicker: "Collaboration",
             title: "Teams and SharePoint sites",
-            lead: "Team sites, channels and shared libraries, which Microsoft's native tool does not move.",
+            lead: "Team sites, channels, shared libraries and chats, each moved with the tool that supports it.",
             points: [
               "SharePoint sites and libraries",
               "Teams, channels and their files",
@@ -363,7 +363,7 @@ export const page: MicrosoftPageData = {
         question:
           "What do we need for a Microsoft 365 tenant-to-tenant migration?",
         answer:
-          "Admin access to both tenants, Microsoft 365 licenses in the target tenant, and Microsoft's Cross-Tenant User Data Migration add-on for each user whose mailbox or OneDrive moves. Shared Teams and SharePoint content needs a third-party tool.",
+          "Admin access to both tenants, Microsoft 365 licenses in the target tenant, and Microsoft's Cross-Tenant User Data Migration add-on for each user whose mailbox or OneDrive moves. Teams channels need a third-party tool, and so do SharePoint sites in most cases.",
         links: [
           {
             text: "Microsoft 365 licenses",
@@ -375,7 +375,7 @@ export const page: MicrosoftPageData = {
         question:
           "Can Microsoft's native tools move Teams and SharePoint sites?",
         answer:
-          "Not shared ones. Microsoft's cross-tenant tools move mailboxes and OneDrive, and a newer orchestrator adds Teams chats and meetings. Shared Teams, channels and SharePoint sites stay in the source tenant, so we move them with specialist tools. See Microsoft Teams migration.",
+          "Partly. Microsoft's cross-tenant tools move mailboxes, OneDrive, and Teams chats and meetings. Microsoft also has a SharePoint site option, sold per 100 GB to Enterprise Agreement customers only. It does not move Teams channels or team structure, so we use specialist tools for those. See Microsoft Teams migration.",
         links: [
           {
             text: "Microsoft Teams migration",

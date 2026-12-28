@@ -146,7 +146,7 @@ export const page: MicrosoftPageData = {
             points: [
               "Box notes converted to Word documents",
               "Google files converted to Office formats",
-              "Version history where the source provides it",
+              "Older file versions from Google Drive, if agreed before the move",
               "Shared folders mapped to SharePoint"
             ],
             licence: {
@@ -166,7 +166,7 @@ export const page: MicrosoftPageData = {
             titleHref: "/sharepoint-migration",
             lead: "Sites, lists and libraries move from SharePoint Server to SharePoint Online.",
             points: [
-              "SharePoint Server 2013, 2016 and 2019",
+              "SharePoint Server 2010, 2013, 2016 and 2019",
               "Sites, lists, libraries and metadata",
               "Classic pages reviewed for modern SharePoint"
             ],
@@ -333,7 +333,7 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "How long does a file server migration take?",
-        answer: "It depends on how much data you have, how many files and how fast your connection is. Small migrations can finish in days, while larger ones run in waves over several weeks. After the scan, your plan sets out the timeline and the cut-over date."
+        answer: "It depends on how much data you have, how many files and how fast your connection is. Small migrations can finish in days, while larger ones run in waves over several weeks. After the scan, your plan sets out the timeline and the cutover date."
       },
       {
         question: "Are there files that cannot be migrated?",
