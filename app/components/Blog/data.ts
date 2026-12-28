@@ -1,10 +1,8 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
 
-// Blog listing content. There is no Blog model in the database yet, so the
-// articles below are static. Replace the sample entries (and their "#" links)
-// with real posts, or swap this file for a database query later: the page
-// only needs the BlogArticle shape.
+// Blog listing content. There is no Blog model in the database yet: the articles come from the static posts
+// in ../BlogDetail (see ./articles.ts). The page only needs the BlogArticle shape.
 
 export type BlogCategory =
   | "Managed IT"
@@ -18,6 +16,7 @@ export interface BlogArticle {
   title: string;
   excerpt?: string;
   image: string;
+  featuredImage?: string; // larger photo for the featured card; defaults to image
   category: BlogCategory;
   type?: string; // badge above the title; defaults to "Blog"
   date: string; // ISO date, e.g. "2026-01-26"
@@ -70,75 +69,8 @@ export const categories: BlogCategory[] = [
   "ELV & Surveillance",
 ];
 
-// Sample articles: placeholders until the real posts are published.
-export const articles: BlogArticle[] = [
-  {
-    title: "VoIP Security on LAN: Why Your Office Calls Are Now a Cyber Target",
-    excerpt:
-      "Unencrypted calls on the office network are easy to intercept. Here are the LAN weak points and the controls that close them.",
-    image: `${IMG}/featured-voip-lan.webp`,
-    category: "Cybersecurity",
-    date: "2026-01-26",
-    href: "#",
-    featured: true,
-  },
-  {
-    title: "Control Room Video Walls: Sizing Screens to the Operator's View",
-    image: `${IMG}/article-control-room.webp`,
-    category: "Audio Visual",
-    date: "2026-01-22",
-    href: "#",
-  },
-  {
-    title: "Mixing Consoles for Halls and Townhalls: Analogue or Digital?",
-    image: `${IMG}/article-audio-mixer.webp`,
-    category: "Audio Visual",
-    date: "2026-01-18",
-    href: "#",
-  },
-  {
-    title: "Structured Cabling: When Cat6A Is Worth the Extra Cost",
-    image: `${IMG}/article-cabling.webp`,
-    category: "IT Infrastructure",
-    date: "2026-01-14",
-    href: "#",
-  },
-  {
-    title: "Passkeys at Work: Replacing Passwords Without Locking Staff Out",
-    image: `${IMG}/article-cabling.webp`,
-    category: "Cybersecurity",
-    date: "2026-01-09",
-    href: "#",
-  },
-  {
-    title: "What an IT AMC Should Cover Before You Sign It",
-    image: `${IMG}/article-control-room.webp`,
-    category: "Managed IT",
-    date: "2026-01-05",
-    href: "#",
-  },
-  {
-    title: "Microsoft 365 Copilot: Getting Your Data Ready Before Rollout",
-    image: `${IMG}/article-control-room.webp`,
-    category: "Cloud & AI",
-    date: "2025-12-29",
-    href: "#",
-  },
-  {
-    title: "SIRA CCTV Requirements: What Dubai Businesses Need to Know",
-    image: `${IMG}/article-cabling.webp`,
-    category: "ELV & Surveillance",
-    date: "2025-12-22",
-    href: "#",
-  },
-  {
-    title: "Background Music Zoning for Retail and Hospitality Spaces",
-    image: `${IMG}/article-audio-mixer.webp`,
-    category: "Audio Visual",
-    date: "2025-12-15",
-    href: "#",
-  },
-];
+// The articles themselves (one per blog post) are built in ./articles.ts from the posts in ../BlogDetail/posts.ts.
+// They are kept out of this file because the client-side article list imports it.
 
 export const ctaData = {
   tag: "Talk to GS IT",
@@ -150,6 +82,3 @@ export const ctaData = {
   image: `${IMG}/cta-expert.webp`,
   imageAlt: "GS IT specialist on a call with a client",
 };
-
-// The flagged article, or the newest one if none is flagged
-export const featuredArticle: BlogArticle = articles.find((a) => a.featured) ?? articles[0];

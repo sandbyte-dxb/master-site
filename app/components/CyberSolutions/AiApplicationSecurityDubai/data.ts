@@ -12,7 +12,7 @@ import {
   partnerLogo,
 } from "../shared/network-security-shared";
 import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
-const HERO = "/assets/images/cyber-security/cyber-ai-app-security-hero.webp";
+const HERO = "/assets/images/cyber-security/cyber-ai-app-security-hero.jpeg";
 const QUOTE = "#ai-quote";
 const PAGE_URL = `${LIVE}/ai-application-security-dubai`; // schema addresses on the live domain, as in the SEO handoff
 

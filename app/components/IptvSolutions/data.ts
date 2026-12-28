@@ -154,7 +154,7 @@ export const usecaseData = {
       image: "/assets/images/iptvsolutions/solution1.jpeg",
       alt: "Hotel resort buildings surrounding an outdoor swimming pool",
       highlighted: true,
-      url: "",
+      url: "/hospitality-iptv",
     },
     {
       id: "commercial-buildings",
@@ -164,7 +164,7 @@ export const usecaseData = {
       image: "/assets/images/iptvsolutions/solution2.jpeg",
       alt: "Cruise ship with multiple passenger decks",
       highlighted: false,
-      url: "",
+      url: "/marine-iptv",
     },
   ],
 

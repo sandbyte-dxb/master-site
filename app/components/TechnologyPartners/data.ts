@@ -95,7 +95,7 @@ export const partners: Partner[] = [
     description: "Room control, AirMedia and DM NVX AV-over-IP.",
     status: "Certified Integrated Partner",
     categories: [4],
-    logo: "/assets/images/technology-partners/logos/crestron.svg",
+    logo: "/assets/images/technology-partners/logos/crestron.webp",
     href: "/crestron-partner-dubai",
     keywords: "audio",
   },
@@ -168,7 +168,7 @@ export const partners: Partner[] = [
     description: "Room video kits for Microsoft Teams and Zoom.",
     categories: [4],
     logo: "/assets/images/technology-partners/logos/logitech.webp",
-    href: "/logitech-meeting-room-devices",
+    href: "/logitech-partner-dubai",
     keywords: "meeting rooms video conferencing",
   },
   {
@@ -206,6 +206,7 @@ export const partners: Partner[] = [
     name: "OneScreen",
     description: "Interactive displays for collaboration.",
     categories: [4],
+     href: "/onescreen-partner-dubai",
     logo: "/assets/images/technology-partners/logos/onescreen.webp",
   },
   {

@@ -1,0 +1,262 @@
+/* Blog article page, from the blog handoff design (gs-it-blogs-new-design).
+   The article text arrives as HTML, so its tags and handoff classes (note, phase, tbl, pt, ...) are styled with :global
+   under the page's own classes. */
+
+.page {
+  --blue: #114a9f;
+  --text: #525252;
+  --dark: #242e37;
+  --line: #d3d3d3;
+  --tint: #f5f9fc;
+  color: var(--text);
+  font-size: 18px;
+  line-height: 26px;
+}
+
+.hero {
+  width: 100%;
+  aspect-ratio: 1856 / 654;
+  object-fit: cover;
+  background: #e8edf6;
+}
+
+/* Lead, article and sidebar: lead and article on the left, the sticky sidebar on the right */
+.grid {
+  display: grid;
+  max-width: 1564px;
+  grid-template-columns: minmax(0, 994fr) minmax(0, 468fr);
+  column-gap: clamp(40px, 5.3vw, 102px);
+  grid-template-areas: "lead side" "body side";
+  grid-template-rows: auto 1fr;
+}
+.lead { grid-area: lead; }
+.body { grid-area: body; }
+.side { grid-area: side; }
+
+.h1 {
+  font-weight: 400;
+  font-size: clamp(34px, 2.92vw, 56px);
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+  margin: 24px 0 18px;
+  text-wrap: balance;
+}
+.h1Long { font-size: clamp(32px, 2.5vw, 48px); line-height: 1.12; }
+.h1 span { display: block; }
+.h1 span + span { color: var(--blue); }
+
+.dek { max-width: 900px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 42px; margin-top: 16px; }
+.meta b { font-weight: 600; }
+.rule { border: 0; border-top: 1px solid var(--line); }
+.lead .rule:first-of-type { margin: 48px 0 32px; }
+
+.answer {
+  background: linear-gradient(90deg, #c6dbfe, #e0ebfe);
+  border-radius: 16px;
+  padding: 12px 16px 16px;
+}
+.answer h2 { font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 12px; }
+
+.takeaways { margin-top: 36px; }
+.takeaways h2 { margin: 0 0 24px; }
+.takeaways + .rule { margin: 36px 0 0; }
+
+/* Article text (handoff HTML) */
+.body :global(h2),
+.takeaways h2 {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: -0.03em;
+  color: var(--blue);
+}
+.body :global(h2) { margin: 36px 0 30px; scroll-margin-top: 110px; }
+.body :global(h2.big) {
+  font-size: clamp(30px, 2.24vw, 43px);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin: 26px 0 36px;
+}
+.body :global(h3) { font-weight: 500; font-size: 20px; line-height: 28px; letter-spacing: -0.03em; margin: 28px 0 16px; }
+.body :global(p) { margin-bottom: 24px; }
+.page :global(p a),
+.page :global(li a),
+.page :global(td a) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  transition: color 0.2s;
+}
+.page :global(p a:hover),
+.page :global(li a:hover),
+.page :global(td a:hover) { color: var(--blue); }
+.page :global(strong),
+.page :global(b) { font-weight: 600; }
+.page :global(em) { font-style: italic; }
+
+.page :global(ol.num) { list-style: none; margin-bottom: 30px; letter-spacing: -0.02em; counter-reset: n; }
+.page :global(ol.num li) { position: relative; padding-left: 44px; counter-increment: n; }
+.page :global(ol.num li + li) { margin-top: 22px; }
+.page :global(ol.num li::before) { content: counter(n, decimal-leading-zero); position: absolute; left: 0; top: 0; color: var(--blue); }
+
+/* Checkbox-style bullet list */
+.page :global(ul.pt) { list-style: none; margin-bottom: 30px; letter-spacing: -0.02em; line-height: 32px; }
+.page :global(ul.pt li) { position: relative; padding-left: 40px; }
+.page :global(ul.pt li + li) { margin-top: 17px; }
+.page :global(ul.pt li::before) {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 4px;
+  box-sizing: border-box;
+  width: 24px;
+  height: 24px;
+  border: 2px solid #dfdfe0;
+  border-radius: 7px;
+}
+.takeaways :global(ul.pt) { margin-bottom: 0; }
+
+.page :global(.phase) { border-left: 1px solid var(--blue); padding: 2px 0 2px 24px; margin: 0 0 36px; }
+.page :global(.phase .when) { letter-spacing: -0.02em; }
+.page :global(.phase .when.solo) { font-size: 24px; font-weight: 600; line-height: 32px; letter-spacing: -0.03em; margin-bottom: 22px; }
+.page :global(.phase h3) { font-size: 24px; font-weight: 600; line-height: 32px; margin: 4px 0 26px; }
+.page :global(.phase > :last-child) { margin-bottom: 0; }
+
+.page :global(.note) { background: var(--tint); color: var(--blue); border-radius: 16px; padding: 16px; margin: 0 0 36px; }
+.leadNote { margin: 32px 0 0 !important; }
+.page :global(.note b) { font-weight: 700; }
+
+.page :global(.tbl) { border: 1px solid var(--line); border-radius: 16px; overflow-x: auto; margin-bottom: 32px; }
+.page :global(table) { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 24px; }
+.page :global(th),
+.page :global(td) {
+  text-align: left;
+  padding: 17px 20px;
+  vertical-align: top;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+.page :global(tr:first-child > *) { border-top: 0; }
+.page :global(tr > :first-child) { border-left: 0; }
+.page :global(th) { background: #f8f9fd; color: var(--blue); font-weight: 700; padding: 22px 16px; letter-spacing: -0.01em; }
+.page :global(td) { color: var(--dark); }
+.page :global(td:first-child) { font-weight: 600; }
+.page :global(td:last-child:not(:first-child)) { color: #5f5f5f; }
+
+/* FAQ */
+.faq { margin-top: 72px; }
+.body .faqHeading {
+  font-weight: 400;
+  font-size: clamp(34px, 2.92vw, 56px);
+  line-height: 1.1;
+  letter-spacing: -0.057em;
+  margin: 22px 0;
+  scroll-margin-top: 110px;
+}
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 16px 6px 16px 0;
+  color: var(--blue);
+  cursor: pointer;
+  list-style: none;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faqNum { flex: none; min-width: 22px; }
+.faq summary svg { flex: none; width: 14px; margin: 9px 0 0 auto; color: #111; transition: transform 0.2s; }
+.faq details[open] summary svg { transform: rotate(180deg); }
+.faqAnswer { font-size: 16px; margin: 0 0 18px; padding-left: 36px; max-width: 770px; }
+
+.sources { background: var(--tint); border-radius: 16px; padding: 24px; margin-top: 48px; font-size: 16px; }
+.sources h2 { font-size: 18px; line-height: 26px; font-weight: 400; text-transform: uppercase; margin: 0 0 14px; }
+.sources :global(ul.pt) { margin: 0; letter-spacing: 0; line-height: 24px; }
+.sources :global(ul.pt li + li) { margin-top: 12px; }
+.sources :global(ul.pt li::before) { top: 0; background: #fff; }
+
+/* Sidebar: contents and service box, sticky beside the article */
+.sticky {
+  position: sticky;
+  top: 110px;
+  display: grid;
+  gap: clamp(20px, calc(6.6vw - 75px), 52px);
+}
+.box { background: var(--tint); border-radius: 16px; padding: 24px; }
+.tocHeading { font-size: 18px; line-height: 26px; font-weight: 400; color: var(--blue); text-transform: uppercase; margin-bottom: 20px; }
+.toc ol { list-style: none; font-size: 16px; line-height: 22px; }
+.toc li + li { margin-top: 8px; }
+.tocLink { display: flex; gap: 8px; align-items: flex-start; width: 100%; transition: color 0.2s; }
+.tocLink span:last-child { padding-top: 5px; }
+.tocNum { flex: none; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 6px; color: var(--blue); font-size: 14.5px; }
+.tocLink:hover,
+.tocActive { color: var(--blue); }
+.tocActive .tocNum { background: var(--blue); color: #fff; }
+.svcKicker { text-transform: uppercase; margin-bottom: 14px; }
+.svcHeading { font-size: 24px; line-height: 32px; font-weight: 500; letter-spacing: -0.03em; color: var(--blue); margin-bottom: 14px; }
+.svcButton { margin-top: 32px; }
+
+/* Blue CTA under the article */
+.cta {
+  margin-top: 52px;
+  background: var(--blue);
+  color: #fff;
+  border-radius: 16px;
+  padding: 42px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+.ctaHeading { font-weight: 500; font-size: clamp(28px, 2.2vw, 42px); line-height: 1.19; letter-spacing: -0.065em; white-space: pre-line; }
+.ctaText { margin-top: 24px; }
+.ctaActs { display: flex; gap: 16px; flex: none; }
+
+/* Keep reading */
+.keepHeading { display: flex; align-items: center; gap: 8px; text-transform: uppercase; font-size: 18px; line-height: 26px; font-weight: 400; }
+.keepHeading::before { content: ""; width: 10px; height: 10px; background: var(--blue); flex: none; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 26px; }
+.card { display: block; }
+.frame { display: block; padding: 8px; background: #ececec; border-radius: 16px; margin-bottom: 16px; }
+.frame img { width: 100%; aspect-ratio: 508 / 318; object-fit: cover; border-radius: 10px; background: #e8edf6; }
+.tag { display: inline-block; background: #dfdfdf; color: var(--blue); font-weight: 500; font-size: 14px; line-height: 22px; padding: 0 7px; border-radius: 4px; text-transform: uppercase; }
+.cardTitle { font-weight: 500; font-size: 24px; line-height: 32px; letter-spacing: -0.03em; margin: 12px 0 14px; transition: color 0.2s; }
+.card:hover .cardTitle { color: var(--blue); }
+.cardMeta { display: block; font-size: 16px; line-height: 22px; letter-spacing: 0.05em; color: #737373; text-transform: uppercase; }
+
+/* Below 1180px: one column. Contents after the lead, then the article, then the service box */
+@media (max-width: 1179px) {
+  .grid { display: flex; flex-direction: column; }
+  .side,
+  .sticky { display: contents; }
+  .lead { order: 0; }
+  .toc { order: 1; margin-top: 32px; }
+  .body { order: 2; }
+  .svc { order: 3; margin-top: 48px; }
+  .cta { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 820px) {
+  .cards { grid-template-columns: 1fr; gap: 36px; }
+}
+@media (max-width: 619px) {
+  .page { font-size: 17px; }
+  .hero { aspect-ratio: 16 / 10; }
+  .h1 { font-size: 32px; letter-spacing: -0.045em; }
+  .h1Long { font-size: 30px; }
+  .lead .rule:first-of-type { margin: 28px 0 24px; }
+  .box { padding: 20px; }
+  .page :global(.phase) { padding-left: 16px; }
+  .page :global(.tbl table) { min-width: 480px; }
+  .page :global(.tbl table.c3) { min-width: 620px; }
+  .page :global(.tbl table.c4) { min-width: 760px; }
+  .faqAnswer { padding-left: 0; }
+  .cta { padding: 28px 22px; }
+  .ctaActs { flex-direction: column; width: 100%; }
+}
+@media print {
+  .side,
+  .cta,
+  .hero { display: none; }
+  .grid { display: block; }
+}
