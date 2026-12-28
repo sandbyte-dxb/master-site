@@ -133,6 +133,7 @@ export default function ElvService({ page }: { page: ElvPage }) {
         descstyle="md:max-w-[47ch] lg:max-w-[60ch]"
         desktopOverlay
         contentWidthLg="57"
+        contentClass={h.contentClass}
       />
       {page.sections.map((s) => (
         <Block key={s.id} s={s} />
