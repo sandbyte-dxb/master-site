@@ -6,7 +6,7 @@ export const bannerData = {
   backgroundImageAlt: "Business professional working on a laptop in a modern office",
   mobbanner: "/assets/images/cloud-solutions/mob-cloud2.jpeg", 
   mobbannerAlt: "Business professional using a laptop alongside documents and digital devices",
-  tag: "CLOUD & AI SOLUTIONS · DUBAI & UAE · 14+ YEARS",
+  tag: "CLOUD & AI SOLUTIONS · DUBAI & UAE",
   heading: "Innovative Cloud & AI\nSolutions for Dubai Businesses",
   highlightLast: 4,
   description: "As a cloud service provider in Dubai, GS IT deploys Azure and Microsoft environments with automated backup and recovery, secure workload management and AI tools like Microsoft Copilot for businesses across the UAE.",

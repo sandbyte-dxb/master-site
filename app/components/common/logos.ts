@@ -101,6 +101,15 @@ export const controlSwitchingLogos = {
   kramer: { logo: "/assets/images/partners/kramer.webp", alt: "Kramer" },
 } satisfies Record<string, LogoItem>;
 
+/** Biometric attendance partner brands, in the order the biometric attendance page shows them. */
+export const biometricAttendanceLogos = {
+  suprema: { logo: "/assets/images/biometric-attendance/partner-suprema.svg", alt: "Suprema logo" },
+  hikvision: { logo: "/assets/images/biometric-attendance/partner-hikvision.svg", alt: "Hikvision logo" },
+  zkteco: { logo: "/assets/images/biometric-attendance/partner-zkteco.svg", alt: "ZKTeco logo" },
+  anviz: { logo: "/assets/images/biometric-attendance/partner-anviz.svg", alt: "Anviz logo" },
+  essl: { logo: "/assets/images/biometric-attendance/partner-essl.svg", alt: "eSSL logo" },
+} satisfies Record<string, LogoItem>;
+
 /** Logos as { src, alt }, for components that take that shape (TrustedBy, AuthorisedPartners, TechPartners):
  *  a whole group (logoList(displayLogos)) or single logos in your order (logoList([audioDspLogos.shure, displayLogos.sony])). */
 export const logoList = (group: Record<string, LogoItem> | LogoItem[]): ClientLogo[] =>

@@ -131,6 +131,7 @@ const faqData = [
 export const page: MicrosoftPageContent = {
   slug: "cloud-migration",
   heroPhoto: true,
+  heroMobileImageHeight: 340, // phones: banner photo 340px tall
   hero: {
     crumbs: [
       { label: "Home", href: "/" },
@@ -144,10 +145,11 @@ export const page: MicrosoftPageContent = {
       "GS IT handles cloud migration for businesses across the UAE, moving servers and applications to Microsoft Azure in small, planned groups. Our engineers test each workload before your users switch and agree on a rollback plan before every cutover.",
     backgroundImage: "/assets/images/cloud-migration/cloud-migration-hr.webp",
     backgroundImageAlt: BANNER_ALT,
-    mobbanner: "/assets/images/cloud-migration/cloud-migration-mbl.webp",
+    mobbanner: "/assets/images/cloud-migration/cloud-migration-banner-mobile.jpg", // phones: right side of the desktop photo; JPEG, as it is also the share image
     buttons: [
       {
         text: "Request a migration assessment",
+        shortText: "Request an assessment",
         icon: "ArrowRight",
         bgButton: "bg-primary",
         dark: true,

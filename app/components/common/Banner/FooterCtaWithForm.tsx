@@ -88,6 +88,9 @@ interface ctaProps {
   /** Phones, opt-in: the photo at the top as a block of this height in px (e.g. 340), cropped to fill the width */
   mobileImageHeight?: number;
 
+  /** Opt-in: show the photo only from lg (1024px) up; phones and tablets get the copy and form on white */
+  imageFromLg?: boolean;
+
   /** No longer used: the phone photo now always fades into the copy below it. Kept so existing pages still compile. */
   mobileImageFade?: boolean;
 
@@ -153,6 +156,7 @@ export default function FooterCtaWithForm({
   floatingErrors = false,
   mobileImageHeight,
   mobileImageFade = false,
+  imageFromLg = false,
   customSubmit = true,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
@@ -440,7 +444,7 @@ export default function FooterCtaWithForm({
         isMobile ? "bg-top " : "bg-right"
       }`}
       style={{
-        backgroundImage: isMobile || !data.backgroundImage || desktopImg ? "none" : `url('${data.backgroundImage}')`,
+        backgroundImage: isMobile || !data.backgroundImage || desktopImg || imageFromLg ? "none" : `url('${data.backgroundImage}')`,
         backgroundSize: "cover",
         backgroundPosition: "right center",
         backgroundRepeat: "no-repeat",
@@ -448,7 +452,16 @@ export default function FooterCtaWithForm({
       }}
     >
       {/* altOnDesktop: the desktop photo as a real image with its alt, behind the fades and the copy */}
-      {desktopImg && (
+      {imageFromLg && data.backgroundImage && (
+        <Image
+          src={data.backgroundImage}
+          alt={data.altOnDesktop ? data.imageAlt ?? "" : ""}
+          fill
+          unoptimized
+          className="hidden object-cover object-[right_center] lg:block"
+        />
+      )}
+      {desktopImg && !imageFromLg && (
         <Image
           src={data.backgroundImage}
           alt={data.imageAlt ?? ""}
@@ -459,7 +472,7 @@ export default function FooterCtaWithForm({
       )}
       {/* Phones: the photo as its own block at the top, fading into the white copy area below.
           It sits in the normal flow, so pages need no top padding to make room for it. */}
-      {data.mobbanner && (
+      {data.mobbanner && !imageFromLg && (
         <div className="relative w-full px-3 pt-3 md:hidden">
           {mobileImageHeight ? (
             <div className="relative w-full overflow-hidden rounded-2xl" style={{ height: `${mobileImageHeight}px` }}>
@@ -482,16 +495,16 @@ export default function FooterCtaWithForm({
         </div>
       )}
 
-      <div className="hidden md:block absolute inset-0 bg-[linear-gradient(90deg,#fff_0%,#fff_38%,rgba(255,255,255,0.9)_48%,rgba(255,255,255,0.55)_60%,rgba(255,255,255,0.2)_70%,rgba(255,255,255,0)_80%)]" />
+      <div className={`hidden ${imageFromLg ? "lg:block" : "md:block"} absolute inset-0 bg-[linear-gradient(90deg,#fff_0%,#fff_38%,rgba(255,255,255,0.9)_48%,rgba(255,255,255,0.55)_60%,rgba(255,255,255,0.2)_70%,rgba(255,255,255,0)_80%)]`} />
 
-      <div className="hidden md:block 3xl:hidden absolute inset-x-0 bottom-0 h-[55%] bg-[linear-gradient(0deg,#fff_0%,rgba(255,255,255,0.82)_38%,rgba(255,255,255,0)_100%)]" />
+      <div className={`hidden ${imageFromLg ? "lg:block" : "md:block"} 3xl:hidden absolute inset-x-0 bottom-0 h-[55%] bg-[linear-gradient(0deg,#fff_0%,rgba(255,255,255,0.82)_38%,rgba(255,255,255,0)_100%)]`} />
 
 
       <div className="container relative z-10">
-        <div className="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-10 lg:gap-8 max-md:pb-5">
+        <div className="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-6 lg:gap-8 max-md:pb-5">
           {/* ───────── Left content ───────── */}
           <div
-            className={`${sectionspace} py-12 md:py-20 lg:py-52 max-md:!pt-2 relative xl:w-fit`}
+            className={`${sectionspace} py-12 md:py-20 lg:py-52 ${imageFromLg ? "max-md:!pt-8" : "max-md:!pt-2"} relative xl:w-fit`}
           >
             <div className="relative flex flex-col gap-6 2xl:gap-6">
               <div>

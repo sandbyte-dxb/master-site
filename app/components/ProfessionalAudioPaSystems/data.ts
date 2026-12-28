@@ -301,7 +301,7 @@ export const processData: ProcessOutputsData = {
   note: {
     text: "Support after handover is available under our {link}.",
     link: { text: "AV annual maintenance contracts", href: "/av-annual-maintenance-contract" },
-    button: { text: "See our AV installation & integration", href: "/av-installation-and-integration" },
+    button: { text: "See our AV installation & integration", shortText: "AV installation", href: "/av-installation-and-integration" },
   },
 };
 

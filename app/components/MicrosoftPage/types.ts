@@ -51,6 +51,7 @@ export interface MicrosoftPageData {
   heroNoFade?: boolean; // opt-in: no fade at all over the photo banner (the photo carries its own)
   heroDark?: boolean; // opt-in, photo banner: dark hero (navy fade, white text) from 768px up; phones keep the light hero
   heroDescWidth?: string; // opt-in: width of the banner description, e.g. "max-w-[54ch]" (default max-w-[60ch])
+  heroMobileImageHeight?: number; // opt-in, photo banner: phone photo height in px (e.g. 340); left off: the banner default
   heroTabletOverlay?: boolean; // opt-in: extra white fade from the left on tablets only (768–1279px), so the copy stays readable over the photo
   sections: Section[];
   // showAllOnMobile: opt-in, phones show every question with no "See All" button

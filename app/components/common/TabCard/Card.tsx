@@ -151,13 +151,15 @@ export default function Card({ data, cta, gridcount = "3", border = true }: Card
           <div className="flex-1" />
 
           
-          <CustomButton 
+          <div className="mt-4">
+            <CustomButton 
                               text={cta.buttonText}
                               icon='/assets/images/icons/fullarrow.svg' 
                               dark={true}
                               href={cta.href} 
                                
                             />
+          </div>
         </div>
       )}
     </div>

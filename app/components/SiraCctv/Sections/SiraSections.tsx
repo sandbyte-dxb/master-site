@@ -1,7 +1,8 @@
 /* eslint-disable @next/next/no-img-element */
 import SectionTag from "@/app/components/common/Heading/SectionTag";
 import HeadingTag from "@/app/components/common/Heading/HeadingTag";
-import { AmcHead, Linked, Section, type HeadData, type TextWithLinks } from "@/app/components/CctvAmc/Sections/parts";
+import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import { Linked, Section, type HeadData, type TextWithLinks } from "@/app/components/CctvAmc/Sections/parts";
 
 // SIRA-approved CCTV sections with no shared equivalent: the photo + copy overview with its three asks,
 // and the ten-step approval process grouped in three phases. Everything else on the page uses common/Sections.
@@ -40,7 +41,7 @@ export function Overview({ data }: { data: OverviewData }) {
       <h3 className="mt-52 text-[22px] leading-[1.4] font-medium tracking-[-0.03em] text-paragraph">{data.listTitle}</h3>
       <div className="mt-5 grid gap-3 md:grid-cols-3 md:gap-6">
         {data.items.map((it, i) => (
-          <div key={it.title} className="flex gap-4 rounded-2xl border border-[#efefef] bg-[#fafafd] p-6">
+          <div key={it.title} className="flex flex-col gap-3 rounded-2xl border border-[#efefef] bg-[#fafafd] p-4 lg:p-6 md:flex-row md:gap-4">
             <span aria-hidden="true" className="text-[28px] leading-none font-medium text-[#c7d9fb]">
               {String(i + 1).padStart(2, "0")}
             </span>
@@ -73,7 +74,12 @@ export function Process({ data }: { data: ProcessData }) {
   const starts = data.phases.map((_, i) => data.phases.slice(0, i).reduce((sum, p) => sum + p.steps.length, 0));
   return (
     <Section id="process">
-      <AmcHead data={data.head} />
+      {/* Common section header, default look: intro under the heading */}
+      <SectionHeader
+        data={{ tag: data.head.tag, heading: data.head.heading, highlightLast: data.head.highlightLast }}
+        variant="default"
+        subheadNode={data.head.intro ? <Linked value={data.head.intro} /> : undefined}
+      />
       <div className="mt-52 grid gap-6">
         {data.phases.map((ph, pi) => (
           <div key={ph.label} className="grid gap-4 rounded-2xl border border-[#e8e8e8] bg-[#f8f9fd] p-4 md:p-6 xl:grid-cols-[260px_1fr] xl:gap-6">
