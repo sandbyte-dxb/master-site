@@ -1,7 +1,7 @@
  import { portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: "Digital Signage Solutions · Dubai & UAE · Since 2013",
+  tag: `Digital Signage Solutions · Dubai, UAE · ${portfolioData.years}+ Years`,
   heading: "Digital Signage \n Solutions in Dubai",
   highlightLast: 3,
   description: "GS IT is a digital signage company in Dubai that designs, supplies, installs and supports display systems for businesses across the UAE.",

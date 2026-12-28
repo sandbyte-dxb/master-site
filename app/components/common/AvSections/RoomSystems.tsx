@@ -27,7 +27,8 @@ export interface RoomSystemsData {
   subhead: string;
   specLabels: { wall: string; vc: string; ctl: string; int: string };
   // enquiry (optional): an enquiry form tab; the button then opens that tab with this room picked (hides the address)
-  button: { text: string; href: string; enquiry?: string };
+  // hideUrl (optional, default off): same-page href ("#…") becomes a button, so no address shows on hover
+  button: { text: string; href: string; enquiry?: string; hideUrl?: boolean };
   rooms: Room[];
   note?: { text: string; link: { text: string; href: string } }; // optional line under the rooms, ending in a link
 }
@@ -113,7 +114,7 @@ export default function RoomSystems({ data, variant, subtitleClass, id = "rooms"
               bgButton="bg-primary"
               dark
               href={data.button.enquiry ? enquiryHref(data.button.enquiry, { model: room.tab, src: data.button.text }) : data.button.href}
-              hideUrl={!!data.button.enquiry}
+              hideUrl={!!data.button.enquiry || !!data.button.hideUrl}
             />
           </div>
         </div>

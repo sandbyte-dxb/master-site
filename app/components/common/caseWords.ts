@@ -36,7 +36,7 @@ export const CASE_WORDS: string[] = [
   "IP", "IPsec", "ANSI", "TIA", "EIA", "MDF", "LC", "ICT", "Wi-Fi", "PoE", "UPOE", "GbE", "LAN", "WAN", "WLAN", "VLAN", "VXLAN", "EVPN", "VRF", "SD-WAN",
   "SD-RED", "SD-Access", "MPLS", "BGP", "OSPF", "EIGRP", "RIP", "IS-IS", "LACP", "LLDP-MED", "IGMP", "DHCP", "DNS",
   "NAT", "ARP", "TCP", "UDP", "QUIC", "HTTPS", "SNMP", "SNTP", "STUN", "RTSP", "DSCP", "QoS", "ToS", "ACL", "MAC",
-  "MACsec", "RadSec", "RADIUS", "SSID", "BSSID", "PPSK", "MIMO", "MU-MIMO", "OFDMA", "DFS", "WPA3", "LTE", "RF",
+  "MACsec", "RadSec", "RADIUS", "SSID", "BSSID", "PPSK", "MIMO", "MU-MIMO", "OFDMA", "DFS", "WPA3", "LTE", "RF", "VSAT", "MEO",
   "NFC", "RFID", "BLE", "GPS", "LoRaWAN", "IoT", "SFP", "SFP+", "QSFP+", "QSFP-DD", "RJ-45", "UTP", "SDI", "DVI", "CWDM", "OTDR",
   "PSE", "PSU", "UPS", "PHY", "DIN", "EtherChannel", "StackPower", "StackWise", "CleanAir", "UniFi", "CloudKey",
   "GE", "AP", "HA", "RPS", "ISR", "MX", "XG", "VDOM", "CLI", "MGMT", "DSL", "MAB", "REST", "RFC", "GPIO", "AC", "DC",
@@ -155,6 +155,7 @@ export const TITLE_PHRASES: string[] = [
   "Switch Off",
   "Sign Off",
   "Take Over",
+  "Takes Over",
   "Hand Over",
 ];
 

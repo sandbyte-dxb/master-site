@@ -39,7 +39,7 @@ import {
 // /remote-it-support-dubai: sections in the order of the handoff, built from the IT AMC page's sections and shared ones
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData} descstyle="max-w-[56ch]" />
+    <BannerMain bannerData={bannerData} descstyle="max-w-[56ch]" sideFadeVariant="light"  hideOverlayFrom={1380}/>
     <TrustedBy TrustedbyData={trustedByData} />
     <InfoTileGrid data={overviewData} id="overview" />
 
@@ -53,10 +53,10 @@ const Index = () => (
     <CanCannotColumns data={limitsData} id="limits">
       <CtaBand data={limitsNote} className="mt-6" />
     </CanCannotColumns>
-    <ComparisonTableSection data={compareData} footerHeading="h3" />
+    <ComparisonTableSection data={compareData} footerHeading="h3" highlightFirst />
     <GettingStartedSection data={processData} columns={4} id="process" />
     <SlaEscalationSection data={slaData} id="sla" />
-    <TeamAccreditationSection data={teamData} columns={3} />
+    <TeamAccreditationSection data={teamData} columns={3} fadeOnMobile />
     <QuoteBand data={reviewData} id="reviews" />
     <FactorTiles data={costData} id="cost">
       <CtaBand data={costNote} className="mt-6" />

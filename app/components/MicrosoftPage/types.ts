@@ -62,6 +62,7 @@ export interface MicrosoftPageData {
 }
 
 // A page's SEO (meta, OG/Twitter, schema) kept in its own file under ./seo, and its content under ./data;
-// the page joins them as { ...content, ...pageSeo }.
+// the page joins them as { ...content, ...pageSeo }. A page whose SEO file builds its own metadata and JSON-LD
+// (e.g. seo/microsoft-perception.seo.ts) passes its content alone; the shared Index takes either type.
 export type MicrosoftPageSeo = Pick<MicrosoftPageData, "seo" | "jsonLd">;
 export type MicrosoftPageContent = Omit<MicrosoftPageData, "seo" | "jsonLd">;

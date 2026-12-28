@@ -1,13 +1,9 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // From the Microsoft Perception handoff (gsit-microsoft-perception-update, microsoft-perception.html), word for word.
-import type { MicrosoftPageData } from "../types";
-import { CANONICAL_SITE } from "@/app/components/common/site";
+// Visible content only: the head tags and JSON-LD are in ../seo/microsoft-perception.seo.ts (AGENTS.md "SEO files: one per page").
+import type { MicrosoftPageContent } from "../types";
 
-// Canonical and schema links on the live domain; images stay on SITE, where the files are served
-const URL = `${CANONICAL_SITE}/microsoft-perception`;
 const HERO_ALT = "Security lead reviewing red, blue and green agent teams linked to one approval step on a monitor";
-const DESCRIPTION =
-  "Microsoft Perception in Dubai: AI agents that test, investigate and fix security gaps, with your approval. Setup and cost control for UAE teams by GS IT.";
 
 // Card icons from the handoff (shared by the product and "works with" cards)
 const shield = '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path>';
@@ -19,51 +15,8 @@ const person = '<circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6
 const grid =
   '<rect x="4" y="4" width="7" height="7" rx="1.5"></rect><rect x="13" y="4" width="7" height="7" rx="1.5"></rect><rect x="4" y="13" width="7" height="7" rx="1.5"></rect><rect x="13" y="13" width="7" height="7" rx="1.5"></rect>';
 
-export const page: MicrosoftPageData = {
+export const page: MicrosoftPageContent = {
   slug: "microsoft-perception",
-  seo: {
-    title: "Microsoft Perception in Dubai | AI Security Agents | GS IT",
-    description: DESCRIPTION,
-    ogTitle: "Microsoft Perception in Dubai | GS IT",
-    ogDescription: DESCRIPTION,
-    // Share image: the page's mobile banner (cropped from the handoff banner, as on the other Microsoft product pages)
-    image: "/assets/images/microsoft/microsoft-perception-mob-banner.jpeg",
-    imageWidth: 980,
-    imageHeight: 817,
-    imageType: "image/jpeg",
-    imageAlt: HERO_ALT,
-  },
-  // Schema: FAQPage (questions follow the visible FAQ) and BreadcrumbList
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Microsoft",
-          item: `${CANONICAL_SITE}/microsoft-partner-dubai`,
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Microsoft security",
-          item: `${CANONICAL_SITE}/microsoft-365-security`,
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Microsoft Perception",
-          item: URL,
-        },
-      ],
-    },
-  ],
   heroPhoto: true, // full-width photo banner
   heroOverlay: true, // white fade on the left, behind the copy
   hero: {
@@ -71,13 +24,13 @@ export const page: MicrosoftPageData = {
     heading: "Microsoft Perception in Dubai\nAI agents for security operations",
     highlightLast: 5,
     description:
-      "Microsoft Perception, first shown as Project Perception, puts teams of AI agents to work inside the Microsoft Defender portal. They look for weak points, investigate alerts and recommend fixes, and your team approves the critical actions. It needs Microsoft 365 E5 or E7. GS IT checks your licences, sets it up and keeps the spend under control.",
+      "Microsoft Perception, first shown as Project Perception, puts teams of AI agents to work inside the Microsoft Defender portal. They look for weak points, investigate alerts and recommend fixes, and your team approves the critical actions. It needs Microsoft 365 E5 or E7. GS IT checks your licenses, sets it up and keeps the spend under control.",
     backgroundImage: "/assets/images/microsoft/microsoft-perception-banner.jpeg",
     backgroundImageAlt: HERO_ALT,
     mobbanner: "/assets/images/microsoft/microsoft-perception-mob-banner.jpeg",
     buttons: [
       {
-        text: "See the products",
+        text: "See the agents",
         icon: "ArrowDown",
         bgButton: "bg-primary",
         dark: true,
@@ -95,7 +48,7 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       { value: "3 teams", desc: "of AI agents: red, blue and green" },
-      { value: "E5 or E7", desc: "licence needed to use it" },
+      { value: "E5 or E7", desc: "license needed to use it" },
       { value: "Pay as you go", desc: "billing, with a budget you set" },
     ],
   },
@@ -114,6 +67,7 @@ export const page: MicrosoftPageData = {
             big: "Red, blue, green",
             title: "Three teams that hand work to each other",
             dim: "One playbook from finding to fix",
+            dimAsText: true, // the gray line sits under the <h3> as text, not inside it
             text: [
               "Red agents look for ways in, blue agents investigate threats and green agents plan the repair. A finding from one team becomes a task for the next.",
             ],
@@ -122,6 +76,7 @@ export const page: MicrosoftPageData = {
             variant: "light",
             title: "Alerts sorted with the reasoning shown",
             dim: "Triage in the Defender queue",
+            dimAsText: true,
             text: [
               "The Triage Agent gives each alert it covers a verdict and explains why, so analysts can check the evidence before they act.",
             ],
@@ -130,6 +85,7 @@ export const page: MicrosoftPageData = {
             variant: "dark",
             title: "Nothing critical runs without a yes",
             dim: "Approvals, roles and logs",
+            dimAsText: true,
             text: [
               "Agents run with limited permissions and ask before high-impact actions.",
               "You can reject a step, redirect a session or stop it, and every action is logged.",
@@ -172,7 +128,7 @@ export const page: MicrosoftPageData = {
             points: [
               "Recon Agent for attack paths and choke points",
               "Excess permissions and weak configurations flagged",
-              "Web App Pen Test Agent for apps you authorise",
+              "Web App Pen Test Agent for apps you authorize",
               "Extra setup needed after Perception is switched on",
             ],
             licence: {
@@ -242,7 +198,7 @@ export const page: MicrosoftPageData = {
           "Perception is billed by usage, not per user. We estimate the cost before you start and review it every month.",
         data: [
           {
-            kicker: "Licence",
+            kicker: "License",
             title: "Microsoft 365 E5 or E7",
             text: "Your tenant needs one of these plans before Perception appears in the Defender portal.",
           },
@@ -282,9 +238,9 @@ export const page: MicrosoftPageData = {
         heading: "Rolled out in stages\nyour team can absorb",
         highlightLast: 4,
         subhead:
-          "Security changes how people work, so every step is tested on a small group before it reaches everyone. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+          "Security changes how people work, so new agents are piloted with a small group before they reach everyone. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
         data: [
-          { title: "Check", text: "Licences, Defender roles and which security products are live." },
+          { title: "Check", text: "Licenses, Defender roles and which security products are live." },
           { title: "Estimate", text: "Expected usage and a monthly budget, agreed before anything runs." },
           { title: "Set up", text: "Agents, permissions and approvals configured in the Defender portal." },
           { title: "Pilot", text: "One or two low-risk playbooks, with every result checked by a person." },
@@ -322,7 +278,7 @@ export const page: MicrosoftPageData = {
           {
             icon: grid,
             title: "All Microsoft security products",
-            description: "Compare the full range and what each licence includes.",
+            description: "Compare the full range and what each license includes.",
             link: { text: "Learn more", href: "/microsoft-365-security" },
           },
         ],
@@ -342,13 +298,14 @@ export const page: MicrosoftPageData = {
       {
         question: "How is Perception different from Security Copilot?",
         answer:
-          "Security Copilot is an assistant that answers questions, summarises incidents and drafts queries for your analysts. Perception coordinates teams of agents that carry out security work through playbooks. Microsoft describes them as complementary and prices them separately.",
+          "Security Copilot is an assistant that answers questions, summarizes incidents and drafts queries for your analysts. Perception coordinates teams of agents that carry out security work through playbooks. Microsoft describes them as complementary and prices them separately.",
         links: [{ text: "Security Copilot", href: "/microsoft-copilot-for-security" }],
       },
       {
-        question: "Which licence do we need for Microsoft Perception?",
+        question: "Which license do we need for Microsoft Perception?",
         answer:
           "Microsoft lists Microsoft 365 E5 or E7 as the requirement, and usage is billed on top. You also need a Security Administrator to complete setup and Defender role-based access active on at least one product. We check all three first.",
+        links: [{ text: "Microsoft 365 E5 or E7", href: "/microsoft-365-pricing-plans" }],
       },
       {
         question: "Can the agents make changes without our approval?",
@@ -374,7 +331,7 @@ export const page: MicrosoftPageData = {
     steps: [
       "Tell us your users, current plan and what you need.",
       "We review what you own and what is switched on.",
-      "You get a plan with licences, scope and quote.",
+      "You get a plan with licenses, scope and quote.",
     ],
     note: "",
     glance: {
@@ -394,15 +351,15 @@ export const page: MicrosoftPageData = {
       },
       {
         value: "quote",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Perception quote",
-        pickName: "New licences",
-        doneName: "new licences",
+        pickName: "New licenses",
+        doneName: "new licenses",
       },
       {
         value: "renewal",
         label: "Renewal or add users",
-        title: "Renew or change licences",
+        title: "Renew or change licenses",
         pickName: "Renewal or add users",
         doneName: "renewal or add users",
       },

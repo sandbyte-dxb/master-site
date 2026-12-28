@@ -5,9 +5,11 @@ export const bannerData = {
   tag: "Kiosk Installation · Dubai, UAE · Since 2013",
   heading: "Digital Kiosk Solutions \nfor Every Space & Business",
   highlightLast: 5,
-  description: "GS IT executes end-to-end digital kiosk setup across the UAE, handling site preparation, mounting, system integration, and post-launch support. ",
+  description: "GS IT executes end-to-end digital kiosk setup across the UAE, handling site preparation, mounting, system integration, and post-launch support under an AMC.",
   backgroundImage: "/assets/images/digital-kiosk/banner.jpeg",
   mobbanner: "/assets/images/digital-kiosk/mob-banner.jpeg",
+  // One alt for every screen size; also the share image alt (seo.ts, via bannerShareImage)
+  backgroundImageAlt: "Two white freestanding digital kiosks with touch screens in a commercial lobby",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "Of AV & IT delivery in the UAE" },
     { value: "IP65 Sealing", desc: "Sealed builds for exposed outdoor sites" },
@@ -20,14 +22,16 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      // Scrolls to the "Digital Kiosk Solutions: Streamlining High-Traffic Venues" section (id set in Index.tsx); no address on hover
+      href: "#solutions",
+      hideUrl: true,
     },
     {
       text: "Talk to Kiosk experts",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/",
+      href: "/contact-it-services-dubai",
     },
   ],
 };
@@ -35,7 +39,7 @@ export const servicesData = {
   tag: "Our Solutions",
   heading: "Digital Kiosk Solutions: \nStreamlining High-Traffic Venues",
   highlightLast: 3,
-  subhead: "Our digital kiosk installations streamline daily foot traffic, guest check-ins, and on-site payments automatically.",
+  subhead: "Our digital kiosks keep visitors moving through high-traffic venues, from guest check-ins to on-site payments.",
 servicesData: [
   {
     icon: "/assets/images/icons/step.svg",
@@ -55,7 +59,7 @@ servicesData: [
     icon: "ListOrdered",
     title: "Queue Management Kiosks",
     description: "Automated ticket dispatch connects walk-in guests directly to open service desks.",
-    href: "#",
+    href: "/queue-management-system",
     featured: true,
   },
   {
@@ -86,7 +90,7 @@ servicesData: [
   heading: "Interactive Digital Kiosks \n to Simplify Daily Visitor Flow",
   highlightLast: 5 ,
   subhead:
-    "GS IT deploys standard touch screen kiosks to help maintain fast transaction speeds across all customer touchpoints.",
+    "A digital kiosk is a touch screen terminal where visitors check in, pay, find their way or get information without waiting for staff. GS IT supplies, installs and supports kiosks across Dubai and the UAE, configured for each site to keep transactions fast at every customer touchpoint.",
  items: [
   {
     type: "card",
@@ -103,11 +107,13 @@ servicesData: [
   {
     type: "image",
     image: "/assets/images/digital-kiosk/overview1.jpeg",
+    alt: "Hand touching the screen of an orange self-service kiosk",
     title: "",
   },
   {
     type: "image",
     image: "/assets/images/digital-kiosk/overview2.jpeg",
+    alt: "Visitor using a touch screen wayfinding kiosk with a city map",
     title: "",
   },
   {
@@ -131,11 +137,11 @@ export const whyChooseUsData = {
   subhead: "Direct manufacturer ties and local technical teams keep hardware deployment running on schedule.",
   points: [
     { title: "Network & Power Groundwork", description: "In-house cabling teams manage site power runs and data connections before setup." },
-    { title: "Public Use Durability Focus", description: "Capacitive screens handle high repeat taps, while resistive glass allows gloved input." },
+    { title: "Public Use Durability Focus", description: "Capacitive screens handle high repeat taps, while resistive touch screens allow gloved input." },
     { title: "Authorized Hardware Partnerships", description: "Direct factory channels secure genuine commercial panels and shorten lead times." },
     { title: "Outdoor Kiosks Suited to UAE Weather", description: "IP65 dust-tight enclosures with active thermal cooling withstand the UAE climate." },
-    { title: "Certified Payment Integration", description: "Engineers configure card terminals and printers aligned with local banking rules." },
-    { title: "Custom Software & API Integration", description: "Internal software teams link front-end interface screens to active core databases." },
+    { title: "Payment Terminal Integration", description: "Engineers configure card terminals and printers aligned with local banking rules." },
+    { title: "Custom Software & API Integration", description: "Internal software teams connect kiosk screens to your core systems and databases." },
   ],
 };
 
@@ -161,7 +167,7 @@ export const throwDistanceData = {
   heading: "Kiosk Enclosure Formats & \n the Areas They Suit",
   highlightLast: 4 ,
   subhead:
-    "Selecting the proper enclosure format ensures your interactive kiosk setup matches your space and foot traffic.",
+    "Choosing the right enclosure format helps the kiosk fit your space and foot traffic.",
   tablecolumn: [
   { key: "key1", label: "Enclosure Format" },
   { key: "key2", label: "Typical Screen" },
@@ -191,12 +197,12 @@ items: [
     key1: "Outdoor sealed enclosure",
     key2: "43 to 75 inch",
     key3: "Entrances and open plazas",
-    key4: "Sealed body with active cooling and a high brightness panel",
+    key4: "Sealed body with active cooling and a high-brightness panel",
   },
   {
     key1: "Wall recessed unit",
     key2: "32 to 55 inch",
-    key3: "Fit out and new build projects",
+    key3: "Fit-out and new-build projects",
     key4: "Needs a wall pocket agreed with the main contractor",
   },
 ],
@@ -204,6 +210,7 @@ cta: {
   title: "Need custom enclosure formats suited to your space?",
   description:"Share your floor plans or installation requirements with our technical team to plan the right hardware deployment for your facility.",
   button:'Book a consultation',
+  href: "/contact-it-services-dubai",
   background:"bg-[#F5F9FC]", 
 }
 };
@@ -229,8 +236,9 @@ export const recomData = {
   heading: "Need expert assistance on your \ndigital kiosk rollout?",
   highlightLast: 9,
   description: "Speak directly with our technical team to discuss hardware options, site requirements, and deployment schedules.",
-  points: ["Site Survey with Power & Data Mapping", "Reach Height Against the Access Code", "Enclosure Format Shortlist for Your Floor", "Arabic & English on a Single Build"],
+  points: ["Site Survey with Power & Data Mapping", "Reach Height Checked Against Accessibility Requirements", "Enclosure Format Shortlist for Your Floor", "Arabic & English on a Single Build"],
   cta: "Book a consultation",
+  ctaHref: "/contact-it-services-dubai",
 };
 
 export const faqHeaderData = {
@@ -252,7 +260,7 @@ export const faqHeaderData = {
     },
     {
       question: "Do you supply the software or only the hardware?",
-      answer: "We supply both components through our digital signage kiosk solutions. Custom interfaces match your service workflow during the kiosk setup phase. If you use an existing booking or record system, we connect directly using supported APIs.",
+      answer: "We supply both components through our digital kiosk solutions. Custom interfaces match your service workflow during the kiosk setup phase. If you use an existing booking or record system, we connect directly using supported APIs.",
     },
     {
       question: "Can the kiosk interface run in Arabic and English?",
@@ -261,18 +269,20 @@ export const faqHeaderData = {
     {
       question: "What happens if a kiosk stops working after installation?",
       answer: "Support depends on your maintenance agreement. Clients with an active AMC receive remote monitoring and scheduled field service. Without an AMC, support ends at handover, and subsequent site visits are billed individually.",
+      links: [{ text: "Clients with an active AMC receive remote monitoring and scheduled field service", href: "/av-annual-maintenance-contract" }],
     },
     {
       question: "Can existing screens be converted into interactive digital kiosks?",
-      answer: "Yes, adding a touch overlay and compatible mount turns a commercial panel into interactive digital kiosks. Consumer TVs are unsuitable for this conversion because their display panels only support six hours of daily use.",
+      answer: "Yes, adding a touch overlay and compatible mount turns a commercial panel into an interactive digital kiosk. Consumer TVs are not recommended for this conversion because they are not rated for continuous all-day operation.",
     },
     {
-      question: "How do you setup kiosk hardware in an occupied building?",
-      answer: "We schedule the process in phases to prevent disruption to daily operations. Technicians who setup kiosk hardware complete mounting and running cables after business hours. Content configuration and system testing occur quietly the next day.",
+      question: "How do you set up kiosk hardware in an occupied building?",
+      answer: "We schedule the process in phases to prevent disruption to daily operations. Technicians who set up kiosk hardware complete mounting and cable runs after business hours. Content configuration and system testing occur quietly the next day.",
     },
     {
       question: "Are digital signage kiosks and self service kiosks the same thing?",
-      answer: "No, digital signage kiosks display promotional content to passersby, while self-service units process user inputs and transactions. Certain deployments run both functions together on a single digital kiosks screen.",
+      answer: "No, digital signage kiosks display promotional content to passersby, while self-service units process user inputs and transactions. Certain deployments run both functions together on a single kiosk screen.",
+      links: [{ text: "No, digital signage kiosks display promotional content to passersby", href: "/digital-signage-solutions" }],
     },
     {
       question: "Can kiosks be relocated or repurposed later?",
@@ -287,11 +297,11 @@ export const WifiServicesData = {
   highlightLast: 3,
   subhead: "Module choice decides what a visitor can complete at touch screen kiosks without reaching a staffed counter.",
   items: [
-    { image: "/assets/images/digital-kiosk/add-on-1.jpeg", title: "Card Payment Terminal", description: "Contactless and chip acceptance certified with your acquiring bank in the UAE." },
+    { image: "/assets/images/digital-kiosk/add-on-1.jpeg", title: "Card Payment Terminal", description: "Contactless and chip acceptance, set up with your acquiring bank in the UAE." },
     { image: "/assets/images/digital-kiosk/add-on-2.jpeg", title: "Receipt & Ticket Printer", description: "Thermal output handles fast token generation and customer transaction slips." },
     { image: "/assets/images/digital-kiosk/add-on-3.jpeg", title: "Barcode & QR Scanner", description: "Optical sensors scan mobile booking codes and printed access passes instantly." },
     { image: "/assets/images/digital-kiosk/add-on-4.jpeg", title: "ID & Passport Reader", description: "Optical extraction captures guest credentials for swift visitor entry workflows." },
-    { image: "/assets/images/digital-kiosk/add-on-5.jpeg", title: "Camera & Badge Photo", description: "Privacy-compliant photo capture logs visitor profiles for secure building entry." },
+    { image: "/assets/images/digital-kiosk/add-on-5.jpeg", title: "Camera & Badge Photo", description: "Photo capture logs visitor profiles for badges and secure building entry, with storage set to your privacy policy." },
     { image: "/assets/images/digital-kiosk/add-on-6.jpeg", title: "Assistance Call Button", description: "Instant notifications signal floor staff whenever a user requires manual help." },
   ],
 };
@@ -313,7 +323,7 @@ export const IndustriesHeaderData = {
   industryCTA: {
     title: "Your Environment",
     description: "Send your floor layout drawings to customize unit placements.",
-    href: "/",
+    href: "/contact-it-services-dubai",
   },
 };
 
@@ -331,3 +341,6 @@ export const postdevelopmentData = {
     { number: "06", title: "Handover & Training", description: "Staff get full administrative documentation and hands-on operational guidance." },
   ],
 };
+
+// Client reviews (testimonialsData in common/data.ts) left out on this page, by name: this one is about a theater installation
+export const hiddenReviewNames = ["Mark Jestony Catolos"];
