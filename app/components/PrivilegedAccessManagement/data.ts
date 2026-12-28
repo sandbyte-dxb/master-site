@@ -6,45 +6,44 @@ import type { CyberPageData } from "@/app/components/CyberServices/types";
 const data = fillPortfolio<CyberPageData>({
   slug: "privileged-access-management-dubai",
   hero: {
-    tag: "Privileged Access Management · Dubai, UAE",
+    tag: "Privileged Access Management · Dubai & UAE",
     heading: "Privileged Access Management (PAM)\nSolutions in Dubai",
     highlightLast: 3,
-    description: "GS IT helps businesses across the UAE control admin access: passwords stay in a secure vault, admin rights are given only when needed, and every privileged session is recorded.",
+    description: "GS IT helps businesses across the UAE control admin access: passwords stay in a secure vault, admin rights are given only when needed, and privileged sessions can be recorded for audits.",
     backgroundImage: "/assets/images/privileged-access-management-dubai/pam-hero.webp",
     backgroundImageAlt: "Two IT engineers reviewing privileged account activity on a monitor",
     mobbanner: "/assets/images/privileged-access-management-dubai/pam-mobile-banner.jpg",
     mobbannerAlt: "Two IT engineers reviewing privileged account activity on a monitor",
     buttons: [
       {
-        text: "Book a Privileged Access Review",
-        shortText: "Book a Review",
+        text: "View PAM solutions",
         icon: "ArrowRight",
         bgButton: "bg-primary",
         dark: true,
-        href: "#ia-quote",
+        href: "#ia-solutions",
         hideUrl: true,
       },
       {
-        text: "View PAM Solutions",
+        text: "Book a consultation",
         icon: "ArrowRight",
         bgButton: "bg-white",
         dark: false,
-        href: "#ia-solutions",
+        href: "#ia-quote",
         hideUrl: true,
       },
     ],
     points: [
       {
-        value: "{years}+ Years",
-        desc: "Securing UAE Businesses",
+        value: "{years}+ years",
+        desc: "Securing UAE businesses",
       },
       {
-        value: "On-Demand",
-        desc: "Admin Rights That Auto-Expire",
+        value: "On-demand",
+        desc: "Admin rights that auto-expire",
       },
       {
-        value: "UAE-Wide",
-        desc: "On-Site Deployment Coverage",
+        value: "UAE-wide",
+        desc: "On-site deployment coverage",
       },
     ],
   },
@@ -54,21 +53,21 @@ const data = fillPortfolio<CyberPageData>({
       type: "overview",
       head: {
         tag: "Overview",
-        heading: "Admin Accounts Hold the Keys\nPAM Decides Who Uses Them",
-        highlightLast: 5,
+        heading: "Privileged Accounts Need\nStronger Access Controls",
+        highlightLast: 3,
         subhead: "",
       },
       paragraphs: [
-        "Privileged access management (PAM) is a set of tools and rules that controls the accounts with admin rights: domain admins, server root accounts, firewall admin logins, database owners and service accounts. Instead of staff knowing these passwords, a PAM vault holds them, opens access for a set task and time, and changes the password afterward. Privileged sessions can be recorded, so you can see what was changed and by whom. PAM sits inside identity and access management, and everyday staff sign-in and MFA are covered on our IAM & MFA page.",
+        "Privileged access management (PAM) protects accounts that can change critical systems, including domain admins, server root accounts, firewall admin logins, database owners and service accounts. It gives approved users access for a specific task, keeps passwords hidden and rotates credentials after use. Session recording adds a reviewable record of administrator activity, which supports investigations and compliance. PAM is one part of identity and access management, which also includes staff sign-in and MFA.",
       ],
       paragraphLinks: [
         {
-          text: "IAM & MFA page",
+          text: "identity and access management",
           href: "/identity-and-access-management-solutions",
         },
       ],
       callout: {
-        text: "The work starts with a hunt for admin passwords: in scheduled tasks, old scripts, shared spreadsheets and vendor accounts nobody disabled. From there, GS IT builds the vault, sets who can request which rights and who approves, connects your servers and network devices, and turns on recording for the sessions your auditors care about.",
+        text: "GS IT begins each PAM project by locating admin passwords across scheduled tasks, scripts, shared spreadsheets and unused vendor accounts. With these accounts identified, our engineers set up the vault, define who can request and approve access, and connect your servers and network devices. Session recording is configured to match your audit requirements.",
       },
       image: {
         src: "/assets/images/privileged-access-management-dubai/pam-overview-vault-request.webp",
@@ -82,18 +81,18 @@ const data = fillPortfolio<CyberPageData>({
       type: "threats",
       head: {
         tag: "The problem",
-        heading: "Unmanaged Admin Accounts\nTurn Small Breaches Into Big Ones",
-        highlightLast: 6,
-        subhead: "Attackers who land on one laptop go looking for admin credentials, because those open everything else.",
+        heading: "Unmanaged Admin Accounts\nPut Business Systems at Risk",
+        highlightLast: 5,
+        subhead: "Without clear control over privileged access, everyday IT practices can expose your business to security breaches and make incidents harder to investigate.",
       },
       items: [
         {
           title: "Shared Admin Passwords",
-          text: "One domain admin password known by five people can’t be traced back to any one of them.",
+          text: "When five people share one domain admin password, the logs may not show who made a change.",
         },
         {
           title: "Standing Admin Rights",
-          text: "IT staff hold full admin rights all day, though most tasks need them for minutes.",
+          text: "Admin rights that stay active all day can give attackers wide system control if one account is compromised.",
         },
         {
           title: "Forgotten Service Accounts",
@@ -101,7 +100,7 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           title: "Vendor Access Without Oversight",
-          text: "Support vendors log in to servers with permanent accounts, and nobody sees what they change.",
+          text: "Support vendors with permanent logins can change servers unnoticed, leaving misuse undetected.",
         },
         {
           title: "Same Local Admin Password Everywhere",
@@ -109,7 +108,7 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           title: "No Record of Admin Actions",
-          text: "Without session records, a changed firewall rule or deleted backup job can’t be traced afterward.",
+          text: "Without session records, your team may struggle to trace a changed firewall rule or a deleted backup job.",
         },
       ],
     },
@@ -118,40 +117,40 @@ const data = fillPortfolio<CyberPageData>({
       type: "cards",
       head: {
         tag: "Solutions",
-        heading: "Privileged Access Management Services\nFrom Discovery to Recorded Sessions",
-        highlightLast: 5,
-        subhead: "Each service closes one way admin access gets abused, and most projects combine several of them.",
+        heading: "Manage Admin Access\nat Every Stage",
+        highlightLast: 3,
+        subhead: "Our privileged access management services help you protect credentials, limit admin rights and maintain oversight of admin activity across your business.",
       },
       items: [
         {
           icon: "Search",
           title: "Privileged Account Discovery",
-          text: "We scan servers, Active Directory and network devices to list the admin and service accounts in use.",
+          text: "We scan Active Directory, supported servers and network devices to list admin and service accounts.",
         },
         {
           icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"3.5\"/><path d=\"M12 8.5V7M12 17v-1.5M15.5 12H17M7 12h1.5M7 20v1M17 20v1\"/>",
           title: "Credential Vaulting & Rotation",
-          text: "Admin passwords, SSH keys and certificates move into an encrypted vault that changes them after each use.",
+          text: "An encrypted vault stores admin passwords, SSH keys and certificates, and changes passwords after each use.",
         },
         {
           icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M8 21h8M12 17v4\"/><circle cx=\"12\" cy=\"11\" r=\"2.5\" fill=\"currentColor\"/>",
           title: "Session Monitoring & Recording",
-          text: "RDP, SSH and web admin sessions get recorded with keystrokes, and a live session can be cut off.",
+          text: "Your team can record RDP, SSH and web admin sessions, log keystrokes where supported and end live access.",
         },
         {
           icon: "Clock",
           title: "Just-in-Time Admin Access",
-          text: "Admins request rights for a set task and time window, with approval, and the rights expire afterward.",
+          text: "Admins request elevated rights for approved work, and those rights expire when the time window closes.",
         },
         {
           icon: "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z\"/>",
           title: "Service Account Management",
-          text: "Hard-coded passwords in scripts and scheduled tasks get replaced with vault lookups and regular rotation.",
+          text: "Vault lookups and regular rotation replace the hard-coded passwords in scripts and scheduled tasks.",
         },
         {
           icon: "<rect x=\"4\" y=\"4\" width=\"16\" height=\"11\" rx=\"1.5\"/><path d=\"M2 19h20\"/><path d=\"M10 9.5l1.5 1.5L14 8.5\"/>",
           title: "Endpoint Privilege Management",
-          text: "Users lose standing local admin rights, while approved apps that need elevation still install and run.",
+          text: "Microsoft Intune EPM lets staff work without standing local admin rights and run approved apps with elevation.",
         },
         {
           icon: "Users",
@@ -161,22 +160,22 @@ const data = fillPortfolio<CyberPageData>({
         {
           icon: "<path d=\"M12 3l9 16H3z\"/><path d=\"M12 10v4M12 17.5v.01\"/>",
           title: "Break-Glass & Emergency Access",
-          text: "Emergency admin accounts stay sealed in the vault, with an alert the moment anyone opens one.",
+          text: "Dedicated admin accounts give your team controlled access to vaulted credentials in an emergency.",
         },
         {
           icon: "SquareCheckBig",
           title: "Privileged Access Reviews",
-          text: "On a schedule you set, system owners confirm who still holds admin rights, and stale rights get removed.",
+          text: "System owners confirm who still holds admin rights on a schedule you set and remove access no longer needed.",
         },
       ],
-      note: "Everyday staff sign-in, MFA and SSO are covered on our IAM & MFA page. VPN and ZTNA for remote staff are covered on our Secure Remote Access page.",
+      note: "Explore our identity and access management solutions for staff sign-in, MFA and SSO, or our secure remote access solutions for VPN and ZTNA.",
       noteLinks: [
         {
-          text: "IAM & MFA page",
+          text: "identity and access management solutions",
           href: "/identity-and-access-management-solutions",
         },
         {
-          text: "Secure Remote Access page",
+          text: "secure remote access solutions",
           href: "/secure-remote-access-dubai",
         },
       ],
@@ -186,9 +185,9 @@ const data = fillPortfolio<CyberPageData>({
       type: "methods",
       head: {
         tag: "Comparison",
-        heading: "Built-In Tools or a PAM Vault\nWhat Each Covers",
+        heading: "Built-In Tools or a PAM Vault,\nWhat Each Covers",
         highlightLast: 3,
-        subhead: "Microsoft’s built-in tools cover part of the problem at low cost. A PAM vault covers the rest.",
+        subhead: "Microsoft’s built-in tools protect local admin passwords and cloud admin roles, while a PAM vault extends control to servers, network devices and vendor access.",
       },
       label: "Windows LAPS, Microsoft Entra PIM and a PAM vault compared by coverage",
       columns: [
@@ -210,7 +209,7 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           method: "Microsoft Entra PIM",
-          how: "Makes Entra ID, Microsoft 365 and Azure admin roles eligible, then active for a set time with approval",
+          how: "Lets eligible admins activate Entra ID, Microsoft 365 and Azure roles for a limited time, with approval if required",
           level: {
             text: "Medium",
             tone: "mid",
@@ -237,15 +236,15 @@ const data = fillPortfolio<CyberPageData>({
       tint: true,
       head: {
         tag: "Core capabilities",
-        heading: "What Happens Behind Each Admin Login\nChecks Before, Records After",
-        highlightLast: 4,
-        subhead: "These platform features decide whether an admin session starts and what evidence it leaves.",
+        heading: "Secure Admin Sessions,\nClear Activity Records",
+        highlightLast: 3,
+        subhead: "These platform features control how admin sessions are approved, opened and recorded.",
       },
       items: [
         {
           icon: "<rect x=\"3\" y=\"3\" width=\"7\" height=\"5\" rx=\"1\"/><rect x=\"14\" y=\"16\" width=\"7\" height=\"5\" rx=\"1\"/><path d=\"M6.5 8v5a2 2 0 0 0 2 2h9V16\"/>",
           title: "Approval Workflows",
-          text: "Requests go to a named approver with the reason and ticket number captured before access opens.",
+          text: "Requests go to a named approver, who sees the reason for access before the session opens.",
         },
         {
           icon: "<rect x=\"3\" y=\"10\" width=\"10\" height=\"10\" rx=\"2\"/><path d=\"M5.5 10V8a2.5 2.5 0 0 1 5 0v2\"/><rect x=\"15\" y=\"4\" width=\"6\" height=\"11\" rx=\"1.5\"/>",
@@ -265,7 +264,7 @@ const data = fillPortfolio<CyberPageData>({
         {
           icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M10 9l5 3-5 3z\"/>",
           title: "Indexed Session Playback",
-          text: "Recordings are indexed by user, server and time, so auditors find the right session without watching hours of video.",
+          text: "Auditors can search recordings by user, server and time to find the right session quickly.",
         },
         {
           icon: "<path d=\"M7 3h8l4 4v14H7z\"/><path d=\"M15 3v4h4M10 12h6M10 16h6\"/>",
@@ -285,14 +284,14 @@ const data = fillPortfolio<CyberPageData>({
           height: 1150,
         },
         heading: {
-          text: "Who Knows Your Domain\nAdmin Password Today?",
-          highlightLast: 3,
+          text: "Is Privileged Access Creating\nBlind Spots in Your Security?",
+          highlightLast: 5,
         },
-        text: "Our discovery run lists each admin and service account, who signs in with it and how old its password is. The findings come as a report you keep, whether or not you go ahead.",
+        text: "A discovery scan finds overlooked admin and service accounts and highlights passwords that may be outdated. You keep the findings report, whether or not you continue with GS IT.",
         buttons: [
           {
-            text: "Book a Privileged Access Review",
-            shortText: "Book a Review",
+            text: "Request an account review",
+            shortText: "Account review",
             href: "#ia-quote",
             outline: false,
             hideUrl: true,
@@ -306,35 +305,35 @@ const data = fillPortfolio<CyberPageData>({
       columns: 5,
       head: {
         tag: "Our approach",
-        heading: "How We Bring Admin Access Under Control\nRiskiest Accounts Ranked First",
-        highlightLast: 4,
-        subhead: "Admins keep working through every step, because old passwords change only after the vault route is proven.",
+        heading: "A Staged PAM Rollout\nwith Less Disruption",
+        highlightLast: 3,
+        subhead: "Old passwords change only after vault access is tested, which helps admins keep working during the rollout.",
       },
       items: [
         {
           number: "01",
           title: "Discover",
-          description: "We scan for admin, service and vendor accounts and note who uses each one and from where.",
+          description: "We scan for admin, service and vendor accounts and note how and where each one is used.",
         },
         {
           number: "02",
           title: "Rank by Risk",
-          description: "Accounts get grouped by what they can reach, from domain admin and firewall logins down to single servers.",
+          description: "Engineers rank each account by access level, with domain admins at the highest risk.",
         },
         {
           number: "03",
-          title: "Vault in Waves",
-          description: "Low-risk servers join the vault first, so admins learn the new login flow before critical systems move.",
+          title: "Vault in Phases",
+          description: "Low-risk servers move first, giving admins time to adjust before critical systems follow.",
         },
         {
           number: "04",
           title: "Rotate & Retire",
-          description: "Once admins work through the vault, old passwords get rotated and shared accounts get disabled.",
+          description: "Once admins work through the vault, we change old passwords and disable shared accounts.",
         },
         {
           number: "05",
-          title: "Prove It Works",
-          description: "We open a break-glass account, replay a recorded session and force a rotation, with your team watching.",
+          title: "Test & Hand Over",
+          description: "Your team joins the final tests of recording, rotation and emergency access.",
         },
       ],
     },
@@ -343,36 +342,36 @@ const data = fillPortfolio<CyberPageData>({
       type: "why",
       head: {
         tag: "Why choose us",
-        heading: "Why GS IT for PAM\nNo Admin Locked Out, No Script Broken",
-        highlightLast: 7,
-        subhead: "PAM projects fail when rotation breaks a script or a vault outage locks admins out, so we plan for both.",
+        heading: "PAM Expertise\nBacked by Careful Testing",
+        highlightLast: 4,
+        subhead: "PAM projects often fail when rotation breaks a script or a vault outage locks admins out, so we plan for both.",
       },
       lead: {
         icon: "<circle cx=\"12\" cy=\"9\" r=\"6\"/><path d=\"m8.5 14-1.5 7 5-3 5 3-1.5-7\"/>",
         value: "14+",
-        title: "Years",
-        text: "Our engineers have worked on UAE firewalls, servers and directories long enough to know where admin passwords hide.",
+        title: "Years of Security Experience",
+        text: "Our engineers know how UAE businesses manage servers, firewalls and directories, and plan PAM projects accordingly.",
       },
       items: [
         {
           icon: "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z\"/>",
           title: "Service Accounts Tested Before Rotation",
-          text: "Each scripted password change gets tested against its application first, so rotation doesn’t break overnight jobs.",
+          text: "We test each scripted password change against its application first, which reduces the risk to overnight jobs.",
         },
         {
           icon: "<path d=\"M12 3l9 16H3z\"/><path d=\"M12 10v4M12 17.5v.01\"/>",
           title: "Break-Glass Tested Before Go-Live",
-          text: "Emergency access gets tested with your team before any admin password is rotated out of their hands.",
+          text: "Your team tests the emergency access route with our engineers before any admin password changes.",
         },
         {
           icon: "<path d=\"M12 3v18M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z\"/>",
-          title: "Microsoft Tools First",
-          text: "Where Entra PIM and Windows LAPS cover the need, we stop there instead of selling a vault.",
+          title: "Recommendations Based on Need",
+          text: "If Entra PIM and Windows LAPS meet your requirements, we recommend them before a separate vault.",
         },
         {
           icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M10 9l5 3-5 3z\"/>",
           title: "Recordings Your Auditor Can Use",
-          text: "Retention, access to recordings and session reports get set against the privilege controls your auditor checks.",
+          text: "We align recording retention, viewing rights and session reports with the controls your auditor checks.",
         },
       ],
     },
@@ -384,7 +383,7 @@ const data = fillPortfolio<CyberPageData>({
         tag: "Platforms",
         heading: "PAM Platforms We Deploy\nSized to What You Already Run",
         highlightLast: 6,
-        subhead: "Each platform covers a different part of the job, and many projects combine two of them.",
+        subhead: "The right platform depends on where your admin accounts are: in the Microsoft cloud, on Windows devices or across servers and network equipment.",
       },
       cards: [
         {
@@ -411,11 +410,11 @@ const data = fillPortfolio<CyberPageData>({
             height: 40,
           },
           vendor: "Microsoft",
-          title: "Microsoft Entra PIM & Windows LAPS",
+          title: "Microsoft Entra PIM, Windows LAPS & Intune EPM",
           href: "/microsoft-entra",
           blocks: [
             {
-              text: "Time-limited Microsoft cloud admin roles and rotating local admin passwords inside Microsoft licensing.",
+              text: "Time-limited Microsoft cloud admin roles, rotating local admin passwords and controlled elevation for approved apps.",
             },
           ],
         },
@@ -433,44 +432,44 @@ const data = fillPortfolio<CyberPageData>({
       items: [
         {
           question: "What is privileged access management (PAM)?",
-          answer: "Privileged access management (PAM) is a set of tools and rules that controls accounts with admin rights, such as domain admins, Linux root accounts and firewall admin logins. A PAM platform stores these passwords in an encrypted vault, releases access for a set task and time, rotates the password afterward and records the session. It covers people and also the service accounts that scripts and applications use. Everyday staff sign-in and MFA belong to identity and access management, which PAM sits within.",
+          answer: "Privileged access management (PAM) is a set of tools and rules that controls accounts with admin rights, such as domain admins, Linux root accounts and firewall admin logins. A PAM platform stores their passwords in an encrypted vault, grants access for approved tasks and can record each session. It also manages the service accounts used by scripts and applications.",
         },
         {
           question: "PAM or IAM: which does a business need first?",
-          answer: "Most businesses need IAM first and add PAM once admins manage servers, firewalls or regulated data directly. IAM controls how every user signs in, with MFA and SSO, while PAM adds tighter controls only for accounts that can change systems. Common triggers for adding PAM are an audit that asks who used a shared admin account, or an outside vendor that needs access to your servers.",
+          answer: "Most businesses need identity and access management first, because IAM controls how every user signs in with MFA and SSO. PAM becomes the next step when admins manage servers, firewalls or regulated data, when an audit questions shared admin accounts, or when outside vendors need server access.",
           links: [{ text: "IAM controls how every user signs in", href: "/identity-and-access-management-solutions" }],
         },
         {
           question: "How much does privileged access management cost for a UAE business?",
-          answer: "Most of the cost of privileged access management comes from the number of privileged users, the number of servers and devices to onboard, and how long session recordings must be kept. Recording storage grows with session length and retention, so a one-year retention rule needs more disk than a short one. A high-availability vault, which keeps admins working if one appliance fails, adds a second appliance or virtual machine to the bill. GS IT quotes a fixed scope after privileged account discovery, because the account count drives most of the effort.",
+          answer: "The cost of privileged access management depends on how many privileged users and systems you have and how long you keep session recordings. A high-availability setup adds a second appliance or virtual machine, with matching user licenses where required. GS IT provides a fixed scope once discovery shows how many accounts and systems are involved.",
         },
         {
           question: "How long does a PAM rollout take?",
-          answer: "The length of a PAM rollout for a mid-size business is confirmed after privileged account discovery, and depends on how many servers, network devices and service accounts need onboarding. Service accounts take the longest, because each password change has to be tested against the scripts and applications that use it. Servers join the vault in batches, starting with the least critical, so problems surface early. A business with a few servers and no service accounts in scripts moves faster.",
+          answer: "There is no fixed timeline, as a PAM rollout is planned by the number of servers, network devices and service accounts to onboard. Service accounts usually take the longest, because each password change is tested with the scripts and applications that use it. You receive a confirmed schedule after privileged account discovery.",
         },
         {
           question: "Is PAM required for compliance in the UAE?",
-          answer: "It can be, if your business falls under the UAE Information Assurance Regulation or the Dubai Electronic Security Center (DESC) Information Security Regulation. The UAE Information Assurance Regulation, issued through TDRA, includes control T5.2.2 Privilege Management for government entities and critical infrastructure operators. Dubai Government entities and critical non-government entities follow DESC’s Information Security Regulation, whose access management domain covers privilege management. Auditors under either framework usually ask for three pieces of evidence: a list of privileged accounts, approval records for admin access and session logs. A PAM vault produces all three from one console.",
+          answer: "It can be, based on the regulations your organization falls under. Organizations subject to the UAE Information Assurance (IA) Standard or the Dubai Electronic Security Center (DESC) Information Security Regulation must meet the privileged access and access control requirements that apply to them. PAM supports these requirements with controlled admin access, approval workflows and audit logs, as part of a wider compliance program.",
         },
         {
-          question: "Can PAM work with our existing servers, firewalls & Active Directory?",
-          answer: "Yes, a PAM vault connects to the servers, network devices and Active Directory you already run without replacing them. FortiPAM supports Windows, Linux and macOS servers, Active Directory accounts and network devices such as Fortinet, Cisco and Juniper. Older systems that only accept Telnet or offer no way to change passwords remotely may need a manual process or an upgrade. We check operating system versions and admin protocols during discovery, before any license is bought.",
+          question: "Can PAM work with our existing servers, firewalls and Active Directory?",
+          answer: "Yes, a PAM vault connects to your existing servers, firewalls and Active Directory without replacing them. FortiPAM supports Windows, Linux and macOS servers, along with Fortinet, Cisco and Juniper network devices. Some older systems don’t support automatic password changes. We identify them during discovery, before any license is purchased, and agree with you on a manual process or an upgrade.",
         },
         {
           question: "What happens if the PAM system goes down?",
-          answer: "Admins keep a way in if break-glass accounts and a backup or high-availability vault are set up before go-live. Break-glass credentials sit sealed outside daily use, held by named owners, and opening them raises an alert. A single vault with no backup and no emergency accounts can lock admins out during an outage. We test both routes with your team during handover.",
+          answer: "Admins can keep access through emergency credentials stored securely outside the primary vault, depending on the platform and configuration. FortiPAM also has a break-glass mode for controlled access to vaulted credentials, while Microsoft Entra ID uses separate emergency accounts for cloud admin roles. High availability and backups support recovery, and we test these routes with your team before go-live.",
         },
         {
           question: "Do vendors need to install anything to use the PAM vault?",
-          answer: "No, vendors can work through browser-based sessions, such as web SSH and web RDP, without installing software. FortiPAM opens these sessions from its own portal, so the vendor never sees the server password. Device checks, such as requiring a managed laptop, need FortiClient on the vendor’s machine, which outside vendors often can’t install. For vendors we usually pair browser access with MFA and a fixed time window instead.",
+          answer: "No, vendors can open web SSH and web RDP sessions in a supported browser without installing any software. FortiPAM opens each session from its own portal and keeps the server password hidden. Device checks do require FortiClient, which is why we usually combine browser access with MFA and a fixed time window for outside vendors.",
         },
         {
           question: "Can Microsoft Entra PIM replace a PAM tool?",
-          answer: "It can, if your admin work happens only in Microsoft 365, Entra ID and Azure. Entra PIM makes those admin roles time-limited and approval-based, and it needs Entra ID P2 or Entra ID Governance licenses. It doesn’t vault passwords for on-premises servers, record RDP or SSH sessions, or manage logins on firewalls and switches. Windows LAPS adds rotating local admin passwords on Windows devices, but not on Linux or network gear. Businesses with on-premises servers or network devices usually need a PAM vault alongside PIM.",
+          answer: "It can, if all your admin work takes place in Microsoft 365, Entra ID and Azure. Entra PIM limits how long those admin roles stay active, but it doesn’t store passwords for on-premises servers, record RDP or SSH sessions, or manage firewall and switch logins. Businesses with these systems usually need a PAM vault in addition to PIM.",
         },
         {
           question: "Does GS IT manage the PAM platform after deployment?",
-          answer: "Yes, GS IT manages the PAM platform after go-live, but only under a managed services or AMC contract, and the vault keeps running without one. Without that care, the usual problems are new servers that never get onboarded and failed rotations nobody notices until a login breaks. Our handover pack covers onboarding steps and rotation alerts, so your team can run the vault alone. You can add one of our AMC support plans at any point.",
+          answer: "Yes, GS IT manages the PAM platform after deployment under a managed services or AMC contract. Your team can also run it in-house with our handover pack, which explains server onboarding and rotation alerts. The vault keeps working without a contract while its license is active, and you can add one of our AMC support plans at any point.",
           links: [
             {
               text: "AMC support plans",
@@ -485,15 +484,15 @@ const data = fillPortfolio<CyberPageData>({
     id: "ia-quote",
     image: "/assets/images/privileged-access-management-dubai/pam-hero.webp",
     narrowForm: true,
-    tag: "",
-    heading: "Book a Privileged\nAccess Review",
-    highlightLast: 2,
+    tag: "Get Started",
+    heading: "Take Control of\nYour Admin Accounts",
+    highlightLast: 3,
     lead: "",
     steps: [
-      "List of Every Admin & Service Account",
-      "Risk Ranking for Each Account",
-      "Fixed Scope After Discovery",
-      "Engineers On Site Across the UAE",
+      "List of admin and service accounts found",
+      "Risk ranking for each account",
+      "Fixed scope after discovery",
+      "On-site engineers across the UAE",
     ],
     contacts: [
       {
@@ -506,7 +505,7 @@ const data = fillPortfolio<CyberPageData>({
       },
     ],
     formTitle: "Book a Privileged Access Review",
-    formSub: "Tell us how your teams sign in today and we’ll come back with a written plan.",
+    formSub: "Tell us how your admin accounts are managed today and which systems they control.",
     select: {
       name: "Service",
       label: "What do you need?",
@@ -523,7 +522,7 @@ const data = fillPortfolio<CyberPageData>({
     },
     messageLabel: "Tell us about your environment",
     messagePlaceholder: "About 40 servers, FortiGate firewalls, 3 support vendors, shared domain admin password…",
-    submit: "Book a Privileged Access Review",
+    submit: "Submit request",
   },
 });
 
