@@ -1,26 +1,13 @@
-import type { Metadata } from "next";
-import Index from "../../components/VideoWallSolutions/Index";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/VideoWallSolutions/data";
-import { videoWallServiceJsonLd } from "@/app/components/VideoWallSolutions/seo";
+import Index from "@/app/components/VideoWallSolutions/Index";
+import { videoWallJsonLd, videoWallMetadata } from "@/app/components/VideoWallSolutions/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/video-wall-solutions") },
-};
+// Head tags and JSON-LD come from the page's SEO file (app/components/VideoWallSolutions/seo.ts).
+export const generateMetadata = videoWallMetadata;
 
-const page = async () => {
+const page = () => {
   return (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd("/video-wall-solutions", faqHeaderData.faqData),
-        }}
-      />
-      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: videoWallServiceJsonLd() }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: videoWallJsonLd() }} />
       <Index />
     </>
   );

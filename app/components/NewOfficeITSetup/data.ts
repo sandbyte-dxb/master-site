@@ -8,7 +8,7 @@ export const BannerFormItem = {
   description:
     "Turn your empty floor plan into a connected workspace. GS IT handles the technology side of your new office setup in Dubai, deploying network, cabling, security, AV, ELV, and cloud as one unified system, ready for your scheduled move-in.",
   backgroundImage: "/assets/images/new-office-it-setup/banner1.jpeg",
-  mobbanner: "/assets/images/new-office-it-setup/new-office-mbl.webp",
+  mobbanner: "/assets/images/new-office-it-setup/new-office-hero-mobile.jpg", // phones: crop of the desktop photo (340px tall)
   // One alt for every screen size; also the share (OG/Twitter) and schema image alt
   backgroundImageAlt: "Open-plan office workstations with desktop monitors",
   buttons: [
@@ -263,7 +263,7 @@ export const whyGsitDeliversData = {
 
 export const recomData = {
     backgroundImage: "/assets/images/new-office-it-setup/ctabanner.jpeg",
-  mobbanner: "/assets/images/new-office-it-setup/mobctabanner-cropped.jpg",
+  mobbanner: "/assets/images/new-office-it-setup/new-office-cta-mobile.jpg", // phones: crop of the desktop photo (340px tall)
   imageAlt: "Business professional in a suit on a phone call at a desk behind a glass office wall",
   tag: "Get Started",
   heading: "Moving into a New Office?\nLet's Plan Your IT Setup.",

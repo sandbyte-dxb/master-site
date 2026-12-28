@@ -19,6 +19,8 @@ interface cta {
     description: string;
     button: string;
     background: string; 
+    href?: string; // optional: where the button goes
+    hideUrl?: boolean; // optional, same-page href ("#…"): a button, so no address shows on hover
 }
 
 export interface IntegrationsContent {
@@ -71,7 +73,7 @@ export default function Integrations({
         </div>
 
         {/* cta */}
-         <Cta items={data.cta} classcta="mt-52"/> 
+         <Cta items={data.cta} classcta="mt-52" hideUrl={data.cta.hideUrl}/> 
       </div>
     </section>
   );

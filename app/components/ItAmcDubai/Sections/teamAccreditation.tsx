@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import SectionHeader from "../../common/Heading/SectionHeader";
 import IconRoleGrid from "@/app/components/common/Sections/IconRoleGrid";
+import LogoSlider from "@/app/components/common/LogoSlider";
 
 export interface TeamMemberRole {
   id: string;
@@ -37,6 +38,9 @@ type TeamAccreditationData = Omit<
 type TeamAccreditationSectionProps = {
   data: TeamAccreditationData;
   columns?: 3 | 4; // team cards per row on desktop
+  // Opt-in: below 1024px, the fade-swap strip (common/LogoSlider, as in the other certificate strips) in place of
+  // the scrolling rows. For a short list, where the looping rows would show the same logo twice. Default off.
+  fadeOnMobile?: boolean;
 };
 
 const ICON_MAP: Record<string, LucideIcon> = {
@@ -68,16 +72,30 @@ function splitIntoRows<T>(items: T[], rowCount: number): T[][] {
 
 interface AccreditationLogosProps {
   partners: AccreditationLogo[];
+  fadeOnMobile?: boolean;
 }
 
 const AccreditationLogos: React.FC<AccreditationLogosProps> = ({
   partners,
+  fadeOnMobile = false,
 }) => {
   const rows: AccreditationLogo[][] = splitIntoRows(partners, MARQUEE_ROWS);
 
   return (
     <>
+      {/* fadeOnMobile: a few badges shown, one at a time fades out and a hidden one fades in (3 on phones, 5 on tablets) */}
+      {fadeOnMobile && (
+        <div className="lg:hidden">
+          <LogoSlider
+            partnersData={partners.map((logo) => ({ src: logo.imageSrc, alt: logo.name }))}
+            slidecount={5}
+            gridgap="gap-3"
+            imgheight="!w-full h-auto"
+          />
+        </div>
+      )}
       {/* Mobile only: marquee */}
+      {!fadeOnMobile && (
       <div className="flex flex-col gap-2 lg:hidden">
         {rows.map((row, rowIndex) => {
           const trackStyle: MarqueeStyle = {
@@ -135,6 +153,7 @@ const AccreditationLogos: React.FC<AccreditationLogosProps> = ({
           );
         })}
       </div>
+      )}
 
       {/* sm and up: existing grid */}
       <ul className="hidden grid-cols-3 gap-x-4 gap-y-4 lg:grid md:grid-cols-4 md:gap-x-6 md:gap-y-6 lg:grid-cols-6 lg:gap-x-[30px] lg:gap-y-[34px] xl:gap-x-[36.34px]">
@@ -161,7 +180,7 @@ const AccreditationLogos: React.FC<AccreditationLogosProps> = ({
 
 export const TeamAccreditationSection: React.FC<
   TeamAccreditationSectionProps
-> = ({ data, columns = 4 }) => {
+> = ({ data, columns = 4, fadeOnMobile }) => {
   const { header, teams, accreditationSection } = data;
 
   return (
@@ -196,7 +215,7 @@ export const TeamAccreditationSection: React.FC<
             )}
           </div>
 
-          <AccreditationLogos partners={accreditationSection.partners} />
+          <AccreditationLogos partners={accreditationSection.partners} fadeOnMobile={fadeOnMobile} />
         </div>
       </div>
     </section>

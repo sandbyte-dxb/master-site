@@ -1,23 +1,16 @@
-import type { Metadata } from "next";
 import Index from "../../components/IptvHospitality/Index";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/IptvHospitality/data";
+import { hospitalityIptvMetadata, hospitalityIptvJsonLd } from "@/app/components/IptvHospitality/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/hospitality-iptv") },
-};
+// Meta, OG/Twitter and schema from the page's own SEO file. Async: the share image is read from the banner file.
+export const generateMetadata = hospitalityIptvMetadata;
 
 const page = async () => {
   return (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd("/hospitality-iptv", faqHeaderData.faqData),
-        }}
-      />
+      {/* FAQPage (built from the visible FAQ) and Service (offers read from the visible cards) */}
+      {hospitalityIptvJsonLd().map((json, i) => (
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: json }} />
+      ))}
       <Index />
     </>
   );

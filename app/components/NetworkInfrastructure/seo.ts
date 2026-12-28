@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
+import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { data } from "./data";
 
@@ -44,7 +45,7 @@ export async function networkSolutionsMetadata(): Promise<Metadata> {
   };
 }
 
-// The design's BreadcrumbList block, plus a FAQPage built from the visible FAQ. The ProfessionalService block is printed
+// The design's BreadcrumbList block, a FAQPage built from the visible FAQ, and the Service. The ProfessionalService block is printed
 // site-wide by the shared layout (common/BusinessJsonLd.tsx). BreadcrumbList is left out when printed while breadcrumb
 // schema is off (schemaFilter).
 const blocks = [
@@ -78,6 +79,23 @@ const blocks = [
     "@id": `${URL}#faq`,
     mainEntity: faqQuestions(data.faqData),
   },
+  // Service schema from the "Service and OfferCatalog schema code - 8 pages - 27 Dec" doc (url on the live domain,
+  // provider points at the shared ProfessionalService). Offers: the visible "Our network solutions" cards.
+  serviceSchema({
+    path: "/network-solutions",
+    name: "Business and Enterprise Network Solutions in Dubai",
+    alternateName: "Business and Enterprise Networking",
+    serviceType: "Network Design, Installation and Support",
+    category: "IT Infrastructure Services",
+    description:
+      "GS IT designs, installs and supports business and enterprise networks in Dubai and across the UAE, planning switching, routing, Wi-Fi, SD-WAN and VPN together so offices, branches and remote staff stay connected.",
+    audience: { audienceType: "Businesses in the UAE with one office, several branches or remote staff" },
+    catalog: {
+      name: "Network Solutions",
+      // A card without text gives an empty description, which stops the build (serviceSchema checks every offer)
+      offers: offersFrom(data.solutions, (c) => c.title, (c) => c.text?.text ?? ""),
+    },
+  }),
 ];
 
 export const networkSolutionsJsonLd = () =>

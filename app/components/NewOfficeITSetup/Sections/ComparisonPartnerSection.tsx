@@ -43,12 +43,13 @@ function renderFooter(text: string) {
 }
 
 /* Row layout: fixed widths on mobile (first column 40cqw but at least 152px, so the longest
-   area name such as "Infrastructure" fits with space around it; then 62cqw + 72cqw), the row as
-   wide as its columns (w-max); a 3-column grid from md up. */
+   area name such as "Infrastructure" fits with space around it; then 46cqw + 72cqw, so the edge of
+   the blue GS IT column shows on the right and hints that the table scrolls), the row as wide as
+   its columns (w-max); a 3-column grid from md up. */
 const ROW = "flex w-max md:grid md:w-full md:grid-cols-[22fr_42fr_36fr]";
 const COL1 =
   "sticky left-0 z-10 w-[40cqw] min-w-[152px] shrink-0 bg-white  md:static md:w-auto md:min-w-0 md:shadow-none ";
-const COL2 = "w-[62cqw] shrink-0 md:w-auto";
+const COL2 = "w-[46cqw] shrink-0 md:w-auto";
 const COL3 = "w-[72cqw] shrink-0 md:w-auto shadow-[-18px_13px_24px_2px_#4545453d]";
 
 export default function ComparisonPartnerSection({

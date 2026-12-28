@@ -109,7 +109,7 @@ export function TextBlock({ data }: { data: Extract<Section, { type: "text" }> }
       </div>
       <div className="mt-52 flex flex-wrap gap-4">
         {data.buttons.map((b) => (
-          <CustomButton key={b.text} text={b.text} icon="ArrowRight" bgButton={b.outline ? "bg-white" : "bg-primary"} dark={!b.outline} href={b.href} />
+          <CustomButton key={b.text} text={b.text} icon="ArrowRight" bgButton={b.outline ? "bg-white" : "bg-primary"} dark={!b.outline} href={b.href} hideUrl={b.hideUrl} />
         ))}
       </div>
     </Band>

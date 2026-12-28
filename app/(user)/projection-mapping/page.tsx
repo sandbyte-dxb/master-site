@@ -1,26 +1,13 @@
-import type { Metadata } from "next";
-import Index from "../../components/ProjectionMapping/Index";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/ProjectionMapping/data";
-import { projectionMappingServiceJsonLd } from "@/app/components/ProjectionMapping/seo";
+import Index from "@/app/components/ProjectionMapping/Index";
+import { projectionMappingJsonLd, projectionMappingMetadata } from "@/app/components/ProjectionMapping/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/projection-mapping") },
-};
+// Head tags and JSON-LD come from the page's SEO file (app/components/ProjectionMapping/seo.ts).
+export const generateMetadata = projectionMappingMetadata;
 
-const page = async () => {
+const page = () => {
   return (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd("/projection-mapping", faqHeaderData.faqData),
-        }}
-      />
-      {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: projectionMappingServiceJsonLd() }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: projectionMappingJsonLd() }} />
       <Index />
     </>
   );

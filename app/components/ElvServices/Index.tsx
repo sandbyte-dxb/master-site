@@ -92,6 +92,7 @@ function Block({ s }: { s: Section }) {
             formKey="elv_callback"
             descclass="max-w-[63ch]"
             imageFromLg={s.imageFromLg}
+            tabletOverlay={s.tabletOverlay}
             sectionspace="pt-[calc((100vw-56px)*var(--cta-ratio)+8px)] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]"
           />
         </div>

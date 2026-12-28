@@ -35,6 +35,7 @@ const Index = () => {
         descstyle="max-w-[56ch]"
         classpointdes="lg:w-[170px]  2xl:w-[201.25px]"
         hideSideFade1300
+        mobileImageHeight={340}
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <BiometricMethods id="biometric-methods" data={methodsData} variant={"subtitle"} />
