@@ -195,7 +195,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
         </div>
 
         {disclaimer && (
-        <p className="flex gap-2 lg:gap-4 items-center mt-52 inline-flex font-light text-16 italic leading-[1.444] text-[#A9A9A9] ">
+        <p className="flex gap-2 lg:gap-4 mb-4 items-center mt-52 inline-flex font-light text-16 italic leading-[1.444] text-[#A9A9A9] ">
           <CircleAlert className="shrink-0 self-start w-5 h-5 md:w-8 md:h-8 text-[#FF5900]" />
           <span>
             {disclaimer}

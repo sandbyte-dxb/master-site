@@ -4,11 +4,10 @@ import CustomButton from "@/app/components/common/CustomButton";
 import ArticleList from "./Sections/ArticleList";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 
+import { articles, featuredArticle } from "./articles";
 import {
-  articles,
   categories,
   ctaData,
-  featuredArticle,
   featuredData,
   formatArticleDate,
   headerData,
@@ -48,7 +47,7 @@ const Index = () => (
           </div>
           <div className="order-1 aspect-[5/3.3078] overflow-hidden rounded-xl lg:order-2">
             <Image
-              src={featuredArticle.image}
+              src={featuredArticle.featuredImage ?? featuredArticle.image}
               alt={featuredArticle.title}
               width={1525}
               height={914}
