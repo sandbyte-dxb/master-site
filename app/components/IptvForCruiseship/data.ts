@@ -5,8 +5,10 @@ export const bannerData = {
   heading: "Maritime IPTV Solutions for \n Cruise Ship Fleets in the UAE",
   highlightLast: 6,
   description: "GS IT designs and installs maritime IPTV systems for cruise operators sailing Gulf itineraries. Cabin screens and public displays run from a single onboard headend.",
-  backgroundImage: "/assets/images/iptv-cruiseship/banner.jpeg", 
-  mobbanner: "/assets/images/iptv-cruiseship/mob-banner.jpeg", 
+  backgroundImage: "/assets/images/iptv-cruiseship/banner.jpeg",
+  mobbanner: "/assets/images/iptv-cruiseship/mob-banner.jpeg",
+  // One alt for every screen size; also the share image alt (seo.ts, via bannerShareImage)
+  backgroundImageAlt: "Guest relaxing on a sofa in a cruise ship lounge with a wall-mounted TV and sea view",
   points:[
    { value: `${portfolioData.years}+ Years`, desc:"of IT & AV delivery across the UAE"},
    { value: `Multicast Core`, desc:"Shared feeds without \nper-screen load"},
@@ -19,7 +21,9 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
+      // Scrolls to the "Connecting Vessels for Live Content & Media Access" section (id set in Index.tsx); no address on hover
+      href: "#solutions",
+      hideUrl: true,
     } ,
 
     {
@@ -27,8 +31,10 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/",
-    } 
+      // Opens the enquiry popup on this page (no address shown on hover)
+      href: "#popup-quote",
+      hideUrl: true,
+    }
   ],
 };   
  
@@ -44,13 +50,13 @@ headers: {
 table: [
   {
     scenariotitle:"Live Channel Bouquet",
-    scenario: "Cabins and public lounges receive global satellite TV channels continuously.",
+    scenario: "Cabins and public lounges receive global satellite TV channels while the satellite link is available.",
     withtittle:"Higher Guest Satisfaction",
     with: "In-cabin entertainment tailored to passenger preferences elevates guest stays.",
   },
   {
     scenariotitle:"Interactive Menus & Portals",
-    scenario: "Cabin screens display interactive spa options and excursion booking screens.",
+    scenario: "Cabin screens show interactive menus for spa services and excursion bookings.",
     withtittle:"Onboard Revenue Support",
     with: "Interactive TV menus highlight spa services and excursions right inside cabins.",
   },
@@ -67,13 +73,13 @@ table: [
     with: " Prevents outdated schedules or conflicting event details from appearing across different decks.",
   },
   {
-    scenariotitle:"Multi Language Interface",
-    scenario: "Portal text and audio tracks are presented in the languages of the ones sailing.",
+    scenariotitle:"Multi-Language Interface",
+    scenario: "Portal text and audio tracks are presented in the languages of the passengers on board.",
     withtittle:"Improved Crew Welfare",
-    with: " Long rotations pass easier with home language content in the crew cabins.",
+    with: " Long rotations pass more easily with home-language content in the crew cabins.",
   },
   {
-    scenariotitle:"Multi Language Interface",
+    scenariotitle:"Targeted Notifications",
     scenario: "Sends localized notices, excursion alerts, or schedule updates to specific cabin decks.",
     withtittle:"Precision Communication",
     with: " Reaches targeted passenger groups without disrupting the entire vessel.",
@@ -88,11 +94,11 @@ export const ConnectivityData = {
   heading: "Hybrid Network \n Management at Sea",
   highlightLast: 3,
   subhead:
-    "Our IPTV ship architecture routes traffic across hybrid satellite and terrestrial paths, protecting media quality during link switches.",
+    "Our ship IPTV architecture routes traffic across hybrid satellite and terrestrial paths, protecting media quality during link switches.",
  columns: [
   { key: "layer", label: "Connectivity Layer" },
   { key: "function", label: "Primary Function on Board" },
-  { key: "setup", label: "What We Setup" },
+  { key: "setup", label: "What We Set Up" },
 ],
 rows: [
   {
@@ -101,18 +107,18 @@ rows: [
     setup: "Bitrates are capped and beam profiles stored ahead of the route.",
   },
   {
-    layer: "Live Channel Bouquet",
+    layer: "Guest Internet Link",
     function: "Guest portal access and web browsing handled over satellite.",
     setup: "Automatic link failover rules and web traffic priority.",
   },
   {
     layer: "MEO Capacity",
-    function: "Backup coverage on routes where the main link weakens",
+    function: "Backup coverage on routes where the main link weakens.",
     setup: "Managed session steering during satellite constellation handovers.",
   },
   {
     layer: "Shore 5G & LTE",
-    function: "Prevents outdated schedules or conflicting event details from appearing across different decks.",
+    function: "Port-side bandwidth for content downloads and guest portal access while the vessel is alongside.",
     setup: "Scheduled off-peak download windows and automated media syncing.",
   },
   {
@@ -123,7 +129,7 @@ rows: [
   {
     layer: "Multicast Core",
     function: "Single live video streams shared across cabin screens at once.",
-    setup: "Bandwidth limits are agreed with the vessel IT team",
+    setup: "Bandwidth limits are agreed with the vessel IT team.",
   },
 ],
 }; 
@@ -134,7 +140,7 @@ export const howweworkData = {
   heading: "How a Marine \n IPTV Project Runs From Survey to Handover",
   highlightLast: 7,
   subhead:
-    "Docking windows are fixed, and IPTV for cruise work is planned against the yard schedule well ahead.",
+    "Docking windows are fixed, so cruise ship IPTV work is planned against the yard schedule well ahead.",
   data: [
     {
       number: "01",
@@ -182,14 +188,14 @@ servicesData: [
   {
     icon: "Satellite",
     title: "Bandwidth & Satellite Optimization",
-    description: "Caching and compression that keeps video off the satellite link during peak hours.",
+    description: "Caching and compression that keep video off the satellite link during peak hours.",
     href: "#",
     featured: true,
   },
   {
     icon: "MonitorCloud",
     title: "Interactive Guest Portal & PMS Integration",
-    description: "Connecting with PMS software lets cabin screens stream custom itineraries and folios.",
+    description: "Connecting to your property management system (PMS) lets cabin screens show custom itineraries and folio balances.",
     href: "#",
     featured: true,
   },
@@ -202,14 +208,14 @@ servicesData: [
   },
   {
     icon: "/assets/images/icons/shipcargo.svg",
-    title: "Marine Grade Hardware Supply & Integration",
+    title: "Marine-Grade Hardware Supply & Integration",
     description: "Encoders, decoders, and cabin displays specified for vibration and humidity onboard.",
     href: "#",
     featured: true,
   },
   {
     icon: "Server",
-    title: "Onsite Hardware Build & Integration",
+    title: "Onsite Rack Build & Installation",
     description: "Racks, servers, and encoders are properly assembled during the scheduled dock visits.",
     href: "#",
     featured: true,
@@ -223,7 +229,7 @@ export const whyChooseUsData = {
   tag: "WHY CHOOSE US",
   heading: "Why Operators Rely on \n Our Marine IPTV Solutions",
   highlightLast: 4,
-  subhead: `Working with an accountable regional integration team keeps your onboard entertainment project on budget and schedule.`,
+  subhead: `Working with an accountable regional integration team helps keep your onboard entertainment project on budget and on schedule.`,
   points: [
     {
       title: "Yard & Port Access in the UAE",
@@ -238,8 +244,8 @@ export const whyChooseUsData = {
       description: `${portfolioData.years}+ years of regional projects have strengthened UAE media and telecom understanding.`,
     }, 
     {
-      title: "Vendor Neutral Specification",
-      description: "Hardware and platform choice follows the vessel requirement without a supplier tie in.",
+      title: "Vendor-Neutral Specification",
+      description: "Hardware and platform choice follows the vessel's requirements, with no supplier tie-in.",
     }, 
     {
       title: "Documented Handover",
@@ -247,7 +253,7 @@ export const whyChooseUsData = {
     }, 
     {
       title: "Ongoing AMC Support",
-      description: "Remote diagnostics and regular updates under AMC keeps IPTV operations smooth.",
+      description: "Remote diagnostics and regular updates under an annual maintenance contract (AMC) keep IPTV operations running smoothly.",
     },  
   ],
 }  
@@ -258,14 +264,17 @@ export const recomData = {
   heading: "Planning a cabin entertainment refit \n for your next docking window?",
     highlightLast: 11,
   description: "Share your vessel particulars and cabin count with our onboard systems team. We will return with a practical approach.",
- cta: "Talk to experts", 
- }; 
+ cta: "Talk to experts",
+  // Opens the enquiry popup on this page (no address shown on hover)
+  ctaHref: "#popup-quote",
+  ctaHideUrl: true,
+ };
  export const overviewData = {
   tag: "Overview",
   heading: "Marine IPTV Network \n Infrastructure in the UAE",
   highlightLast: 4 ,
   subhead:
-    "GS IT designs and deploys unified maritime IPTV platforms that connect seamlessly into your core network infrastructure.",
+    "GS IT designs and deploys unified maritime IPTV platforms that connect seamlessly into your core network infrastructure. Marine IPTV delivers live TV, video on demand, an interactive guest portal and digital signage to cabin screens and public areas from servers on board, so viewing keeps working when the satellite link is slow or down.",
  items: [
   {
     type: "card",
@@ -282,11 +291,13 @@ export const recomData = {
   {
     type: "image",
     image: "/assets/images/iptv-cruiseship/overview1.jpeg",
+    alt: "Guest holding a remote control in front of a cabin TV showing an on-screen IPTV menu",
     title: "",
   },
   {
     type: "image",
     image: "/assets/images/iptv-cruiseship/overview2.jpeg",
+    alt: "Cruise ship lounge with a large wall TV showing a ship at sea",
     title: "",
   },
   {
@@ -299,14 +310,14 @@ export const recomData = {
     type: "card",
     icon: "Columns3Cog",
     title: "Rollout That Fits Yard Schedules",
-    description: "Installation phases are sequenced against docking windows, so cabins return to service on the planned date.",
+    description: "Installation phases are sequenced against docking windows, so cabins can return to service on the planned date.",
   },
 ],
 };
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Common Question Marine IPTV Solutions",
-  highlightLast:6,
+  heading: "Common Questions About Marine IPTV Solutions",
+  highlightLast: 3, // "Marine IPTV Solutions"
   faqData: [
   {
     question: "Can a new IPTV system be installed without taking the ship out of service?",
@@ -323,6 +334,7 @@ export const faqHeaderData = {
   {
     question: "How is guest streaming prevented from slowing operational systems?",
     answer: "Strict network segmentation prevents system slowdowns. Guest viewing traffic runs on an isolated VLAN capped at a fixed bandwidth threshold, ensuring bridge navigation and administrative operations retain full network priority. These bandwidth allocation rules are finalized alongside your IT team during design.",
+    links: [{ text: "Strict network segmentation prevents system slowdowns", href: "/network-solutions" }],
   },
   {
     question: "Does the same platform serve passenger cabins and crew accommodation?",
@@ -335,6 +347,7 @@ export const faqHeaderData = {
   {
     question: "What do you need from us before design work can begin?",
     answer: "We start with your general arrangement drawings and a current cabin manifest. Providing details on existing network cabling, satellite bandwidth, and yard schedules accelerates the design phase of IPTV for cruises.",
+    links: [{ text: "Providing details on existing network cabling", href: "/structured-cabling-company" }],
   },
   {
     question: "Can onboard spending and booking options appear on the cabin screen?",
@@ -347,7 +360,11 @@ export const faqHeaderData = {
   {
     question: "What ongoing support is available after handover?",
     answer: "We offer long-term support through AMC agreements. These packages deliver proactive remote diagnostics, software patches, and guaranteed response timelines for maritime IPTV solutions while underway. Uncovered post-handover requests are handled on an ad-hoc basis.",
+    links: [{ text: "through AMC agreements", href: "/av-annual-maintenance-contract" }],
   },
 ],
 };
+
+// Client reviews (testimonialsData in common/data.ts) left out on this page, by name: this one is about a theater installation
+export const hiddenReviewNames = ["Mark Jestony Catolos"];
  
