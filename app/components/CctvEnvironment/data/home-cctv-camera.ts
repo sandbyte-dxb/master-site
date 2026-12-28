@@ -279,6 +279,7 @@ export const data: EnvPageContent = {
       "row": {
         "button": {
           "text": "Get a Free Consultation",
+          "shortText": "Free consultation",
           "href": "#hv-quote"
         },
         "text": {
@@ -329,6 +330,7 @@ export const data: EnvPageContent = {
       "row": {
         "button": {
           "text": "Get a Free Consultation",
+          "shortText": "Free consultation",
           "href": "#hv-quote"
         },
         "text": {
