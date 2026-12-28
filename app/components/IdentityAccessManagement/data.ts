@@ -183,8 +183,6 @@ const data = fillPortfolio<CyberPageData>({
         highlightLast: 5,
         subhead: "Single sign-on (SSO) lets staff open their work apps with one login, managed through an identity provider such as Microsoft Entra ID. Because that login reaches every connected app over SAML 2.0 or OpenID Connect, it needs strong protection, and MFA provides it. Some MFA methods resist phishing better than others, which is why we choose the right one for each user based on their role and level of risk.",
       },
-      lede: "With SSO, users sign in once to an identity provider such as Microsoft Entra ID, which then vouches for them to each connected app over SAML 2.0 or OpenID Connect. That single login becomes the key to everything, so we always put MFA in front of it. Without MFA, SSO concentrates risk on one password. With weak MFA, it concentrates risk on one text message.",
-      caption: "MFA methods differ in how well they hold up against phishing. We match the method to the user and the risk:",
       label: "MFA methods compared by phishing resistance",
       columns: [
         "MFA method",
