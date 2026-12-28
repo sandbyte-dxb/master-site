@@ -255,7 +255,7 @@ export const whyGsitDeliversData = {
     },
   ],
   footer:
-    "From the first floor plan to go-live and ongoing support, our specialists work together to deliver a {{connected workplace}}.",
+    "From the first floor plan to go-live and ongoing support, our specialists work together to deliver a connected workplace.",
 };
 
 

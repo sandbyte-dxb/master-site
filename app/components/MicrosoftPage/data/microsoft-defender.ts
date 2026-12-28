@@ -281,6 +281,7 @@ export const page: MicrosoftPageData = {
         subhead: "Check what you own before buying add-ons. This is how Microsoft packages Defender in the three most common plans.",
         data: [],
         table: {
+          style: "compare", // same design as the Business plans table (/microsoft-365-pricing-plans); last column highlighted
           freezeFirstColumn: true,
           columns: [
             "Capability",

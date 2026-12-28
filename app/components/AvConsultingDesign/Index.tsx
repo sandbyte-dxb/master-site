@@ -12,7 +12,7 @@ import WhyCertified, { type WhyCertifiedData } from "./Sections/WhyCertified";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
 import type { EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
-import rawData from "./data.json";
+import rawData from "./data";
 
 const data = fillPortfolio(rawData);
 

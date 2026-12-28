@@ -211,6 +211,7 @@ export const page: MicrosoftPageData = {
           "Microsoft's own tools now cover more of a Teams move than before. The gaps decide which specialist tools a project needs.",
         data: [],
         table: {
+          style: "compare", // same design as the Business plans table (/microsoft-365-pricing-plans); last column highlighted
           columns: ["What moves", "Microsoft's tools", "Specialist tools"],
           rows: [
             { cells: ["Mailboxes and OneDrive", "Included", "Included"] },

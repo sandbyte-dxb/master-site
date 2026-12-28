@@ -206,6 +206,14 @@ export default function OptionCards({ data, variant, subtitleClass, id }: Props)
                   hideUrl={buttons?.[0]?.hideUrl}
                 />
               )}
+              {/* Compare tables: the first button sits in the note box; any others follow under it */}
+              {buttons && buttons.length > 1 && (
+                <div className="mt-5 flex flex-wrap gap-4">
+                  {buttons.slice(1).map((b) => (
+                    <CustomButton key={b.text} text={b.text} icon={b.icon} bgButton={b.bgButton} dark={b.dark} href={b.href} hideUrl={b.hideUrl} />
+                  ))}
+                </div>
+              )}
             </>
           ) : (
             <OptionTableBlock table={table} first={!data.data.length} />

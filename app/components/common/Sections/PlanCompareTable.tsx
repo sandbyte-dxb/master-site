@@ -11,7 +11,19 @@ export interface PlanCompareData {
   note?: string;
 }
 
+import { ArrowRight } from "lucide-react";
+
 const NOT = /^not included$/i;
+
+// Phones: the tables scroll sideways, so a small line above them says so
+function SwipeHint() {
+  return (
+    <p aria-hidden="true" className="mb-3 flex items-center gap-1.5 text-[14px] text-primary md:hidden">
+      Swipe to compare
+      <ArrowRight className="size-4" strokeWidth={2} />
+    </p>
+  );
+}
 
 export default function PlanCompareTable({ table, className = "mt-6 md:mt-52" }: { table: PlanCompareData; className?: string }) {
   const plans = table.columns.length - 1;
@@ -40,14 +52,16 @@ export default function PlanCompareTable({ table, className = "mt-6 md:mt-52" }:
         </tbody>
       </table>
       </div>
-      <div aria-hidden="true" className={`${className} overflow-x-auto rounded-3xl bg-[#F3F6FB]  md:p-6`}>
+      <div className={className}>
+      <SwipeHint />
+      {/* Phones: padding, and narrower columns (120px labels, 140px plans) so the edge of the next plan shows */}
+      <div aria-hidden="true" className="overflow-x-auto rounded-3xl bg-[#F3F6FB] p-3 md:p-6">
         <div
-          className="grid gap-x-2 md:gap-x-4 3xl:gap-x-7.5"
+          className="grid min-w-[calc(120px+var(--plans)*148px)] gap-x-2 [grid-template-columns:minmax(120px,1fr)_repeat(var(--plans),minmax(140px,1fr))] md:min-w-[calc(140px+var(--plans)*178px)] md:gap-x-4 md:[grid-template-columns:minmax(140px,1fr)_repeat(var(--plans),minmax(170px,1fr))] 3xl:gap-x-7.5"
           style={{
-            gridTemplateColumns: `minmax(140px, 1fr) repeat(${plans}, minmax(170px, 1fr))`,
+            "--plans": plans,
             gridTemplateRows: `repeat(${rowCount}, auto)`,
-            minWidth: 140 + plans * 178,
-          }}
+          } as React.CSSProperties}
         >
           {table.columns.map((col, c) => {
             const feature = c === 0;
@@ -103,6 +117,7 @@ export default function PlanCompareTable({ table, className = "mt-6 md:mt-52" }:
           })}
         </div>
       </div>
+      </div>
       {table.note && <p className="mt-4 text-[15px] text-paragraph">{table.note}</p>}
     </>
   );
@@ -118,7 +133,9 @@ export function PlanCompareRows({ table, className = "mt-6 md:mt-52" }: { table:
 
   return (
     <>
-      <div className={`${className} overflow-x-auto rounded-3xl border border-[#e3e8f0]`}>
+      <div className={className}>
+      <SwipeHint />
+      <div className="overflow-x-auto rounded-3xl border border-[#e3e8f0]">
         <table className="w-full border-collapse" style={{ minWidth: 140 + plans * 178 }}>
           <thead>
             <tr className="bg-[linear-gradient(135deg,#1A2E6E_0%,#1A3FA0_100%)] text-white">
@@ -165,6 +182,7 @@ export function PlanCompareRows({ table, className = "mt-6 md:mt-52" }: { table:
             })}
           </tbody>
         </table>
+      </div>
       </div>
       {table.note && <p className="mt-4 text-[15px] text-paragraph">{table.note}</p>}
     </>

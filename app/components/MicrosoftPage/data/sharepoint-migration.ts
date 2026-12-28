@@ -192,6 +192,7 @@ export const page: MicrosoftPageData = {
         subhead: "Moving off SharePoint Server 2016 or 2019 leaves two supported options. SharePoint Online is usually the simpler one to run, because Microsoft runs the servers.",
         data: [],
         table: {
+          style: "compare", // same design as the Business plans table (/microsoft-365-pricing-plans); last column highlighted
           columns: [
             "Question",
             "SharePoint Online",

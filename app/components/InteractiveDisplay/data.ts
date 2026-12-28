@@ -12,7 +12,7 @@ export const bannerData = {
    { value: `${portfolioData.years}+ Years`, desc:"Supporting UAE Businesses"},
    { value:"Up to 4K", desc:"Ultra HD Resolution"},
    { value:'55" to 105"', desc:"Interactive Flat Panel Displays"},
-   { value:"24/7", desc:"remote assistance available"}
+   { value:"24/7", desc:"Remote assistance available"}
   ],
   buttons: [
     {
