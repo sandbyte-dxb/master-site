@@ -20,8 +20,8 @@ export const bannerData = {
   highlightLast: 8,
   description:
     "GS IT supplies, installs and supports Absen LED displays across the UAE, from all-in-one meeting room screens to lobby video walls, control rooms and outdoor signage. We match the pixel pitch to your viewing distance, engineer the structure and power, and stay accountable once the wall is live.",
-  backgroundImage: `${IMG}/banner.webp`,
-  mobbanner: `${IMG}/mob-banner-v3.webp`,
+  backgroundImage: `${IMG}/hero-banner.webp`,
+  mobbanner: `${IMG}/mob-banner-v4.jpg`, // photo part of the hero (no empty wall), shown 340px tall on phones
   buttons: [
     { text: "Explore displays", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: START },
@@ -360,7 +360,8 @@ export const ctaData = {
   heading: "Plan your Absen LED display\n with an AV engineer",
   highlightLast: 4,
   subhead: `Absen partner · ${portfolioData.clients}+ UAE clients · ${portfolioData.years}+ years. Supply, design, installation and support from one accountable team.`,
-  backgroundImage: `${IMG}/banner.webp`,
+  backgroundImage: `${IMG}/cta-banner.webp`,
+  mobileimage: `${IMG}/cta-mob-banner.webp`, // phones: the shapes on the right of the CTA image (no white part), shown 340px tall
   steps: [
     { num: "01", title: "Tell us the space, its size and what the display needs to do." },
     { num: "02", title: "We survey the site and recommend the series, pitch and size." },

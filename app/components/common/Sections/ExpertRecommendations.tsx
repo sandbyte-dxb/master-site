@@ -82,6 +82,8 @@ interface ConsultationSectionProps {
   variant?: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   subtitleClass?: string;
   formKey?: "meeting_room_consultation" | "absen_enquiry"; // optional: how leads are filed (default: meeting room consultation; Absen: product enquiry)
+  mobileImageHeight?: number; // phones, opt-in: image height in px (e.g. 340), cropped to fill the width; left off: the image at its own shape, as before
+  mobileImagePosition?: string; // phones, opt-in, with mobileImageHeight: the part of the image the crop keeps (CSS object-position), e.g. "center 35%"
 }
 
 const labelClass = "block text-paragraph text-[14px]  font-medium leading-[1.429] mb-2";
@@ -93,6 +95,8 @@ export default function ConsultationSection({
   variant ,
   subtitleClass,
   formKey = "meeting_room_consultation",
+  mobileImageHeight,
+  mobileImagePosition,
 }: ConsultationSectionProps) {
   const fields = data.form.fields ?? defaultFields(data.form);
   const [form, setForm] = useState<Record<string, string>>(() =>
@@ -136,7 +140,15 @@ export default function ConsultationSection({
       {/* Phones: image on top, fading into the content below. Tablet and up use the background image. */}
       {(data.mobileimage || data.backgroundImage) && (
         <div className="relative md:hidden">
-          <Image src={data.mobileimage || data.backgroundImage} width={716} height={450} sizes="100vw" alt="" className="w-full" />
+          <Image
+            src={data.mobileimage || data.backgroundImage}
+            width={716}
+            height={450}
+            sizes="100vw"
+            alt=""
+            className={mobileImageHeight ? "w-full object-cover" : "w-full"}
+            style={mobileImageHeight ? { height: `${mobileImageHeight}px`, objectPosition: mobileImagePosition ?? "center" } : undefined}
+          />
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 bottom-[-1px]"

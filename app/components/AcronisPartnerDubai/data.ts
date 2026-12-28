@@ -287,14 +287,19 @@ export const faqHeaderData = {
   ],
 };
 
-export const enquiryData = acronisEnquiry({
-  page: "acronis-partner-dubai",
-  heading: "Would Your Backups \nSurvive Ransomware?",
-  highlightLast: 2,
-  intro: "Find out before you need to. Three steps, and you leave with a clear answer whichever model you choose.",
-  steps: [
-    { title: "Discovery call", text: "Tell us what you run, how much downtime you can absorb, and where your data must live." },
-    { title: "Backup health review", text: "We check your current jobs, retention and restore points, and show you the gaps." },
-    { title: "Your proposal", text: "Managed or license-only, scoped to your environment, with the SLA in writing." },
-  ],
-});
+// Photo layout: the hands photo behind the section from 1024px up, the form on a frosted card
+export const enquiryData = {
+  ...acronisEnquiry({
+    page: "acronis-partner-dubai",
+    heading: "Would Your Backups \nSurvive Ransomware?",
+    highlightLast: 2,
+    intro: "Find out before you need to. Three steps, and you leave with a clear answer whichever model you choose.",
+    steps: [
+      { title: "Discovery call", text: "Tell us what you run, how much downtime you can absorb, and where your data must live." },
+      { title: "Backup health review", text: "We check your current jobs, retention and restore points, and show you the gaps." },
+      { title: "Your proposal", text: "Managed or license-only, scoped to your environment, with the SLA in writing." },
+    ],
+  }),
+  image: `${ACRONIS_IMG}/acronis-partner-dubai-cta.webp`,
+  imagePosition: "right center", // the section is taller than the photo: keep the hands on the right in view
+};
