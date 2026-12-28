@@ -165,7 +165,7 @@ export type Extra =
   | { kind: "links"; title?: string; columns?: 3 | 4 | 5; items: LinkCard[]; foot?: Rich; plainFirst?: boolean }
   | { kind: "compare"; compare: Omit<CompareGridProps, "className"> }
   // Two blocks side by side
-  | { kind: "pair"; items: Extra[]; wideFirst?: boolean }
+  | { kind: "pair"; items: Extra[]; wideFirst?: boolean; stackBelowXl?: boolean } // stackBelowXl: optional (default off), the two items sit side by side from 1280px instead of 1024px, so a wide table keeps its full width at 1024px
   // Stages joined by arrows under an optional title, the last tinted (e.g. MPLS today → hybrid → internet-first)
   | { kind: "path"; title?: string; items: { kicker: string; title: string; text: string }[] }
   // Two panels side by side (e.g. good fit / not yet; encrypted connectivity / segmentation). wideFirst: 7 / 5 split
@@ -459,6 +459,7 @@ export interface CyberSolutionPage {
     fields?: EnquiryField[]; // more fields after the select, e.g. hosting
     messageLabel?: string;
     messagePlaceholder?: string;
+    tallMessageOnPhones?: boolean; // optional (default off): below 640px the message box has room for 4 lines instead of 3, so a long example text is not cut
     // Store layout (as on the Sophos product pages): navy section, numbered steps, a line of links and an illustration
     // instead of the call / email buttons. Used when links or art is set (without image); steps above are the numbered steps.
     links?: { text: string; href?: string }[];

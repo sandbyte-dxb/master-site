@@ -18,7 +18,7 @@ const Index = ({ page }: { page: CyberSolutionPage }) => (
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
     <Hero page={page} />
     <LogosSection s={section(page, 0, "logos")} />
-    <WhatSection s={section(page, 1, "what")} /> {/* #cf-what */}
+    <WhatSection s={section(page, 1, "what")} stackBelowXl /> {/* #cf-what: diagram under the text up to 1279px, so its labels fit */}
     <GridSection s={section(page, 2, "grid")} /> {/* #cf-services */}
     <GridSection s={section(page, 3, "grid")} /> {/* #cf-environments */}
     <GridSection s={section(page, 4, "grid")} /> {/* #cf-keyfeatures */}

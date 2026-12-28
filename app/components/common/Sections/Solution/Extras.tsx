@@ -57,7 +57,7 @@ function Block({ b, nested }: { b: Extra; nested?: boolean }) {
       return <CompareGrid {...b.compare} className={nested ? "" : "mt-12 lg:mt-16"} />;
     case "pair":
       return (
-        <div className={`grid items-stretch gap-4 ${b.wideFirst ? "lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]" : "lg:grid-cols-2"} ${mt}`}>
+        <div className={`grid items-stretch gap-4 ${b.stackBelowXl ? (b.wideFirst ? "xl:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]" : "xl:grid-cols-2") : b.wideFirst ? "lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]" : "lg:grid-cols-2"} ${mt}`}>
           {b.items.map((x, i) => (
             <Block key={i} b={x} nested />
           ))}

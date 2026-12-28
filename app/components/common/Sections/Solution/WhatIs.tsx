@@ -10,14 +10,22 @@ interface Props {
   image?: { src: string; alt: string; width: number; height: number; caption?: string }; // photo beside the text, framed like the diagram (used when there is no diagram)
   // Opt-in desktop split: "55-45" gives the text 55% and the photo 45%, with the photo filling the text's height
   split?: "55-45";
+  // Opt-in (default off): the diagram stays under the text up to 1279px and moves beside it from 1280px,
+  // so its labels are not cut off in the narrow column at 1024px (used by /cloud-firewall)
+  stackBelowXl?: boolean;
 }
 
 // Definition: a bold lead and paragraphs, label / value facts, and a network diagram beside them
-export default function WhatIs({ lead, paragraphs, facts, diagram, diagramScroll = false, image, split }: Props) {
+export default function WhatIs({ lead, paragraphs, facts, diagram, diagramScroll = false, image, split, stackBelowXl = false }: Props) {
   const wide = split === "55-45";
-  const cols = wide ? "lg:grid-cols-[minmax(0,11fr)_minmax(0,9fr)] 2xl:items-center" : "lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.1fr)]";
+  const cols = wide
+    ? "lg:grid-cols-[minmax(0,11fr)_minmax(0,9fr)] 2xl:items-center"
+    : stackBelowXl
+      ? "xl:grid-cols-[minmax(0,.8fr)_minmax(0,1.1fr)]"
+      : "lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.1fr)]";
+  const gap = stackBelowXl && !wide ? "xl:gap-12" : "lg:gap-12";
   return (
-    <div className={`mt-52 grid items-start gap-4 ${diagram || image ? `${cols} lg:gap-12` : ""} ${diagram && diagramScroll ? "grid-cols-1" : ""}`}>
+    <div className={`mt-52 grid items-start gap-4 ${diagram || image ? `${cols} ${gap}` : ""} ${diagram && diagramScroll ? "grid-cols-1" : ""}`}>
       <div className="grid content-start gap-4">
         {lead?.strong && (
           <p className="text-[20px] leading-[1.45] tracking-[-0.02em] text-[#111] lg:text-[22px]">

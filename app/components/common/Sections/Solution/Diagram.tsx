@@ -6,10 +6,10 @@ import { CLOUD_DIAGRAM, NGFW_DIAGRAM } from "./diagrams";
 
 // Cloud diagram: each button shows one traffic flow and its caption
 const FLOWS = [
-  { key: "all", label: "All traffic", cap: "Every flow passes through one firewall in the hub, so one set of rules covers inbound, outbound, internal and office traffic." },
+  { key: "all", label: "All traffic", cap: "In this design, inbound, outbound, internal and office traffic is routed through one firewall in the hub and follows one set of rules." },
   { key: "in", label: "Inbound", cap: "Inbound: visitors reach your web app only on the ports you publish. Everything else is dropped." },
   { key: "out", label: "Outbound", cap: "Outbound: virtual desktops reach approved sites and services. Unknown or malicious destinations are blocked." },
-  { key: "ew", label: "Between networks", cap: "Between networks: the web app talks to the database on one agreed port. A compromised server can't move freely." },
+  { key: "ew", label: "Between networks", cap: "Between networks: the web app connects to the database on one agreed port, which limits how far an attacker can move from a compromised server." },
   { key: "office", label: "Office link", cap: "Office link: staff reach cloud apps over an encrypted VPN, and the firewall checks what each site can access." },
 ];
 
@@ -21,7 +21,7 @@ export default function Diagram({ name }: { name: "ngfw" | "cloud" }) {
   return (
     <figure className="m-0 min-w-0 rounded-2xl border border-[#e8ecf4] bg-[#f8f9fd] p-4 lg:p-5">
       <figcaption className="mb-3 flex items-baseline justify-between gap-3 text-16">
-        <b className="font-medium text-primary">{cloud ? "How traffic flows" : "Where an NGFW sits in your network"}</b>
+        <b className="font-medium text-primary">{cloud ? "How Traffic Flows" : "Where an NGFW sits in your network"}</b>
         <span className="text-[13px] text-[#6d6d6d]">{cloud ? "Illustrative" : "Illustrative example"}</span>
       </figcaption>
       {/* Native bar hidden, slim theme-coloured bar under the diagram on small screens */}
