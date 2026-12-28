@@ -5,7 +5,7 @@ import { contactData } from "@/app/components/common/data";
 export default function ContactStrip() {
   const columns = [
     { title: "Address", lines: contactData.address },
-    { title: "Working Hours", lines: contactData.hours },
+    { title: "Working Hours", lines: contactData.workingHours.map((h) => `${h.label}: ${h.value}`) },
     { title: "Call Us", link: { text: contactData.phone, href: contactData.phoneHref } },
     { title: "Mail Us", link: { text: contactData.email, href: contactData.emailHref } },
   ];

@@ -45,6 +45,7 @@ export const page: MicrosoftPageData = {
   ],
   heroPhoto: true, // full-width photo banner (was a framed product shot)
   heroNoFade: true, // no white fade over the banner photo
+  heroMobileImageHeight: 340, // phones: banner photo 340px tall
   hero: {
     tag: "Microsoft 365 Security",
     heading:

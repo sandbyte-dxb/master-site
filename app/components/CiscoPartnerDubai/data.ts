@@ -3,7 +3,7 @@ import { portfolioData } from "@/app/components/common/data";
 // Generated from cisco-partner-dubai.html (Cisco pages dev pack)
 
 const IMG = "/assets/images/cisco/cisco-partner-dubai";
-const BANNER = `${IMG}/cisco-catalyst-9600-modular-switch-and-a-laptop-showing-a-network-dash.webp`;
+const BANNER = `${IMG}/banner.jpeg`;
 const CONTACT_URL = "/contact-it-services-dubai";
 
 export const seo = {
@@ -27,7 +27,7 @@ export const bannerData = {
   description:
     "GS IT is a Cisco partner and authorized reseller in the UAE. We supply genuine Cisco wireless, switching, firewalls, routing, IP phones and video conferencing, then design, deploy and support it as one network. One partner owns it from the first survey to the last firmware update.",
   backgroundImage: BANNER,
-  mobbanner: `${IMG}/mob-cisco-partner-hero.webp`,
+  mobbanner: `${IMG}/mob-banner-v2.jpg`,
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },

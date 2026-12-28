@@ -35,7 +35,7 @@ export const CASE_WORDS: string[] = [
   // Networking and connectivity
   "IP", "IPsec", "ANSI", "TIA", "EIA", "MDF", "LC", "ICT", "Wi-Fi", "PoE", "UPOE", "GbE", "LAN", "WAN", "WLAN", "VLAN", "VXLAN", "EVPN", "VRF", "SD-WAN",
   "SD-RED", "SD-Access", "MPLS", "BGP", "OSPF", "EIGRP", "RIP", "IS-IS", "LACP", "LLDP-MED", "IGMP", "DHCP", "DNS",
-  "NAT", "ARP", "TCP", "UDP", "QUIC", "HTTPS", "SNMP", "SNTP", "STUN", "RTSP", "DSCP", "QoS", "ToS", "ACL", "MAC",
+  "NAT", "ARP", "TCP", "UDP", "QUIC", "HTTPS", "SNMP", "SNTP", "STUN", "RTSP", "DSCP", "QoS", "ToS", "ACL", "MAC", "ISE",
   "MACsec", "RadSec", "RADIUS", "SSID", "BSSID", "PPSK", "MIMO", "MU-MIMO", "OFDMA", "DFS", "WPA3", "LTE", "RF", "VSAT", "MEO",
   "NFC", "RFID", "BLE", "GPS", "LoRaWAN", "IoT", "SFP", "SFP+", "QSFP+", "QSFP-DD", "RJ-45", "UTP", "SDI", "DVI", "CWDM", "OTDR",
   "PSE", "PSU", "UPS", "PHY", "DIN", "EtherChannel", "StackPower", "StackWise", "CleanAir", "UniFi", "CloudKey",
@@ -112,7 +112,7 @@ export const NAME_WORDS: string[] = [
   "Zoom Rooms", "Google Meet", "Google", "Android", "Apple", "Samsung", "Hikvision", "Dahua", "Bosch",
   "Honeywell", "Genetec", "Avigilon", "Kramer", "Dell", "Dell Technologies", "Hewlett Packard Enterprise", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom", "Chromebook",
   "Hubware", "Mali", "Etisalat", "Facebook", "Instagram", "Canva", "Bluetooth", "Cortex", "Dante",
-  "Zimbra", "Zoho", "Zoho Mail", "Plesk", "Gmail", "Google Workspace", "Exchange Online", "Sony", "Polywall", "Panoptec",
+  "Dropbox", "Zimbra", "Zoho", "Zoho Mail", "Plesk", "Gmail", "Google Workspace", "Exchange Online", "Sony", "Polywall", "Panoptec",
 
   // Product names made of everyday words, kept as whole phrases only ("Plan Teams calling", "Get a Cyber Protect
   // Cloud proposal"); the single words stay ordinary

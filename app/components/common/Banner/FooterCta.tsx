@@ -22,6 +22,9 @@ export interface FeatureItem {
     secondaryCta?: string;
     secondaryCtaHref?: string;
     secondaryIcon?: string; // lucide icon shown before the second button's text (e.g. "Phone"); the button then has no arrow
+    tertiaryCta?: string; // optional third button, styled like the second (e.g. the email address)
+    tertiaryCtaHref?: string;
+    tertiaryIcon?: string; // lucide icon shown before the third button's text (e.g. "Mail"); the button then has no arrow
     points?: string[];
 }
 
@@ -36,12 +39,13 @@ interface ctaProps {
   hideOverlay?: boolean; // from 768px: leave out the white gradient over the photo (default off)
   hideMobileFade?: boolean; // phones, opt-in: leave out the white fade at the bottom of the photo (default off)
   hideOverlay3xl?: boolean; // opt-in: keep the white gradient below 3xl (1715px) and leave it out from 3xl up
+  stackPoints?: boolean; // opt-in: points in one column at every width, for longer points such as next steps (default: two columns from 768px)
   // No longer used: phones now show the photo as its own block above the text. Kept so existing pages still compile.
   mobileBgSize?: string;
   mobileFadeRatio?: string;
 }
 
-export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false }: ctaProps) {
+export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, stackPoints = false }: ctaProps) {
   return (
     <section
       className="relative flex w-full flex-col overflow-hidden rounded-2xl bg-white md:min-h-[60dvh] md:flex-row md:items-center md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--cta-bg)] xl:min-h-[81.913dvh]"
@@ -97,10 +101,10 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
              {data.description &&(<div><p className={`text-18 text-paragraph ${descclass} mt-4 2xl:mt-6`}>{data.description}</p></div>)}
             </div>
             {data?.points && data?.points.length > 0 &&(
-            <div className="grid grid-cols-1 md:grid-cols-[max-content_max-content] w-fit gap-2 md:gap-6 xl:md:gap-x-[52px]">
+            <div className={`grid grid-cols-1 w-fit gap-2 ${stackPoints ? "md:gap-3" : "md:grid-cols-[max-content_max-content] md:gap-6 xl:md:gap-x-[52px]"}`}>
               {data.points.map((item, i) => (
                 <div className="flex gap-2 items-center" key={i}>
-                  <div className="flex gap-2 items-center w-5 h-5 rounded-full bg-primary justify-center">
+                  <div className="flex shrink-0 gap-2 items-center w-5 h-5 rounded-full bg-primary justify-center">
                     <svg width="8" height="6" viewBox="0 0 8 6" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M0.75 2.75L2.75 4.75L6.75 0.75" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
@@ -118,6 +122,11 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
                 <CustomButton text={data.secondaryCta} dark={false} bgButton="bg-white" href={data.secondaryCtaHref}
                 leadingIcon={data.secondaryIcon}
                 icon={data.secondaryIcon ? "" : "/assets/images/icons/fullarrow.svg"}/>
+              )}
+              {data.tertiaryCta && (
+                <CustomButton text={data.tertiaryCta} dark={false} bgButton="bg-white" href={data.tertiaryCtaHref}
+                leadingIcon={data.tertiaryIcon}
+                icon={data.tertiaryIcon ? "" : "/assets/images/icons/fullarrow.svg"}/>
               )}
             </div>
           </div>

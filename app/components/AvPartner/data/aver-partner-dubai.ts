@@ -3,6 +3,7 @@ import type { AvPartnerData } from "../types";
 import { ctaPhone, ctaEmail } from "../shared";
 
 const IMG = "/assets/images/aver";
+const HERO_ALT = "Meeting room with an AVer video bar under a wall display showing the AVer logo";
 
 // Generated from the Jabra / Extron / AVer partner pages handoff: pages/aver-partner-dubai.html
 export const averPartner: AvPartnerData = {
@@ -10,17 +11,24 @@ export const averPartner: AvPartnerData = {
   seo: {
     title: "AVer Partner Dubai | PTZ Cameras and Video Bars | GS IT",
     description: "GS IT is an AVer partner in Dubai. We supply, install and support AVer PTZ cameras, video bars and ceiling speakerphones in the UAE. Talk to an engineer.",
-    image: `${IMG}/aver-hero.webp`,
-    imageAlt: "Meeting room with AVer AI framing on each participant",
+    // Share image: the phone banner (JPEG), its real size and type, and the banner alt
+    image: `${IMG}/aver-hero-mobile.jpg`,
+    imageAlt: HERO_ALT,
+    imageWidth: 1000,
+    imageHeight: 952,
+    imageType: "image/jpeg",
   },
   bannerOverlay: true,
+  bannerLight: true, // light hero: dark text on a white fade over the bright meeting room photo
+  bannerMobileImageHeight: 340, // phones: banner photo 340px tall
   bannerData: {
     tag: "AVer partner in Dubai",
     heading: "AVer partner in Dubai\n for cameras that follow the room",
     highlightLast: 6,
     description: "GS IT is an AVer partner in Dubai. We supply, install and support AVer PTZ cameras, video bars and conferencing audio, so remote attendees see the right person clearly, whether your UAE team meets in a small room, a boardroom or a training hall.",
-    backgroundImage: `${IMG}/aver-hero.webp`,
-    mobbanner: `${IMG}/aver-hero.webp`,
+    backgroundImage: `${IMG}/aver-hero-v2.jpeg`, // 3712×1530
+    backgroundImageAlt: HERO_ALT,
+    mobbanner: `${IMG}/aver-hero-mobile.jpg`, // 1000×952, cut around the display and the table
     buttons: [
       { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
       { text: "Talk to an AV engineer", icon: "", bgButton: "bg-white", dark: false, href: "#start" },
@@ -272,18 +280,30 @@ export const averPartner: AvPartnerData = {
       },
     ],
   },
-  ctaData: {
-    tag: "Get started",
-    heading: "Plan your AVer meeting rooms\n with an AV engineer",
-    highlightLast: 4,
-    steps: [
-      "Tell us which rooms or spaces you have and how they are used.",
-      "We survey the site and design the system, with drawings on request.",
-      "You get a clear proposal. Work starts only when you agree.",
-    ],
-    button: { text: "Talk to an AV engineer", href: "/contact-it-services-dubai" },
-    phone: ctaPhone,
-    email: ctaEmail,
+  // Closing CTA on the common photo CTA (FooterCta), same content as the dark CTA it replaces
+  footerCta: {
+    mobileImageHeight: 340, // phones: CTA photo 340px tall
+    data: {
+      backgroundImage: `${IMG}/aver-cta-v2.webp`, // 3712×1380, white edge strips trimmed
+      backgroundImageAlt: "Video meeting room with an AVer PTZ camera above a wall display and a speakerphone on the table",
+      mobbanner: `${IMG}/aver-cta-mobile.jpg`, // 1000×970, cut around the people, display and camera
+      tag: "Get started",
+      heading: "Plan your AVer meeting rooms\n with an AV engineer",
+      highlightLast: 4,
+      points: [
+        "Tell us which rooms or spaces you have and how they are used.",
+        "We survey the site and design the system, with drawings on request.",
+        "You get a clear proposal. Work starts only when you agree.",
+      ],
+      cta: "Talk to an AV engineer",
+      ctaHref: "/contact-it-services-dubai",
+      secondaryCta: ctaPhone.text,
+      secondaryCtaHref: ctaPhone.href,
+      secondaryIcon: "Phone",
+      tertiaryCta: ctaEmail.text,
+      tertiaryCtaHref: ctaEmail.href,
+      tertiaryIcon: "Mail",
+    },
   },
   footNote: "AVer is a trademark of AVer Information Inc. Microsoft Teams, Zoom, Barco ClickShare and NDI are trademarks of their respective owners.",
 };

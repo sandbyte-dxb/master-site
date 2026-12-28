@@ -14,12 +14,13 @@ import {
   acronisEnq,
   acronisEnquiry,
   acronisPoints,
-  mobileBanner,
   outlineButton,
   primaryButton,
 } from "@/app/components/common/acronics/shared";
 
-const BANNER = `${ACRONIS_IMG}/acronis-partner-dubai-banner.webp`;
+const BANNER = `${ACRONIS_IMG}/acronis-partner-dubai-banner-v2.webp`; // 3712×1530
+// Phone banner: JPEG (it is also the share image), cut around the Acronis logo with room under the wordmark for the phone fade, 1000×895
+const MOBILE_BANNER = `${ACRONIS_IMG}/acronis-partner-dubai-banner-mobile-v2.jpg`;
 
 export const seo = {
   title: "Acronis Partner in Dubai | Authorized Acronis Reseller | GS IT",
@@ -28,7 +29,7 @@ export const seo = {
   ogTitle: "Acronis Partner in Dubai",
   ogDescription:
     "Get Acronis cybersecurity solutions from GS IT to safeguard your business and gain unmatched protection against cyber threats.",
-  image: BANNER,
+  image: MOBILE_BANNER,
 };
 
 export const bannerData: FeatureItem = {
@@ -40,7 +41,7 @@ export const bannerData: FeatureItem = {
   description:
     "Most backups are only tested on the day something fails. We run Acronis Cyber Protect Cloud for you: every job checked, every failure fixed, recovery tested every quarter. Or license it direct and keep your team in the console.",
   backgroundImage: BANNER,
-  mobbanner: mobileBanner(BANNER),
+  mobbanner: MOBILE_BANNER,
   buttons: [
     primaryButton("Get a managed backup proposal", acronisEnq.managed("Fully managed Acronis")),
     outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")),
