@@ -50,7 +50,7 @@ export const CASE_WORDS: string[] = [
 
   // Security
   "VPN", "ZTNA", "SASE", "CASB", "NGFW", "WAF", "IPS", "XDR", "EDR", "MDR", "NDR", "SIEM", "DLP", "PAM", "PIM", "IAM",
-  "MFA", "SSO", "SAML", "SCIM", "LDAP", "PKI", "TPM", "OTP", "TOTP", "HOTP", "OATH", "TLS", "SSL", "SSH", "AES", "DMARC", "DKIM",
+  "MFA", "SSO", "SAML", "SCIM", "LDAP", "PKI", "TPM", "OTP", "TOTP", "HOTP", "OATH", "TLS", "S/MIME", "SSL", "SSH", "AES", "DMARC", "DKIM",
   "SPF", "BEC", "DoS", "DDoS", "MDM", "MAM", "UEM", "EMS", "EPP", "EPM", "LAPS", "AMSI", "DSPM", "KQL", "MITRE", "OpenID",
   "reCAPTCHA", "eDiscovery", "BitLocker", "FileVault", "TrustZone", "SnortML", "ESET", "CrowdStrike",
   "SentinelOne", "NinjaOne", "KuppingerCole", "SpiderLabs", "InsightVM", "TruRisk", "SecPod", "X-Ops", "VBSpam",
@@ -107,7 +107,7 @@ export const NAME_WORDS: string[] = [
   // Brands (partner directory and product pages)
   "Absen", "Acronis", "Barco", "Biamp", "Bose", "Bose Professional", "Cisco", "Meraki", "Webex", "Clevertouch",
   "Crestron", "Extron", "Fortinet", "Huawei", "Jabra", "Logitech", "Microsoft", "Microsoft Teams", "Microsoft 365",
-  "Teams Rooms", "Azure", "Intune", "Entra", "Copilot", "Mimecast", "Palo Alto Networks", "Microsoft Defender", "Falcon Insight", "Falcon Complete", "Qualys", "Active Directory", "Juniper", "Linux", "Telnet", "Safetica", "Sennheiser",
+  "Teams Rooms", "Azure", "Intune", "Entra", "Copilot", "Mimecast", "Barracuda", "Proofpoint", "Palo Alto Networks", "Microsoft Defender", "Falcon Insight", "Falcon Complete", "Qualys", "Active Directory", "Juniper", "Linux", "Telnet", "Safetica", "Sennheiser",
   "Shure", "Sophos", "Synology", "Ubiquiti", "Veeam", "Yamaha", "Yealink", "Yeastar", "Linkus", "Mitel", "HP Poly", "Poly", "Neat",
   "Zoom Rooms", "Google Meet", "Google", "Android", "Apple", "Samsung", "Hikvision", "Dahua", "Bosch",
   "Honeywell", "Genetec", "Avigilon", "Kramer", "Dell", "Dell Technologies", "Hewlett Packard Enterprise", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom", "Chromebook",

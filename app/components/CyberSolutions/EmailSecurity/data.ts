@@ -19,39 +19,40 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
     label: "Email Security"
    }
   ],
-    tag: "Email Security Solutions Dubai, UAE · Since 2013",
+    tag: "Anti-Phishing & Email Protection · Dubai & UAE · Since 2013",
     heading: "Email Security\nSolutions in Dubai",
     highlightLast: 3,
-    description: "GS IT provides managed email security solutions in Dubai to help detect and block phishing, impersonation, malicious attachments and other threats before they reach employee inboxes.",
+    description: "GS IT delivers layered email security solutions across the UAE that help block advanced phishing, identity impersonation and ransomware before they reach employee inboxes.",
     buttons: [
       {
-        text: "Request a Free Assessment",
-        href: "#hero-form",
+        text: "Explore email security",
+        href: "#offer",
         outline: false,
         hideUrl: true,
       },
       {
-        text: `Call ${contactData.phone}`,
-        href: contactData.phoneHref,
+        text: "Book a consultation",
+        href: "#hero-form",
         outline: true,
+        hideUrl: true,
       },
     ],
     points: [
       {
-        value: `${portfolioData.years}+`,
-        desc: "Years of UAE IT Experience",
+        value: `${portfolioData.years}+ years`,
+        desc: "UAE IT experience",
       },
       {
         value: "Certified",
-        desc: "Email Security Engineers",
+        desc: "Email security engineers",
       },
       {
-        value: "Multi-Layer",
-        desc: "Email Protection Architecture",
+        value: "Multi-layer",
+        desc: "Threat protection for email",
       },
       {
-        value: "UAE",
-        desc: "Compliance-Aligned Deployments",
+        value: "Two-way",
+        desc: "Inbound and outbound email filtering",
       },
     ],
     image: {
@@ -75,7 +76,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           icon: "<path d=\"M21 12V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h8\"/><path d=\"m3 7 9 6 9-6\"/><path d=\"M19 15v3M19 21v.01\"/>",
           tag: "Threat 01",
           title: "Phishing",
-          text: "Fake emails trick staff into typing their passwords on look-alike login pages.",
+          text: "Fake emails direct staff to lookalike login pages that capture their passwords.",
           fix: {
             label: "How we stop it:",
             text: "AI anti-phishing detection",
@@ -85,7 +86,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           icon: "<path d=\"M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8l-5-5Z\"/><path d=\"M14 3v5h5\"/><path d=\"M12 12v4M12 18.5v.01\"/>",
           tag: "Threat 02",
           title: "Malicious Attachments",
-          text: "An infected invoice or document is opened and installs ransomware on the device.",
+          text: "A file that looks like a routine invoice releases ransomware when it is opened.",
           fix: {
             label: "How we stop it:",
             text: "attachment sandboxing",
@@ -99,8 +100,8 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           muted: "",
           text: "We add a managed security layer to your existing mail setup. Our team runs it for you, so your staff have nothing extra to manage.",
           list: [
-            "Works with Microsoft 365, Google Workspace & Exchange",
-            "Every email scanned for all four threats",
+            "Works with Microsoft 365, Google Workspace and Exchange",
+            "Inbound email scanned for phishing, malware and impersonation",
             "Monitored and tuned by UAE engineers",
           ],
           dark: true,
@@ -112,17 +113,17 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           text: "A scammer poses as your CEO or a supplier and asks finance to pay a fake invoice.",
           fix: {
             label: "How we stop it:",
-            text: "impersonation & look-alike domain checks",
+            text: "impersonation and lookalike domain checks",
           },
         },
         {
           icon: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>",
           tag: "Threat 04",
           title: "Domain Spoofing",
-          text: "Attackers send emails that look like they come from your company to cheat your customers.",
+          text: "Attackers forge your domain to send fraudulent emails to your customers.",
           fix: {
             label: "How we stop it:",
-            text: "SPF, DKIM & DMARC enforcement",
+            text: "SPF, DKIM and DMARC enforcement",
           },
         },
       ],
@@ -130,7 +131,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
     {
       type: "stats",
       head: {
-        tag: "The Cost of Inaction",
+        tag: "Email Risk in Numbers",
         heading: "What an Unprotected Inbox\nCosts Businesses",
         highlightLast: 2,
         subhead: "Email threats create measurable financial and operational risks for businesses in the UAE and worldwide.",
@@ -143,9 +144,9 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           dark: true,
         },
         {
-          value: "+29%",
-          label: "UAE BEC attack volume growth in 2023",
-          source: "Proofpoint’s 2024 State of the Phish report recorded a 29% year-on-year increase in BEC attack volume in the UAE during 2023.",
+          value: "85%",
+          label: "UAE organizations targeted by BEC attacks in 2023",
+          source: "Proofpoint’s 2024 State of the Phish report recorded a rise from 66% in 2022, based on a survey of organizations in the country.",
         },
         {
           value: "92%",
@@ -153,19 +154,19 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           source: "Proofpoint’s 2024 State of the Phish report found that 92% of surveyed UAE organizations experienced at least one successful phishing attack in 2023.",
         },
         {
-          value: "20%",
+          value: "34%",
           label: "Companies facing account takeover incidents each month",
-          source: "Barracuda’s 2025 Email Threats Report found that 20% of companies experience at least one account takeover incident per month.",
+          source: "Barracuda’s 2026 Email Threats Report found that 34% of companies experience at least one account takeover incident every month.",
         },
         {
-          value: "1 in 4",
+          value: "1 in 3",
           label: "Emails were malicious or unwanted spam",
-          source: "Barracuda’s 2025 Email Threats Report found that one in four email messages in its analysis was malicious or unwanted spam.",
+          source: "Analysis of more than 3.1 billion emails for Barracuda’s 2026 report classed one in three as malicious or unwanted spam.",
         },
         {
-          value: "83%",
+          value: "56%",
           label: "Malicious Microsoft 365 documents containing QR codes",
-          source: "Barracuda’s 2025 Email Threats Report found that 83% of malicious Microsoft 365 documents analyzed contained QR codes leading to phishing websites.",
+          source: "In the same 2026 Barracuda research, 56% of malicious Microsoft 365 documents contained QR codes leading to phishing websites.",
         },
       ],
     },
@@ -183,12 +184,12 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           icon: "<path d=\"M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z\"/><path d=\"M8 11h8M8 14h5\"/>",
           title: "Email Security Gateway",
-          text: "Our email gateway solution filters inbound and outbound traffic at the perimeter, strengthening email server security before messages reach your users.",
+          text: "Our email gateway solution filters inbound and outbound traffic, strengthening email server security and reducing the threats that reach your users.",
         },
         {
           icon: "<path d=\"M21 12V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h8\"/><path d=\"m3 7 9 6 9-6\"/><path d=\"M19 15v3M19 21v.01\"/>",
           title: "Anti-Phishing Detection",
-          text: "AI-trained models catch zero-day phishing and spear phishing campaigns bypassing signature-based filters.",
+          text: "AI models help detect new and targeted phishing campaigns that signature-based filters miss.",
         },
         {
           icon: "<circle cx=\"9\" cy=\"8\" r=\"4\"/><path d=\"M2 21a7 7 0 0 1 14 0\"/><path d=\"m17 8 4 4M21 8l-4 4\"/>",
@@ -198,7 +199,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           icon: "<path d=\"M21 8 12 3 3 8v8l9 5 9-5V8Z\"/><path d=\"m3 8 9 5 9-5M12 13v8\"/>",
           title: "Attachment Sandboxing",
-          text: "Suspicious files are detonated in isolation, blocking ransomware hidden inside documents and archives.",
+          text: "Suspicious files are opened in an isolated environment to check for ransomware hidden in documents and archives.",
         },
         {
           icon: "<rect x=\"4\" y=\"10\" width=\"16\" height=\"11\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/><path d=\"M12 14v3\"/>",
@@ -218,12 +219,12 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"5\" rx=\"1\"/><path d=\"M5 9v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9\"/><path d=\"M10 13h4\"/>",
           title: "Email Continuity & Archiving",
-          text: "Email continuity can help maintain access during an outage, while archiving retains messages according to configured retention policies.",
+          text: "Continuity helps maintain email access during an outage, while optional archiving retains messages under your retention policies.",
         },
         {
           icon: "<path d=\"M3 3v18h18\"/><path d=\"m7 15 4-4 3 3 6-6\"/>",
           title: "Threat Monitoring & Reporting",
-          text: "Dashboards and automated reports give IT teams full visibility into blocked attacks and policy activity.",
+          text: "Dashboards and automated reports show IT teams blocked attacks, targeted users and policy activity.",
         },
       ],
     },
@@ -234,7 +235,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         tag: "Attack Coverage",
         heading: "Threats Our Email Security\nSolutions Are Built to Stop",
         highlightLast: 5,
-        subhead: "From commodity spam to highly targeted fraud, each threat type requires a different detection mechanism. GS IT's layered email security software addresses all of them.",
+        subhead: "Spam, credential theft and payment fraud use different techniques and need different detection methods. GS IT brings these controls together using email security software from established vendors.",
       },
       items: [
         {
@@ -242,8 +243,8 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           title: "Phishing & Spear Phishing",
           text: "Impersonated senders that look legitimate trick staff into handing over their login credentials.",
           fix: {
-            label: "How we stop it:",
-            text: "AI anti-phishing detection",
+            label: "Our protection:",
+            text: "sender and content analysis",
           },
         },
         {
@@ -251,8 +252,8 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           title: "Business Email Compromise (BEC)",
           text: "Fraudsters pose as executives or suppliers to divert payments to accounts they control.",
           fix: {
-            label: "How we stop it:",
-            text: "impersonation & domain checks",
+            label: "Our protection:",
+            text: "impersonation and domain checks",
           },
         },
         {
@@ -260,8 +261,8 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           title: "Ransomware via Attachments",
           text: "An infected invoice or document installs ransomware on the device once it is opened.",
           fix: {
-            label: "How we stop it:",
-            text: "attachment sandboxing",
+            label: "Our protection:",
+            text: "file testing before delivery",
           },
         },
         {
@@ -269,17 +270,17 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           title: "Domain Spoofing",
           text: "Forged sender addresses make attacker emails look like they come from your own company.",
           fix: {
-            label: "How we stop it:",
-            text: "SPF, DKIM & DMARC enforcement",
+            label: "Our protection:",
+            text: "domain policy enforcement",
           },
         },
         {
           icon: "<path d=\"M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1\"/><path d=\"M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1\"/>",
-          title: "Zero-Day Malicious Links",
+          title: "Post-Delivery Malicious Links",
           text: "URLs that look safe at delivery are weaponized later, after filters have already passed them.",
           fix: {
-            label: "How we stop it:",
-            text: "time-of-click URL rewriting",
+            label: "Our protection:",
+            text: "time-of-click link checks",
           },
         },
         {
@@ -287,7 +288,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           title: "QR Code Phishing (Quishing)",
           text: "QR code images hide malicious links that text-based filters cannot read.",
           fix: {
-            label: "How we stop it:",
+            label: "Our protection:",
             text: "QR code image scanning",
           },
         },
@@ -299,7 +300,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         tag: "Solution Comparison",
         heading: "Managed Email Security vs.\nDefault Platform Baselines",
         highlightLast: 3,
-        subhead: "Default, out-of-the-box filtering in cloud platforms handles common spam reliably. However, establishing strong protection against targeted attacks and maintaining your domain reputation requires dedicated, expert oversight from a specialist email security provider.",
+        subhead: "Built-in filtering handles common spam, while its protection against targeted attacks depends on your license and settings. As a specialist email security provider, GS IT adds expert configuration, monitoring and policy updates.",
       },
       caption: "Capability",
       label: "GS IT Managed Email Security Services compared with default out-of-the-box filtering",
@@ -319,7 +320,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           label: "Phishing Detection",
           values: [
             {
-              text: "AI-trained models proactively hunt zero-day and highly targeted campaigns on day one.",
+              text: "AI models analyze sender behavior and message content to detect highly targeted phishing campaigns.",
               check: true,
             },
             {
@@ -343,11 +344,11 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           label: "Attachment Safety",
           values: [
             {
-              text: "Full sandbox detonation isolates unknown, polymorphic threats before delivery.",
+              text: "Sandbox analysis helps detect unknown and polymorphic threats before delivery.",
               check: true,
             },
             {
-              text: "Attachment scanning and sandboxing capabilities vary by platform, subscription and configured policies.",
+              text: "Basic scanning is common, while sandboxing often depends on the license.",
             },
           ],
         },
@@ -355,7 +356,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           label: "Domain Authentication",
           values: [
             {
-              text: "Hands-on SPF, DKIM, and DMARC setup with continuous enforcement monitoring.",
+              text: "Hands-on SPF, DKIM and DMARC setup with continuous enforcement monitoring.",
               check: true,
             },
             {
@@ -383,7 +384,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
               check: true,
             },
             {
-              text: "All manual configuration, alert tracking, and policy upkeep fall entirely on your internal IT staff.",
+              text: "Your internal IT staff remain responsible for configuration, alert tracking and policy upkeep.",
             },
           ],
         },
@@ -395,7 +396,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         tag: "How We Work",
         heading: "Our Email Security\nImplementation Procedures",
         highlightLast: 2,
-        subhead: "Our structured transition strategy adapts directly to your live mail architecture without disrupting active operations. Every deployment combines meticulous technical validation with immediate threat defensive alignment.",
+        subhead: "The rollout is planned around your live mail system, with changes tested before they affect daily email use.",
       },
       items: [
         {
@@ -411,17 +412,17 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           number: "03",
           title: "Authentication Enforcement",
-          description: "We set up SPF and DKIM, then start DMARC in monitoring mode. Once all your genuine senders pass, we move DMARC to quarantine or reject to stop spoofing.",
+          description: "We set up SPF, DKIM and DMARC, monitor the results and enforce the policy in stages.",
         },
         {
           number: "04",
           title: "Policy Tuning & DLP",
-          description: "Detection thresholds and data loss rules calibrated to your compliance needs.",
+          description: "We adjust detection thresholds and data loss rules to match your compliance needs.",
         },
         {
           number: "05",
           title: "Ongoing Management",
-          description: "Our team manages agreed threat feeds, policy updates and monitoring to reduce your team’s workload.",
+          description: "Our team reviews alerts, updates policies and monitors threats as part of your support plan.",
         },
       ],
     },
@@ -436,28 +437,28 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       lead: {
         value: `${portfolioData.years}+`,
         title: `${portfolioData.years}+ Years of UAE IT Expertise`,
-        text: `${portfolioData.years}+ years of enterprise IT deployments across Dubai give us insight into the needs of businesses in the region.`,
+        text: "Enterprise IT projects across the UAE since 2013 inform the way we secure email for local businesses.",
       },
       items: [
         {
           icon: "<path d=\"M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>",
           title: "24/7 Monitoring & Managed SOC",
-          text: "Our round-the-clock security team actively tracks mailbox anomalies to isolate confirmed zero-day attacks early.",
+          text: "With our optional Managed SOC, analysts monitor mailboxes around the clock and investigate unusual activity early on.",
         },
         {
           icon: "<path d=\"M9 2v6M15 2v6\"/><path d=\"M6 8h12v3a6 6 0 0 1-12 0V8Z\"/><path d=\"M12 17v5\"/>",
           title: "Minimal-Disruption Onboarding",
-          text: "Protection is deployed around your active Microsoft 365 or hybrid environment, with changes planned to minimize disruptions to mail flow.",
+          text: "Microsoft 365 and hybrid environments stay in use during deployment, with each change planned around your mail flow.",
         },
         {
           icon: "<path d=\"M21 12a9 9 0 0 1-15.5 6.2L3 16\"/><path d=\"M3 12A9 9 0 0 1 18.5 5.8L21 8\"/><path d=\"M21 3v5h-5M3 21v-5h5\"/>",
           title: "Continuous Threat Optimization",
-          text: "We review and tune policy rules regularly to address changes in email threats.",
+          text: "We continue to refine policy rules and detection settings as new email threats emerge and your business needs change.",
         },
         {
           icon: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"m5.6 5.6 3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6\"/>",
           title: "Dedicated Incident Response Support",
-          text: "Our specialist team reviews critical email security alerts and coordinates incident response according to the agreed support scope.",
+          text: "When a critical alert appears, specialists assess it and coordinate the response within your agreed support scope.",
         },
       ],
     },
@@ -467,17 +468,17 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       tag: "Free Gap Assessment",
       heading: "Not sure about the email security\nlayer you need?",
       highlightLast: 3,
-      text: "Connect with us to assess your current gaps at no cost and outline a practical path to complete email threat protection for your business.",
+      text: "Connect with us to assess your current gaps at no cost and outline a practical path to stronger email threat protection for your business.",
       button: {
         text: "Book Your Free Assessment",
         href: "#hero-form",
         hideUrl: true,
       },
       checks: [
-        "Free Gap Assessment Included",
-        "Full Inbound & Outbound Defense",
-        "Compliance-Aligned Policy Tuning",
-        "Managed Locally by UAE Engineers",
+        "Review of your current mail setup",
+        "Inbound and outbound email protection",
+        "Compliance-aligned policy tuning",
+        "Managed locally by UAE engineers",
       ],
     },
     {
@@ -491,7 +492,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       items: [
         {
           question: "Do GS IT's email security solutions work with our existing Microsoft 365 environment?",
-          answer: "Yes. Our email security gateway integrates directly with Microsoft 365 as a smart host or inline deployment without requiring a mail platform migration. Your existing mailboxes and licenses remain untouched while threat coverage improves significantly from day one.",
+          answer: "Yes. Our email security gateway works with Microsoft 365 through mail routing or API integration, depending on the product selected, with no mail platform migration. Your existing mailboxes and licenses stay in place.",
           links: [{ text: "Microsoft 365", href: "/m365" }],
         },
         {
@@ -501,24 +502,24 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         },
         {
           question: "What is the typical deployment timeline for an email security solution for a mid-size business in Dubai?",
-          answer: "Most deployments complete within three to five business days. Complex environments with multiple domains or on-premise mail servers may require slightly longer for full policy tuning and domain authentication verification, but basic protection is typically active within the first day.",
+          answer: "Most deployments take three to five business days, and basic protection is typically active within the first day. Environments with multiple domains or on-premise mail servers may need longer for policy tuning. DMARC enforcement follows after a monitoring period confirms that legitimate senders pass authentication.",
         },
         {
           question: "Can GS IT implement a secure email encryption service for regulated data like financial records?",
-          answer: "Absolutely. We configure both TLS transport-level encryption and S/MIME or policy-based end-to-end encryption for sensitive communication. Outbound DLP rules can automatically trigger encryption when financial data patterns are detected before sending, reducing human error exposure.",
+          answer: "Yes. We configure TLS for mail in transit, along with S/MIME or policy-based message encryption for sensitive communication. Outbound DLP rules can automatically trigger encryption when financial data patterns are detected before sending, reducing human error exposure.",
           links: [{ text: "Outbound DLP", href: "/dlp-solutions" }],
         },
         {
           question: "How does your anti-phishing protection handle targeted spear-phishing that passes known bad-domain checks?",
-          answer: "Our email security services combine behavioral analysis with AI-trained models that examine sender reputation patterns and message content simultaneously. This catches personalized spear-phishing campaigns that have never appeared in threat databases, including attacks that use newly registered or compromised domains.",
+          answer: "Our email security services combine behavioral analysis with AI-trained models that examine sender reputation patterns and message content simultaneously. This helps identify zero-day and personalized spear-phishing campaigns that have not appeared in threat databases, including attacks that use newly registered or compromised domains.",
         },
         {
           question: "We had a BEC incident recently. Can GS IT help us close the specific gap that allowed it through?",
-          answer: "Yes. Post-incident reviews are part of our service. We identify exactly which detection controls were bypassed, apply targeted policy fixes and add impersonation-specific rules to prevent recurrence. DMARC enforcement and lookalike domain monitoring are typically deployed as immediate priorities in these scenarios.",
+          answer: "Yes. Post-incident reviews are part of our service. We identify which detection controls were bypassed, apply targeted policy fixes and add impersonation rules to reduce the risk of a repeat. DMARC and lookalike domain monitoring are prioritized where the incident involved spoofing or a similar domain.",
         },
         {
           question: "Does email archiving come included in the email security solution or is it a separate service?",
-          answer: "Archiving is available as a bundled or standalone service depending on the vendor platform selected. We typically recommend combining it with the email security gateway for unified management. Archiving configurations support legal hold, e-discovery and compliance audit requirements specific to UAE regulatory obligations.",
+          answer: "Archiving is available as a bundled or standalone service depending on the vendor platform selected. We typically recommend combining it with the email security gateway for unified management. Archiving can support legal hold, e-discovery and compliance audits, based on the regulations that apply to your business.",
         },
         {
           question: "How does DMARC enforcement protect us and what happens if we do not have it in place?",
@@ -530,7 +531,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         },
         {
           question: "Can a small business in Dubai afford professional email security services or is this only for enterprise organizations?",
-          answer: "GS IT works with businesses of all sizes across Dubai. Leading email security vendors like Sophos and Barracuda offer scalable licensing that makes enterprise-grade email spam protection and threat detection accessible without huge budgets. We scope deployments based on actual user count and risk profile.",
+          answer: "GS IT works with businesses of all sizes across Dubai. Email security vendors like Sophos offer scalable licensing that makes enterprise-grade email spam protection and threat detection practical for smaller teams. We scope deployments based on actual user count and risk profile.",
           links: [{ text: "Sophos", href: "/sophos-email-security" }],
         },
       ],
@@ -554,13 +555,13 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
     ],
     formId: "hero-form",
     formTitle: "Request a Free Assessment",
-    formSub: "Tell us about your mail setup & an engineer will reach out.",
+    formSub: "Share your details and an engineer will contact you.",
     formSubAsParagraph: true, // the line under the form title is a <p>, outside the h3
     select: {
       name: "platform",
       label: "Mail platform",
       options: ["Microsoft 365", "Google Workspace", "On-premise Exchange", "Hybrid", "Other / not sure"],
     },
-    submit: "Request a Free Assessment",
+    submit: "Submit request",
   },
 };
