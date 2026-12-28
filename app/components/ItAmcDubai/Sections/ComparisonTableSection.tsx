@@ -19,6 +19,8 @@ const FooterCardLink = ({ link }: { link?: FooterLink }) =>
 type ComparisonTableSectionProps = {
   subtitleClass?: string; // width of the subhead; defaults to 61ch
   footerHeading?: "h3" | "h4"; // heading level of the footer card titles (default h4)
+  // Opt-in: the highlighted column comes right after the label column instead of last (default off: last, as before)
+  highlightFirst?: boolean;
   data: {
     header: { tag: string; heading: string; highlightLast: number; subhead: string };
     columns: string[]; // 4 columns, or 3 to drop the middle comparison column
@@ -77,6 +79,11 @@ const W3 = {
   c2: "w-[36%] md:w-[37%] lg:w-[35%]",
   c3: "",
   c4: "w-[36%] md:w-[35%] lg:w-[35%]",
+};
+// highlightFirst: the highlighted column's background starts where the label column (c1) ends
+const HIGHLIGHT_LEFT = {
+  three: "left-[28%] lg:left-[30%]",
+  four: "left-[18.8%] md:left-[22.2%] lg:left-[27.6%]",
 };
 
 const STATUS_MAP: Record<
@@ -145,12 +152,40 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
   data,
   subtitleClass = "max-w-[61ch]",
   footerHeading: FooterHeading = "h4",
+  highlightFirst = false,
 }) => {
   const { header, columns, rows, badge, footers } = data;
   const lastIndex = rows.length - 1;
   const three = columns.length === 3;
   const W = three ? W3 : W4;
+  // highlightFirst: the label column drops its right border (the highlighted column sits against it), and the
+  // plain columns, now last, each get a right border, the outer one with the table's rounded corners
+  const labelCol = highlightFirst ? firstCol.replace(" border-r ", " ") : firstCol;
+  const plainCell = (i: number, of: number) => (highlightFirst ? cell : three || i === of - 1 ? cellBase : cell);
+  const outer = (i: number, of: number) => highlightFirst && i === of - 1;
   const highlight = data.highlight ?? { title: "GS IT 360° AMC", sub: "One Partner One Contract" };
+  const plainHeads = three ? [columns[1]] : [columns[1], columns[2]];
+
+  // Highlighted header: transparent, sits on the overlay
+  const highlightHead = (
+    <th
+      scope="col"
+      className="relative !border-t-0 pt-[5px] border-b border-white/25 px-3 pb-4 align-middle text-white md:px-4 md:pb-6 "
+    >
+      {badge && <span className="absolute -top-[38px] left-0 rounded-full bg-[linear-gradient(180deg,#FEE5B4_0%,#CEB600_100%)] px-3 py-0.5 text-[10px] font-bold capitalize leading-[18px] text-[#6B5834] shadow-[0px_8px_16px_0px_#F9D47733] lg:px-4 lg:py-1 lg:text-sm lg:leading-[26px]">
+        {badge}
+      </span>}
+
+      <div className="flex flex-col justify-center gap-1 md:gap-1.5 lg:gap-2">
+        <span className="text-base font-medium normal-case leading-[1.77] tracking-[-0.03em] lg:text-18">
+          {highlight.title}
+        </span>
+        <span className="text-[12px] font-normal normal-case tracking-normal leading-[1] text-white md:text-[13px] lg:text-[14px]">
+          {highlight.sub}
+        </span>
+      </div>
+    </th>
+  );
 
   return (
     <section className="w-full rounded-[16px] bg-white py-12 md:py-20">
@@ -179,7 +214,7 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
             {/* Highlighted column background: ONE continuous gradient + shadow */}
             <span
               aria-hidden="true"
-              className={`absolute -top-6 bottom-0 right-0 z-0 rounded-[16px] bg-[linear-gradient(143.49deg,#1A2E6E_3.29%,#4578FF_94.24%)] shadow-[-16px_16px_24.9px_0px_#00000024] ${W.c4}`}
+              className={`absolute -top-6 bottom-0 ${highlightFirst ? HIGHLIGHT_LEFT[three ? "three" : "four"] : "right-0"} z-0 rounded-[16px] bg-[linear-gradient(143.49deg,#1A2E6E_3.29%,#4578FF_94.24%)] shadow-[-16px_16px_24.9px_0px_#00000024] ${W.c4}`}
             />
 
             <table className="relative z-10 w-full table-fixed border-separate border-spacing-0 rounded-[16px] border-b border-color-border text-left">
@@ -188,52 +223,31 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
               </caption>
               <colgroup>
                 <col className={W.c1} />
+                {highlightFirst && <col className={W.c4} />}
                 <col className={W.c2} />
                 {!three && <col className={W.c3} />}
-                <col className={W.c4} />
+                {!highlightFirst && <col className={W.c4} />}
               </colgroup>
 
               <thead>
                 <tr>
                   <th
                     scope="col"
-                    className={`${firstCol} z-30 rounded-tl-[16px] ${cornerTL} border-t border-color-border text-[12px] font-medium uppercase text-primary md:text-sm lg:text-base lg:normal-case`}
+                    className={`${labelCol} z-30 rounded-tl-[16px] ${cornerTL} border-t border-color-border text-[12px] font-medium uppercase text-primary md:text-sm lg:text-base lg:normal-case`}
                   >
                     {columns[0]}
                   </th>
-                  <th
-                    scope="col"
-                    className={`${three ? cellBase : cell} border-t border-color-border text-[13px] font-medium uppercase tracking-[0.03em] text-primary md:text-sm lg:text-base`}
-                  >
-                    {columns[1]}
-                  </th>
-                  {!three && (
+                  {highlightFirst && highlightHead}
+                  {plainHeads.map((label, i) => (
                     <th
+                      key={i}
                       scope="col"
-                      className={`${cellBase} border-t border-color-border text-[13px] font-medium uppercase tracking-[0.03em] text-primary md:text-sm lg:text-base`}
+                      className={`${plainCell(i, plainHeads.length)} border-t border-color-border text-[13px] font-medium uppercase tracking-[0.03em] text-primary md:text-sm lg:text-base${outer(i, plainHeads.length) ? " rounded-tr-[16px]" : ""}`}
                     >
-                      {columns[2]}
+                      {label}
                     </th>
-                  )}
-
-                  {/* Highlighted header: transparent, sits on the overlay */}
-                  <th
-                    scope="col"
-                    className="relative !border-t-0 pt-[5px] border-b border-white/25 px-3 pb-4 align-middle text-white md:px-4 md:pb-6 "
-                  >
-                    {badge && <span className="absolute -top-[38px] left-0 rounded-full bg-[linear-gradient(180deg,#FEE5B4_0%,#CEB600_100%)] px-3 py-0.5 text-[10px] font-bold capitalize leading-[18px] text-[#6B5834] shadow-[0px_8px_16px_0px_#F9D47733] lg:px-4 lg:py-1 lg:text-sm lg:leading-[26px]">
-                      {badge}
-                    </span>}
-
-                    <div className="flex flex-col justify-center gap-1 md:gap-1.5 lg:gap-2">
-                      <span className="text-base font-medium normal-case leading-[1.77] tracking-[-0.03em] lg:text-18">
-                        {highlight.title}
-                      </span>
-                      <span className="text-[12px] font-normal normal-case tracking-normal leading-[1] text-white md:text-[13px] lg:text-[14px]">
-                        {highlight.sub}
-                      </span>
-                    </div>
-                  </th>
+                  ))}
+                  {!highlightFirst && highlightHead}
                 </tr>
               </thead>
 
@@ -241,52 +255,58 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
                 {rows.map((row, i) => {
                   const isLast = i === lastIndex;
                   const bb = isLast ? "border-b-0" : "";
+                  const plain = three ? [row.typicalITAMC] : [row.typicalITAMC, row.specialistAVELV];
+                  const highlightCell = (
+                    <td
+                      className={`px-3 py-4 align-middle text-white md:px-4 md:py-5 lg:px-5 ${
+                        isLast ? "" : "border-b border-white/25"
+                      }`}
+                    >
+                      <span className="inline-flex items-center gap-2 text-[14px] leading-[1.444] md:text-base lg:gap-3 lg:text-18">
+                        {row.gsIt360.status !== "text" && (
+                          <span className="flex h-[22px] w-[22px] shrink-0 items-center justify-center self-start rounded-full">
+                            <Image
+                              src={`${ICON_BASE}/green-check.svg`}
+                              width={24}
+                              height={24}
+                              alt=""
+                              className="h-[24px] w-[24px]"
+                            />
+                          </span>
+                        )}
+                        {row.gsIt360.links ? (
+                          <span>
+                            <Linked value={row.gsIt360} className="text-white underline underline-offset-[3px] hover:no-underline" />
+                          </span>
+                        ) : (
+                          row.gsIt360.text
+                        )}
+                      </span>
+                    </td>
+                  );
                   return (
                     <tr key={row.id}>
                       <th
                         scope="row"
-                        className={`${firstCol} ${bb} ${
+                        className={`${labelCol} ${bb} ${
                           isLast ? `rounded-bl-[16px] ${cornerBL}` : ""
                         } text-[12px] font-medium leading-[1.35] tracking-[-0.03em] text-[#242E37] md:text-sm lg:text-base`}
                       >
                         {row.coverageArea}
                       </th>
-                      <td className={`${three ? cellBase : cell} ${bb}`}>
-                        <StatusCell cell={row.typicalITAMC} />
-                      </td>
-                      {!three && row.specialistAVELV && (
-                        <td className={`${cellBase} ${bb}`}>
-                          <StatusCell cell={row.specialistAVELV} />
-                        </td>
-                      )}
-
                       {/* Highlighted cells: no background, the overlay shows through */}
-                      <td
-                        className={`px-3 py-4 align-middle text-white md:px-4 md:py-5 lg:px-5 ${
-                          isLast ? "" : "border-b border-white/25"
-                        }`}
-                      >
-                        <span className="inline-flex items-center gap-2 text-[14px] leading-[1.444] md:text-base lg:gap-3 lg:text-18">
-                          {row.gsIt360.status !== "text" && (
-                            <span className="flex h-[22px] w-[22px] shrink-0 items-center justify-center self-start rounded-full">
-                              <Image
-                                src={`${ICON_BASE}/green-check.svg`}
-                                width={24}
-                                height={24}
-                                alt=""
-                                className="h-[24px] w-[24px]"
-                              />
-                            </span>
-                          )}
-                          {row.gsIt360.links ? (
-                            <span>
-                              <Linked value={row.gsIt360} className="text-white underline underline-offset-[3px] hover:no-underline" />
-                            </span>
-                          ) : (
-                            row.gsIt360.text
-                          )}
-                        </span>
-                      </td>
+                      {highlightFirst && highlightCell}
+                      {plain.map((c, j) =>
+                        c ? (
+                          <td
+                            key={j}
+                            className={`${plainCell(j, plain.length)} ${bb}${isLast && outer(j, plain.length) ? " rounded-br-[16px]" : ""}`}
+                          >
+                            <StatusCell cell={c} />
+                          </td>
+                        ) : null,
+                      )}
+                      {!highlightFirst && highlightCell}
                     </tr>
                   );
                 })}

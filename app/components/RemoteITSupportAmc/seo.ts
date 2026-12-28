@@ -13,6 +13,10 @@ const URL = canonicalUrl(PATH);
 const TITLE = "Remote IT Support Dubai | Remote-Only IT AMC | GS IT";
 const DESCRIPTION =
   "Remote IT support in Dubai on an annual contract. 0–10 minute remote response, L1–L3 escalation and cover from 8×5 to 24×7. Get a quote from GS IT.";
+// OG and Twitter wording from the handoff (the meta title and description above stay as they are)
+const OG_TITLE = "Remote IT Support AMC in Dubai | GS IT";
+const OG_DESCRIPTION =
+  "Annual remote IT support for Dubai businesses: a help desk, L1–L3 escalation and a 0–10 minute remote response, with cover from 8×5 to 24×7.";
 
 // Share image: the mobile banner, its real size and type, and the banner alt (bannerShareImage).
 // Async because bannerShareImage reads the file; the route uses this as its generateMetadata.
@@ -26,17 +30,18 @@ export async function remoteItSupportMetadata(): Promise<Metadata> {
     openGraph: {
       type: "website",
       siteName: "GS IT",
-      locale: "en_US",
+      locale: "en_AE",
       url: URL,
-      title: TITLE,
-      description: DESCRIPTION,
+      title: OG_TITLE,
+      description: OG_DESCRIPTION,
       images: image ? [image] : undefined,
     },
     twitter: {
       card: "summary_large_image",
-      title: TITLE,
-      description: DESCRIPTION,
-      images: image ? [{ url: image.url, alt: image.alt }] : undefined,
+      title: OG_TITLE,
+      description: OG_DESCRIPTION,
+      // Same image as OG, with its type, width and height (twitter:image:type/width/height)
+      images: image ? [image] : undefined,
     },
   };
 }

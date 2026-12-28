@@ -155,6 +155,7 @@ export const TITLE_PHRASES: string[] = [
   "Switch Off",
   "Sign Off",
   "Take Over",
+  "Takes Over",
   "Hand Over",
 ];
 
