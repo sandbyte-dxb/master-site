@@ -97,6 +97,7 @@ export type Section =
       mobileImage?: string; // optional phone photo (default: image)
       mobileImageRatio?: number; // its height ÷ width; used instead of imageRatio when mobileImage is set
       imageFromLg?: boolean; // opt-in: no photo on phones and tablets, only from lg (1024px) up
+      tabletOverlay?: boolean; // opt-in: white overlay on the photo from 768 to 1279px, where the copy and form stack over it
       heading: string;
       highlightLast: number;
       text: string;

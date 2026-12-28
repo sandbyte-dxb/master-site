@@ -12,7 +12,7 @@ export const bannerData = {
     "Reduce buddy punching and manage attendance for all your locations in one system. GS IT provides biometric attendance solutions across the UAE, with fingerprint, facial, iris and voice recognition.",
   bannercta: "",
   backgroundImage: "/assets/images/biometric-attendance/bio-metric-hero.jpg",
-  mobbanner: "/assets/images/biometric-attendance/biometric-hero-mbl.webp",
+  mobbanner: "/assets/images/biometric-attendance/biometric-hero-mobile.jpg", // phones: crop of the desktop photo (340px tall); JPEG as it is also the share image
   backgroundImageAlt: "Employee scanning a fingerprint on a biometric attendance terminal",
   buttons: [
     {

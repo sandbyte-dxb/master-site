@@ -90,6 +90,8 @@ interface ctaProps {
 
   /** Opt-in: show the photo only from lg (1024px) up; phones and tablets get the copy and form on white */
   imageFromLg?: boolean;
+  /** Opt-in: on tablet and small laptops (768-1279px), where the copy and form stack over the photo, a white overlay keeps them readable */
+  tabletOverlay?: boolean;
 
   /** No longer used: the phone photo now always fades into the copy below it. Kept so existing pages still compile. */
   mobileImageFade?: boolean;
@@ -157,6 +159,7 @@ export default function FooterCtaWithForm({
   mobileImageHeight,
   mobileImageFade = false,
   imageFromLg = false,
+  tabletOverlay = false,
   customSubmit = true,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
@@ -496,6 +499,8 @@ export default function FooterCtaWithForm({
       )}
 
       <div className={`hidden ${imageFromLg ? "lg:block" : "md:block"} absolute inset-0 bg-[linear-gradient(90deg,#fff_0%,#fff_38%,rgba(255,255,255,0.9)_48%,rgba(255,255,255,0.55)_60%,rgba(255,255,255,0.2)_70%,rgba(255,255,255,0)_80%)]`} />
+
+      {tabletOverlay && <div aria-hidden="true" className="hidden md:block xl:hidden absolute inset-0 bg-white/75" />}
 
       <div className={`hidden ${imageFromLg ? "lg:block" : "md:block"} 3xl:hidden absolute inset-x-0 bottom-0 h-[55%] bg-[linear-gradient(0deg,#fff_0%,rgba(255,255,255,0.82)_38%,rgba(255,255,255,0)_100%)]`} />
 
