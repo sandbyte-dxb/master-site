@@ -25,34 +25,34 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
     description: "GS IT is a mobile device management company in Dubai that helps businesses enroll, configure and administer smartphones, tablets and computers from one console. Our mobile device management solutions and unified endpoint management (UEM) services are planned around your devices and ownership model.",
     buttons: [
       {
-        text: "Talk to an MDM expert",
-        href: "#quote-form",
+        text: "Explore MDM services",
+        href: "#offer",
         outline: false,
         hideUrl: true,
       },
       {
-        text: "Explore MDM services",
-        href: "#offer",
+        text: "Talk to an MDM expert",
+        href: "#quote-form",
         outline: true,
         hideUrl: true,
       },
     ],
     points: [
       {
-        value: `${portfolioData.years}+ Years`,
-        desc: "Supporting Business IT Across the UAE",
+        value: `${portfolioData.years}+ years`,
+        desc: "Supporting business IT across the UAE",
       },
       {
-        value: "Multi-Platform",
-        desc: "Android, iOS, Windows & macOS Devices",
+        value: "Multi-platform",
+        desc: "Android, iOS, Windows & macOS devices",
       },
       {
-        value: "One Console",
-        desc: "Enrollment, Apps & Policy Control",
+        value: "One console",
+        desc: "Enrollment, apps & policy control",
       },
       {
-        value: "BYOD-Ready",
-        desc: "Corporate & Employee-Owned Devices",
+        value: "BYOD-ready",
+        desc: "Corporate & employee-owned devices",
       },
     ],
     image: {
@@ -80,7 +80,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         height: 596,
       },
       paragraphs: [
-        "As teams work across offices, homes and customer locations, organizations need a practical way to enroll devices, apply standard configurations and manage business applications. Managing each device manually can become difficult as the workforce and device estate grow.",
+        "As teams work across offices, homes and customer locations, organizations need a practical way to enroll devices, apply standard configurations and manage business applications. Managing each device manually can become difficult as the workforce and number of devices grow.",
         "GS IT provides device management solutions for businesses in Dubai and across the UAE. We help assess your device environment, identify suitable MDM or UEM capabilities, plan configuration policies and organize deployment around your operational requirements.",
       ],
       note: "The final scope depends on the selected management platform, supported operating systems, device ownership model and required integrations.",
@@ -91,15 +91,15 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       variant: "risks",
       head: {
         tag: "The Problem",
-        heading: "The Hidden Costs of\nUnmanaged Business Devices",
-        highlightLast: 3,
+        heading: "The Everyday Challenges\nof Unmanaged Business Devices",
+        highlightLast: 4,
         subhead: "Without corporate mobile device management, device setup and administration become fragmented across teams and locations.",
       },
       items: [
         {
           icon: "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1\"/>",
           title: "Inconsistent Device Configuration",
-          text: "Devices set up one by one end up with different settings, access rules and app versions.",
+          text: "Devices set up one by one end up with different settings, access rules and app versions, which complicates IT support.",
           fix: {
             label: "How we solve it:",
             text: "central configuration profiles",
@@ -126,7 +126,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           icon: "<path d=\"M3 11 12 4l9 7\"/><path d=\"M5 10v10h14V10\"/><path d=\"M10 20v-5h4v5\"/>",
           title: "Devices Outside the Office",
-          text: "Remote and field employees need remote mobile device management, not tasks that only work on-site.",
+          text: "Home-based and field employees are harder to support without remote mobile device management.",
           fix: {
             label: "How we solve it:",
             text: "remote lock, wipe & settings",
@@ -135,16 +135,16 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           icon: "<rect x=\"6\" y=\"2.5\" width=\"12\" height=\"19\" rx=\"2\"/><path d=\"M6 12h12\"/>",
           title: "Blurred BYOD Boundaries",
-          text: "Personal phones used for work need clear lines between company-managed data and private use.",
+          text: "Personal phones used for work need a clear separation between company data and private content.",
           fix: {
             label: "How we solve it:",
-            text: "work profiles & BYOD policies",
+            text: "app protection & BYOD policies",
           },
         },
         {
           icon: "<path d=\"M9 6h12M9 12h12M9 18h12\"/><path d=\"M4 6h.01M4 12h.01M4 18h.01\"/>",
           title: "Limited Device Visibility",
-          text: "Without a central inventory, it is hard to know which devices are enrolled, assigned and compliant.",
+          text: "Without a central inventory, it is hard to know which devices are enrolled, who uses them and whether they are compliant.",
           fix: {
             label: "How we solve it:",
             text: "device inventory & compliance",
@@ -160,7 +160,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         tag: "What We Offer",
         heading: "MDM & UEM Services\nBuilt for Dubai Businesses",
         highlightLast: 4,
-        subhead: "Business device management solutions matched to your workforce, operating systems and device ownership model.",
+        subhead: "Business device management solutions matched to your workforce, operating systems and BYOD requirements.",
       },
       items: [
         {
@@ -171,7 +171,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           icon: "<rect x=\"3\" y=\"3\" width=\"8\" height=\"8\" rx=\"1.5\"/><rect x=\"13\" y=\"3\" width=\"8\" height=\"5\" rx=\"1.5\"/><rect x=\"13\" y=\"10\" width=\"8\" height=\"11\" rx=\"1.5\"/><rect x=\"3\" y=\"13\" width=\"8\" height=\"8\" rx=\"1.5\"/>",
           title: "Unified Endpoint Management (UEM)",
-          text: "Unified endpoint management in Dubai that brings mobiles, laptops and desktops into one administration approach across operating systems.",
+          text: "Unified endpoint management in Dubai that brings phones, laptops and desktops under central administration across operating systems.",
         },
         {
           icon: "<rect x=\"4\" y=\"5\" width=\"16\" height=\"11\" rx=\"1.5\"/><path d=\"M2 19h20\"/>",
@@ -186,7 +186,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           icon: "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1.5\"/>",
           title: "Mobile Application Management (MAM)",
-          text: "Deploy, update and protect approved business apps, including work-app-only control on personal devices where supported.",
+          text: "Deploy, update and protect approved business apps, with controls limited to work apps on personal devices where supported.",
         },
         {
           icon: "<path d=\"M7 18a5 5 0 1 1 1.5-9.8A6 6 0 0 1 20 10a4 4 0 0 1-1 8H7Z\"/>",
@@ -246,7 +246,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           label: "Core Focus",
           values: [
             {
-              text: "Unified policies, apps and compliance across every endpoint type.",
+              text: "Unified policies, apps and compliance across mobile and desktop devices.",
               check: true,
             },
             {
@@ -270,11 +270,11 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           label: "Remote Actions",
           values: [
             {
-              text: "Lock, retire or wipe across supported device types.",
+              text: "Lock, wipe or remove work data, depending on the device type and platform.",
               check: true,
             },
             {
-              text: "Lock, retire or wipe supported mobile devices.",
+              text: "Lock, wipe or remove work data on supported mobile devices.",
             },
           ],
         },
@@ -311,7 +311,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           icon: "<rect x=\"7\" y=\"2.5\" width=\"10\" height=\"19\" rx=\"2\"/><path d=\"M11 18.5h2\"/>",
           title: "Apple iPhone & iPad",
-          text: "iOS device management for enrolled iPhones and iPads.",
+          text: "iOS device management for iPhones, plus iPads on iPadOS.",
         },
         {
           icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"1.5\"/><path d=\"M8 20h8M12 16v4\"/>",
@@ -321,11 +321,11 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           icon: "<rect x=\"4\" y=\"5\" width=\"16\" height=\"11\" rx=\"1.5\"/><path d=\"M2 19h20\"/>",
           title: "Apple Mac Computers",
-          text: "Apple device management for business on macOS.",
+          text: "Centralized Apple device management for business Macs.",
         },
         {
           icon: "<circle cx=\"8\" cy=\"8\" r=\"3.5\"/><path d=\"M2 20a6 6 0 0 1 10.5-4\"/><rect x=\"15\" y=\"10\" width=\"6\" height=\"11\" rx=\"1.2\"/>",
-          title: "Approved BYOD Devices",
+          title: "Approved Employee-Owned Devices",
           text: "Personal devices with defined, work-only controls.",
         },
       ],
@@ -337,7 +337,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         tag: "How It Fits",
         heading: "Device Management vs.\nEndpoint & Email Security",
         highlightLast: 4,
-        subhead: "Device management, endpoint security and email security solve different problems and work best together. In simple terms: MDM manages the device, endpoint security protects it and email security protects the inbox.",
+        subhead: "Device management, endpoint security and email security solve different problems and work best together. In practice, MDM manages the device, endpoint security protects it and email security protects the inbox.",
       },
       caption: "Comparison",
       label: "Device management compared with endpoint security and email security",
@@ -362,10 +362,10 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           label: "Main Purpose",
           values: [
             {
-              text: "Configure, manage and control company devices.",
+              text: "Configure, manage and control devices used for work.",
             },
             {
-              text: "Protect devices and detect & respond to threats.",
+              text: "Protect devices, detect threats and respond to them.",
             },
             {
               text: "Protect business email from threats.",
@@ -376,13 +376,13 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           label: "Protects or Manages",
           values: [
             {
-              text: "Laptops, desktops, mobiles and tablets.",
+              text: "Laptops, desktops, smartphones and tablets.",
             },
             {
-              text: "Laptops, desktops and servers.",
+              text: "Mainly laptops, desktops and servers.",
             },
             {
-              text: "Email accounts and incoming/outgoing messages.",
+              text: "Email accounts, including incoming and outgoing messages.",
             },
           ],
         },
@@ -415,7 +415,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           ],
         },
         {
-          label: "Simple Meaning",
+          label: "Role in Brief",
           values: [
             {
               text: "Manage the device",
@@ -426,7 +426,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
               strong: true,
             },
             {
-              text: "Protect the email",
+              text: "Protect email accounts",
               strong: true,
             },
           ],
@@ -440,7 +440,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         tag: "How We Work",
         heading: "How Our MDM Deployment\nWorks in Practice",
         highlightLast: 3,
-        subhead: "A structured rollout keeps devices enrolled and configured in line with agreed business requirements, without disrupting daily work.",
+        subhead: "A structured rollout keeps devices enrolled and configured in line with agreed business requirements, with minimal disruption to daily work.",
       },
       items: [
         {
@@ -456,12 +456,12 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           number: "03",
           title: "Enroll & Provision Devices",
-          description: "Device enrollment and provisioning for the agreed devices, with apps and policies applied.",
+          description: "Agreed devices join the platform with the apps, settings and policies set for each user group.",
         },
         {
           number: "04",
           title: "Handover & Administration",
-          description: "We validate the rollout, document the setup and guide your administrators on daily management.",
+          description: "We validate and document the rollout, guide your IT team and provide ongoing management if required.",
         },
       ],
     },
@@ -473,7 +473,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         tag: "Key Capabilities",
         heading: "Core Device Management\nCapabilities We Configure",
         highlightLast: 3,
-        subhead: "What a well-configured MDM or UEM platform lets your IT team do every day.",
+        subhead: "A well-configured MDM or UEM platform gives IT teams central control of device setup, apps, compliance and remote actions.",
       },
       items: [
         {
@@ -484,12 +484,12 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           icon: "<path d=\"M12 3v12M7 10l5 5 5-5\"/><path d=\"M4 20h16\"/>",
           title: "Device Enrollment & Provisioning",
-          text: "Use automated or assisted enrollment so new devices reach employees ready to work.",
+          text: "Use automated or assisted enrollment to prepare new devices for employees.",
         },
         {
           icon: "<path d=\"M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0\"/><circle cx=\"16\" cy=\"6\" r=\"2\"/><circle cx=\"10\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"18\" r=\"2\"/>",
           title: "Device Configuration Management",
-          text: "Push Wi-Fi, email, restrictions and settings without configuring each device by hand.",
+          text: "Apply Wi-Fi, email, restriction and security settings to enrolled devices remotely.",
         },
         {
           icon: "<path d=\"M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z\"/><path d=\"m9 12 2 2 4-4\"/>",
@@ -504,7 +504,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           icon: "<rect x=\"4\" y=\"10\" width=\"16\" height=\"11\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
           title: "Remote Device Management",
-          text: "Remote lock, retire or selective/full wipe, where suited to the platform and ownership model.",
+          text: "Lock a device, remove work data or wipe it fully, depending on platform and ownership.",
         },
       ],
     },
@@ -515,7 +515,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         tag: "Technology Selection",
         heading: "MDM & UEM\nPlatform Assessment",
         highlightLast: 2,
-        subhead: "Platforms differ in supported operating systems, enrollment models and features, from Microsoft Intune in Microsoft 365 environments to other UEM tools. We assess your needs before recommending one.",
+        subhead: "Platforms differ in supported operating systems, enrollment models and features. We assess your needs before recommending Microsoft Intune or another UEM platform.",
       },
       image: {
         src: "/assets/images/cybersecurity/device-management-solutions/secure-multi-device.jpg",
@@ -523,15 +523,15 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         width: 657,
         height: 434,
       },
-      title: "What we assess",
-      text: "We review these points before recommending a platform, so the solution fits your devices and the way your teams work.",
+      title: "What We Assess",
+      text: "Your devices, policies and internal processes determine which platform is the best match.",
       checks: [
-        "Supported device types & operating systems",
-        "Corporate-owned & BYOD requirements",
+        "Supported device types and operating systems",
+        "Corporate-owned and BYOD requirements",
         "Application deployment needs",
-        "Configuration & compliance policies",
+        "Configuration and compliance policies",
         "Cloud or on-premises preferences, where supported",
-        "Admin roles, reporting & handover needs",
+        "Admin roles, reporting and handover needs",
       ],
     },
     {
@@ -539,9 +539,9 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       type: "why",
       head: {
         tag: "Why Choose GS IT",
-        heading: "Why Businesses Choose\nGS IT as Their MDM Provider",
-        highlightLast: 6,
-        subhead: "Device management should fit how your organization works, not force every team into the same deployment model.",
+        heading: "An MDM Provider That Plans\nfor Your Devices & Users",
+        highlightLast: 5,
+        subhead: "Device management should suit the way your organization operates, with deployment models that can vary between teams.",
       },
       lead: {
         value: `${portfolioData.years}+`,
@@ -552,7 +552,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           icon: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/>",
           title: "Requirements-Led Planning",
-          text: "We start with your device estate, user groups and operating needs before choosing a management scope.",
+          text: "We start with your devices, user groups and operating needs before choosing a management scope.",
         },
         {
           icon: "<path d=\"M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z\"/><path d=\"M9 11h6M9 14h4\"/>",
@@ -587,10 +587,10 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         hideUrl: true,
       },
       checks: [
-        "Device Environment Review",
-        "Platform Matched to Your OS Mix",
-        "Privacy-Aware BYOD Policies",
-        "Documented Admin Handover",
+        "Review of your current devices",
+        "Platform matched to your operating systems",
+        "Clear privacy boundaries for BYOD",
+        "Handover for your IT administrators",
       ],
     },
     {
@@ -609,11 +609,11 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         },
         {
           question: "What is the difference between MDM and UEM?",
-          answer: "MDM focuses on mobile devices such as smartphones and tablets. Unified endpoint management (UEM) extends central administration across supported device types and operating systems, which can include mobiles, laptops and desktops. Businesses with mixed device estates usually look at UEM solutions or unified endpoint management services.",
+          answer: "MDM focuses on mobile devices such as smartphones and tablets. Unified endpoint management (UEM) extends central administration across supported device types and operating systems, which can include smartphones, laptops and desktops. UEM solutions usually suit businesses that use a mix of phones, laptops and desktops.",
         },
         {
           question: "Why do businesses in Dubai use mobile device management?",
-          answer: "Mobile device management in Dubai suits teams that often work across offices, client sites and remote locations on a mix of company and personal devices. Mobile device management for businesses centralizes enrollment, configuration, app deployment and compliance, so IT can manage every device consistently without handling each one in person.",
+          answer: "Mobile device management for businesses centralizes enrollment, configuration, app deployment and compliance, which helps IT teams manage enrolled devices consistently. Mobile device management in Dubai is especially useful for teams that work across offices, client sites and remote locations on both company and personal devices.",
         },
         {
           question: "Can MDM manage company-owned and employee-owned (BYOD) devices?",
@@ -629,20 +629,20 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         },
         {
           question: "Can administrators manage devices remotely?",
-          answer: "Yes. Remote device management services let authorized administrators apply configurations, review device status and carry out supported remote actions, such as lock, retire or wipe, without handling each device in person.",
+          answer: "Yes. Remote device management services let authorized administrators apply configurations, review device status and carry out supported remote actions, such as locking a device, removing work data or performing a full wipe, without handling each device in person.",
         },
         {
           question: "Does MDM let the company see personal data on an employee's phone?",
-          answer: "Not necessarily. Visibility and control depend on the operating system, enrollment model and platform. BYOD deployments should define what the organization can manage and what stays private before any device is enrolled.",
+          answer: "In most cases, no. Administrators typically see device details, such as the model, operating system version and compliance status, and cannot read personal messages or view photos. On company-owned phones, they may also see the installed apps. Visibility depends on the operating system, enrollment model and platform, so BYOD deployments should define what the organization can manage before any device is enrolled.",
         },
         {
           question: "Do you provide Microsoft Intune services in Dubai?",
-          answer: "GS IT can assess whether Microsoft Intune suits your environment, particularly if you already use Microsoft 365, and plan a Microsoft Intune deployment covering enrollment, configuration profiles, compliance policies and app assignment. The final platform is confirmed during the assessment.",
+          answer: "Yes. GS IT provides Microsoft Intune services in Dubai for businesses that use Microsoft 365. A Microsoft Intune deployment can include enrollment, compliance policies and app assignment, and GS IT can also manage the platform after go-live. We confirm whether it suits your environment before the rollout begins.",
           links: [{ text: "Microsoft Intune", href: "/microsoft-intune" }],
         },
         {
           question: "Is mobile device management the same as endpoint security?",
-          answer: "No. Mobile device management configures, manages and controls company devices through enrollment, app deployment, security policies, compliance checks and remote wipe. Endpoint security protects laptops, desktops and servers by preventing, detecting and responding to threats such as ransomware. Most businesses use both: MDM manages the device and endpoint security protects it.",
+          answer: "No. Mobile device management handles enrollment, app deployment, security policies, compliance checks and remote wipe for devices used at work. Endpoint security mainly protects laptops, desktops and servers by preventing, detecting and responding to threats such as ransomware. Most businesses use both to manage devices and protect them from threats.",
         },
         {
           question: "How is an MDM or UEM solution implemented?",
@@ -653,7 +653,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
   ],
   contact: {
     tag: "Contact Us",
-    heading: "Start Managing Every Device\nfrom One Console",
+    heading: "Bring Your Business Devices\nUnder Central Management",
     text: "Share your device count, operating systems and ownership model. Our team will recommend an MDM or UEM approach and a clear rollout plan for your business in Dubai and across the UAE.",
     contacts: [
       {
@@ -669,13 +669,15 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
     ],
     formId: "quote-form",
     formTitle: "Talk to an MDM Expert",
-    formSub: "Tell us about your devices & we will help scope the right solution.",
+    formSub: "Provide a few details and we will help scope the right solution.",
     formSubAsParagraph: true, // the line under the form title is a <p>, outside the h3
     select: {
       name: "Devices",
       label: "Number of devices",
-      options: ["1–50", "51–200", "201–1,000", "1,000+", "Not sure"],
+      options: ["1–50", "51–200", "201–1,000", "More than 1,000", "Not sure"],
     },
-    submit: "Request a Consultation",
+    messagePlaceholder: "Operating systems, device ownership, current platform", // "Anything else we should know?" field
+    submit: "Submit request",
+    engineer: "device management specialist", // note under the button: "A GS IT device management specialist will review..."
   },
 };

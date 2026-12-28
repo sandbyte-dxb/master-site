@@ -11,7 +11,7 @@ export default function Footer() {
         {/* Main footer */}
       <div className="container pt-8 pb-[52px] md:pb-4 lg:py-10.5 ">
         {/* Large screens: the details column on the left, link columns on the right (1920 design: 514px | 1106px) */}
-        <div className="grid grid-cols-1 gap-8 lg:gap-10 2xl:grid-cols-[1fr_900px] 2xl:gap-0 3xl:grid-cols-[1fr_1106px]">
+        <div className="grid grid-cols-1 gap-6 lg:gap-6 2xl:gap-10 2xl:grid-cols-[1fr_900px] 2xl:gap-0 3xl:grid-cols-[1fr_1106px]">
 
           {/* Left: logo, address, social, contact, working hours.
               Tablet to xl: logo and address on the left, social and contact on the right, hours below */}
@@ -74,7 +74,7 @@ export default function Footer() {
             {/* Working hours */}
             <div className="mt-8 md:col-start-1 2xl:mt-11">
               <p className="text-primary text-[20px] lg:text-[24px] leading-[1.3] tracking-[-0.03em]">Working Hours</p>
-              <ul className="mt-2 lg:mt-[5px]">
+              <ul className="mt-2 lg:mt-[5px] lg:flex gap-4">
                 {footerData.workingHours.map((h) => (
                   <li key={h.label} className="text-paragraph text-[16px] md:text-[18px] leading-[30px] md:leading-[35px]">
                     <span className="font-medium tracking-[-0.03em]">{h.label}</span> : {h.value}
