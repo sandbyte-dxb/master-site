@@ -10,7 +10,7 @@ import ExistingSystemIssues from "@/app/components/CablingServicePage/Sections/E
 import CablingProcessTimeline from "@/app/components/CablingServicePage/Sections/CablingProcessTimeline";
 import RelatedServicesMap from "@/app/components/CablingServicePage/Sections/RelatedServicesMap";
 import Testimonials from "@/app/components/common/Testimonials";
-import LayoutRequestCTA from "@/app/components/CablingServicePage/Sections/LayoutRequestCTA";
+import ContactSection from "@/app/components/CablingServicePage/Sections/ContactSection";
 import MeetingRoomLayout from "./section/MeetingRoomLayout";
 import { TrustedbyData, testimonialsData } from "../../common/data";
 import { audioVideoCablingData as data } from "./data";
@@ -42,7 +42,7 @@ export default function AudioVideoCabling() {
       <RelatedServicesMap data={data.relatedServices} />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <FaqSection {...data.faq} />
-      <LayoutRequestCTA data={data.contact} mobileImageHeight={340} />
+      <ContactSection data={data.contact} mobileImageHeight={340} />
     </>
   );
 }
