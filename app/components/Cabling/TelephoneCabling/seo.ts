@@ -14,9 +14,9 @@ const TITLE = "Telephone Cabling Services in Dubai | Telephonic Cabling | GS IT"
 const DESCRIPTION =
   "Telephone cabling in Dubai. GS IT runs Cat6 to every desk and meeting room, fits the PoE switch and voice frame, and hands over a tested extension map.";
 const OG_TITLE = "Telephone Cabling in Dubai | Every Extension Wired and Mapped";
-// "analogue" as in the SEO handoff (confirmed), same as the visible page
+// US spelling "analog", as SEO sheet row 156 asks (it replaces the earlier handoff's British spelling); same as the visible page
 const OG_DESCRIPTION =
-  "Cat6 to every desk and meeting room, the PoE switch and UPS that keep phones powered, the voice frame for analogue lines, and a tested extension map at handover.";
+  "Cat6 to every desk and meeting room, the PoE switch and UPS that keep phones powered, the voice frame for analog lines, and a tested extension map at handover.";
 
 // Share image: follows the banner by itself (mobile banner, its real size and type, and the banner alt).
 // Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
@@ -57,7 +57,7 @@ export const telephoneCablingService = serviceSchema({
   serviceType: "Telephone Cabling",
   category: "Structured Cabling Services",
   description:
-    "GS IT installs the cabling behind business phones in Dubai, covering Cat6 runs to desks and meeting rooms, PoE and UPS power, the voice frame and analogue lines.",
+    "GS IT installs the cabling behind business phones in Dubai, covering Cat6 runs to desks and meeting rooms, PoE and UPS power, the voice frame and analog lines.",
   audience: { audienceType: "Businesses in Dubai and the UAE" },
   catalog: {
     name: "Telephone Cabling Services",
