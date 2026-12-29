@@ -1,7 +1,7 @@
 import BannerMain from "@/app/components/common/Banner/BannerMain";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, cablingTestimonialsData } from "@/app/components/common/data";
 
 import Services from "@/app/components/CablingServicePage/Sections/Services";
 import Attention from "@/app/components/CablingServicePage/Sections/Attention";
@@ -42,7 +42,7 @@ export default function CableRearrangement() {
       <LiveWork data={data.liveWork} />
       <RepairProcess data={data.repairProcess} />
       <Pricing data={data.pricing} />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+      <Testimonials data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />
       <RelatedServices data={data.relatedServices} />
       <FaqSection {...data.faq} />
       <ContactSection data={data.contact} mobileImageHeight={340} />

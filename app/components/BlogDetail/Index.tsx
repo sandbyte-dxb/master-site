@@ -155,7 +155,7 @@ export default function BlogDetail({ post }: { post: BlogPostContent }) {
                   <span className={styles.tag}>Blog</span>
                   <h3 className={styles.cardTitle}>{p.seo.headline}</h3>
                   <span className={styles.cardMeta}>
-                    {keepCaseWords(p.category)} &middot; <time dateTime={p.date}>{formatArticleDate(p.date)}</time>
+                    {keepCaseWords(p.category)} &middot; <time dateTime={p.seo.datePublished}>{formatArticleDate(p.seo.datePublished)}</time>
                   </span>
                 </Link>
               ))}

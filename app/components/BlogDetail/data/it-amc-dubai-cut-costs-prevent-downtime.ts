@@ -1,32 +1,32 @@
 import type { BlogPostContent } from "../types";
 
-// Blog 18: visible content, converted from the handoff page 18-it-amc-dubai-cut-costs-prevent-downtime-2026.html. The SEO is in ../seo/it-amc-dubai-cut-costs-prevent-downtime-2026.seo.ts
-export const itAmcDubaiCutCostsPreventDowntime2026: BlogPostContent = {
-  "slug": "it-amc-dubai-cut-costs-prevent-downtime-2026",
+// Blog 18: visible content, converted from the handoff page 18-it-amc-dubai-cut-costs-prevent-downtime.html. The SEO is in ../seo/it-amc-dubai-cut-costs-prevent-downtime.seo.ts
+export const itAmcDubaiCutCostsPreventDowntime: BlogPostContent = {
+  "slug": "it-amc-dubai-cut-costs-prevent-downtime",
   "category": "Managed IT",
   "title": [
     "How to Evaluate the",
-    "Cost & Value of an IT AMC"
+    "Cost & Value of an IT AMC in 2027"
   ],
   "hero": {
-    "src": "/assets/images/blog/it-amc-dubai-cut-costs-prevent-downtime-2026/hero.jpg",
+    "src": "/assets/images/blog/it-amc-dubai-cut-costs-prevent-downtime/hero.jpg",
     "alt": "Person using a calculator beside printed charts",
     "width": 1856,
     "height": 654,
     "position": "94% 50%"
   },
   "card": {
-    "src": "/assets/images/blog/it-amc-dubai-cut-costs-prevent-downtime-2026/card.jpg",
+    "src": "/assets/images/blog/it-amc-dubai-cut-costs-prevent-downtime/card.jpg",
     "width": 1016,
     "height": 636
   },
   "listing": {
-    "src": "/assets/images/blog/it-amc-dubai-cut-costs-prevent-downtime-2026/listing.jpg",
+    "src": "/assets/images/blog/it-amc-dubai-cut-costs-prevent-downtime/listing.jpg",
     "width": 493,
     "height": 326
   },
   "dek": "An illustrative calculation, with every assumption visible, for comparing an annual maintenance contract (AMC) with what IT problems cost you today.",
-  "date": "2026-12-11",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "author": "GS IT",
   "answer": {

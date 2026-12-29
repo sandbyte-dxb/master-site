@@ -12,7 +12,7 @@ import RelatedServicesMap from "@/app/components/CablingServicePage/Sections/Rel
 import Testimonials from "@/app/components/common/Testimonials";
 import LayoutRequestCTA from "@/app/components/CablingServicePage/Sections/LayoutRequestCTA";
 import SiraCablingRules from "./sections/SiraCablingRules";
-import { TrustedbyData, testimonialsData } from "../../common/data";
+import { TrustedbyData, cablingTestimonialsData } from "../../common/data";
 import { cctvCablingData as data } from "./data";
 
 export default function CCTVCabling() {
@@ -39,7 +39,7 @@ export default function CCTVCabling() {
       <CablingHandover data={data.handover} />
       <Pricing data={data.pricing} />
       <RelatedServicesMap data={data.relatedServices} />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+      <Testimonials data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />
       <FaqSection {...data.faq} />
       <LayoutRequestCTA data={data.contact} mobileImageHeight={340} />
     </>

@@ -105,39 +105,61 @@ export const ClienteleData = [
   { src: "/assets/images/home/org/org29.svg", alt: "" },
 ];
 
-export const testimonialsData = {
-  Header: {
-    tag: "Client Reviews",
-    heading: "Trusted by \n 1,500+ UAE Businesses",
-    highlightLast: 3,
+// Every client review, one object each. To use one on a page, add it to a review list below, e.g. clientReviews.arabExpo.
+export const clientReviews = {
+  rahaSchool: {
+    image: "/assets/images/home/us.jpg",
+    name: "Mark Jestony Catolos",
+    role: "AV & Theatre Technical Team, Raha International School",
+    companyLogo: "/assets/images/icons/review2.svg",
+    quote:
+      "From the initial site visit to final commissioning, GS IT delivered a flawless audiovisual setup on schedule. Our IB Diploma Drama & Theatre facility at Raha International School is now fully equipped with state-of-the-art lighting and sound infrastructure.",
   },
-  review: [
-    {
-      image: "/assets/images/home/us.jpg",
-      name: "Mark Jestony Catolos",
-      role: "AV & Theatre Technical Team, Raha International School",
-      companyLogo: "/assets/images/icons/review2.svg",
-      quote:
-        "From the initial site visit to final commissioning, GS IT delivered a flawless audiovisual setup on schedule. Our IB Diploma Drama & Theatre facility at Raha International School is now fully equipped with state-of-the-art lighting and sound infrastructure.",
-    },
-    {
-      image: "/assets/images/home/us.jpg",
-      name: "Likhitha Sudarsanan",
-      role: "Jr. IT Administrator, ARAB EXPO",
-      companyLogo: "/assets/images/icons/review1.svg",
-      quote:
-        "GS IT has been excellent in supporting our company. The supporting engineers have been very responsive, professional, and helpful. Their dedication and timely support have made a real positive impact on our operations. We truly appreciate their efforts and highly recommend their services.",
-    },
-    {
-      image: "/assets/images/home/us.jpg",
-      name: "Sreejesh Sasikumar",
-      role: "Senior IT Manager, Chestertons",
-      companyLogo: "/assets/images/icons/review3.svg",
-      quote:
-        "GS IT has proven to be an invaluable partner, far beyond the role of a mere vendor. They proactively address potential issues before they escalate, and swiftly manage any arising problems with remarkable efficiency. Special recognition goes to onsite support and the entire support engineering team for their outstanding responsiveness and meticulous attention to detail. Their unwavering dedication ensures smooth operations and exceptional service. Highly recommended.",
-    },
-  ],
+  arabExpo: {
+    image: "/assets/images/home/us.jpg",
+    name: "Likhitha Sudarsanan",
+    role: "IT Administrator, ARAB EXPO",
+    companyLogo: "/assets/images/icons/review1.svg",
+    quote:
+      "GS IT has been excellent in supporting our company. The supporting engineers have been very responsive, professional, and helpful. Their dedication and timely support have made a real positive impact on our operations. We truly appreciate their efforts and highly recommend their services.",
+  },
+  chestertons: {
+    image: "/assets/images/home/us.jpg",
+    name: "Sreejesh Sasikumar",
+    role: "Senior IT Manager, Chestertons",
+    companyLogo: "/assets/images/icons/review3.svg",
+    quote:
+      "GS IT has proven to be an invaluable partner, far beyond the role of a mere vendor. They proactively address potential issues before they escalate, and swiftly manage any arising problems with remarkable efficiency. Special recognition goes to onsite support and the entire support engineering team for their outstanding responsiveness and meticulous attention to detail. Their unwavering dedication ensures smooth operations and exceptional service. Highly recommended.",
+  },
+  // TODO: placeholder text, replace with the real review before go-live
+  cabling: {
+    image: "/assets/images/home/us.jpg",
+    name: "Gayatri Rokade",
+    role: "Head of Client Services-Heritage Corporate Services Limited",
+    companyLogo: "/assets/images/icons/review2.svg",
+    quote:
+      "Excellent service provider. The remote support team is very hands on and quick to respond. Highly recommended!",
+  },
 };
+
+const reviewsHeader = {
+  tag: "Client Reviews",
+  heading: "Trusted by \n 1,500+ UAE Businesses",
+  highlightLast: 3,
+};
+
+// Default review list, used by most pages. The order here is the order on the page.
+export const testimonialsData = {
+  Header: reviewsHeader,
+  review: [clientReviews.rahaSchool, clientReviews.arabExpo, clientReviews.chestertons],
+};
+
+// Review list for the cabling pages
+export const cablingTestimonialsData = {
+  Header: reviewsHeader,
+  review: [clientReviews.arabExpo, clientReviews.chestertons,clientReviews.cabling],
+};
+
 // "Trusted by" strip: every client logo, in order. The logos and their alt text live in common/logos.ts.
 export const TrustedbyData = Object.values(clientLogos);
 
