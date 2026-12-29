@@ -19,38 +19,39 @@ export const data: EnvPageContent = {
         "label": "Commercial Building CCTV"
       }
     ],
-    "tag": "CCTV Solutions · Commercial Buildings",
+    "tag": "Building Security Systems · Dubai & UAE",
     "heading": "Commercial Building CCTV\n Installation in Dubai",
     "highlightLast": 3,
-    "description": "Advanced surveillance for office towers, malls and mixed-use buildings, with wide coverage, clear visibility and 24/7 monitoring that helps detect issues early.",
+    "description": "GS IT designs and installs commercial building CCTV across the UAE for office towers, malls and mixed-use buildings. Your security team can view all shared areas from one dashboard.",
      
     "backgroundImage": "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-mob-banner.jpeg",
     "buttons": [
       {
-        "text": "Get a Free Consultation",
+        "text": "Coverage zones",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#cb-quote",
+        "href": "#cb-coverage",
         "hideUrl": true
       },
       {
-        "text": "Call {phone}",
+        "text": "Book a site survey",
         "icon": "",
         "bgButton": "bg-white",
         "dark": false,
-        "href": "{phone_href}"
+        "href": "#cb-quote",
+        "hideUrl": true
       }
     ],
     "points": [
       {
-        "value": "{years}+ years",
-        "desc": "1,000+ CCTV projects in the UAE"
+        "value": "1,000+ CCTV projects",
+        "desc": "Delivered in the UAE over {years}+ years"
       },
       {
         "value": "SIRA approved",
-        "desc": "Buildings, malls & ATMs"
+        "desc": "For regulated buildings and malls"
       },
       {
         "value": "4K & HDR",
@@ -58,7 +59,7 @@ export const data: EnvPageContent = {
       },
       {
         "value": "24/7 support",
-        "desc": "Monitoring help & maintenance"
+        "desc": "Remote help and maintenance"
       }
     ]
   },
@@ -73,7 +74,7 @@ export const data: EnvPageContent = {
         "heading": "Reliable CCTV for\n Commercial Building Surveillance",
         "highlightLast": 3,
         "intro": {
-          "text": "Busy towers and malls make blind spots risky. A well-designed system reduces theft and safety incidents, gives clear evidence for liability claims and cuts the need for on-site patrols."
+          "text": "Blind spots are a bigger risk in buildings with many visitors. A well-planned system helps prevent theft and gives your security team a wider view of the building."
         }
       },
       "items": [
@@ -91,7 +92,7 @@ export const data: EnvPageContent = {
           "icon": "<path d=\"M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z\"/>",
           "title": "Supply & Installation",
           "text": {
-            "text": "4K and HDR cameras for high-contrast lobbies, and IP-rated, vandal-proof cameras outdoors, on wired PoE or wireless links."
+            "text": "4K and HDR cameras for bright lobbies, and IP-rated, vandal-resistant cameras outdoors. Cameras connect by wired PoE, or by wireless link where SIRA has approved it."
           },
           "outcome": {
             "text": "You get: cabling through risers and floors, done by one team.",
@@ -117,10 +118,10 @@ export const data: EnvPageContent = {
           "icon": "<ellipse cx=\"12\" cy=\"5\" rx=\"8\" ry=\"3\"/><path d=\"M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3\"/>",
           "title": "Recording & Storage",
           "text": {
-            "text": "On-site NVR recording with cloud backup, sized to SIRA retention with spare capacity and automatic restart after power cuts."
+            "text": "On-site NVR recording sized to SIRA retention, with spare capacity, automatic restart after power cuts and optional cloud backup."
           },
           "outcome": {
-            "text": "You get: footage that survives hardware damage."
+            "text": "You get: an off-site copy of your footage when you add cloud backup."
           }
         },
         {
@@ -143,7 +144,7 @@ export const data: EnvPageContent = {
           "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>",
           "title": "Maintenance & 24/7 Support",
           "text": {
-            "text": "Scheduled maintenance checks across every floor, with 24/7 support from our team to prevent operational delays."
+            "text": "Scheduled checks on all floors, with 24/7 remote support when a camera or recorder stops working."
           },
           "outcome": {
             "text": "You get: the annual maintenance contract that SIRA requires for regulated buildings.",
@@ -178,7 +179,7 @@ export const data: EnvPageContent = {
         {
           "title": "Lobby & entrance",
           "verb": "Identify",
-          "text": "everyone entering and leaving the building, at 25 fps."
+          "text": "everyone entering and leaving the building."
         },
         {
           "title": "Lift lobby",
@@ -193,7 +194,7 @@ export const data: EnvPageContent = {
         {
           "title": "ATM",
           "verb": "Identify",
-          "text": "each user with a recognition view, plus the cash slot and refilling angle."
+          "text": "each user, with a second view of the cash-filling side."
         },
         {
           "title": "Loading dock",
@@ -277,7 +278,7 @@ export const data: EnvPageContent = {
       "rows": [
         {
           "icon": "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>",
-          "title": "Privacy Compliance",
+          "title": "Unclear privacy rules",
           "text": {
             "text": "Tenants, staff and visitors expect clear rules."
           },
@@ -287,7 +288,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<path d=\"M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M12 19.5h.01\"/>",
-          "title": "Network Efficiency",
+          "title": "Overloaded network",
           "text": {
             "text": "HD cameras use a lot of bandwidth."
           },
@@ -297,7 +298,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<path d=\"M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"/>",
-          "title": "Cost Transparency",
+          "title": "Unexpected costs",
           "text": {
             "text": "Hidden costs appear after installation."
           },
@@ -307,7 +308,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"/>",
-          "title": "Environment-Ready",
+          "title": "Cameras unsuited to the site",
           "text": {
             "text": "Dust, harsh lighting and blind spots in busy spaces."
           },
@@ -325,36 +326,36 @@ export const data: EnvPageContent = {
         "heading": "The Building System &\n Tenant Systems",
         "highlightLast": 2,
         "intro": {
-          "text": "In a multi-tenant building, two kinds of CCTV work side by side. We plan both so nothing falls between them."
+          "text": "A multi-tenant building has one system for the common areas and separate systems inside the units. We plan them together to avoid gaps in coverage."
         }
       },
       "cards": [
         {
           "label": "Common areas",
           "title": [
-            "The building’s",
-            "system"
+            "The Building’s",
+            "System"
           ],
           "kind": "tick",
           "items": [
-            "Lobbies, lifts, stairwells, car parks & loading areas",
+            "Lobbies, lifts, stairwells, car parks and loading areas",
             "Managed by the landlord or facility management",
             "One dashboard for the security desk",
-            "SIRA rules usually apply to the building"
+            "The building must meet SIRA’s CCTV rules in Dubai"
           ]
         },
         {
           "label": "Inside units",
           "title": [
             "Tenant",
-            "systems"
+            "Systems"
           ],
           "kind": "tick",
           "items": [
             "Cameras inside each office or shop",
             "Run and viewed by the tenant",
             "Planned around the building’s cameras, with no gaps",
-            "Shops & offices may have their own SIRA rules"
+            "Shops and offices may have their own SIRA rules"
           ],
           "dark": true
         }
@@ -400,18 +401,18 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "What SIRA requires in",
-            "commercial buildings"
+            "What SIRA Requires in",
+            "Commercial Buildings"
           ],
           "chips": [
             "31 days retention",
             "75 days for ATMs",
             "10 fps minimum",
-            "25 fps at entrances & ATMs",
+            "25 fps live view on all cameras",
             "20% storage buffer"
           ],
           "text": {
-            "text": "Recorders must restart automatically after a power cut, and ATMs need a recognition view of the user, cash slot and refilling angle."
+            "text": "Recorders must restart automatically after a power cut, and ATMs need one camera on the user and one view of the cash-filling side."
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
@@ -427,8 +428,8 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "Keep every floor",
-            "recording"
+            "Maintenance for Your",
+            "Recording System"
           ],
           "text": {
             "text": "Our CCTV maintenance contract covers software updates, lens cleaning, connection checks and system health monitoring across the building, with 24/7 support."
@@ -450,37 +451,37 @@ export const data: EnvPageContent = {
         "heading": "How We Install\n Commercial Building CCTV",
         "highlightLast": 3,
         "intro": {
-          "text": "Real planning and compliance first, then a streamlined installation that keeps the building running."
+          "text": "Each project starts with a survey and a SIRA review. The installation follows a floor-by-floor schedule while the building stays open."
         }
       },
       "columns": 5,
       "steps": [
         {
-          "title": "Consultation & building survey",
+          "title": "Consultation & Building Survey",
           "text": {
             "text": "Our technicians review your building, risks and SIRA requirements, and suggest what each area needs."
           }
         },
         {
-          "title": "Network & cost review",
+          "title": "Network & Cost Review",
           "text": {
-            "text": "We check network capacity and include maintenance, licensing and upgrades in the plan, with no hidden fees."
+            "text": "We check the network capacity and add maintenance, licensing and future upgrades to the cost plan."
           }
         },
         {
-          "title": "Camera layout & quote",
+          "title": "Camera Layout & Quote",
           "text": {
-            "text": "You see every camera on your floor plans, with an itemized quotation."
+            "text": "You see all cameras on your floor plans, with an itemized quotation. SIRA approves the plan before installation starts."
           }
         },
         {
-          "title": "Installation & integration",
+          "title": "Installation & Integration",
           "text": {
-            "text": "Cameras are installed floor by floor without disrupting tenants, and linked with alarms and access control."
+            "text": "We agree the working hours with building management, install one floor at a time, and link alarms and access control."
           }
         },
         {
-          "title": "Testing & handover",
+          "title": "Testing & Handover",
           "text": {
             "text": "We test recording and alerts, train your security team and start 24/7 support."
           }
@@ -489,7 +490,7 @@ export const data: EnvPageContent = {
       "image": {
         "src": "/assets/images/cctv-commercial-building/commercial-building-bullet-cctv-cameras.webp",
         "alt": "Bullet CCTV cameras on a pole outside a glass commercial building",
-        "caption": "Installed floor by floor, without disrupting tenants."
+        "caption": "Outdoor cameras cover entrances and car parks."
       },
       "panel": {
         "title": "Get a free building CCTV consultation",
@@ -508,8 +509,8 @@ export const data: EnvPageContent = {
         ],
         "checklist": [
           "Survey of every common area",
-          "Network & SIRA review",
-          "Itemized quote, no hidden costs",
+          "Network and SIRA review",
+          "Itemized quote before work starts",
           "24/7 support after handover"
         ]
       }
@@ -522,7 +523,7 @@ export const data: EnvPageContent = {
         "heading": "Why Choose GS IT for\n Commercial Building CCTV Installation?",
         "highlightLast": 4,
         "intro": {
-          "text": "Customized CCTV for commercial buildings of every size in the UAE, backed by real planning and compliance."
+          "text": "CCTV for commercial buildings of all sizes in the UAE, with cabling, access control and maintenance from the same company."
         }
       },
       "items": [
@@ -532,7 +533,7 @@ export const data: EnvPageContent = {
             "width": 88,
             "height": 68
           },
-          "title": "SIRA-approved installation",
+          "title": "SIRA-Approved Installation",
           "text": {
             "text": "As a SIRA-approved provider in Dubai, every installation for commercial buildings follows SIRA’s CCTV requirements."
           }
@@ -543,7 +544,7 @@ export const data: EnvPageContent = {
             "width": 107,
             "height": 68
           },
-          "title": "Custom commercial CCTV",
+          "title": "Custom Commercial CCTV",
           "text": {
             "text": "From basic store monitoring to a large-scale surveillance network, the system is built for your building."
           }
@@ -554,7 +555,7 @@ export const data: EnvPageContent = {
             "width": 93,
             "height": 68
           },
-          "title": "Scalable CCTV technology",
+          "title": "Scalable CCTV Technology",
           "text": {
             "text": "Systems are designed to grow, with easy integration of new technologies such as AI analytics."
           }
@@ -565,10 +566,37 @@ export const data: EnvPageContent = {
             "width": 92,
             "height": 68
           },
-          "title": "24/7 support & maintenance",
+          "title": "24/7 Support & Maintenance",
           "text": {
-            "text": "Round-the-clock assistance and scheduled maintenance checks to prevent operational delays."
+            "text": "Remote help at any hour, and engineers who visit the building when a fault needs work on site."
           }
+        }
+      ]
+    },
+    {
+      "type": "partners",
+      "id": "cb-partners",
+      "head": {
+        "tag": "Technology partners",
+        "heading": "CCTV Brands\n We Work With",
+        "highlightLast": 3
+      },
+      "logos": [
+        {
+          "src": "/assets/images/cctv-solutions/partners/dahua.svg",
+          "alt": "Dahua"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-hanwha-vision.svg",
+          "alt": "Hanwha Vision"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-axis.svg",
+          "alt": "Axis Communications"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/avigilon.svg",
+          "alt": "Avigilon"
         }
       ]
     },
@@ -577,8 +605,8 @@ export const data: EnvPageContent = {
       "id": "cb-related",
       "head": {
         "tag": "Related services",
-        "heading": "Related\n Services",
-        "highlightLast": 1,
+        "heading": "More CCTV Services\n for Property Managers",
+        "highlightLast": 3,
         "intro": {
           "text": "CCTV for the tenants and properties around your building."
         }
@@ -587,7 +615,7 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-main1.jpg",
           "alt": "Technician fitting a dome CCTV camera",
-          "title": "All CCTV solutions",
+          "title": "All CCTV Solutions",
           "text": "Installation for every type of property in Dubai.",
           "href": "/cctv-solutions"
         },
@@ -601,14 +629,14 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss14.jpg",
           "alt": "Supermarket aisle with shelves",
-          "title": "Retail store CCTV",
+          "title": "Retail Store CCTV",
           "text": "Shops and stores inside malls.",
           "href": "/retail-store-cctv-solutions-dubai"
         },
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss16.jpg",
           "alt": "Row of residential houses",
-          "title": "Residential buildings",
+          "title": "Residential Buildings",
           "text": "Lobbies, car parks and shared areas.",
           "href": "/residential-building-cctv-system"
         }
@@ -617,26 +645,26 @@ export const data: EnvPageContent = {
   ],
   "faq": {
     "tag": "FAQs",
-    "heading": "Commercial Building CCTV\n Questions",
-    "highlightLast": 1,
+    "heading": "Frequently Asked Questions\n on Commercial Building CCTV",
+    "highlightLast": 4,
     "subhead": "",
     "contact": true,
     "faqData": [
       {
         "question": "What are the best CCTV systems for commercial buildings in Dubai?",
-        "answer": "The best systems are weatherproof, SIRA-compliant and built for busy spaces: high-definition cameras, strong night visibility, cloud and on-site storage, and 24/7 remote monitoring. When planned properly, they close security gaps without getting in the way of daily operations."
+        "answer": "A good system for a commercial building uses cameras that meet SIRA’s technical rules, with clear night images, secure storage and one viewing platform for the security desk. Outdoor cameras also need a rating of IP66 or higher."
       },
       {
         "question": "How much does commercial security camera installation cost in Dubai?",
-        "answer": "Cost depends on the size of the building, how the space is used and the level of monitoring you need: the number and type of cameras, recording method, cabling and whether you choose wired or wireless. We include maintenance, licensing and upgrades in the quote so there are no hidden fees."
+        "answer": "Cost depends on the size of the building, how the space is used and the level of monitoring you need: the number and type of cameras, recording method, cabling and whether you choose wired or wireless. The quote lists maintenance, licensing and upgrades separately."
       },
       {
         "question": "What is the difference between wireless and wired CCTV solutions for commercial buildings?",
-        "answer": "Wireless cameras suit finished interiors where new cabling would be disruptive, and they deploy faster. Wired PoE systems give steadier monitoring with consistent power. For SIRA-regulated buildings, wired installation is preferred unless SIRA has given prior consent for wireless."
+        "answer": "Wireless cameras suit finished interiors where new cabling would be disruptive, and they deploy faster. Wired PoE systems give steadier monitoring with consistent power. SIRA-regulated security systems require wired connections unless SIRA has approved the use of wireless connections."
       },
       {
         "question": "Do I need cloud-based commercial CCTV security cameras for my business?",
-        "answer": "Cloud storage makes monitoring easier for growing teams and keeps footage safe even if on-site hardware is damaged. Most buildings combine on-site NVR recording with cloud backup for remote access."
+        "answer": "Not always. On-site NVR recording is enough for many buildings. Cloud backup adds an off-site copy in case the recorder is damaged or stolen, and we include it in the quote if you need it."
       },
       {
         "question": "What are the best outdoor CCTV cameras for commercial building surveillance in Dubai?",
@@ -644,15 +672,15 @@ export const data: EnvPageContent = {
       },
       {
         "question": "What is the mandatory recording retention period for SIRA-regulated commercial security camera systems?",
-        "answer": "SIRA requires at least 31 days of recording for commercial buildings and malls, and 75 days for ATM cameras. Footage must be recorded at 10 fps or more, and 25 fps at entrances, cash counters and ATMs. Storage should include a 20% buffer, and recorders must restart automatically after a power cut."
+        "answer": "SIRA requires at least 31 days of recording for commercial buildings and malls, and 75 days for ATM cameras. Footage must be recorded at 10 fps or more, and the live view of each camera must run at 25 fps or more. Storage should include a 20% buffer, and recorders must restart automatically after a power cut."
       },
       {
         "question": "What SIRA CCTV regulations apply to ATMs in commercial buildings and malls?",
-        "answer": "ATMs need recognition-view coverage that captures the user clearly, plus the cash slot and the refilling angle. A face-only view is not enough, and ATM footage must be kept for at least 75 days."
+        "answer": "An ATM needs a camera that clearly shows the user and a camera that shows the cash-filling angle. SIRA also asks for at least 75 days of ATM footage, compared with 31 days for other cameras."
       },
       {
         "question": "Can commercial CCTV systems integrate with existing alarm systems?",
-        "answer": "Yes. Modern commercial CCTV integrates with alarms and access control panels, so the building’s security can be managed from one dashboard. This speeds up response during incidents, and we connect it without disrupting current operations."
+        "answer": "Yes. Modern commercial CCTV integrates with alarms and access control panels, so the building’s security can be managed from one dashboard. This speeds up response during incidents, and we test the connection before handover."
       },
       {
         "question": "How many cameras does a mall need?",
@@ -660,7 +688,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "What maintenance do commercial building security cameras require?",
-        "answer": "Regular software updates, lens cleaning, connection checks and system health monitoring. GS IT provides scheduled maintenance through a CCTV AMC for consistent coverage and longer equipment life."
+        "answer": "SIRA-regulated buildings need at least four preventive visits a year, with cleaning, updates and a recording test. GS IT provides scheduled maintenance through a CCTV AMC for consistent coverage and longer equipment life."
       },
       {
         "question": "What are the benefits of commercial building CCTV camera monitoring?",
@@ -686,7 +714,7 @@ export const data: EnvPageContent = {
       },
       {
         "title": "Camera layout & quote",
-        "text": "Every camera on your floor plans, with no hidden costs."
+        "text": "Every camera on your floor plans, with an itemized price."
       }
     ],
     "form": {
@@ -722,7 +750,7 @@ export const data: EnvPageContent = {
       ],
       "messageLabel": "Tell us about your building",
       "messagePlaceholder": "Office tower in JLT, 30 floors, 2 basement levels, ground-floor retail & an ATM…",
-      "submitText": "Get a Free Consultation",
+      "submitText": "Submit request",
       "doneText": "Thanks. We have received your request and will be in touch shortly."
     }
   }

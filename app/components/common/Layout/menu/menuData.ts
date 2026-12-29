@@ -193,7 +193,7 @@ export const solutionsMenu = {
           label: "Surveillance",
           items: [
             { label: "CCTV Installation", href: "/cctv-installation-and-maintenance" },
-            { label: "SIRA CCTV Solutions", href: "/cctv-solutions" },
+            { label: "SIRA CCTV Solutions", href: "/sira-approved-cctv-company-dubai" },
             { label: "AI Video Analytics & ANPR", href: "/ai-video-analytics-anpr" },
             { label: "CCTV AMC", href: "/cctv-amc-services-dubai" },
           ],
@@ -202,7 +202,7 @@ export const solutionsMenu = {
           label: "Access & Building Systems",
           items: [
             { label: "Access Control", href: "/access-control-systems" },
-            { label: "Biometric Time & Attendance" },
+            { label: "Biometric Time & Attendance", href: "/biometric-attendance-solutions-dubai" },
             { label: "Intercom Systems", href: "/intercom-systems" },
             { label: "Visitor Management", href: "/visitor-management-system" },
             { label: "Queue Management", href: "/queue-management-system" },
@@ -450,7 +450,7 @@ export const productsMenu = {
             description: "Facilitate face-to-face communication and collaboration through high-definition video calls.",
             brands: [
               { label: "Yealink", href: "/yealink-video-conferencing-systems" },
-              { label: "Logitech", href: "/logitech-meeting-room-devices" },
+              { label: "Logitech", href: "/logitech-partner-dubai" },
               { label: "Cisco", href: "/cisco-video-conferencing" },
               { label: "HP Poly", href: "/hp-poly-video-conferencing" },
               { label: "MAXHUB", href: "/maxhub-partner-dubai" },
@@ -482,7 +482,6 @@ export const productsMenu = {
             description: "Manages the booking and usage of meeting spaces efficiently.",
             brands: [
               { label: "Yealink", href: "/yealink-room-scheduling" },
-              { label: "Yeastar", href: "/meeting-room-solutions" },
             ],
           },
           {
@@ -571,7 +570,7 @@ export const companyMenu = {
   subtitle: "Who we are and who we work with",
   links: [
     { label: "About us", href: "/about-us" },
-    { label: "Technology partners", partners: true },
+    { label: "Technology partners", href: "/technology-partners" },
     { label: "Careers", href: "/careers" },
     { label: "Blog", href: "/blogs" },
   ] as CompanyLink[],

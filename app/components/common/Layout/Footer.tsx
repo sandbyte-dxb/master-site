@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { footerData } from "@/public/data/data";
+import CurrentYear from "./CurrentYear";
 import { Mail,Phone } from 'lucide-react';
 
 export default function Footer() {
@@ -179,7 +180,7 @@ export default function Footer() {
                 </Link>
               ))}
             </div>
-            <p className="text-paragraph text-[12px] md:text-[14px] leading-[2.167] lg:leading-[2.358]">{footerData.copyright}</p>
+            <p className="text-paragraph text-[12px] md:text-[14px] leading-[2.167] lg:leading-[2.358]">©<CurrentYear builtYear={new Date().getFullYear()} /> {footerData.copyright}</p>
           </div>
         </div>
       </div>

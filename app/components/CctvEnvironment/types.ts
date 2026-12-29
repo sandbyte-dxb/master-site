@@ -122,6 +122,14 @@ export interface RelatedSection {
   items: { image: string; alt: string; position?: string; title: string; text: string; href: string }[];
 }
 
+// Partner logos in the shared LogoSlider, same look as "Technology Partners" on /cctv-solutions
+export interface PartnersSection {
+  type: "partners";
+  id: string;
+  head: Head;
+  logos: { src: string; alt: string }[];
+}
+
 // Numbered tinted cards, e.g. "Why hotel CCTV fails SIRA inspection" (title optional)
 export interface ChecklistSection {
   type: "checklist";
@@ -238,6 +246,7 @@ export type EnvSection =
   | ProcessSection
   | WhySection
   | RelatedSection
+  | PartnersSection
   | ChecklistSection
   | CamerasSection;
 
