@@ -123,7 +123,7 @@ export const testimonialsData = {
     {
       image: "/assets/images/home/us.jpg",
       name: "Likhitha Sudarsanan",
-      role: "Jr. IT Administrator, ARAB EXPO",
+      role: "IT Administrator, ARAB EXPO",
       companyLogo: "/assets/images/icons/review1.svg",
       quote:
         "GS IT has been excellent in supporting our company. The supporting engineers have been very responsive, professional, and helpful. Their dedication and timely support have made a real positive impact on our operations. We truly appreciate their efforts and highly recommend their services.",
