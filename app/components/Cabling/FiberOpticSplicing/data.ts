@@ -128,7 +128,7 @@ export const processSteps = {
     heading: "How a Splicing Job\n Is Delivered",
     highlightLast: 2,
     subhead:
-      "From the first site visit to the test results, these are the six stages of every splicing job.",
+      "Our engineers follow the same process for a single repair and for a new backbone.",
   } satisfies SectionHeaderData,
   stats: [
     { value: "<0.1 dB", label: "Typical loss of a good fusion splice" },

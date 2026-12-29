@@ -265,6 +265,7 @@ export interface ConsultData {
   form: {
     title: string;
     sub: string;
+    companyLabel?: string; // optional label of the Company field (default "Company"), e.g. "Community or area" for homes
     companyPlaceholder: string;
     serviceLabel: string;
     services: { value: string; label: string }[];

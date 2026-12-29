@@ -221,7 +221,7 @@ const deliveryHeader: SectionHeaderData = {
   heading: "From Site Survey\nto Working Network",
   highlightLast: 3,
   subhead:
-    "Five clear steps, with your approval before any route is cut or any cable is pulled.",
+    "You see the plan and the price first, and approve each cable route before we start.",
 };
 
 const deliverySteps = [

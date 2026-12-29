@@ -1,4 +1,6 @@
-import { TrustedbyData } from "@/app/components/common/data";
+import { TrustedbyData, cablingPartnersHeader } from "@/app/components/common/data";
+import TechPartners from "@/app/components/common/PartnersSlider";
+import { logoData } from "@/app/components/StructuredCabling/data";
 import CablingServicePage, { type CablingServicePageConfig } from "@/app/components/CablingServicePage/Index";
 import FiberServices from "./sections/FiberServices";
 import FiberBenefits from "./sections/FiberBenefits";
@@ -18,6 +20,11 @@ import {
   services,
   splicePoints,
 } from "./data";
+
+// Technology partners section, the same one as on the other cabling pages
+function CablingPartners() {
+  return <TechPartners headerData={cablingPartnersHeader} variant="subtitle" logo={logoData} />;
+}
 
 // Same banner settings as the Cable Rearrangement page (blue line before the description,
 // four bullet keypoints after the buttons).
@@ -52,6 +59,7 @@ const config: CablingServicePageConfig = {
       data: { header: priceHeader, factors: priceFactors, button: { text: "Request a quote", href: "#request", hideUrl: true } },
     },
     { type: "testimonials" },
+    { type: "custom", id: "cabling-partners", component: CablingPartners, data: null },
     {
       type: "relatedServices",
       data: {

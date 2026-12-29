@@ -242,11 +242,11 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
                     {field(
                       "company",
                       "Company",
-                      "Company",
+                      form.companyLabel ?? "Company",
                       "text",
                       form.companyPlaceholder,
                       false,
-                      "organization",
+                      form.companyLabel ? "off" : "organization", // own label: the browser's saved company name wouldn't fit
                     )}
                     {field(
                       "email",
