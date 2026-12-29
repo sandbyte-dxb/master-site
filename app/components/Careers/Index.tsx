@@ -6,7 +6,7 @@ import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
 import { jobTypeParts, type PublicCareer } from "@/app/lib/careers";
-import { heroData, noRoleData, openingsData, openingsHeading, whyData } from "./data";
+import { heroData, noRoleData, openingsData, whyData } from "./data";
 
 const ARROW = "/assets/images/icons/fullarrow.svg";
 
@@ -37,7 +37,7 @@ const Index = ({ careers }: { careers: PublicCareer[] }) => (
     <section id="open-roles" className="scroll-mt-4 rounded-2xl bg-white py-82">
       <div className="container">
         <SectionHeader
-          data={{ tag: openingsData.tag, subhead: openingsData.subhead, ...openingsHeading(careers.length) }}
+          data={openingsData}
           variant="subtitleBorder"
           subtitleClass="max-w-[110ch]"
         />
@@ -75,7 +75,7 @@ const Index = ({ careers }: { careers: PublicCareer[] }) => (
           {/* Plain link: CustomButton capitalises its first letter, which would change the address */}
           <a
             href={`mailto:${noRoleData.email}`}
-            className="inline-flex w-full items-center justify-center gap-2 rounded-[50px] border border-primary bg-primary px-8 py-3 text-18 !leading-[1.445] text-white transition-colors duration-300 hover:bg-[#152d7a] md:w-fit md:py-4"
+            className="inline-flex w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-[50px] border border-primary bg-primary px-8 py-3 text-18 !leading-[1.445] text-white transition-colors duration-300 hover:bg-[#152d7a] md:w-fit md:py-4"
           >
             <Mail className="size-5 shrink-0" strokeWidth={1.5} aria-hidden />
             {noRoleData.email}
@@ -88,14 +88,11 @@ const Index = ({ careers }: { careers: PublicCareer[] }) => (
     <section className="overflow-hidden rounded-2xl bg-white pt-82">
       <div className="container">
         <SectionHeader data={whyData} variant="subtitleBorder" subtitleClass="max-w-[110ch]" />
-        <ul className="grid grid-cols-2 gap-x-6 gap-y-8 pt-6 pb-10 lg:grid-cols-4 3xl:grid-cols-[auto_auto_auto_275px] lg:pb-13">
-          {whyData.stats.map((stat) => (
-            <li key={stat.label}>
-              <p className="text-[32px] lg:text-[48px] font-bold leading-none text-primary">
-                {stat.value}
-                {stat.unit && <span className="ml-2 text-24 font-normal">{stat.unit}</span>}
-              </p>
-              <p className="mt-3 lg:mt-4 text-18 text-primary">{stat.label}</p>
+        <ul className="grid grid-cols-1 gap-4 pt-6 pb-10 md:grid-cols-2 lg:gap-5 lg:pb-13 xl:grid-cols-4">
+          {whyData.cards.map((card) => (
+            <li key={card.title} className="rounded-2xl bg-bgF5F9FC p-5 lg:p-6">
+              <h3 className="text-24-medium text-primary">{card.title}</h3>
+              <p className="mt-3 text-18 text-paragraph">{card.text}</p>
             </li>
           ))}
         </ul>

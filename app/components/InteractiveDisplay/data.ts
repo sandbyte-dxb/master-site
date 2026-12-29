@@ -146,7 +146,7 @@ export const howitorksData = {
    {
     "number": "04",
     "title": "Ongoing Support",
-    "description": "Optional plans add 24/7 technical support, remote diagnostics and on-site visits."
+    "description": "Optional plans add technical support, remote diagnostics and on-site visits."
   },
 ],
 };
@@ -404,7 +404,7 @@ export const faqHeaderData = {
   },
   {
     question: "What support does GS IT provide after installation?",
-    answer: "Support after installation is optional and available through an AV Annual Maintenance Contract. Plans can include 24/7 technical support, remote diagnostics, help desk assistance, on-site visits and scheduled preventive maintenance for a single interactive screen or a multi-display setup.",
+    answer: "Support after installation is optional and available through an AV Annual Maintenance Contract. Plans can include technical support, remote diagnostics, help desk assistance, on-site visits and scheduled preventive maintenance for a single interactive screen or a multi-display setup.",
   },
   {
     question: "How do I choose the right interactive display for my space?",

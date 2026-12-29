@@ -66,14 +66,14 @@ const Index = () => (
     <WhyChooseUs data={data.whyData as WhyDataType} variant={"default"} subtitleClass=" lg:max-w-[40ch] 2xl:max-w-[55ch]" />
 
     <HowWeWork data={data.deploymentData as DeploymentDataType} variant={"subtitle"} subtitleClass="" listTitleTag="h3" />
-    <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
+    <RelatedServicesSection data={data.relatedServicesData as RelatedServicesData}   variant={'defaultBorder'} subtitleClass=" lg:max-w-[40ch] 3xl:max-w-[53ch]"/>
+  <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">
       <ContactCta data={data.ctaData as CtaData} descclass="max-w-[65ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]" />
     </div>
 
 
-<RelatedServicesSection data={data.relatedServicesData as RelatedServicesData}   variant={'defaultBorder'} subtitleClass=" lg:max-w-[40ch] 3xl:max-w-[53ch]"/>
-  </>
+</>
 );
 
 export default Index;

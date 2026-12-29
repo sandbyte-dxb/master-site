@@ -484,8 +484,8 @@ export const amcData = {
   features: [
     {
       id: "help-desk",
-      title: "24/7 Remote Help Desk, by Plan",
-      description: "Remote diagnostics and fixes, around the clock.",
+      title: "Remote Help Desk",
+      description: "Remote diagnostics and fixes during your agreed support hours.",
     },
     {
       id: "onsite-support",
@@ -931,8 +931,8 @@ export const whyChooseUsData = {
     {
       title: "Proactive AMC Coverage",
       description:
-        "Round-the-clock remote help desk by plan, with preventive visits and field response.",
-      links: [{ text: "remote help desk", href: "/remote-it-support-dubai" }],
+        "Remote help desk during your agreed support hours, with preventive visits and field response.",
+      links: [{ text: "Remote help desk", href: "/remote-it-support-dubai" }],
     },
   ],
 };

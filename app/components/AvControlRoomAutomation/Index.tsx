@@ -28,7 +28,18 @@ import {
 const Index = () => (
   <>
     {/* Dark boardroom photo: charcoal fade instead of the default navy */}
-    <BannerMain bannerData={bannerData} darkMode darkModeDesktopOnly darkTone="#22242c" desktopOverlay descstyle="max-w-[62ch]" />
+    {/* Phones: zoomed in on the tabletop control panel, centered in the upper part; wide phones stop at the photo's right edge */}
+    <BannerMain
+      bannerData={bannerData}
+      darkMode
+      darkModeDesktopOnly
+      darkTone="#22242c"
+      desktopOverlay
+      descstyle="max-w-[62ch]"
+      mobileImageHeight={340}
+      mobileImageZoomHeight={560}
+      mobileImagePosition="max(calc(50% - 293px), 100%) top"
+    />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <ContrastTable data={compareData} variant="subtitleBorder" subtitleClass="max-w-[110ch]" />
     <FactorGroups id="included" data={includedData} hideUrls variant="subtitleBorder" subtitleClass="max-w-[110ch]" />

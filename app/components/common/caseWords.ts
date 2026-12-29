@@ -104,6 +104,9 @@ export const NAME_WORDS: string[] = [
   "Dubai", "Abu Dhabi", "Sharjah", "Ajman", "Ras Al Khaimah", "Fujairah", "Umm Al Quwain", "Al Ain", "Jebel Ali",
   "Emirates", "Middle East", "Saudi Arabia", "Oman", "Qatar", "Bahrain", "Kuwait",
 
+  // Languages
+  "Arabic", "English",
+
   // Brands (partner directory and product pages)
   "Absen", "Acronis", "Barco", "Biamp", "Bose", "Bose Professional", "Cisco", "Meraki", "Webex", "Clevertouch",
   "Crestron", "Extron", "Fortinet", "Huawei", "Jabra", "Logitech", "Microsoft", "Microsoft Teams", "Microsoft 365",

@@ -37,12 +37,13 @@ const Index = () => (
     <div className="same-color">
       <CostFactors competitorData={data.costData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" headersAsText scenarioColClass="w-[136px] sm:w-[200px]" />
     </div>
+      <IconCardGrid data={data.relatedData} gridcount={4} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
+ 
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">
       <ContactCta data={data.ctaData} descclass="max-w-[54ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]" />
     </div>
-    <IconCardGrid data={data.relatedData} gridcount={4} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
-  </>
+   </>
 );
 
 export default Index;

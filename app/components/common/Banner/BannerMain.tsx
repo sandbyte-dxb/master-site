@@ -145,6 +145,12 @@ interface BannerProps {
   // Phones, opt-in, with mobileImageHeight: show the whole photo inside that height instead of cropping it. The value is
   // the colour for the space beside it (e.g. "#fbf9f6"); use the photo's own background colour.
   mobileImageFitBg?: string;
+  // Phones, opt-in, with mobileImageHeight: zoom in. The photo is laid out at this height in px (e.g. 560) and its lower part
+  // shows inside mobileImageHeight; mobileImagePosition picks the part kept from left to right. Off by default.
+  mobileImageZoomHeight?: number;
+  // Phones, opt-in, with mobileImageHeight: zoom out. The photo keeps its full width at the top of that height, and its lower
+  // edge fades into white; on wide phones, where it is taller than that height, it is cropped to it. Off by default.
+  mobileImageFullWidth?: boolean;
   // Tablets (768–1279px), opt-in: button labels stay on one line and three stats sit in one row. Off by default.
   tabletOneLine?: boolean;
   // Tablets (768–1279px), opt-in: each button label stays on one line; a button that doesn't fit beside the other moves under it. Off by default.
@@ -299,6 +305,8 @@ export default function BannerMain({
   mobileImagePosition = "center",
   mobileImageHeight,
   mobileImageFitBg,
+  mobileImageZoomHeight,
+  mobileImageFullWidth = false,
   tabletOneLine = false,
   tabletButtonsNoWrap = false,
 }: BannerProps) {
@@ -406,12 +414,15 @@ export default function BannerMain({
         </div>
       )}
       {!art && !productShot && bannerData.mobbanner && (
-        <div className="relative md:hidden ">
+        <div
+          className={`relative md:hidden ${mobileImageHeight && (mobileImageZoomHeight || mobileImageFullWidth) ? "overflow-hidden rounded-t-2xl" : ""} ${mobileImageHeight && mobileImageFullWidth ? "bg-white" : ""}`}
+          style={mobileImageHeight && (mobileImageZoomHeight || mobileImageFullWidth) ? { height: `${mobileImageHeight}px` } : undefined}
+        >
           <Image
             src={bannerData.mobbanner}
             width={900}
             height={900}
-            sizes="(max-width: 767px) 100vw, 1px"
+            sizes={mobileImageHeight && mobileImageZoomHeight ? `(max-width: 767px) ${mobileImageZoomHeight * 2}px, 1px` : "(max-width: 767px) 100vw, 1px"}
             quality={imageQuality}
             alt={(useMobbannerAlt ? bannerData.mobbannerAlt : undefined) ?? bannerData.backgroundImageAlt ?? ""}
             className={`w-full rounded-t-2xl object-cover ${mobileImageRatio || mobileImageHeight ? "" : "min-h-[340px]"}`}
@@ -420,6 +431,10 @@ export default function BannerMain({
                 ? {
                     height: `${mobileImageHeight}px`,
                     objectPosition: mobileImagePosition,
+                    ...(mobileImageZoomHeight ? { height: `${mobileImageZoomHeight}px`, marginTop: `${mobileImageHeight - mobileImageZoomHeight}px` } : {}),
+                    ...(mobileImageFullWidth
+                      ? { height: "auto", maxHeight: `${mobileImageHeight}px`, maskImage: "linear-gradient(0deg, transparent 0%, #000 30%)" }
+                      : {}),
                     ...(mobileImageFitBg ? { objectFit: "contain", backgroundColor: mobileImageFitBg } : {}),
                   }
                 : mobileImageRatio
