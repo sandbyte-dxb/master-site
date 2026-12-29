@@ -837,7 +837,8 @@ const data = {
   },
   ctaData: {
     backgroundImage: "/assets/images/ballroom/ctabanner.jpeg",
-    mobbanner: "/assets/images/ballroom/mob-cta.jpeg",
+    // Phones: the photo part of the desktop CTA (no white part), shown 340px tall above the text
+    mobbanner: "/assets/images/ballroom/cta-mob-banner.webp",
     tag: "Planning a Ballroom AV Project?",
     heading: "Elevate Every Gathering \n With Customized Ballroom AV",
     highlightLast: 10,
