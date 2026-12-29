@@ -47,16 +47,16 @@ export const page: MicrosoftPageContent = {
         desc: "Delivering IT for businesses",
       },
       {
-        value: "2",
-        desc: "Azure regions in the UAE",
+        value: "Managed",
+        desc: "Cloud operations",
       },
       {
-        value: "3",
-        desc: "Availability zones in UAE North",
+        value: "Seamless",
+        desc: "Cloud migration",
       },
       {
-        value: "Monthly",
-        desc: "Cost reviews by GS IT under an AMC or managed IT plan",
+        value: "Secure",
+        desc: "Enterprise workloads",
       },
     ],
   },
