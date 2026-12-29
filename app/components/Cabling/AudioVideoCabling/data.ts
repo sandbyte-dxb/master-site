@@ -9,8 +9,8 @@ import { testimonials } from "../CableRearrangement/data";
 const assetRoot = "/assets/images/cabling/av-cabling";
 
 export const audioVideoCablingAssets = {
-  heroDesktop: `${assetRoot}/av-cabling-hero.webp`,
-  heroMobile: `${assetRoot}/av-cabling-hero-mobile.jpg`,
+  heroDesktop: `${assetRoot}/av-cabling-hero-meeting-room.webp`,
+  heroMobile: `${assetRoot}/av-cabling-hero-meeting-room-mobile.jpg`,
   explainer: `${assetRoot}/av-cabling-explained-desktop.webp`,
   explainerMobile: `${assetRoot}/av-cabling-explained-mobile.jpg`,
   services: {
@@ -42,7 +42,7 @@ const hero: FeatureItem = {
   description:
     "GS IT provides audio video cabling for meeting rooms, boardrooms, training rooms and video walls across the UAE. We work from your AV design and test the cables for screens, cameras, microphones and speakers.",
   backgroundImage: audioVideoCablingAssets.heroDesktop,
-  backgroundImageAlt: "Audio video cabling run to a meeting room display, camera and AV rack",
+  backgroundImageAlt: "Video meeting room beside equipment racks where a technician connects cables, with cable trays overhead",
   mobbanner: audioVideoCablingAssets.heroMobile,
   buttons: [
     {
