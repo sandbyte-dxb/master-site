@@ -655,9 +655,6 @@ const contact: ContactSectionData = {
   ],
   messageLabel: "Tell us more",
   messagePlaceholder: "",
-  uploadLabel: "Camera layout",
-  uploadButtonText: "Upload file",
-  emptyFileText: "No file chosen",
   submitText: "Submit request",
 };
 

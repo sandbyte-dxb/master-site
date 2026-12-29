@@ -616,9 +616,6 @@ const contact: ContactSectionData = {
   ],
   messageLabel: "Tell us more",
   messagePlaceholder: "",
-  uploadLabel: "Room layout",
-  uploadButtonText: "Upload file",
-  emptyFileText: "No file chosen",
   submitText: "Submit request",
 };
 

@@ -5,33 +5,29 @@ import type { EnvPageContent } from "../types";
 export const data: EnvPageContent = {
   "slug": "/residential-building-cctv-system",
   "banner": { 
-    "tag": "CCTV Solutions · Residential Buildings",
+    "tag": "Community & Property Security · Dubai & UAE",
     "heading": "Smart Residential Building CCTV\n Systems in Dubai",
     "highlightLast": 3,
     "description": "GS IT designs, installs and maintains SIRA-compliant CCTV for apartment towers, villa compounds and gated communities. We work with building management and owners’ associations to cover every shared area while protecting residents’ privacy.",
-    "descriptionLinks": [
-      {
-        "text": "CCTV solutions in Dubai",
-        "href": "/cctv-solutions"
-      }
-    ], 
     "backgroundImage": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-hero.webp",
     "backgroundImageAlt": "Dome security camera on a pillar in a residential building basement car park",
     "mobbanner": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-mob-banner.jpeg",
     "buttons": [
       {
-        "text": "Get a Free Consultation",
+        "text": "View shared areas",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#rb-quote"
+        "href": "#rb-coverage",
+        "hideUrl": true
       },
       {
-        "text": "Call {phone}",
+        "text": "Book a site survey",
         "icon": "",
         "bgButton": "bg-white",
         "dark": false,
-        "href": "{phone_href}"
+        "href": "#rb-quote",
+        "hideUrl": true
       }
     ],
     "points": [
@@ -49,7 +45,7 @@ export const data: EnvPageContent = {
       },
       {
         "value": "24/7 support",
-        "desc": "AMC & remote help"
+        "desc": "Annual maintenance and remote help"
       }
     ]
   },
@@ -80,7 +76,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 3v3M12 18v3M3 12h3M18 12h3\"/>",
-          "title": "Cameras for Every Shared Area",
+          "title": "Cameras Matched to Each Space",
           "text": {
             "text": "Domes in lobbies and corridors, fisheye cameras in lift lobbies, bullet and PTZ cameras on driveways, car parks and boundaries."
           },
@@ -131,7 +127,7 @@ export const data: EnvPageContent = {
             "text": "Preventive visits, repairs and documented changes by SIRA-licensed technicians, with 24/7 remote support."
           },
           "outcome": {
-            "text": "You get: a CCTV AMC that keeps the building compliant.",
+            "text": "You get: a CCTV AMC with the visits that SIRA requires.",
             "links": [
               {
                 "text": "CCTV AMC",
@@ -265,8 +261,8 @@ export const data: EnvPageContent = {
         {
           "label": "Covered",
           "title": [
-            "Shared areas",
-            "we protect"
+            "Shared Areas",
+            "We Protect"
           ],
           "kind": "tick",
           "items": [
@@ -279,8 +275,8 @@ export const data: EnvPageContent = {
         {
           "label": "Never covered",
           "title": [
-            "Private spaces",
-            "we respect"
+            "Private Spaces",
+            "We Respect"
           ],
           "kind": "cross",
           "items": [
@@ -294,7 +290,8 @@ export const data: EnvPageContent = {
       "row": {
         "button": {
           "text": "Get a Free Consultation",
-          "href": "#rb-quote"
+          "href": "#rb-quote",
+          "hideUrl": true
         },
         "text": {
           "text": "We agree on camera angles with building management before installation."
@@ -318,7 +315,7 @@ export const data: EnvPageContent = {
       "rows": [
         {
           "icon": "<circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M5 21v-2a7 7 0 0 1 14 0v2\"/>",
-          "title": "Resident Requests",
+          "title": "Resident requests",
           "text": {
             "text": "A resident reports a damaged car or a missing parcel."
           },
@@ -328,7 +325,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z\"/>",
-          "title": "Police & Authority Requests",
+          "title": "Police and authority requests",
           "text": {
             "text": "Authorities may need footage after an incident."
           },
@@ -338,7 +335,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<path d=\"M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>",
-          "title": "Who Can View",
+          "title": "Viewing access",
           "text": {
             "text": "Footage of residents is sensitive."
           },
@@ -348,7 +345,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<path d=\"M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z\"/><path d=\"M14 3v6h6M8 13h8M8 17h5\"/>",
-          "title": "Changes & Records",
+          "title": "System changes and records",
           "text": {
             "text": "Camera moves and upgrades affect compliance."
           },
@@ -378,19 +375,17 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "What SIRA requires in",
-            "residential buildings"
+            "What SIRA Requires in",
+            "Residential Buildings"
           ],
           "chips": [
-            "Residential towers",
-            "Villa compounds & gated communities",
-            "Mixed-use buildings",
-            "Labor accommodation",
-            "31 days at 10 fps or more",
-            "20% storage buffer"
+            "31 days of recording at 10 fps or more",
+            "20% extra storage",
+            "Automatic restart after a power cut",
+            "No wireless links without SIRA approval"
           ],
           "text": {
-            "text": "Recorders must restart automatically after a power cut, and wireless links need SIRA’s prior approval."
+            "text": "These rules apply to residential towers, villa compounds, gated communities, mixed-use buildings and labor accommodation."
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
@@ -405,11 +400,11 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "Keep residential CCTV",
-            "compliant"
+            "Keep Residential CCTV",
+            "Compliant"
           ],
           "text": {
-            "text": "SIRA requires an annual maintenance contract with at least four preventive visits a year by SIRA-licensed technicians. Our CCTV AMC covers them, plus repairs and 24/7 remote support."
+            "text": "Our CCTV AMC covers the preventive visits, repairs and remote support. We also record camera changes that must be reported to SIRA."
           },
           "button": {
             "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
@@ -433,15 +428,15 @@ export const data: EnvPageContent = {
       "columns": 3,
       "steps": [
         {
-          "title": "Site survey & consultation",
+          "title": "Site Survey & Consultation",
           "text": {
             "text": "We meet building management, walk the shared areas and agree on privacy limits."
           }
         },
         {
-          "title": "SIRA-compliant design",
+          "title": "SIRA-Compliant Design",
           "text": {
-            "text": "Camera positions, types, recording and retention are planned to SIRA standards."
+            "text": "We plan the cameras, recording and retention to SIRA standards and send the drawings for approval before any installation work."
           }
         },
         {
@@ -451,28 +446,28 @@ export const data: EnvPageContent = {
           }
         },
         {
-          "title": "Integration & testing",
+          "title": "Integration & Testing",
           "text": {
             "text": "We link intercoms, access control and alarms, then test every camera and recording."
           }
         },
         {
-          "title": "Handover & training",
+          "title": "Handover & Training",
           "text": {
             "text": "Management gets mobile access, user accounts and training on finding and exporting footage."
           }
         },
         {
-          "title": "AMC & ongoing support",
+          "title": "AMC & Ongoing Support",
           "text": {
-            "text": "Preventive visits and 24/7 remote support keep the building compliant."
+            "text": "Our technicians visit on schedule and help remotely at any hour."
           }
         }
       ],
       "image": {
         "src": "/assets/images/cctv-residential-building/apartment-building-cctv-camera.webp",
         "alt": "Pole-mounted CCTV camera outside a modern apartment building",
-        "caption": "Every shared area, one managed system."
+        "caption": "Outdoor cameras cover driveways and the boundary."
       },
       "panel": {
         "title": "Get a free residential CCTV consultation",
@@ -481,7 +476,8 @@ export const data: EnvPageContent = {
         "buttons": [
           {
             "text": "Get a Consultation",
-            "href": "#rb-quote"
+            "href": "#rb-quote",
+            "hideUrl": true
           },
           {
             "text": "Call {phone}",
@@ -514,9 +510,9 @@ export const data: EnvPageContent = {
             "width": 88,
             "height": 68
           },
-          "title": "SIRA-approved expertise",
+          "title": "SIRA-Approved Expertise",
           "text": {
-            "text": "Residential CCTV installed to SIRA guidelines, so your building meets Dubai’s rules."
+            "text": "Our engineers prepare the SIRA drawings and install the system to the approved plan."
           }
         },
         {
@@ -525,7 +521,7 @@ export const data: EnvPageContent = {
             "width": 107,
             "height": 68
           },
-          "title": "Customized for residences",
+          "title": "Customized for Residences",
           "text": {
             "text": "Every system is planned around the building’s layout and how residents move through it."
           }
@@ -536,7 +532,7 @@ export const data: EnvPageContent = {
             "width": 93,
             "height": 68
           },
-          "title": "Easy system integration",
+          "title": "Easy System Integration",
           "text": {
             "text": "One system with your intercoms, access control and alarms."
           }
@@ -547,10 +543,37 @@ export const data: EnvPageContent = {
             "width": 92,
             "height": 68
           },
-          "title": "Privacy-first & 24/7 support",
+          "title": "Resident Privacy & 24/7 Support",
           "text": {
             "text": "Cameras on shared areas only, encrypted storage and round-the-clock remote support."
           }
+        }
+      ]
+    },
+    {
+      "type": "partners",
+      "id": "rb-partners",
+      "head": {
+        "tag": "Technology partners",
+        "heading": "CCTV Brands\n We Work With",
+        "highlightLast": 3
+      },
+      "logos": [
+        {
+          "src": "/assets/images/cctv-solutions/partners/dahua.svg",
+          "alt": "Dahua"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-hanwha-vision.svg",
+          "alt": "Hanwha Vision"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-axis.svg",
+          "alt": "Axis Communications"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/avigilon.svg",
+          "alt": "Avigilon"
         }
       ]
     },
@@ -559,8 +582,8 @@ export const data: EnvPageContent = {
       "id": "rb-related",
       "head": {
         "tag": "Related services",
-        "heading": "Related\n Services",
-        "highlightLast": 1,
+        "heading": "CCTV for Villas, Offices\n & Outdoor Areas",
+        "highlightLast": 3,
         "intro": {
           "text": "Other GS IT services for homes and buildings."
         }
@@ -569,28 +592,28 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-main1.jpg",
           "alt": "Technician fitting a dome CCTV camera",
-          "title": "All CCTV solutions",
+          "title": "All CCTV Solutions",
           "text": "Installation for every type of property in Dubai.",
           "href": "/cctv-solutions"
         },
         {
           "image": "/assets/images/cctv-env/home-cctv-main.png",
           "alt": "Home security camera",
-          "title": "Home & villa CCTV",
+          "title": "Home & Villa CCTV",
           "text": "Cameras for a single villa, townhouse or apartment.",
           "href": "/home-cctv-camera"
         },
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss10.jpg",
           "alt": "Commercial office towers",
-          "title": "Commercial buildings",
+          "title": "Commercial Buildings",
           "text": "Towers, malls and mixed-use buildings.",
           "href": "/commercial-building-cctv-surveillance-system"
         },
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss20.jpg",
           "alt": "Outdoor bullet CCTV camera on a pole",
-          "title": "Outdoor & perimeter CCTV",
+          "title": "Outdoor & Perimeter CCTV",
           "text": "Gates, car parks and boundaries.",
           "href": "/outdoor-cctv-camera-setup-dubai"
         }
@@ -599,14 +622,20 @@ export const data: EnvPageContent = {
   ],
   "faq": {
     "tag": "FAQs",
-    "heading": "Residential Building CCTV\n Questions",
-    "highlightLast": 1,
+    "heading": "Frequently Asked Questions\n on Residential Building CCTV",
+    "highlightLast": 4,
     "subhead": "",
     "contact": true,
     "faqData": [
       {
         "question": "Is CCTV legally required for residential buildings in Dubai?",
-        "answer": "Yes. Under SIRA’s rules, multi-story residential buildings, villa compounds, gated communities and mixed-use buildings with homes must have SIRA-compliant CCTV. Non-compliance can lead to fines, failed inspections and delays in approvals. See our SIRA CCTV services."
+        "answer": "Yes. SIRA’s rules cover multi-story residential buildings, villa compounds, gated communities, labor accommodation and mixed-use buildings with homes. Non-compliance can lead to fines, failed inspections and delays in approvals. See our SIRA CCTV services.",
+        "links": [
+          {
+            "text": "SIRA CCTV services",
+            "href": "/sira-approved-cctv-company-dubai"
+          }
+        ]
       },
       {
         "question": "Which cameras do you recommend for residential buildings?",
@@ -630,7 +659,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "Can residents get a copy of CCTV footage?",
-        "answer": "Residents usually ask building management, who review the request and export only the relevant clip. Footage is also provided to the police or authorities when they request it."
+        "answer": "Not directly. A resident asks building management, which decides if the footage can be shared and exports only the relevant part. The police and other authorities can also request footage."
       },
       {
         "question": "Is it easy for building management to use the system?",
@@ -646,7 +675,13 @@ export const data: EnvPageContent = {
       },
       {
         "question": "Do you install CCTV for single villas and apartments?",
-        "answer": "Yes. For a single home, see our home CCTV page. This page covers whole buildings, compounds and communities managed by an owner or management company."
+        "answer": "Yes. For a single home, see our home CCTV page. This page covers whole buildings, compounds and communities managed by an owner or management company.",
+        "links": [
+          {
+            "text": "home CCTV page",
+            "href": "/home-cctv-camera"
+          }
+        ]
       },
       {
         "question": "How much does a residential building CCTV system cost?",
@@ -665,7 +700,7 @@ export const data: EnvPageContent = {
     "tag": "Free consultation",
     "heading": "Searching for CCTV to\n Safeguard Residents?",
     "highlightLast": 2,
-    "text": "Talk to our residential CCTV team. We’ll review your building or community and recommend a SIRA-compliant system for every shared area.",
+    "text": "Talk to our residential CCTV team. We’ll review your building or community and recommend a SIRA-compliant system for the entrances, car parks and corridors.",
     "image": "/assets/images/cctv-residential-building/residential-building-cctv-dubai-cta-banner.webp",
     "steps": [
       {
@@ -714,7 +749,7 @@ export const data: EnvPageContent = {
       ],
       "messageLabel": "Tell us about your property",
       "messagePlaceholder": "Residential tower in JVC, 18 floors, 2 basements, pool & 24 old cameras…",
-      "submitText": "Get a Free Consultation",
+      "submitText": "Submit request",
       "doneText": "Thanks. We have received your request and will be in touch shortly."
     }
   }

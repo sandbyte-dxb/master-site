@@ -1,14 +1,12 @@
 "use client";
 
 import { useId, useState, type FormEvent } from "react";
-import { Upload } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
 import SendingText from "@/app/components/common/forms/SendingText";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import RequiredMark, { withoutStar } from "@/app/components/common/forms/RequiredMark";
 import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
 import { contactFieldForName, fieldErrorsFrom, formErrorMessage, type FormFieldErrors } from "@/app/lib/form-validation";
-import { FORM_UPLOAD_EXTENSIONS } from "@/app/types/formSubmission";
 import type { ContactSectionData } from "../types";
 
 type FieldConfig = NonNullable<ContactSectionData["formFields"]>[number];
@@ -19,9 +17,6 @@ const DEFAULT_FIELDS: FieldConfig[] = [
   { label: "Phone*", type: "tel" },
   { label: "Email*", type: "email" },
 ];
-
-const FILE_FIELD = "floorPlan";
-const ACCEPT = FORM_UPLOAD_EXTENSIONS.map((extension) => `.${extension}`).join(",");
 
 const AUTOCOMPLETE: Record<string, string> = {
   name: "name",
@@ -53,7 +48,6 @@ export default function CablingContactForm({ data }: { data: ContactSectionData 
   const [status, setStatus] = useState<"idle" | "sending" | "error">("idle");
   const [errors, setErrors] = useState<FormFieldErrors>({});
   const [message, setMessage] = useState("");
-  const [fileName, setFileName] = useState("");
 
   const fields = (data.formFields ?? DEFAULT_FIELDS).map(describeField);
 
@@ -126,36 +120,7 @@ export default function CablingContactForm({ data }: { data: ContactSectionData 
           className={`mt-2 h-[76px] ${data.tallMessageOnPhones ? "max-sm:h-[calc(3lh+26px)] " : ""}w-full resize-none rounded-xl border border-[#D3D3D3] bg-[#F8F9FB] p-3 text-[16px] outline-none focus:border-primary`}
         />
       </label>
-      <div className="relative mt-4 block text-[16px] leading-6 text-paragraph">
-        {/* Separate <label> so the saved answer is labelled with just the upload label */}
-        <label htmlFor={`${id}-file`}>{data.uploadLabel}</label>
-        <span className="mt-2 flex h-12 items-center justify-between gap-3 rounded-xl border border-[#D3D3D3] bg-[#F8F9FB] px-3 text-[16px] text-paragraph">
-          <span className="min-w-0 truncate" title={fileName || undefined}>
-            {fileName || (data.emptyFileText ?? "No file chosen")}
-          </span>
-          <span className="relative inline-flex h-10 shrink-0 items-center gap-2 overflow-hidden rounded-lg border border-primary px-4 text-primary">
-            <Upload size={18} strokeWidth={1.5} />{data.uploadButtonText ?? "Upload file"}
-            <input
-              id={`${id}-file`}
-              name={FILE_FIELD}
-              type="file"
-              accept={ACCEPT}
-              aria-invalid={Boolean(errors[FILE_FIELD])}
-              aria-describedby={errors[FILE_FIELD] ? `${id}-file-error` : undefined}
-              onChange={(event) => {
-                setFileName(event.target.files?.[0]?.name ?? "");
-                clearError(FILE_FIELD);
-              }}
-              className="absolute inset-0 cursor-pointer opacity-0"
-            />
-          </span>
-        </span>
-        {errors[FILE_FIELD] && (
-          <span id={`${id}-file-error`} role="alert" className={errorCls}>{errors[FILE_FIELD]}</span>
-        )}
-      </div>
-      {/* Extra room on mobile: the file-type error can wrap to two lines there. */}
-      <RecaptchaCheckbox className="mt-9 sm:mt-5" />
+      <RecaptchaCheckbox className="mt-5" />
       <button
         type="submit"
         disabled={sending}

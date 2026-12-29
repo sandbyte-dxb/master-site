@@ -434,7 +434,6 @@ export const cableRearrangementData = {
     formSubtitle: "Let's discuss your cabling needs",
     messageLabel: "Tell us more",
     messagePlaceholder: "What stopped working, where, and when it started",
-    uploadLabel: "Rack photo",
     submitText: "Submit request",
     submitHref: "mailto:hello@gs-it.ae?subject=Cabling%20support%20request",
   },

@@ -604,9 +604,6 @@ const contact: ContactSectionData = {
   ],
   messageLabel: "Tell us more",
   messagePlaceholder: "",
-  uploadLabel: "Floor plan",
-  uploadButtonText: "Upload file",
-  emptyFileText: "No file chosen",
   submitText: "Submit request",
 };
 

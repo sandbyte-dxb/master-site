@@ -10,30 +10,26 @@ export const data: EnvPageContent = {
     "heading": "CCTV for Educational Institutions\n in Dubai",
     "highlightLast": 2,
     "description": "Schools, nurseries, colleges and universities must protect students, staff and assets while meeting SIRA rules. GS IT designs and installs campus CCTV that covers entries, corridors, grounds and gates, and keeps privacy areas camera-free.",
-    "descriptionLinks": [
-      {
-        "text": "CCTV solutions in Dubai",
-        "href": "/cctv-solutions"
-      }
-    ],
      
     "backgroundImage": "/assets/images/cctv-schools/school-cctv-system-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-schools/school-cctv-system-dubai-hero.webp",
     "backgroundImageAlt": "School campus buildings and courtyard surrounded by trees",
     "buttons": [
       {
-        "text": "Get a Free Consultation",
+        "text": "View camera zones",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#sc-quote"
+        "href": "#sc-coverage",
+        "hideUrl": true
       },
       {
-        "text": "Call {phone}",
+        "text": "Book a site survey",
         "icon": "",
         "bgButton": "bg-white",
         "dark": false,
-        "href": "{phone_href}"
+        "href": "#sc-quote",
+        "hideUrl": true
       }
     ],
     "points": [
@@ -51,7 +47,7 @@ export const data: EnvPageContent = {
       },
       {
         "value": "24/7 support",
-        "desc": "Maintenance & remote help"
+        "desc": "Maintenance and remote help"
       }
     ]
   },
@@ -66,7 +62,7 @@ export const data: EnvPageContent = {
         "heading": "Advanced Oversight with\n CCTV for Schools & Colleges",
         "highlightLast": 5,
         "intro": {
-          "text": "From the vehicle gate to the classroom, we plan, install and maintain CCTV that keeps students and staff safe and keeps your institution SIRA-compliant."
+          "text": "We plan, install and maintain campus CCTV that helps protect students and staff and meets SIRA requirements."
         }
       },
       "items": [
@@ -120,7 +116,7 @@ export const data: EnvPageContent = {
           "icon": "<rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/>",
           "title": "Secure Storage & Encrypted Access",
           "text": {
-            "text": "Cloud, on-site or hybrid recording sized for SIRA retention, with end-to-end encryption and access limited to authorized staff."
+            "text": "Cloud, on-site or hybrid recording sized for SIRA retention, with encrypted storage and viewing and access limited to authorized staff."
           },
           "outcome": {
             "text": "You get: footage only the right people can see."
@@ -152,7 +148,7 @@ export const data: EnvPageContent = {
         "heading": "CCTV Surveillance Zones in\n Schools & Campuses",
         "highlightLast": 3,
         "intro": {
-          "text": "Each zone gets the camera type and level of detail it needs. Washrooms and changing rooms stay camera-free."
+          "text": "Each zone gets the camera type and level of detail it needs. Washroom entrances are covered from the corridor, and no camera records inside washrooms or changing rooms."
         }
       },
       "plan": {
@@ -261,7 +257,7 @@ export const data: EnvPageContent = {
         "heading": "CCTV in Education:\n What You Need to Look For",
         "highlightLast": 6,
         "intro": {
-          "text": "Six things every school CCTV system should get right, and how we deliver each one."
+          "text": "These points help a school compare CCTV systems before it chooses one."
         }
       },
       "needLabel": "The need",
@@ -269,7 +265,7 @@ export const data: EnvPageContent = {
       "rows": [
         {
           "icon": "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>",
-          "title": "Privacy & Legal Compliance",
+          "title": "Privacy and legal compliance",
           "text": {
             "text": "Students and staff have a right to privacy, and the system must meet SIRA and UAE data protection law."
           },
@@ -279,7 +275,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<circle cx=\"6\" cy=\"6\" r=\"2.5\"/><circle cx=\"18\" cy=\"6\" r=\"2.5\"/><circle cx=\"12\" cy=\"18\" r=\"2.5\"/><path d=\"M8 7.5l3 8M16 7.5l-3 8M8.5 6h7\"/>",
-          "title": "Integration",
+          "title": "Links to existing systems",
           "text": {
             "text": "CCTV works best alongside the systems you already have."
           },
@@ -289,7 +285,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>",
-          "title": "24/7 Monitoring",
+          "title": "24/7 recording",
           "text": {
             "text": "Incidents can happen outside school hours."
           },
@@ -299,17 +295,17 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4M12 15v2\"/>",
-          "title": "Cybersecurity & Data Protection",
+          "title": "Cybersecurity and data protection",
           "text": {
             "text": "Footage of students is sensitive personal data."
           },
           "solution": {
-            "text": "End-to-end encryption, role-based access and secured recorders."
+            "text": "Encrypted storage, access by role and secured recorders."
           }
         },
         {
           "icon": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"M7 14l3-3 3 2 4-4M9 21h6\"/>",
-          "title": "User-Friendly Management",
+          "title": "Easy daily use",
           "text": {
             "text": "School staff aren’t security specialists."
           },
@@ -319,7 +315,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"/>",
-          "title": "Environmental Adaptability",
+          "title": "Outdoor conditions",
           "text": {
             "text": "Outdoor cameras face Dubai heat, dust and low light at night."
           },
@@ -344,28 +340,28 @@ export const data: EnvPageContent = {
         {
           "label": "Covered",
           "title": [
-            "Areas we",
-            "protect"
+            "Areas We",
+            "Protect"
           ],
           "kind": "tick",
           "items": [
             "Entrances, reception and vehicle gates",
             "Corridors, stairs and halls",
             "Classrooms, playgrounds and sports grounds",
-            "The campus boundary"
+            "The campus boundary",
+            "Washroom entrances, from the corridor side"
           ]
         },
         {
           "label": "Never covered",
           "title": [
-            "Privacy we",
-            "respect"
+            "Privacy We",
+            "Respect"
           ],
           "kind": "cross",
           "items": [
-            "Washrooms and lavatories",
-            "Changing rooms",
-            "Footage viewed by anyone without authorization"
+            "Inside washrooms",
+            "Inside changing rooms"
           ],
           "dark": true
         }
@@ -373,10 +369,11 @@ export const data: EnvPageContent = {
       "row": {
         "button": {
           "text": "Get a Free Consultation",
-          "href": "#sc-quote"
+          "href": "#sc-quote",
+          "hideUrl": true
         },
         "text": {
-          "text": "Footage access is restricted to authorized staff, and staff & students are informed that CCTV is in use."
+          "text": "Footage access is restricted to authorized staff, and staff and students are informed that CCTV is in use."
         }
       }
     },
@@ -400,18 +397,18 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "What SIRA requires in",
-            "educational institutions"
+            "What SIRA Requires in",
+            "Educational Institutions"
           ],
           "chips": [
             "31 days retention at high quality",
             "At least 10 fps",
             "20% storage buffer",
             "UPS backup",
-            "AMC with a SIRA-certified provider"
+            "AMC with a SIRA-registered company"
           ],
           "text": {
-            "text": "Schools, universities, colleges and nurseries are covered. Non-compliance can lead to penalties or the license not being renewed."
+            "text": "The 2025 SIRA manual lists the required camera areas for nurseries, kindergartens, schools, colleges and universities."
           },
           "button": {
             "text": "Explore <uppercase>SIRA CCTV</uppercase> Services",
@@ -426,8 +423,8 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "Keep school CCTV",
-            "compliant"
+            "Keep School CCTV",
+            "Compliant"
           ],
           "text": {
             "text": "Our CCTV maintenance contract covers routine inspections, recording and storage checks, and repairs, with 24/7 remote support."
@@ -454,37 +451,37 @@ export const data: EnvPageContent = {
       "columns": 3,
       "steps": [
         {
-          "title": "Campus survey & consultation",
+          "title": "Campus Survey & Consultation",
           "text": {
             "text": "We walk the site, map entries, corridors and grounds, and agree on privacy areas with you."
           }
         },
         {
-          "title": "SIRA-compliant design",
+          "title": "SIRA-Compliant Design",
           "text": {
-            "text": "Camera positions, types and storage are planned to SIRA standards for educational facilities."
+            "text": "We plan the camera positions, types and storage to SIRA standards. SIRA reviews the drawings before installation can start."
           }
         },
         {
-          "title": "Professional installation",
+          "title": "Professional Installation",
           "text": {
-            "text": "Certified technicians install the system with minimal disruption to classes."
+            "text": "SIRA-approved engineers install the system with minimal disruption to classes."
           }
         },
         {
-          "title": "NVR, storage & dashboard setup",
+          "title": "NVR, Storage & Dashboard Setup",
           "text": {
             "text": "Recording, retention and the multi-camera dashboard are configured and tested."
           }
         },
         {
-          "title": "Access & staff training",
+          "title": "Access & Staff Training",
           "text": {
             "text": "Authorized staff get secure remote access and training on the system."
           }
         },
         {
-          "title": "Preventive maintenance & AMC",
+          "title": "Preventive Maintenance & AMC",
           "text": {
             "text": "Routine checks keep the system compliant and recording all year."
           }
@@ -493,7 +490,7 @@ export const data: EnvPageContent = {
       "image": {
         "src": "/assets/images/cctv-schools/school-corridor-students-cctv.webp",
         "alt": "Students with backpacks walking along a school corridor",
-        "caption": "Discreet domes in every classroom."
+        "caption": "Fisheye cameras cover the corridors between classes."
       },
       "panel": {
         "title": "Get a free school CCTV consultation",
@@ -501,7 +498,8 @@ export const data: EnvPageContent = {
         "buttons": [
           {
             "text": "Get a Consultation",
-            "href": "#sc-quote"
+            "href": "#sc-quote",
+            "hideUrl": true
           },
           {
             "text": "Call {phone}",
@@ -534,7 +532,7 @@ export const data: EnvPageContent = {
             "width": 88,
             "height": 68
           },
-          "title": "Education sector expertise",
+          "title": "Education Sector Expertise",
           "text": {
             "text": "Systems planned around how schools and campuses run, from drop-off to dismissal."
           }
@@ -545,9 +543,9 @@ export const data: EnvPageContent = {
             "width": 107,
             "height": 68
           },
-          "title": "Compliance-first design",
+          "title": "Compliance-First Design",
           "text": {
-            "text": "Built to SIRA rules and UAE data protection law, with privacy areas kept camera-free."
+            "text": "We check the SIRA rules and student privacy before we confirm a camera position."
           }
         },
         {
@@ -556,7 +554,7 @@ export const data: EnvPageContent = {
             "width": 93,
             "height": 68
           },
-          "title": "Flexible & scalable",
+          "title": "Room to Expand",
           "text": {
             "text": "Start with one building and expand across the campus on the same platform."
           }
@@ -567,10 +565,37 @@ export const data: EnvPageContent = {
             "width": 92,
             "height": 68
           },
-          "title": "24/7 support",
+          "title": "24/7 Support",
           "text": {
             "text": "Routine maintenance and 24/7 remote support keep cameras recording."
           }
+        }
+      ]
+    },
+    {
+      "type": "partners",
+      "id": "sc-partners",
+      "head": {
+        "tag": "Technology partners",
+        "heading": "CCTV Brands\n We Work With",
+        "highlightLast": 3
+      },
+      "logos": [
+        {
+          "src": "/assets/images/cctv-solutions/partners/dahua.svg",
+          "alt": "Dahua"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-hanwha-vision.svg",
+          "alt": "Hanwha Vision"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-axis.svg",
+          "alt": "Axis Communications"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/avigilon.svg",
+          "alt": "Avigilon"
         }
       ]
     },
@@ -579,8 +604,8 @@ export const data: EnvPageContent = {
       "id": "sc-related",
       "head": {
         "tag": "Related services",
-        "heading": "Related\n Services",
-        "highlightLast": 1,
+        "heading": "CCTV for Clinics, Towers\n & Outdoor Areas",
+        "highlightLast": 3,
         "intro": {
           "text": "Other GS IT services that school projects often need."
         }
@@ -589,7 +614,7 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-main1.jpg",
           "alt": "Technician fitting a dome CCTV camera",
-          "title": "All CCTV solutions",
+          "title": "All CCTV Solutions",
           "text": "Installation for every type of property in Dubai.",
           "href": "/cctv-solutions"
         },
@@ -604,14 +629,14 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss10.jpg",
           "alt": "Commercial office towers",
-          "title": "Commercial buildings",
+          "title": "Commercial Buildings",
           "text": "Training centers and institutes inside towers.",
           "href": "/commercial-building-cctv-surveillance-system"
         },
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss20.jpg",
           "alt": "Outdoor bullet CCTV camera on a pole",
-          "title": "Outdoor & perimeter CCTV",
+          "title": "Outdoor & Perimeter CCTV",
           "text": "Gates, parking and boundaries.",
           "href": "/outdoor-cctv-camera-setup-dubai"
         }
@@ -620,8 +645,8 @@ export const data: EnvPageContent = {
   ],
   "faq": {
     "tag": "FAQs",
-    "heading": "School CCTV\n Questions",
-    "highlightLast": 1,
+    "heading": "Frequently Asked Questions\n on CCTV for Schools",
+    "highlightLast": 4,
     "subhead": "",
     "contact": true,
     "faqData": [
@@ -639,7 +664,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "What privacy rules apply to CCTV in schools?",
-        "answer": "Cameras must never be placed in washrooms, lavatories or changing rooms. Access to footage should be restricted to authorized staff, and staff and students should be informed that CCTV is in use, in line with SIRA rules and UAE data protection law."
+        "answer": "Cameras must never record inside a washroom or changing room, but SIRA asks schools to cover the washroom entrance. Access to footage should be restricted to authorized staff, and staff and students should be informed that CCTV is in use, in line with SIRA rules and UAE data protection law."
       },
       {
         "question": "Can CCTV help with discipline in schools?",
@@ -659,11 +684,11 @@ export const data: EnvPageContent = {
       },
       {
         "question": "Is an AMC required for school CCTV systems?",
-        "answer": "Yes. SIRA requires CCTV systems to be maintained under an annual maintenance contract with a SIRA-certified provider. GS IT provides this through our CCTV AMC."
+        "answer": "Yes. SIRA requires CCTV systems to be maintained under an annual maintenance contract with a company registered with SIRA, including at least four preventive visits a year. GS IT provides this through our CCTV AMC."
       },
       {
         "question": "Is UPS backup required for school CCTV?",
-        "answer": "Yes. A UPS keeps cameras and recorders running during power cuts, so recording continues without gaps, as SIRA requires."
+        "answer": "Yes. SIRA requires a UPS that can run the security system for at least 30 minutes. This keeps cameras and recorders working through a short power cut."
       },
       {
         "question": "How much does CCTV for a school cost in Dubai?",
@@ -731,7 +756,7 @@ export const data: EnvPageContent = {
       ],
       "messageLabel": "Tell us about your campus",
       "messagePlaceholder": "School in Al Barsha, 2 buildings, 900 students, playground & 2 vehicle gates…",
-      "submitText": "Get a Free Consultation",
+      "submitText": "Submit request",
       "doneText": "Thanks. We have received your request and will be in touch shortly."
     }
   }

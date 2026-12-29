@@ -619,9 +619,6 @@ const contact: ContactSectionData = {
   ],
   messageLabel: "Tell us more",
   messagePlaceholder: "",
-  uploadLabel: "Floor plan or phone list",
-  uploadButtonText: "Upload file",
-  emptyFileText: "No file chosen",
   submitText: "Submit request",
 };
 

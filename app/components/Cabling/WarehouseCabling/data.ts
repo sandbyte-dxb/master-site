@@ -197,7 +197,6 @@ const contactData: ContactSectionData = {
   formSubtitle: "Let's discuss your warehouse cabling needs",
   messageLabel: "Tell us more",
   messagePlaceholder: "Floor area, roof height, number of docks, timeline",
-  uploadLabel: "Floor plan",
   submitText: "Submit request",
   submitHref: "mailto:hello@gs-it.ae?subject=Warehouse%20cabling%20survey",
   formFields: [
@@ -206,8 +205,6 @@ const contactData: ContactSectionData = {
     { label: "Phone*", type: "tel" },
     { label: "Email*", type: "email" },
   ],
-  emptyFileText: "No file chosen",
-  uploadButtonText: "Upload file",
 };
 
 export const warehouseCablingData = {
