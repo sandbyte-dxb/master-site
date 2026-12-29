@@ -14,7 +14,7 @@ const assetRoot = "/assets/images/cabling/office";
 export const officeAssets = {
   heroDesktop: `${assetRoot}/office-cabling-hero.webp`,
   heroMobile: `${assetRoot}/office-cabling-hero-mobile.jpg`,
-  overview: `${assetRoot}/overview.webp`,
+  overview: `${assetRoot}/it-technician-server-room.webp`,
   standards: `${assetRoot}/standards.jpg`,
   contact: `${assetRoot}/office-cabling-request.webp`,
   contactMobile: `${assetRoot}/office-cabling-request-mobile.jpg`, // phones: the photo part of the desktop image (technician and panel), without the white fade
@@ -516,7 +516,7 @@ export const officeCablingData = {
   overview: {
     header: overviewHeader,
     image: officeAssets.overview,
-    imageAlt: "Gloved hands stripping a cable with wire strippers",
+    imageAlt: "Technician at a server rack beside patch panels with labeled yellow network cables",
     services: overviewServices,
     outcomes: overviewOutcomes,
   },
