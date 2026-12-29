@@ -314,7 +314,7 @@ export type Section =
       showAllOnMobile?: boolean; // optional: phones show every question, with no "See All" button (default off)
     })
   // Logo strip beside a label (TrustedBy)
-  | { type: "logos"; label: string; logos: { src: string; alt: string; className?: string }[]; small?: boolean; logoClass?: string } // small: shorter logos, centred in their slots; logoClass: own logo height classes
+  | { type: "logos"; label: string; logos: { src: string; alt: string; className?: string }[]; small?: boolean; logoClass?: string; maxVisible?: number } // small: shorter logos, centred in their slots; logoClass: own logo height classes; maxVisible: optional, at most this many logos at once so a short list still rotates
   // Bento tiles (OverviewBento)
   | (Base & { type: "overview"; layout?: BentoData["layout"]; tiles: BentoTile[] })
   // Cards on the shared ServicesGrid; tabs: the cards split into tabs (e.g. core / advanced features)

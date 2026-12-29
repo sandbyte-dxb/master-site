@@ -12,6 +12,7 @@ export const portfolioData = {
   projects: "5,000",
   google_score: "4.8",
   av_engineers: "15",
+  cybersecurity_engineers: "15",
 };
 
 // The same counts with thousands separators, for use in text: `${portfolioFormatted.clients}+ clients` → "1,500+ clients".

@@ -24,8 +24,8 @@ const Index = () => (
     variant={'subtitleBorder'} subtitleClass="max-w[200ch]"  />
     <TechPartner headerData={partnersHeaderData} variant={'subtitle'} logo={TechnologyAlliancesData} certifications={certificationsData} />
     <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
-    <EnquiryTabs id="contact" data={ctaEnquiryData} />
     <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'}  />
+    <EnquiryTabs id="contact" data={ctaEnquiryData} />
   </>
 );
 

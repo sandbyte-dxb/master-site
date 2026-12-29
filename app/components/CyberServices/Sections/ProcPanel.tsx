@@ -25,7 +25,7 @@ export default function ProcPanel({ data, flush }: { data: ProcData; flush?: boo
       <div
         className={`flex flex-col gap-8 rounded-2xl border border-[#e9e9e9] bg-linear-to-r from-[#f4f4f433] to-[#f0f0f033] p-6${data.heading ? " justify-center lg:p-10" : ""}`}
       >
-        <div className="flex max-w-[557px] flex-col gap-8">
+        <div className="flex  flex-col gap-8">
           <div>
             {data.heading ? (
               <HeadingTag as="h2" text={data.heading.text} highlightLast={data.heading.highlightLast} />

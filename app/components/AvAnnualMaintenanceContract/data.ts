@@ -540,7 +540,7 @@ const data = {
           level: "low",
           text: "One or two devices affected",
           remote: "10 minutes",
-          onsite: "1 day"
+          onsite: "Next business day"
         }
       ],
       note: "Remote response means acknowledgment and troubleshooting. Resolution depends on site access, device condition and spare part availability. On-site targets are counted in support hours for your plan."
@@ -622,7 +622,7 @@ const data = {
       {
         title: "Site Audit & Onboarding",
         text: "We label each approved device and activate the helpdesk portal and escalation matrix.",
-        output: "AV inventory and asset labels"
+        output: "Approved device list and asset labels"
       },
       {
         title: "Service Go-Live",
@@ -744,7 +744,7 @@ const data = {
       },
       {
         question: "How fast do you respond to AV issues?",
-        answer: "AV AMC tickets receive a remote response within 10 minutes during the agreed support hours. On-site attendance targets are 4 hours when the whole AV system is down, 8 hours when several devices are affected, and 1 day for issues affecting one or two devices."
+        answer: "AV AMC tickets receive a remote response within 10 minutes during the agreed support hours. On-site attendance targets are 4 hours when the whole AV system is down, 8 hours when several devices are affected, and the next business day for issues affecting one or two devices."
       },
       {
         question: "What is not included in the AMC?",

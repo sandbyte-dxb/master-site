@@ -38,11 +38,11 @@ export default function ProviderCards({ data }: { data: Data }) {
                 c.title
               )}
             </h3>
-            {c.sub && <p className="-mt-1.5 text-[14px] text-paragraph">{c.sub}</p>}
+            {c.sub && <p className="-mt-1.5 text-16 text-paragraph">{c.sub}</p>}
             {c.blocks.map((b) => (
               <div key={b.label ?? b.text}>
                 {b.label && <b className="mb-1.5 block text-[13px] font-semibold uppercase tracking-[0.05em] text-primary">{b.label}</b>}
-                <p className="text-[15px] leading-[1.55] text-paragraph 3xl:text-16">{b.text}</p>
+                <p className="text-18 text-paragraph 3xl:text-16">{b.text}</p>
               </div>
             ))}
             {c.links && (
@@ -50,7 +50,7 @@ export default function ProviderCards({ data }: { data: Data }) {
                 {c.links.map((l) =>
                   // a page on this site opens in the same tab; other sites open in a new one
                   l.href.startsWith("/") ? (
-                    <Link key={l.href} href={l.href} className="text-[14px] text-primary hover:underline">
+                    <Link key={l.href} href={l.href} className="text-16 text-primary hover:underline">
                       {l.text}
                     </Link>
                   ) : (

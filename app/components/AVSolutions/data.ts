@@ -2,7 +2,7 @@ import type { EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { portfolioData } from "../common/data";
 import { certificationLogos } from "../common/logos";
 export const bannerData = {
-  tag: "AV COMPANY IN DUBAI DELIVERING ACROSS UAE SINCE 2013",
+  tag: "AV SOLUTIONS · UAE · SINCE 2013",
   heading: "Audio Video Solutions \n Company in Dubai",
   highlightLast: 3,
   description: "GS IT delivers advanced AV solutions in Dubai and the UAE designed for modern workspaces, meeting rooms, learning environments, and enterprise communication.",
@@ -639,7 +639,7 @@ export const faqHeaderData = {
   },   
   {
     question: "Why choose GS IT as your audio video company in Dubai?",
-    answer: "GS IT is a reputable audio video company in Dubai and trusted audio video solution provider with more than 14 years of experience in providing customized AV solutions for diverse industries. Our team specializes in understanding your business requirements and creating systems that improve productivity and communication. We offer complete services, including installation, integration, maintenance, consultancy, and remote support up to 24/7, depending on plan. We deploy innovative AV technology to achieve your objectives, with a focus on reliability and responsive service.",
+    answer: "GS IT is a reputable audio video company in Dubai and a trusted audio video solution provider with 14+ years of experience in providing customized AV solutions for diverse industries. Our team specializes in understanding your business requirements and creating systems that improve productivity and communication. We offer complete services, including installation, integration, maintenance, consultancy, and remote support, with hours based on your plan. We deploy innovative AV technology to achieve your objectives, with a focus on reliability and responsive service.",
   },   
   {
     question: "How does GS IT ensure seamless installation of audio visual systems in Dubai?",
