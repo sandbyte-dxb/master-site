@@ -10,7 +10,7 @@ export const page: MicrosoftPageData = {
   seo: {
     title: "Microsoft 365 Security Solutions in Dubai | GS IT",
     description:
-      "Secure your business with Microsoft 365 security solutions in Dubai. GS IT provides licensing, deployment, threat protection and ongoing support. Get a quote.",
+      "Defender, Entra, Intune, Purview and Sentinel set up as one system in Dubai. GS IT checks what your Microsoft 365 plan includes and switches it on.",
     ogTitle: "Microsoft 365 Security for Dubai Businesses | GS IT",
     ogDescription:
       "Defender, Entra, Intune, Purview and Sentinel set up as one system. See what your Microsoft 365 plan already includes and what to switch on next.",

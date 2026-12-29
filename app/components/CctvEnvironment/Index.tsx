@@ -23,6 +23,7 @@ const Index = ({ data: raw }: { data: EnvPageContent }) => {
         darkMode={data.bannerDark} darkModeDesktopOnly
         darkAccentPrimary={data.bannerAccentPrimary}
         hideOverlayFrom={data.bannerOverlayHideFrom}
+        mobileImageHeight={data.bannerMobileImageHeight}
       />
       {data.clients && <TrustedBy TrustedbyData={logos} label="Our clients" fit />}
       {data.sections.map((s) => (

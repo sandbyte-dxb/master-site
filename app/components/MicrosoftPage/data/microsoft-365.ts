@@ -10,7 +10,7 @@ export const page: MicrosoftPageData = {
   slug: "microsoft-365",
   seo: {
     title: "Microsoft 365 in Dubai | Licensing, Setup & Support | GS IT",
-    description: "Microsoft 365 is a complete solution that creates a seamless work environment, accessible anytime and on any device. Get free expert consulting in Dubai.",
+    description: "Microsoft 365 licensing, migration and support in Dubai. Compare Business, Enterprise and Frontline plans and get a quote for your team.",
     ogTitle: "Microsoft 365 for Dubai Businesses, Licensed by GS IT",
     ogDescription: "Match each user to the right Microsoft 365 plan. GS IT licenses, sets up and supports Business, Enterprise and Frontline for teams across the UAE.",
     // Share image: app/(user)/microsoft-365/page.tsx takes it from the banner (mobile banner, real size and type, banner alt)
@@ -129,7 +129,7 @@ export const page: MicrosoftPageData = {
             dim: "Copilot Chat and Microsoft 365 Copilot",
             dimAsText: true,
             text: [
-              "Every user gets Copilot Chat for secure AI chat at work.",
+              "Eligible plans include Copilot Chat for secure AI chat at work.",
               "Add Microsoft 365 Copilot for the teams that will use it most, and expand once the results are clear."
             ]
           }
@@ -498,7 +498,7 @@ export const page: MicrosoftPageData = {
           {
             kicker: "Right-sizing",
             title: "Seats that get used",
-            text: "We compare assigned licenses with real sign-ins and remove the ones nobody uses."
+            text: "We compare assigned licenses with real sign-ins and remove unused ones at renewal."
           },
           {
             kicker: "Support",

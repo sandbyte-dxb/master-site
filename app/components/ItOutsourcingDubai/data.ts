@@ -113,7 +113,7 @@ export const itOutsourcingDubai: ManagedItPage = {
     twitterDescription: DESCRIPTION,
   },
   hero: {
-    tag: "IT Outsourcing for Businesses · Dubai & UAE · Since 2013",
+    tag: "IT Outsourcing for Businesses · Dubai & UAE",
     heading: "IT Outsourcing\nServices in Dubai",
     highlightLast: 3,
     description:

@@ -54,7 +54,7 @@ export const intercomSystems: CyberSolutionPage = {
       { label: "ELV & Physical Security", href: ROUTES.elv },
       { label: "Intercom Systems" },
     ],
-    tag: "ELV & Physical Security · Dubai & UAE · Since 2013",
+    tag: "ELV & Physical Security · Dubai & UAE ",
     heading: "Intercom Systems in Dubai\nFor Every Entrance",
     highlightLast: 3,
     description:

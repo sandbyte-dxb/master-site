@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/Blog/Index";
-import { articles, seo } from "@/app/components/Blog/data";
+import { seo } from "@/app/components/Blog/data";
+import { articles } from "@/app/components/Blog/articles";
 import { canonicalUrl } from "@/app/components/common/site";
 
 export const metadata: Metadata = {

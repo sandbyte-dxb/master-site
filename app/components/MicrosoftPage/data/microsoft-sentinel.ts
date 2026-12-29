@@ -333,7 +333,7 @@ export const page: MicrosoftPageData = {
         tag: "Works with",
         heading: "Sentinel works best\nalongside these",
         highlightLast: 2,
-        subhead: "Microsoft security products share signals. Each one makes the others more accurate.",
+        subhead: "Sentinel collects Defender incidents and Entra sign-in logs alongside your other systems.",
         data: [
           {
             icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"></path>",

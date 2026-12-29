@@ -102,14 +102,19 @@ export default function PartnerDirectory() {
               key={p.name}
               className="group relative flex flex-col rounded-2xl border border-[#efefef] bg-white p-4 transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-[3px] hover:border-[#c7d9fb] hover:shadow-[0_12px_30px_-16px_rgb(17_74_159/0.25)] md:p-6"
             >
-              {/* the whole card opens the dialog; the brand name stays a real link to its page */}
-              <button
-                type="button"
-                aria-haspopup="dialog"
-                aria-label={`Explore ${p.name}`}
-                onClick={(e) => show(p, e.currentTarget)}
-                className="absolute inset-0 z-[1] cursor-pointer rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-              />
+              {/* The whole card opens the brand's page; a brand without a page yet opens the dialog instead */}
+              {p.href ? (
+                <Link
+                  href={p.href}
+                  aria-label={`${p.name} partner page`}
+                  className="absolute inset-0 z-[1] cursor-pointer rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                />
+              ) : (
+                <button
+                  type="button" 
+                  className="absolute inset-0 z-[1] cursor-pointer rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                />
+              )}
               <span className="mb-3 flex h-16 items-center justify-center md:mb-5 md:h-[84px]">
                 <Image
                   src={p.logo}
@@ -120,13 +125,7 @@ export default function PartnerDirectory() {
                 />
               </span>
               <h3 className="flex items-center justify-between gap-2 border-t border-[#e3e8f0] pt-3 text-[15px] leading-[1.35] font-normal text-primary md:pt-4 md:text-20 md:tracking-[-0.01em]">
-                {p.href ? (
-                  <Link href={p.href} className="relative z-[2] inline-block min-h-8 py-1.5 underline-offset-4 hover:underline focus-visible:underline">
-                    {p.name}
-                  </Link>
-                ) : (
-                  <span className="inline-block min-h-8 py-1.5">{p.name}</span>
-                )}
+                <span className="inline-block min-h-8 py-1.5 underline-offset-4 group-hover:underline">{p.name}</span>
                 <span
                   aria-hidden="true"
                   className="grid size-7 shrink-0 place-items-center rounded-lg bg-[#eef4fd] text-primary transition-colors duration-300 group-hover:bg-linear-[143.49deg] group-hover:from-[#1a2e6e] group-hover:to-[#1a3fa0] group-hover:text-white"

@@ -705,7 +705,7 @@ export default function EnquiryTabs({
               <input type="hidden" name="source_button" value={source} />
 
               <RecaptchaCheckbox />
-              <div className={photo ? "grid gap-3 text-center" : "flex flex-col gap-3 sm:flex-row sm:items-center justify-between"}>
+              <div className={photo ? "grid gap-3 text-center" : "flex flex-col gap-3 lg:flex-row lg:items-center justify-between"}>
                 <CustomButton
                   submit
                   disabled={status === "sending"}
