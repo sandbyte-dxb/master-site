@@ -38,19 +38,19 @@ const hero: FeatureItem = {
   ],
   buttons: [
     {
-      text: "Request a quote",
+      text: "See what is included",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "#request",
+      href: "#what-we-install", // "What GS IT Installs in Your Office"
       hideUrl: true,
     },
     {
-      text: "See what is included",
+      text: "Book a site survey",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "#what-we-install",
+      href: "#request", // the form in the closing section
       hideUrl: true,
     },
   ],
@@ -66,32 +66,32 @@ const overviewHeader: SectionHeaderData = {
 
 const overviewServices = [
   {
-    title: "Desk and workstation points",
+    title: "Desk & Workstation Points",
     description:
       "Usually two points per desk, at the wall, in a floor box or on a service pole.",
   },
   {
-    title: "Ceiling points for Wi-Fi, cameras and door access",
+    title: "Ceiling Points for Wi-Fi, Cameras & Door Access",
     description:
       "Cabled to the positions agreed with your Wi-Fi, CCTV and access-control layouts.",
   },
   {
-    title: "Testing, labels and records",
+    title: "Testing, Labels & Records",
     description:
-      "Every point tested and labeled, with an outlet schedule and route drawings.",
+      "Test results and labels for each point, with an outlet schedule and route drawings.",
   },
   {
-    title: "Meeting rooms and reception",
+    title: "Meeting Rooms & Reception",
     description:
       "Points for displays, video-call equipment, booking panels, phones and visitor screens.",
   },
   {
-    title: "Comms room and racks",
+    title: "Comms Room & Racks",
     description:
       "Racks, patch panels and cable management, plus a fiber link to the building riser where needed.",
   },
   {
-    title: "Moves, adds and changes",
+    title: "Moves, Adds & Changes",
     description:
       "Extra points and desk moves after you move in, with records kept up to date.",
   },
@@ -99,17 +99,17 @@ const overviewServices = [
 
 const overviewOutcomes = [
   {
-    title: "Ready on day one",
+    title: "Ready on Day One",
     description:
-      "Points are in place and tested before furniture and staff arrive.",
+      "Points are in place and tested before your staff arrive.",
   },
   {
-    title: "Easy to manage",
+    title: "Clear Records",
     description:
-      "Every outlet and port is labeled and listed, so faults and moves take minutes.",
+      "Each outlet and port is labeled and listed, which helps your IT team trace faults and plan desk moves.",
   },
   {
-    title: "Room to grow",
+    title: "Room to Grow",
     description:
       "Spare points and rack space are planned in, so new desks rarely need new cable.",
   },
@@ -123,7 +123,7 @@ const planning = {
     subhead:
       "We count points from your floor plan and choose how cable reaches each desk from your floor, ceiling and furniture.",
   } satisfies SectionHeaderData,
-  tableTitle: "Typical points per space",
+  tableTitle: "Typical Points per Space",
   columns: ["Space", "Points", "Usual outlet"],
   rows: [
     ["Open-plan desk", "2 per desk", "Floor box or service pole"],
@@ -135,27 +135,27 @@ const planning = {
     ["Printers and copiers", "1 per device", "Wall"],
     ["Wi-Fi access point", "2", "Ceiling"],
   ],
-  footnoteLead: "Approximate.",
+  footnoteLead: "", // no colored lead-in: the sheet replaces the whole note
   footnote:
-    " Based on the ANSI/TIA-568 guidance of at least two outlets per work area. We add 10–20% spare points so new desks do not need new cable.",
-  routesTitle: "How cable reaches the desks",
+    "The two points per desk and per access point follow ANSI/TIA-568 guidance. The other figures are typical planning estimates, and we allow another 10–20% for future desks.",
+  routesTitle: "How Cable Reaches the Desks",
   routes: [
     {
-      title: "Raised floor",
+      title: "Raised Floor",
       description:
         "Floor boxes under desks and tables, easy to move when the layout changes.",
     },
     {
-      title: "Solid floor",
+      title: "Solid Floor",
       description:
         "Cable drops from the ceiling inside service poles to bench desks.",
     },
     {
-      title: "Perimeter desks and private offices",
+      title: "Perimeter Desks & Private Offices",
       description: "Wall outlets: the simplest and lowest-cost option.",
     },
     {
-      title: "Layouts that change often",
+      title: "Layouts That Change Often",
       description:
         "Zone cabling: fixed runs to a point near each desk group, so only short cables move.",
     },
@@ -168,35 +168,35 @@ const fitout = {
     heading: "Installed in Step\nWith Your Fit-Out",
     highlightLast: 3,
     subhead:
-      "Cabling costs least when it goes in before the ceilings close. We work to your fit-out program, so nothing has to be reopened later.",
+      "Cabling costs least when it goes in before the ceilings close. We follow your fit-out program, which reduces the risk of opening them again.",
   } satisfies SectionHeaderData,
   steps: [
     {
-      title: "Layout agreed",
+      title: "Layout Agreed",
       description: "Your space planner shares the desk and room layout.",
     },
     {
-      title: "Design, quote & approvals",
+      title: "Design, Quote & Approvals",
       description:
         "Points, routes and comms room planned; landlord NOC and permit arranged with your fit-out contractor.",
     },
     {
-      title: "Cable in the ceiling",
+      title: "Cable in the Ceiling",
       description:
         "Containment and cable installed while ceilings and partitions are still open.",
     },
     {
-      title: "Outlets fitted",
+      title: "Outlets Fitted",
       description:
         "Points terminated after partitions and furniture are in place.",
     },
     {
-      title: "Tested & handed over",
-      description: "Every point tested, labeled and recorded before move-in.",
+      title: "Tested & Handed Over",
+      description: "Results, labels and drawings completed before move-in.",
     },
   ],
   coordination: {
-    title: "We coordinate with your building",
+    title: "We Coordinate with Your Building",
     description:
       "Before design we check the landlord’s Cat A specification (office cabling is usually part of the tenant’s Cat B fit-out) and work to your building’s fit-out manual, including rules such as JAFZA’s low-smoke halogen-free cable requirement. We also remind you to order internet and phone lines from Etisalat or du in time for move-in.",
   },
@@ -213,7 +213,7 @@ const standards = {
   checklist: [
     "Work after hours or at weekends in occupied areas",
     "Existing cabling audited and labeled before anything changes",
-    "Cable that passes testing is kept; only failed or missing runs are replaced",
+    "Usable cable kept, and failed or outdated runs replaced",
     "Work areas covered and cleaned after each session",
     "Records updated, so the next change is just as easy",
   ],
@@ -271,23 +271,23 @@ const pricing: PricingSectionData = {
   factors: [
     [
       "01",
-      "Number of points",
+      "Number of Points",
       "Desk, room and ceiling points, and Cat6 or Cat6A.",
     ],
     [
       "02",
-      "Floor and ceiling",
+      "Floor & Ceiling",
       "Floor boxes, service poles or wall outlets, and how easy access is.",
     ],
     [
       "03",
-      "Comms room",
+      "Comms Room",
       "Racks, patch panels and any fiber link to the riser.",
     ],
     [
       "04",
       "Timing",
-      "Fit-out work is quickest; occupied offices may need after-hours work.",
+      "Phased or after-hours work in an occupied office can cost more than cabling during a fit-out.",
     ],
   ],
   button: { text: "Request a quote", href: "#request", hideUrl: true },
@@ -382,15 +382,15 @@ const relatedServices: RelatedServicesSectionData = {
   services: [
     [
       "Moving in",
-      "New office IT setup",
+      "New Office IT Setup",
       "Network, Wi-Fi, phones and IT ready for your first day.",
       "/new-office-it-setup-dubai",
     ],
-    ["Wireless", "Wi-Fi cabling", "Cabling and PoE for every access point.", "/wifi-cabling"],
-    ["Security", "CCTV cabling", "Camera runs cabled to SIRA rules.", "/cctv-cabling"],
+    ["Wireless", "Wi-Fi Cabling", "Cabling and PoE for every access point.", "/wifi-cabling"],
+    ["Security", "CCTV Cabling", "Camera runs cabled to SIRA rules.", "/cctv-cabling"],
     [
       "Meeting rooms",
-      "Audio video cabling",
+      "Audio Video Cabling",
       "Displays, cameras and speakers in every room.",
       "/audio-video-cabling",
     ],
@@ -425,10 +425,10 @@ const faq = {
     {
       question: "Should a new office use Cat6 or Cat6A?",
       answer:
-        "Cat6A is the better choice for most new offices. It carries 10 Gb/s over the full 100-meter channel and handles the higher PoE power that access points, cameras and phones draw. Cat6 carries 10 Gb/s only to about 37 to 55 meters, so it suits desk points where 1 Gb/s is enough and budgets are tight.",
+        "Cat6A is the better choice for most new offices. It carries 10 Gb/s over the full 100-meter channel and handles the higher PoE power that newer access points and PTZ cameras draw. IP phones need far less power and work on either cable. Cat6 carries 10 Gb/s only to about 37 to 55 meters, so it suits desk points where 1 Gb/s is enough and budgets are tight.",
       links: [
         {
-          text: "handles the higher PoE power that access points, cameras and phones draw",
+          text: "IP phones",
           href: "/telephonic-cabling",
         },
       ],
@@ -436,7 +436,7 @@ const faq = {
     {
       question: "Floor boxes or wall outlets: which is better?",
       answer:
-        "Wall outlets cost less and suit private offices, perimeter desks and printers. Floor boxes suit open-plan desks and meeting tables away from walls and can move when the layout changes, but they need a raised floor. On a solid slab, service poles or desk-mounted outlets fed from the ceiling are the usual alternative.",
+        "Wall outlets cost less and suit private offices, perimeter desks and printers. Floor boxes suit open-plan desks and meeting tables away from walls, and they are simple to relocate on a raised floor. On a solid floor they are usually set into the screed during construction. Service poles or desk-mounted outlets fed from the ceiling are the usual choice in a finished office.",
     },
     {
       question: "When should the cabling contractor join an office fit-out?",
@@ -451,7 +451,7 @@ const faq = {
     {
       question: "Can you add cabling to an office that is already in use?",
       answer:
-        "Yes. We phase work in occupied offices and can schedule it after hours or at weekends. Existing cabling is audited and labeled first, cable that passes testing is kept, and new points or upgrades are added in stages, with work areas protected and cleaned after each session.",
+        "Yes. We divide the work into stages and agree the times with you, including evenings or weekends if needed. Your current cabling is checked before new points or upgrades are added, and we protect and clean each area as we go.",
     },
     {
       question: "Can we reuse the previous tenant's cabling?",
@@ -487,15 +487,15 @@ const contact: ContactSectionData = {
     ],
     [
       "Site survey, where needed",
-      "We visit to check ceilings, floors and the comms room.",
+      "The visit is free and covers ceilings, floors and the comms room.",
     ],
     ["Itemized quotation", "You receive a clear quote and a proposed program."],
   ],
   callLabel: "",
   phone: contactData.phone,
   phoneHref: contactData.phoneHref,
-  formTitle: "What do you need?",
-  formSubtitle: "Let's discuss your IT support needs",
+  formTitle: "What Do You Need?",
+  formSubtitle: "Let's discuss your office cabling needs",
   messageLabel: "Tell us more",
   messagePlaceholder: "Timeline, fit-out stage, number of floors",
   uploadLabel: "Floor plan",
