@@ -25,18 +25,18 @@ export const warehouseAssetPlaceholders = {
 
 
 const heroData: FeatureItem = {
-  tag: "Warehouse cabling services · Dubai",
+  tag: "Industrial Network Infrastructure · Dubai & UAE",
   heading: "Warehouse Cabling in Dubai",
   highlightLast: 3,
-  subheading: "A network that reaches every aisle, dock door and yard.",
+  subheading: "Cabling planned for your aisles, dock doors, offices and yard.",
   description: "GS IT plans warehouse cabling and wiring for warehouses and distribution centers in Dubai: Wi-Fi, scanners, dock readers, cameras and sensors. We plan around your racking and roof height, protect cabling from heat, dust and forklifts, and install around live operations.",
   backgroundImage: warehouseAssetPlaceholders.heroDesktop,
   backgroundImageAlt: "Warehouse aisle with high pallet racking in a Dubai distribution center",
   mobbanner: warehouseAssetPlaceholders.heroMobile,
   keypoints: ["New warehouses", "Expansions and new racking", "Wi-Fi and scanner upgrades", "Cold stores and 3PL sites"],
   buttons: [
-    { text: "Request a site walk", icon: "/assets/images/icons/fullarrow.svg", bgButton: "bg-primary", dark: true, href: "#request", hideUrl: true },
-    { text: "See what we cable", icon: "/assets/images/icons/fullarrow.svg", bgButton: "bg-white", dark: false, href: "#what-we-provide", hideUrl: true },
+    { text: "See what we cable", icon: "/assets/images/icons/fullarrow.svg", bgButton: "bg-primary", dark: true, href: "#what-we-provide", hideUrl: true },
+    { text: "Book a site survey", icon: "/assets/images/icons/fullarrow.svg", bgButton: "bg-white", dark: false, href: "#request", hideUrl: true },
   ],
 };
 
@@ -48,40 +48,40 @@ const overviewHeader: SectionHeaderData = {
 };
 
 const overviewServices = [
-  { title: "Wi-Fi above the aisles", description: "Cat6A and PoE to every access point, placed with your racking layout." },
-  { title: "Dock doors and scanners", description: "Network runs to dock readers, label printers and fixed scanners, in protected conduit." },
-  { title: "Packing, dispatch and office", description: "Points for workstations, printers, scales and the warehouse office." },
-  { title: "CCTV and access control", description: "Camera, door and gate runs for aisles, docks, perimeter and yard." },
-  { title: "Cold rooms and sensors", description: "Network points for temperature loggers, thermocouples and gateways, with sealed entries." },
-  { title: "Racks, zone cabinets and site links", description: "Main rack, fiber to zone cabinets, and outdoor links to the gatehouse or other buildings." },
+  { title: "Wi-Fi Above the Aisles", description: "Cat6A and PoE to every access point, placed with your racking layout." },
+  { title: "Dock Doors & Scanners", description: "Network runs to dock readers, label printers and fixed scanners, in protected conduit." },
+  { title: "Packing, Dispatch & Office", description: "Points for workstations, printers, scales and the warehouse office." },
+  { title: "CCTV & Access Control", description: "Camera, door and gate runs for aisles, docks, perimeter and yard." },
+  { title: "Cold Rooms & Sensors", description: "Network points for temperature loggers and sensor gateways, with sealed cable entries." },
+  { title: "Racks, Zone Cabinets & Site Links", description: "Main rack, fiber to zone cabinets, and outdoor links to the gatehouse or other buildings." },
 ];
 
 const planningHeader: SectionHeaderData = {
   tag: "Planning",
   heading: "Planned Zone by Zone\nAcross the Whole Site",
   highlightLast: 4,
-  subhead: "Warehouses are too big to cable from one rack. We divide the site into zones, so every device has a short, reliable link.",
+  subhead: "Large warehouses need more than one rack. We divide the site into zones and keep each cable within the length limit.",
 };
 
 const planningSteps = [
-  { number: "01", title: "Main rack", location: "Warehouse office or comms room", description: "Core switch, operator line and the fiber backbone to every zone." },
-  { number: "02", title: "Zone cabinets", location: "On a column, wall or mezzanine", description: "Placed so every device in the zone is within 90 m of cable." },
+  { number: "01", title: "Main Rack", location: "Warehouse office or comms room", description: "Core switch, operator line and the fiber backbone to every zone." },
+  { number: "02", title: "Zone Cabinets", location: "On a column, wall or mezzanine", description: "Placed so every device in the zone is within 90 m of cable." },
   { number: "03", title: "Aisles", location: "Roof steel above the racking", description: "Access points and cameras fed from the nearest zone cabinet." },
   { number: "04", title: "Docks", location: "Dock wall and canopy", description: "Readers, printers and cameras in conduit, away from truck traffic." },
-  { number: "05", title: "Yard and gatehouse", location: "Outdoors, between buildings", description: "Fiber in underground duct, with outdoor-rated cabinets." },
+  { number: "05", title: "Yard & Gatehouse", location: "Outdoors, between buildings", description: "Fiber in underground duct, with outdoor-rated cabinets." },
 ];
 
 const protectionHeader: SectionHeaderData = {
   tag: "Protection",
-  heading: "Built for Heat, Dust,\nCold and Forklifts",
+  heading: "Built for Heat, Dust,\nCold & Forklifts",
   highlightLast: 3,
 };
 
 const protectionItems = [
-  { icon: "Wind", title: "Heat under the roof", description: "Summer roof spaces get very hot. We use temperature-rated cable, keep PoE bundles small and put switches in ventilated cabinets." },
-  { icon: "Layers3", title: "Forklifts and racking", description: "Cable stays on the roof structure and walls, never on racking. Drops to devices run in steel conduit at a safe height." },
-  { icon: "BriefcaseBusiness", title: "Dust at the docks", description: "Dock readers and outdoor points sit in sealed enclosures, with cable entries that keep dust and water out." },
-  { icon: "ChartNoAxesColumnIncreasing", title: "Cold rooms and freezers", description: "Cable rated for low temperatures, installed before cooling where possible, through sealed penetrations." },
+  { icon: "Wind", title: "Heat Under the Roof", description: "We choose cable for the summer temperature under your roof and keep switches out of the hottest areas." },
+  { icon: "Layers3", title: "Forklifts & Racking", description: "Cable stays on the roof structure and walls, never on racking. Drops to devices run in steel conduit at a safe height." },
+  { icon: "BriefcaseBusiness", title: "Dust at the Docks", description: "Dock readers and outdoor points sit in sealed enclosures, with cable entries that keep dust and water out." },
+  { icon: "ChartNoAxesColumnIncreasing", title: "Cold Rooms & Freezers", description: "Cable rated for low temperatures, installed before cooling where possible, through sealed penetrations." },
 ];
 
 const deliveryHeader: SectionHeaderData = {
@@ -92,16 +92,16 @@ const deliveryHeader: SectionHeaderData = {
 };
 
 const deliverySteps = [
-  { title: "Site walk", description: "We walk the site with your team: racking, roof height, docks, cold rooms and the yard." },
-  { title: "Zone plan & quote", description: "Zone cabinets, routes and device positions, with an itemized quote and program." },
-  { title: "Trays & backbone", description: "Trays at roof level and fiber to each zone cabinet, installed first." },
-  { title: "Cable by zone", description: "Devices cabled, terminated and labeled one zone at a time, so the rest keeps working." },
-  { title: "Test & hand over", description: "Every link tested and recorded, with drawings by zone, aisle and dock." },
+  { title: "Site Survey", description: "We walk the site with your team: racking, roof height, docks, cold rooms and the yard." },
+  { title: "Zone Plan & Quote", description: "Zone cabinets, routes and device positions, with an itemized quote and program." },
+  { title: "Cable Trays & Fiber Backbone", description: "Trays at roof level and fiber to each zone cabinet, installed first." },
+  { title: "Cabling by Zone", description: "Devices cabled, terminated and labeled one zone at a time, so the rest keeps working." },
+  { title: "Test & Hand Over", description: "Every link tested and recorded, with drawings by zone, aisle and dock." },
 ];
 
 const handoverHeader: SectionHeaderData = {
   tag: "Testing & handover",
-  heading: "Mapped by Zone,\nAisle and Dock",
+  heading: "Mapped by Zone,\nAisle & Dock",
   highlightLast: 3,
   subhead: "When a scanner drops or a new dock opens, your team knows which cabinet and port to check without climbing to the roof to trace cable.",
 };
@@ -111,13 +111,13 @@ const pricingData: PricingData = {
     tag: "Pricing",
     heading: "What Affects the Price\nof Warehouse Cabling?",
     highlightLast: 3,
-    subhead: "We price after a site walk. The quotation is itemized by zone, so you can approve and phase the work in stages.",
+    subhead: "We price after a site survey. The quotation is itemized by zone, so you can approve and phase the work in stages.",
   },
   factors: [
-    ["01", "Floor area and height", "Larger sites need more zone cabinets; higher roofs need more access equipment."],
-    ["02", "Devices and zones", "The number of access points, docks, cameras and stations."],
+    ["01", "Floor Area & Height", "Larger sites need more zone cabinets; higher roofs need more access equipment."],
+    ["02", "Devices & Zones", "The number of access points, docks, cameras and stations."],
     ["03", "Protection", "Steel conduit, sealed enclosures and cold-room entries."],
-    ["04", "Site conditions", "Outdoor fiber to the yard, and night or weekend work in live sites."],
+    ["04", "Site Conditions", "Outdoor fiber to the yard, and night or weekend work in live sites."],
   ],
   button: { text: "Request a quote", href: "#request", hideUrl: true },
 };
@@ -153,29 +153,29 @@ const relatedServicesData: RelatedServicesData = {
   },
   services: [
     // [category, title, description, page link]
-    ["Wireless", "Wi-Fi cabling", "Cabling and PoE for every access point.", "/wifi-cabling"],
-    ["Security", "CCTV cabling", "Camera runs cabled to SIRA rules.", "/cctv-cabling"],
-    ["Backbone", "Optic fiber splicing", "Fiber links between zones and buildings.", "/optic-fiber-splicing"],
-    ["Warehouse office", "Office cabling", "Desks, meeting rooms and the comms room.", "/office-cabling"],
+    ["Wireless", "Wi-Fi Cabling", "Cabling for access points in the aisles, docks and office.", "/wifi-cabling"],
+    ["Security", "CCTV Cabling", "Camera runs cabled to SIRA rules.", "/cctv-cabling"],
+    ["Backbone", "Fiber Optic Splicing", "Fiber links between zones and buildings.", "/optic-fiber-splicing"],
+    ["Warehouse office", "Office Cabling", "Desks, meeting rooms and the comms room.", "/office-cabling"],
   ],
 };
 
 const faqData: FaqData = {
-  faqHeaderData: { tag: "FAQs", heading: "Warehouse Cabling Questions", highlightLast: 2 },
+  faqHeaderData: { tag: "FAQs", heading: "Frequently Asked Questions\non Warehouse Cabling Services", highlightLast: 4 },
   variant: "default",
   numberOfListLeft: 5,
   questionHeading: true, // each question is an <h3> around its button
   faqData: [
     { question: "What does warehouse cabling include?", answer: "GS IT cables the Wi-Fi access points above the aisles, dock door readers and scanners, packing and office stations, CCTV and access control, and network points for cold room sensors. We also install the main rack, zone cabinets linked by fiber, and outdoor links to the gatehouse or yard, then test and map everything by zone.", links: [{ text: "access control", href: "/access-control-systems" }] },
     { question: "How far can a network cable run in a warehouse?", answer: "A copper Ethernet link is limited to 100 meters, including patch cords, so about 90 meters of fixed cable. Large warehouses therefore need zone cabinets on the floor or a mezzanine, linked back to the main rack by fiber, so every access point, reader and camera stays within reach." },
-    { question: "Where should Wi-Fi access points go in a warehouse?", answer: "Access points are usually mounted near the roof and spread across the aisles, placed with the racking layout so stock does not block the signal. Very high roofs often need directional antennas. Positions come from a Wi-Fi survey, and we cable each one with Cat6A and PoE from the nearest zone cabinet." },
+    { question: "Where should Wi-Fi access points go in a warehouse?", answer: "Access points are usually mounted near the roof and spread across the aisles, placed with the racking layout so stock does not block the signal. Very high roofs often need directional antennas. The positions come from a Wi-Fi survey. We run two Cat6A cables with PoE to each one from the nearest zone cabinet." },
     { question: "Can network cables be fixed to pallet racking?", answer: "Not without the racking supplier's approval. Racking is a load-bearing structure, it moves when it is hit by forklifts, and it is often re-planned. We run cable trays on the roof structure or walls and drop to devices in protected conduit, so racking changes do not cut the network." },
-    { question: "What cabling is used in cold rooms and freezers?", answer: "Standard cable jackets can crack if they are bent in very low temperatures, so we install before the room is cooled where possible, or use cable rated for cold installation. Penetrations into the cold room are sealed, and devices inside sit in enclosures suited to the temperature and condensation." },
+    { question: "What cabling is used in cold rooms and freezers?", answer: "We use cable rated for the temperature of the room. Where possible, we install it before the cooling starts, because a cold cable jacket can crack when it is bent. Penetrations into the cold room are sealed, and devices inside sit in enclosures suited to the temperature and condensation." },
     { question: "How do you protect warehouse cabling from Dubai heat?", answer: "Roof spaces in Dubai warehouses get very hot in summer. We use cable rated for the expected temperature, keep PoE cable bundles small so they do not build up extra heat, and place switches in ventilated or cooled cabinets away from the hottest areas under the roof." },
     { question: "Can you cable a warehouse while it is operating?", answer: "Yes. We plan the work aisle by aisle with your operations team, close only the area we are working in, and can work at night or at weekends. Work at height uses suitable access equipment, and we coordinate with your racking, MEP and fire contractors." },
     { question: "Do you cable dock doors, RFID readers and handheld scanners?", answer: "Yes. Dock readers, label printers and fixed scanners get an Ethernet or PoE run in protected conduit, with short antenna cables to the dock portal, because long antenna cable loses signal. Handheld scanners connect over Wi-Fi, so their coverage depends on the access point cabling above the aisles." },
-    { question: "How long does warehouse cabling take?", answer: "It depends on the floor area, roof height, number of devices and whether the site is operating. Most projects are phased zone by zone, starting with the main rack and backbone. After the site walk we give you a program that fits your operations and any racking or fit-out dates." },
-    { question: "How much does warehouse cabling cost in Dubai?", answer: "The main factors are the floor area and roof height, the number of devices and zone cabinets, the containment and protection needed, fiber links to other buildings or the yard, and any night or weekend work. We price after a site walk and send an itemized quotation." },
+    { question: "How long does warehouse cabling take?", answer: "It depends on the floor area, roof height, number of devices and whether the site is operating. Most projects are phased zone by zone, starting with the main rack and backbone. After the site survey we give you a program that fits your operations and any racking or fit-out dates." },
+    { question: "How much does warehouse cabling cost in Dubai?", answer: "The main factors are the floor area and roof height, the number of devices and zone cabinets, the containment and protection needed, fiber links to other buildings or the yard, and any night or weekend work. We price after a site survey and send an itemized quotation." },
   ],
 };
 
@@ -183,22 +183,22 @@ const contactData: ContactSectionData = {
   image: warehouseAssetPlaceholders.survey,
   mobileImage: warehouseAssetPlaceholders.surveyMobile,
   imageAlt: "Warehouse cabling site survey",
-  tag: "Request a site walk",
+  tag: "Request a Site Survey",
   heading: "Tell Us About Your Warehouse.\nWe Will Plan Every Zone.",
   description: "A floor plan or racking layout helps, but it is not required. A few details are enough to get started.",
   steps: [
-    ["We review your requirement", "An engineer looks at your details and any plans you share."],
-    ["Site walk", "We check racking, roof height, docks, cold rooms and the yard."],
-    ["Itemized quotation", "You receive a quote by zone and a proposed program."],
+    ["We Review Your Requirement", "An engineer looks at your details and any plans you share."],
+    ["Site Survey", "We check racking, roof height, docks, cold rooms and the yard."],
+    ["Itemized Quotation", "You receive a quote by zone and a proposed program."],
   ],
   phone: siteContact.phone,
   phoneHref: siteContact.phoneHref,
   formTitle: "What do you need?",
-  formSubtitle: "Let's discuss your IT support needs",
+  formSubtitle: "Let's discuss your warehouse cabling needs",
   messageLabel: "Tell us more",
-  messagePlaceholder: "Timeline, fit-out stage, number of floors",
+  messagePlaceholder: "Floor area, roof height, number of docks, timeline",
   uploadLabel: "Floor plan",
-  submitText: "Send Inquiry",
+  submitText: "Submit request",
   submitHref: "mailto:hello@gs-it.ae?subject=Warehouse%20cabling%20survey",
   formFields: [
     { label: "Name*", type: "text" },
@@ -234,9 +234,9 @@ export const warehouseCablingData = {
     services: overviewServices,
     outcomesLabel: "What this means for you",
     outcomes: [
-      { title: "Scanners stay connected", description: "Every aisle and dock is in reach of a cabled access point." },
-      { title: "Built for the building", description: "Cabling chosen and routed for heat, dust, cold rooms and forklifts." },
-      { title: "Ready for the next phase", description: "Spare capacity in cabinets and trays for more racking, doors and devices." },
+      { title: "Cabling Ready for Scanners", description: "Access points are cabled for the aisles and docks where your team scans." },
+      { title: "Suited to Your Building", description: "Cabling chosen and routed for heat, dust, cold rooms and forklifts." },
+      { title: "Ready for Expansion", description: "Spare capacity in cabinets and trays for more racking, doors and devices." },
     ],
   },
   planning: {
