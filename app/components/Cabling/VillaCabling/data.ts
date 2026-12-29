@@ -20,13 +20,13 @@ export const villaAssets = {
 };
 
 const hero: FeatureItem = {
-  tag: "Villa cabling services · Dubai",
+  tag: "Residential Network Infrastructure · Dubai & UAE",
   heading: "Villa Cabling in Dubai",
   highlightLast: 2,
   subheading:
-    "Strong Wi-Fi, TV and cameras in every room, with no cables on show.",
+    "Wi-Fi and TV points for every room, and security cameras around your villa.",
   description:
-    "GS IT cables your home network from one tidy cabinet to every room, every floor and the gate outside. In new villas we cable before the walls close. In lived-in homes we work room by room.",
+    "GS IT provides villa cabling for new and lived-in homes across the UAE. We connect each floor, the garden, the gate and the majlis to one network cabinet.",
   backgroundImage: villaAssets.heroDesktop,
   backgroundImageAlt: "Modern white villa with floor-to-ceiling windows and a landscaped entrance in Dubai",
   mobbanner: villaAssets.heroMobile,
@@ -38,19 +38,19 @@ const hero: FeatureItem = {
   ],
   buttons: [
     {
-      text: "Book a walk-through",
+      text: "See what we install",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "#request",
+      href: "#what-we-install",
       hideUrl: true,
     },
     {
-      text: "See what we install",
+      text: "Book a site survey",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "#what-we-install",
+      href: "#request",
       hideUrl: true,
     },
   ],
@@ -58,7 +58,7 @@ const hero: FeatureItem = {
 
 const overviewHeader: SectionHeaderData = {
   tag: "What we provide",
-  heading: "Villa Cabling Services\nfor Every Room and Floor",
+  heading: "Villa Cabling Services\nfor Every Room & Floor",
   highlightLast: 5,
   subhead:
     "One planned network for internet, Wi-Fi, TV and security, instead of separate cables added over the years.",
@@ -66,42 +66,42 @@ const overviewHeader: SectionHeaderData = {
 
 const overviewServices = [
   {
-    title: "Network cabinet",
+    title: "Network Cabinet",
     description: "One tidy cabinet for the router, switch and patch panels.",
   },
   {
-    title: "Ceiling Wi-Fi on every floor",
-    description: "Cables to access points, so each floor gets strong Wi-Fi.",
+    title: "Ceiling Wi-Fi on Every Floor",
+    description: "Cables for an access point in the ceiling of each floor.",
   },
   {
-    title: "Cameras, gate and intercom",
+    title: "Cameras, Gate & Intercom",
     description: "Cables to cameras, the gate intercom and the front door.",
   },
   {
-    title: "Data points in every room",
+    title: "Data Points in Every Room",
     description: "Wired points for TVs, desks, consoles and smart devices.",
   },
   {
-    title: "TV points",
+    title: "TV Points",
     description: "Satellite coax and a network point at each TV wall.",
   },
   {
-    title: "Outdoor and annex links",
+    title: "Outdoor & Annex Links",
     description: "Runs to the garden, majlis, maid's room and annex.",
   },
 ];
 const overviewOutcomes = [
   {
-    title: "Wi-Fi in every room",
-    description: "Upstairs bedrooms get the same speed as the living room.",
+    title: "Wi-Fi on Every Floor",
+    description: "Upstairs bedrooms no longer depend on a weak signal from the ground floor.",
   },
   {
-    title: "Nothing on show",
+    title: "Hidden Cabling",
     description:
-      "Cables hidden in walls and ceilings, finished with neat faceplates.",
+      "Cables run inside walls and ceilings where possible, with matching faceplates.",
   },
   {
-    title: "Ready for later",
+    title: "Ready for New Devices",
     description: "Spare points and cabinet space for new devices and upgrades.",
   },
 ];
@@ -118,7 +118,7 @@ const plans = [
   {
     name: "New build or fit-out",
     sectionLabel: "How we work",
-    stage: "Before plastering",
+    stage: "Before Plastering",
     note: "the easiest and lowest-cost time",
     steps: [
       "Conduits and back boxes fixed at first fix",
@@ -130,7 +130,7 @@ const plans = [
   {
     name: "Lived-in villa",
     sectionLabel: "How we work",
-    stage: "Room by room",
+    stage: "Room by Room",
     note: "while your family lives at home",
     steps: [
       "Hidden routes through ceilings and existing conduits",
@@ -151,39 +151,39 @@ const problemsHeader: SectionHeaderData = {
 
 const problems = [
   {
-    problem: "Weak Wi-Fi upstairs",
+    problem: "Weak Wi-Fi Upstairs",
     solution:
-      "A cabled ceiling access point on each floor, running at full internet speed.",
+      "A cabled access point in the ceiling of each floor, with no repeater in between.",
   },
   {
-    problem: "No signal in the majlis or annex",
+    problem: "No Signal in the Majlis or Annex",
     solution:
       "A buried cable run from the main villa, with its own access point.",
   },
   {
-    problem: "Router and cables on show",
+    problem: "Visible Router & Cables",
     solution:
       "Equipment moved to a cabinet in the utility room, with the cables hidden.",
   },
   {
-    problem: "TV streaming keeps buffering",
+    problem: "TV Streaming Keeps Buffering",
     solution:
       "A wired network point behind each TV, next to the satellite point.",
   },
   {
-    problem: "Cameras or gate intercom drop out",
+    problem: "Cameras or Gate Intercom Drop Out",
     solution:
       "Outdoor-rated cables back to the cabinet, powered over the network (PoE).",
   },
   {
-    problem: "Nobody knows which cable is which",
+    problem: "Old Cables Without Labels",
     solution: "Old cables traced, labeled and recorded on a floor plan.",
   },
 ];
 
 const standardsHeader: SectionHeaderData = {
   tag: "Installation standards",
-  heading: "Made for Concrete,\nHeat and Long Runs",
+  heading: "Made for Concrete,\nHeat & Long Distances",
   highlightLast: 4,
   subhead:
     "Dubai villas have thick concrete floors, hot roofs and long distances to the gate.\n We plan around each one.",
@@ -192,25 +192,25 @@ const standardsHeader: SectionHeaderData = {
 const standards = [
   {
     icon: "PanelsTopLeft",
-    title: "Concrete floors and walls",
+    title: "Concrete Floors & Walls",
     description:
       "They block Wi-Fi, so each floor gets its own cabled access point instead of a repeater.",
   },
   {
     icon: "Sun",
-    title: "Heat and sun",
+    title: "Heat & Sun",
     description:
       "Outdoor-rated cable in conduit on roofs, external walls and in the garden.",
   },
   {
     icon: "Route",
-    title: "Runs across the plot",
+    title: "Cables Across the Plot",
     description:
       "Buried conduit to the gate, majlis and annex, with room for future cables.",
   },
   {
     icon: "Cable",
-    title: "Power and data apart",
+    title: "Separate Power & Data",
     description:
       "Separate routes from power cables, so the network stays reliable.",
   },
@@ -218,7 +218,7 @@ const standards = [
 
 const deliveryHeader: SectionHeaderData = {
   tag: "How we deliver",
-  heading: "From Walk-Through\nto Working Network",
+  heading: "From Site Survey\nto Working Network",
   highlightLast: 3,
   subhead:
     "Five clear steps, with your approval before any route is cut or any cable is pulled.",
@@ -226,25 +226,25 @@ const deliveryHeader: SectionHeaderData = {
 
 const deliverySteps = [
   {
-    title: "Walk-through",
+    title: "Site Survey",
     description:
       "We check plans, ceilings, conduits and how you use each room.",
   },
   {
-    title: "Point plan & quote",
+    title: "Point Plan & Quote",
     description: "A room-by-room plan of every point, with an itemized quote.",
   },
   {
-    title: "Routes",
+    title: "Cable Routes",
     description:
       "Conduits fixed in new builds, or hidden routes found in finished rooms.",
   },
   {
-    title: "Cable & finish",
+    title: "Cabling & Finishing",
     description: "Cables pulled, faceplates fitted and the cabinet dressed.",
   },
   {
-    title: "Test & hand over",
+    title: "Test & Hand Over",
     description: "Every point tested, labeled and marked on your floor plan.",
   },
 ];
@@ -278,27 +278,27 @@ const pricing: PricingSectionData = {
     heading: "What Affects the Price\nof Villa Cabling?",
     highlightLast: 3,
     subhead:
-      "We price after a walk-through. The quotation lists points, cable, routes and labor separately, so you can see what each part costs.",
+      "We price after a site survey. The quotation lists points, cable, routes and labor separately, so you can see what each part costs.",
   },
   factors: [
     [
       "01",
-      "Number of points",
+      "Number of Points",
       "Data, TV, Wi-Fi and camera points across all floors.",
     ],
     [
       "02",
-      "New build or lived in",
+      "New Build or Lived-In Villa",
       "Open walls are quicker than finding hidden routes in finished rooms.",
     ],
     [
       "03",
-      "Outdoor runs",
+      "Outdoor Cabling",
       "Distance to the gate, garden, majlis or annex, and any digging.",
     ],
     [
       "04",
-      "Cabinet and equipment",
+      "Cabinet & Equipment",
       "Whether we also supply the cabinet, switch and access points.",
     ],
   ],
@@ -361,22 +361,22 @@ const relatedServices: RelatedServicesSectionData = {
     afterLink: ". These services are often planned alongside it.",
   },
   services: [
-    ["Wi-Fi", "Wi-Fi cabling", "Ceiling access points cabled and set up.", "/wifi-cabling"],
+    ["Wi-Fi", "Wi-Fi Cabling", "Cabling for ceiling access points on each floor.", "/wifi-cabling"],
     [
       "Security",
-      "CCTV cabling",
+      "CCTV Cabling",
       "Cameras around the villa, cabled to a recorder.",
       "/cctv-cabling",
     ],
     [
       "Entertainment",
-      "Audio/video cabling",
+      "Audio Video Cabling",
       "Cabling for TVs, home cinema and speakers.",
       "/audio-video-cabling",
     ],
     [
       "Clean-ups",
-      "Cable rearrangement",
+      "Cable Rearrangement",
       "Messy cabinets re-dressed, labeled and fixed.",
       "/cable-rearrangement-issue-fixing-and-maintenance",
     ],
@@ -386,8 +386,8 @@ const relatedServices: RelatedServicesSectionData = {
 const faq = {
   faqHeaderData: {
     tag: "FAQs",
-    heading: "Villa Cabling Questions",
-    highlightLast: 2,
+    heading: "Frequently Asked Questions\non Villa Cabling Services",
+    highlightLast: 4,
   },
   variant: "default" as const,
   numberOfListLeft: 5,
@@ -443,7 +443,7 @@ const faq = {
     {
       question: "How much does villa cabling cost?",
       answer:
-        "It depends on the number of points, whether the villa is a new build or lived in, the length of outdoor runs and whether we also supply the cabinet and network equipment. We price after a walk-through, and the quotation lists points, cable, routes and labor separately.",
+        "It depends on the number of points, whether the villa is a new build or lived in, the length of outdoor runs and whether we also supply the cabinet and network equipment. We price after a site survey, and the quotation lists points, cable, routes and labor separately.",
     },
   ],
 };
@@ -452,32 +452,32 @@ const contact: ContactSectionData = {
   image: villaAssets.contact,
   mobileImage: villaAssets.contactMobile,
   imageAlt: "Villa exterior in a Dubai residential community",
-  tag: "Book a walk-through",
+  tag: "Book a Site Survey",
   heading: "Tell Us About Your Villa.\nWe Will Plan Every Room.",
   description:
     "Floor plans help, but they are not required. A few details are enough to get started.",
   steps: [
     [
-      "We review your details",
+      "We Review Your Details",
       "An engineer looks at your villa type, rooms and any floor plans.",
     ],
     [
-      "Walk-through",
+      "Site Survey",
       "We visit to check ceilings, conduits and where each point should go.",
     ],
     [
-      "Point plan and quote",
+      "Point Plan & Quote",
       "You receive a room-by-room plan and an itemized quotation.",
     ],
   ],
   phone: contactData.phone,
   phoneHref: contactData.phoneHref,
   formTitle: "What do you need?",
-  formSubtitle: "Let's discuss your IT support needs",
+  formSubtitle: "Let's discuss your villa cabling needs",
   messageLabel: "Tell us more",
   messagePlaceholder: "",
   uploadLabel: "Villa floor plan",
-  submitText: "Send inquiry",
+  submitText: "Submit request",
   submitHref: "mailto:hello@gs-it.ae?subject=Villa%20cabling%20walk-through",
   formFields: [
     { label: "Name*", type: "text" },

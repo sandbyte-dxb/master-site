@@ -43,7 +43,7 @@ export default function OfficePlanningSection({ data }: { data: OfficePlanningDa
               </table>
             </div>
             <p className="mt-4 lg:mt-6 text-[16px] lg:text-[18px] leading-6 text-paragraph">
-              <span className="text-primary">{data.footnoteLead}</span>
+              {data.footnoteLead && <span className="text-primary">{data.footnoteLead}</span>}
               {data.footnote}
             </p>
           </div>

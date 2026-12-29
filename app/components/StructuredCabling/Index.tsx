@@ -9,22 +9,25 @@ import ReportCardSection from "@/app/components/common/Sections/ReportCardSectio
 import IconCardsFeatured from "@/app/components/common/Sections/IconCardsFeatured";
 import WhyStatsGrid from "@/app/components/common/Sections/WhyStatsGrid";
 import GroupedCards from "@/app/components/common/Sections/GroupedCards";
-import FooterCta from "@/app/components/common/Banner/FooterCta"; 
+import ContactSection from "@/app/components/CablingServicePage/Sections/ContactSection";
 import TechPartners from "@/app/components/common/PartnersSlider";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 import { TrustedbyData } from "@/app/components/common/data";
-import { bannerData, whatIsCablingData, servicesProvideData, upgradeMilestonesData, cableChoiceData, qualityVerifyData, handoverData, whyChooseData, pricingFactorsData, cablingTypesData, ctaBannerData, partnersData, logoData, faqHeaderData } from "./data";
+import { bannerData, whatIsCablingData, servicesProvideData, upgradeMilestonesData, cableChoiceData, qualityVerifyData, handoverData, whyChooseData, pricingFactorsData, cablingTypesData, contactSectionData, partnersData, logoData, faqHeaderData } from "./data";
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} useMobbannerAlt classpointdes="lg:max-w-[205px] 2xl:max-w-[206px]"  descstyle="max-w-[62ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[130px]'} />
+      <BannerMain bannerData={bannerData} classpointdes="lg:max-w-[205px] 2xl:max-w-[206px]"  descstyle="max-w-[62ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[130px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <WhatIsCabling data={whatIsCablingData} variant={'subtitle'} subtitleClass="max-w-[133ch]" />
       <BenefitGrid data={servicesProvideData} variant={"defaultBorder"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" />
       
-      <GroupedCards data={cablingTypesData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
+      {/* "Our cabling solutions" in the banner links here */}
+      <div id="cabling-types" className="scroll-mt-8">
+        <GroupedCards data={cablingTypesData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
+      </div>
       <NumberedReasons data={upgradeMilestonesData} variant={"subtitle"} subtitleClass="max-w-[60ch]" />
-      {/* "Compare cable types" in the banner links here */}
+      {/* Cat6 / Cat6A / fiber comparison (#cable-types) */}
       <div id="cable-types" className="scroll-mt-8">
         <OptionTabsCard data={cableChoiceData} renderAllPanels variant={"subtitle"} subtitleClass="max-w-[60ch]" />
       </div>
@@ -35,10 +38,10 @@ const Index = () => {
     
       <WhyStatsGrid data={pricingFactorsData} variant={"subtitle"} subtitleClass="max-w-[60ch]" />
        <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
-      {/* Target of the "#contact" buttons (banner, upgrade, pricing) */}
+      {/* Target of the "#contact" buttons (banner, upgrade, pricing): the closing section with the site survey form */}
       <div id="contact" className="scroll-mt-8">
-        <FooterCta data={ctaBannerData} descclass="max-w-[62ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135px]" />
-      </div> 
+        <ContactSection data={contactSectionData} mobileImageHeight={340} tabletOverlay />
+      </div>
        
     </>
   );

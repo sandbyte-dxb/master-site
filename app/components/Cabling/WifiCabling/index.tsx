@@ -4,7 +4,7 @@ import FaqSection from "@/app/components/common/Faq/FaqSection";
 import CablingReferenceTable from "@/app/components/CablingServicePage/Sections/CablingReferenceTable";
 import RelatedServicesMap from "@/app/components/CablingServicePage/Sections/RelatedServicesMap";
 import Testimonials from "@/app/components/common/Testimonials";
-import LayoutRequestCTA from "@/app/components/CablingServicePage/Sections/LayoutRequestCTA";
+import ContactSection from "@/app/components/CablingServicePage/Sections/ContactSection";
 import WifiIntro from "./sections/WifiIntro";
 import WifiScope from "./sections/WifiScope";
 import WifiZoneLayout from "./sections/WifiZoneLayout";
@@ -40,7 +40,7 @@ export default function WifiCabling() {
       <RelatedServicesMap data={data.relatedServices} />
       <Testimonials data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />
       <FaqSection {...data.faq} />
-      <LayoutRequestCTA data={data.contact} mobileImageHeight={340} />
+      <ContactSection data={data.contact} mobileImageHeight={340} />
     </>
   );
 }

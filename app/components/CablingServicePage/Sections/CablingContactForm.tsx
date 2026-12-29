@@ -123,7 +123,7 @@ export default function CablingContactForm({ data }: { data: ContactSectionData 
           placeholder={data.messagePlaceholder}
           rows={3}
           maxLength={5000}
-          className="mt-2 h-[76px] w-full resize-none rounded-xl border border-[#D3D3D3] bg-[#F8F9FB] p-3 text-[16px] outline-none focus:border-primary"
+          className={`mt-2 h-[76px] ${data.tallMessageOnPhones ? "max-sm:h-[calc(3lh+26px)] " : ""}w-full resize-none rounded-xl border border-[#D3D3D3] bg-[#F8F9FB] p-3 text-[16px] outline-none focus:border-primary`}
         />
       </label>
       <div className="relative mt-4 block text-[16px] leading-6 text-paragraph">

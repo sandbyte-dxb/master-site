@@ -24,19 +24,19 @@ const arrowIcon = "/assets/images/icons/fullarrow.svg";
 
 /* ───────────── Hero ───────────── */
 export const heroData: HeroData = {
-  tag: "Fiber optic splicing · Dubai",
+  tag: "Fiber Backbone & Testing · Dubai & UAE",
   heading: "Fiber Optic Splicing in Dubai",
   highlightLast: 2,
   bannercta: "Low-loss fiber joints for buildings, campuses and data rooms.",
   description:
-    "GS IT fusion splices, terminates and tests the fiber that links your floors, buildings and data rooms, so every link is proven before it goes live.",
+    "GS IT provides fiber optic splicing for offices, warehouses and data centers across the UAE. We join, repair and test the fiber between your floors and buildings.",
   backgroundImage: fiberSplicingAssets.heroDesktop,
   backgroundImageAlt: "Fiber cleaver holding a stripped optical fiber, with a yellow fiber cable on a steel bench",
   mobbanner: fiberSplicingAssets.heroMobile,
   keypoints: ["Fusion splicing", "Termination", "Extending and rerouting", "Loss and OTDR testing"],
   buttons: [
-    { text: "Request splicing", icon: arrowIcon, bgButton: "bg-primary", dark: true, href: "#request", hideUrl: true },
-    { text: "See our services", icon: arrowIcon, bgButton: "bg-white", dark: false, href: "#services", hideUrl: true },
+    { text: "See our services", icon: arrowIcon, bgButton: "bg-primary", dark: true, href: "#services", hideUrl: true },
+    { text: "Book a site survey", icon: arrowIcon, bgButton: "bg-white", dark: false, href: "#request", hideUrl: true },
   ],
 };
 
@@ -44,17 +44,17 @@ export const heroData: HeroData = {
 export const services = {
   header: {
     tag: "Our fiber services",
-    heading: "Fiber Splicing Services,\n From Joint to Test Report",
-    highlightLast: 5,
+    heading: "Fiber Splicing, Termination\n& Testing Services",
+    highlightLast: 3,
     subhead:
-      "For fiber you own: risers, links between floors and buildings, warehouse and campus sites, and data rooms.",
+      "We work on private fiber inside and between your buildings. Fiber that belongs to a telecom operator stays with the operator.",
   } satisfies SectionHeaderData,
   jobsLabel: "Typical jobs",
   services: [
     {
       image: fiberSplicingAssets.services.fusion,
       imageAlt: "Technician splicing two fibers in a fusion splicer, with an OTDR on the bench beside it",
-      title: "Fusion splicing",
+      title: "Fusion Splicing",
       description: "Fibers welded together with an arc for the lowest possible loss.",
       jobs: ["New backbone and riser links", "Links between buildings", "Pigtails onto patch panels"],
     },
@@ -68,14 +68,14 @@ export const services = {
     {
       image: fiberSplicingAssets.services.testing,
       imageAlt: "Technician holding a fiber test meter connected to a patch cord in a cabinet",
-      title: "Loss and OTDR testing",
+      title: "Loss & OTDR Testing",
       description: "Loss tests and OTDR traces that prove each fiber meets its budget.",
       jobs: ["Handover of new fiber", "Checking an existing link", "Checks before a speed upgrade"],
     },
     {
       image: fiberSplicingAssets.services.extending,
       imageAlt: "Technician connecting a fiber patch cord to an OTDR beside a fusion splicer on site",
-      title: "Extending and rerouting",
+      title: "Extending & Rerouting",
       description: "New cable spliced onto an existing link, then tested end to end.",
       jobs: [
         "Moving a rack or comms room",
@@ -100,23 +100,23 @@ export const benefits = {
   items: [
     {
       number: "01",
-      title: "Full speed on every link",
-      description: "Low-loss joints leave more margin for 10G and faster network equipment.",
+      title: "More Margin for Fast Links",
+      description: "Low signal loss leaves more room for 10G and faster equipment.",
     },
     {
       number: "02",
-      title: "Fewer weak points",
+      title: "Fewer Weak Points",
       description: "One fused joint replaces extra connectors and patch cords along the route.",
     },
     {
       number: "03",
-      title: "Joints that stay put",
+      title: "Protected Joints",
       description: "Sleeved splices in closed trays are not disturbed by moves or cleaning.",
     },
     {
       number: "04",
-      title: "Easy to change later",
-      description: "Trays reopen to add, move or reroute fibers without new cable runs.",
+      title: "Easy Changes Later",
+      description: "The trays can be reopened to connect spare fibers or reroute a link.",
     },
   ],
 };
@@ -138,35 +138,35 @@ export const processSteps = {
   steps: [
     {
       number: "01",
-      title: "Site survey",
+      title: "Site Survey",
       description: "We check the route, the patch panels and where each splice will sit.",
     },
     {
       number: "02",
-      title: "Plan and quote",
+      title: "Plan & Quote",
       description: "Fiber count, splice locations and panel layout, with an itemized quote.",
     },
     {
       number: "03",
-      title: "Prepare cable and panels",
+      title: "Prepare Cable & Panels",
       description:
         "Cable dressed into the panels and splice trays, with the jacket and buffer tubes removed.",
     },
     {
       number: "04",
-      title: "Fusion splice",
+      title: "Fusion Splicing",
       description:
         "Each fiber spliced, sleeved and checked against the splicer’s loss reading. A joint that reads high is redone.",
       chips: ["Strip", "Clean", "Cleave", "Fuse", "Sleeve"],
     },
     {
       number: "05",
-      title: "Test every fiber",
+      title: "Test Every Fiber",
       description: "Loss measured on each fiber, with OTDR traces where requested.",
     },
     {
       number: "06",
-      title: "Label and hand over",
+      title: "Label & Hand Over",
       description: "Ports labeled at both ends, with the test results for every fiber.",
     },
   ],
@@ -185,21 +185,21 @@ export const splicePoints = {
     { text: "Request splicing", href: "#request", primary: true, hideUrl: true },
     { text: siteContact.phone, href: siteContact.phoneHref },
   ],
-  listTitle: "Three places we splice",
+  listTitle: "Splice Locations",
   points: [
     {
       number: "01",
-      title: "In the patch panel",
+      title: "In the Patch Panel",
       description: "Cable fibers spliced to pigtails in a splice tray, giving each fiber a connector.",
     },
     {
       number: "02",
-      title: "In a joint enclosure",
+      title: "In a Joint Enclosure",
       description: "Two cables joined inside a sealed closure, along a riser or between buildings.",
     },
     {
       number: "03",
-      title: "On an existing link",
+      title: "On an Existing Link",
       description: "New cable spliced onto existing fiber to extend, reroute or add a building.",
     },
   ],
@@ -215,10 +215,10 @@ export const priceHeader = {
 };
 
 export const priceFactors = [
-  ["01", "Fibers and splices", "How many fibers and joints the job needs."],
-  ["02", "Cable and access", "Fiber type, risers, ducts, ceilings or outdoor routes."],
-  ["03", "Testing level", "Loss tests only, or loss tests with OTDR traces."],
-  ["04", "Number of locations", "Splice points in one room, or across floors and buildings."],
+  ["01", "Fibers & Splices", "How many fibers and joints the job needs."],
+  ["02", "Cable & Access", "Fiber type, risers, ducts, ceilings or outdoor routes."],
+  ["03", "Testing Level", "Loss tests only, or loss tests with OTDR traces."],
+  ["04", "Number of Locations", "Splice points in one room, or across floors and buildings."],
 ];
 
 /* ───────────── Why GS IT + reviews (shared section) ───────────── */
@@ -271,17 +271,17 @@ export const relatedHeader = {
 
 export const relatedServices = [
   // [category, title, description, page link]
-  ["Racks", "Data center cabling", "Fiber between racks, rows and rooms.", "/data-center-cabling"],
-  ["Sites", "Warehouse cabling", "Fiber to zone cabinets across large sites.", "/warehouse-cabling"],
-  ["Floors", "Office cabling", "Fiber backbones between floors and comms rooms.", "/office-cabling"],
-  ["Repairs", "Cable repair and rearrangement", "Damaged or untidy cabling fixed and re-labeled.", "/cable-rearrangement-issue-fixing-and-maintenance"],
+  ["Racks", "Data Center Cabling", "Fiber between racks, rows and rooms.", "/data-center-cabling"],
+  ["Sites", "Warehouse Cabling", "Fiber to zone cabinets across large sites.", "/warehouse-cabling"],
+  ["Floors", "Office Cabling", "Fiber backbones between floors and comms rooms.", "/office-cabling"],
+  ["Repairs", "Cable Rearrangement & Repair", "Damaged or untidy cabling fixed and re-labeled.", "/cable-rearrangement-issue-fixing-and-maintenance"],
 ];
 
 /* ───────────── FAQs (answers from html/optic-fiber-splicing_4.html) ───────────── */
 export const faqHeader = {
   tag: "FAQs",
-  heading: "Fiber Splicing Questions",
-  highlightLast: 3,
+  heading: "Frequently Asked Questions\non Fiber Optic Splicing Services",
+  highlightLast: 5,
 };
 
 export const faqs = [
@@ -322,7 +322,7 @@ export const faqs = [
     links: [{ text: "data rooms", href: "/data-center-cabling" }],
   },
   {
-    question: "Can you splice fiber that belongs to e& or du?",
+    question: "Can you splice fiber that belongs to Etisalat or du?",
     answer:
       "No. Fiber owned by a telecom operator is maintained by that operator, up to the termination point in your building. GS IT works on your own fiber: risers, links between floors and buildings, campus and warehouse sites, and data rooms.",
     links: [{ text: "warehouse sites", href: "/warehouse-cabling" }],
@@ -353,18 +353,18 @@ export const contactData = {
   heading: "Tell Us About Your Fiber.\nWe Will Splice and Test It.",
   description: "A route description or drawing helps, but it is not required.",
   steps: [
-    ["We review your details", "An engineer checks the route, fiber type and number of fibers."],
-    ["Site check", "We inspect the route, splice points and existing panels."],
-    ["Quotation and schedule", "You receive an itemized quote and a time to do the work."],
+    ["We Review Your Details", "An engineer checks the route, fiber type and number of fibers."],
+    ["Site Survey", "We inspect the route, splice points and existing panels."],
+    ["Quotation & Schedule", "You receive an itemized quote and a time to do the work."],
   ],
   callLabel: "",
   phone: siteContact.phone,
   phoneHref: siteContact.phoneHref,
   formTitle: "What do you need?",
-  formSubtitle: "Let's discuss your IT support needs",
+  formSubtitle: "Let's discuss your fiber splicing needs",
   messageLabel: "Tell us more",
-  messagePlaceholder: "Timeline, fit-out stage, number of floors",
-  uploadLabel: "Floor plan",
-  submitText: "Send inquiry",
+  messagePlaceholder: "Number of fibers, fiber type, indoor or outdoor route",
+  uploadLabel: "Route drawing or floor plan",
+  submitText: "Submit request",
   submitHref: "mailto:hello@gs-it.ae?subject=Fiber%20splicing%20request",
 };
