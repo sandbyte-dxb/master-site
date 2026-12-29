@@ -126,7 +126,7 @@ export const page: MicrosoftPageData = {
             dim: "After the switch",
             text: [
               "Our team helps users with Outlook, OneDrive and Teams on the first working days.",
-              "Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+              "Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
             ],
           },
         ],

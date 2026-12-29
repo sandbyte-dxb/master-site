@@ -257,7 +257,7 @@ export const page: MicrosoftPageContent = {
         tag: "How we deliver",
         heading: "Rolled out in stages\nyour team can absorb",
         highlightLast: 4,
-        subhead: "We set up access first, then switch on and test the agents with your team. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        subhead: "We set up access first, then switch on and test the agents with your team. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
         data: [
           {
             title: "Check",

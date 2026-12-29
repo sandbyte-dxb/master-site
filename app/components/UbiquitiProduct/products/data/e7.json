@@ -709,7 +709,7 @@
       },
       {
         "question": "Can GS IT maintain the E7 after installation?",
-        "answer": "GS IT offers an optional annual maintenance contract covering firmware updates, user queries, fault resolution and a 10-minute remote response on critical issues. While units are under manufacturer warranty, GS IT also manages claims and replacements with Ubiquiti."
+        "answer": "GS IT offers an optional annual maintenance contract covering firmware updates, user queries, fault resolution and a 0–10 minute remote response on all priorities. While units are under manufacturer warranty, GS IT also manages claims and replacements with Ubiquiti."
       }
     ]
   },

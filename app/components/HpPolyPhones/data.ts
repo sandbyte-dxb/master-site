@@ -198,7 +198,7 @@ export const procedureData = {
     { title: "Compatibility check", text: "Model and firmware checked against your IP PBX, cloud platform or Teams." },
     { title: "Proposal", text: "Phone per role, accessories, scope and timeline. Ordering starts on your approval." },
     { title: "Provisioning and install", text: "Bulk provisioning, PoE and network checks, then desk-side installation." },
-    { title: "Handover and support", text: "User walkthrough, then a 10-minute remote response on critical issues for IT AMC clients." },
+    { title: "Handover and support", text: "User walkthrough, then a 0–10 minute remote response on all priorities for IT AMC clients." },
   ],
 };
 

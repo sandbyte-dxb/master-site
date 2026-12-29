@@ -507,8 +507,9 @@ export const intercomSystems: CyberSolutionPage = {
           text: "Intercoms can be included in our annual maintenance contract.",
           buttons: [
             { text: "Book a site survey", href: FORM, hideUrl: true },
-            { text: "See maintenance contracts", href: "/it-amc-dubai", outline: true },
+            { text: "See maintenance contracts", shortText: "See contracts", href: "/it-amc-dubai", outline: true },
           ],
+          fitButtons: true, // phones: the long label swaps to its shortText instead of wrapping
         },
       ],
     },

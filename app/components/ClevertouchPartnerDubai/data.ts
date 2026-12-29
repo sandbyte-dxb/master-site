@@ -262,7 +262,7 @@ export const faqHeaderData = {
     {
       question: "What does the Annual Maintenance Contract include?",
       answer:
-        "The AMC covers firmware updates, user queries and fault resolution, with a 10-minute remote response on critical issues. It is optional. Licence and warranty tracking, renewals and warranty claims are part of our standard service.",
+        "The AMC covers firmware updates, user queries and fault resolution, with a 0–10 minute remote response on all priorities. It is optional. Licence and warranty tracking, renewals and warranty claims are part of our standard service.",
     },
   ],
 };

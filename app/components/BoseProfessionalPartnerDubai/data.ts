@@ -179,7 +179,7 @@ export const servicesData = {
     {
       icon: "Headphones",
       title: "Support after go-live",
-      description: "Firmware updates, remote monitoring, user handover and a 10-minute remote response on critical issues for clients on a support agreement.",
+      description: "Firmware updates, remote monitoring, user handover and a 0–10 minute remote response on all priorities for clients on a support agreement.",
     },
   ],
 };

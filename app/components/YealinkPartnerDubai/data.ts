@@ -257,7 +257,7 @@ export const faqHeaderData = {
     {
       question: "Is ongoing support included?",
       answer:
-        "Not by default. Ongoing support is available under an optional Annual Maintenance Contract (AMC). It covers firmware updates, user queries and fault resolution, with a 10-minute remote response on critical issues. AMC clients also get license and warranty tracking, with renewals handled for them.",
+        "Not by default. Ongoing support is available under an optional Annual Maintenance Contract (AMC). It covers firmware updates, user queries and fault resolution, with a 0–10 minute remote response on all priorities. AMC clients also get license and warranty tracking, with renewals handled for them.",
     },
   ],
 };

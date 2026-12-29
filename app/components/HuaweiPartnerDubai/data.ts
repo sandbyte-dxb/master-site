@@ -197,7 +197,7 @@ export const servicesData = {
     { icon: "Search", title: "Survey and design", description: "We review your sites, users, data volumes and meeting rooms, then design the network, storage and room setup to match." },
     { icon: "Package", title: "Genuine supply", description: "Genuine Huawei products with manufacturer warranty, supplied through authorized channels in the UAE." },
     { icon: "Wrench", title: "Deployment and migration", description: "Our engineers install and configure switching, Wi-Fi and storage, migrate your data and set up IdeaHub boards in your rooms." },
-    { icon: "Headphones", title: "Training and support", description: "User training for IdeaHub, then monitoring, updates and on-site help. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues." },
+    { icon: "Headphones", title: "Training and support", description: "User training for IdeaHub, then monitoring, updates and on-site help. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities." },
   ],
 };
 

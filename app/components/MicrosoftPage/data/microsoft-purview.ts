@@ -358,7 +358,7 @@ export const page: MicrosoftPageData = {
         tag: "How we deliver",
         heading: "Rolled out in stages\nyour team can absorb",
         highlightLast: 4,
-        subhead: "Policies run in simulation mode first, so we can see what they would block. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        subhead: "Policies run in simulation mode first, so we can see what they would block. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
         data: [
           {
             title: "Discover",
