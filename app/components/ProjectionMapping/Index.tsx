@@ -2,7 +2,7 @@
 import BannerMain from "@/app/components/common/Banner/BannerMain";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import Testimonials from "../common/Testimonials";
-import FooterCta from "../common/Banner/FooterCta";
+import FooterCtaWithForm from "../common/Banner/FooterCtaWithForm";
 import OurSolutions from "../common/ServicesCard";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 import Overview from "../common/Boxgrid/GridwithImageCard";
@@ -27,13 +27,13 @@ const Index = () => {
       <DeploymentWorkflow approachData={postdevelopmentData} variant={'subtitle'} subtitleClass="max-w-[240ch]" gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3   2xl:!gap-x-7.5   " />
       <Application data={IndustriesHeaderData} variant={'subtitle'} subtitleClass="max-w-[134ch]" />
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} />
-      <FooterCta data={recomData} descclass="max-w-[70ch]" sectionspace="pt-[calc((100vw-32px)*0.912+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[182.5px]" />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
-
-
-
+      {/* The hero's "Book a consultation" button scrolls here (#contact) */}
+      <div id="contact" className="scroll-mt-8">
+        <FooterCtaWithForm data={recomData} form={recomData.form} mobileImageHeight={340} formKey="it_amc_footer_callback" floatingErrors tabletOverlay whiterForm descclass="max-w-[70ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[182.5px]" />
+      </div>
     </>
   );
 };

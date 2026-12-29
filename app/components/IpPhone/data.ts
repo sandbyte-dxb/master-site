@@ -282,8 +282,7 @@ export const faqHeaderData = {
   },  
   {
     question: "What are the business benefits of IP telephony? ",
-    answer: "GS IT's IP phones for business deliver multiple advantages: reduced communication costs by removing traditional phone line and long-distance charges, advanced capabilities like group calling, call forwarding, and voicemail-to-email, improved team collaboration through unified communications platforms, scalability to add users and services as the business grows, and IVR with detailed call logging to improve customer service. These benefits apply equally to a large corporate IP phone system for business and to IP phones for small business deployments. ",
-    links: [{ text: "IVR with detailed call logging", href: "/call-center-solutions" }],
+    answer: "IP phones for business cut the number of phone lines you pay for, and calls between your offices over your own network carry no extra call charge. IVR sends customers to the right person, and call logs show managers how calls are handled. Staff also get group calling, call forwarding and voicemail-to-email. You can add users as you grow, whether you run a corporate IP phone system or IP phones for a small business. Your UAE telecom operator charges for calls to outside numbers.",
   },  
   {
     question: "What is the difference between IP phones and traditional landlines? ",
@@ -296,7 +295,7 @@ export const faqHeaderData = {
   },  
   {
     question: "How secure are GS IT's IP phone solutions? ",
-    answer: "GS IT uses industry-standard secure protocols for SIP and SRTP to encrypt and protect all conversations. These protocols keep business communications private while ensuring high-quality audio and video transmission over the network. ",
+    answer: "GS IT sets up encrypted calling on phones and systems that support it, which helps keep your business conversations private. During the consultation, we confirm which handsets and phone systems support encryption.",
   },  
   {
     question: "What kind of support does GS IT provide? ",
@@ -309,7 +308,7 @@ export const faqHeaderData = {
   },  
   {
     question: "How much does an IP phone system cost in Dubai?",
-    answer: "The cost depends on the number of users, the handset models, whether the IP PBX is cloud-hosted or on-premise, and the support plan. IP telephony usually costs less to run than traditional phone lines because it removes line rental and long-distance charges, and PoE handsets cut extra wiring. UC client solutions are available on subscription plans, so you can choose the bundle that fits your budget. GS IT confirms handset options and pricing after the consultation.",
+    answer: "The cost depends on the number of users, the handset models, whether the IP PBX is cloud-hosted or on-premise, and the support plan. PoE handsets need only one cable for power and data, which reduces wiring. UC client solutions are available on subscription plans. Your UAE telecom operator bills line rental and outside calls separately. GS IT confirms handset options and pricing after a free consultation.",
   },
   {
     question: "Does GS IT offer IP phone systems for small businesses?",

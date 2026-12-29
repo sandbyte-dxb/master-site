@@ -92,6 +92,8 @@ interface ctaProps {
   imageFromLg?: boolean;
   /** Opt-in: on tablet and small laptops (768-1279px), where the copy and form stack over the photo, a white overlay keeps them readable */
   tabletOverlay?: boolean;
+  /** Opt-in: a whiter form card, so its labels stay readable over a dark part of the photo (default off) */
+  whiterForm?: boolean;
 
   /** No longer used: the phone photo now always fades into the copy below it. Kept so existing pages still compile. */
   mobileImageFade?: boolean;
@@ -160,6 +162,7 @@ export default function FooterCtaWithForm({
   mobileImageFade = false,
   imageFromLg = false,
   tabletOverlay = false,
+  whiterForm = false,
   customSubmit = true,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
@@ -243,7 +246,7 @@ export default function FooterCtaWithForm({
               onSubmit={handleSubmit}
               className={plain
                 ? "w-full shrink-0 rounded-2xl border border-[#E5E7EB] bg-white p-6"
-                : "w-full xl:w-[542px] xl:max-w-[542px] shrink-0 rounded-[18px] border border-white/50 bg-white/40 p-6 shadow-[0_8px_32px_0_rgba(17,74,159,0.10)] backdrop-blur-xl"}
+                : `w-full xl:w-[542px] xl:max-w-[542px] shrink-0 rounded-[18px] border border-white/50 ${whiterForm ? "bg-white/85" : "bg-white/40"} p-6 shadow-[0_8px_32px_0_rgba(17,74,159,0.10)] backdrop-blur-xl`}
             >
               <div>
                 <FormTitle className="text-primary text-24  leading-[1.333] tracking-[-0.03em]">
