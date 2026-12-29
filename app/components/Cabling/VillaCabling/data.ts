@@ -455,11 +455,11 @@ const contact: ContactSectionData = {
   tag: "Book a Site Survey",
   heading: "Tell Us About Your Villa.\nWe Will Plan Every Room.",
   description:
-    "Floor plans help, but they are not required. A few details are enough to get started.",
+    "A few details about your home are enough to get started.",
   steps: [
     [
       "We Review Your Details",
-      "An engineer looks at your villa type, rooms and any floor plans.",
+      "An engineer looks at your villa type, rooms and number of floors.",
     ],
     [
       "Site Survey",

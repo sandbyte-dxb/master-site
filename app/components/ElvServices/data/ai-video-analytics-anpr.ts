@@ -241,39 +241,6 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
       ],
     },
     {
-      id: "quote",
-      type: "callback",
-      image: `${IMG}/ai-hero.webp`,
-      imageRatio: 0.667,
-      imageFromLg: true, // no CTA photo on phones and tablets
-      heading: "Find Out What\nYour Cameras Could Detect",
-      highlightLast: 4,
-      text: "Tell us about your gates, perimeter and existing cameras, and we’ll advise on the analytics that suit your site.",
-      ticks: ["Site Survey Before Any Quote", "Cameras Positioned for Accurate Reads", "Rules Tuned on Your Site", "AMC Support After Handover"],
-      // Hidden: the form beside this section is the only action
-      // buttons: [
-      //   { text: "Book a Site Survey", href: "#quote" },
-      //   { text: "See How We Deploy", href: "#ac-steps" },
-      // ],
-      form: {
-        title: "Request a Call Back",
-        subtitle: "Share a few details about your site, and an engineer will contact you to plan the survey or footage test.",
-        submitText: "Submit request",
-        fields: callbackFields([
-          "ANPR for gate access",
-          "Parking entry & exit tracking",
-          "Perimeter intrusion detection",
-          "Forensic video search",
-          "People counting & occupancy",
-          "Crowd & queue alerts",
-          "Loitering & left-object alerts",
-          "PPE detection on work sites",
-          "Face matching for restricted rooms",
-          "Other",
-        ]),
-      },
-    },
-    {
       id: "faq",
       type: "faq",
       head: {
@@ -320,6 +287,39 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
           answer: "Yes, GS IT supports analytics and ANPR systems after handover under an Annual Maintenance Contract (AMC). The AMC covers rule re-tuning after layout changes, plate list updates, license and firmware updates, and lens cleaning on outdoor cameras. Analytics license renewals are billed separately where the vendor charges yearly. AMC clients receive a remote response within 0–10 minutes on all priorities, and on-site response times are set in the contract.",
         },
       ],
+    },
+    {
+      id: "quote",
+      type: "callback",
+      image: `${IMG}/ai-hero.webp`,
+      imageRatio: 0.667,
+      imageFromLg: true, // no CTA photo on phones and tablets
+      heading: "Find Out What\nYour Cameras Could Detect",
+      highlightLast: 4,
+      text: "Tell us about your gates, perimeter and existing cameras, and we’ll advise on the analytics that suit your site.",
+      ticks: ["Site Survey Before Any Quote", "Cameras Positioned for Accurate Reads", "Rules Tuned on Your Site", "AMC Support After Handover"],
+      // Hidden: the form beside this section is the only action
+      // buttons: [
+      //   { text: "Book a Site Survey", href: "#quote" },
+      //   { text: "See How We Deploy", href: "#ac-steps" },
+      // ],
+      form: {
+        title: "Request a Call Back",
+        subtitle: "Share a few details about your site, and an engineer will contact you to plan the survey or footage test.",
+        submitText: "Submit request",
+        fields: callbackFields([
+          "ANPR for gate access",
+          "Parking entry & exit tracking",
+          "Perimeter intrusion detection",
+          "Forensic video search",
+          "People counting & occupancy",
+          "Crowd & queue alerts",
+          "Loitering & left-object alerts",
+          "PPE detection on work sites",
+          "Face matching for restricted rooms",
+          "Other",
+        ]),
+      },
     },
   ],
   jsonLd,

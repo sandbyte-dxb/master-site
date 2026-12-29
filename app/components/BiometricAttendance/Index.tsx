@@ -53,12 +53,12 @@ const Index = () => {
       <WhyChooseUs data={whyChooseUsData} variant={"default"} subtitleClass="lg:max-w-[32ch] xl:max-w-[65ch]" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={partnersHeaderData} variant={"default"} logo={partnerslogoData} />
+      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} />
       <FooterCta
         data={recomData}
         descclass="max-w-[52ch] 3xl:max-w-[60ch]"
         sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]"
       />
-      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} />
     </>
   );
 };

@@ -624,23 +624,23 @@ const faq = {
   ],
 };
 
-/* ───────────── Start with the layout (enquiry form) ───────────── */
+/* ───────────── Start with the site (enquiry form) ───────────── */
 // Shared ContactSection (id="request", the hero's "Book a consultation" target). No steps on this page.
 // No message placeholder or line under the form title was supplied, so both are left out.
 const contact: ContactSectionData = {
   image: cctvCablingAssets.contact,
   mobileImage: cctvCablingAssets.contactMobile,
   imageAlt: "Installer fitting a dome CCTV camera to a ceiling and plugging in its network cable",
-  tag: "Start with the layout",
-  heading: "Send Us Your Camera Layout.\nWe Will Plan Every Run to SIRA Rules.",
+  tag: "Start with the site",
+  heading: "Tell Us About Your Cameras.\nWe Will Plan Every Run to SIRA Rules.",
   // ContactSection colors exactly the last N words: 8 keeps the second line blue, as on the live page.
   highlightLast: 8,
   description:
-    "New fit-out, extra cameras or a system that failed inspection: share what you have and we will come back with a route plan and an itemized quote.",
+    "New fit-out, extra cameras or a system that failed inspection: describe the job and we will come back with a route plan and an itemized quote.",
   points: [
     "Camera count and types",
     "Recorder or CCTV room location",
-    "Security plan drawing, if approved",
+    "Security plan status, approved or pending",
     "Outdoor, car-park or lift cameras",
   ],
   steps: [],

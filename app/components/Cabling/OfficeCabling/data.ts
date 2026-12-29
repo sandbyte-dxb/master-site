@@ -479,11 +479,11 @@ const contact: ContactSectionData = {
   heading: "Tell Us About Your Office.\nWe Will Plan the Cabling.",
   highlightLast: 5,
   description:
-    "A floor plan helps, but it is not required. A few details about your office are enough to get started.",
+    "A few details about your office are enough to get started.",
   steps: [
     [
       "We review your requirement",
-      "An engineer looks at your details and any plans you share.",
+      "An engineer looks at your office size, fit-out stage and timeline.",
     ],
     [
       "Site survey, where needed",

@@ -185,24 +185,6 @@ export const queueManagementSystem: ElvPage = {
       ],
     },
     {
-      id: "ac-partners",
-      type: "partners",
-      layout: "slider",
-      head: {
-        tag: "Our partners",
-        heading: "Trusted Technology\nAlliances",
-        highlightLast: 1,
-        subhead: "We specify hardware from established vendors and match the brand to your service hall, counters and budget.",
-      },
-      logos: [
-        { src: `${IMG}/logo-bosch.webp`, alt: "Bosch logo", width: 160, height: 40 },
-        { src: `${IMG}/logo-honeywell.webp`, alt: "Honeywell logo", width: 214, height: 40 },
-        { src: `${IMG}/logo-watchnet.webp`, alt: "WatchNET Access logo", width: 179, height: 40 },
-        { src: `${IMG}/logo-bft.webp`, alt: "BFT logo", width: 55, height: 40 },
-        { src: `${IMG}/logo-fermax.webp`, alt: "Fermax logo", width: 213, height: 40 },
-      ],
-    },
-    {
       id: "why",
       type: "why",
       head: {
@@ -239,38 +221,6 @@ export const queueManagementSystem: ElvPage = {
         { kicker: KICKER, title: "Intercom Systems", text: "Audio and video door entry for buildings and villas.", href: ROUTES.intercom },
         { kicker: KICKER, title: "Visitor Management", text: "Check-in kiosks, Emirates ID reading and visitor badges.", href: ROUTES.visitor },
       ],
-    },
-    {
-      id: "quote",
-      type: "callback",
-      tag: "Get Started",
-      image: `${IMG}/qms-cta.webp`,
-      imageRatio: 0.563,
-      tabletOverlay: true, // copy and form stay readable where they stack over the photo
-      heading: "Discuss Your Queue\nManagement Requirements",
-      highlightLast: 2,
-      text: "Tell us about your services and busiest hours, and we’ll map the queue before you buy anything.",
-      ticks: ["Waiting-area survey before any quote", "Routing planned around your services", "Full trial run before launch", "AMC support after handover"],
-      // Hidden: the form beside this section is the only action
-      // buttons: [
-      //   { text: "Book a Site Survey", href: "#quote" },
-      //   { text: "See How We Deploy", href: "#ac-steps" },
-      // ],
-      form: {
-        title: "Request a Call Back",
-        subtitle: "Share a few details about your service hall, and an engineer will plan your waiting-area survey.",
-        submitText: "Submit request",
-        fields: callbackFields([
-          "Ticket kiosks",
-          "Virtual queuing (QR & SMS)",
-          "Calling displays & counter screens",
-          "Appointment check-in",
-          "Customer feedback units",
-          "Multi-branch dashboard",
-          "Queue management AMC",
-          "Other",
-        ]),
-      },
     },
     {
       id: "faq",
@@ -326,6 +276,38 @@ export const queueManagementSystem: ElvPage = {
           links: [{ text: "Annual Maintenance Contract (AMC)", href: ROUTES.itAmc }],
         },
       ],
+    },
+    {
+      id: "quote",
+      type: "callback",
+      tag: "Get Started",
+      image: `${IMG}/qms-cta.webp`,
+      imageRatio: 0.563,
+      tabletOverlay: true, // copy and form stay readable where they stack over the photo
+      heading: "Discuss Your Queue\nManagement Requirements",
+      highlightLast: 2,
+      text: "Tell us about your services and busiest hours, and we’ll map the queue before you buy anything.",
+      ticks: ["Waiting-area survey before any quote", "Routing planned around your services", "Full trial run before launch", "AMC support after handover"],
+      // Hidden: the form beside this section is the only action
+      // buttons: [
+      //   { text: "Book a Site Survey", href: "#quote" },
+      //   { text: "See How We Deploy", href: "#ac-steps" },
+      // ],
+      form: {
+        title: "Request a Call Back",
+        subtitle: "Share a few details about your service hall, and an engineer will plan your waiting-area survey.",
+        submitText: "Submit request",
+        fields: callbackFields([
+          "Ticket kiosks",
+          "Virtual queuing (QR & SMS)",
+          "Calling displays & counter screens",
+          "Appointment check-in",
+          "Customer feedback units",
+          "Multi-branch dashboard",
+          "Queue management AMC",
+          "Other",
+        ]),
+      },
     },
   ],
   jsonLd,

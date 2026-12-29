@@ -356,10 +356,10 @@ export const faqs = [
 
 export const contactData = {
   tag: "Request cabling support",
-  heading: "Send Us a Photo of the Rack.\nWe Will Tell You What It Needs.",
+  heading: "Describe the Rack or Link.\nWe Will Tell You What It Needs.",
   description: "For a fault, tell us what stopped working, where, and when it started.",
   steps: [
-    ["We Review Your Details", "An engineer looks at your description and any rack photos."],
+    ["We Review Your Details", "An engineer reads your description and decides what to check first."],
     ["Site Visit or First Test", "We check the racks, or test the link to find the fault."],
     ["Quotation & Schedule", "You receive an itemized quote and a time to do the work."],
   ],

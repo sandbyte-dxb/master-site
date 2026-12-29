@@ -72,7 +72,7 @@ export const footerData = {
       title: "ELV & Surveillance",
       links: [
         { label: "CCTV Installation", href: "/cctv-installation-and-maintenance" },
-        { label: "SIRA CCTV Solutions", href: "/cctv-solutions" },
+        { label: "SIRA CCTV Solutions", href: "/sira-approved-cctv-company-dubai" },
         { label: "Access Control", href: "/access-control-systems" },
         { label: "Biometric Attendance", href: "/biometric-attendance-solutions-dubai" },
         { label: "Intercom Systems", href: "/intercom-systems" },

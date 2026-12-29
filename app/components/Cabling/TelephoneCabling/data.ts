@@ -588,19 +588,19 @@ const faq = {
 ],
 };
 
-/* ───────────── Start with the phone list (enquiry form) ───────────── */
+/* ───────────── Start with your office (enquiry form) ───────────── */
 // Shared ContactSection (id="request", the hero's "Book a consultation" target). No steps on this page.
 // No message placeholder or line under the form title was supplied, so both are left out.
 const contact: ContactSectionData = {
   image: telephoneCablingAssets.contact,
   mobileImage: telephoneCablingAssets.contactMobile,
   imageAlt: "Network switch ports with white patch cables connected in a comms room",
-  tag: "Start with the phone list",
-  heading: "Send Us Your Floor Plan & Phone List.\nWe Will Cable Every Extension.",
+  tag: "Start with your office",
+  heading: "Tell Us About Your Phones.\nWe Will Cable Every Extension.",
   // ContactSection colors exactly the last N words: 5 keeps the second line blue, as on the live page.
   highlightLast: 5,
   description:
-    "New office, a move, more extensions or a new phone system: share what you have and we will come back with a cabling plan and an itemized quote.",
+    "New office, a move, more extensions or a new phone system: describe the job and we will come back with a cabling plan and an itemized quote.",
   points: [
     "Number of desk and meeting-room phones",
     "Comms room location",
