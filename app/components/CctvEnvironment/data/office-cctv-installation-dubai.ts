@@ -10,26 +10,27 @@ export const data: EnvPageContent = {
     "tag": "CCTV Solutions · Offices",
     "heading": "Office CCTV\n Installation in Dubai",
     "highlightLast": 3,
-    "description": "GS IT delivers customized office CCTV designed around the security needs of each workplace, to protect sensitive data, prevent unauthorized access and keep your team safe.",
+    "description": "GS IT plans and installs office CCTV across the UAE to help protect people, equipment and confidential areas. We choose the cameras after checking your layout and privacy needs.",
  
     "backgroundImage": "/assets/images/cctv-office/office-cctv-installation-dubai-hero.webp",
     "mobbanner": "/assets/images/cctv-office/office-cctv-installation-dubai-hero.jpg",
     "backgroundImageAlt": BANNER_ALT,
     "buttons": [
       {
-        "text": "Get a Free Consultation",
+        "text": "View camera zones",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#of-quote",
+        "href": "#of-coverage",
         "hideUrl": true
       },
       {
-        "text": "Call {phone}",
+        "text": "Book a site survey",
         "icon": "",
         "bgButton": "bg-white",
         "dark": false,
-        "href": "{phone_href}"
+        "href": "#of-quote",
+        "hideUrl": true
       }
     ],
     "points": [
@@ -43,11 +44,11 @@ export const data: EnvPageContent = {
       },
       {
         "value": "Up to 4K video",
-        "desc": "Clear review of every detail"
+        "desc": "Clear images of faces and entrances"
       },
       {
         "value": "24/7 remote support",
-        "desc": "Onsite & remote maintenance"
+        "desc": "With on-site maintenance visits"
       }
     ]
   },
@@ -70,7 +71,7 @@ export const data: EnvPageContent = {
           "icon": "<path d=\"M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z\"/><path d=\"M9 4v14M15 6v14\"/>",
           "title": "Site Assessment & Camera Plan",
           "text": {
-            "text": "We study how people move through your office, then choose camera types and positions for full coverage without blind spots, in any light."
+            "text": "We walk through the office, check the lighting and work areas, and choose camera positions that reduce blind spots."
           },
           "outcome": {
             "text": "You get: a camera plan for every zone, privacy areas marked."
@@ -132,7 +133,7 @@ export const data: EnvPageContent = {
           "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>",
           "title": "Maintenance & 24/7 Support",
           "text": {
-            "text": "Onsite maintenance and 24/7 remote assistance after installation, with performance checks and troubleshooting."
+            "text": "On-site maintenance and 24/7 remote assistance after installation, with performance checks and troubleshooting."
           },
           "outcome": {
             "text": "You get: an annual maintenance contract, which SIRA requires for regulated sites.",
@@ -192,7 +193,7 @@ export const data: EnvPageContent = {
         {
           "title": "Parking",
           "verb": "Observe",
-          "text": "vehicle movement and access points outside."
+          "text": "parking spaces that belong to your office, where the building allows it."
         }
       ]
     },
@@ -212,7 +213,7 @@ export const data: EnvPageContent = {
       "rows": [
         {
           "icon": "<rect x=\"4\" y=\"6\" width=\"16\" height=\"14\" rx=\"1\"/><path d=\"M4 11h16M10 20v-5h4v5\"/>",
-          "title": "Small Offices",
+          "title": "Small offices",
           "text": {
             "text": "A few rooms and a tight budget."
           },
@@ -222,7 +223,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<path d=\"M5 21V4h10v17M15 9h4v12M3 21h18M8 8h4M8 12h4M8 16h4\"/>",
-          "title": "Large & Multi-Floor Offices",
+          "title": "Large and multi-floor offices",
           "text": {
             "text": "Many floors, zones and people to watch over."
           },
@@ -232,7 +233,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<circle cx=\"8\" cy=\"8\" r=\"3\"/><circle cx=\"16\" cy=\"8\" r=\"3\"/><path d=\"M2 20a6 6 0 0 1 12 0M10 20a6 6 0 0 1 12 0\"/>",
-          "title": "Business Centers & Shared Offices",
+          "title": "Business centers and shared offices",
           "text": {
             "text": "Many tenants sharing entrances and common areas."
           },
@@ -242,7 +243,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<circle cx=\"12\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/><circle cx=\"19\" cy=\"19\" r=\"2.5\"/><path d=\"M12 7.5v4M12 11.5L5 16.5M12 11.5l7 5\"/>",
-          "title": "Branch Networks",
+          "title": "Branch networks",
           "text": {
             "text": "Several sites that managers can’t visit every day."
           },
@@ -268,7 +269,7 @@ export const data: EnvPageContent = {
       "rows": [
         {
           "icon": "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z\"/><path d=\"M9 12h6\"/>",
-          "title": "Washrooms & Prayer Rooms",
+          "title": "Washrooms and prayer rooms",
           "text": {
             "text": "Some spaces must never be recorded."
           },
@@ -278,7 +279,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M8 21h8M12 17v4\"/>",
-          "title": "Meeting Rooms",
+          "title": "Meeting rooms",
           "text": {
             "text": "Conversations and screens are confidential."
           },
@@ -288,7 +289,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"1.5\"/><path d=\"M7 8h10v4H7z\" fill=\"currentColor\" opacity=\".25\"/><path d=\"M9 20h6\"/>",
-          "title": "Screens & Desks",
+          "title": "Screens and desks",
           "text": {
             "text": "Wide views can catch monitors and documents."
           },
@@ -298,7 +299,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<path d=\"M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3M4 4l16 16\"/>",
-          "title": "Audio Recording",
+          "title": "Audio recording",
           "text": {
             "text": "Recording sound raises legal and privacy questions."
           },
@@ -316,34 +317,34 @@ export const data: EnvPageContent = {
         "heading": "Your Office System\n & the Building’s System",
         "highlightLast": 4,
         "intro": {
-          "text": "Most offices in Dubai sit inside a larger building. Here is how the two systems fit together."
+          "text": "Most offices in Dubai are part of a larger building that has its own cameras. Your system covers the space that you rent."
         }
       },
       "cards": [
         {
           "label": "Inside your office",
           "title": [
-            "Your own",
-            "CCTV system"
+            "Your Own",
+            "CCTV System"
           ],
           "kind": "tick",
           "items": [
             "Cameras inside your office, on your recorder",
             "You control who can view and export footage",
-            "Integrated with your access control & alarms",
+            "Integrated with your access control and alarms",
             "Moves with you if you relocate"
           ]
         },
         {
           "label": "Common areas",
           "title": [
-            "The building’s",
+            "The Building’s",
             "CCTV"
           ],
           "kind": "tick",
           "items": [
             "Lobby, lifts and car parks are usually the building’s system",
-            "We plan around it, so there are no gaps at your door",
+            "We check the building’s cameras before we place yours",
             "Common-area footage requests go through building management",
             "SIRA rules may apply to the building as a whole"
           ],
@@ -381,8 +382,8 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "Does your office need",
-            "SIRA-compliant CCTV?"
+            "Does Your Office Need",
+            "SIRA-Compliant CCTV?"
           ],
           "chips": [
             "Multi-story commercial buildings",
@@ -390,7 +391,7 @@ export const data: EnvPageContent = {
             "Offices in important complexes"
           ],
           "text": {
-            "text": "Requirements vary with building size, location and the activities carried out. We check before we design."
+            "text": "SIRA uses this name for groups of offices or homes, such as towers and compounds. We check your building type before we design the system."
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
@@ -406,11 +407,11 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "Keep office cameras",
-            "recording"
+            "Keep Your Office Cameras",
+            "Recording"
           ],
           "text": {
-            "text": "Our CCTV maintenance contract covers performance checks, cleaning, software updates and repairs, with onsite visits and 24/7 remote assistance."
+            "text": "Our CCTV maintenance contract covers performance checks, cleaning, software updates and repairs, with on-site visits and 24/7 remote assistance."
           },
           "button": {
             "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
@@ -435,31 +436,31 @@ export const data: EnvPageContent = {
       "columns": 5,
       "steps": [
         {
-          "title": "Consultation & site survey",
+          "title": "Consultation & Site Survey",
           "text": {
             "text": "We understand your security needs, then walk the office to check layout, lighting, blind spots and high-risk areas."
           }
         },
         {
-          "title": "Camera selection & placement plan",
+          "title": "Camera Selection & Placement Plan",
           "text": {
             "text": "You see camera types, positions and privacy areas on your floor plan, with an itemized quote."
           }
         },
         {
-          "title": "Recording & storage design",
+          "title": "Recording & Storage Design",
           "text": {
             "text": "Local or cloud storage is sized to your retention and redundancy needs."
           }
         },
         {
-          "title": "Installation & integration",
+          "title": "Installation & Integration",
           "text": {
             "text": "Cameras are installed carefully around your team and linked with access control and alarms."
           }
         },
         {
-          "title": "Testing, training & support",
+          "title": "Testing, Training & Support",
           "text": {
             "text": "We test every camera, set up mobile access, train your team and start 24/7 remote support."
           }
@@ -485,7 +486,7 @@ export const data: EnvPageContent = {
           }
         ],
         "checklist": [
-          "Site survey of layout & lighting",
+          "Site survey of layout and lighting",
           "Camera plan with privacy areas marked",
           "Itemized quote for every camera",
           "24/7 remote support after handover"
@@ -500,7 +501,7 @@ export const data: EnvPageContent = {
         "heading": "Why Choose GS IT for\n Office Camera Installation?",
         "highlightLast": 3,
         "intro": {
-          "text": "After an initial consultation, we create a customized surveillance plan and implement it for maximum coverage."
+          "text": "After the first consultation, we prepare the camera plan, agree the private areas with you and install the system."
         }
       },
       "items": [
@@ -510,7 +511,7 @@ export const data: EnvPageContent = {
             "width": 88,
             "height": 68
           },
-          "title": "SIRA-approved installation",
+          "title": "SIRA-Approved Installation",
           "text": {
             "text": "Our office CCTV is designed to meet SIRA requirements wherever they apply in Dubai."
           }
@@ -521,7 +522,7 @@ export const data: EnvPageContent = {
             "width": 107,
             "height": 68
           },
-          "title": "Customized system design",
+          "title": "Customized System Design",
           "text": {
             "text": "Each system is built around your office layout, so it supports daily operations instead of getting in the way."
           }
@@ -532,7 +533,7 @@ export const data: EnvPageContent = {
             "width": 93,
             "height": 68
           },
-          "title": "Cost-effective security",
+          "title": "Cost-Effective Security",
           "text": {
             "text": "Balanced planning means you invest in the coverage you need, without unnecessary spend."
           }
@@ -543,10 +544,37 @@ export const data: EnvPageContent = {
             "width": 92,
             "height": 68
           },
-          "title": "Trusted installation & support",
+          "title": "Installation & Support Team",
           "text": {
             "text": "Careful installation by our technical team, with onsite and 24/7 remote maintenance afterwards."
           }
+        }
+      ]
+    },
+    {
+      "type": "partners",
+      "id": "of-partners",
+      "head": {
+        "tag": "Technology partners",
+        "heading": "CCTV Brands\n We Work With",
+        "highlightLast": 3
+      },
+      "logos": [
+        {
+          "src": "/assets/images/cctv-solutions/partners/dahua.svg",
+          "alt": "Dahua"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-hanwha-vision.svg",
+          "alt": "Hanwha Vision"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-axis.svg",
+          "alt": "Axis Communications"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/avigilon.svg",
+          "alt": "Avigilon"
         }
       ]
     },
@@ -555,8 +583,8 @@ export const data: EnvPageContent = {
       "id": "of-related",
       "head": {
         "tag": "Related services",
-        "heading": "Related\n Services",
-        "highlightLast": 1,
+        "heading": "Cabling & CCTV\n for Business Premises",
+        "highlightLast": 3,
         "intro": {
           "text": "Other GS IT services that office projects often need."
         }
@@ -565,28 +593,28 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-main1.jpg",
           "alt": "Technician fitting a dome CCTV camera",
-          "title": "All CCTV solutions",
+          "title": "All CCTV Solutions",
           "text": "Installation for every type of property in Dubai.",
           "href": "/cctv-solutions"
         },
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss10.jpg",
           "alt": "Commercial office towers",
-          "title": "Commercial buildings",
+          "title": "Commercial Buildings",
           "text": "Lobbies, lifts and car parks across floors.",
           "href": "/commercial-building-cctv-surveillance-system"
         },
         {
           "image": "/assets/images/cctv-env/warehouse-sv2-imgs-ss14.jpg",
           "alt": "Network cabinet with blue patch cables",
-          "title": "CCTV cabling",
+          "title": "CCTV Cabling",
           "text": "Neat cable runs through ceilings and risers.",
           "href": "/cctv-cabling"
         },
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss14.jpg",
           "alt": "Supermarket aisle with shelves",
-          "title": "Retail store CCTV",
+          "title": "Retail Store CCTV",
           "text": "Entrances, checkouts and stockrooms.",
           "href": "/retail-store-cctv-solutions-dubai"
         }
@@ -595,8 +623,8 @@ export const data: EnvPageContent = {
   ],
   "faq": {
     "tag": "FAQs",
-    "heading": "Office CCTV\n Questions",
-    "highlightLast": 1,
+    "heading": "Frequently Asked Questions\n on Office CCTV Installation",
+    "highlightLast": 4,
     "subhead": "",
     "contact": true,
     "faqData": [
@@ -606,35 +634,41 @@ export const data: EnvPageContent = {
       },
       {
         "question": "Why should I install office security cameras?",
-        "answer": "Office CCTV protects sensitive data and assets, prevents unauthorized access and gives real-time monitoring. Recorded footage supports investigations and dispute resolution, and visible cameras encourage responsible behavior. With cloud storage, alerts and access control integration, it also improves overall workplace security."
+        "answer": "Office CCTV helps protect staff and equipment, shows who enters and gives a live view of the office. Recorded footage supports investigations and dispute resolution, and visible cameras encourage responsible behavior. With cloud storage, alerts and access control integration, it also improves overall workplace security."
       },
       {
         "question": "Do office video surveillance systems include audio recording?",
-        "answer": "Some office cameras can record audio, which can help at reception desks. Recording sound raises legal and privacy issues, so we only enable it where you have a clear need and the regulations allow it, and we never record inside meeting rooms by default."
+        "answer": "Some office cameras can record audio, but it stays off in our standard setup. We switch it on only after you confirm the reason and the legal approval, and never for meeting rooms."
       },
       {
-        "question": "How does GS IT ensure maximum CCTV coverage in an office?",
-        "answer": "Through a detailed site survey. Our team studies lighting, blind spots and high-risk areas, then chooses each camera by field of view and room size. Common areas, server rooms and entrances get full visibility, with night vision and mobile access for round-the-clock monitoring."
+        "question": "How does GS IT plan CCTV coverage in an office?",
+        "answer": "With a site survey. We check the lighting and room sizes, and choose each camera by its field of view. Entrances, work areas and server rooms come first, and private areas stay out of view."
       },
       {
         "question": "How much does it cost to install wireless office security cameras?",
-        "answer": "Cost depends on the size and complexity of the system: the number and type of cameras, storage choices and installation conditions. Wireless cameras can reduce cabling work in some offices. After a site survey, GS IT provides an itemized quotation for wired, wireless or mixed systems."
+        "answer": "Cost depends on the size and complexity of the system: the number and type of cameras, storage choices and installation conditions. Wireless cameras can reduce cabling work in some offices, but a SIRA-regulated site needs SIRA approval to use them. After a site survey, GS IT provides an itemized quotation for wired, wireless or mixed systems."
       },
       {
         "question": "Is it difficult to maintain an office surveillance system?",
-        "answer": "No. Modern office CCTV needs little more than occasional cleaning and software updates. Our maintenance packages add periodic performance checks, troubleshooting and 24/7 remote assistance, so uptime and recording are tracked throughout the year."
+        "answer": "No, if the system gets regular care. Cameras need cleaning, software updates and recording checks, and SIRA-regulated offices need at least four preventive visits a year. Our maintenance packages add periodic performance checks, troubleshooting and 24/7 remote assistance, so uptime and recording are tracked throughout the year."
       },
       {
         "question": "Is a permit necessary for office CCTV installation?",
         "answer": "Sometimes. Offices in regulated buildings may need SIRA approval, and every installation must follow Dubai’s privacy rules, especially for features like audio recording or remote access. We assess your setup and guide you through each regulatory step before installation."
       },
       {
-        "question": "How can a user access the footage from a CCTV camera in office remotely?",
-        "answer": "Through a secure mobile app or web interface. Authorized users can watch live video, review recordings and manage the system from a phone or tablet, which is useful for managers and owners who are away from the office."
+        "question": "Do I need SIRA-compliant CCTV in my office?",
+        "answer": "It depends on your building and business activity. Multi-story commercial buildings, business centers and offices in important complexes in Dubai must have CCTV that meets SIRA rules. We confirm this during the site survey. See our SIRA CCTV services.",
+        "links": [
+          {
+            "text": "SIRA CCTV services",
+            "href": "/sira-approved-cctv-company-dubai"
+          }
+        ]
       },
       {
-        "question": "Do I need a SIRA-certified CCTV in office?",
-        "answer": "It depends on your office type. Multi-story commercial buildings, business centers and offices within important complexes must operate SIRA-compliant CCTV in Dubai. Requirements vary with building size, location and the activities carried out. See our SIRA CCTV services."
+        "question": "How can I view footage from an office CCTV camera remotely?",
+        "answer": "Through a secure mobile app or web interface. Authorized users can watch live video, review recordings and manage the system from a phone or tablet, which is useful for managers and owners who are away from the office."
       },
       {
         "question": "How do I choose the right office security camera system for a small or large office?",
@@ -700,7 +734,7 @@ export const data: EnvPageContent = {
       ],
       "messageLabel": "Tell us about your office",
       "messagePlaceholder": "Office in Business Bay, one floor, reception, 40 desks & a server room…",
-      "submitText": "Get a Free Consultation",
+      "submitText": "Submit request",
       "doneText": "Thanks. We have received your request and will be in touch shortly."
     }
   }

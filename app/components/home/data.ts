@@ -364,8 +364,8 @@ export const gsitApproachData = {
       alt: "Ubiquiti UniFi",
       width: 88,
       height: 80,
-      // This file has no white space around the logo, so the padding brings it to the size of the others
-      className: "h-[42px] lg:h-[56px] 2xl:h-[72px] px-[10px] lg:px-[14px] 2xl:px-[18px] py-[7px] lg:py-[10px] 2xl:py-[13px]",
+      // This file has no white space around the logo, so the padding brings its lettering close to the height of the Bose logo
+      className: "h-[42px] lg:h-[56px] 2xl:h-[72px] px-[24px] lg:px-[42px] 2xl:px-[54px] py-[14px] lg:py-[19px] 2xl:py-[24px]",
     },
     {
       src: "/assets/images/home/partners/client016.svg",
@@ -410,7 +410,7 @@ export const whyOnePartnerData = {
     },
     {
       icon: "ClipboardCheck",
-      title: "One supplier to approve",
+      title: "Simpler procurement",
       description:
         "Your organization approves one supplier for IT, security and AV work, so supplier onboarding, document checks and contract reviews happen once.",
       highlight: "Less procurement and contract admin.",
@@ -429,7 +429,6 @@ export const whyOnePartnerData = {
     description:
       "Network, security, cloud, AV and ELV projects are handled by separate specialist teams, each with its own certifications. GS IT stays accountable for the whole scope.",
   },
-
 };
 
 export const quoteFactors = {

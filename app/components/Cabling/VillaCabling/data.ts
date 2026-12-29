@@ -476,7 +476,6 @@ const contact: ContactSectionData = {
   formSubtitle: "Let's discuss your villa cabling needs",
   messageLabel: "Tell us more",
   messagePlaceholder: "",
-  uploadLabel: "Villa floor plan",
   submitText: "Submit request",
   submitHref: "mailto:hello@gs-it.ae?subject=Villa%20cabling%20walk-through",
   formFields: [
@@ -485,8 +484,6 @@ const contact: ContactSectionData = {
     { label: "Phone*", type: "tel" },
     { label: "Email*", type: "email" },
   ],
-  emptyFileText: "No file chosen",
-  uploadButtonText: "Upload file",
 };
 
 export const villaCablingData = {

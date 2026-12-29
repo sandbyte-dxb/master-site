@@ -364,7 +364,6 @@ export const contactData = {
   formSubtitle: "Let's discuss your fiber splicing needs",
   messageLabel: "Tell us more",
   messagePlaceholder: "Number of fibers, fiber type, indoor or outdoor route",
-  uploadLabel: "Route drawing or floor plan",
   submitText: "Submit request",
   submitHref: "mailto:hello@gs-it.ae?subject=Fiber%20splicing%20request",
 };

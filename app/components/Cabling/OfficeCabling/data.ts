@@ -498,7 +498,6 @@ const contact: ContactSectionData = {
   formSubtitle: "Let's discuss your office cabling needs",
   messageLabel: "Tell us more",
   messagePlaceholder: "Timeline, fit-out stage, number of floors",
-  uploadLabel: "Floor plan",
   submitText: "Send inquiry",
   submitHref: "mailto:hello@gs-it.ae?subject=Office%20cabling%20quote",
   formFields: [
@@ -507,8 +506,6 @@ const contact: ContactSectionData = {
     { label: "Phone*", type: "tel" },
     { label: "Email*", type: "email" },
   ],
-  emptyFileText: "No file chosen",
-  uploadButtonText: "Upload file",
 };
 
 export const officeCablingData = {

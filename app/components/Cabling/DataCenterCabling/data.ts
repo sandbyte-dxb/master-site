@@ -442,7 +442,6 @@ const contactData: ContactSectionData = {
   formSubtitle: "Let's discuss your data center cabling needs",
   messageLabel: "Tell us more",
   messagePlaceholder: "Timeline, rack count, room type",
-  uploadLabel: "Rack layout",
   submitText: "Submit request",
   submitHref: "mailto:hello@gs-it.ae?subject=Data%20center%20cabling%20survey",
   formFields: [
@@ -451,8 +450,6 @@ const contactData: ContactSectionData = {
     { label: "Phone*", type: "tel" },
     { label: "Email*", type: "email" },
   ],
-  emptyFileText: "No file chosen",
-  uploadButtonText: "Upload file",
 };
 
 export const dataCenterCablingData = {

@@ -298,9 +298,6 @@ export const contactSectionData: ContactSectionData = {
   messageLabel: "Tell us more",
   messagePlaceholder: "Floor area, desks and devices, Wi-Fi, CCTV and access-control needs, fit-out timeline",
   tallMessageOnPhones: true, // the placeholder runs to three lines on phones
-  uploadLabel: "Floor plan",
-  emptyFileText: "No file chosen",
-  uploadButtonText: "Upload file",
   submitText: "Request a site survey",
 };
 

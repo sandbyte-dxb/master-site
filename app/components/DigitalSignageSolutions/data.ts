@@ -1,7 +1,7 @@
  import { portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: `Digital Signage Solutions · Dubai, UAE · ${portfolioData.years}+ Years`,
+  tag: `Digital Signage Solutions · Dubai, UAE `,
   heading: "Digital Signage \n Solutions in Dubai",
   highlightLast: 3,
   description: "GS IT is a digital signage company in Dubai that designs, supplies, installs and supports display systems for businesses across the UAE.",
@@ -13,7 +13,7 @@ export const bannerData = {
    { value: `${portfolioData.years}+`, desc:"Years of Experience"},
    { value:"500+", desc:"AV Projects Delivered"},
    { value:"End-to-End", desc:"Digital Signage Services"},
-   { value:"Authorized", desc:"Technology Partner"}
+   { value:"Authorized", desc:"Technology Partners"}
   ],
   buttons: [
     {
@@ -372,12 +372,12 @@ export const usecaseData = {
     description: "Presents queue tokens, exchange rates and promotions to branch visitors.",
     href: "",
   },
-  {
-    icon: "Factory",
-    title: "Manufacturing & Industrial Sites",
-    description: "Shares safety notices, shift updates and performance metrics with teams on the production floor.",
-    href: "",
-  },
+  // {
+  //   icon: "Factory",
+  //   title: "Manufacturing & Industrial Sites",
+  //   description: "Shares safety notices, shift updates and performance metrics with teams on the production floor.",
+  //   href: "",
+  // },
 ],
   industryCTA: {
     title: "Your Industry",
