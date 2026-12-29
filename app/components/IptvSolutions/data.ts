@@ -1,19 +1,19 @@
 import { portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: "ENTERPRISE IPTV SOLUTION PROVIDER · DUBAI & UAE · SINCE 2013",
-  heading: "Enterprise \n IPTV Solutions in Dubai",
-  highlightLast: 4,
+  tag: "ENTERPRISE IPTV SOLUTION PROVIDER · DUBAI & UAE",
+  heading: "IPTV for  \n Business in Dubai",
+  highlightLast:3,
   description: "GS IT designs, installs and supports enterprise IPTV systems for hotels, hospitals and marine properties in Dubai and across the UAE, centralizing live television, on-demand video and guest services.",
-  backgroundImage: "/assets/images/iptvsolutions/banner.jpeg",
+  backgroundImage: "/assets/images/iptvsolutions/iptv-dubai-banner.jpeg",
   // One alt for every screen size; also the share image alt (seo.ts)
-  backgroundImageAlt: "Guest seated in a yacht lounge facing a wall-mounted television",
-  mobbanner: "/assets/images/iptvsolutions/mob-banner.jpeg",
+  backgroundImageAlt: "Two hotel guests in white bathrobes sitting in bed with a TV remote",
+  mobbanner: "/assets/images/iptvsolutions/iptv-dubai-mobile-banner.jpg",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "delivering technology across the UAE" },
-    { value: "4K-Ready", desc: "live TV and on-demand video" },
-    { value: 'H.265', desc: "compression for more channels per link" },
-    { value: "Licensed", desc: "feeds sourced via authorized distributors" }
+    { value: "IP-Based", desc: "Digital TV Setup" },
+    { value: 'Centralized', desc: "Content management" },
+    { value: "End-to-End", desc: "Deployment and support" }
   ],
   buttons: [
     {
@@ -127,12 +127,12 @@ export const licensingComplianceData = {
  
 
 export const recomData = {
-  backgroundImage: "/assets/images/iptvsolutions/ctabanner.jpeg",
-  mobbanner: "/assets/images/iptvsolutions/mob-ctabanner.jpeg",
+  backgroundImage: "/assets/images/iptvsolutions/iptv-dubai-cta-banner.jpeg",
+  mobbanner: "/assets/images/iptvsolutions/iptv-dubai-cta-mobile-banner.jpg",
   tag: "",
   heading: "Planning an IPTV Rollout in the UAE \n for Your Property or Fleet?",
   highlightLast: 13,
-  description: "Talk to us about your property layout to schedule a site survey and scope for your IPTV installation in Dubai.",
+  description: "Tell us about your property or vessel, and we will schedule a site survey and scope your IPTV installation.",
 points:['One accountable scope','Engineer-led initial survey','Cutover around occupancy','Growth without a full rebuild'],
   cta: "Get your <uppercase>IPTV</uppercase> consultation ",
   ctaHref: "/contact-it-services-dubai",
@@ -154,7 +154,7 @@ export const usecaseData = {
       image: "/assets/images/iptvsolutions/solution1.jpeg",
       alt: "Hotel resort buildings surrounding an outdoor swimming pool",
       highlighted: true,
-      url: "",
+      url: "/hospitality-iptv",
     },
     {
       id: "commercial-buildings",
@@ -164,7 +164,7 @@ export const usecaseData = {
       image: "/assets/images/iptvsolutions/solution2.jpeg",
       alt: "Cruise ship with multiple passenger decks",
       highlighted: false,
-      url: "",
+      url: "/marine-iptv",
     },
   ],
 
@@ -327,7 +327,7 @@ data: [
   {
     number: "01",
     title: "Site Survey",
-    description: "Technicians audit existing cabling, screen locations and required channel lineups.",
+    description: "Engineers audit existing cabling, screen locations and required channel lineups.",
   },
   {
     number: "02",
@@ -352,12 +352,12 @@ data: [
   {
     number: "06",
     title: "Testing & Handover",
-    description: "Our teams verify interface speeds and live channels across rooms before sign-off.",
+    description: "Our team tests network performance and live channels across rooms before sign-off.",
   },
 ],
 cta:{
   title: "Building from the ground up? Let us talk pre-construction.",
-  description:"We coordinate with MEP teams during the planning phase to design IPTV network risers well before fit-outs.",
+  description:"We coordinate with MEP teams during planning so that network risers and cable routes are ready for IPTV before fit-out begins.",
   button:'Talk to <uppercase>IPTV</uppercase> experts ',
   href: "/contact-it-services-dubai",
   background:"bg-[#F5F9FC]",

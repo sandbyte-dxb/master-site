@@ -39,7 +39,7 @@ interface Base {
 
 export type Section =
   // Copy (paragraphs, optional icon points) beside a photo
-  | (Base & { type: "overview"; paragraphs: string[]; points?: IconItem[]; image: Img })
+  | (Base & { type: "overview"; paragraphs: string[]; points?: IconItem[]; image: Img; fullImage?: boolean }) // fullImage: below 1280px the whole photo shows, uncropped (default off)
   // Numbered problem cards on a soft red tint
   | (Base & { type: "risks"; items: { title: string; text: string }[] })
   // Plain comparison table; the last column is the system (ContrastTable)
@@ -134,6 +134,7 @@ export interface ElvPage {
     points: { value: string; desc: string }[];
     image: Img;
     mobileImage?: string; // own crop for phones; omit to reuse image.src
+    contentClass?: string; // optional: extra classes on the hero text column (BannerMain contentClass), e.g. a wider column in one range
   };
   sections: Section[];
   jsonLd: Record<string, unknown>[];

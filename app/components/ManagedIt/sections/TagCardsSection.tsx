@@ -9,7 +9,7 @@ export default function TagCardsSection({ s }: { s: SectionOf<"tagCards"> }) {
       data={{ header: s.head, models: s.items.map((m, i) => ({ id: String(i), ...m })) }}
     >
       {s.box && <InfoBoxView b={s.box} />}
-      {s.cta && <CtaBarView c={s.cta} />}
+      <div className="mt-4 lg-mt-6">{s.cta && <CtaBarView c={s.cta} />}</div>
     </CoverageModelsSection>
   );
 }

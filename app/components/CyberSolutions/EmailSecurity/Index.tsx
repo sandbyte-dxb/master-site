@@ -6,6 +6,7 @@ import StatsSection from "../sections/StatsSection";
 import CardsSection from "../sections/CardsSection";
 import CompareSection from "../sections/CompareSection";
 import StepsSection from "../sections/StepsSection";
+import LogosSection from "../sections/LogosSection";
 import WhySection from "../sections/WhySection";
 import CtaSection from "../sections/CtaSection";
 import FaqBlock from "../sections/FaqBlock";
@@ -24,9 +25,10 @@ const Index = ({ page }: { page: CyberSolutionPage }) => (
     <CardsSection s={section(page, 3, "cards")} />
     <CompareSection s={section(page, 4, "compare")} />
     <StepsSection s={section(page, 5, "steps")} />
-    <WhySection s={section(page, 6, "why")} />
-    <CtaSection s={section(page, 7, "cta")} /> {/* #assessment */}
-    <FaqBlock s={section(page, 8, "faq")} />
+    <LogosSection s={section(page, 6, "logos")} />
+    <WhySection s={section(page, 7, "why")} />
+    <CtaSection s={section(page, 8, "cta")} /> {/* #assessment */}
+    <FaqBlock s={section(page, 9, "faq")} />
     <Enquiry page={page} />
   </>
 );

@@ -12,20 +12,22 @@ import FaqSection from '@/app/components/common/Faq/FaqSection';
 import {  testimonialsData } from "@/app/components/common/data";
 import {
   bannerData,  overviewData, recomData, whyChooseUsData, faqHeaderData,
-   howweworkData,  makingswichData,ConnectivityData,servicesData
+   howweworkData,  makingswichData,ConnectivityData,servicesData, hiddenReviewNames
 } from "./data";
 const Index = () => {
   return (
     <>
       <BannerMain bannerData={bannerData} classpointdes="lg:w-[185px] 3xl:w-[210.75px]" descstyle="max-w-[60ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
       <Overview data={overviewData} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[50ch]"/> 
-      <OurSolution data={servicesData} gridcount={3} variant={'subtitleBorder'}  />
-      <FeatureandBenefits competitorData={makingswichData} variant={'subtitleBorder'}   gridclass="grid-cols-2 " />
+      {/* id: target of the hero "Our solutions" button (#solutions) */}
+      <OurSolution data={servicesData} gridcount={3} variant={'subtitleBorder'} id="solutions" />
+      {/* Row titles as h4 under the h3 column labels, same look */}
+      <FeatureandBenefits competitorData={makingswichData} variant={'subtitleBorder'}   gridclass="grid-cols-2 " rowTitleAs="h4" />
       <Connectivity data={ConnectivityData} variant={'subtitleBorder'} subtitleClass='max-w-[140ch]'    columnwidth={{ base: '220px', md: '340px', '3xl': '456px' }}/> 
       <DeliveryProcess approachData={howweworkData} variant={'subtitleBorder'} />
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />  
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} /> 
-      <FooterCta data={recomData} descclass="max-w-[68ch]" sectionspace="pt-[calc((100vw-32px)*1.029+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />
+      <Testimonials data={testimonialsData.review.filter((r) => !hiddenReviewNames.includes(r.name))} header={testimonialsData.Header} />
+      <FooterCta data={recomData} mobileImageHeight={340} descclass="max-w-[68ch]" sectionspace="pt-[calc((100vw-32px)*1.029+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} /> 
     </>
   );

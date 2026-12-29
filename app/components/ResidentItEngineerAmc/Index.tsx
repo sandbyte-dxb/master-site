@@ -36,9 +36,9 @@ const Index = () => {
       {/* Same related services as /resident-onsite-engineers-dubai (its component and data) */}
       <RelatedSection s={section(residentOnsiteEngineers, 9, "related")} />
       {/* <TechPartners headerData={partnersData} variant={'defaultBorder'} subtitleClass="max-w-[44ch]" parnerpoints={parnerpoints} logo={logoData} imgheight=' 3xl:mt-[10px] 3xl:mb-6 h-[38px] lg:h-[50px] 2xl:h-[112px]' /> */}
-      <FooterCta data={recomData} descclass="max-w-[70ch]" mobileFadeRatio="1433/1098"sectionspace="pt-[calc((100vw-32px)*0.766+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[182.5px]" />
-      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
-    </>
+        <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
+        <FooterCta data={recomData} descclass="max-w-[70ch]" mobileFadeRatio="1433/1098"sectionspace="pt-[calc((100vw-32px)*0.766+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[182.5px]" />
+     </>
   );
 };
 

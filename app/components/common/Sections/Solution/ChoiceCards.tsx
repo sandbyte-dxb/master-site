@@ -100,6 +100,21 @@ function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {
           ))}
         </ul>
       )}
+       {c.chips && (
+        <div className="flex flex-wrap gap-2">
+          {c.chips.map((l) => (
+            <Link
+              key={l.href}
+              href={l.href}
+              className={`rounded-full border px-3.5 py-1.5 text-[14px] transition-colors duration-300 ${
+                d ? "border-white/30 text-white hover:bg-white/10" : "border-[#d3d3d3] bg-white text-primary hover:border-primary hover:bg-[#eef5ff]"
+              }`}
+            >
+              {l.text}
+            </Link>
+          ))}
+        </div>
+      )}
       {c.link &&
         (() => {
           const cls = `group/more mt-auto inline-flex items-center gap-1.5 self-start pt-2 text-16 font-medium hover:underline ${d ? "text-white" : "text-primary"}`;
@@ -120,21 +135,6 @@ function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {
             </Link>
           );
         })()}
-      {c.chips && (
-        <div className="flex flex-wrap gap-2">
-          {c.chips.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className={`rounded-full border px-3.5 py-1.5 text-[14px] transition-colors duration-300 ${
-                d ? "border-white/30 text-white hover:bg-white/10" : "border-[#d3d3d3] bg-white text-primary hover:border-primary hover:bg-[#eef5ff]"
-              }`}
-            >
-              {l.text}
-            </Link>
-          ))}
-        </div>
-      )}
       {c.button &&
         (() => {
           const cls = `group/more mt-auto inline-flex items-center gap-2 self-start rounded-full border px-5 py-2.5 text-16 font-medium transition-colors duration-300 ${

@@ -26,7 +26,7 @@ const Index = () => {
 
   return (
     <>
-      <BannerMain bannerData={data.hero} desktopOverlay />
+      <BannerMain bannerData={data.hero} desktopOverlay tabletOverlay />
       <Overview data={overview} />
       <ThreatCards data={problem} />
       <CardsSection data={pillars} />

@@ -3,7 +3,7 @@ import type { CyberSolutionPage } from "../types";
 import {
   CANONICAL_SITE as LIVE,
 } from "@/app/components/common/site";
-import { contactData, portfolioData } from "@/app/components/common/data";
+import { portfolioData } from "@/app/components/common/data";
 import {
   CLIENT_LOGOS,
   CONTACTS,
@@ -12,7 +12,7 @@ import {
   partnerLogo,
 } from "../shared/network-security-shared";
 import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
-const HERO = "/assets/images/cyber-security/cyber-ai-app-security-hero.webp";
+const HERO = "/assets/images/cyber-security/cyber-ai-app-security-hero.jpeg";
 const QUOTE = "#ai-quote";
 const PAGE_URL = `${LIVE}/ai-application-security-dubai`; // schema addresses on the live domain, as in the SEO handoff
 
@@ -42,31 +42,31 @@ export const aiApplicationSecurity: CyberSolutionPage = {
       "Runtime protection for AI applications in Dubai. GS IT reviews your AI risks, recommends the right AI security platform, then deploys and tunes it.",
   },
   hero: {
-    tag: "AI firewall & LLM security",
+    tag: "AI firewall & LLM security · Dubai & UAE",
     heading: "AI Application Security\nSolutions in Dubai",
     highlightLast: 3,
     description:
-      "Put AI chatbots, assistants and agents to work without opening a new way in for attackers. GS IT assesses your AI applications in Dubai and the UAE, then deploys and tunes guardrails that can detect and block prompt injection and data leaks.",
+      "Protect the AI chatbots, assistants and agents your business relies on from prompt injection and data leaks. GS IT assesses AI applications in Dubai and across the UAE, deploying guardrails tuned to help block these threats.",
 
     buttons: [
       {
-        text: "Request an AI Security Consultation",
-        href: QUOTE,
+        text: "Compare AI security brands",
+        href: "#ai-solutions",
         outline: false,
         hideUrl: true,
       },
       {
-        text: `Call ${contactData.phone}`,
-        href: contactData.phoneHref,
+        text: "Book a consultation",
+        href: QUOTE,
         outline: true,
-        icon: "Phone",
+        hideUrl: true,
       },
     ],
     points: [
-      { value: `${portfolioData.years}+`, desc: "Years Experience" },
-      { value: "Risk Assessment", desc: "AI apps & agents" },
-      { value: "Runtime Guardrails", desc: "Prompts & responses" },
-      { value: "Cloud or Gateway", desc: "Deployment options" },
+      { value: `${portfolioData.years}+ years`, desc: "Supporting businesses across the UAE" },
+      { value: "Assessment", desc: "Of your AI applications and agents" },
+      { value: "Guardrails", desc: "For prompts and AI responses" },
+      { value: "Flexible", desc: "Cloud or self-hosted deployment" },
     ],
     image: {
       src: HERO,
@@ -87,7 +87,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         heading: "What Is\nAI Application Security?",
         highlightLast: 3,
         subhead:
-          "AI application security, often called an AI firewall, checks what people ask your AI, what it answers and what it does. It sits beside your existing security, not in place of it.",
+          "AI application security monitors conversations with your AI and the actions it takes. Its runtime layer is often called an AI firewall and works with the security you already have.",
       },
       columns: 3,
       groups: [
@@ -96,7 +96,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             {
               icon: "Network",
               iconInline: true,
-              title: "Next-generation firewall",
+              title: "Next-Generation Firewall",
               rows: [
                 {
                   label: "Think of it as",
@@ -119,11 +119,11 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             {
               icon: "Layers",
               iconInline: true,
-              title: "Web application firewall",
+              title: "Web Application Firewall",
               rows: [
                 {
                   label: "Think of it as",
-                  text: "A guard at the front desk of your website",
+                  text: "A filter in front of your website",
                 },
                 {
                   label: "It checks",
@@ -143,7 +143,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
               icon: "ShieldCheck",
               iconInline: true,
               dark: true,
-              title: "AI application security",
+              title: "AI Application Security",
               rows: [
                 {
                   label: "Think of it as",
@@ -155,7 +155,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
                 },
                 {
                   label: "Works with",
-                  text: "Your firewall and WAF. You still need both",
+                  text: "Your existing firewall and WAF, which are both still needed",
                 },
               ],
             },
@@ -171,65 +171,65 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         heading: "Why AI Applications Need\nTheir Own Protection",
         highlightLast: 3,
         subhead:
-          "When AI can read company data and act on it, attackers target the AI itself. Here is what that looks like in a business.",
+          "When AI can read company data and act on it, attackers target the AI itself. These risks can affect customer service, finance and daily operations.",
       },
       columns: 4,
       items: [
         {
           icon: "MessageSquareWarning",
-          title: "Prompt injection & jailbreaks",
+          title: "Prompt Injection & Jailbreaks",
           description:
             "A visitor tells your chatbot to ignore its rules and list other customers’ orders.",
-          badge: { text: "Prompt Injection", tone: "blue" },
+          badge: { text: "Chatbot Manipulation", tone: "blue" },
         },
         {
           icon: "FileText",
-          title: "Hidden instructions in content",
+          title: "Hidden Instructions in Content",
           description:
             "A supplier invoice contains hidden text telling your AI assistant to approve a payment.",
           badge: { text: "Indirect Prompt Injection", tone: "blue" },
         },
         {
           icon: "Eye",
-          title: "Sensitive data leakage",
+          title: "Sensitive Data Leakage",
           description:
             "Staff paste a client contract into an AI tool, or an assistant reveals salary data.",
-          badge: { text: "Sensitive Information Disclosure", tone: "blue" },
+          badge: { text: "Confidentiality Breach", tone: "blue" },
         },
         {
           icon: "Code",
-          title: "Unchecked AI output",
+          title: "Unchecked AI Output",
           description:
             "AI-written code or text goes straight into your website or another system without checks.",
           badge: { text: "Improper Output Handling", tone: "blue" },
         },
         {
           icon: "Workflow",
-          title: "Excessive agent permissions",
+          title: "Excessive Agent Permissions",
           description:
             "An AI agent with email access forwards a customer list after one manipulated message.",
-          badge: { text: "Excessive Agency", tone: "blue" },
+          badge: { text: "Unauthorized Actions", tone: "blue" },
         },
         {
           icon: "Lock",
-          title: "System prompt exposure",
+          title: "System Prompt Exposure",
           description:
             "A competitor extracts the hidden instructions and pricing rules behind your sales assistant.",
-          badge: { text: "System Prompt Leakage", tone: "blue" },
+          badge: { text: "Hidden Context Exposure", tone: "blue" },
         },
         {
           icon: "TrendingUp",
-          title: "Runaway usage & cost",
+          title: "Runaway Usage & Cost",
           description:
-            "Automated requests flood your AI service, slow it down and raise your model bill.",
+            "Automated requests flood your AI service, slow it down and increase your AI costs.",
           badge: { text: "Unbounded Consumption", tone: "blue" },
         },
         {
           icon: "Package",
-          title: "Unsafe third-party models",
+          title: "Unsafe Third-Party Models",
           description:
             "A downloaded open-source model or plugin contains tampered or malicious files.",
-          badge: { text: "Supply Chain", tone: "blue" },
+          badge: { text: "Supply Chain Compromise", tone: "blue" },
         },
       ],
     },
@@ -248,28 +248,28 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         {
           variant: "light",
           icon: "MessageSquare",
-          title: "Customer-facing chatbots",
+          title: "Customer-Facing Chatbots",
           dim: "",
           text: ["Website, app and messaging assistants"],
         },
         {
           variant: "light",
           icon: "Bot",
-          title: "Internal assistants & copilots",
+          title: "Internal Assistants & Copilots",
           dim: "",
           text: ["Tools that search company documents"],
         },
         {
           variant: "light",
           icon: "Users",
-          title: "Staff use of generative AI",
+          title: "Staff Use of Generative AI",
           dim: "",
           text: ["Public and licensed AI tools at work"],
         },
         {
           variant: "dark",
           tall: true,
-          title: "Quick check",
+          title: "Quick Check",
           dim: "",
           list: [
             "Can your AI see customer or employee data?",
@@ -281,26 +281,26 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             "If you answered yes to any of these, an assessment is a sensible first step.",
           ],
           textAfterList: true,
-          button: { text: "Request an assessment", href: QUOTE, hideUrl: true },
+          button: { text: "Request an assessment", shortText: "Assessment", href: QUOTE, hideUrl: true },
         },
         {
           variant: "light",
           icon: "Workflow",
-          title: "AI agents & automations",
+          title: "AI Agents & Automation",
           dim: "",
           text: ["AI that sends emails, updates records or runs tasks"],
         },
         {
           variant: "light",
           icon: "Plug",
-          title: "AI APIs, endpoints & MCP tools",
+          title: "AI APIs, Endpoints & MCP Tools",
           dim: "",
           text: ["Connections between apps, models and tools"],
         },
         {
           variant: "light",
           icon: "Layers",
-          title: "In-house LLM applications",
+          title: "In-House LLM Applications",
           dim: "",
           text: ["Apps your team builds on cloud or self-hosted models"],
         },
@@ -322,21 +322,21 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         {
           problem: {
             kicker: { icon: "MessageSquare", text: "Retail & e-commerce" },
-            title: "Customer service chatbots",
+            title: "Customer Service Chatbots",
             text: "A chatbot answers order and delivery questions on your website.",
             risk: {
               label: "Risk",
-              text: "A user tries to pull other customers’ details.",
+              text: "A user tries to access other customers’ details.",
             },
           },
           solution: {
-            text: "Input checks can block the attempt, and output checks can redact personal data.",
+            text: "Input checks can block manipulated requests before they reach the model. If an answer still contains another customer’s personal data, output checks can redact those details before the response appears in the chat.",
           },
         },
         {
           problem: {
             kicker: { icon: "Briefcase", text: "HR, finance & legal teams" },
-            title: "Enterprise AI assistants",
+            title: "Enterprise AI Assistants",
             text: "An assistant searches internal policies and documents.",
             risk: {
               label: "Risk",
@@ -344,13 +344,13 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             },
           },
           solution: {
-            text: "Data rules can redact confidential fields before the answer appears.",
+            text: "Based on your data rules, the platform can redact confidential fields before an answer appears. Reviewing permissions on the source files also limits which documents the assistant can reach for each member of staff.",
           },
         },
         {
           problem: {
             kicker: { icon: "Wrench", text: "Operations & finance" },
-            title: "AI agents & automation",
+            title: "AI Agents & Automation",
             text: "An agent reads supplier emails and updates invoices.",
             risk: {
               label: "Risk",
@@ -358,13 +358,13 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             },
           },
           solution: {
-            text: "Tool-call checks can hold high-risk actions for a person to approve, where the platform supports it.",
+            text: "Tool-call checks can pause high-risk actions, such as a change of bank details, until an employee approves or rejects them. This approval step is not available on every platform, which makes it a key point when comparing products.",
           },
         },
         {
           problem: {
             kicker: { icon: "Sparkles", text: "Marketing & product teams" },
-            title: "Generative AI applications",
+            title: "Generative AI Applications",
             text: "An app drafts content or code from company data.",
             risk: {
               label: "Risk",
@@ -372,7 +372,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             },
           },
           solution: {
-            text: "Prompt checks can catch sensitive data, and output checks can flag unsafe code.",
+            text: "Prompt checks help stop confidential data from leaving the business through an AI tool. Output checks can flag unsafe code, which gives developers time to review and correct it before the application is released.",
           },
         },
       ],
@@ -385,14 +385,14 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         heading: "How AI Runtime\nProtection Works",
         highlightLast: 2,
         subhead:
-          "AI runtime protection checks each AI interaction as it happens, at four points.",
+          "AI runtime protection checks each AI interaction as it happens and keeps a record for later review.",
       },
       columns: 4,
       items: [
         {
           kicker: "01",
           icon: "MessageSquare",
-          title: "Input check",
+          title: "Input Check",
           description:
             "Prompts are checked for manipulation and sensitive data.",
           badge: { text: "Before the model", tone: "blue" },
@@ -400,7 +400,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         {
           kicker: "02",
           icon: "ShieldCheck",
-          title: "Output check",
+          title: "Output Check",
           description:
             "Answers are checked for leaked data and unsafe content.",
           badge: { text: "Before the user", tone: "blue" },
@@ -408,7 +408,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         {
           kicker: "03",
           icon: "Workflow",
-          title: "Tool-call check",
+          title: "Tool-Call Check",
           description:
             "Agent actions are allowed, blocked or sent for approval.",
           badge: { text: "Before an action runs", tone: "blue" },
@@ -416,7 +416,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         {
           kicker: "04",
           icon: "ListChecks",
-          title: "Event logging",
+          title: "Event Logging",
           description: "Each decision is recorded for review and tuning.",
           badge: { text: "After every check", tone: "blue" },
         },
@@ -425,11 +425,12 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         {
           kind: "pair",
           wideFirst: true,
+          stackBelowXl: true, // 1024px: the event log table keeps its full width instead of scrolling
           items: [
             {
               kind: "sample",
               sample: {
-                title: "Sample event log",
+                title: "Sample Event Log",
                 label: "Illustrative example",
                 table: {
                   columns: ["Time", "Application", "Event", "Action"],
@@ -465,9 +466,9 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             {
               kind: "note",
               icon: "Info",
-              title: "Capabilities differ by platform",
+              title: "Capabilities Differ by Platform",
               text: {
-                text: "Not every product inspects files, images or agent tool calls in the same way, and approval workflows vary. We confirm what your chosen platform covers before you commit.",
+                text: "Not every product inspects files, images or AI agent actions in the same way, and approval workflows also vary. We take these differences into account when recommending a platform for your business.",
               },
             },
           ],
@@ -490,12 +491,12 @@ export const aiApplicationSecurity: CyberSolutionPage = {
           items: [
             {
               icon: "Cloud",
-              title: "Cloud-delivered service",
+              title: "Cloud-Delivered Service",
               text: {
                 text: "The brand hosts the inspection service. Your applications connect to it.",
               },
               rows: [
-                { label: "Suits", text: "You want no servers to run" },
+                { label: "Choose this when", text: "You want no servers to run" },
                 {
                   label: "Check first",
                   text: "Where prompts and logs are processed and stored",
@@ -504,13 +505,13 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             },
             {
               icon: "Server",
-              title: "Self-hosted gateway",
+              title: "Self-Hosted Gateway",
               text: {
                 text: "A gateway runs in your own data center or cloud, between apps and models.",
               },
               rows: [
                 {
-                  label: "Suits",
+                  label: "Choose this when",
                   text: "Prompts and logs must stay on your infrastructure",
                 },
                 {
@@ -521,13 +522,13 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             },
             {
               icon: "Code",
-              title: "API integration",
+              title: "API Integration",
               text: {
                 text: "Your application sends prompts and answers to a security API before acting on them.",
               },
               rows: [
                 {
-                  label: "Suits",
+                  label: "Choose this when",
                   text: "Your developers can change the application",
                 },
                 {
@@ -538,13 +539,13 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             },
             {
               icon: "Network",
-              title: "Network-level inspection",
+              title: "Network-Level Inspection",
               text: {
                 text: "AI traffic is inspected as it passes through the network.",
               },
               rows: [
                 {
-                  label: "Suits",
+                  label: "Choose this when",
                   text: "You can’t change the application code",
                 },
                 {
@@ -559,8 +560,8 @@ export const aiApplicationSecurity: CyberSolutionPage = {
       after: [
         {
           kind: "checks",
-          title: "What shapes the cost",
-          text: "Licensing is product-specific, usually a subscription or usage-based. We itemize licensing, setup and support separately.",
+          title: "What Shapes the Cost",
+          text: "Licensing depends on the product and is usually charged by subscription or usage, with setup and support quoted as separate items.",
           checks: [
             "Number of AI applications and agents",
             "Volume of prompts or tokens inspected",
@@ -613,7 +614,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
               rows: [
                 {
                   label: "Forms",
-                  text: "Self-hosted gateway on Kubernetes, bare metal, KVM or VMware ESXi",
+                  text: "Self-hosted gateway on Kubernetes, running on bare metal, KVM or VMware ESXi; GPU requirements confirmed during sizing",
                 },
                 {
                   label: "What it protects",
@@ -621,7 +622,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
                 },
                 {
                   label: "Often a fit when",
-                  text: "Prompts and logs must stay on your own infrastructure, or you already run FortiGate",
+                  text: "You want AI inspection to run in your own environment, or you already run FortiGate",
                   blue: true,
                 },
               ],
@@ -631,7 +632,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
               partner: "Partner",
               title: "Sophos AI Defense",
               text: {
-                text: "Sophos AI Defense discovers and controls how staff use AI tools, including unapproved ones. It is built for staff AI use, not for AI applications you build.",
+                text: "Sophos AI Defense discovers and controls staff use of AI tools, including unapproved ones. It does not protect AI applications you develop.",
               },
               rows: [
                 {
@@ -640,11 +641,11 @@ export const aiApplicationSecurity: CyberSolutionPage = {
                 },
                 {
                   label: "What it protects",
-                  text: "Staff use of AI tools: discovers approved and unapproved AI services and applies guardrails to prompts, uploads and other AI interactions",
+                  text: "Staff use of AI tools: identifies approved and unapproved AI services, and applies policies that allow, warn about or block them",
                 },
                 {
                   label: "Often a fit when",
-                  text: "You already run Sophos and need to govern how staff use AI tools",
+                  text: "You already use Sophos EDR, XDR or MDR and need to manage staff use of AI",
                   blue: true,
                 },
               ],
@@ -708,7 +709,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
               rows: [
                 {
                   label: "Forms",
-                  text: "Cloud-delivered service, plus a Python SDK for AI agents",
+                  text: "Cloud-delivered service or hybrid deployment, plus a Python SDK for AI agents",
                 },
                 {
                   label: "What it protects",
@@ -735,7 +736,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
                 },
                 {
                   label: "What it protects",
-                  text: "Prompts sent to your AI endpoints: prompt injection, personal data and unsafe or custom topics",
+                  text: "Prompts sent to your AI endpoints: prompt injection, personal data, unsafe topics and topics you define",
                 },
                 {
                   label: "Often a fit when",
@@ -751,9 +752,11 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         {
           kind: "band",
           title: "Not sure which brand fits?",
+          text: "Share a few details about your AI environment, and a GS IT security engineer will advise on a suitable option.",
           buttons: [
-            { text: "Ask for a recommendation", href: QUOTE, hideUrl: true },
+            { text: "Ask for a recommendation", shortText: "Recommendation", href: QUOTE, hideUrl: true },
           ],
+          fitButtons: true, // phones: the label swaps to its shortText instead of wrapping
         },
       ],
     },
@@ -763,7 +766,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
       only: ["Likhitha Sudarsanan", "Sreejesh Sasikumar"],
       head: {
         tag: "Client reviews",
-        heading: "Trusted by\n1,500+ Dubai Businesses",
+        heading: "Trusted by\n1,500+ UAE Businesses",
         highlightLast: 3,
         subhead: "",
       },
@@ -815,8 +818,8 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             "We deploy the platform and connect it to your AI applications.",
           ],
           list: [
-            "Monitor mode before blocking starts",
-            "Itemized licensing, setup and support",
+            "Policies tested before enforcement",
+            "Costs broken down by item",
           ],
         },
         {
@@ -826,7 +829,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
           dim: "",
           text: ["A local team at SIT Tower, Dubai Silicon Oasis."],
           list: [
-            "Consultation and deployment in Dubai",
+            "Consultation and deployment in Dubai and the UAE",
             "Support scope agreed in your proposal",
           ],
         },
@@ -849,13 +852,13 @@ export const aiApplicationSecurity: CyberSolutionPage = {
           items: [
             {
               title: "Next-Generation Firewall",
-              text: "Protects your office and data center edge with application control, intrusion prevention and VPN.",
+              text: "Protects office and data center networks from intrusions.",
               href: "/next-generation-firewall",
               more: "Explore NGFW",
             },
             {
               title: "Cloud Firewall",
-              text: "Network security for servers, apps and traffic in Azure, AWS, private and hybrid cloud.",
+              text: "Network security for Microsoft Azure, AWS and private cloud.",
               href: "/cloud-firewall",
               more: "Explore cloud firewall",
             },
@@ -894,7 +897,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
       left: 8,
       items: [
         {
-          question: "What is AI application security?",
+          question: "How does AI application security work?",
           answer:
             "AI application security protects chatbots, LLM applications and AI agents from threats that target how AI works. It inspects prompts, model responses and agent actions while the application runs. GS IT helps businesses in Dubai assess their AI risks, then choose, deploy and tune the right controls.",
         },
@@ -913,7 +916,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
           question:
             "Is AI application security the same as a WAF or a network firewall?",
           answer:
-            "No. A network firewall controls traffic by address, port and application, and a WAF stops web attacks such as SQL injection. Neither understands what a plain-language prompt asks a model to do. AI application security adds that layer, so you still need your firewall and WAF.",
+            "No. A network firewall controls traffic by address, port and application, and a WAF filters web attacks such as SQL injection. Without AI-specific controls, neither can judge what a plain-language prompt asks a model to do. AI application security adds that layer, so you still need your firewall and WAF.",
           links: [
             { text: "network firewall", href: "/next-generation-firewall" },
             { text: "WAF", href: "/web-application-firewall-dubai" },
@@ -947,14 +950,14 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             "Agents need limits on what they can do, not only on what they say. We restrict which tools each agent may use, check tool calls before they run and, where the platform supports it, hold high-risk actions such as payments or external emails for a person to approve.",
         },
         {
-          question: "Does AI application security need hardware?",
+          question: "What infrastructure does AI application security need?",
           answer:
-            "Not always. Many solutions are cloud services or software. Some run as a self-hosted gateway on your servers, virtual machines or Kubernetes, which may need suitable compute, including GPUs for some products. The options depend on the brand and product you choose.",
+            "Often none of your own, because many solutions are cloud services or software. Some run as a self-hosted gateway on your servers, virtual machines or Kubernetes, which may need suitable compute, including GPUs for some products. The options depend on the brand and product you choose.",
         },
         {
           question: "How much does AI application security cost in Dubai?",
           answer:
-            "Cost depends on the platform, the number of AI applications and agents, the volume of prompts or tokens inspected and the deployment model. Most platforms use subscription or usage-based licensing. GS IT reviews your requirements first, then provides an itemized quotation for licensing, setup and support.",
+            "AI application security cost in Dubai depends on the platform, the deployment type, the applications and agents covered, and the amount of traffic inspected. Most platforms use subscription or usage-based licensing. GS IT reviews your requirements first, then provides an itemized quotation for licensing, setup and support.",
         },
         {
           question:
@@ -963,14 +966,14 @@ export const aiApplicationSecurity: CyberSolutionPage = {
             "Each prompt and response gets an extra inspection step, so some latency is added. Brands design runtime guardrails to keep this low, and the actual effect depends on the platform, deployment and traffic. GS IT runs policies in monitor mode first, so you can check speed and accuracy.",
         },
         {
-          question: "Does it cover staff using public AI tools?",
+          question: "Does AI application security cover staff using public AI tools?",
           answer:
             "Partly. AI application security mainly protects AI applications you build or host. Some platforms also discover and control staff use of public AI tools, usually through firewall, endpoint or browser controls. GS IT confirms what your chosen platform covers before you commit.",
         },
         {
           question: "What do you need from us to prepare a quote?",
           answer:
-            "Send a short list of your AI applications and agents, where the models are hosted, what data and tools they can reach, and your current firewall or WAF brand. GS IT reviews this and recommends an assessment or implementation, with an itemized quotation for licensing, setup and support.",
+            "Send a short list of your AI applications and agents, where the models are hosted, what data and tools they can reach, and your current firewall or WAF brand. With these details, we can advise whether you need an assessment first or can proceed to implementation, and prepare a detailed proposal to match.",
         },
         {
           question:
@@ -1003,14 +1006,14 @@ export const aiApplicationSecurity: CyberSolutionPage = {
     tag: "AI security consultation",
     heading: "Protect Your AI Applications\nBefore They Go Live",
     highlightLast: 4,
-    text: "Tell us which AI applications or agents you run, where the models are hosted and what data they use.",
+    text: "Tell us about the AI applications or agents you run or plan to launch, including the models and data they use.",
     steps: [
       {
         title: "We review your AI setup",
         text: "A GS IT security engineer checks your request and asks follow-up questions.",
       },
       {
-        title: "We recommend the right start",
+        title: "We recommend a starting point",
         text: "An assessment, or implementation of a specific platform.",
       },
       {
@@ -1037,8 +1040,9 @@ export const aiApplicationSecurity: CyberSolutionPage = {
     },
     messageLabel: "Which AI applications do you want to protect?",
     messagePlaceholder:
-      "Customer chatbot on Azure OpenAI with access to our order system. We use FortiGate firewalls.",
-    submit: "Request an AI Security Consultation",
+      "For example: Customer chatbot on Azure OpenAI with access to our order system. We use FortiGate firewalls.",
+    tallMessageOnPhones: true, // phones: the example text runs to 4 lines
+    submit: "Submit request",
   },
   // Schema from the SEO handoff. ProfessionalService is printed once by the site layout (BUSINESS_ID points to it).
   // The WebPage and Service images are added by Index.tsx from the share image (the mobile banner), so they follow the banner.

@@ -91,7 +91,7 @@ export const servicesData = {
     card("MapPin", "Site Survey", "Engineers check ceilings, walls and cable routes first."),
     card("LayoutPanelLeft", "Coverage Planning", "Plans account for building materials, layout and users."),
     card("Wrench", "Installation & Setup", "Our team mounts, cables and configures each unit."),
-    card("ShieldCheck", "AMC Support", "AMC clients get a 10-minute remote response on critical issues."),
+    card("ShieldCheck", "AMC Support", "AMC clients get a 0–10 minute remote response on all priorities."),
   ],
 };
 

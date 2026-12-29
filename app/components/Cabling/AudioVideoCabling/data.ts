@@ -1,7 +1,7 @@
 import { portfolioFormatted, contactData, portfolioData } from "@/app/components/common/data";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
-import type { PricingSectionData } from "@/app/components/CablingServicePage/types";
+import type { ContactSectionData, PricingSectionData } from "@/app/components/CablingServicePage/types";
 import { testimonials } from "../CableRearrangement/data";
 
 // Add the downloaded Figma images at these paths. SVG icons and shared review
@@ -9,8 +9,8 @@ import { testimonials } from "../CableRearrangement/data";
 const assetRoot = "/assets/images/cabling/av-cabling";
 
 export const audioVideoCablingAssets = {
-  heroDesktop: `${assetRoot}/av-cabling-hero.webp`,
-  heroMobile: `${assetRoot}/av-cabling-hero-mobile.jpg`,
+  heroDesktop: `${assetRoot}/av-cabling-hero-video-meeting.webp`,
+  heroMobile: `${assetRoot}/av-cabling-hero-video-meeting-mobile.jpg`,
   explainer: `${assetRoot}/av-cabling-explained-desktop.webp`,
   explainerMobile: `${assetRoot}/av-cabling-explained-mobile.jpg`,
   services: {
@@ -34,46 +34,46 @@ export const audioVideoCablingAssets = {
 const arrowIcon = "/assets/images/icons/fullarrow.svg";
 
 const hero: FeatureItem = {
-  tag: "Audio video cabling services · Dubai",
+  tag: "AV Signal Infrastructure · Dubai & UAE",
   heading: "Audio Video Cabling in Dubai",
   highlightLast: 2,
   subheading:
-    "Every screen, camera and speaker cabled before the ceiling closes.",
+    "AV cabling installed, labeled and tested before your equipment arrives.",
   description:
-    "GS IT installs the cabling behind meeting rooms, boardrooms, video walls and audio systems: Cat6A, HDBaseT and AV-over-IP runs, table and floor boxes, speaker lines and the AV rack, labeled to your AV schematic and tested before the equipment arrives.",
+    "GS IT provides audio video cabling for meeting rooms, boardrooms, training rooms and video walls across the UAE. We work from your AV design and test the cables for screens, cameras, microphones and speakers.",
   backgroundImage: audioVideoCablingAssets.heroDesktop,
-  backgroundImageAlt: "Audio video cabling run to a meeting room display, camera and AV rack",
+  backgroundImageAlt: "Video meeting room beside equipment racks where a technician connects cables, with cable trays overhead",
   mobbanner: audioVideoCablingAssets.heroMobile,
   buttons: [
     {
-      text: "Send your room layout",
+      text: "See inside a cabled room",
       icon: arrowIcon,
       bgButton: "bg-primary",
       dark: true,
-      href: "#request",
+      href: "#inside-room",
       hideUrl: true,
     },
     {
-      text: "See inside a cabled room",
+      text: "Book a consultation",
       icon: arrowIcon,
       bgButton: "bg-white",
       dark: false,
-      href: "#inside-room",
+      href: "#request",
       hideUrl: true,
     },
   ],
   points: [
     { value: "Cat6A", desc: "in walls and ceilings" },
-    { value: "100 m", desc: "HDBaseT per link" },
-    { value: "1 schedule", desc: "matching your schematic" },
+    { value: "Up to 100 m", desc: "On one HDBaseT link" },
+    { value: "1 cable schedule", desc: "Matched to your AV drawings" },
   ],
 };
 
 const explainer = {
   header: {
     tag: "AV cabling explained",
-    heading: "Great AV Rooms Look Wireless.\nThe Cabling Is Just Hidden Well.",
-    highlightLast: 4,
+    heading: "How Audio Video Cabling\nWorks in a Meeting Room",
+    highlightLast: 5,
     subhead:
       "Behind every clean meeting room is a set of runs, boxes and labels planned before the walls were finished.",
   } satisfies SectionHeaderData,
@@ -103,8 +103,8 @@ const explainer = {
   mobile: {
     header: {
       tag: "AV cabling explained",
-      heading: "Great AV Rooms Look Wireless.\nThe Cabling Is Just Hidden Well.",
-      highlightLast: 4,
+      heading: "How Audio Video Cabling\nWorks in a Meeting Room",
+      highlightLast: 5,
       subhead:
         "Behind every clean meeting room is a set of runs, boxes and labels planned before the walls were finished.",
     },
@@ -128,7 +128,7 @@ const explainer = {
 
 const servicesHeader: SectionHeaderData = {
   tag: "What we provide",
-  heading: "AV Cabling Services\n for Every Room and Screen",
+  heading: "AV Cabling Services\nfor Every Room & Screen",
   highlightLast: 5,
   subhead:
     "From a single huddle room to a full floor of meeting spaces and signage, cabled as one scope alongside your data network.",
@@ -141,7 +141,7 @@ const services = {
       image: audioVideoCablingAssets.services.meetingVideoRoom,
       imageAlt: "Cabled meeting and video room",
       kind: "Meeting rooms",
-      title: "Meeting & video room cabling",
+      title: "Meeting & Video Room Cabling",
       description:
         "Rooms that join Teams or Zoom calls every day, with a display, camera, ceiling microphones and guest connections.",
       includes: "Display backbox, camera run, table and floor box.",
@@ -150,7 +150,7 @@ const services = {
       image: audioVideoCablingAssets.services.boardroomTrainingRoom,
       imageAlt: "Boardroom and training room AV cabling",
       kind: "Boardrooms",
-      title: "Boardroom & training room cabling",
+      title: "Boardroom & Training Room Cabling",
       description:
         "Larger rooms with two displays or a projector, a lectern and audio that has to reach every seat.",
       includes: "HDBaseT links, lectern box, control panel runs.",
@@ -159,7 +159,7 @@ const services = {
       image: audioVideoCablingAssets.services.displayVideoWallSignage,
       imageAlt: "Display and video wall cabling",
       kind: "Screens",
-      title: "Display, video wall & signage cabling",
+      title: "Display, Video Wall & Signage Cabling",
       description:
         "Screens and players across a floor or building, fed point to point or over an AV network.",
       includes: "Cat6A and power per screen, AV-over-IP switch runs.",
@@ -168,7 +168,7 @@ const services = {
       image: audioVideoCablingAssets.services.microphoneSpeaker,
       imageAlt: "Ceiling microphone and speaker cable terminated above a suspended ceiling",
       kind: "Audio",
-      title: "Microphone & speaker cabling",
+      title: "Microphone & Speaker Cabling",
       description:
         "Ceiling microphones, background music, paging zones and stage audio in halls and lobbies.",
       includes: "Dante runs, 100 V speaker circuits, volume plates.",
@@ -177,7 +177,7 @@ const services = {
       image: audioVideoCablingAssets.services.avRackControl,
       imageAlt: "AV rack and control cabling",
       kind: "Racks",
-      title: "AV rack & control cabling",
+      title: "AV Rack & Control Cabling",
       description:
         "The rack or credenza every run returns to, with extenders, switch, amplifiers and control processor.",
       includes: "Rack build, labeled panels, power and cooling space.",
@@ -186,7 +186,7 @@ const services = {
       image: audioVideoCablingAssets.services.recablingRooms,
       imageAlt: "Replacement AV cable run being pulled in an occupied meeting room",
       kind: "Existing rooms",
-      title: "Re-cabling rooms in use",
+      title: "Re-Cabling Rooms in Use",
       description:
         "Rooms that drop video or audio, use VGA at the table or have cables taped across the floor.",
       includes: "Link tests, replacement runs, after-hours work.",
@@ -197,36 +197,36 @@ const services = {
 const meetingRoomLayout = {
   header: {
     tag: "Inside a cabled meeting room",
-    heading: "Planned Behind the Wall,\n Under the Floor and Above the Ceiling",
+    heading: "Planned Behind the Wall,\nUnder the Floor & Above the Ceiling",
     highlightLast: 7,
     subhead:
-      "A video meeting room needs cabling in three places. Select one to see what goes in and where it runs.",
+      "The display, speakers and table each need their own cable routes. Select an area to see what goes in and where it runs.",
   } satisfies SectionHeaderData,
   figureTitle: "Illustrative meeting room",
   figureSubtitle: "Front view · cable routes",
-  allLabel: "All cabling",
+  allLabel: "All Cabling",
   areas: [
     {
       id: "1",
       number: "01",
-      title: "Display wall",
-      chip: "Display wall",
+      title: "Display Wall",
+      chip: "Display Wall",
       description:
         "Two Cat6A runs, power and a short HDMI link in a recessed backbox behind the screen, a camera or video bar run above it, and a PoE run to the touch panel by the door.",
     },
     {
       id: "2",
       number: "02",
-      title: "Ceiling audio",
-      chip: "Ceiling audio",
+      title: "Ceiling Audio",
+      chip: "Ceiling Audio",
       description:
         "PoE Cat6A to each ceiling microphone and speaker cable to each ceiling speaker, with pull points in the void and audio kept apart from power.",
     },
     {
       id: "3",
       number: "03",
-      title: "Table, floor & rack",
-      chip: "Table & rack",
+      title: "Table, Floor & Rack",
+      chip: "Table & Rack",
       description:
         "A table box for guest HDMI or USB-C fed from a floor box, an under-floor duct to the credenza, and every run ending on a labeled panel in the AV rack.",
     },
@@ -236,10 +236,10 @@ const meetingRoomLayout = {
 const cableBySignal = {
   header: {
     tag: "Cable by signal",
-    heading: "Which Cable Carries\n Video, Audio and Control?",
-    highlightLast: 7,
+    heading: "Which Cable Carries\nVideo & Audio?",
+    highlightLast: 3,
     subhead:
-      "The signal and the distance decide the cable. Anything longer than a few meters moves onto Cat6A or fiber.",
+      "The signal and the distance decide the cable. Video links longer than a few meters use Cat6A or fiber.",
   } satisfies SectionHeaderData,
   columns: ["Signal", "Cabling we install", "Limits we plan for"],
   rows: [
@@ -250,7 +250,7 @@ const cableBySignal = {
       cabling:
         "A short HDMI or USB-C lead at each device; inside walls and ceilings, HDBaseT or AV over IP on Cat6A to the rack.",
       limits:
-        "Passive HDMI at 48 Gb/s is reliable to about 3 m; HDBaseT reaches 100 m on one link.",
+        "Passive HDMI at 48 Gb/s is reliable to about 3 m. HDBaseT reaches up to 100 m, depending on the extender and the video resolution.",
     },
     {
       image: audioVideoCablingAssets.cableBySignal.microphonesSpeakers,
@@ -272,9 +272,9 @@ const cableBySignal = {
     },
   ],
   note: {
-    title: "USB cameras have the shortest reach.",
+    title: "Plan the Camera Connection Early",
     description:
-      "Passive USB 2.0 reaches about 5 m and USB 3.0 about 3 m. When the room computer sits in a credenza or rack, we plan a USB extender over Cat6A, or a network camera, so the camera does not drop out mid-call.",
+      "A USB camera has to be close to the room computer. If the computer is in a rack, tell us early and we will include an extender or a network camera.",
   },
 };
 
@@ -289,36 +289,36 @@ const existingIssues = {
   items: [
     {
       number: "01",
-      title: "Screen flickers or goes black",
+      title: "Screen Flickers or Goes Black",
       description:
         "Usually a long passive HDMI lead, or an extender on cable it was not designed for.",
     },
     {
       number: "02",
-      title: "Camera drops out during calls",
+      title: "Camera Drops Out During Calls",
       description: "The USB run is longer than its specification allows.",
     },
     {
       number: "03",
-      title: "Hum or buzz from the speakers",
+      title: "Hum or Buzz From the Speakers",
       description:
         "Audio cable runs beside power, or unbalanced cable is used over distance.",
     },
     {
       number: "04",
-      title: "Guests cannot connect at the table",
+      title: "Guests Cannot Connect at the Table",
       description:
         "VGA or one fixed HDMI lead instead of a table box with HDMI and USB-C.",
     },
     {
       number: "05",
-      title: "Cables taped across the floor",
+      title: "Cables Taped Across the Floor",
       description:
         "No floor box or duct between the table and the wall or credenza.",
     },
     {
       number: "06",
-      title: "Nobody knows which cable is which",
+      title: "AV Cables Without Labels",
       description: "No labels or schedule were left from the original fit-out.",
     },
   ],
@@ -338,31 +338,31 @@ const delivery = {
   steps: [
     {
       label: "Input",
-      title: "AV design & schematic",
+      title: "AV Design & Schematic",
       description:
         "Device positions, rack location and termination types from your AV integrator or consultant.",
     },
     {
       label: "GS IT",
-      title: "Containment at first fix",
+      title: "Conduit & Floor Boxes",
       description:
         "Conduit, floor boxes, display backboxes and pull points installed while walls and ceilings are open.",
     },
     {
       label: "GS IT",
-      title: "Cable pull & labels",
+      title: "Cable Installation & Labels",
       description:
         "Every run pulled to its device position and labeled with the schematic cable ID.",
     },
     {
       label: "GS IT",
-      title: "Terminate & test",
+      title: "Terminate & Test",
       description:
         "Cat6A certified, speaker lines checked and the cable schedule completed.",
     },
     {
       label: "Handover",
-      title: "AV equipment installed",
+      title: "AV Equipment Installed",
       description:
         "Your integrator mounts, connects and commissions the equipment on tested cabling.",
     },
@@ -410,22 +410,22 @@ const pricing: PricingSectionData = {
   factors: [
     [
       "01",
-      "Rooms & devices",
+      "Rooms & Devices",
       "The number of rooms and devices, and the cable length from each to the AV rack.",
     ],
     [
       "02",
-      "Boxes & containment",
+      "Floor Boxes & Conduit",
       "Floor boxes, table boxes, display backboxes and conduit, especially in finished rooms.",
     ],
     [
       "03",
-      "Cable type",
+      "Cable Type",
       "Shielded Cat6A where the extender maker requires it, fiber for long links, speaker cable by load.",
     ],
     [
       "04",
-      "Fit-out or room in use",
+      "New Fit-Out or Room in Use",
       "Open ceilings are quickest. Rooms in daily use may need after-hours or weekend work.",
     ],
   ],
@@ -443,33 +443,33 @@ const relatedServices = {
   nodes: [
     {
       category: "Rooms",
-      title: "Meeting room solutions",
+      title: "Meeting Room Solutions",
       description: "Displays, cameras and audio for video meeting rooms.",
       href: "/meeting-room-solutions",
     },
     {
       category: "Boardrooms",
-      title: "Boardroom AV solutions",
+      title: "Boardroom AV Solutions",
       description: "Larger rooms, dual displays and voice reinforcement.",
       href: "/boardroom-av-solutions",
     },
     {
       category: "AV cabling",
-      title: "AV cabling",
+      title: "AV Cabling",
       description: "Every run between the AV devices and the rack",
       image: audioVideoCablingAssets.relatedServices,
-      imageAlt: "Cat6A AV cable terminated on a labelled rack patch panel",
+      imageAlt: "Cat6A AV cable terminated on a labeled rack patch panel",
       href: "/audio-video-cabling",
     },
     {
       category: "Screens",
-      title: "Video wall solutions",
+      title: "Video Wall Solutions",
       description: "Video walls and large-format displays.",
       href: "/video-wall-solutions",
     },
     {
       category: "Infrastructure",
-      title: "Structured cabling",
+      title: "Structured Cabling",
       description: "Data, voice and fiber for the whole building.",
       href: "/structured-cabling-company",
     },
@@ -491,8 +491,8 @@ const whyChoose = {
 const faq = {
   faqHeaderData: {
     tag: "FAQs",
-    heading: "AV Cabling Questions",
-    highlightLast: 2,
+    heading: "Frequently Asked Questions\non Audio Video Cabling Services",
+    highlightLast: 5,
   },
   variant: "default" as const,
   numberOfListLeft: 8,
@@ -502,7 +502,7 @@ const faq = {
     {
       question: "What is audio video cabling?",
       answer:
-        "Audio video cabling is the cable, containment and termination that carries video, sound, control and power between AV devices: displays, cameras, microphones, speakers, table connections and the AV rack. In modern rooms most of it is Cat6A inside walls and ceilings, with HDMI or USB only for the last few meters.",
+        "Audio video cabling connects the screens, cameras, microphones and speakers in a room to the AV rack. It carries picture, sound, control signals and power. Cat6A is used for most routes, and short HDMI or USB cables connect the devices.",
     },
     {
       question:
@@ -555,7 +555,7 @@ const faq = {
     {
       question: "When should AV cabling be installed in a fit-out?",
       answer:
-        "Containment, floor boxes and display backboxes go in at first fix, before walls and ceilings close. Cable is pulled at second fix, then terminated and tested before the AV integrator installs equipment. Missing the first-fix window usually means surface trunking or opening finished ceilings later.",
+        "Install it before the walls and ceilings are closed. The conduit, floor boxes and display backboxes come first, then the cable. We test the cable before the AV integrator brings the equipment. Later work usually means surface trunking or opening a finished ceiling.",
     },
     {
       question: "Can you re-cable a meeting room that is already in use?",
@@ -580,36 +580,46 @@ const faq = {
     {
       question: "Do you also supply and install the AV equipment?",
       answer:
-        "This page covers the cabling. GS IT's audio visual team designs, supplies, installs and supports meeting room, boardroom, classroom, video wall and audio systems, so cabling and equipment can come from one company, or we can cable for your own AV integrator.",
-      links: [{ text: "boardroom", href: "/boardroom-av-solutions" }],
+        "Yes. Our audio visual team designs, supplies and installs systems for meeting rooms, boardrooms, classrooms and video walls. You can order the equipment with the cabling, or we can cable for your own AV integrator.",
+      links: [{ text: "boardrooms", href: "/boardroom-av-solutions" }],
     },
   ],
 };
 
-const contact = {
+const contact: ContactSectionData = {
   image: audioVideoCablingAssets.contact,
   mobileImage: audioVideoCablingAssets.contactMobile,
   imageAlt: "Meeting room AV cable routes being planned on a room layout",
-  desktopAlt: true,
   tag: "Start with the room",
   heading: "Send Us the Room Layout.\nWe Will Plan Every AV Run.",
-  highlightLast: 11,
+  // ContactSection colors exactly the last N words: 6 keeps the second line blue, as on the live page.
+  highlightLast: 6,
   description:
     "New fit-out, extra rooms or a room that keeps failing: share what you have and we will come back with a cabling plan and an itemized quote.",
+  // ContactSection fills its points row by row, so they are listed in reading order:
+  // layout | positions, rack | fit-out (the same order the live page shows).
   points: [
     "Room layout or AV schematic",
-    // Listed column by column (the CTA grid fills top-to-bottom), so on screen
-    // it reads row by row like the HTML: layout | positions, rack | fit-out.
-    "AV rack or credenza location",
     "Display, camera and speaker positions",
+    "AV rack or credenza location",
     "Fit-out stage and target dates",
   ],
-  button: {
-    text: "Send your room layout",
-    href: "mailto:hello@gs-it.ae?subject=AV%20cabling%20room%20layout",
-  },
+  steps: [],
   phone: contactData.phone,
   phoneHref: contactData.phoneHref,
+  formTitle: "Request a Consultation",
+  formFields: [
+    { label: "Name*", type: "text" },
+    { label: "Company", type: "text" },
+    { label: "Phone*", type: "tel" },
+    { label: "Email*", type: "email" },
+  ],
+  messageLabel: "Tell us more",
+  messagePlaceholder: "",
+  uploadLabel: "Room layout",
+  uploadButtonText: "Upload file",
+  emptyFileText: "No file chosen",
+  submitText: "Submit request",
 };
 
 export const audioVideoCablingData = {

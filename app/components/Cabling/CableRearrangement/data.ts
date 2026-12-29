@@ -4,11 +4,11 @@ import type { FeatureItem as HeroData } from "@/app/components/common/Banner/Ban
 import type { TestimonialItem } from "@/app/components/CablingServicePage/types";
 
 export const heroData: HeroData = {
-  tag: "Cable Rearrangement & Repair · Dubai",
+  tag: "Network Cabling Support · Dubai & UAE",
   heading: "Cable Rearrangement,\nRepair & Maintenance in Dubai",
   highlightLast: 5,
   description:
-    "GS IT sorts out the cabling you already have: copper and fiber, in racks, comms rooms and ceilings, whoever installed it.",
+    "GS IT provides cable rearrangement, repair and maintenance for offices and server rooms across the UAE. We work on copper and fiber cabling, including systems installed by other companies.",
   bannercta: "Untidy racks organized, faulty links fixed, and records you can trust.",
   backgroundImage: "/assets/images/cabling/cable-rearrangement-banner.webp", // WebP of banner-desk.jpg (2 MB), full size
   backgroundImageAlt: "Network rack with bundled data cables",
@@ -23,19 +23,19 @@ export const heroData: HeroData = {
   ],
   buttons: [
     {
-      text: "Book a site visit",
+      text: "See our services",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "#request",
+      href: "#our-services",
       hideUrl: true,
     },
     {
-      text: "See our services",
+      text: "Book a consultation",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "#services",
+      href: "#request",
       hideUrl: true,
     },
   ],
@@ -43,8 +43,8 @@ export const heroData: HeroData = {
 
 export const servicesHeader = {
   tag: "Our services",
-  heading: "Cable Rearrangement,\nRepair and Maintenance Services",
-  highlightLast: 4,
+  heading: "Cable Rearrangement, Repair\n& Maintenance Services",
+  highlightLast: 3,
   subhead:
     "Three services for existing cabling, each booked the way the work needs: a planned job, a call-out or regular visits.",
 };
@@ -54,7 +54,7 @@ export const services = [
     image: "/assets/images/structured-cabling/Cable-rearrangement.webp",
     imageAlt: "Organized data center cabling",
     kind: "Planned job",
-    title: "Cable rearrangement",
+    title: "Cable Rearrangement",
     description:
       "Racks and comms rooms re-dressed, traced and relabeled while your office keeps working.",
     list: [
@@ -69,7 +69,7 @@ export const services = [
     image: "/assets/images/structured-cabling/Cabling-repair.jpg",
     imageAlt: "Technician in a hard hat working on wiring in an electrical cabinet",
     kind: "Call-out",
-    title: "Cabling repair",
+    title: "Cabling Repair",
     description:
       "Copper and fiber faults located with test equipment and fixed at the source.",
     list: [
@@ -84,7 +84,7 @@ export const services = [
     image: "/assets/images/structured-cabling/Cabling-maintenance.jpg",
     imageAlt: "Technician checking cabling in a wall cabinet with a tablet",
     kind: "Scheduled",
-    title: "Cabling maintenance",
+    title: "Cabling Maintenance",
     description:
       "Regular visits that keep racks tidy, records current and problem links in check.",
     list: [
@@ -144,10 +144,10 @@ export const rackAfter = [
 
 export const liveHeader = {
   tag: "Live networks",
-  heading: "Rearranged While\nYour Office Keeps Working",
-  highlightLast: 4,
+  heading: "Rearranged Around\nYour Office Hours",
+  highlightLast: 3,
   subhead:
-    "Most cabling we work on is live. These rules keep your systems running while the work is done.",
+    "Most cabling we work on is in daily use. We follow these rules to keep interruptions short.",
 };
 
 export const liveWorkRules = [
@@ -161,7 +161,7 @@ export const liveWorkRules = [
 
 export const repairHeader = {
   tag: "Cabling repair",
-  heading: "How We Find and Fix\nCabling Faults",
+  heading: "How We Find & Repair\nCabling Faults",
   highlightLast: 2,
   subhead:
     "We test before we touch anything, so the repair targets the actual fault, not a guess.",
@@ -189,6 +189,15 @@ export const fiberFaults = [
   ["Tight bend in a tray or panel", "Rerouted to remove the bend."],
 ];
 
+// Short block between the repair section and the price section: title and text only (no eyebrow, button or image).
+export const maintenanceVisitsHeader = {
+  tag: "",
+  heading: "Cabling Maintenance Visits",
+  highlightLast: 2,
+  subhead:
+    "We recommend a visit every 6 to 12 months. Our engineer inspects racks, patch cords and labels, repeats the test on weak links and handles small moves and changes. You receive updated records after the visit.",
+};
+
 export const priceHeader = {
   tag: "Pricing",
   heading: "What Affects the Price\nof Cabling Work?",
@@ -198,10 +207,10 @@ export const priceHeader = {
 };
 
 export const priceFactors = [
-  ["01", "Racks and ports", "How many racks, patch panels and ports are involved."],
-  ["02", "Unknown cables", "How much cabling has to be traced and identified."],
-  ["03", "Condition and parts", "Damaged cables, cords, managers or panels to replace."],
-  ["04", "Work window", "Business hours, evenings, weekends or an urgent call-out."],
+  ["01", "Racks & Ports", "How many racks, patch panels and ports are involved."],
+  ["02", "Unknown Cables", "How much cabling has to be traced and identified."],
+  ["03", "Condition & Parts", "Damaged cables, cords, managers or panels to replace."],
+  ["04", "Working Hours", "Business hours, evenings, weekends or an urgent call-out."],
 ];
 
 export const whyHeader = {
@@ -277,23 +286,23 @@ export const relatedHeader = {
 
 export const relatedServices = [
   // [category, title, description, page link]
-  ["Fiber", "Optic fiber splicing", "New fiber spliced, terminated and tested.", "/optic-fiber-splicing"],
-  ["Offices", "Office cabling", "New data points for desks, rooms and floors.", "/office-cabling"],
-  ["Racks", "Data center cabling", "New links between racks and rows.", "/data-center-cabling"],
-  ["Wireless", "Wi-Fi cabling", "Cabling for new access points.", "/wifi-cabling"],
+  ["Fiber", "Fiber Optic Splicing", "New fiber spliced, terminated and tested.", "/optic-fiber-splicing"],
+  ["Offices", "Office Cabling", "New data points for desks, rooms and floors.", "/office-cabling"],
+  ["Racks", "Data Center Cabling", "New links between racks and rows.", "/data-center-cabling"],
+  ["Wireless", "Wi-Fi Cabling", "Cabling for new access points.", "/wifi-cabling"],
 ];
 
 export const faqHeader = {
   tag: "FAQs",
-  heading: "Cable Rearrangement and\nRepair Questions",
-  highlightLast: 2,
+  heading: "Frequently Asked Questions\non Cable Rearrangement Services",
+  highlightLast: 4,
 };
 
 export const faqs = [
   {
     question: "When does cabling need rearranging?",
     answer:
-      "Common signs are racks where cables block the equipment, cables nobody can identify, missing or wrong labels, links that drop when someone works nearby, blocked vents in cabinets, and changes that take hours because every cable has to be traced first. New equipment or an office move is also a good time to rearrange.",
+      "Common signs are cables that block equipment or vents, cables without labels, and small changes that take hours because the cables must be traced first. New equipment or an office move is also a good time to rearrange.",
     links: [{ text: "an office move", href: "/it-relocation" }],
   },
   {
@@ -325,7 +334,7 @@ export const faqs = [
   {
     question: "What if the cable is not the problem?",
     answer:
-      "Then we tell you. If the cabling tests clean, the fault is usually a switch port, power over Ethernet, a device or its settings. We hand our test results to your IT team, or GS IT network engineers can take it from there.",
+      "We share the test results with you. If the cabling is fine, the fault is usually a switch port, power over Ethernet, a device or its settings. We hand our test results to your IT team, or GS IT network engineers can take it from there.",
     links: [{ text: "GS IT network engineers", href: "/network-solutions" }],
   },
   {
@@ -350,9 +359,9 @@ export const contactData = {
   heading: "Send Us a Photo of the Rack.\nWe Will Tell You What It Needs.",
   description: "For a fault, tell us what stopped working, where, and when it started.",
   steps: [
-    ["We review your details", "An engineer looks at your description and any rack photos."],
-    ["Site visit or first test", "We check the racks, or test the link to find the fault."],
-    ["Quotation and schedule", "You receive an itemized quote and a time to do the work."],
+    ["We Review Your Details", "An engineer looks at your description and any rack photos."],
+    ["Site Visit or First Test", "We check the racks, or test the link to find the fault."],
+    ["Quotation & Schedule", "You receive an itemized quote and a time to do the work."],
   ],
 };
 
@@ -371,26 +380,27 @@ export const cableRearrangementData = {
     steps: repairSteps,
     tables: [
       {
-        title: "Copper cabling",
+        title: "Copper Cabling",
         subtitle: "Data points, patch panels and cable runs",
         rows: copperFaults,
       },
       {
-        title: "Fiber cabling",
+        title: "Fiber Cabling",
         subtitle: "Backbones, links between floors and buildings",
         rows: fiberFaults,
         widenFirstFix: true,
       },
     ],
     closing: {
-      title: "Not the cable?",
+      title: "When the Cable Is Not the Problem",
       description:
-        "If the link tests clean, the fault is usually a switch port, power over Ethernet or the device itself. We pass our results to your IT team, or GS IT network engineers can take over.",
+        "Sometimes the cable passes the test. Our network engineers can then check the switch and the connected device.",
       buttonText: "Report a fault",
       buttonHref: "#request",
       buttonHideUrl: true,
     },
   },
+  maintenanceVisits: { header: maintenanceVisitsHeader },
   pricing: {
     header: priceHeader,
     factors: priceFactors,
@@ -425,7 +435,7 @@ export const cableRearrangementData = {
     messageLabel: "Tell us more",
     messagePlaceholder: "What stopped working, where, and when it started",
     uploadLabel: "Rack photo",
-    submitText: "Send Inquiry",
+    submitText: "Submit request",
     submitHref: "mailto:hello@gs-it.ae?subject=Cabling%20support%20request",
   },
 };

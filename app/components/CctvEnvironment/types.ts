@@ -257,6 +257,9 @@ export interface ConsultData {
   highlightLast: number;
   text?: string;
   image: string;
+  mobileImage?: string; // opt-in: phones (below 640px) show this crop instead of image
+  tabletImage?: string; // opt-in: tablets (640px to 1023px) show this crop instead of image
+  mobileImageHeight?: number; // opt-in: photo height on phones and tablets in px (default 220px, 280px from 640px)
   steps: { title: string; text: string }[];
   help?: TextWithLinks; // note under the steps, e.g. "Useful to include: …"
   form: {
@@ -292,6 +295,7 @@ export interface EnvPageData {
   bannerNoFade?: boolean; // opt-in: no fade over the desktop banner photo (1280px+); tablets keep a white fade from the left (not with bannerDark)
   bannerDark?: boolean; // opt-in: white copy and navy phone background, for dark or saturated banner photos
   bannerAccentPrimary?: boolean; // with bannerDark: heading highlight and point values in the primary colour (768px+)
+  bannerMobileImageHeight?: number; // opt-in: banner photo height on phones in px (e.g. 340)
   bannerOverlayHideFrom?: number; // opt-in: hide the fade over the banner photo from this screen width up, in px (e.g. 1400); smaller screens keep it
   clients?: boolean | string[]; // show the "Our clients" logo strip under the hero (all logos, or only these alts)
   sections: EnvSection[];

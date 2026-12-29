@@ -280,6 +280,7 @@ export const page: MicrosoftPageData = {
         subhead: "Check what you own before buying add-ons. This is how Microsoft packages Purview in the three most common plans.",
         data: [],
         table: {
+          style: "compare", // same design as the Business plans table (/microsoft-365-pricing-plans); last column highlighted
           freezeFirstColumn: true,
           columns: [
             "Capability",
@@ -357,7 +358,7 @@ export const page: MicrosoftPageData = {
         tag: "How we deliver",
         heading: "Rolled out in stages\nyour team can absorb",
         highlightLast: 4,
-        subhead: "Security changes how people work, so every step is tested on a small group before it reaches everyone. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        subhead: "Policies run in simulation mode first, so we can see what they would block. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
         data: [
           {
             title: "Discover",
@@ -389,7 +390,7 @@ export const page: MicrosoftPageData = {
         tag: "Works with",
         heading: "Purview works best\nalongside these",
         highlightLast: 2,
-        subhead: "Microsoft security products share signals. Each one makes the others more accurate.",
+        subhead: "Purview uses Entra accounts to decide who can open a labeled file. Security Copilot helps triage its alerts.",
         data: [
           {
             icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"></path>",

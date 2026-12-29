@@ -155,7 +155,7 @@ export const servicesData: ServicesDataType = {
     {
       icon: "Headphones",
       title: "Support after go-live",
-      description: "Firmware updates, warranty claims and a 10-minute remote response on critical issues for clients on our AV maintenance contract.",
+      description: "Firmware updates, warranty claims and a 0–10 minute remote response on all priorities for clients on our AV maintenance contract.",
       links: [{ text: "AV maintenance contract", href: "/av-annual-maintenance-contract" }],
     },
   ],
@@ -271,7 +271,7 @@ export const faqHeaderData = {
     {
       question: "Do you support JBL systems after installation?",
       answer:
-        "Yes. We provide user handover, documentation, firmware updates and ongoing maintenance. Clients on a GS IT AMC get a 10-minute remote response on critical issues, so a fault in a ballroom, lobby or meeting room is picked up quickly by the team that knows the system.",
+        "Yes. We provide user handover, documentation, firmware updates and ongoing maintenance. Clients on a GS IT AMC get a 0–10 minute remote response on all priorities, so a fault in a ballroom, lobby or meeting room is picked up quickly by the team that knows the system.",
     },
   ],
 };

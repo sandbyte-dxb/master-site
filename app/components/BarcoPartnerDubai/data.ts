@@ -18,8 +18,8 @@ export const bannerData = {
   highlightLast: 3,
   description:
     "GS IT supplies, installs and supports Barco ClickShare wireless meeting room solutions across the UAE. We demonstrate the system in your own meeting room, recommend the right model for each space, and supply units only after you approve.",
-  backgroundImage: `${CDN}/barco.jpg`,
-  mobbanner: `${CDN}/barco-mob-banner.jpeg`,
+  backgroundImage: `${CDN}/barco.jpeg`,
+  mobbanner: `${CDN}/barco-mob-banner-v2.jpg`, // 1000×952, cut from barco.jpeg around the ClickShare button
   buttons: [
     { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
@@ -75,7 +75,7 @@ export const rangeData = {
   data: [
     {
       media: "photo",
-      image: `${CDN}/pre2.jpg`,
+      image: `${CDN}/wp1.jpeg`,
       alt: "Team presenting in a meeting room using ClickShare",
       tag: "Wireless presentation",
       title: "ClickShare Present",
@@ -90,7 +90,7 @@ export const rangeData = {
     },
     {
       media: "photo",
-      image: `${CDN}/conf1.jpeg`,
+      image: `${CDN}/wp2.jpeg`,
       alt: "Hybrid meeting using the room camera and display through ClickShare",
       tag: "Wireless conferencing",
       title: "ClickShare Conference",
@@ -106,7 +106,7 @@ export const rangeData = {
     },
     {
       media: "product",
-      image: `${CDN}/conf1.jpeg`,
+      image: `${CDN}/wp3.jpeg`,
       alt: "Barco ClickShare Bar Pro video bar with two ClickShare Buttons",
       tag: "All-in-one video bar",
       title: "ClickShare Bar",
@@ -123,7 +123,7 @@ export const rangeData = {
     },
     {
       media: "product",
-      image: `${CDN}/conf1.jpeg`,
+      image: `${CDN}/wp4.jpeg`,
       alt: "Barco ClickShare Hub Core base unit with a ClickShare Button",
       tag: "Room system",
       title: "ClickShare Hub",
@@ -161,7 +161,7 @@ export const servicesData = {
     { icon: "ShieldCheck", title: "Genuine Barco Supply", description: "Units come through Barco's official channel with full warranty." },
     { icon: "Monitor", title: "Room AV Integration", description: "We connect ClickShare to most room displays, cameras and audio." },
     { icon: "Network", title: "Network & Security Setup", description: "Our IT team sets up network access, security and guest sharing." },
-    { icon: "Headset", title: "Customized Support Plans", description: "AMC plans with firmware updates and a 10-minute remote response on critical issues." },
+    { icon: "Headset", title: "Customized Support Plans", description: "AMC plans with firmware updates and a 0–10 minute remote response on all priorities." },
   ],
 };
 
@@ -292,7 +292,7 @@ export const faqHeaderData = {
     {
       question: "Do you support ClickShare after installation?",
       answer:
-        "Yes, through an optional Annual Maintenance Contract (AMC). It covers firmware updates, user queries and fault resolution, with a 10-minute remote response on critical issues.",
+        "Yes, through an optional Annual Maintenance Contract (AMC). It covers firmware updates, user queries and fault resolution, with a 0–10 minute remote response on all priorities.",
     },
   ],
 };
@@ -301,7 +301,7 @@ export const ctaData = {
   tag: "Get started",
   heading: "Book a ClickShare Demo\nin Your Own Meeting Room",
   highlightLast: 5,
-  image: `${CDN}/barco-cta-banner.jpeg`,
+  image: `${CDN}/barcocta.jpeg`,
   steps: [
     "Tell us how many rooms you have and how they are used.",
     "We bring a working unit and demo it on your laptops.",

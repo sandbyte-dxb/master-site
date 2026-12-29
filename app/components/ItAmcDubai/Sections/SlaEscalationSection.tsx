@@ -18,6 +18,7 @@ type SlaEscalationSectionProps = {
       title: string;
       description: string;
       onsiteSupportTime: string;
+      metricLabel?: string; // optional: this card's own label above onsiteSupportTime (default labels.metric)
       resolutionApproachTitle?: string; // optional: with no title and no desc the bottom block is left out
       resolutionApproachDesc?: string;
       features?: { label: string; value: string }[]; // optional label/value rows under the description
@@ -160,7 +161,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
                   {item.onsiteSupportTime && (
                   <div>
                     <div className="mb-4 text-18  font-semibold leading-[1.777] text-paragraph">
-                      {labels.metric}
+                      {item.metricLabel ?? labels.metric}
                     </div>
                     <div className="text-[48px] wrap-break-word font-extrabold !leading-[1] text-primary md:text-[48px]">
                       {item.onsiteSupportTime}
@@ -194,7 +195,7 @@ export const SlaEscalationSection: React.FC<SlaEscalationSectionProps> = ({
         </div>
 
         {disclaimer && (
-        <p className="flex gap-2 lg:gap-4 items-center mt-52 inline-flex font-light text-16 italic leading-[1.444] text-[#A9A9A9] ">
+        <p className="flex gap-2 lg:gap-4 mb-4 items-center mt-52 inline-flex font-light text-16 italic leading-[1.444] text-[#A9A9A9] ">
           <CircleAlert className="shrink-0 self-start w-5 h-5 md:w-8 md:h-8 text-[#FF5900]" />
           <span>
             {disclaimer}

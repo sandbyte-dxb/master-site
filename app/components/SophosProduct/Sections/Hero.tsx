@@ -10,7 +10,7 @@ import { toTitleCase } from "@/app/components/common/titleCase";
 export interface SophosHeroData {
   // brand: the blue vendor crumb; href only where the page exists
   crumbs: { label: string; href?: string; brand?: boolean }[];
-  image: { src: string; alt: string };
+  image: { src: string; alt: string; cover?: boolean }; // cover: a full photo that fills the frame (default: the whole image, fitted inside)
   gallery?: GalleryImage[]; // more views with thumbnails (switch pages); the first one is `image`
   badge: { src: string; alt: string };
   tag: string;

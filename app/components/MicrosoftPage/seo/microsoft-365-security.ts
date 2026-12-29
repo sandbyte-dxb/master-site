@@ -28,7 +28,7 @@ export const m365SecurityCollection = {
   "@type": "CollectionPage",
   name: "Microsoft 365 Security Solutions in Dubai | GS IT",
   description:
-    "Secure your business with Microsoft 365 security solutions in Dubai. GS IT provides licensing, deployment, threat protection and ongoing support. Get a quote.",
+    "Defender, Entra, Intune, Purview and Sentinel set up as one system in Dubai. GS IT checks what your Microsoft 365 plan includes and switches it on.",
   url: canonicalUrl("/microsoft-365-security"),
   inLanguage: "en-US",
   publisher: businessRef,

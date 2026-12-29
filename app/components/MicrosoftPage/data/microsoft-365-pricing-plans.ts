@@ -64,6 +64,8 @@ export const page: MicrosoftPageData = {
   ],
   heroOverlay: true, // white fade on the left, behind the copy
   heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroMobileImageHeight: 340, // phones: banner photo 340px tall
+  heroMobileImageFitBg: "#fbf9f7", // phones: whole photo shown, on its own background colour
   hero: {
     crumbs: [
       {
@@ -458,7 +460,7 @@ export const page: MicrosoftPageData = {
       {
         question: "Do we pay extra for Copilot?",
         answer:
-          "Copilot Chat is included for Microsoft 365 users. Microsoft 365 Copilot inside the apps is an add-on, or part of Business Standard with Copilot, Business Premium with Copilot and Microsoft 365 E7.",
+          "Copilot Chat is included with eligible Microsoft 365 plans. Microsoft 365 Copilot inside the apps is an add-on, or part of Business Standard with Copilot, Business Premium with Copilot and Microsoft 365 E7.",
         links: [{ text: "Microsoft 365 Copilot", href: "/microsoft-copilot" }],
       },
       {

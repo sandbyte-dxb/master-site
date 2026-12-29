@@ -10,10 +10,12 @@ export default function ContactSection({
   data,
   mobileImageHeight,
   mobileImagePosition,
+  tabletOverlay = false,
 }: {
   data: ContactSectionData;
   mobileImageHeight?: number; // phones, opt-in: photo height in px (e.g. 340); left off: 220px, 280px from 640px, as before
   mobileImagePosition?: string; // phones, opt-in: the part of the photo the crop keeps (CSS object-position), e.g. "center 35%"
+  tabletOverlay?: boolean; // opt-in: extra white fade on tablets (768–1023px), where the copy runs full width over the photo; default off
 }) {
   return (
     <section
@@ -44,6 +46,9 @@ export default function ContactSection({
           className="object-cover object-right"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-white via-white/90 to-white/10" />
+        {tabletOverlay && (
+          <div aria-hidden="true" className="absolute inset-0 lg:hidden bg-[linear-gradient(90deg,#fff_0%,#fff_55%,rgb(255_255_255/0.85)_75%,rgb(255_255_255/0.6)_100%)]" />
+        )}
       </div>
 
       {/* grid-cols-1 (minmax(0,1fr)) + min-w-0: stop wide content such as the
@@ -64,6 +69,22 @@ export default function ContactSection({
             />
           </div>
           <p className="mt-6 max-w-[65ch] text-[18px] leading-[1.45] text-paragraph">{data.description}</p>
+          {/* Optional ticked points (same look as the FooterCta points): two columns while the copy is full width, one beside the form */}
+          {data.points && data.points.length > 0 && (
+            <ul className="mt-7 grid w-fit grid-cols-1 gap-3 md:grid-cols-[max-content_max-content] md:gap-x-10 lg:grid-cols-1">
+              {data.points.map((point) => (
+                <li key={point} className="flex items-center gap-2">
+                  <span aria-hidden="true" className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary">
+                    <svg width="8" height="6" viewBox="0 0 8 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M0.75 2.75L2.75 4.75L6.75 0.75" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </span>
+                  <span className="text-[18px] leading-[1.45] text-primary">{point}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+          {data.steps.length > 0 && (
           <ol className="mt-7 space-y-4">
             {data.steps.map(([title, copy], index) => (
               <li key={title} className="flex gap-5">
@@ -75,6 +96,7 @@ export default function ContactSection({
               </li>
             ))}
           </ol>
+          )}
           {data.callLabel && (
             <p className="mt-7 text-[18px] leading-[1.45] text-paragraph">{data.callLabel}</p>
           )}

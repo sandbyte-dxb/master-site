@@ -49,9 +49,14 @@ export interface MicrosoftPageData {
   // end: clear from here; from: screen width in px it applies from. E.g. [{ solid: 35, end: 90 }, { from: 1024, solid: 30, end: 80 }]
   heroOverlayFade?: OverlayFadeStep[];
   heroNoFade?: boolean; // opt-in: no fade at all over the photo banner (the photo carries its own)
+  heroCustomFade?: string; // opt-in, photo banner: own CSS gradient over the photo from 768px up, in place of the standard fade
   heroDark?: boolean; // opt-in, photo banner: dark hero (navy fade, white text) from 768px up; phones keep the light hero
   heroDescWidth?: string; // opt-in: width of the banner description, e.g. "max-w-[54ch]" (default max-w-[60ch])
   heroMobileImageHeight?: number; // opt-in, photo banner: phone photo height in px (e.g. 340); left off: the banner default
+  heroMobileImageRatio?: string; // opt-in, photo banner: phone photo at this width/height, e.g. its own size "1000/807" to show all of it; not used with heroMobileImageHeight
+  heroMobileImagePosition?: string; // opt-in, with heroMobileImageHeight: part of the phone photo kept when cropped, CSS object-position (e.g. "right center"); default: center
+  heroMobileImageFitBg?: string; // opt-in, with heroMobileImageHeight: show the whole phone photo, uncropped; the value is the colour beside it
+  heroTabletButtonsNoWrap?: boolean; // opt-in, photo banner: on tablets (768–1279px) button labels stay on one line; a button that doesn't fit moves to the next row
   heroTabletOverlay?: boolean; // opt-in: extra white fade from the left on tablets only (768–1279px), so the copy stays readable over the photo
   sections: Section[];
   // showAllOnMobile: opt-in, phones show every question with no "See All" button

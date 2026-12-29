@@ -237,7 +237,7 @@ export const ds3622xsPlus: SynologyProductData = {
       { question: "How large can a single volume be?", answer: "As shipped, a single volume can be up to 108 TB. Installing 32 GB or more of memory raises that ceiling to 200 TB." },
       { question: "Which drives does the DS3622xs+ accept?", answer: "Its bays take 3.5-inch SATA HDDs and 2.5-inch SATA HDDs or SSDs. Synology HAT5300, HAT3300 and SAT5200 series drives are compatible." },
       { question: "Who looks after warranty claims?", answer: "Synology covers the unit for five years. For that whole period, our team raises any claims and arranges replacements with Synology on your behalf." },
-      { question: "What support continues after installation?", answer: "We track licence and warranty dates, send reminders and handle renewals as standard. An optional AMC brings firmware updates, help with user queries, fault resolution and a 10-minute remote response on critical issues." },
+      { question: "What support continues after installation?", answer: "We track licence and warranty dates, send reminders and handle renewals as standard. An optional AMC brings firmware updates, help with user queries, fault resolution and a 0–10 minute remote response on all priorities." },
       { question: "What is the power consumption?", answer: "During access it draws 94.42 W. With its drives hibernating, the figure drops to 54.33 W." },
     ],
   },

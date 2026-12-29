@@ -247,7 +247,7 @@ export const paloAltoNetworksPartnerDubai: SecurityPartnerData = {
       {
         icon: "Headphones",
         title: "Managed support",
-        description: "Monitoring, updates, policy reviews and renewals after go-live. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        description: "Monitoring, updates, policy reviews and renewals after go-live. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
       },
     ],
     related: {

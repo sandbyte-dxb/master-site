@@ -66,7 +66,8 @@ export type Section =
   // columns 4: four to a row from 1280px; iconLeft + tint: icon beside the text on tinted cards (IAM capabilities)
   | (Base & { type: "cards"; items: { icon: string; title: string; text: string }[]; columns?: 4; iconLeft?: boolean; tint?: boolean })
   // columns 5: five to a row from 1280px (three from 768px), e.g. PAM's five steps
-  | (Base & { type: "steps"; items: { number: string; title: string; description: string }[]; proc?: ProcData; columns?: 5 })
+  // columns 4: four to a row from 3xl (1715px), the default grid below that, e.g. VAPT's support steps
+  | (Base & { type: "steps"; items: { number: string; title: string; description: string }[]; proc?: ProcData; columns?: 4 | 5 })
   | (Base & { type: "numbered"; items: { title: string; text: string }[] })
   | (Base & {
       type: "providers";

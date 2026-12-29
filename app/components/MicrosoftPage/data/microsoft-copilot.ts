@@ -9,7 +9,7 @@ export const page: MicrosoftPageData = {
   slug: "microsoft-copilot",
   seo: {
     title: "Microsoft 365 Copilot in Dubai | Licensing & Setup | GS IT",
-    description: "GS IT offers Microsoft 365 Copilot in Dubai, including licensing, data readiness, secure deployment and user training to boost productivity. Get a quote.",
+    description: "Microsoft 365 Copilot in Dubai: choose the right license, fix file oversharing before rollout and train your team. Licensed and set up by GS IT.",
     ogTitle: "Microsoft 365 Copilot in Dubai, Set Up Safely | GS IT",
     ogDescription: "Choose the right Copilot license, fix oversharing before rollout and train your team. GS IT runs Microsoft 365 Copilot readiness checks and pilots in Dubai.",
     // Share image: replaced in page.tsx by the mobile banner (its real size, type and the banner alt)
@@ -239,6 +239,7 @@ export const page: MicrosoftPageData = {
         subhead: "Copilot Chat relies mostly on web information, while the full license also uses your company's emails, files and meetings to give more relevant answers.",
         data: [],
         table: {
+          style: "compare", // same design as the Business plans table (/microsoft-365-pricing-plans); last column highlighted
           columns: [
             "Capability",
             "Copilot Chat",
@@ -490,7 +491,7 @@ export const page: MicrosoftPageData = {
       "You get a plan with licenses, scope and quote."
     ],
     glance: {
-      strong: "Microsoft partner in Dubai",
+      strong: "Microsoft Solutions Partner in Dubai",
       text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every plan on our Microsoft 365 page.`,
       links: [
         {

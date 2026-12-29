@@ -280,6 +280,7 @@ export const page: MicrosoftPageData = {
         subhead: "Check what you own before buying add-ons. This is how Microsoft packages Entra in the three most common plans.",
         data: [],
         table: {
+          style: "compare", // same design as the Business plans table (/microsoft-365-pricing-plans); last column highlighted
           freezeFirstColumn: true,
           columns: [
             "Capability",
@@ -357,7 +358,7 @@ export const page: MicrosoftPageData = {
         tag: "How we deliver",
         heading: "Rolled out in stages\nyour team can absorb",
         highlightLast: 4,
-        subhead: "Security changes how people work, so every step is tested on a small group before it reaches everyone. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        subhead: "New sign-in policies run in report-only mode first, so we can see who they would block. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
         data: [
           {
             title: "Review",
@@ -389,7 +390,7 @@ export const page: MicrosoftPageData = {
         tag: "Works with",
         heading: "Entra works best\nalongside these",
         highlightLast: 2,
-        subhead: "Microsoft security products share signals. Each one makes the others more accurate.",
+        subhead: "Conditional Access can use device compliance from Intune and risk signals from Defender.",
         data: [
           {
             icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"></path>",
@@ -442,7 +443,7 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "Do we need Entra ID P1 or P2?",
-        answer: "P1 covers MFA, Conditional Access and single sign-on, and covers the everyday sign-in security needs. P2 adds risk-based policies and just-in-time admin access, which matter when you have privileged accounts or a higher-risk profile.",
+        answer: "P1 covers MFA, Conditional Access and single sign-on, which is enough for everyday sign-in security. P2 adds risk-based policies and just-in-time admin access, which matter when you have privileged accounts or a higher-risk profile.",
         links: [
           { text: "single sign-on", href: "/identity-and-access-management-solutions" },
           { text: "just-in-time admin access", href: "/privileged-access-management-dubai" }

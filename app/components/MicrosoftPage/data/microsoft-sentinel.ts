@@ -301,7 +301,7 @@ export const page: MicrosoftPageData = {
         tag: "How we deliver",
         heading: "Connected in stages,\nwith the cost known first",
         highlightLast: 5,
-        subhead: "We connect the log sources that matter most first, check the cost and the alerts, then add the rest. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        subhead: "We connect the log sources that matter most first, check the cost and the alerts, then add the rest. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
         data: [
           {
             title: "Scope",
@@ -333,7 +333,7 @@ export const page: MicrosoftPageData = {
         tag: "Works with",
         heading: "Sentinel works best\nalongside these",
         highlightLast: 2,
-        subhead: "Microsoft security products share signals. Each one makes the others more accurate.",
+        subhead: "Sentinel collects Defender incidents and Entra sign-in logs alongside your other systems.",
         data: [
           {
             icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"></path>",
@@ -398,7 +398,7 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "Can GS IT monitor Sentinel around the clock?",
-        answer: "Yes. Round-the-clock monitoring and incident response for Sentinel are available on a GS IT managed service plan. Clients on a GS IT AMC contract also get a 10-minute remote response on critical issues.",
+        answer: "Yes. Round-the-clock monitoring and incident response for Sentinel are available on a GS IT managed service plan. Clients on a GS IT AMC contract also get a 0–10 minute remote response on all priorities.",
         links: [
           { text: "Round-the-clock monitoring and incident response", href: "/soc-as-a-service" },
           { text: "GS IT AMC contract", href: "/it-amc-dubai" }

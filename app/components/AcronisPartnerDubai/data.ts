@@ -14,12 +14,13 @@ import {
   acronisEnq,
   acronisEnquiry,
   acronisPoints,
-  mobileBanner,
   outlineButton,
   primaryButton,
 } from "@/app/components/common/acronics/shared";
 
-const BANNER = `${ACRONIS_IMG}/acronis-partner-dubai-banner.webp`;
+const BANNER = `${ACRONIS_IMG}/acronis-partner-dubai-banner-v2.webp`; // 3712×1530
+// Phone banner: JPEG (it is also the share image), cut around the Acronis logo with room under the wordmark for the phone fade, 1000×895
+const MOBILE_BANNER = `${ACRONIS_IMG}/acronis-partner-dubai-banner-mobile-v2.jpg`;
 
 export const seo = {
   title: "Acronis Partner in Dubai | Authorized Acronis Reseller | GS IT",
@@ -28,7 +29,7 @@ export const seo = {
   ogTitle: "Acronis Partner in Dubai",
   ogDescription:
     "Get Acronis cybersecurity solutions from GS IT to safeguard your business and gain unmatched protection against cyber threats.",
-  image: BANNER,
+  image: MOBILE_BANNER,
 };
 
 export const bannerData: FeatureItem = {
@@ -40,7 +41,7 @@ export const bannerData: FeatureItem = {
   description:
     "Most backups are only tested on the day something fails. We run Acronis Cyber Protect Cloud for you: every job checked, every failure fixed, recovery tested every quarter. Or license it direct and keep your team in the console.",
   backgroundImage: BANNER,
-  mobbanner: mobileBanner(BANNER),
+  mobbanner: MOBILE_BANNER,
   buttons: [
     primaryButton("Get a managed backup proposal", acronisEnq.managed("Fully managed Acronis")),
     outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")),
@@ -286,14 +287,19 @@ export const faqHeaderData = {
   ],
 };
 
-export const enquiryData = acronisEnquiry({
-  page: "acronis-partner-dubai",
-  heading: "Would Your Backups \nSurvive Ransomware?",
-  highlightLast: 2,
-  intro: "Find out before you need to. Three steps, and you leave with a clear answer whichever model you choose.",
-  steps: [
-    { title: "Discovery call", text: "Tell us what you run, how much downtime you can absorb, and where your data must live." },
-    { title: "Backup health review", text: "We check your current jobs, retention and restore points, and show you the gaps." },
-    { title: "Your proposal", text: "Managed or license-only, scoped to your environment, with the SLA in writing." },
-  ],
-});
+// Photo layout: the hands photo behind the section from 1024px up, the form on a frosted card
+export const enquiryData = {
+  ...acronisEnquiry({
+    page: "acronis-partner-dubai",
+    heading: "Would Your Backups \nSurvive Ransomware?",
+    highlightLast: 2,
+    intro: "Find out before you need to. Three steps, and you leave with a clear answer whichever model you choose.",
+    steps: [
+      { title: "Discovery call", text: "Tell us what you run, how much downtime you can absorb, and where your data must live." },
+      { title: "Backup health review", text: "We check your current jobs, retention and restore points, and show you the gaps." },
+      { title: "Your proposal", text: "Managed or license-only, scoped to your environment, with the SLA in writing." },
+    ],
+  }),
+  image: `${ACRONIS_IMG}/acronis-partner-dubai-cta.webp`,
+  imagePosition: "right center", // the section is taller than the photo: keep the hands on the right in view
+};

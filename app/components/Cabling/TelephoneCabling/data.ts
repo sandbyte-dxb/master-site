@@ -1,7 +1,7 @@
 import { portfolioFormatted, contactData, portfolioData } from "@/app/components/common/data";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
-import type { PricingSectionData } from "@/app/components/CablingServicePage/types";
+import type { ContactSectionData, PricingSectionData } from "@/app/components/CablingServicePage/types";
 import { testimonials } from "../CableRearrangement/data";
 
 // Asset paths only — add the exported Figma images at these locations.
@@ -46,37 +46,37 @@ const links = {
 
 /* ───────────── Hero ───────────── */
 const hero: FeatureItem = {
-  tag: "Telephone cabling services · Dubai",
+  tag: "Voice & Data Infrastructure · Dubai & UAE",
   heading: "Telephone Cabling in Dubai",
   highlightLast: 2,
   subheading: "Every extension wired, powered and mapped, from the line to the desk.",
   description:
-    "GS IT installs the cabling behind business phones: Cat6 to every desk and meeting room, the PoE switch and UPS that keep phones powered, the voice frame where the operator line lands, and the analogue lines your fax, alarm or lift still need.",
+    "GS IT installs telephone cabling for offices across the UAE. We cable IP phones, meeting rooms and reception desks, and keep the analog lines that your fax, alarm or lift needs.",
   backgroundImage: telephoneCablingAssets.heroDesktop,
   backgroundImageAlt: "White desk telephone with a coiled cord on an office desk",
   mobbanner: telephoneCablingAssets.heroMobile,
   buttons: [
     {
-      text: "Send your phone list",
+      text: "Follow a call to the desk",
       icon: arrowIcon,
       bgButton: "bg-primary",
       dark: true,
-      href: "#request",
+      href: "#call-route",
       hideUrl: true,
     },
     {
-      text: "Follow a call to the desk",
+      text: "Book a consultation",
       icon: arrowIcon,
       bgButton: "bg-white",
       dark: false,
-      href: "#call-route",
+      href: "#request",
       hideUrl: true,
     },
   ],
   points: [
-    { value: "Any system", desc: "IP, cloud or analogue" },
-    { value: "PoE + UPS", desc: "phones on in a power cut" },
-    { value: "1 map", desc: "for every extension" },
+    { value: "Any system", desc: "IP, cloud or analog" },
+    { value: "PoE & UPS", desc: "Backup power for your phones" },
+    { value: "1 extension map", desc: "Covering all phones and lines" },
   ],
 };
 
@@ -84,8 +84,8 @@ const hero: FeatureItem = {
 const explainer = {
   header: {
     tag: "Telephone cabling explained",
-    heading: "The Phone System Gets Chosen.\nThe Cabling Makes It Ring.",
-    highlightLast: 5,
+    heading: "What Telephone Cabling\nDoes for Your Office",
+    highlightLast: 4,
     subhead:
       "Whichever phones you buy, each one needs a planned, powered and labeled connection. That connection is this service.",
   } satisfies SectionHeaderData,
@@ -95,7 +95,7 @@ const explainer = {
   desktopAlt: true,
   paragraphs: [
     "Telephone cabling, also called telephonic cabling, is the wiring that connects every phone, fax and alarm line back to the phone system and the operator line.",
-    "In a modern office that means Cat6 runs to each phone, a PoE switch to power them, and a voice frame for the analogue lines that remain.",
+    "In a modern office that means Cat6 runs to each phone, a PoE switch to power them, and a voice frame for the analog lines that remain.",
     "The phone system can sit in your comms room or in the cloud. Either way the desk cabling is the same, so it can go in during the fit-out, before the phones are chosen, and stay useful when the system changes.",
     "GS IT cables new offices, moves and adds extensions in working offices, and prepares the cabling when a business changes phone system. It sits within our structured cabling services.",
   ],
@@ -120,23 +120,23 @@ const services = {
     heading: "Telephone Cabling Services\n From the Line to Every Desk",
     highlightLast: 6,
     subhead:
-      "Six cabling services that cover every phone and line in the office, quoted as one itemized scope alongside your data cabling.",
+      "We install new phone cabling and update existing lines. It can be quoted together with your data cabling.",
   } satisfies SectionHeaderData,
   services: [
     {
       image: telephoneCablingAssets.services.ipPhoneDesk,
       imageAlt: "Hand lifting the handset of a black desk phone beside a laptop",
       kind: "Desk",
-      title: "IP phone cabling to every desk",
+      title: "IP Phone Cabling to Every Desk",
       description:
-        "One Cat6 run from each desk phone outlet back to the comms room, with a separate data outlet where the computer needs full speed.",
+        "One network cable from each desk phone outlet to the comms room, and a second outlet for the computer in new offices.",
       includes: "Desk outlets, Cat6 runs, patch-panel termination.",
     },
     {
       image: telephoneCablingAssets.services.meetingRoomDect,
       imageAlt: "Boardroom with conference microphones, wall displays and a table control panel",
       kind: "Meeting room",
-      title: "Meeting-room & DECT points",
+      title: "Meeting Room & DECT Points",
       description:
         "Outlets for conference phones in floor boxes or walls, and ceiling or wall points for DECT bases that serve cordless handsets.",
       includes: "Floor boxes, positions agreed with the phone vendor.",
@@ -145,16 +145,16 @@ const services = {
       image: telephoneCablingAssets.services.commsRoomVoiceFrame,
       imageAlt: "Rack-style network switch with RJ45 ports for voice and data",
       kind: "Comms room",
-      title: "Comms room & voice frame",
+      title: "Comms Room & Voice Frame",
       description:
-        "The end every extension returns to: patch panel, PoE switch and UPS, plus the voice frame where the operator’s copper lines land.",
+        "The room where all phone cables end, with the patch panel, PoE switch, UPS and the voice frame for analog lines.",
       includes: "Rack, PoE switch, UPS, LSA/Krone frame, operator box link.",
     },
     {
       image: telephoneCablingAssets.services.analogueLines,
       imageAlt: "Finger pressing a floor button in a lift control panel",
-      kind: "Analogue",
-      title: "Analogue lines for fax, alarm & lift",
+      kind: "Analog",
+      title: "Analog Lines for Fax, Alarm & Lift",
       description:
         "Single-pair lines kept or added for equipment that still needs them, run from the frame to each device.",
       includes: "Line list, frame pairs, coordination with alarm and lift contractors.",
@@ -163,7 +163,7 @@ const services = {
       image: telephoneCablingAssets.services.officeMoves,
       imageAlt: "Person carrying a box of office equipment during an office move",
       kind: "Moves",
-      title: "Office moves & extension changes",
+      title: "Office Moves & Extension Changes",
       description:
         "Phones moved with teams, new extensions added and dead lines removed in a working office, usually after hours.",
       includes: "Repatching, new runs, updated extension map.",
@@ -172,9 +172,9 @@ const services = {
       image: telephoneCablingAssets.services.systemChangeover,
       imageAlt: "Hand lifting the handset from a black desk telephone",
       kind: "Changeover",
-      title: "Phone system changeover cabling",
+      title: "Phone System Changeover Cabling",
       description:
-        "Cabling prepared when you move from an old PBX or digital phones to IP or cloud: what is reused, what is replaced, what stays analogue.",
+        "Cabling prepared when you move from an old PBX or digital phones to IP or cloud: what is reused, what is replaced, what stays analog.",
       includes: "Survey, cable tests, replacement runs, cut-over support.",
     },
   ],
@@ -183,22 +183,22 @@ const services = {
 /* ───────────── How a call reaches the desk (Telephone-specific section) ───────────── */
 const callRoute = {
   header: {
-    tag: "How a call reaches the desk",
+    tag: "Cabling Layout",
     heading: "Follow a Call\n From the Line to the Desk",
     highlightLast: 6,
     subhead:
-      "Every phone depends on three parts of the cabling: the run to the desk, the comms room, and the analogue lines that remain. Select one to see its route.",
+      "The diagram shows the desk phone cables, the comms room and the analog lines. Select a part to see its route.",
   } satisfies SectionHeaderData,
   diagram: {
     ariaLabel:
-      "Isometric cut-away of an office floor. The operator line arrives at the comms room and ends at the operator box and voice frame on the wall. The rack holds the patch panel, PoE switch, IP-PBX, voice patch panel and UPS. Cat6 runs go from the rack through the ceiling tray and down service poles to IP phones on each desk, through a floor box to the meeting-room conference phone, and to the reception phone. Teal analogue pairs run from the voice frame to the alarm panel and the fax.",
+      "Isometric cut-away of an office floor. The operator line arrives at the comms room and ends at the operator box and voice frame on the wall. The rack holds the patch panel, PoE switch, IP-PBX, voice patch panel and UPS. Cat6 runs go from the rack through the ceiling tray and down service poles to IP phones on each desk, through a floor box to the meeting-room conference phone, and to the reception phone. Teal analog pairs run from the voice frame to the alarm panel and the fax.",
     figureTitle: "Illustrative office",
-    figureSubtitle: "Phone runs + comms room",
-    allLabel: "All cabling",
+    figureSubtitle: "Phone Cabling & Comms Room",
+    allLabel: "All Cabling",
     legend: [
       { key: "device", label: "Phone or device" },
       { key: "route", label: "Cat6 run" },
-      { key: "analogue", label: "Analogue pair" },
+      { key: "analogue", label: "Analog pair" },
       { key: "operator", label: "Operator line" },
       { key: "label", label: "Extension label" },
     ],
@@ -207,26 +207,26 @@ const callRoute = {
     {
       id: "1",
       number: "01",
-      title: "Desk & meeting-room phones",
-      chip: "Desk phones",
+      title: "Desk & Meeting Room Phones",
+      chip: "Desk Phones",
       description:
         "Cat6 from the patch panel runs through the ceiling tray and down a service pole or wall to each desk outlet. Conference phones are fed through a floor box under the table. Most IP phones take PoE, so no power adapter sits on the desk.",
     },
     {
       id: "2",
       number: "02",
-      title: "Comms room & operator line",
-      chip: "Comms room",
+      title: "Comms Room & Operator Line",
+      chip: "Comms Room",
       description:
-        "The operator’s line ends at the operator box and voice frame on the wall. The rack holds the patch panel, PoE switch, the IP-PBX when the system is on site, and a UPS so the phones stay up in a power cut.",
+        "The operator's line, usually fiber, ends at the operator box. The voice frame on the wall connects the analog lines. The rack holds the patch panel, PoE switch, the IP-PBX when the system is on site, and a UPS so the phones stay up in a power cut.",
     },
     {
       id: "3",
       number: "03",
-      title: "Analogue lines",
-      chip: "Analogue lines",
+      title: "Analog Lines",
+      chip: "Analog Lines",
       description:
-        "Fax machines, some alarm panels and lift phones still need a single analogue pair. These run from the voice frame, or from an adapter with a cloud system, and are agreed with the alarm or lift company.",
+        "Fax machines, some alarm panels and lift phones still need a single analog pair. These run from the voice frame, or from an adapter with a cloud system, and are agreed with the alarm or lift company.",
     },
   ],
 } as const;
@@ -238,7 +238,7 @@ const phoneSystems = {
     heading: "Which Phone System,\n Which Cabling?",
     highlightLast: 2,
     subhead:
-      "Most new offices choose IP or cloud phones. Analogue and older digital lines are planned around what they still connect.",
+      "Most new offices choose IP or cloud phones. Analog and older digital lines are planned around what they still connect.",
   } satisfies SectionHeaderData,
   columns: ["Phone system", "Cabling we install", "What we plan for"],
   rows: [
@@ -252,26 +252,26 @@ const phoneSystems = {
     },
     {
       image: telephoneCablingAssets.phoneSystems.analogue,
-      imageAlt: "Black analogue desk telephone",
-      signal: "Analogue lines",
+      imageAlt: "Black analog desk telephone",
+      signal: "Analog lines",
       cabling:
         "Single pair per line from the voice frame, on Cat6 outlets or existing telephone cable, for fax, alarm, lift and basic handsets.",
       limits:
-        "Which devices must stay analogue; agree alarm and lift lines with their contractors.",
+        "Which devices must stay analog; agree alarm and lift lines with their contractors.",
     },
     {
       image: telephoneCablingAssets.phoneSystems.digital,
       imageAlt: "Multi-line digital desk phone on an office desk",
       signal: "Digital (proprietary) phones",
       cabling:
-        "Existing pairs to the old PBX kept running until the cut-over, then replaced or reused as Cat6 runs for IP phones.",
+        "The old pairs stay in use until the new system is ready. New Cat6 cable is installed for the IP phones, and existing Cat5e or Cat6 is reused if it passes a test.",
       limits: "Maker-specific wiring; plan a phased changeover, not a one-day switch.",
     },
   ],
   note: {
-    title: "One cable per desk, or two?",
+    title: "One Cable per Desk or Two?",
     description:
-      "An IP phone can pass the network through to the computer on one cable. For new fit-outs we still install a separate outlet for the computer, so it keeps full speed and one fault does not take both offline.",
+      "A phone and a computer can share one cable through the phone's second port. In new offices we recommend an outlet for each of them.",
   },
 };
 
@@ -282,44 +282,44 @@ const whenToCall = {
     heading: "New Office or\n New Phone System?",
     highlightLast: 3,
     subhead:
-      "Telephone cabling work usually starts with one of these six moments. Tell us which one applies and we will plan the cabling around it.",
+      "New phone cabling is usually needed for a move, a system change or a growing team. Tell us your plan and we will suggest the right cabling.",
   } satisfies SectionHeaderData,
   items: [
     {
       number: "01",
-      title: "Moving into a new office",
+      title: "Moving to a New Office",
       description:
         "Cable phones with the data during fit-out, while ceilings are open and before the phones are chosen.",
     },
     {
       number: "02",
-      title: "Switching to IP or cloud phones",
+      title: "Switching to IP or Cloud Phones",
       description:
         "Test the existing cable, reuse what passes and replace old voice-grade runs.",
     },
     {
       number: "03",
-      title: "Adding a team or a floor",
+      title: "Adding a Team or a Floor",
       description:
         "New extensions, a bigger PoE switch and a fiber link if the new floor has its own rack.",
     },
     {
       number: "04",
-      title: "Old PBX or digital phones failing",
+      title: "Aging PBX or Digital Phones",
       description:
         "Keep the old lines running while the new cabling is prepared for a planned cut-over.",
     },
     {
       number: "05",
-      title: "Dead lines and unknown pairs",
+      title: "Dead Lines & Unlabeled Pairs",
       description:
         "Trace the frame, remove dead pairs and label what is left, so faults stop taking hours.",
     },
     {
       number: "06",
-      title: "Fax, alarm or lift line to keep",
+      title: "Fax, Alarm or Lift Lines to Keep",
       description:
-        "List the lines that must stay analogue and agree them before anything is disconnected.",
+        "List the lines that must stay analog and agree them before anything is disconnected.",
     },
   ],
   buttons: [
@@ -344,31 +344,31 @@ const delivery = {
   steps: [
     {
       label: "Input",
-      title: "Phone list & floor plan",
+      title: "Phone List & Floor Plan",
       description:
         "Desks, meeting rooms, DECT, fax, alarm and lift lines, and whether the phone system is on site or cloud.",
     },
     {
       label: "GS IT",
-      title: "Coordinate the parties",
+      title: "Coordinate With All Parties",
       description:
         "Operator handover point, phone vendor, alarm and lift contractors, and the building’s access rules.",
     },
     {
       label: "GS IT",
-      title: "Cable & terminate",
+      title: "Install & Terminate",
       description:
-        "Desk and meeting-room outlets, patch panel, voice frame and analogue pairs installed and terminated.",
+        "Desk and meeting-room outlets, patch panel, voice frame and analog pairs installed and terminated.",
     },
     {
       label: "GS IT",
-      title: "Test, power & patch",
+      title: "Test, Power & Patch",
       description:
         "Every run tested, PoE checked on each phone port, UPS confirmed and extensions patched.",
     },
     {
       label: "Handover",
-      title: "Phones go live",
+      title: "Phones Go Live",
       description:
         "Your phone provider connects the system, and you receive the extension map and test results.",
     },
@@ -388,7 +388,7 @@ const handover = {
   checklist: [
     "Every Cat6 run tested and recorded",
     "PoE checked on each phone’s switch port",
-    "Analogue lines tested from frame to device",
+    "Analog lines tested from frame to device",
     "Outlets, panel ports and frame pairs labeled",
     "One extension map handed to your phone provider",
   ],
@@ -400,7 +400,7 @@ const handover = {
       ["201", "Reception", "D-01", "PP-1 / 01", "SW-1 / 01", "Pass"],
       ["214", "Sales desk 14", "D-14", "PP-1 / 14", "SW-1 / 14", "Pass"],
       ["250", "Board room", "FB-02", "PP-1 / 31", "SW-1 / 31", "Pass"],
-      ["Fax", "Admin", "A-03", "VF-1 / 03", "Analogue", "Pass"],
+      ["Fax", "Admin", "A-03", "VF-1 / 03", "Analog", "Pass"],
     ],
     disclaimer:
       "*Illustrative format only, not a GS IT test report or a record of an installed system.",
@@ -414,27 +414,27 @@ const pricing: PricingSectionData = {
     heading: "What Affects the Cost\n of Telephone Cabling?",
     highlightLast: 3,
     subhead:
-      "Send your floor plan and phone list and we will price each of these four items separately, so the quote shows exactly what you are paying for.",
+      "Send us your floor plan and phone list. The quote lists phones, equipment, analog lines and labor separately.",
   },
   factors: [
     [
       "01",
-      "Phones & outlets",
+      "Phones & Outlets",
       "The number of desk, meeting-room and DECT points, and how far each is from the comms room.",
     ],
     [
       "02",
-      "Comms-room equipment",
+      "Comms Room Equipment",
       "Patch panel, PoE switch, voice frame and UPS, priced separately when they are part of the scope.",
     ],
     [
       "03",
-      "Analogue lines kept",
+      "Analog Lines to Keep",
       "Fax, alarm and lift lines that need their own pairs and coordination with other contractors.",
     ],
     [
       "04",
-      "Empty or working office",
+      "Empty or Occupied Office",
       "Open ceilings in a fit-out are quickest. Occupied offices may need after-hours work.",
     ],
   ],
@@ -454,19 +454,19 @@ const relatedServices = {
   nodes: [
     {
       category: "Phone system",
-      title: "IP phone solutions",
+      title: "IP Phone Solutions",
       description: "IP phones, IP PBX and cloud phone systems, supplied and set up.",
       href: links.ipPhoneSolutions,
     },
     {
       category: "Office network",
-      title: "Office cabling",
+      title: "Office Cabling",
       description: "Data outlets for desks, rooms and shared devices.",
       href: links.officeCabling,
     },
     {
       category: "Telephone cabling",
-      title: "Telephone cabling",
+      title: "Telephone Cabling",
       description: "Every extension, from the operator line to the desk",
       image: telephoneCablingAssets.relatedServices,
       imageAlt: "Touchscreen IP desk phone",
@@ -474,13 +474,13 @@ const relatedServices = {
     },
     {
       category: "Changes",
-      title: "Cable rearrangement",
+      title: "Cable Rearrangement",
       description: "Moves, repatching and fault fixing in working offices.",
       href: links.cableRearrangement,
     },
     {
       category: "Infrastructure",
-      title: "Structured cabling",
+      title: "Structured Cabling",
       description: "Data, voice and fiber for the whole building.",
       href: links.structuredCabling,
     },
@@ -504,15 +504,15 @@ const reviews = {
 const faq = {
   faqHeaderData: {
     tag: "FAQs",
-    heading: "Telephone Cabling Questions",
-    highlightLast: 2,
+    heading: "Frequently Asked Questions\non Telephone Cabling Services",
+    highlightLast: 4,
   },
   variant: "default" as const,
   numberOfListLeft: 9,
  faqData: [
   {
     question: "What is telephone cabling?",
-    answer: "Telephone cabling is the wiring that connects every phone, fax and alarm line in a building back to the phone system and the operator line. In a modern office it is mostly Cat6 runs from each desk to a patch panel and PoE switch, plus a voice frame for any analogue lines that remain.",
+    answer: "Telephone cabling is the wiring that links office phones, fax machines and alarm lines to the phone system. IP phones use network cable, and older devices use a telephone pair.",
   },
   {
     question: "What cable do IP phones need?",
@@ -532,19 +532,19 @@ const faq = {
   },
   {
     question: "What is a voice frame, or Krone frame?",
-    answer: "A voice frame is a wall-mounted block of disconnection modules, often called a Krone or LSA frame, where telephone pairs are terminated and cross-connected. It is where the operator's copper lines and any analogue extensions meet, and it lets each line be tested or moved without re-cabling.",
+    answer: "A voice frame is a wall-mounted block of disconnection modules, often called a Krone or LSA frame, where telephone pairs are terminated and cross-connected. It connects the analog extensions and any copper line from the operator, and a line can be tested or moved there without new cable.",
   },
   {
     question: "Does a cloud phone system change the cabling?",
-    answer: "The desk cabling stays the same: one Cat6 run per phone to a PoE switch. What changes is the comms room. There is no PBX in the rack; phones reach the cloud system through your router and internet line, so internet capacity and router power become more important. Analogue devices need an adapter.",
+    answer: "The desk cabling stays the same: one Cat6 run per phone to a PoE switch. What changes is the comms room. There is no PBX in the rack; phones reach the cloud system through your router and internet line, so internet capacity and router power become more important. Analog devices need an adapter.",
   },
   {
     question: "Can old telephone cabling be reused for IP phones?",
-    answer: "Cat5e or Cat6 runs that test well can normally carry IP phones. Older voice-grade cable such as Cat3 or multi-pair telephone cable can carry analogue lines only, not Ethernet. We test and map the existing cabling first, reuse what passes and replace the rest, so you pay only for new runs.",
+    answer: "Cat5e or Cat6 runs that test well can normally carry IP phones. Older telephone cable, such as Cat3 or multi-pair cable, is not suitable for IP phones. We test and map the existing cabling first, and you replace only what fails.",
   },
   {
-    question: "Do offices still need analogue telephone lines?",
-    answer: "Some equipment still does: fax machines, some fire and intruder alarm panels, lift emergency phones and older franking machines. Before an upgrade we list these lines and agree with the alarm or lift company whether they stay analogue, move to an adapter or need a different connection.",
+    question: "Do offices still need analog telephone lines?",
+    answer: "Some equipment still does: fax machines, some alarm panels, lift emergency phones and older franking machines. Before an upgrade we list these lines and agree with the alarm or lift company whether they stay analog, move to an adapter or need a different connection.",
   },
   {
     question: "Who connects the operator line?",
@@ -552,12 +552,12 @@ const faq = {
   },
   {
     question: "Can you cable a new office before the phone system is chosen?",
-    answer: "Yes. Because IP phones use standard network cabling, desk outlets, the patch panel and the switch can be installed during the fit-out and work with whichever IP or cloud phone system you choose. Only analogue lines and the PoE budget need the final device list, which can follow later.",
-    links: [{ text: "desk outlets, the patch panel and the switch can be installed during the fit-out", href: links.newOfficeSetup }],
+    answer: "Yes. Desk outlets and the patch panel can be installed during the fit-out and work with any IP or cloud phone system. Choose the PoE switch and the analog lines once the phone list is ready.",
+    links: [{ text: "Desk outlets and the patch panel can be installed during the fit-out", href: links.newOfficeSetup }],
   },
   {
     question: "How many phone points does an office need?",
-    answer: "Plan one network outlet for each desk phone, one per meeting-room conference phone, one per DECT base and one at reception, plus any analogue fax or alarm lines. Most offices also add 10 to 20 percent spare outlets so new desks and phones do not need new cabling.",
+    answer: "Plan one network outlet for each desk phone, one per meeting-room conference phone, one per DECT base and one at reception, plus any analog fax or alarm lines. Most offices also add 10 to 20 percent spare outlets so new desks and phones do not need new cabling.",
   },
   {
     question: "What do we receive at handover?",
@@ -569,11 +569,11 @@ const faq = {
   },
   {
     question: "How much does telephone cabling cost in Dubai?",
-    answer: "The main factors are the number of phone and data outlets, cable distance to the comms room, comms-room equipment such as the frame, patch panel, PoE switch and UPS, the analogue lines kept, and whether work is after hours. We survey or review your floor plan and send an itemized quotation.",
+    answer: "The main factors are the number of phone and data outlets, cable distance to the comms room, comms-room equipment such as the frame, patch panel, PoE switch and UPS, the analog lines kept, and whether work is after hours. We survey or review your floor plan and send an itemized quotation.",
   },
   {
     question: "Do you supply the phones and phone system as well?",
-    answer: "This page covers the cabling. GS IT's IP phone solutions team supplies and configures IP phones, on-site IP PBX and cloud phone systems, so cabling, phones and set-up can be delivered as one project, or we can cable for another provider.",
+    answer: "Yes. Our IP phone solutions team supplies and configures IP phones, on-site IP PBX and cloud phone systems. You can order the cabling and the phones as one project, or we can cable for another provider.",
   },
   {
     question: "Do you support the telephone cabling after installation?",
@@ -588,30 +588,41 @@ const faq = {
 ],
 };
 
-/* ───────────── Start with the phone list (CTA) ───────────── */
-const contact = {
+/* ───────────── Start with the phone list (enquiry form) ───────────── */
+// Shared ContactSection (id="request", the hero's "Book a consultation" target). No steps on this page.
+// No message placeholder or line under the form title was supplied, so both are left out.
+const contact: ContactSectionData = {
   image: telephoneCablingAssets.contact,
   mobileImage: telephoneCablingAssets.contactMobile,
   imageAlt: "Network switch ports with white patch cables connected in a comms room",
-  desktopAlt: true,
   tag: "Start with the phone list",
-  heading: "Send Us Your Floor Plan and Phone List.\nWe Will Cable Every Extension.",
-  highlightLast: 13,
+  heading: "Send Us Your Floor Plan & Phone List.\nWe Will Cable Every Extension.",
+  // ContactSection colors exactly the last N words: 5 keeps the second line blue, as on the live page.
+  highlightLast: 5,
   description:
     "New office, a move, more extensions or a new phone system: share what you have and we will come back with a cabling plan and an itemized quote.",
-  // Column-first order (2 rows): left column 1-2, right column 3-4.
   points: [
     "Number of desk and meeting-room phones",
     "Comms room location",
     "On-site or cloud phone system",
     "Fax, alarm or lift lines to keep",
   ],
-  button: {
-    text: "Send your phone list",
-    href: "mailto:hello@gs-it.ae?subject=Telephone%20cabling%20-%20floor%20plan%20and%20phone%20list",
-  },
+  steps: [],
   phone: contactData.phone,
   phoneHref: contactData.phoneHref,
+  formTitle: "Request a Consultation",
+  formFields: [
+    { label: "Name*", type: "text" },
+    { label: "Company", type: "text" },
+    { label: "Phone*", type: "tel" },
+    { label: "Email*", type: "email" },
+  ],
+  messageLabel: "Tell us more",
+  messagePlaceholder: "",
+  uploadLabel: "Floor plan or phone list",
+  uploadButtonText: "Upload file",
+  emptyFileText: "No file chosen",
+  submitText: "Submit request",
 };
 
 export const telephoneCablingData = {

@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
+import type { ContactSectionData } from "@/app/components/CablingServicePage/types";
 import { testimonials } from "../CableRearrangement/data";
 
 // Asset paths only — add the exported images at these locations.
@@ -21,8 +22,8 @@ const assetRoot = "/assets/images/cabling/wifi";
 export const wifiCablingAssets = {
   heroDesktop: `${assetRoot}/hero-desktop.webp`,
   heroMobile: `${assetRoot}/wifi-cabling-hero-mobile.jpg`,
-  intro: `${assetRoot}/wifi-access-point-ceiling.webp`,
-  introMobile: `${assetRoot}/wifi-access-point-ceiling-mobile.jpg`,
+  intro: `${assetRoot}/wifi-access-point-ceiling.jpeg`,
+  introMobile: `${assetRoot}/wifi-access-point-ceiling-mobile-large.jpg`,
   cables: {
     cat6: `${assetRoot}/cat6-copper.jpg`,
     cat6a: `${assetRoot}/cat6a-copper.jpg`,
@@ -47,30 +48,30 @@ const links = {
 
 /* ───────────── Hero ───────────── */
 const hero: FeatureItem = {
-  tag: "Wi-Fi cabling services · Dubai",
+  tag: "Wireless Network Infrastructure · Dubai & UAE",
   heading: "Wi-Fi Cabling in Dubai",
   highlightLast: 2,
   subheading: "Strong Wi-Fi starts with a reliable wired foundation.",
   description:
-    "GS IT installs the wired connections behind business Wi-Fi: access-point cable routes, copper links, PoE-ready network infrastructure and fiber uplinks where the site design requires them.",
+    "GS IT installs and tests Wi-Fi cabling for offices, warehouses and other business sites across the UAE. We cable each access point for data and power, and add fiber uplinks where the building needs them.",
   backgroundImage: wifiCablingAssets.heroDesktop,
   backgroundImageAlt: "Technician connecting an Ethernet cable to a Wi-Fi access point",
   mobbanner: wifiCablingAssets.heroMobile,
   buttons: [
     {
-      text: "Discuss your floor plan",
+      text: "See how it works",
       icon: arrowIcon,
       bgButton: "bg-primary",
       dark: true,
-      href: "#request",
+      href: "#how-it-works",
       hideUrl: true,
     },
     {
-      text: "See how it works",
+      text: "Book a consultation",
       icon: arrowIcon,
       bgButton: "bg-white",
       dark: false,
-      href: "#how-it-works",
+      href: "#request",
       hideUrl: true,
     },
   ],
@@ -82,7 +83,7 @@ const intro = {
   heading: "Wi-Fi Is Wireless.\nThe Network Behind It Isn't.",
   highlightLast: 5,
   aside:
-    "Every business access point needs a wired path back to the network. This service plans and installs that physical path.",
+    "Most business access points need a wired path back to the network, and our engineers plan and install it.",
   image: wifiCablingAssets.intro,
   imageMobile: wifiCablingAssets.introMobile,
   imageAlt: "Ceiling-mounted business Wi-Fi access point",
@@ -116,30 +117,30 @@ const scope = {
     {
       number: "01",
       icon: Wifi,
-      title: "Access-point outlets",
+      title: "Access-Point Outlets",
       description:
-        "Coordinate the agreed ceiling or wall positions with the wireless layout and route each required cable to the network room.",
+        "Ceiling or wall outlets at the positions in your wireless layout, each cabled to the network room.",
     },
     {
       number: "02",
       icon: CodeXml,
-      title: "Copper links & pathways",
+      title: "Copper Links & Pathways",
       description:
-        "Install the specified Ethernet cabling through suitable containment, ceiling routes and building pathways.",
+        "Ethernet cable installed in trays, conduits and ceiling routes that suit the building.",
     },
     {
       number: "03",
       icon: Network,
-      title: "Network-room terminations",
+      title: "Network-Room Terminations",
       description:
-        "Terminate and organize the links at the patch panel, with fiber uplinks considered where the network layout requires them.",
+        "Cables connected and organized at the patch panel, with fiber uplinks where the layout needs them.",
     },
     {
       number: "04",
       icon: ShieldCheck,
-      title: "Testing & identification",
+      title: "Testing & Identification",
       description:
-        "Complete the agreed link tests, label both ends and provide the handover records included in the project.",
+        "Test results and matching labels, recorded for your IT team.",
     },
   ],
   covers: {
@@ -168,7 +169,7 @@ const zones = {
       "Isometric cut-away of one office floor. Ceiling access points in the open workspace, meeting room and reception each have two Cat6A cables. The cables run through a ceiling cable tray, through a fire-stopped wall opening into the network room, and end at the rack's patch panel and PoE switch. A fiber uplink rises from the rack to the other floors.",
     figureTitle: "Illustrative floor plan",
     figureSubtitle: "AP locations + cable routes",
-    allLabel: "All cabling",
+    allLabel: "All Cabling",
     legend: [
       { key: "ap", label: "Planned access-point position" },
       { key: "route", label: "Illustrative cable route" },
@@ -180,15 +181,15 @@ const zones = {
     {
       id: "1",
       number: "01",
-      title: "Workspaces & meeting rooms",
-      chip: "Workspaces & meeting rooms",
+      title: "Workspaces & Meeting Rooms",
+      chip: "Workspaces & Meeting Rooms",
       description:
         "Access-point connections coordinated with desk layouts, partitions, ceiling access and AV requirements. The wireless design sets the positions, often on a grid of 18.3 m cells (TIA TSB-162) with spare cabled positions; busy meeting rooms get smaller cells.",
     },
     {
       id: "2",
       number: "02",
-      title: "Reception & shared spaces",
+      title: "Reception & Shared Spaces",
       chip: "Reception",
       description:
         "Connections for visitor-facing and high-use areas. Guest network separation and wireless capacity are configuration and network-design matters, not outcomes of cabling alone.",
@@ -196,8 +197,8 @@ const zones = {
     {
       id: "3",
       number: "03",
-      title: "Multi-floor sites & upgrades",
-      chip: "Multi-floor",
+      title: "Multi-Floor Sites & Upgrades",
+      chip: "Multi-Floor",
       description:
         "Risers, network-room locations and uplinks between floors reviewed. Positions more than 90 m of cable from the rack are served from a second rack linked by fiber, and existing routes are extended when access points move.",
     },
@@ -207,17 +208,17 @@ const zones = {
 /* ───────────── Understand the connection ───────────── */
 const situations = {
   header: {
-    tag: "Understand the Connection",
-    heading: "Every Access Point Needs a\n Route Back to the Network",
-    highlightLast: 5,
+    tag: "When You Need It",
+    heading: "Common Reasons\nfor New Wi-Fi Cabling",
+    highlightLast: 4,
     subhead:
-      "Most Wi-Fi cabling projects start with one of these six situations. If one of them sounds like yours, we can survey the site and give you a plan.",
+      "Most projects start with a move, weak signal or an upgrade to newer access points. We can survey your site and prepare a cabling plan.",
   } satisfies SectionHeaderData,
   actionLabel: "What we do:",
   items: [
     {
       icon: Building2,
-      title: "New office or fit-out",
+      title: "New Office or Fit-Out",
       description: "The ceiling is open, so access-point cabling goes in once, at the lowest cost.",
       action: "We cable every position from the Wi-Fi design, with a spare run for later.",
     },
@@ -231,27 +232,27 @@ const situations = {
     },
     {
       icon: Signal,
-      title: "Weak signal or dead zones",
+      title: "Weak Signal or Dead Zones",
       description:
         "Coverage gaps are usually fixed with extra access points, and each new one needs its own cable.",
       action: "We add runs to the new positions found in the Wi-Fi survey.",
     },
     {
       icon: LayoutGrid,
-      title: "Office move, expansion or new layout",
+      title: "Office Move, Expansion or New Layout",
       description: "New partitions and meeting rooms change where access points should sit.",
       action: "We extend or move runs and update the labels and access-point schedule.",
     },
     {
       icon: Warehouse,
-      title: "Warehouses, outdoor areas and large sites",
+      title: "Warehouses, Outdoor Areas & Large Sites",
       description:
         "High ceilings, long distances and weather need different cable, mounts and enclosures.",
       action: "We add fiber-linked cabinets wherever a run would pass 90 m.",
     },
     {
       icon: Cable,
-      title: "Untidy or undocumented AP cabling",
+      title: "Unlabeled or Undocumented AP Cabling",
       description:
         "Nobody knows which cable feeds which access point, so every fault takes hours to trace.",
       action: "We trace, test and label every run, and hand over a complete schedule.",
@@ -263,7 +264,7 @@ const situations = {
 const cables = {
   header: {
     tag: "Cable selection",
-    heading: "Choose the Cable for the\n Access Point and the Route",
+    heading: "Choose the Cable for the\n Access Point & the Route",
     highlightLast: 5,
     subhead:
       "For new installations, specify the AP cabling against the applicable standard and project requirements. Assess existing Cat6 links individually rather than assuming they are suitable for every upgrade.",
@@ -275,7 +276,7 @@ const cables = {
       imageAlt: "Gray Cat6 cable with twisted pairs exposed",
       signal: "Cat6 copper",
       cabling:
-        "May be present in existing installations; suitability depends on the AP, link performance and project specification.",
+        "Often found in existing offices. It can stay in use if it passes a test for the new access point.",
       limits: "Required link speed, channel length, PoE load, cable quality and installation conditions.",
     },
     {
@@ -283,7 +284,7 @@ const cables = {
       imageAlt: "Cat6A cable with twisted pairs exposed",
       signal: "Cat6A copper",
       cabling:
-        "A common specification for new AP cabling where the project follows current wireless cabling guidance and requires additional bandwidth headroom.",
+        "Our recommendation for new access points, with capacity for faster models later.",
       limits:
         "Larger cable diameter, bend radius, pathway fill, termination compatibility and project budget.",
     },
@@ -299,7 +300,7 @@ const cables = {
   note: {
     title: "What about coaxial cable?",
     description:
-      "Coaxial may be present in legacy or specialist systems, but modern enterprise Wi-Fi access points are connected over Ethernet. For modern enterprise access points, balanced twisted-pair Ethernet is the normal wired connection. Fiber is generally used for backbone links rather than directly powering a standard AP.",
+      "Some older or specialist systems still use coaxial cable. Business access points connect over twisted-pair copper, such as Cat6 or Cat6A.",
   },
 };
 
@@ -307,27 +308,27 @@ const cables = {
 const poe = {
   header: {
     tag: "PoE & installation planning",
-    heading: "Plan Power and Cable Pathways\n Before Installation",
+    heading: "Plan Power & Cable Pathways\n Before Installation",
     highlightLast: 2,
     subhead:
-      "Power over Ethernet can carry data and power over one Ethernet link. The AP and switch must support compatible PoE standards and the switch must have sufficient per-port and total power capacity.",
+      "Power over Ethernet (PoE) sends data and power through the same cable. The access point and the switch must support compatible PoE standards, and the switch needs enough power for all connected devices.",
   } satisfies SectionHeaderData,
   steps: [
     {
       chip: "01  End device",
-      title: "Access-point demand",
+      title: "Access-Point Power",
       description:
         "The access-point model, required PoE standard, maximum power draw and any additional powered interfaces.",
     },
     {
       chip: "02  Switching",
-      title: "Port & total budget",
+      title: "Switch Power Budget",
       description:
-        "Confirm per-port output and total switch power budget against the AP models and planned device count. Switch supply or configuration should be stated as included only when part of the project scope.",
+        "The power available on each port and in total, checked against the number and type of access points. We include switches in the quote only when you ask for them.",
     },
     {
       chip: "03  Cabling",
-      title: "Link & pathway",
+      title: "Cable & Pathway",
       description:
         "Cable category, channel length, route conditions, containment and termination compatibility.",
     },
@@ -335,11 +336,6 @@ const poe = {
   before: {
     label: "Before installation :",
     text: "Access-point quantities and models, switch port availability, spare power capacity, cable routes, ceiling access and any fire-stopping or building approvals confirmed.",
-  },
-  note: {
-    title: "One Ethernet link can carry data and power.",
-    description:
-      "This depends on compatible access-point and PoE equipment. The PoE type and available power are verified from the manufacturers' specifications; no universal power budget is assumed.",
   },
 };
 
@@ -355,7 +351,7 @@ const delivery = {
   steps: [
     {
       number: "01",
-      title: "Review the site",
+      title: "Review the Site",
       description:
         "Floor plan, existing network rooms, ceiling access, building constraints and the intended wireless zones.",
     },
@@ -367,13 +363,13 @@ const delivery = {
     },
     {
       number: "03",
-      title: "Install & terminate",
+      title: "Install & Terminate",
       description:
         "The specified copper or fiber cabling routed, terminated and organized at the network cabinet.",
     },
     {
       number: "04",
-      title: "Test & hand over",
+      title: "Test & Hand Over",
       description:
         "Complete the agreed cable tests and prepare the connection schedule for handover.",
     },
@@ -386,12 +382,12 @@ const handover = {
   heading: "Know Which Cable Serves\nWhich Access Point",
   highlightLast: 3,
   paragraphs: [
-    "At handover, the installed links are identified at the outlet and network-room ends. Testing is carried out using the method agreed for the specified cabling system, with results recorded in the project documentation.",
-    "Where included in the project scope, the connection schedule maps each access-point location to its cable ID and patch-panel port. Switch-port details can be added where the active network equipment is also part of the work.",
+    "We label each cable at the outlet and at the patch panel, and test it with a cable certifier before handover.",
+    "The connection schedule shows which cable and which patch-panel port belong to each access point. Switch ports are added when the network equipment is part of the work.",
   ],
   callout: {
-    lead: "Two different checks:",
-    text: "cable testing verifies the physical link. Wireless validation checks signal, roaming, interference and application performance after the access points are configured.",
+    lead: "Two Different Checks:",
+    text: "Cable testing proves the link itself. A Wi-Fi survey after configuration checks signal, roaming and interference.",
   },
   schedule: {
     ariaLabel: "Example access point connection schedule",
@@ -399,9 +395,10 @@ const handover = {
     label: "Handover record",
     columns: ["Location", "Cable ID", "Patch panel", "Switch port", "Status"],
     rows: [
-      ["Open office AP", "AP-01", "PP-01 / 01", "SW-01 / 01", "Tested"],
-      ["Meeting AP", "AP-02", "PP-01 / 02", "SW-01 / 02", "Tested"],
-      ["Reception AP", "AP-03", "PP-01 / 03", "SW-01 / 03", "Tested"],
+      ["Open office AP", "AP-01-A", "PP-01 / 01", "SW-01 / 01", "Tested"],
+      ["Open office AP", "AP-01-B", "PP-01 / 02", "Spare", "Tested"],
+      ["Meeting AP", "AP-02-A", "PP-01 / 03", "SW-01 / 02", "Tested"],
+      ["Meeting AP", "AP-02-B", "PP-01 / 04", "Spare", "Tested"],
     ],
     disclaimer:
       "*Illustrative format only, not a GS IT project test report or a record of installed links.",
@@ -421,32 +418,32 @@ const relatedServices = {
   nodes: [
     {
       category: "Workplace edge",
-      title: "Office cabling",
+      title: "Office Cabling",
       description: "Network outlets for desks, rooms and shared devices.",
       href: links.officeCabling,
     },
     {
       category: "Workplace edge",
-      title: "Structured cabling",
+      title: "Structured Cabling",
       description: "Wider copper and fiber infrastructure.",
       href: links.structuredCabling,
     },
     {
       category: "Wi-Fi cabling",
-      title: "Wi-Fi cabling",
+      title: "Wi-Fi Cabling",
       description: "Wired connections from access-point positions back to the LAN",
       image: wifiCablingAssets.relatedServices,
       href: "/wifi-cabling",
     },
     {
       category: "Wireless layer",
-      title: "Wi-Fi solutions",
+      title: "Wi-Fi Solutions",
       description: "Wireless design, deployment and optimization.",
       href: links.wifiSolutions,
     },
     {
       category: "Operations",
-      title: "Wi-Fi support & maintenance",
+      title: "Wi-Fi Support & Maintenance",
       description: "Support for operational wireless environments.",
       href: links.wifiSupport,
     },
@@ -470,8 +467,8 @@ const reviews = {
 const faq = {
   faqHeaderData: {
     tag: "FAQs",
-    heading: "Wi-Fi Cabling Questions",
-    highlightLast: 3,
+    heading: "Frequently Asked Questions\non Wi-Fi Cabling Services",
+    highlightLast: 4,
   },
   variant: "default" as const,
   numberOfListLeft: 10,
@@ -494,12 +491,12 @@ const faq = {
     {
       question: "How many cables does each access point need?",
       answer:
-        "Two Cat6A cables per access-point position is the recommended practice in TIA TSB-162-A. Access points with two Ethernet ports can use both, and a spare run lets you move to a newer access point without pulling new cable. Adding the second cable during installation costs far less than adding it later.",
+        "Plan two Cat6A cables for each access point. The current TIA standard for commercial buildings, ANSI/TIA-568.1-E-1, requires at least two. Access points with two Ethernet ports can use both, and otherwise the second cable is ready for a newer model. Adding it during installation costs far less than adding it later.",
     },
     {
       question: "Which cable is suitable for Wi-Fi access points?",
       answer:
-        "Cat6 or Cat6A copper cabling is commonly used for access-point connections. The choice depends on the access point's Ethernet and PoE requirements, cable distance, installation environment, future capacity and project specification. Fiber is used for longer uplinks or connections between network rooms.",
+        "Cat6A is the better choice for new access points. Existing Cat6 can be reused where a test shows that it supports the speed and power of the new model. Fiber is used for longer links between network rooms.",
     },
     {
       question: "Is Cat6 enough for Wi-Fi 6E and Wi-Fi 7?",
@@ -550,12 +547,12 @@ const faq = {
     {
       question: "Will better cabling make my Wi-Fi faster?",
       answer:
-        "Cabling removes the wired limit. If an access point's link is slower than its port, or the switch cannot power it fully, the access point cannot deliver its full speed. Coverage, roaming and interference depend on access-point placement and configuration, which is handled by the Wi-Fi design.",
+        "It can, if the cable is what limits the speed today. An access point cannot run at full speed on a slow link or without enough power. Coverage, roaming and interference are a different matter, and the Wi-Fi design deals with those.",
     },
     {
       question: "Do you install or configure Wi-Fi access points as well?",
       answer:
-        "Wi-Fi cabling covers the physical infrastructure for the access points. Access-point supply, wireless configuration, RF optimization and managed Wi-Fi support are agreed as part of the project scope, through GS IT's Wi-Fi solutions and support services.",
+        "Yes, as a separate service. Our Wi-Fi solutions team supplies, installs and configures the access points, and managed Wi-Fi support is available after go-live. You can also ask us for the cabling only.",
       links: [{ text: "managed Wi-Fi support", href: links.wifiSupport }],
     },
     {
@@ -576,27 +573,41 @@ const faq = {
   ],
 };
 
-/* ───────────── Plan the wired foundation (CTA) ───────────── */
-const contact = {
+/* ───────────── Plan the wired foundation (enquiry form) ───────────── */
+// Shared ContactSection (id="request", the hero's "Book a consultation" target). No steps on this page.
+// No message placeholder or line under the form title was supplied, so both are left out.
+const contact: ContactSectionData = {
   image: wifiCablingAssets.contact,
   mobileImage: wifiCablingAssets.contactMobile,
   imageAlt: "Ethernet patch cable beside the network ports of a Wi-Fi access point",
-  desktopAlt: true,
   tag: "Plan the wired foundation",
   heading: "Adding Wi-Fi Access Points\nor Upgrading Your Wireless Network?",
-  highlightLast: 9,
+  // ContactSection colors exactly the last N words: 5 keeps the second line blue, as on the live page.
+  highlightLast: 5,
   description:
     "Tell us whether this is a new installation, an upgrade or additional AP cabling. If available, have your floor plan, approximate access-point count and project timeline ready for the first discussion.",
-  // The list flows column-first (2 rows); this order shows the HTML's row order.
   points: [
     "Floor plan and number of floors",
     "Network-room locations",
     "Approximate access-point count",
     "Ceiling access and project timeline",
   ],
-  button: { text: "Discuss your Wi-Fi cabling project", shortText: "Discuss your project", href: links.contact },
+  steps: [],
   phone: contactData.phone,
   phoneHref: contactData.phoneHref,
+  formTitle: "Request a Consultation",
+  formFields: [
+    { label: "Name*", type: "text" },
+    { label: "Company", type: "text" },
+    { label: "Phone*", type: "tel" },
+    { label: "Email*", type: "email" },
+  ],
+  messageLabel: "Tell us more",
+  messagePlaceholder: "",
+  uploadLabel: "Floor plan",
+  uploadButtonText: "Upload file",
+  emptyFileText: "No file chosen",
+  submitText: "Submit request",
 };
 
 export const wifiCablingData = {

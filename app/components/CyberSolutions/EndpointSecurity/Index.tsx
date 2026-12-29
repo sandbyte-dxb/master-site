@@ -6,6 +6,7 @@ import CardsSection from "../sections/CardsSection";
 import CompareSection from "../sections/CompareSection";
 import StepsSection from "../sections/StepsSection";
 import CtaSection from "../sections/CtaSection";
+import LogosSection from "../sections/LogosSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
 import type { CyberSolutionPage } from "../types";
@@ -23,9 +24,10 @@ const Index = ({ page }: { page: CyberSolutionPage }) => (
     <CardsSection s={section(page, 4, "cards")} /> {/* #coverage */}
     <StepsSection s={section(page, 5, "steps")} /> {/* #flow */}
     <CardsSection s={section(page, 6, "cards")} /> {/* #features */}
-    <CardsSection s={section(page, 7, "cards")} /> {/* #why */}
-    <CtaSection s={section(page, 8, "cta")} /> {/* #contact */}
-    <FaqBlock s={section(page, 9, "faq")} /> {/* #faq */}
+    <LogosSection s={section(page, 7, "logos")} /> {/* partner logos */}
+    <CardsSection s={section(page, 8, "cards")} /> {/* #why */}
+    <CtaSection s={section(page, 9, "cta")} /> {/* #contact */}
+    <FaqBlock s={section(page, 10, "faq")} /> {/* #faq */}
     <Enquiry page={page} />
   </>
 );

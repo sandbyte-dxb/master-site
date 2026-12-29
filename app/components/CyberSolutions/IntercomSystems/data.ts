@@ -54,7 +54,7 @@ export const intercomSystems: CyberSolutionPage = {
       { label: "ELV & Physical Security", href: ROUTES.elv },
       { label: "Intercom Systems" },
     ],
-    tag: "ELV & Physical Security · Dubai & UAE · Since 2013",
+    tag: "ELV & Physical Security · Dubai & UAE ",
     heading: "Intercom Systems in Dubai\nFor Every Entrance",
     highlightLast: 3,
     description:
@@ -507,8 +507,9 @@ export const intercomSystems: CyberSolutionPage = {
           text: "Intercoms can be included in our annual maintenance contract.",
           buttons: [
             { text: "Book a site survey", href: FORM, hideUrl: true },
-            { text: "See maintenance contracts", href: "/it-amc-dubai", outline: true },
+            { text: "See maintenance contracts", shortText: "See contracts", href: "/it-amc-dubai", outline: true },
           ],
+          fitButtons: true, // phones: the long label swaps to its shortText instead of wrapping
         },
       ],
     },

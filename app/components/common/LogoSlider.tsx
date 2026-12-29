@@ -18,12 +18,14 @@ interface LogoSliderProps {
   gridgap?: string;
   /** Alt texts of logos that only ever appear in the middle slot, taking turns there; the other slots rotate the rest */
   centerLogos?: string[];
+  /** Optional: at most this many logos at once on every screen size, so a short list still rotates (fades in and out) */
+  maxVisible?: number;
 }
 
-function getVisibleCount(width: number, slidecount: number) {
-  if (width < 768) return 3;
-  if (width < 1440) return 5;
-  return slidecount;
+function getVisibleCount(width: number, slidecount: number, maxVisible = Infinity) {
+  if (width < 768) return Math.min(3, maxVisible);
+  if (width < 1440) return Math.min(5, maxVisible);
+  return Math.min(slidecount, maxVisible);
 }
 
 // First `count` logos are shown; the rest wait in a queue, in order.
@@ -53,6 +55,7 @@ export default function LogoSlider({
   imgheight = "h-[42px] lg:h-[50px] 2xl:h-[73px]",
   gridgap = "gap-6 md:gap-10",
   centerLogos,
+  maxVisible,
 }: LogoSliderProps & { slidecount?: number; imgheight?: string }) {
   // Data indexes of the center-only logos, as a string key so the effects below don't rerun on every render
   const centerKey = (centerLogos ?? [])
@@ -62,7 +65,7 @@ export default function LogoSlider({
   const centerIdx = centerKey ? centerKey.split(",").map(Number) : [];
 
   // SSR-safe start (no window); corrected to the viewport's count right after mount.
-  const [slotCount, setSlotCount] = useState(Math.min(slidecount, partnersData.length));
+  const [slotCount, setSlotCount] = useState(Math.min(slidecount, maxVisible ?? Infinity, partnersData.length));
   const [shown, setShown] = useState(() => initialState(partnersData.length, slotCount, centerIdx).shown);
 
   const shownRef = useRef<number[]>(shown);
@@ -77,7 +80,7 @@ export default function LogoSlider({
   useEffect(() => {
     let lastCount = -1;
     const update = () => {
-      const count = Math.min(getVisibleCount(window.innerWidth, slidecount), partnersData.length);
+      const count = Math.min(getVisibleCount(window.innerWidth, slidecount, maxVisible), partnersData.length);
       if (count === lastCount) return; // resize within the same breakpoint: keep the rotation going
       lastCount = count;
       const next = initialState(partnersData.length, count, centerKey ? centerKey.split(",").map(Number) : []);
@@ -98,7 +101,7 @@ export default function LogoSlider({
     update();
     window.addEventListener("resize", update);
     return () => window.removeEventListener("resize", update);
-  }, [partnersData.length, slidecount, centerKey]);
+  }, [partnersData.length, slidecount, centerKey, maxVisible]);
 
   // ─── Pause while tab is hidden ────────────────────────────────────────────
   useEffect(() => {

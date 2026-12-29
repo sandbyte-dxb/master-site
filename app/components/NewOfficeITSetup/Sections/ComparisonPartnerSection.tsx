@@ -50,7 +50,7 @@ const ROW = "flex w-max md:grid md:w-full md:grid-cols-[22fr_42fr_36fr]";
 const COL1 =
   "sticky left-0 z-10 w-[40cqw] min-w-[152px] shrink-0 bg-white  md:static md:w-auto md:min-w-0 md:shadow-none ";
 const COL2 = "w-[46cqw] shrink-0 md:w-auto";
-const COL3 = "w-[72cqw] shrink-0 md:w-auto shadow-[-18px_13px_24px_2px_#4545453d]";
+const COL3 = "w-[55cqw] shrink-0 md:w-auto shadow-[-3px_0px_11px_2px_#4545453d]";
 
 export default function ComparisonPartnerSection({
   data,
@@ -80,9 +80,13 @@ export default function ComparisonPartnerSection({
             </div>
 
             <div className={`${COL3} relative flex flex-col justify-center rounded-t-2xl border-b border-[#2D50BE] bg-[#17399A] px-4  py-5 xl:py-6 text-white `}>
-              <span className="absolute -top-0 left-4 -translate-y-1/2 rounded-full bg-[#F5CE3A] px-4 py-1.5 text-16 font-bold uppercase leading-none text-[#6B5200] md:left-5  ">
-                {headers.badge}
-              </span>
+              {/* Badge strip across the top of the column. Phones: the badge is sticky, so when the table scrolls it stops
+                  at the right edge of the pinned first column (max(40cqw, 152px)) instead of sliding over it. */}
+              <div className="pointer-events-none absolute inset-x-0 top-0 flex -translate-y-1/2">
+                <span className="ml-4 inline-block rounded-full bg-[#F5CE3A] px-4 py-1.5 text-16 font-bold uppercase leading-none text-[#6B5200] max-md:sticky max-md:left-[calc(max(40cqw,152px)+12px)] md:ml-5">
+                  {headers.badge}
+                </span>
+              </div>
               <span className="text-18 font-bold !leading-[1.778]">{headers.gsitTitle}</span>
               <span className="mt-2 md:mt-3 text-18">{headers.gsitSub}</span>
             </div>
@@ -111,10 +115,10 @@ export default function ComparisonPartnerSection({
                 </div>
 
                 <div
-                  className={`${COL3} flex items-center gap-3 border-b border-[#2D50BE] bg-[#1239AA] px-4 py-4   text-white md:px-6  text-18 ${
+                  className={`${COL3}  flex flex-col  md:flex-row  md:items-center gap-3 border-b border-[#2D50BE] bg-[#1239AA] px-4 py-4   text-white md:px-6  text-18 ${
                     isLast
-                      ? "rounded-b-2xl shadow-[-18px_13px_24px_2px_#4545453d]"
-                      : " shadow-[-18px_13px_24px_2px_#4545453d]"
+                      ? "rounded-b-2xl shadow-[-3px_0px_11px_2px_#4545453d]"
+                      : " shadow-[-3px_0px_11px_2px_#4545453d]"
                   }`}
                 >
                   <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#B2DFC366] md:h-6 md:w-6">

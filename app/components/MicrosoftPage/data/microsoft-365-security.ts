@@ -10,7 +10,7 @@ export const page: MicrosoftPageData = {
   seo: {
     title: "Microsoft 365 Security Solutions in Dubai | GS IT",
     description:
-      "Secure your business with Microsoft 365 security solutions in Dubai. GS IT provides licensing, deployment, threat protection and ongoing support. Get a quote.",
+      "Defender, Entra, Intune, Purview and Sentinel set up as one system in Dubai. GS IT checks what your Microsoft 365 plan includes and switches it on.",
     ogTitle: "Microsoft 365 Security for Dubai Businesses | GS IT",
     ogDescription:
       "Defender, Entra, Intune, Purview and Sentinel set up as one system. See what your Microsoft 365 plan already includes and what to switch on next.",
@@ -44,7 +44,14 @@ export const page: MicrosoftPageData = {
     },
   ],
   heroPhoto: true, // full-width photo banner (was a framed product shot)
-  heroNoFade: true, // no white fade over the banner photo
+  heroOverlay: true, // white fade on the left, behind the copy
+  heroOverlayHideFrom: 1715, // only below 3xl (1715px); from there the copy is clear of the shield and laptop
+  // white up to "solid", clear from "end" (% of the banner width)
+  heroOverlayFade: [
+    { solid: 52, end: 92 },
+    { from: 1280, solid: 48, end: 82 },
+  ],
+  heroMobileImageHeight: 340, // phones: banner photo 340px tall
   hero: {
     tag: "Microsoft 365 Security",
     heading:

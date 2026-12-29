@@ -18,7 +18,7 @@ import RelatedServicesSection, { type RelatedServicesData } from "@/app/componen
 
 
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
-import rawData from "./data.json";
+import rawData from "./data";
 import {
   logoList,
   videoRoomLogos,
@@ -30,7 +30,7 @@ import {
 
 const data = fillPortfolio(rawData);
 
-// Our Partners: card titles from data.json, each card's logos a group from common/logos.ts.
+// Our Partners: card titles from data.ts, each card's logos a group from common/logos.ts.
 // This page only (SEO handoff): Barco moves from Cameras & Streaming to Displays & Projection,
 // and Clevertouch and OneScreen are left out. The shared groups in common/logos.ts stay as they are.
 const partnerGroups = {

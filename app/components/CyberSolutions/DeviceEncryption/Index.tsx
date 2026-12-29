@@ -6,6 +6,7 @@ import BentoSection from "../sections/BentoSection";
 import AudienceSection from "../sections/AudienceSection";
 import CompareSection from "../sections/CompareSection";
 import CardsSection from "../sections/CardsSection";
+import PartnersSection from "../sections/PartnersSection";
 import RolesSection from "../sections/RolesSection";
 import CtaSection from "../sections/CtaSection";
 import RelatedSection from "../sections/RelatedSection";
@@ -24,10 +25,11 @@ const Index = ({ page }: { page: CyberSolutionPage }) => (
     <AudienceSection s={section(page, 2, "audience")} /> {/* #types */}
     <CompareSection s={section(page, 3, "compare")} /> {/* #compare */}
     <CardsSection s={section(page, 4, "cards")} /> {/* #features */}
-    <RolesSection s={section(page, 5, "roles")} /> {/* #why */}
-    <CtaSection s={section(page, 6, "cta")} /> {/* #contact */}
-    <RelatedSection s={section(page, 7, "related")} /> {/* #related */}
-    <FaqBlock s={section(page, 8, "faq")} /> {/* #faq */}
+    <PartnersSection s={section(page, 5, "partners")} /> {/* #partners */}
+    <RolesSection s={section(page, 6, "roles")} /> {/* #why */}
+    <CtaSection s={section(page, 7, "cta")} lightOverlay /> {/* #contact */}
+    <RelatedSection s={section(page, 8, "related")} /> {/* #related */}
+    <FaqBlock s={section(page, 9, "faq")} /> {/* #faq */}
     <Enquiry page={page} />
   </>
 );

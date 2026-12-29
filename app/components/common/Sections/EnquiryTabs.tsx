@@ -368,7 +368,7 @@ export default function EnquiryTabs({
       {photo && !data.noImage && (
         <>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={data.image} alt={data.imageAlt ?? ""} aria-hidden={data.imageAlt ? undefined : "true"} loading="lazy" className="absolute inset-0 -z-10 hidden h-full w-full object-cover lg:block" />
+          <img src={data.image} alt={data.imageAlt ?? ""} aria-hidden={data.imageAlt ? undefined : "true"} loading="lazy" className="absolute inset-0 -z-10 hidden h-full w-full object-cover lg:block" style={data.imagePosition ? { objectPosition: data.imagePosition } : undefined} />
           <div aria-hidden="true" className="absolute inset-0 -z-10 hidden bg-linear-to-r from-white from-35% via-white/85 via-50% to-white/0 lg:block" />
         </>
       )}
@@ -658,10 +658,10 @@ export default function EnquiryTabs({
                 <p className="border-t border-[#dfe6f2] pt-4 text-[13px] font-medium uppercase tracking-[0.06em] text-paragraph sm:col-span-2">
                   {data.detailsTitle}
                 </p>
-                {CONTACT.map((c) => (
-                  <div key={c.name} className="relative grid min-w-0 grid-cols-1 content-start gap-1.5">
+                {CONTACT.filter((c) => !(data.personalContact && c.name === "company")).map((c) => (
+                  <div key={c.name} className={`relative grid min-w-0 grid-cols-1 content-start gap-1.5 ${data.personalContact && c.name === "name" ? "sm:col-span-2" : ""}`}>
                     <label htmlFor={`${id}-${c.name}`} className={labelCls}>
-                      {c.label}{c.name !== "company" && <span className="text-[#c41a1a]" aria-hidden="true"> *</span>}
+                      {data.personalContact && c.name === "email" ? "Email" : c.label}{c.name !== "company" && <span className="text-[#c41a1a]" aria-hidden="true"> *</span>}
                     </label>
                     <input
                       ref={c.name === "name" ? nameRef : undefined}
@@ -692,7 +692,8 @@ export default function EnquiryTabs({
                     placeholder={data.messagePlaceholder}
                     value={values.message ?? ""}
                     onChange={(e) => set("message", e.target.value)}
-                    className={`${input} resize-y`}
+                    // tallMessageOnPhones: 4 lines of text plus the padding and border (py-3, 1px border)
+                    className={`${input} resize-y ${data.tallMessageOnPhones ? "max-sm:min-h-[calc(4lh+26px)]" : ""}`}
                   />
                 </div>
               </div>
@@ -704,7 +705,7 @@ export default function EnquiryTabs({
               <input type="hidden" name="source_button" value={source} />
 
               <RecaptchaCheckbox />
-              <div className={photo ? "grid gap-3 text-center" : "flex flex-col gap-3 sm:flex-row sm:items-center justify-between"}>
+              <div className={photo ? "grid gap-3 text-center" : "flex flex-col gap-3 lg:flex-row lg:items-center justify-between"}>
                 <CustomButton
                   submit
                   disabled={status === "sending"}

@@ -40,6 +40,8 @@ export const enquiry = (page: EnquiryPage): EnquiryTabsData => {
     initial: !sel || sel.empty || first === undefined ? undefined : { [sel.name]: typeof first === "string" ? first : first.value },
     formSub: c.formSub,
     ...(c.formSubAsParagraph && { formSubAsParagraph: true }),
+    ...(c.tallMessageOnPhones && { tallMessageOnPhones: true }),
+    ...(c.personalContact && { personalContact: true }),
     page: page.slug,
     formKey: "cyber_service_enquiry" as const,
     hidden: { product_page: pageName(page) },

@@ -170,7 +170,7 @@ export default function IconCardGrid({
         )}
 
         {data.footnote && (
-          <p className="mt-6 text-[14px] leading-[1.6] text-textgray lg:mt-10 lg:text-[16px]">
+          <p className="mt-6 text-18 text-textgray lg:mt-10 lg:text-[16px]">
             {data.footnote}
           </p>
         )}

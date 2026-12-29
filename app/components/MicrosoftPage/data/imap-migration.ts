@@ -75,6 +75,9 @@ export const page: MicrosoftPageData = {
     }),
   ],
   heroPhoto: true, // full-width photo banner
+  // phones: the artwork is on the right half of the photo; at this height it fits from the server to the Exchange logo
+  heroMobileImageHeight: 260,
+  heroMobileImagePosition: "right center",
   heroOverlay: true, // white fade on the left, behind the copy
   hero: {
     crumbs: [

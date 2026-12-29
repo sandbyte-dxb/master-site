@@ -82,7 +82,18 @@ const Btn = ({ text, shortText, href, hideUrl, outline = false, onDark = false }
 
 const RowView = ({ row }: { row: Row }) => (
   <div className="mt-52 flex flex-col items-start gap-4 md:flex-row md:items-center md:gap-6">
-    {row.button && <Btn text={row.button.text} href={row.button.href} hideUrl={row.button.hideUrl} />}
+    {row.button &&
+      (row.button.shortText ? (
+        // Its own wrapper, so shortText measures against the button's own space in the row, not the whole row.
+        // While the full label shows, the wrapper may shrink (min-w-0), which is what swaps in the short label.
+        // The short label (CustomButton's aria-hidden span) then stays on one line and the wrapper can't shrink
+        // below it, so the note beside it wraps instead of the button.
+        <div className="w-full min-w-0 md:w-auto has-[.btntext>[aria-hidden]]:min-w-auto [&_.btntext>[aria-hidden]]:whitespace-nowrap">
+          <Btn text={row.button.text} shortText={row.button.shortText} href={row.button.href} hideUrl={row.button.hideUrl} />
+        </div>
+      ) : (
+        <Btn text={row.button.text} href={row.button.href} hideUrl={row.button.hideUrl} />
+      ))}
     <p className="text-[16px] leading-[1.5] text-paragraph 3xl:text-[18px]">
       <Linked value={row.text} />
     </p>

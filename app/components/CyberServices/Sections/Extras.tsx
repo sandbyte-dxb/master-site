@@ -80,7 +80,7 @@ export function DefineCards({ data }: { data: Extract<Section, { type: "define" 
               {it.acronym}
             </span>
             <h3 className="text-[20px] font-medium leading-[1.4] text-[#2e2e2e]">{it.title}</h3>
-            <p className="text-16 !leading-[1.5] text-paragraph">{it.text}</p>
+            <p className="text-18 text-paragraph">{it.text}</p>
           </li>
         ))}
       </ul>
@@ -88,7 +88,7 @@ export function DefineCards({ data }: { data: Extract<Section, { type: "define" 
         {data.duo.map((d) => (
           <div key={d.title} className="rounded-2xl border border-[#efefef] bg-white px-6 py-5">
             <h3 className="mb-1.5 text-[18px] font-medium text-primary">{d.title}</h3>
-            <p className="text-16 !leading-[1.5] text-paragraph">{d.text}</p>
+            <p className="text-18 text-paragraph">{d.text}</p>
           </div>
         ))}
       </div>

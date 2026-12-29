@@ -13,9 +13,9 @@ export const page: MicrosoftPageContent = {
     heading: "Microsoft partner in Dubai\nfor Microsoft 365, security and Azure",
     highlightLast: 6,
     description: "GS IT is a Microsoft Solutions Partner supplying Microsoft 365, Microsoft security and Azure to businesses across the UAE. We license it, move your data across, secure it and support it after go-live. One partner from license to support.",
-    backgroundImage: "/assets/images/microsoft/microsoft-partner-dubai-banner.jpeg",
+    backgroundImage: "/assets/images/microsoft/microsoft-partner-dubai-banner-image.jpeg",
     backgroundImageAlt: "Professional working on a laptop in a bright Dubai office",
-    mobbanner: "/assets/images/microsoft/microsoft-partner-dubai-mob-banner.jpeg",
+    mobbanner: "/assets/images/microsoft/microsoft-partner-dubai-mob-banner.jpg",
     buttons: [
       {
         text: "Explore products",
@@ -168,7 +168,7 @@ export const page: MicrosoftPageContent = {
             alt: "Microsoft Defender protection on a Windows laptop and a phone",
             tag: "Security",
             title: "Microsoft security",
-            lead: "Protection for identities, devices, email and data, run from one Defender portal.",
+            lead: "Protection for identities, devices, email and data, set up to work together.",
             categories: [
               {
                 title: "Microsoft Defender",
@@ -282,7 +282,7 @@ export const page: MicrosoftPageContent = {
               },
               {
                 title: "Copilot Chat",
-                text: "Secure AI chat for work, available to Microsoft 365 users at no extra license cost."
+                text: "Secure AI chat for work, included with eligible Microsoft 365 plans at no extra cost."
               },
               {
                 title: "Agents",
@@ -419,7 +419,7 @@ export const page: MicrosoftPageContent = {
           {
             icon: "<path d=\"M4 13a8 8 0 0 1 16 0\"></path><rect x=\"2\" y=\"13\" width=\"5\" height=\"7\" rx=\"1.5\"></rect><rect x=\"17\" y=\"13\" width=\"5\" height=\"7\" rx=\"1.5\"></rect>",
             title: "Support after go-live",
-            description: "User support, admin changes and license management. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues."
+            description: "User support, admin changes and license management. Clients on a GS IT AMC contract get a 10-minute remote response on all issues."
           }
         ]
       }
@@ -471,7 +471,7 @@ export const page: MicrosoftPageContent = {
           {
             value: "10 min",
             title: "Critical response on AMC",
-            text: "Remote response time on critical issues for clients on a GS IT AMC contract."
+            text: "Remote response time on all priorities for clients on a GS IT AMC contract."
           },
           {
             value: "150+",

@@ -1,7 +1,7 @@
  import { portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: "IT Infrastructure · Dubai & UAE · Since 2013",
+  tag: "IT Infrastructure · Dubai & UAE",
   heading: "Reliable & Ready to Scale \n IT Infrastructure Services in Dubai ",
   highlightLast: 5,
   description:

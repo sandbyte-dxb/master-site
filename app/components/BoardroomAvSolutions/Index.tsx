@@ -82,6 +82,11 @@ const Index = () => (
       variant={"subtitle"}
       subtitleClass=""
     />
+     <RelatedServicesSection
+      data={data.relatedServicesData}
+      variant={"defaultBorder"}
+      subtitleClass=" lg:max-w-[40ch] 3xl:max-w-[53ch]"
+    />
     <FaqSection
       faqHeaderData={data.faqHeaderData}
       faqData={data.faqHeaderData.faqData}
@@ -97,11 +102,7 @@ const Index = () => (
       />
     </div>
 
-    <RelatedServicesSection
-      data={data.relatedServicesData}
-      variant={"defaultBorder"}
-      subtitleClass=" lg:max-w-[40ch] 3xl:max-w-[53ch]"
-    />
+   
   </>
 );
 

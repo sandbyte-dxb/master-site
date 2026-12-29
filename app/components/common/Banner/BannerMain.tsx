@@ -8,6 +8,7 @@ import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import { parseMaxW } from "@/lib/utils/cmsMaxWidth";
 import Image from "next/image";
 import { Linked } from "@/app/components/common/TextLinks";
+import { keepCaseWords, startsWithKeptCase } from "@/app/components/common/KeepCase";
 
 export interface ButtonItem {
   text: string;
@@ -53,6 +54,7 @@ export interface FeatureItem {
   mobbanner: string;
   mobbannerAlt?: string;
   tabletImage?: string; // optional photo for tablets (768–1279px): sits at the right behind a white fade, so the copy stays readable
+  tabletImageFade?: string; // optional, with tabletImage: own CSS gradient in place of that white fade
 
   keypoints?: string[]; // shown as a checklist under the description
   buttons: ButtonItem[];
@@ -140,8 +142,13 @@ interface BannerProps {
   // Phones, opt-in: a fixed height in px for the mobile photo (e.g. 340), cropped to fill the width; mobileImagePosition
   // picks the part kept. Left off: the photo at its own shape (at least 340px tall), or mobileImageRatio when set.
   mobileImageHeight?: number;
+  // Phones, opt-in, with mobileImageHeight: show the whole photo inside that height instead of cropping it. The value is
+  // the colour for the space beside it (e.g. "#fbf9f6"); use the photo's own background colour.
+  mobileImageFitBg?: string;
   // Tablets (768–1279px), opt-in: button labels stay on one line and three stats sit in one row. Off by default.
   tabletOneLine?: boolean;
+  // Tablets (768–1279px), opt-in: each button label stays on one line; a button that doesn't fit beside the other moves under it. Off by default.
+  tabletButtonsNoWrap?: boolean;
 }
 // Partner badge: label above a logo on a white card
 function HeroBadge({
@@ -291,7 +298,9 @@ export default function BannerMain({
   mobileImageRatio,
   mobileImagePosition = "center",
   mobileImageHeight,
+  mobileImageFitBg,
   tabletOneLine = false,
+  tabletButtonsNoWrap = false,
 }: BannerProps) {
   const descW = parseMaxW(descstyle);
   // Dark on phones too, unless darkModeDesktopOnly keeps phones light
@@ -408,7 +417,11 @@ export default function BannerMain({
             className={`w-full rounded-t-2xl object-cover ${mobileImageRatio || mobileImageHeight ? "" : "min-h-[340px]"}`}
             style={
               mobileImageHeight
-                ? { height: `${mobileImageHeight}px`, objectPosition: mobileImagePosition }
+                ? {
+                    height: `${mobileImageHeight}px`,
+                    objectPosition: mobileImagePosition,
+                    ...(mobileImageFitBg ? { objectFit: "contain", backgroundColor: mobileImageFitBg } : {}),
+                  }
                 : mobileImageRatio
                 ? { aspectRatio: mobileImageRatio, objectPosition: mobileImagePosition }
                 : undefined
@@ -462,7 +475,7 @@ export default function BannerMain({
             aria-hidden="true"
             className="absolute inset-0 hidden rounded-2xl bg-white bg-no-repeat md:block xl:hidden"
             style={{
-              backgroundImage: `linear-gradient(90deg, #fff 0%, rgb(255 255 255 / 97%) 64%, rgb(255 255 255 / 60%) 74%, rgb(255 255 255 / 0) 86%), url('${bannerData.tabletImage}')`,
+              backgroundImage: `${bannerData.tabletImageFade ?? "linear-gradient(90deg, #fff 0%, rgb(255 255 255 / 97%) 64%, rgb(255 255 255 / 60%) 74%, rgb(255 255 255 / 0) 86%)"}, url('${bannerData.tabletImage}')`,
               backgroundSize: "100% 100%, auto 100%",
               backgroundPosition: "0 0, right center",
             }}
@@ -648,7 +661,7 @@ export default function BannerMain({
                 <div
                   className={`flex ${keypointsAfterButtons ? "flex-col" : "flex-col-reverse"} md:block`}
                 >
-                  <div className={`flex flex-col md:flex-row items-center gap-4 pt-52 ${tabletOneLine ? "md:max-xl:[&>*]:shrink-0 md:max-xl:[&_.btntext]:whitespace-nowrap" : ""}`}>
+                  <div className={`flex flex-col md:flex-row items-center gap-4 pt-52 ${tabletOneLine ? "md:max-xl:[&>*]:shrink-0 md:max-xl:[&_.btntext]:whitespace-nowrap" : ""} ${tabletButtonsNoWrap ? "md:max-xl:flex-wrap md:max-xl:[&>*]:shrink-0 md:max-xl:[&_.btntext]:whitespace-nowrap" : ""}`}>
                     {bannerData.buttons.map((btn, i) => (
                       <CustomButton
                         key={i}
@@ -697,9 +710,10 @@ export default function BannerMain({
                               {point.value}
                             </p>
                             <p
-                              className={`mt-2 ${onDark("text-paragraph", "!text-white", "md:!text-white")} text-16 font-medium lg:font-normal xl:!whitespace-pre-line`}
+                              className={`mt-2 ${onDark("text-paragraph", "!text-white", "md:!text-white")} text-16 lowercase ${startsWithKeptCase(point.desc ?? "", { names: true }) ? "" : "first-letter:uppercase"} font-medium lg:font-normal xl:!whitespace-pre-line`}
                             >
-                              {point.desc}
+                              {/* Sentence case: lowercase apart from the first letter; acronyms and names (UAE, IT, Azure) keep their case */}
+                              {keepCaseWords(point.desc ?? "", { names: true })}
                             </p>
                           </div>
                         ))}

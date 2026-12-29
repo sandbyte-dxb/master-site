@@ -5,7 +5,7 @@ import { icons } from "lucide-react";
 import { portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: "IT Services · Dubai & UAE · Since 2013",
+  tag: "IT Services · Dubai & UAE ",
   heading: "Complete IT Support & Services \nfor Dubai Businesses ",
   highlightLast: 3,
   description: `GS IT is a trusted IT service company in Dubai, delivering end-to-end IT services across the UAE backed by ${portfolioData.years}+ years of experience, ${portfolioData.employees}+ experts, and written SLAs.`,
@@ -248,7 +248,7 @@ export const partnersData = {
  {  src: "/assets/images/home/partners/client01.svg", alt: "Sophos MSP Partner", width: 88, height: 80 },
   { src: "/assets/images/home/partners/client2.svg", alt: "Mimecast",width: 88, height: 80  },
   {
-    src: "/assets/images/home/partners/microsoft-partner.png",alt: "Gold Microsoft Partner",width: 88, height: 80 },
+    src: "/assets/images/home/partners/microsoft-partner.png",alt: "Microsoft Solution Partner",width: 88, height: 80 },
   {
     src: "/assets/images/home/partners/client04.svg",alt: "Dell Technologies Partner",width: 88, height: 80
   },

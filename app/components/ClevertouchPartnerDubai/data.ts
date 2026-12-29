@@ -28,8 +28,8 @@ export const bannerData: FeatureItem = {
   highlightLast: 4,
   description:
     "Discover Clevertouch interactive displays with GS IT, an Authorized Clevertouch Partner in Dubai. We supply, install and configure them for educators and business leaders across the UAE.",
-  backgroundImage: seo.image,
-  mobbanner: seo.ogImage,
+  backgroundImage: `${IMG}/banner.jpeg`,
+  mobbanner: `${IMG}/clevertouch-partner-dubai-mob-banner.jpeg`,
   buttons: [
     { text: "Book a free consultation", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },
     { text: "View the range", icon: "", bgButton: "bg-white", dark: false, href: "#range" },
@@ -262,7 +262,7 @@ export const faqHeaderData = {
     {
       question: "What does the Annual Maintenance Contract include?",
       answer:
-        "The AMC covers firmware updates, user queries and fault resolution, with a 10-minute remote response on critical issues. It is optional. Licence and warranty tracking, renewals and warranty claims are part of our standard service.",
+        "The AMC covers firmware updates, user queries and fault resolution, with a 0–10 minute remote response on all priorities. It is optional. Licence and warranty tracking, renewals and warranty claims are part of our standard service.",
     },
   ],
 };
@@ -271,7 +271,7 @@ export const ctaData: CtaDataType = {
   tag: "Get started",
   heading: "Bring Clevertouch\n Into Your Classrooms & Offices",
   highlightLast: 5,
-  image: `${IMG}/clevertouch-partner-dubai-cta-banner.webp`,
+  image: `${IMG}/cta.jpeg`,
   steps: [
     "Tell us about your rooms and how they are used.",
     "Our engineers assess the site and arrange a demo.",

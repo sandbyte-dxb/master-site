@@ -47,7 +47,7 @@ export default function Overview({ data }: { data: Data }) {
                     <b className="mb-1 block text-[18px] font-medium text-[#2e2e2e]">
                       {it.title}
                     </b>
-                    <p className="text-16 !leading-[1.5] text-paragraph">
+                    <p className="text-18 text-paragraph">
                       {it.text}
                     </p>
                   </div>
@@ -57,7 +57,7 @@ export default function Overview({ data }: { data: Data }) {
           )}
           {data.cycle && (
             <div>
-              <p className="text-[14px] font-medium text-primary">
+              <p className="text-18 font-medium text-primary">
                 {data.cycle.title}
               </p>
               <ol className="mt-6 grid list-none grid-cols-2 gap-3 p-0 md:grid-cols-4">
@@ -72,10 +72,10 @@ export default function Overview({ data }: { data: Data }) {
                     >
                       {String(i + 1).padStart(2, "0")}
                     </span>
-                    <b className="block text-[17px] font-medium text-[#2e2e2e]">
+                    <b className="block text-18-medium text-[#2e2e2e]">
                       {st.title}
                     </b>
-                    <span className="mt-1 block text-[14px] leading-[1.45] text-paragraph">
+                    <span className="mt-1 block text-18 text-paragraph">
                       {st.text}
                     </span>
                   </li>

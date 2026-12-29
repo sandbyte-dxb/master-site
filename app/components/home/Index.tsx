@@ -20,9 +20,9 @@ const Index = () => {
       <Banner data={bannerData} />
       <CounterHome data={statsData} />
        <TechPartner headerData={ClienteleData} variant={'default'} subtitleClass="lg:max-w-[32ch] xl:max-w-[45ch] " logo={logosData} />
-       <WhyOnePartnerSection data={whyOnePartnerData} variant="subtitleBorder" />
       <div id="whatwedo"> <WhatWeDo data={whatGsitData} variant={'defaultBorder'} subtitleClass="lg:max-w-[29ch]" /></div>
-       <ApproachSection data={gsitApproachData } variant="subtitleBorder" /> 
+         <WhyOnePartnerSection data={whyOnePartnerData} variant="subtitleBorder" />
+     <ApproachSection data={gsitApproachData } variant="subtitleBorder" /> 
       <IndustriesWeServe data={IndustriesHeaderData} variant={'subtitle'} subtitleClass="max-w-[74ch]" />
       <Outcome data={ImpactStatsData} variant={'default'} subtitleClass="lg:max-w-[36ch]" />
        <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />

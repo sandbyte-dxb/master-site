@@ -17,10 +17,10 @@ export const page: MicrosoftPageData = {
     ogDescription:
       "Mailboxes and OneDrive pre-staged in the background, specialist tools for Teams and SharePoint, and one planned cutover window for your domain. Based in Dubai.",
     // Share image: app/(user)/tenant-to-tenant-migration-services/page.tsx takes it from the banner (mobile banner, real size and type, banner alt)
-    image: "/assets/images/microsoft/microsoft-migration-monitor-mobile.webp",
-    imageWidth: 1000,
-    imageHeight: 807,
-    imageType: "image/webp",
+    image: "/assets/images/microsoft/tenant-to-tenant-migration-services-mobile-banner.jpg",
+    imageWidth: 1714,
+    imageHeight: 1660,
+    imageType: "image/jpeg",
     imageAlt:
       "Monitor showing Microsoft 365 data moving between two tenants, with Teams, OneDrive, SharePoint and Outlook icons",
   },
@@ -74,6 +74,9 @@ export const page: MicrosoftPageData = {
     }),
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroMobileImageHeight: 340, // phones: banner photo 340px tall
+  heroMobileImagePosition: "center 33%", // large phones: keeps the artwork in view when the height is cropped
+  heroTabletOverlay: true, // tablets: extra white fade, as the copy runs over the photo there
   heroOverlay: true, // white fade on the left, behind the copy
   hero: {
     tag: "Tenant to tenant migration",
@@ -82,11 +85,10 @@ export const page: MicrosoftPageData = {
     highlightLast: 5,
     description:
       "When companies merge, split or rebrand, their Microsoft 365 (formerly Office 365) tenants have to follow. GS IT moves mailboxes, OneDrive, Teams, SharePoint and domains between tenants, keeps the switch short, and reconnects users and devices afterwards.",
-    backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpg",
+    backgroundImage: "/assets/images/microsoft/tenant-to-tenant-migration-services-banner.jpeg",
     backgroundImageAlt:
       "Monitor showing Microsoft 365 data moving between two tenants, with Teams, OneDrive, SharePoint and Outlook icons",
-    mobbanner:
-      "/assets/images/microsoft/microsoft-migration-monitor-mobile.webp",
+    mobbanner: "/assets/images/microsoft/tenant-to-tenant-migration-services-mobile-banner.jpg",
     buttons: [
       {
         text: "See what moves",
@@ -127,7 +129,7 @@ export const page: MicrosoftPageData = {
         heading: "Every workload,\nwith the right tool",
         highlightLast: 4,
         subhead:
-          "Microsoft's native tools move mailboxes, OneDrive, and Teams chats and meetings. Shared Teams, channels and SharePoint sites need specialist tools. We plan each workload separately.",
+          "Microsoft's native tools move mailboxes, OneDrive, and Teams chats and meetings. Teams channels need specialist tools, and so do most SharePoint site moves. We plan each workload separately.",
         data: [
           {
             id: "mailboxes",
@@ -174,7 +176,7 @@ export const page: MicrosoftPageData = {
             icon: '<circle cx="9" cy="8" r="3.2"></circle><circle cx="17" cy="9.5" r="2.5"></circle><path d="M3 20c.6-3.3 2.9-5 6-5s5.4 1.7 6 5M15 15.3c2.6-.3 4.6 1.2 5.2 4.7"></path>',
             kicker: "Collaboration",
             title: "Teams and SharePoint sites",
-            lead: "Team sites, channels and shared libraries, which Microsoft's native tool does not move.",
+            lead: "Team sites, channels, shared libraries and chats, each moved with the tool that supports it.",
             points: [
               "SharePoint sites and libraries",
               "Teams, channels and their files",
@@ -363,7 +365,7 @@ export const page: MicrosoftPageData = {
         question:
           "What do we need for a Microsoft 365 tenant-to-tenant migration?",
         answer:
-          "Admin access to both tenants, Microsoft 365 licenses in the target tenant, and Microsoft's Cross-Tenant User Data Migration add-on for each user whose mailbox or OneDrive moves. Shared Teams and SharePoint content needs a third-party tool.",
+          "Admin access to both tenants, Microsoft 365 licenses in the target tenant, and Microsoft's Cross-Tenant User Data Migration add-on for each user whose mailbox or OneDrive moves. Teams channels need a third-party tool, and so do SharePoint sites in most cases.",
         links: [
           {
             text: "Microsoft 365 licenses",
@@ -375,7 +377,7 @@ export const page: MicrosoftPageData = {
         question:
           "Can Microsoft's native tools move Teams and SharePoint sites?",
         answer:
-          "Not shared ones. Microsoft's cross-tenant tools move mailboxes and OneDrive, and a newer orchestrator adds Teams chats and meetings. Shared Teams, channels and SharePoint sites stay in the source tenant, so we move them with specialist tools. See Microsoft Teams migration.",
+          "Partly. Microsoft's cross-tenant tools move mailboxes, OneDrive, and Teams chats and meetings. Microsoft also has a SharePoint site option, sold per 100 GB to Enterprise Agreement customers only. It does not move Teams channels or team structure, so we use specialist tools for those. See Microsoft Teams migration.",
         links: [
           {
             text: "Microsoft Teams migration",

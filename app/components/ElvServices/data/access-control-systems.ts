@@ -10,7 +10,7 @@ export const accessControlSystems: ElvPage = {
   slug: "access-control-systems",
   seo,
   hero: {
-    tag: "Access Control Systems · Dubai & UAE · Since 2013",
+    tag: "Access Control Systems · Dubai & UAE",
     heading: "Secure, Managed Entry:\nAccess Control Solutions in Dubai",
     highlightLast: 5,
     description:
@@ -72,7 +72,7 @@ export const accessControlSystems: ElvPage = {
       },
       items: [
         {
-          image: { src: `${IMG}/vehicle-access-control-system.webp`, alt: "Driver presenting an access credential to a vehicle entry reader", width: 263, height: 192 },
+          image: { src: `${IMG}/vehicle-access-control-system.jpeg`, alt: "Driver presenting an access credential to a vehicle entry reader", width: 263, height: 192 },
           title: "Validates Plates & Tags at the Entry Gate",
           text: "ANPR cameras or RFID tags identify approved vehicles before the gate opens.",
         },
@@ -82,17 +82,17 @@ export const accessControlSystems: ElvPage = {
           text: "Staff enter with their credentials, while visitors use temporary passes.",
         },
         {
-          image: { src: `${IMG}/elevator-access-control-system.webp`, alt: "Hand holding an access card next to an elevator control panel", width: 263, height: 192 },
+          image: { src: `${IMG}/elevator-access-control-system.jpeg`, alt: "Hand holding an access card next to an elevator control panel", width: 263, height: 192 },
           title: "Elevator Access Limited by Credential",
           text: "Credentials determine which floors each person can select inside the lift.",
         },
         {
-          image: { src: `${IMG}/office-access-control-system.webp`, alt: "Biometric keypad reader beside a glass office door", width: 263, height: 192 },
+          image: { src: `${IMG}/office-access-control-system.jpeg`, alt: "Biometric keypad reader beside a glass office door", width: 263, height: 192 },
           title: "Role-Based Entry for Interior Doors",
           text: "Readers verify access rights at offices, departments and meeting rooms.",
         },
         {
-          image: { src: `${IMG}/data-center-access-control-system.webp`, alt: "Access card held near a keypad and access control reader", width: 263, height: 192 },
+          image: { src: `${IMG}/data-center-access-control-system.jpeg`, alt: "Access card held near a keypad and access control reader", width: 263, height: 192 },
           title: "Strict Controls for Sensitive Rooms",
           text: "Two-factor checks, such as card plus fingerprint, limit entry to approved staff.",
         },

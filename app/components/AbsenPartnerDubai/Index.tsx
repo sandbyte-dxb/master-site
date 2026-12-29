@@ -25,7 +25,7 @@ import {
 
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData as FeatureItem} descstyle="max-w-[60ch]" desktopOverlay />
+    <BannerMain bannerData={bannerData as FeatureItem} descstyle="max-w-[60ch]" desktopOverlay mobileImageHeight={340} mobileImagePosition="right center" />
     <OverviewBento data={overviewData as BentoData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <CategoryGroups data={rangeData as CategoryGroupsData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]">
       <TurnkeyBand data={turnkeyData} />
@@ -36,7 +36,7 @@ const Index = () => (
     <WhyMetrics data={whyData as WhyDataType} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} />
     <div id="start" className="scroll-mt-4">
-      <ExpertRecommendations data={ctaData as ConsultationData} variant="subtitle" subtitleClass="max-w-[60ch]" formKey="absen_enquiry" />
+      <ExpertRecommendations data={ctaData as ConsultationData} variant="subtitle" subtitleClass="max-w-[60ch]" formKey="absen_enquiry" mobileImageHeight={340} />
     </div>
     <p className="py-2 text-center text-[13px] text-paragraph">{footNote}</p>
   </>

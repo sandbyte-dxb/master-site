@@ -26,7 +26,8 @@ const Index = () => {
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={overviewData} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[43ch]" />
       <WhereWeDeploy data={zoneCoverageData} variant={'subtitle'} />
-      <OurSolutions data={solutionData} variant={'subtitle'} />
+      {/* id: target of the hero "Explore our solutions" button (#solutions) */}
+      <OurSolutions data={solutionData} variant={'subtitle'} id="solutions" />
       <Integrations data={integrationsData} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[43ch]" />
       <DeliveryProcess approachData={howweworkData} variant={'subtitleBorder'} />
       <OwnershipSupport competitorData={BridgingData} theme="dark" gridclass="grid-cols-2 " variant={'subtitleBorder'} subtitleClass="lg:max-w-full" />

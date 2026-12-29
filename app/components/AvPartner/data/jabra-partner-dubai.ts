@@ -3,6 +3,7 @@ import type { AvPartnerData } from "../types";
 import { ctaPhone, ctaEmail } from "../shared";
 
 const IMG = "/assets/images/jabra";
+const HERO_ALT = "Jabra speakerphone on a tray beside a laptop showing a video call";
 
 // Generated from the Jabra / Extron / AVer partner pages handoff: pages/jabra-partner-dubai.html
 export const jabraPartner: AvPartnerData = {
@@ -10,17 +11,24 @@ export const jabraPartner: AvPartnerData = {
   seo: {
     title: "Jabra Partner Dubai | PanaCast Video Bars UAE | GS IT",
     description: "GS IT is a Jabra partner in Dubai. We supply, install and support Jabra PanaCast video bars for huddle rooms to boardrooms. Talk to an AV engineer today.",
-    image: `${IMG}/jabra-hero.webp`,
-    imageAlt: "Meeting pod with a Jabra PanaCast 40 VBS video bar",
+    // Share image: the phone banner (JPEG), its real size and type, and the banner alt
+    image: `${IMG}/jabra-hero-mobile.jpg`,
+    imageAlt: HERO_ALT,
+    imageWidth: 1000,
+    imageHeight: 950,
+    imageType: "image/jpeg",
   },
   bannerOverlay: true,
+  bannerLight: true, // light hero: dark text on a white fade over the bright photo
+  bannerMobileImageHeight: 340, // phones: banner photo 340px tall
   bannerData: {
     tag: "Jabra partner in Dubai",
     heading: "Jabra partner in Dubai\n for PanaCast meeting rooms",
     highlightLast: 4,
     description: "GS IT is a Jabra partner in Dubai. We supply, install and support Jabra PanaCast video bars, so every meeting room in your UAE offices, from a two-person huddle space to a large boardroom, starts on time and keeps everyone in view.",
-    backgroundImage: `${IMG}/jabra-hero.webp`,
-    mobbanner: `${IMG}/jabra-hero.webp`,
+    backgroundImage: `${IMG}/jabra-hero-v2.webp`, // 3712×1530
+    backgroundImageAlt: HERO_ALT,
+    mobbanner: `${IMG}/jabra-hero-mobile.jpg`, // 1000×950, cut around the laptop call and the speakerphone
     buttons: [
       { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
       { text: "Talk to an AV engineer", icon: "", bgButton: "bg-white", dark: false, href: "#start" },
@@ -182,7 +190,7 @@ export const jabraPartner: AvPartnerData = {
       {
         icon: "Headphones",
         title: "Support after go-live",
-        description: "Firmware updates, user handover and a 10-minute remote response on critical issues for clients on our AV maintenance contract.",
+        description: "Firmware updates, user handover and a 0–10 minute remote response on all priorities for clients on our AV maintenance contract.",
         links: [
           { text: "AV maintenance contract", href: "/av-annual-maintenance-contract" },
         ],
@@ -279,22 +287,34 @@ export const jabraPartner: AvPartnerData = {
       },
       {
         question: "Do you support Jabra systems after installation?",
-        answer: "Yes. We provide user handover, documentation, firmware updates and ongoing maintenance. Clients on a GS IT AMC get a 10-minute remote response on critical issues, handled by the team that installed the room.",
+        answer: "Yes. We provide user handover, documentation, firmware updates and ongoing maintenance. Clients on a GS IT AMC get a 0–10 minute remote response on all priorities, handled by the team that installed the room.",
       },
     ],
   },
-  ctaData: {
-    tag: "Get started",
-    heading: "Plan your Jabra meeting rooms\n with an AV engineer",
-    highlightLast: 4,
-    steps: [
-      "Tell us which meeting rooms you have and how many people use them.",
-      "We survey the site and design the system, with drawings on request.",
-      "You get a clear proposal. Work starts only when you agree.",
-    ],
-    button: { text: "Talk to an AV engineer", href: "/contact-it-services-dubai" },
-    phone: ctaPhone,
-    email: ctaEmail,
+  // Closing CTA on the common photo CTA (FooterCta), same content as the dark CTA it replaces
+  footerCta: {
+    mobileImageHeight: 340, // phones: CTA photo 340px tall
+    data: {
+      backgroundImage: `${IMG}/jabra-cta.webp`, // 3712×1490, white and dark strip at the bottom trimmed
+      backgroundImageAlt: "Meeting room with a Jabra video bar under two wall displays and a touch controller on the table",
+      mobbanner: `${IMG}/jabra-cta-mobile.jpg`, // 1000×950, cut around the video bar, table and touch controller
+      tag: "Get started",
+      heading: "Plan your Jabra meeting rooms\n with an AV engineer",
+      highlightLast: 4,
+      points: [
+        "Tell us which meeting rooms you have and how many people use them.",
+        "We survey the site and design the system, with drawings on request.",
+        "You get a clear proposal. Work starts only when you agree.",
+      ],
+      cta: "Talk to an AV engineer",
+      ctaHref: "/contact-it-services-dubai",
+      secondaryCta: ctaPhone.text,
+      secondaryCtaHref: ctaPhone.href,
+      secondaryIcon: "Phone",
+      tertiaryCta: ctaEmail.text,
+      tertiaryCtaHref: ctaEmail.href,
+      tertiaryIcon: "Mail",
+    },
   },
   footNote: "Jabra and PanaCast are trademarks of GN Audio A/S. Microsoft Teams and Zoom are trademarks of their respective owners.",
 };

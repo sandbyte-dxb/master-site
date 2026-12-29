@@ -165,7 +165,7 @@ export type Extra =
   | { kind: "links"; title?: string; columns?: 3 | 4 | 5; items: LinkCard[]; foot?: Rich; plainFirst?: boolean }
   | { kind: "compare"; compare: Omit<CompareGridProps, "className"> }
   // Two blocks side by side
-  | { kind: "pair"; items: Extra[]; wideFirst?: boolean }
+  | { kind: "pair"; items: Extra[]; wideFirst?: boolean; stackBelowXl?: boolean } // stackBelowXl: optional (default off), the two items sit side by side from 1280px instead of 1024px, so a wide table keeps its full width at 1024px
   // Stages joined by arrows under an optional title, the last tinted (e.g. MPLS today → hybrid → internet-first)
   | { kind: "path"; title?: string; items: { kicker: string; title: string; text: string }[] }
   // Two panels side by side (e.g. good fit / not yet; encrypted connectivity / segmentation). wideFirst: 7 / 5 split
@@ -287,7 +287,7 @@ export type Section =
   // "Why GS IT" cards on a light tint, dark: the navy lead card (RoleCards; data protection pages)
   | (Base & { type: "roles"; items: (IconItem & { dark?: boolean })[] })
   // Brand logos in dashed tiles under a section heading, then optional partner page links (PartnerTiles); columns 2: optional, two wide tiles in one row at every width, for a pair of brands (BCDR page)
-  | (Base & { type: "partners"; columns?: 2; logos: PartnerTile[]; links?: { title: string; text: string; href: string }[] })
+  | (Base & { type: "partners"; columns?: 2 | 3; logos: PartnerTile[]; links?: { title: string; text: string; href: string }[] })
   // Numbered channel cards joined by a dashed line (FlowCards)
   | (Base & { type: "flow"; items: { icon: string; title: string; text: string }[] })
   // Photo link cards to related service pages (RelatedCards)
@@ -314,7 +314,7 @@ export type Section =
       showAllOnMobile?: boolean; // optional: phones show every question, with no "See All" button (default off)
     })
   // Logo strip beside a label (TrustedBy)
-  | { type: "logos"; label: string; logos: { src: string; alt: string; className?: string }[]; small?: boolean; logoClass?: string } // small: shorter logos, centred in their slots; logoClass: own logo height classes
+  | { type: "logos"; label: string; logos: { src: string; alt: string; className?: string }[]; small?: boolean; logoClass?: string; maxVisible?: number } // small: shorter logos, centred in their slots; logoClass: own logo height classes; maxVisible: optional, at most this many logos at once so a short list still rotates
   // Bento tiles (OverviewBento)
   | (Base & { type: "overview"; layout?: BentoData["layout"]; tiles: BentoTile[] })
   // Cards on the shared ServicesGrid; tabs: the cards split into tabs (e.g. core / advanced features)
@@ -459,6 +459,8 @@ export interface CyberSolutionPage {
     fields?: EnquiryField[]; // more fields after the select, e.g. hosting
     messageLabel?: string;
     messagePlaceholder?: string;
+    personalContact?: boolean; // optional (default off): private customers, no Company field and "Email" instead of "Work email"
+    tallMessageOnPhones?: boolean; // optional (default off): below 640px the message box has room for 4 lines instead of 3, so a long example text is not cut
     // Store layout (as on the Sophos product pages): navy section, numbered steps, a line of links and an illustration
     // instead of the call / email buttons. Used when links or art is set (without image); steps above are the numbered steps.
     links?: { text: string; href?: string }[];

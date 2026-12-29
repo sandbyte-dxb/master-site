@@ -11,7 +11,7 @@ export const virtualization: CyberSolutionContent = {
   slug: "virtualization",
   pageName: "Virtualization", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
-    tag: "Server & desktop virtualization · Dubai & UAE · Since 2013",
+    tag: "Server & desktop virtualization · Dubai & UAE",
     heading: "Virtualization Services\nin Dubai",
     highlightLast: 2,
     description:
@@ -27,7 +27,7 @@ export const virtualization: CyberSolutionContent = {
       },
       { value: "1,500+", desc: "UAE clients" },
       { value: "150+", desc: "In-house specialists" },
-      { value: "10 min", desc: "AMC remote critical response" },
+      { value: "10 min", desc: "AMC remote response" },
     ],
     image: {
       src: `${IMG}/virtualization-bnr.webp`,
@@ -465,7 +465,7 @@ export const virtualization: CyberSolutionContent = {
             {
               title: "10 min",
               text: {
-                text: "Remote response on critical issues for clients on an AMC.",
+                text: "Remote response on all priorities for clients on an AMC",
               },
               dark: true,
             },

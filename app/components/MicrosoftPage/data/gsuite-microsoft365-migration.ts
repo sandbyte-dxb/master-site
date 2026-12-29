@@ -11,11 +11,11 @@ export const page: MicrosoftPageData = {
     ogTitle: "Move from Google Workspace to Microsoft 365 with GS IT in Dubai",
     ogDescription: "Gmail, calendars, contacts and Drive copied in the background while Google stays live, then switched after hours by GS IT, with support on day one.",
     // Share image: the page's mobile banner
-    image: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
-    imageWidth: 980,
-    imageHeight: 817,
+    image: "/assets/images/microsoft/gsuite-microsoft365-migration-mobile-banner.jpg",
+    imageWidth: 1924,
+    imageHeight: 1660,
     imageType: "image/jpeg",
-    imageAlt: "IT engineer moving files and folders between two monitors during a migration"
+    imageAlt: "Laptop with the Google logo and an arrow to a laptop with the Microsoft 365 logo, with Google Workspace and Microsoft 365 app icons around them"
   },
   // Schema from the SEO handoff (IDs on the live domain); the FAQPage questions follow the visible FAQ.
   jsonLd: [
@@ -66,6 +66,9 @@ export const page: MicrosoftPageData = {
     }),
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroMobileImageHeight: 340, // phones: banner photo 340px tall
+  heroMobileImagePosition: "center 28%", // large phones: keeps the artwork in view when the height is cropped
+  heroTabletOverlay: true, // tablets: extra white fade, as the copy runs over the photo there
   heroOverlay: true, // white fade on the left, behind the copy
   hero: {
     crumbs: [
@@ -89,9 +92,9 @@ export const page: MicrosoftPageData = {
     heading: "Google Workspace to Microsoft 365 migration Gmail, calendars and Drive",
     highlightLast: 5,
     description: "GS IT moves businesses in Dubai and across the UAE from Google Workspace (formerly G Suite) to Microsoft 365 (formerly Office 365). Gmail, calendars, contacts and Google Drive move with Microsoft's own migration tools, Google files convert to Word, Excel and PowerPoint, and the final switch happens outside working hours.",
-    backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpeg",
-    backgroundImageAlt: "IT engineer moving files and folders between two monitors during a migration",
-    mobbanner: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
+    backgroundImage: "/assets/images/microsoft/gsuite-microsoft365-migration-banner.jpeg",
+    backgroundImageAlt: "Laptop with the Google logo and an arrow to a laptop with the Microsoft 365 logo, with Google Workspace and Microsoft 365 app icons around them",
+    mobbanner: "/assets/images/microsoft/gsuite-microsoft365-migration-mobile-banner.jpg",
     buttons: [
       {
         text: "See what moves",
@@ -131,7 +134,7 @@ export const page: MicrosoftPageData = {
         tag: "What moves",
         heading: "Everything your team\nworks with every day",
         highlightLast: 4,
-        subhead: "Mail and calendars move to Exchange Online. Drive files move to OneDrive and SharePoint, with their sharing and version history where Google allows it.",
+        subhead: "Mail and calendars move to Exchange Online. Drive files move to OneDrive and SharePoint. We map sharing permissions, and can include older file versions if you ask before the move.",
         data: [
           {
             id: "gmail",
@@ -164,7 +167,7 @@ export const page: MicrosoftPageData = {
               "Files and folder structure",
               "Google Docs, Sheets and Slides converted to Office formats",
               "Sharing permissions mapped to Microsoft 365 users",
-              "Version history where available"
+              "Older file versions, if agreed before the move"
             ],
             licence: {
               label: "Method",
@@ -233,7 +236,7 @@ export const page: MicrosoftPageData = {
           },
           {
             title: "Prepare",
-            text: "Microsoft 365 tenant, domain, licences and user accounts set up."
+            text: "Microsoft 365 tenant, domain, licenses and user accounts set up."
           },
           {
             title: "Pre-sync",

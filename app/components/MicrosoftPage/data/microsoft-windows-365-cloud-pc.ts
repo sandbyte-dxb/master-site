@@ -199,6 +199,7 @@ export const page: MicrosoftPageContent = {
         subhead: "The difference is on the IT side. Users get the same Windows desktop in both.",
         data: [],
         table: {
+          style: "compare", // same design as the Business plans table (/microsoft-365-pricing-plans); last column highlighted
           columns: [
             "Capability",
             "Windows 365 Business",
@@ -290,7 +291,7 @@ export const page: MicrosoftPageContent = {
         tag: "How we deliver",
         heading: "Sized, piloted,\nthen rolled out",
         highlightLast: 3,
-        subhead: "A Cloud PC that is too small frustrates users. One that is too big wastes money. We size from real usage before anyone moves. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        subhead: "A Cloud PC that is too small frustrates users. One that is too big wastes money. We size from real usage before anyone moves. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
         data: [
           {
             title: "Assess",
@@ -362,7 +363,7 @@ export const page: MicrosoftPageContent = {
             description: "Shared, multi-session desktops billed by usage.",
             link: {
               text: "Learn more",
-              href: "/azure-cloud-solutions"
+              href: "/desktop-as-a-service"
             }
           },
           {
@@ -430,7 +431,7 @@ export const page: MicrosoftPageContent = {
       },
       {
         question: "Is Windows 365 Link available in the UAE?",
-        answer: "Not yet. Microsoft sells the Windows 365 Link device in 22 countries, and the UAE is not one of them at the moment. Users connect to their Cloud PC from Windows, Mac, iOS and Android devices or a web browser."
+        answer: "Not yet. The UAE is not on Microsoft's list of countries for the Windows 365 Link device. Users connect to their Cloud PC from Windows, Mac, iOS and Android devices or a web browser."
       },
       {
         question: "Do users need a powerful laptop for a Cloud PC?",

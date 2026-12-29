@@ -175,7 +175,7 @@ export const servicesData = {
     {
       icon: "Headphones",
       title: "Ongoing Support",
-      description: "AMC plans cover firmware updates, queries and fault handling, with a 10-minute remote response on critical issues.",
+      description: "AMC plans cover firmware updates, queries and fault handling, with a 0–10 minute remote response on all priorities.",
     },
   ],
 };
@@ -262,7 +262,7 @@ export const faqHeaderData = {
     {
       question: "Is an Annual Maintenance Contract required?",
       answer:
-        "No, the Annual Maintenance Contract (AMC) is optional. It covers firmware updates, user queries and fault resolution, with a 10-minute remote response on critical issues. License and warranty tracking, renewals and warranty claims are part of our standard service, whether or not you have an AMC.",
+        "No, the Annual Maintenance Contract (AMC) is optional. It covers firmware updates, user queries and fault resolution, with a 0–10 minute remote response on all priorities. License and warranty tracking, renewals and warranty claims are part of our standard service, whether or not you have an AMC.",
     },
   ],
 };

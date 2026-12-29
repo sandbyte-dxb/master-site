@@ -280,7 +280,7 @@ export const faqHeaderData = {
     },
     {
       question: "Do I need an Annual Maintenance Contract?",
-      answer: "No, the Annual Maintenance Contract is optional. With an AMC, you get firmware updates, help with user queries and fault resolution, plus a 10-minute remote response on critical issues. Our standard service still tracks warranty and license dates, sends reminders and handles renewals.",
+      answer: "No, the Annual Maintenance Contract is optional. With an AMC, you get firmware updates, help with user queries and fault resolution, plus a 0–10 minute remote response on all priorities. Our standard service still tracks warranty and license dates, sends reminders and handles renewals.",
     },
   ],
 };

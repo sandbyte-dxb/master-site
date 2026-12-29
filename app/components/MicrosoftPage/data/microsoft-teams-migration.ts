@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     question: "Can Slack be moved to Microsoft Teams?",
-    answer: "Microsoft offers a free Slack to Teams migration tool that moves public and private channels with their messages, files and membership. Slack direct messages need a third-party tool. If you are moving from Slack, tell us about your workspace and we will advise on the options."
+    answer: "Microsoft offers a Slack to Teams migration tool that moves public and private channels with their messages, files and membership. Slack direct messages need a third-party tool. If you are moving from Slack, tell us about your workspace and we will advise on the options."
   },
   {
     question: "Do channel files move with the channel?",
@@ -211,6 +211,7 @@ export const page: MicrosoftPageData = {
           "Microsoft's own tools now cover more of a Teams move than before. The gaps decide which specialist tools a project needs.",
         data: [],
         table: {
+          style: "compare", // same design as the Business plans table (/microsoft-365-pricing-plans); last column highlighted
           columns: ["What moves", "Microsoft's tools", "Specialist tools"],
           rows: [
             { cells: ["Mailboxes and OneDrive", "Included", "Included"] },
@@ -418,7 +419,7 @@ export const page: MicrosoftPageData = {
         show: ["migrate", "quote", "review"],
         full: true,
         empty: "Select",
-        options: ["Another Microsoft 365 tenant", "Not sure"],
+        options: ["Another Microsoft 365 tenant", "Slack", "Not sure"],
       },
       {
         name: "users",

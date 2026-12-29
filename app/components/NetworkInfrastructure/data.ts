@@ -19,7 +19,7 @@ const IMG = "/assets/images/network-solutions";
 const FORM = enquiryHref("consultation");
 
 const bannerData: BannerData = {
-  tag: "Network solutions · Dubai & UAE · Since 2013",
+  tag: "Network solutions · Dubai & UAE ",
   heading: "Business & Enterprise \n Network Solutions in Dubai",
   highlightLast: 4,
   description:

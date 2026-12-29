@@ -10,9 +10,9 @@ export const bannerData = {
   backgroundImageAlt: "Presenter annotating a chart on a large interactive display",
   points:[
    { value: `${portfolioData.years}+ Years`, desc:"Supporting UAE Businesses"},
-   { value:"Up to 4K", desc:"Ultra HD Resolution"},
-   { value:'55" to 105"', desc:"Interactive Flat Panel Displays"},
-   { value:"24/7", desc:"remote assistance available"}
+   { value:"Multi-Touch", desc:"Interactive writing"},
+   { value:'Wireless', desc:"Screen sharing"},
+   { value:"Interactive", desc:"Learning and training"}
   ],
   buttons: [
     {
@@ -397,12 +397,7 @@ export const faqHeaderData = {
   {
     question: "Can remote team members interact during a session? ",
     answer: "Yes. Remote participants can join live sessions, view content in real time and annotate shared materials when the meeting or whiteboard platform supports it. Cloud-based whiteboards keep everyone on the same version.",
-  },
-  {
-    question: "How long do interactive displays typically last? ",
-    answer: 'With proper care and maintenance, interactive displays from GS IT typically last 7 to 10 years. GS IT offers preventive maintenance programs, regular software updates, and hardware servicing to extend the lifespan of every interactive panel and protect your investment. ',
-    links: [{ text: "preventive maintenance", href: "/av-annual-maintenance-contract" }],
-  },
+  }, 
   {
     question: "Does GS IT provide installation and training? ",
     answer: "Yes. GS IT handles the complete installation of your interactive display screen, including wall mounting, cabling and platform integration. Hands-on training follows, giving your staff the confidence to use the display in daily meetings or lessons.",
