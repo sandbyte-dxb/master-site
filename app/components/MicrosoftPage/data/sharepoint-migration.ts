@@ -11,12 +11,12 @@ export const page: MicrosoftPageData = {
     ogTitle: "SharePoint Server Out of Support? Move to SharePoint Online | GS IT",
     ogDescription: "SharePoint Server 2016 and 2019 no longer get security updates. GS IT assesses your farm, moves a pilot site first, then migrates the rest in batches.",
     // Share image: the page's mobile banner
-    image: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
-    imageWidth: 980,
-    imageHeight: 817,
+    image: "/assets/images/microsoft/sharepoint-migration-phone-banner.jpg",
+    imageWidth: 2486,
+    imageHeight: 1910,
     imageType: "image/jpeg",
     // og:image:alt / twitter:image:alt from the SEO handoff; the banner's own alt (hero.backgroundImageAlt) is unchanged
-    imageAlt: "Engineer at a desk with two monitors showing folders being copied to the cloud"
+    imageAlt: "Microsoft SharePoint logo against a light wall"
   },
   // Schema from the SEO handoff (IDs on the live domain); the FAQPage questions follow the visible FAQ.
   jsonLd: [
@@ -67,15 +67,20 @@ export const page: MicrosoftPageData = {
     }),
   ],
   heroPhoto: true, // full-width photo banner
+  heroMobileImageHeight: 340, // phones: banner photo 340px tall
+  heroMobileImagePosition: "center 10%", // large phones: keeps the artwork in view when the height is cropped
   heroOverlay: true, // white fade on the left, behind the copy
   hero: {
     tag: "SharePoint Migration",
     heading: "SharePoint migration to SharePoint Online\nfrom SharePoint Server, planned and checked",
     highlightLast: 6,
     description: "SharePoint Server 2016 and 2019 reached the end of Microsoft support on 14 July 2026, so they no longer get security updates. GS IT moves sites, lists, libraries and permissions from SharePoint Server in Dubai and across the UAE to SharePoint Online in Microsoft 365, rebuilds what cannot move as it is, and checks everything before users switch.",
-    backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpeg",
-    backgroundImageAlt: "IT engineer moving files and folders between two monitors during a migration",
-    mobbanner: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
+    backgroundImage: "/assets/images/microsoft/sharepoint-migration-banner.jpeg",
+    backgroundImageAlt: "Microsoft SharePoint logo against a light wall",
+    mobbanner: "/assets/images/microsoft/sharepoint-migration-phone-banner.jpg",
+    // tablets: the same photo with a smaller logo, clear of the copy
+    tabletImage: "/assets/images/microsoft/sharepoint-migration-tablet-banner.jpg",
+    tabletImageFade: "linear-gradient(90deg, #fff 0%, #fff 50%, rgb(255 255 255 / 0) 66%)",
     buttons: [
       {
         text: "See what moves",

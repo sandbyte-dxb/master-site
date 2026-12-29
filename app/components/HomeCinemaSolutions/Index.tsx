@@ -17,7 +17,7 @@ const data = fillPortfolio(rawData);
 // Hero buttons point to #solutions (what we install) and #contact (CTA banner).
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch]" desktopOverlay />
+    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch] xl:max-w-[44ch] 3xl:max-w-[62ch]" desktopOverlay hideOverlayFrom={1280} />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <div id="solutions" className="scroll-mt-8">
       <SixFeaturesGrid data={data.solutionsData as SixFeaturesData} variant={"defaultBorder"} imagePosition="left" subtitleClass="lg:max-w-[38ch] xl:max-w-[54ch]" />

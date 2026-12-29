@@ -30,7 +30,7 @@ const Index = () => {
       <WhyChooseUsSection data={whyChooseUsData} variant="subtitle" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
-      <FooterCta data={recomData} descclass="max-w-[67ch]" mobileImageHeight={340} sectionspace="pt-[calc((100vw-32px)*0.807+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[162.5px]" />
+      <FooterCta data={recomData} descclass="max-w-[67ch] md:max-xl:max-w-[42ch]" mobileImageHeight={340} sectionspace="pt-[calc((100vw-32px)*0.807+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[162.5px]" />
    </>
   );
 };

@@ -126,6 +126,6 @@ export const siraCctvApprovalRejectedDubai: BlogPostContent = {
   "keepReading": [
     "sira-preventive-systems-manual-changes-2025-dubai",
     "sira-security-requirements-warehouse-compounds-dubai",
-    "why-biometric-access-control-systems-need-upgrade-2026"
+    "why-biometric-access-control-systems-need-upgrade"
   ]
 };

@@ -392,7 +392,7 @@ export const reviewData: QuoteBandData = {
   quote:
     "GS IT has been excellent in supporting our company. The supporting engineers have been very responsive, professional, and helpful. Their dedication and timely support have made a real positive impact on our operations. We truly appreciate their efforts and highly recommend their services.",
   name: "Likhitha Sudarsanan",
-  role: "Jr. IT Administrator, Arab Expo",
+  role: "IT Administrator, Arab Expo",
 };
 
 // How we quote

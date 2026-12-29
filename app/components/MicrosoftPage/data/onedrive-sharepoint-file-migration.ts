@@ -11,11 +11,11 @@ export const page: MicrosoftPageData = {
     ogTitle: "Move Your File Server to SharePoint and OneDrive in Dubai",
     ogDescription: "Scan, design, pilot, migrate, switch: GS IT moves file shares, NAS and cloud storage into SharePoint and OneDrive with permissions mapped and your team working throughout.",
     // Share image: the page's mobile banner
-    image: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
-    imageWidth: 980,
-    imageHeight: 817,
+    image: "/assets/images/microsoft/onedrive-sharepoint-file-migration-phone-banner.jpg",
+    imageWidth: 2474,
+    imageHeight: 1904,
     imageType: "image/jpeg",
-    imageAlt: "IT engineer moving files and folders between two monitors during a migration"
+    imageAlt: "Monitor showing a folder moving to SharePoint and OneDrive"
   },
   // Schema from the SEO handoff (IDs on the live domain); the FAQPage questions follow the visible FAQ.
   jsonLd: [
@@ -66,15 +66,23 @@ export const page: MicrosoftPageData = {
     }),
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroMobileImageHeight: 340, // phones: banner photo 340px tall
+  heroMobileImagePosition: "center 8%", // large phones: keeps the whole monitor in view when the height is cropped
+  // navy behind the copy, clear where the monitor starts
+  heroCustomFade: "linear-gradient(90deg, #00205c 0%, #00205ce6 40%, #00205c80 55%, #00205c00 66%)",
+  heroTabletButtonsNoWrap: true, // tablets: button labels on one line
+  heroDark: true, // dark hero from 768px up (navy photo); phones keep the light hero
   heroOverlay: true, // white fade on the left, behind the copy
   hero: {
     tag: "File Server to SharePoint and OneDrive",
     heading: "File server migration to SharePoint\nand OneDrive",
     highlightLast: 2,
     description: "GS IT moves company files from file servers, NAS devices and cloud storage into SharePoint, OneDrive and Teams for businesses in Dubai and across the UAE. We design where files should live, map the permissions, and move content in waves so your team keeps working.",
-    backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpeg",
-    backgroundImageAlt: "IT engineer moving files and folders between two monitors during a migration",
-    mobbanner: "/assets/images/microsoft/microsoft-migration-mob-banner.jpeg",
+    backgroundImage: "/assets/images/microsoft/onedrive-sharepoint-file-migration-wide-banner.jpg",
+    tabletImage: "/assets/images/microsoft/onedrive-sharepoint-file-migration-tablet-banner.jpg", // tablets: smaller monitor, clear of the copy
+    tabletImageFade: "linear-gradient(90deg, #00205c00, #00205c00)", // no white fade: the photo is navy behind the copy
+    backgroundImageAlt: "Monitor showing a folder moving to SharePoint and OneDrive",
+    mobbanner: "/assets/images/microsoft/onedrive-sharepoint-file-migration-phone-banner.jpg",
     buttons: [
       {
         text: "See supported sources",
@@ -85,7 +93,7 @@ export const page: MicrosoftPageData = {
       },
       {
         text: "Plan a migration",
-        icon: "",
+        icon: "ArrowDown",
         bgButton: "bg-white",
         dark: false,
         href: "#enq=migrate&src=Hero%3A+Plan+a+migration"
