@@ -12,7 +12,7 @@ const PATH = "/cctv-cabling";
 const URL = canonicalUrl(PATH);
 const TITLE = "CCTV Cabling Dubai | Camera Wiring to SIRA Standards | GS IT";
 const DESCRIPTION =
-  "GS IT plans, installs and tests CCTV cabling in Dubai to SIRA rules: solid-copper Cat6 runs, concealed routes, labelled terminations, PoE, UPS and fibre.";
+  "GS IT plans, installs and tests CCTV cabling in Dubai to SIRA rules: solid-copper Cat6 runs, concealed routes, labeled terminations, PoE, UPS and fiber.";
 const OG_TITLE = "CCTV Cabling in Dubai | Camera Wiring to SIRA Rules by GS IT";
 const OG_DESCRIPTION =
   "Cameras get the attention, cables get inspected. GS IT plans, installs, labels and tests every camera run in Dubai, from the camera back to the CCTV rack.";
@@ -55,7 +55,7 @@ const service = serviceSchema({
   serviceType: "CCTV Cabling",
   category: "Structured Cabling Services",
   description:
-    "GS IT plans, installs and tests the cabling behind business CCTV in Dubai, with solid-copper runs to every camera, concealed and labelled routes, PoE and UPS at the recorder and fibre for distant cameras.",
+    "GS IT plans, installs and tests the cabling behind business CCTV in Dubai, with solid-copper runs to every camera, concealed and labeled routes, PoE and UPS at the recorder and fiber for distant cameras.",
   audience: { audienceType: "Businesses in Dubai and the UAE" },
   catalog: {
     name: "CCTV Cabling Services",
