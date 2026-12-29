@@ -426,6 +426,9 @@ export const page: MicrosoftPageContent = {
     showAllOnMobile: true, // all 6 questions on phones, no "See All" button
   },
   enquiry: {
+    // Photo layout: the laptop photo behind the section from 1024px up, the form on a frosted card
+    image: "/assets/images/microsoft/azure-cloud-solutions-cta.webp",
+    imagePosition: "right center", // the section is taller than the photo: keep the person on the right in view
     tag: "Get started",
     heading: "Plan Your Azure Environment\nwith a Cloud Specialist",
     highlightLast: 4,
