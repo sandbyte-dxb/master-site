@@ -8,7 +8,7 @@ export interface WhyStatsGridData {
   highlightLast: number;
   subhead: string;
   stats?: { value: string; label: string }[]; // headline figures in a tinted strip under the copy
-  button?: { text: string; href: string }; // button under the copy
+  button?: { text: string; href: string; hideUrl?: boolean }; // button under the copy; hideUrl: same-page href ("#…"), no address on hover (default off)
   items: { icon: string; title: string; text: string }[]; // icon: a lucide-react icon name; two per row
   dividers?: boolean; // a rule between the rows of items
 }
@@ -39,7 +39,7 @@ export default function WhyStatsGrid({ data, variant = "subtitle", subtitleClass
           )}
           {data.button && (
             <div className="mt-8 lg:mt-10">
-              <CustomButton text={data.button.text} icon="ArrowRight" bgButton="bg-primary" dark href={data.button.href} />
+              <CustomButton text={data.button.text} icon="ArrowRight" bgButton="bg-primary" dark href={data.button.href} hideUrl={data.button.hideUrl} />
             </div>
           )}
         </div>

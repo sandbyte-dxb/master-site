@@ -6,7 +6,7 @@ export interface NumberedReasonsData {
   heading: string;
   highlightLast: number;
   subhead: string;
-  button?: { text: string; href: string };
+  button?: { text: string; href: string; hideUrl?: boolean }; // hideUrl: same-page href ("#…"), no address on hover (default off)
   items: { title: string; text: string }[]; // numbered 01, 02... in order; an even count keeps the grid lines tidy
 }
 
@@ -26,7 +26,7 @@ export default function NumberedReasons({ data, variant = "subtitle", subtitleCl
           <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
           {data.button && (
             <div className="mt-8 lg:mt-10">
-              <CustomButton text={data.button.text} icon="ArrowRight" bgButton="bg-primary" dark href={data.button.href} />
+              <CustomButton text={data.button.text} icon="ArrowRight" bgButton="bg-primary" dark href={data.button.href} hideUrl={data.button.hideUrl} />
             </div>
           )}
         </div>

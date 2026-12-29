@@ -110,6 +110,9 @@ export interface ContactSectionData {
   heading: string;
   highlightLast?: number;
   description: string;
+  /** Optional: ticked points under the description (e.g. what to send), in place of or before the steps. */
+  points?: string[];
+  /** Numbered steps [title, copy]; an empty list shows none. */
   steps: string[][];
   phone: string;
   phoneHref: string;
@@ -120,6 +123,8 @@ export interface ContactSectionData {
   callLabel?: string;
   messageLabel: string;
   messagePlaceholder: string;
+  /** Optional: a taller message box below 640px, so a three-line placeholder is not cut off (default off). */
+  tallMessageOnPhones?: boolean;
   uploadLabel: string;
   submitText: string;
   /** No longer used: the form now posts to /api/form-submissions. */
