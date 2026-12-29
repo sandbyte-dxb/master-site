@@ -15,6 +15,7 @@ export interface PartnerLogo {
   alt: string;
   width: number;
   height: number;
+  className?: string; // optional: own size classes for this logo (see LogoSlider)
 }
 
 export interface ApproachData {

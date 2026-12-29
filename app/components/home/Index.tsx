@@ -10,8 +10,8 @@ import NumberedGrid, { type NumberedGridData } from "../CctvSolutions/sections/N
 import Outcome from "./Sections/ImpactStats";
 import TechPartner from "@/app/components/common/PartnersSlider";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
-import { ImpactStatsData, bannerData, gsitApproachData, whyOnePartnerData, whatGsitData, ctaData, ClienteleData, logosData, KnowledgeData, quoteFactors, faqHeaderData } from "./data";
-import { statsData, testimonialsData, IndustriesHeaderData } from "@/app/components/common/data";  
+import { ImpactStatsData, bannerData, gsitApproachData, whyOnePartnerData, whatGsitData, ctaData, ClienteleData, logosData, KnowledgeData, quoteFactors, faqHeaderData, industriesData } from "./data";
+import { statsData, testimonialsData } from "@/app/components/common/data";  
 
 import Cta from "./Sections/Cta";
 const Index = () => {
@@ -23,7 +23,7 @@ const Index = () => {
       <div id="whatwedo"> <WhatWeDo data={whatGsitData} variant={'defaultBorder'} subtitleClass="lg:max-w-[29ch]" /></div>
          <WhyOnePartnerSection data={whyOnePartnerData} variant="subtitleBorder" />
      <ApproachSection data={gsitApproachData } variant="subtitleBorder" /> 
-      <IndustriesWeServe data={IndustriesHeaderData} variant={'subtitle'} subtitleClass="max-w-[74ch]" />
+      <IndustriesWeServe data={industriesData} variant={'subtitle'} subtitleClass="max-w-[74ch]" />
       <Outcome data={ImpactStatsData} variant={'default'} subtitleClass="lg:max-w-[36ch]" />
        <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
            {/* <NumberedGrid data={quoteFactors as NumberedGridData} gridClass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"  variant="subtitle"/> */}

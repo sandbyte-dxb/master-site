@@ -35,6 +35,7 @@ export interface CtaData {
     submitText: string;
     note: string;
     doneText: string;
+    errorText?: string; // optional: replaces the default "did not send" message
   };
 }
 
@@ -207,7 +208,7 @@ export default function Cta({ data }: { data: CtaData }) {
 
                 {status === "error" && !Object.keys(errors).length && (
                   <p role="alert" className="text-[14px] text-[#c41a1a]">
-                    {errorMessage || `Sorry, your enquiry did not send. Please try again, or call us on ${contactData.phone}.`}
+                    {errorMessage || form.errorText || `Sorry, your enquiry did not send. Please try again, or call us on ${contactData.phone}.`}
                   </p>
                 )}
 

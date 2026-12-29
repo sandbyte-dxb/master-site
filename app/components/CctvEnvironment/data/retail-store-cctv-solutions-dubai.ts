@@ -6,7 +6,7 @@ export const data: EnvPageContent = {
   "slug": "/retail-store-cctv-solutions-dubai",
   "banner": {
     
-    "tag": "CCTV Solutions · Retail Stores",
+    "tag": "Shop Security & Surveillance · Dubai & UAE",
     "heading": "Retail Store CCTV\n Solutions in Dubai",
     "highlightLast": 3,
     "description": "GS IT designs retail video surveillance around your store’s layout, transaction flow and compliance obligations, to protect stock, staff and customers.",
@@ -16,18 +16,20 @@ export const data: EnvPageContent = {
     "backgroundImageAlt": "Supermarket aisle with stocked shelves, a retail space protected by store CCTV",
     "buttons": [
       {
-        "text": "Book Your Retail CCTV Audit",
+        "text": "View camera zones",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#rt-quote"
+        "href": "#rt-coverage",
+        "hideUrl": true
       },
       {
-        "text": "Call {phone}",
+        "text": "Book a site survey",
         "icon": "",
         "bgButton": "bg-white",
         "dark": false,
-        "href": "{phone_href}"
+        "href": "#rt-quote",
+        "hideUrl": true
       }
     ],
     "points": [
@@ -37,15 +39,15 @@ export const data: EnvPageContent = {
       },
       {
         "value": "SIRA approved",
-        "desc": "Technicians & SPC drawings"
+        "desc": "For regulated store types"
       },
       {
         "value": "POS integration",
         "desc": "Sales matched to footage"
       },
       {
-        "value": "24/7 remote",
-        "desc": "Every branch on one app"
+        "value": "24/7 remote viewing",
+        "desc": "All branches in one app"
       }
     ]
   },
@@ -63,8 +65,8 @@ export const data: EnvPageContent = {
       "id": "rt-services",
       "head": {
         "tag": "Our services",
-        "heading": "Our Retail CCTV\n Services",
-        "highlightLast": 1,
+        "heading": "Retail Store CCTV\n Design, Installation & Support",
+        "highlightLast": 4,
         "intro": {
           "text": "Retail shop CCTV in the UAE must be legally compliant and properly planned. We handle both, for single shops and large retail chains."
         }
@@ -100,7 +102,7 @@ export const data: EnvPageContent = {
           "icon": "<rect x=\"2\" y=\"4\" width=\"14\" height=\"10\" rx=\"1.5\"/><path d=\"M6 18h6M9 14v4\"/><rect x=\"17\" y=\"9\" width=\"5\" height=\"11\" rx=\"1\"/>",
           "title": "Recording & Remote Access",
           "text": {
-            "text": "Smart motion recording saves storage, and a cloud dashboard gives authorized users live and recorded footage on any device."
+            "text": "Recording settings follow the SIRA rules for your store, and a cloud dashboard gives authorized users live and recorded footage on any device."
           },
           "outcome": {
             "text": "You get: every branch viewable from one app."
@@ -241,7 +243,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M4 10h16M9 20v-5h6v5\"/>",
-          "title": "Convenience Stores & QSR",
+          "title": "Convenience stores and quick service restaurants",
           "text": {
             "text": "Compact spaces where most activity happens at the counter."
           },
@@ -251,7 +253,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<path d=\"M6 3h12l3 6-9 12L3 9z\"/><path d=\"M3 9h18M9 3l3 6 3-6M12 9v12\"/>",
-          "title": "Specialty & Luxury Stores",
+          "title": "Specialty and luxury stores",
           "text": {
             "text": "Premium displays in limited floor space."
           },
@@ -276,8 +278,8 @@ export const data: EnvPageContent = {
         {
           "label": "At the till",
           "title": [
-            "POS-integrated",
-            "surveillance"
+            "POS-Integrated",
+            "Surveillance"
           ],
           "kind": "tick",
           "items": [
@@ -290,23 +292,24 @@ export const data: EnvPageContent = {
         {
           "label": "On the shop floor",
           "title": [
-            "AI analytics",
-            "& alerts"
+            "AI Analytics",
+            "& Alerts"
           ],
           "kind": "tick",
           "items": [
             "Real-time alerts for unusual activity",
             "Customer flow analytics & heat maps",
             "Layout and merchandising decisions backed by data",
-            "Smart motion recording to optimize storage"
+            "Search by person, time or area to find footage faster"
           ],
           "dark": true
         }
       ],
       "row": {
         "button": {
-          "text": "Book Your Retail CCTV Audit",
-          "href": "#rt-quote"
+          "text": "Book a site survey",
+          "href": "#rt-quote",
+          "hideUrl": true
         },
         "text": {
           "text": "Tell us your POS system and we’ll confirm the integration."
@@ -333,8 +336,8 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "Does your store need",
-            "SIRA approval?"
+            "Does Your Store Need",
+            "SIRA Approval?"
           ],
           "chips": [
             "Hypermarkets & supermarkets",
@@ -361,8 +364,8 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "Keep store cameras",
-            "recording"
+            "Keep Your Store Cameras",
+            "Recording"
           ],
           "text": {
             "text": "Our CCTV maintenance contract covers scheduled visits, recording and storage checks and repairs, with 24/7 remote support and on-demand site visits."
@@ -383,7 +386,7 @@ export const data: EnvPageContent = {
         "heading": "Why Dubai Retailers\n Trust GS IT for CCTV",
         "highlightLast": 5,
         "intro": {
-          "text": "We plan retail CCTV with practical insight from real store operations in Dubai."
+          "text": "Our retail work includes a chain of 12 stores with 180 cameras, managed by its head office through one video management system."
         }
       },
       "items": [
@@ -393,9 +396,9 @@ export const data: EnvPageContent = {
             "width": 88,
             "height": 68
           },
-          "title": "SIRA-aligned surveillance",
+          "title": "SIRA-Compliant Planning",
           "text": {
-            "text": "Each camera is chosen and positioned to the approved SPC drawings and regulatory needs."
+            "text": "Our engineers check the SIRA rules for your store type before the design starts."
           }
         },
         {
@@ -404,7 +407,7 @@ export const data: EnvPageContent = {
             "width": 107,
             "height": 68
           },
-          "title": "Purpose-driven technology",
+          "title": "Equipment That Fits the Store",
           "text": {
             "text": "We assess risk exposure and store size to recommend only what you need, not every feature."
           }
@@ -415,7 +418,7 @@ export const data: EnvPageContent = {
             "width": 93,
             "height": 68
           },
-          "title": "Minimal business disruption",
+          "title": "Minimal Business Disruption",
           "text": {
             "text": "Installations are scheduled around your trading hours and carried out with care."
           }
@@ -426,10 +429,37 @@ export const data: EnvPageContent = {
             "width": 92,
             "height": 68
           },
-          "title": "Post-installation assistance",
+          "title": "Support After Installation",
           "text": {
-            "text": "Complete maintenance services, including 24/7 remote support and on-demand site visits."
+            "text": "One annual contract covers preventive visits, repairs and remote help."
           }
+        }
+      ]
+    },
+    {
+      "type": "partners",
+      "id": "rt-partners",
+      "head": {
+        "tag": "Technology partners",
+        "heading": "CCTV Brands\n We Work With",
+        "highlightLast": 3
+      },
+      "logos": [
+        {
+          "src": "/assets/images/cctv-solutions/partners/dahua.svg",
+          "alt": "Dahua"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-hanwha-vision.svg",
+          "alt": "Hanwha Vision"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-axis.svg",
+          "alt": "Axis Communications"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/avigilon.svg",
+          "alt": "Avigilon"
         }
       ]
     },
@@ -447,15 +477,15 @@ export const data: EnvPageContent = {
       "columns": 5,
       "steps": [
         {
-          "title": "Store survey & risk review",
+          "title": "Store Survey & Risk Review",
           "text": {
             "text": "We study how your store works, from footfall and checkouts to stockroom access and delivery times."
           }
         },
         {
-          "title": "SPC drawings & quote",
+          "title": "Camera Layout & Quote",
           "text": {
-            "text": "You see every camera on the SPC drawings, with an itemized quote, before work starts."
+            "text": "You see the camera positions on your store plan, with an itemized quote. Regulated stores also get SPC drawings, which SIRA approves before installation."
           }
         },
         {
@@ -465,13 +495,13 @@ export const data: EnvPageContent = {
           }
         },
         {
-          "title": "Configuration & POS link",
+          "title": "Configuration & POS Link",
           "text": {
             "text": "We set recording, retention, remote access and POS integration, then test every camera."
           }
         },
         {
-          "title": "Inspection & handover",
+          "title": "Inspection & Handover",
           "text": {
             "text": "Regulated stores are supported through SIRA inspection. Your team is trained and 24/7 support starts."
           }
@@ -480,15 +510,16 @@ export const data: EnvPageContent = {
       "image": {
         "src": "/assets/images/cctv-retail-store/retail-store-checkout-cctv.webp",
         "alt": "Cashier scanning items at a supermarket checkout counter",
-        "caption": "Every camera is placed to the approved drawings."
+        "caption": "Cameras at the till support refund and payment checks."
       },
       "panel": {
-        "title": "Book your retail CCTV audit",
+        "title": "Book your retail store survey",
         "text": "Whether you run one shop or a retail chain, we plan a system around your layout, risks and SIRA requirements.",
         "buttons": [
           {
-            "text": "Book an Audit",
-            "href": "#rt-quote"
+            "text": "Book a survey",
+            "href": "#rt-quote",
+            "hideUrl": true
           },
           {
             "text": "Call {phone}",
@@ -508,8 +539,8 @@ export const data: EnvPageContent = {
       "id": "rt-related",
       "head": {
         "tag": "Related services",
-        "heading": "Related\n Services",
-        "highlightLast": 1,
+        "heading": "CCTV for Malls,\n Warehouses & Parking",
+        "highlightLast": 3,
         "intro": {
           "text": "Other GS IT services that retail projects often need."
         }
@@ -518,14 +549,14 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-main1.jpg",
           "alt": "Technician fitting a dome CCTV camera",
-          "title": "All CCTV solutions",
+          "title": "All CCTV Solutions",
           "text": "Installation for every type of property in Dubai.",
           "href": "/cctv-solutions"
         },
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss10.jpg",
           "alt": "Commercial office towers",
-          "title": "Commercial buildings",
+          "title": "Commercial Buildings",
           "text": "Lobbies, car parks and loading docks across floors.",
           "href": "/commercial-building-cctv-surveillance-system"
         },
@@ -539,7 +570,7 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss20.jpg",
           "alt": "Outdoor bullet CCTV camera on a pole",
-          "title": "Outdoor & perimeter CCTV",
+          "title": "Outdoor & Perimeter CCTV",
           "text": "Parking, gates and fences in heat and dust.",
           "href": "/outdoor-cctv-camera-setup-dubai"
         }
@@ -548,8 +579,8 @@ export const data: EnvPageContent = {
   ],
   "faq": {
     "tag": "FAQs",
-    "heading": "Retail CCTV\n Questions",
-    "highlightLast": 1,
+    "heading": "Frequently Asked Questions\n on Retail Store CCTV",
+    "highlightLast": 4,
     "subhead": "",
     "contact": true,
     "faqData": [
@@ -563,7 +594,13 @@ export const data: EnvPageContent = {
       },
       {
         "question": "Which retail stores need SIRA approval?",
-        "answer": "SIRA rules apply to large stores such as hypermarkets and supermarkets, stores selling precious goods worth more than AED 10,000, gold and jewelry stores, tobacco stores, pharmacies, vehicle rental shops and hunting equipment stores. See our SIRA CCTV services for the approval process."
+        "answer": "SIRA rules apply to large stores such as hypermarkets and supermarkets, stores selling precious goods worth more than AED 10,000, gold and jewelry stores, tobacco stores, pharmacies, vehicle rental shops and hunting equipment stores. See our SIRA CCTV services for the approval process.",
+        "links": [
+          {
+            "text": "SIRA CCTV services",
+            "href": "/sira-approved-cctv-company-dubai"
+          }
+        ]
       },
       {
         "question": "Can a store mix old and new CCTV cameras?",
@@ -597,7 +634,7 @@ export const data: EnvPageContent = {
   },
   "consult": {
     "id": "rt-quote",
-    "tag": "Retail CCTV audit",
+    "tag": "Retail store survey",
     "heading": "Struggling to Monitor\n Every Corner of Your Store?",
     "highlightLast": 5,
     "text": "Discuss your requirements with GS IT and receive a surveillance plan designed around your compliance, visibility and operations.",
@@ -608,17 +645,17 @@ export const data: EnvPageContent = {
         "text": "Format, size, number of checkouts and branches."
       },
       {
-        "title": "Store audit",
+        "title": "Store survey",
         "text": "We review risk zones, POS and SIRA requirements."
       },
       {
-        "title": "SPC drawings & quote",
+        "title": "Camera layout & quote",
         "text": "Every camera on your layout, with an itemized price."
       }
     ],
     "form": {
-      "title": "Book Your Retail CCTV Audit",
-      "sub": "We review risk zones, POS and SIRA requirements, then send SPC drawings and an itemized quote.",
+      "title": "Book Your Retail Store Site Survey",
+      "sub": "We survey your store, check the POS and SIRA requirements, and send a camera layout with an itemized quote.",
       "companyPlaceholder": "Store or company name",
       "serviceLabel": "What do you need?",
       "services": [
@@ -649,7 +686,7 @@ export const data: EnvPageContent = {
       ],
       "messageLabel": "Tell us about your store",
       "messagePlaceholder": "Supermarket in Al Barsha, 2 entrances, 6 checkouts, stockroom & delivery door…",
-      "submitText": "Book a Retail CCTV Audit",
+      "submitText": "Submit request",
       "doneText": "Thanks. We have received your request and will be in touch shortly."
     }
   }

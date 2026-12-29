@@ -727,15 +727,15 @@ export const data: EnvPageContent = {
     "image": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-cta-banner.webp",
     "steps": [
       {
-        "title": "Send your layout",
+        "title": "Send Your Layout",
         "text": "A floor plan or photos of the gate, bays and aisles."
       },
       {
-        "title": "Site survey",
+        "title": "Site Survey",
         "text": "We measure heights and runs and check any existing system."
       },
       {
-        "title": "Camera plan & quote",
+        "title": "Camera Plan & Quote",
         "text": "Every camera on your layout, with an itemized price."
       }
     ],

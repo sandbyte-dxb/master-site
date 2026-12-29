@@ -1,6 +1,6 @@
-import { portfolioData, contactData } from "../common/data";
+import { portfolioData, contactData, IndustriesHeaderData } from "../common/data";
 export const bannerData = {
-  tag: "END-TO-END IT PROVIDER DUBAI, UAE · SINCE 2013",
+  tag: "IT SOLUTIONS COMPANY IN DUBAI, UAE · SINCE 2013",
   heading: "One Partner.\nEvery Layer of Your IT.",
   highlightLast: 5,
   description:
@@ -10,14 +10,14 @@ export const bannerData = {
     "IT professional working on technology solutions for a business",
   mobbanner: "/assets/images/home/home-mobile-banner.jpg",
   buttons: [
-   
+
     {
       text: "Talk to an <uppercase>IT</uppercase> Consultant",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "/",
-    }, 
+      href: "/contact-it-services-dubai",
+    },
     {
       text: "View Our <uppercase>IT</uppercase> Solutions",
       icon: "/assets/images/icons/fullarrow.svg",
@@ -29,95 +29,101 @@ export const bannerData = {
   ],
 };
 
- 
- 
+
+
 export const ImpactStatsData = {
   tag: "Outcome",
   heading: "The Impact We Deliver",
   highlightLast: 2,
   subhead:
-    "Bid Farewell To Slow Ticket Queues Or Audit Panic. Enjoy Total Operational Certainty.",
+    "Fast response, continuous monitoring and long-term client relationships.",
   stats: [
     {
       stat: "10 min",
-      title: "Critical response",
-      description: "Remote response for clients on a GS IT AMC",
+      title: "Remote response",
+      description: "On all priorities, within agreed AMC support hours",
     },
     {
       stat: "24/7",
       title: "Security monitoring",
-      description: "Included in managed service plans",
+      description: "Available with eligible managed service plans",
     },
     {
       stat: "98%",
       title: "Client retention",
-      description: "Clients who stay with us year after year",
+      description: "Clients who continue working with us year after year",
     },
     {
       stat: `${portfolioData.google_score}/5`,
       title: "Google rating",
-      description: "From verified client reviews",
+      description: "From client reviews on Google",
     },
   ],
 };
+// Same industry cards as the shared list, with the home page's own heading and intro
+export const industriesData = {
+  ...IndustriesHeaderData,
+  heading: "Technology Built Around {{Your Industry}}",
+  subhead:
+    "A hospital, a hotel and a manufacturing facility have different technology requirements. We design IT environments around how your organization operates, the regulations you follow and the systems you depend on every day.",
+};
 export const whatGsitData = {
   tag: "What we do",
-  heading: "Complete Technology \n Support for Your Business ",
+  heading: "IT Solutions for Every \n Part of Your Business",
   highlightLast: 4,
   subhead:
-    "Everything required to run, secure, and scale your IT environment. ",
+    "Each service is delivered by a dedicated team of specialists who understand how it fits into your wider IT environment.",
   items: [
     {
       icon: "Projector",
       title: "AV Solutions",
       link: "/audio-video-solutions",
       description:
-        "We design smart meeting rooms and hybrid workspaces that make collaboration effortless for your team.",
+        "We design and install meeting rooms, video conferencing systems and professional AV environments that are easy to use and support.",
     },
     {
       icon: "ShieldCheck",
-      title: "Cyber Security",
+      title: "Cybersecurity",
       link: "/cyber-security-solutions-dubai",
       description:
-        "Our next-gen firewalls and 24/7 SOC monitoring stop threats before they ever affect your business.",
-    }, 
+        "We help protect your networks, devices, email and cloud environments through threat prevention, monitoring and incident response.",
+    },
     {
       icon: "Cctv",
       title: "ELV & Physical Security",
       link: "/elv-company-in-dubai",
       description:
-        "Every door, camera, and access point secured to Dubai compliance standards and giving you unified control.",
+        "We install and maintain CCTV, access control and other building security systems, including SIRA-approved CCTV solutions in Dubai.",
     },
     {
       icon: "Server",
       title: "IT Infrastructure",
       link: "/it-infrastructure",
       description:
-        "The network, servers and communications your business runs on, designed, installed and supported as one.",
+        "We design, install and support the networks, servers, structured cabling and communication systems your business depends on.",
     },
     {
       icon: "Cloudy",
       title: "Cloud & AI",
       link: "/cloud-and-ai-solutions",
       description:
-        "Scalable, secure cloud deployed and managed by certified engineers so your team can work from anywhere.",
-    }, 
+        "We help businesses migrate to Microsoft 365 and Azure, secure their cloud environments and adopt Microsoft Copilot.",
+    },
     {
       icon: "Headset",
       title: "IT Support & Services",
       link: "/it-services-dubai",
       description:
-        "Think of us as your dedicated, 24/7 tech team, handling daily user tickets and system upkeep proactively.",
+        "From everyday user support to infrastructure monitoring and maintenance, we manage your IT operations or work alongside your internal team.",
     },
   ],
 };
 
- 
+
 export const ClienteleData = {
   tag: " clients",
   heading: "Trusted by Organizations \n Across the UAE  ",
   highlightLast: 3,
-  subhead:"Our clients include organisations in government, real estate and development, automotive, luxury hospitality And many more."
 };
 export const logosData = [
   { src: "/assets/images/home/org/org1.svg", alt: "Emaar" },
@@ -209,7 +215,7 @@ export const ctaData = {
   text: "Share what you know so far, even if the scope isn't defined yet.",
   steps: [
     "Send the form. A few lines about your sites or systems are enough.",
-    "A specialist for the relevant area reviews your enquiry.",
+    "A specialist for the relevant area reviews your inquiry.",
     "We contact you to suggest next steps, such as a call or an assessment.",
   ],
   // Call and email buttons under the steps
@@ -219,7 +225,7 @@ export const ctaData = {
   ],
   image: "/assets/images/home/cta.jpg",
   form: {
-    title: "Send an enquiry",
+    title: "Send an inquiry",
     sub: "Fields marked * are required.",
     serviceLabel: "Service",
     servicePlaceholder: "Choose an option",
@@ -234,12 +240,13 @@ export const ctaData = {
       "Not sure yet",
     ],
     serviceHelp:
-      'Not sure which service you need? Choose "Not sure yet" and a specialist will review your enquiry and suggest next steps.',
+      'Not sure which service you need? Choose "Not sure yet" and a specialist will review your inquiry and suggest next steps.',
     messageLabel: "Message",
     messagePlaceholder: "Sites, systems, timeline or the problem you want to solve",
     submitText: "Contact Us",
-    note: "We only use your details to reply to this enquiry.",
-    doneText: "Thank you. A GS IT specialist will review your enquiry and contact you shortly.",
+    note: "We only use your details to reply to this inquiry.",
+    doneText: "Thank you. A GS IT specialist will review your inquiry and contact you shortly.",
+    errorText: `Sorry, your inquiry did not send. Please try again, or call us on ${contactData.phone}.`,
   },
 };
 export const gsitApproachData = {
@@ -248,70 +255,148 @@ export const gsitApproachData = {
   highlightLast: 2,
   subhead:
     "Good technology starts with understanding your business. We bring the right expertise to the table and stay involved beyond installation.",
-  button: { text: "Get To Know <uppercase>GS IT</uppercase>", href: "/about-us" },
+  button: {
+    text: "Get To Know <uppercase>GS IT</uppercase>",
+    href: "/about-us",
+  },
   items: [
     {
       icon: "MessageSquare",
       title: "Understand before we recommend.",
       description:
-        "Your environment, users and priorities shape the solution. We start by asking the right questions.",
+        "We review your existing systems, business priorities and budget before recommending what to keep, upgrade or replace.",
     },
     {
       icon: "Network",
       title: "Design for the whole environment.",
       description:
-        "Infrastructure, security and workplace systems work best when the connections between them are considered.",
+        "We consider how each solution affects your network, security, users and future expansion before installation begins.",
     },
     {
       icon: "Headset",
       title: "Stay accountable after delivery.",
       description:
-        "Clear handover, ongoing support and a team you can return to as your needs evolve.",
+        "We document what we install, hand it over to your team and provide ongoing support under agreed service terms.",
     },
   ],
   partnersTag: "Technology Partners",
-  partners: [ 
-
-    {  src: "/assets/images/home/partners/client01.svg", alt: "Sophos MSP Partner", width: 88, height: 80 }, 
-  { src: "/assets/images/home/partners/client2.svg", alt: "Mimecast",width: 88, height: 80  },
-  {
-    src: "/assets/images/home/partners/microsoft-partner.png",alt: "Gold Microsoft Partner",width: 88, height: 80 },  
-  {
-    src: "/assets/images/home/partners/client04.svg",alt: "Dell Technologies Partner",width: 88, height: 80
-  },
-  { src: "/assets/images/home/partners/client5.svg", alt: "CrowdStrike", width: 88, height: 80 },
-  { src: "/assets/images/home/partners/client6.svg", alt: "Logitech", width: 88, height: 80 },
-  { src: "/assets/images/home/partners/client7.svg", alt: "Yealink", width: 88, height: 80 },
-  { src: "/assets/images/home/partners/client8.svg", alt: "Pelco", width: 88, height: 80 },
-  {
-    src: "/assets/images/home/partners/client009.svg",alt: "Fortinet Engage Partner Specialization: Secure Networking Firewall", width: 88,   height: 80
-  },
-  { src: "/assets/images/home/partners/client10.svg", alt: "Bose", width: 88, height: 80 },
-  { src: "/assets/images/home/partners/client12.svg", alt: "Barco", width: 88, height: 80 },
-  {
-    src: "/assets/images/home/partners/client013.svg",
-    alt: "Hewlett Packard Enterprise",    width: 88,    height: 80
-  },
-  { src: "/assets/images/home/partners/client14.svg", alt: "Proofpoint", width: 88, height: 80 },
-  {
-    src: "/assets/images/home/partners/client15.svg",    alt: "Ubiquiti Networks",    width: 88,    height: 80
-  },
-  {
-    src: "/assets/images/home/partners/client016.svg", alt: "Acronis Gold Service Provider",width: 88,height: 80
-  },
-  {
-    src: "/assets/images/home/partners/client017.svg", alt: "Huawei Authorized Enterprise Partner",width: 88,height: 80
-  },
-  { src: "/assets/images/home/partners/client18.svg", alt: "Hikvision", width: 88, height: 80 },
-  { src: "/assets/images/home/partners/client19.svg", alt: "Cisco", width: 88, height: 80 },
-
-  
+  partners: [
+    {
+      src: "/assets/images/home/partners/client01.svg",
+      alt: "Sophos MSP Partner",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/client2.svg",
+      alt: "Mimecast",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/microsoft-partner.png",
+      alt: "Microsoft Solutions Partner for AI Business Solutions",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/client04.svg",
+      alt: "Dell Technologies Partner",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/client5.svg",
+      alt: "CrowdStrike",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/client6.svg",
+      alt: "Logitech",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/client7.svg",
+      alt: "Yealink",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/client8.svg",
+      alt: "Pelco",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/client009.svg",
+      alt: "Fortinet Engage Partner Specialization: Secure Networking Firewall",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/client10.svg",
+      alt: "Bose",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/client12.svg",
+      alt: "Barco",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/client013.svg",
+      alt: "Hewlett Packard Enterprise",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/client14.svg",
+      alt: "Proofpoint",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/ubiquiti-unifi-logo.svg",
+      alt: "Ubiquiti UniFi",
+      width: 88,
+      height: 80,
+      // This file has no white space around the logo, so the padding brings it to the size of the others
+      className: "h-[42px] lg:h-[56px] 2xl:h-[72px] px-[10px] lg:px-[14px] 2xl:px-[18px] py-[7px] lg:py-[10px] 2xl:py-[13px]",
+    },
+    {
+      src: "/assets/images/home/partners/client016.svg",
+      alt: "Acronis Gold Service Provider",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/client017.svg",
+      alt: "Huawei Authorized Enterprise Partner",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/client18.svg",
+      alt: "Hikvision",
+      width: 88,
+      height: 80,
+    },
+    {
+      src: "/assets/images/home/partners/client19.svg",
+      alt: "Cisco",
+      width: 88,
+      height: 80,
+    },
   ],
 };
 
 export const whyOnePartnerData = {
   tag: "Why One Partner",
-  heading: "Fewer vendors to manage,\none company accountable",
+  heading: "Fewer vendors to manage.\nOne partner accountable.",
   highlightLast: 3,
   subhead:
     "Choosing an IT solution provider in Dubai often means approving separate firms for the network, cameras and meeting rooms. With GS IT, one company designs those systems to work together and answers for all of them.",
@@ -325,28 +410,29 @@ export const whyOnePartnerData = {
     },
     {
       icon: "ClipboardCheck",
-      title: "Fewer suppliers to approve",
+      title: "One supplier to approve",
       description:
-        "Your organisation approves one supplier for IT, security and AV work, so supplier onboarding, document checks and contract reviews happen once.",
+        "Your organization approves one supplier for IT, security and AV work, so supplier onboarding, document checks and contract reviews happen once.",
       highlight: "Less procurement and contract admin.",
     },
     {
       icon: "HandCoins",
-      title: "Lower total cost of ownership",
+      title: "Less duplication and rework",
       description:
         "Cabling, network capacity and racks are planned once for IT, CCTV and AV, which avoids duplicate infrastructure and rework later. A combined AMC can then cover IT, AV and CCTV under one maintenance contract.",
       highlight: "Support costs you can plan for each year.",
     },
   ],
-  footer: {
-    title: "Specialist teams for each discipline",
+  // Shown above the cards
+  intro: {
+    title: "Dedicated specialists for every service",
     description:
       "Network, security, cloud, AV and ELV projects are handled by separate specialist teams, each with its own certifications. GS IT stays accountable for the whole scope.",
   },
-  
+
 };
 
-export const quoteFactors = { 
+export const quoteFactors = {
     "tag": "How we work",
     "heading": "How a project runs, \n from assessment to support",
     "highlightLast": 4,
@@ -359,15 +445,15 @@ export const quoteFactors = {
       {
         "title": "Design",
         "description": "We design the solution and send a proposal with the design, bill of materials, timeline and quote. Work starts once you approve it."
-      }, 
+      },
       {
         "title": "Deploy",
         "description": "Specialist teams install, configure and test each system, then hand it over with documentation."
-      }, 
+      },
       {
         "title": "Support",
         "description": "After handover, we maintain and support the systems under an AMC or managed service plan, if you choose one."
-      },  
+      },
     ],
     "note": ""
   };
@@ -380,7 +466,7 @@ export const faqHeaderData = {
     // Expertise and capabilities
     {
       category: "Expertise and capabilities",
-      question: "Can one company really specialise in IT, AV and physical security?",
+      question: "Can one company really specialize in IT, AV and physical security?",
       answer:
         "Yes. Each service has its own department, staffed by experienced, certified engineers. Our AV team holds AVIXA certifications, including CTS and ANP, and our CCTV installation is SIRA-approved. Cybersecurity, network infrastructure, cloud and managed IT services each have dedicated engineering teams. GS IT manages the overall scope, giving you one point of contact from assessment to ongoing support.",
     },
@@ -412,7 +498,7 @@ export const faqHeaderData = {
       category: "Expertise and capabilities",
       question: "Which cloud platforms do you work with?",
       answer:
-        "Our cloud department specialises exclusively in Microsoft technologies. We license, migrate, secure and manage Microsoft 365 and Azure environments, and help businesses deploy Microsoft Copilot. We don’t undertake AWS, Google Cloud or Oracle Cloud projects.",
+        "Our cloud department specializes exclusively in Microsoft technologies. We license, migrate, secure and manage Microsoft 365 and Azure environments, and help businesses deploy Microsoft Copilot. We don’t undertake AWS, Google Cloud or Oracle Cloud projects.",
     },
     // Support and accountability
     {
@@ -425,7 +511,7 @@ export const faqHeaderData = {
       category: "Support and accountability",
       question: "What happens if a critical system fails outside office hours?",
       answer:
-        "Remote support is available 24/7, so you can report a fault at any time. Clients on a GS IT AMC receive an initial remote response within 10 minutes for critical issues. Managed service plans include 24/7 security monitoring. On-site attendance and response commitments depend on the terms of your service level agreement (SLA).",
+        "Remote IT support is available up to 24/7, depending on your plan. Clients on a GS IT AMC receive a 0–10 minute remote response on all priorities during their agreed support hours. Eligible managed service plans include 24/7 security monitoring. On-site attendance and response commitments depend on the terms of your service level agreement (SLA).",
     },
     // Working with your existing IT environment
     {
@@ -438,11 +524,11 @@ export const faqHeaderData = {
       category: "Working with your existing IT environment",
       question: "Will we need to replace our existing infrastructure?",
       answer:
-        "Only where necessary. We assess your existing equipment, software and licences to determine what can be retained, upgraded or replaced. If we recommend a replacement, we explain why, what it will cost and whether the investment can be phased over time.",
+        "Only where necessary. We assess your existing equipment, software and licenses to determine what can be retained, upgraded or replaced. If we recommend a replacement, we explain why, what it will cost and whether the investment can be phased over time.",
     },
     {
       category: "Working with your existing IT environment",
-      question: "How do you minimise disruption during installation or migration?",
+      question: "How do you minimize disruption during installation or migration?",
       answer:
         "We identify the systems, users and business operations that could be affected and agree on a schedule with your team. Depending on the project, this may include phased implementation, backups, testing, rollback plans and work outside business hours. We discuss any expected downtime with you in advance.",
     },
@@ -450,7 +536,7 @@ export const faqHeaderData = {
       category: "Working with your existing IT environment",
       question: "How do you manage the transition from an existing IT provider?",
       answer:
-        "We review your infrastructure, documentation, licences, administrative access and current support agreements. We then agree on a transition schedule, coordinate the handover with your outgoing provider and verify critical systems. Any gaps in access, documentation or support coverage are brought to your attention before we take over.",
+        "We review your infrastructure, documentation, licenses, administrative access and current support agreements. We then agree on a transition schedule, coordinate the handover with your outgoing provider and verify critical systems. Any gaps in access, documentation or support coverage are brought to your attention before we take over.",
     },
     // Pricing, contracts and compliance
     {
@@ -469,7 +555,7 @@ export const faqHeaderData = {
       category: "Pricing, contracts and compliance",
       question: "How do you handle security and compliance requirements?",
       answer:
-        "We configure systems according to your organisation’s security policies and the regulatory requirements identified for your project. We document the work carried out to support your internal reviews and audits.\nGS IT is a Microsoft Solutions Partner for Security, a Fortinet Authorized Partner and a Sophos Gold Partner. Our CCTV installation is SIRA-approved. Overall responsibility for regulatory compliance remains with your organisation.",
+        "We configure systems according to your organization’s security policies and the regulatory requirements identified for your project. We document the work carried out to support your internal reviews and audits.\nGS IT is a Microsoft Solutions Partner for AI Business Solutions, a Fortinet Authorized Partner and a Sophos Gold Partner. Our CCTV installation is SIRA-approved. Overall responsibility for regulatory compliance remains with your organization.",
     },
   ],
 };
