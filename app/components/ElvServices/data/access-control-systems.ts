@@ -10,7 +10,7 @@ export const accessControlSystems: ElvPage = {
   slug: "access-control-systems",
   seo,
   hero: {
-    tag: "Access Control Systems · Dubai & UAE · Since 2013",
+    tag: "Access Control Systems · Dubai & UAE",
     heading: "Secure, Managed Entry:\nAccess Control Solutions in Dubai",
     highlightLast: 5,
     description:

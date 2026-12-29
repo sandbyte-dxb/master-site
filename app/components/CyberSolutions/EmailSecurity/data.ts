@@ -19,7 +19,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
     label: "Email Security"
    }
   ],
-    tag: "Anti-Phishing & Email Protection · Dubai & UAE · Since 2013",
+    tag: "Anti-Phishing & Email Protection · Dubai & UAE",
     heading: "Email Security\nSolutions in Dubai",
     highlightLast: 3,
     description: "GS IT delivers layered email security solutions across the UAE that help block advanced phishing, identity impersonation and ransomware before they reach employee inboxes.",

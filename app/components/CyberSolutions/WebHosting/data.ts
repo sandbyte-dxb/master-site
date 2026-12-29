@@ -30,7 +30,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
   slug: SLUG,
   hero: {
     crumbs: [{ label: "Home", href: "/" }, { label: "Cloud & AI", href: CLOUD_AI }, { label: "Web Hosting" }],
-    tag: "Business website hosting · Dubai & UAE · Since 2013",
+    tag: "Business website hosting · Dubai & UAE",
     heading: "Managed Web Hosting\nin Dubai",
     highlightLast: 2,
     description:

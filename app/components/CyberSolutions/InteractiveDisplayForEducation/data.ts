@@ -52,7 +52,7 @@ export const interactiveDisplayForEducation: CyberSolutionContent = {
   slug: SLUG,
   hero: {
     crumbs: [{ label: "Home", href: "/" }, { label: "Interactive Displays", href: ROUTES.displays }, { label: "Education" }],
-    tag: "Interactive displays for schools · Dubai & UAE · Since 2013",
+    tag: "Interactive displays for schools · Dubai & UAE",
     heading: "Interactive Display\nfor Education in Dubai",
     highlightLast: 4,
     description:

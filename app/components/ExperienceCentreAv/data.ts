@@ -2,7 +2,7 @@
 // Meta, OG/Twitter and schema are in ./seo.ts. {years}, {phone} and similar placeholders are filled by fillPortfolio.
 const data = {
   bannerData: {
-    tag: "Experience Center AV Solutions · Dubai & UAE · Since 2013",
+    tag: "Experience Center AV Solutions · Dubai & UAE",
     heading: "Experience Center AV \n Solutions in Dubai",
     highlightLast: 3,
     description: "Every visitor should follow the story, hear the host and leave convinced. GS IT designs, programs and supports experience center AV, and runs the cabling, network and security behind it. One team, accountable for every zone.",

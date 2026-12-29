@@ -6,7 +6,7 @@ import type { CyberPageData } from "@/app/components/CyberServices/types";
 const data = fillPortfolio<CyberPageData>({
   slug: "identity-and-access-management-solutions",
   hero: {
-    tag: "IAM & MFA Solutions · Dubai & UAE · Since 2013",
+    tag: "IAM & MFA Solutions · Dubai & UAE",
     heading: "Identity & Access Management Solutions \n with MFA & SSO",
     highlightLast: 3,
     description: "GS IT deploys identity and access management, multi-factor authentication and single sign-on that verify every user across cloud and on-premises systems for businesses across the UAE.",

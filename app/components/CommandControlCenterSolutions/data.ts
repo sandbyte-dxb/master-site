@@ -58,7 +58,7 @@ const ICON = {
 const IMG = "/assets/images/command-and-control-center-solutions";
 
 const bannerData: BannerData = {
-  tag: "Command & Control Centers · Dubai & UAE · Since 2013",
+  tag: "Command & Control Centers · Dubai & UAE",
   heading: "Command & Control Center \n Solutions in Dubai",
   highlightLast: 3,
   description:
