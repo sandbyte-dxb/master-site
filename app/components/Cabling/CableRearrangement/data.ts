@@ -46,7 +46,7 @@ export const servicesHeader = {
   heading: "Cable Rearrangement, Repair\n& Maintenance Services",
   highlightLast: 3,
   subhead:
-    "Three services for existing cabling, each booked the way the work needs: a planned job, a call-out or regular visits.",
+    "Choose a planned project, a call-out for a fault or regular maintenance visits.",
 };
 
 export const services = [

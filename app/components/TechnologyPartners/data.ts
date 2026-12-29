@@ -328,7 +328,7 @@ export const technologyPartnersPage = {
     imageAlt: "GS IT technology partners in Dubai for cybersecurity, cloud, IT infrastructure and AV",
   },
   hero: {
-     
+
     tag: "Technology partners · Dubai",
     heading: "Technology Partners in Dubai",
     highlightLast: 3,
@@ -339,7 +339,7 @@ export const technologyPartnersPage = {
     imageAlt: "Technology partner logos for IT, security and AV",
     buttons: [
       { text: "Explore partners", href: "#directory" },
-      { text: "Talk to an expert", href: "#contact", outline: true },
+      { text: "Talk to an expert", href: "contact-us", outline: true },
     ],
   },
   directory: {

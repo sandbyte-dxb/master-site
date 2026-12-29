@@ -18,7 +18,7 @@ export const data: EnvPageContent = {
         "label": "Villa & Home CCTV"
       }
     ],
-    "tag": "CCTV Solutions · Villas & Homes",
+    "tag": "Residential Security Systems · Dubai & UAE",
     "heading": "Home & Villa CCTV Camera\n Installation in Dubai",
     "highlightLast": 3,
     "description": "Home security cameras deter crime, send instant alerts and give you evidence if something goes wrong. GS IT provides villa and home CCTV installation in Dubai for villas, townhouses and apartments, with night vision and live view on your phone. ",
@@ -28,18 +28,20 @@ export const data: EnvPageContent = {
     "backgroundImageAlt": "Dome security camera on a villa wall beside a palm tree and a garden gate",
     "buttons": [
       {
-        "text": "Get a Free Consultation",
+        "text": "View camera zones",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#hv-quote"
+        "href": "#hv-coverage",
+        "hideUrl": true
       },
       {
-        "text": "Call {phone}",
+        "text": "Book a site survey",
         "icon": "",
         "bgButton": "bg-white",
         "dark": false,
-        "href": "{phone_href}"
+        "href": "#hv-quote",
+        "hideUrl": true
       }
     ],
     "points": [
@@ -53,11 +55,11 @@ export const data: EnvPageContent = {
       },
       {
         "value": "Phone viewing",
-        "desc": "Live video & instant alerts"
+        "desc": "Live video and instant alerts"
       },
       {
         "value": "24/7 support",
-        "desc": "Remote help & maintenance"
+        "desc": "Remote help and maintenance"
       }
     ]
   },
@@ -93,7 +95,7 @@ export const data: EnvPageContent = {
             "text": "Sleek indoor cameras and weatherproof outdoor cameras with HD or 4K video and night vision for dark corners."
           },
           "outcome": {
-            "text": "You get: clear footage day and night, with no blind spots."
+            "text": "You get: footage of the areas in your camera plan, day and night."
           }
         },
         {
@@ -180,7 +182,7 @@ export const data: EnvPageContent = {
         {
           "title": "Garden & pool",
           "verb": "Observe",
-          "text": "the garden and pool area, ideal for keeping an eye on children."
+          "text": "the garden and pool area. A camera does not replace an adult watching children near water."
         },
         {
           "title": "Back wall",
@@ -250,7 +252,7 @@ export const data: EnvPageContent = {
           "label": "Wired",
           "title": [
             "Wired CCTV:",
-            "most reliable"
+            "Most Reliable"
           ],
           "kind": "tick",
           "items": [
@@ -264,7 +266,7 @@ export const data: EnvPageContent = {
           "label": "Wi-Fi",
           "title": [
             "Wi-Fi CCTV:",
-            "quickest to install"
+            "Quickest to Install"
           ],
           "kind": "tick",
           "items": [
@@ -280,7 +282,8 @@ export const data: EnvPageContent = {
         "button": {
           "text": "Get a Free Consultation",
           "shortText": "Free consultation",
-          "href": "#hv-quote"
+          "href": "#hv-quote",
+          "hideUrl": true
         },
         "text": {
           "text": "Not sure? We check your home and Wi-Fi, then recommend the right mix."
@@ -303,7 +306,7 @@ export const data: EnvPageContent = {
           "label": "Covered",
           "title": [
             "Your",
-            "property"
+            "Property"
           ],
           "kind": "tick",
           "items": [
@@ -316,13 +319,12 @@ export const data: EnvPageContent = {
           "label": "Never covered",
           "title": [
             "Private",
-            "spaces"
+            "Spaces"
           ],
           "kind": "cross",
           "items": [
             "Neighbors’ windows, gardens and pools",
-            "Bedrooms and bathrooms",
-            "Audio recording, unless you switch it on"
+            "Bedrooms and bathrooms"
           ],
           "dark": true
         }
@@ -331,10 +333,11 @@ export const data: EnvPageContent = {
         "button": {
           "text": "Get a Free Consultation",
           "shortText": "Free consultation",
-          "href": "#hv-quote"
+          "href": "#hv-quote",
+          "hideUrl": true
         },
         "text": {
-          "text": "We angle every camera and mask any area you don’t want recorded."
+          "text": "We angle every camera and mask any area you don’t want recorded. Audio recording stays off unless you ask for it and the law allows it."
         }
       }
     },
@@ -346,37 +349,37 @@ export const data: EnvPageContent = {
         "heading": "Setting Up a Home Security Camera System:\n Key Steps",
         "highlightLast": 2,
         "intro": {
-          "text": "Five steps from choosing your cameras to testing every alert."
+          "text": "After the home survey, we help you choose the system, then install and test it."
         }
       },
       "columns": 5,
       "steps": [
         {
-          "title": "Choose wired or Wi-Fi",
+          "title": "Choose Wired or Wi-Fi",
           "text": {
-            "text": "Wired systems give the most reliable recording; Wi-Fi is quicker to set up. We recommend the right mix for your home."
+            "text": "We look at your walls, Wi-Fi signal and finished interiors, and tell you which option suits each camera position."
           }
         },
         {
-          "title": "Decide the number & placement",
+          "title": "Decide the Number & Placement",
           "text": {
             "text": "Cameras go at entry points such as gates, doors and windows, angled to cover your property only."
           }
         },
         {
-          "title": "Select storage",
+          "title": "Select Storage",
           "text": {
-            "text": "Local recording on an NVR, cloud storage for remote access, or both for extra protection."
+            "text": "You choose where the footage is stored. We compare the cost and the retention period with you."
           }
         },
         {
-          "title": "Install & configure",
+          "title": "Install & Configure",
           "text": {
             "text": "We mount the cameras, connect power or Wi-Fi, set up the app and adjust motion zones and alerts."
           }
         },
         {
-          "title": "Integrate & test",
+          "title": "Integrate & Test",
           "text": {
             "text": "We link your smart home, intercom or alarm, and test motion detection, alerts and remote access."
           }
@@ -394,7 +397,8 @@ export const data: EnvPageContent = {
         "buttons": [
           {
             "text": "Get a Consultation",
-            "href": "#hv-quote"
+            "href": "#hv-quote",
+            "hideUrl": true
           },
           {
             "text": "Call {phone}",
@@ -404,7 +408,7 @@ export const data: EnvPageContent = {
         "checklist": [
           "Home walk-through",
           "Wired or Wi-Fi advice",
-          "App setup & alerts",
+          "App setup and alerts",
           "24/7 support after install"
         ]
       }
@@ -427,7 +431,7 @@ export const data: EnvPageContent = {
             "width": 88,
             "height": 68
           },
-          "title": "{years}+ years of experience",
+          "title": "{years}+ Years of Experience",
           "text": {
             "text": "Security camera projects across the UAE since 2013."
           }
@@ -438,7 +442,7 @@ export const data: EnvPageContent = {
             "width": 107,
             "height": 68
           },
-          "title": "Customized for your home",
+          "title": "Customized for Your Home",
           "text": {
             "text": "Every system is planned around your layout, family and routine."
           }
@@ -449,9 +453,9 @@ export const data: EnvPageContent = {
             "width": 93,
             "height": 68
           },
-          "title": "Prompt, tidy installation",
+          "title": "Prompt, Tidy Installation",
           "text": {
-            "text": "Our technicians install with minimal disruption to your home."
+            "text": "Our technicians agree the visit time with you, hide the cables where possible and clean up after the work."
           }
         },
         {
@@ -460,10 +464,37 @@ export const data: EnvPageContent = {
             "width": 92,
             "height": 68
           },
-          "title": "Reliable support",
+          "title": "Reliable Support",
           "text": {
             "text": "Maintenance, repairs and 24/7 remote help after installation."
           }
+        }
+      ]
+    },
+    {
+      "type": "partners",
+      "id": "hv-partners",
+      "head": {
+        "tag": "Technology partners",
+        "heading": "CCTV Brands\n We Work With",
+        "highlightLast": 3
+      },
+      "logos": [
+        {
+          "src": "/assets/images/cctv-solutions/partners/dahua.svg",
+          "alt": "Dahua"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-hanwha-vision.svg",
+          "alt": "Hanwha Vision"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-axis.svg",
+          "alt": "Axis Communications"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/avigilon.svg",
+          "alt": "Avigilon"
         }
       ]
     },
@@ -472,8 +503,8 @@ export const data: EnvPageContent = {
       "id": "hv-related",
       "head": {
         "tag": "Related services",
-        "heading": "Related\n Services",
-        "highlightLast": 1,
+        "heading": "More CCTV Options\n for Residential Property",
+        "highlightLast": 3,
         "intro": {
           "text": "Other GS IT services for homes and residential properties."
         }
@@ -482,28 +513,28 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-main1.jpg",
           "alt": "Technician fitting a dome CCTV camera",
-          "title": "All CCTV solutions",
+          "title": "All CCTV Solutions",
           "text": "Installation for every type of property in Dubai.",
           "href": "/cctv-solutions"
         },
         {
           "image": "/assets/images/cctv-env/residential-cctv-sv2-main1.jpg",
           "alt": "CCTV cameras on a pole beside a residential apartment building",
-          "title": "Residential building CCTV",
+          "title": "Residential Building CCTV",
           "text": "For towers, villa compounds and communities.",
           "href": "/residential-building-cctv-system"
         },
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss20.jpg",
           "alt": "Outdoor bullet CCTV camera on a pole",
-          "title": "Outdoor & perimeter CCTV",
+          "title": "Outdoor & Perimeter CCTV",
           "text": "Weatherproof cameras for gates and boundaries.",
           "href": "/outdoor-cctv-camera-setup-dubai"
         },
         {
           "image": "/assets/images/cctv-env/warehouse-sv2-imgs-ss14.jpg",
           "alt": "Network cabinet with blue patch cables",
-          "title": "CCTV cabling",
+          "title": "CCTV Cabling",
           "text": "Neat, reliable cabling for wired cameras.",
           "href": "/cctv-cabling"
         }
@@ -512,8 +543,8 @@ export const data: EnvPageContent = {
   ],
   "faq": {
     "tag": "FAQs",
-    "heading": "Villa & Home CCTV\n Questions",
-    "highlightLast": 1,
+    "heading": "Frequently Asked Questions\n on Home & Villa CCTV",
+    "highlightLast": 5,
     "subhead": "",
     "contact": true,
     "faqData": [
@@ -575,7 +606,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "What is the best CCTV system for a villa in Dubai?",
-        "answer": "For most villas, a wired PoE system with weatherproof outdoor cameras, night vision and an NVR, plus phone viewing, is the most reliable choice for Dubai’s heat and dust. Cameras cover the gate, driveway, front door, side passages, garden and boundary walls."
+        "answer": "For most villas, a wired PoE system with weatherproof outdoor cameras, night vision and an NVR, plus phone viewing, is the most reliable choice for Dubai’s heat and dust."
       },
       {
         "question": "Can I install CCTV in my apartment in Dubai?",
@@ -611,6 +642,7 @@ export const data: EnvPageContent = {
     "form": {
       "title": "Get a Free Villa & Home CCTV Consultation",
       "sub": "We check your home, then send a camera plan and an itemized quote.",
+      "companyLabel": "Community or area",
       "companyPlaceholder": "Community or area, e.g. Arabian Ranches",
       "serviceLabel": "What do you need?",
       "services": [
@@ -641,7 +673,7 @@ export const data: EnvPageContent = {
       ],
       "messageLabel": "Tell us about your home",
       "messagePlaceholder": "4-bedroom villa in Mirdif, 2 gates, garden & pool, want phone viewing…",
-      "submitText": "Get a Free Consultation",
+      "submitText": "Submit request",
       "doneText": "Thanks. We have received your request and will be in touch shortly."
     }
   }

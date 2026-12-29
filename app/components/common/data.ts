@@ -160,7 +160,7 @@ export const cablingTestimonialsData = {
   review: [clientReviews.arabExpo, clientReviews.chestertons,clientReviews.cabling],
 };
 
-// Technology partners section on the cabling pages (office, Wi-Fi, CCTV, telephone, AV, data center and warehouse),
+// Technology partners section on the cabling pages (every page in components/Cabling),
 // shown below the client reviews. The logos are the structured cabling ones (logoData in StructuredCabling/data.ts).
 export const cablingPartnersHeader = {
   tag: "Technology partners",
