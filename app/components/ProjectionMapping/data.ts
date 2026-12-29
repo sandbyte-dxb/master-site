@@ -9,10 +9,10 @@ export const bannerData = {
   mobbanner: "/assets/images/projection-mapping/mob-banner.jpg",
   backgroundImageAlt: "Modern building at night with a colorful tree-branch projection mapped across its facade",
   points: [
-    { value: `${portfolioData.years}+ Years`, desc: "Of AV delivery across \n the UAE" },
-    { value: "Survey Led", desc: "Brightness set before quoting" },
-    { value: '4K Playback', desc: "Server driven canvas playback" },
-    { value: "Interactive Ready", desc: "Sensor layers added on demand" }
+    { value: `${portfolioData.years}+ years`, desc: "Delivering AV projects across the UAE" },
+    { value: "Survey-led", desc: "Brightness set before quoting" },
+    { value: "4K playback", desc: "From dedicated media servers" },
+    { value: "Interactive-ready", desc: "Sensor layers added on demand" }
   ],
   buttons: [
     {
@@ -24,18 +24,19 @@ export const bannerData = {
       hideUrl: true,
     },
     {
-      text: "Talk to an expert",
+      text: "Book a consultation",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary md:bg-transparent border md:border-white", // phones: light banner, so a solid blue button
       dark: true,
-      href: "/contact-it-services-dubai",
+      href: "#contact",
+      hideUrl: true,
     },
   ],
 };
   export const overviewData = {
   tag: "Overview",
-  heading: "Dynamic Visual Narratives \n through Projection Mapping",
-  highlightLast: 3 ,
+  heading: "Video Shaped to Fit \n Your Building or Room",
+  highlightLast: 4,
   subhead:
     "Projection mapping uses calibrated projectors to fit video onto the exact shape of a building, object or room, so the surface itself becomes the display. GS IT integrates specialized projection mapping solutions to transform physical structures into dynamic visual environments across Dubai and the UAE.",
  items: [
@@ -72,7 +73,7 @@ export const bannerData = {
   {
     type: "card",
     icon: "ThermometerSun",
-    title: "Weather-\nRated Enclosures",
+    title: "Weather-Rated\nEnclosures",
     description: "Sealed IP-rated housing combines dust filtration with active cooling to shield projectors in harsh sites.",
   },
 ],
@@ -81,19 +82,19 @@ export const whyChooseUsData = {
   tag: "WHY CHOOSE US",
   heading: "End-to-End \n Visual Engineering & System Reliability",
   highlightLast: 5,
-  subhead: `GS IT backs every projection installation with validated lens calculations, authorized supply routes, and ongoing maintenance.`,
+  subhead: "GS IT checks the lens and throw calculations for each projection installation, and offers ongoing maintenance under an AMC.",
   points: [
     {
       title: "Optical Throw Validation",
       description: "Throw distances and lens calculations get validated before issuing initial proposals.",
     },
     {
-      title: "Authorized Distribution Partnerships",
-      description: "Direct regional distribution channels deliver rapid replacement hardware to local sites.",
+      title: "Manufacturer Warranty",
+      description: "Projectors come with the manufacturer's warranty, with or without an AMC.",
     },
     {
-      title: "High Lumen Output Optics",
-      description: "Industrial laser light engines maintain bright picture clarity despite ambient venue light.",
+      title: "High-Lumen Laser Projectors",
+      description: "Laser projectors keep the picture bright, with the output chosen for the light in your venue.",
     },
     {
       title: "Synchronized Playback Architecture",
@@ -113,10 +114,10 @@ export const whyChooseUsData = {
 
 export const throwDistanceData = {
   tag: "Throw Distance Guide",
-  heading: "Projection Distance & \n Lens Throw Ratio Standards",
+  heading: "Projection Distance & \n Typical Lens Throw Ratios",
   highlightLast: 4 ,
   subhead:
-    "Precise throw distance metrics guide lens selection based on available venue space and image dimensions.",
+    "These typical ranges help you see which lens fits your space. The exact distance depends on the projector and lens model.",
  tablecolumn: [
   { key: "key1", label: "Lens Type" },
   { key: "key2", label: "Throw Ratio" },
@@ -129,8 +130,8 @@ export const throwDistanceData = {
     key1: "Ultra Short Throw",
     key2: "0.3:1",
     key3: "1.8 m",
-    key4: "N/A (Requires Multi-Array)",
-    key5: "Tight interior spaces clearing room foot traffic",
+    key4: "Needs several blended projectors",
+    key5: "Tight rooms where people walk close to the wall",
   },
   {
     key1: "Short Throw",
@@ -163,7 +164,7 @@ export const throwDistanceData = {
 ],
 cta: { 
   title: "Not sure your site has the distance for the surface you want to cover?",
-  description:"Connect with us to share the mounting positions you have, and we will get back the right lens options.",
+  description:"Tell us which mounting positions you have, and we will suggest the right lens options.",
   button:'Book a consultation',
   href: "/contact-it-services-dubai",
   background:"bg-[#F5F9FC]",
@@ -171,16 +172,21 @@ cta: {
 };
 
 export const partnersHeaderData = {
-  tag: "Our Partners",
+  tag: "Technology partners",
   heading: "Brands We Integrate ",
   highlightLast: 1,
 }
+// Logo files from /immersive-room-av-solutions: projectors first, then media servers
 export const partnerslogoData = [
-  { src: "/assets/images/projection-mapping/partner1.svg", alt: "Polywall" },
-  { src: "/assets/images/projection-mapping/partner2.svg", alt: "Logitech" },
-  { src: "/assets/images/projection-mapping/partner3.svg", alt: "Barco" },
-  { src: "/assets/images/projection-mapping/partner4.svg", alt: "Poly" },
-  { src: "/assets/images/projection-mapping/partner5.svg", alt: "VuWall" },
+  { src: "/assets/images/immersive-room/p1.svg", alt: "Barco" },
+  { src: "/assets/images/immersive-room/p2.svg", alt: "Epson" },
+  { src: "/assets/images/immersive-room/p3.svg", alt: "BenQ" },
+  { src: "/assets/images/immersive-room/p4.svg", alt: "Sony" },
+  { src: "/assets/images/immersive-room/p5.svg", alt: "Sharp/NEC" },
+  { src: "/assets/images/video-conf/tech-partner/mss2.svg", alt: "Dataton" },
+  { src: "/assets/images/video-conf/tech-partner/mss3.svg", alt: "Disguise" },
+  { src: "/assets/images/video-conf/tech-partner/mss4.svg", alt: "Pixera" },
+  { src: "/assets/images/video-conf/tech-partner/mss5.svg", alt: "Modulo Pi" },
 ];
 
 
@@ -190,13 +196,23 @@ export const partnerslogoData = [
 export const recomData = {
   backgroundImage: "/assets/images/projection-mapping/ctabanner.jpeg",
   mobbanner: "/assets/images/projection-mapping/mob-ctabanner.jpg",
-  tag: "",
+  tag: "Get Started",
   heading: "Make ordinary surfaces \n communicate with high-impact \n projection mapping. ",
   highlightLast: 10,
   description: "Speak with our display engineers to outline optical positioning, power needs, and media server requirements.",
 
-  cta: "Book a consultation",
-  ctaHref: "/contact-it-services-dubai",
+  // Enquiry form beside the text; same fields as the ending forms on /bgm-solutions and /video-wall-solutions
+  form: {
+    title: "Request a Consultation",
+    submitText: "Submit request",
+    fields: [
+      { name: "name", label: "Name", type: "text" as const, required: true, autoComplete: "name", half: true },
+      { name: "company", label: "Company name", type: "text" as const, autoComplete: "organization", half: true },
+      { name: "email", label: "Email", type: "email" as const, required: true, autoComplete: "email", half: true },
+      { name: "phone", label: "Phone number", type: "tel" as const, required: true, autoComplete: "tel", half: true },
+      { name: "message", label: "Message", type: "textarea" as const, rows: 3 },
+    ],
+  },
 };
 
  
@@ -205,8 +221,8 @@ export const recomData = {
  
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Common Questions about \n Projection Mapping",
-  highlightLast: 6,
+  heading: "Frequently Asked Questions \n on Projection Mapping",
+  highlightLast: 3,
   faqData: [
   {
     question: "How many projectors will my surface need?",
@@ -218,19 +234,19 @@ export const faqHeaderData = {
   },
   {
     question: "Which surfaces are difficult to project onto?",
-    answer: "Dark and heavily textured materials are the hardest. Brick and dark stone absorb a large share of the light and can need two to three times the output that pale plaster needs. Glass and polished metal scatter light and hold very little image. Where the material is a problem for 3D projection mapping, we either raise the output or treat a section of the surface for the run.",
+    answer: "Dark and heavily textured materials are the hardest. Brick and dark stone absorb a large share of the light and can need two to three times the output that pale plaster needs. Clear glass lets most of the light pass through, and polished metal reflects it like a mirror, so both hold very little image. Where the material is a problem for 3D projection mapping, we either raise the output or treat a section of the surface for the run.",
   },
   {
     question: "Where do the projectors sit and can they be hidden from view?",
-    answer: "Projectors are mounted wherever the throw distance and the sightlines allow. Common positions are a truss above the audience or a platform at the rear of a room or a weather rated pod on a nearby roof for facade work. Concealment is planned during the survey using ceiling recesses or a painted enclosure or a position behind the crowd. What cannot move is the beam path because anything crossing it appears on the surface.",
+    answer: "Projectors are mounted wherever the throw distance and the sightlines allow. Common positions are a truss above the audience, a platform at the rear of a room or a weather-rated pod on a nearby roof for facade work. During the survey, we plan how to hide them with ceiling recesses, a painted enclosure or a position behind the crowd. The beam path must stay clear, because anything crossing it casts a shadow.",
   },
   {
     question: "How long does a project take from brief to show night?",
-    answer: "A straightforward interior job runs around three to four weeks. That covers the survey and the model, and the bench build and two site nights for alignment. Facade work takes longer because approvals and rigging access and night testing add time. Hardware lead time is the variable that moves a date most often.",
+    answer: "A straightforward interior job runs around three to four weeks. That covers the survey, the model, the bench build and two site nights for alignment. Facade work takes longer because approvals, rigging access and night testing add time. Hardware lead time is the variable that moves a date most often.",
   },
   {
     question: "Can the same setup be reused at a different venue?",
-    answer: "The hardware travels, but the mapping does not. Projectors and lenses and the media server move to any site. The mesh and blend values belong to one surface and one set of projector positions. A new surface needs a fresh survey and a fresh geometry file. We keep the project records, so the second build starts from known hardware.",
+    answer: "The hardware travels, but the mapping does not. Projectors, lenses and the media server can move to any site. The mesh and blend values belong to one surface and one set of projector positions. A new surface needs a fresh survey and a fresh geometry file. We keep the project records, so the second build starts from known hardware.",
   },
   {
     question: "What keeps the image aligned across a long run?",
@@ -238,16 +254,16 @@ export const faqHeaderData = {
   },
   {
     question: "Can an outdoor show run through the summer months?",
-    answer: "Yes with the right enclosure and cooling plan. Heat is the limiting factor for outdoor projection mapping here because high output units already generate significant load. We specify ventilated or conditioned housings and set filter cleaning intervals for the dust. Show times also shift later in summer because full darkness arrives later in the evening.",
+    answer: "Yes, with the right enclosure and cooling plan. Heat is the limiting factor for outdoor projection mapping here, because high-output projectors already produce a lot of heat themselves. We specify ventilated or conditioned housings and set filter cleaning intervals for the dust. Show times also shift later in summer because full darkness arrives later in the evening.",
   },
   {
     question: "Do you support the system after handover?",
-    answer: "Support after handover runs under an AMC agreement. Without AMC in place, we do not carry out ongoing monitoring or scheduled servicing on the installation. Manufacturer warranty on the hardware continues either way through the supply channel. Clients running a permanent immersive projection space usually take the AMC route.",
-    links: [{ text: "AMC agreement", href: "/av-annual-maintenance-contract" }],
+    answer: "Support after handover runs under an AMC. Without one, we do not carry out remote checks or scheduled servicing on the installation. Manufacturer warranty on the hardware continues either way through the supply channel. Clients running a permanent immersive projection space usually take the AMC route.",
+    links: [{ text: "AMC", href: "/av-annual-maintenance-contract" }],
   },
   {
     question: "Which projector ranges does GS IT supply for mapping work?",
-    answer: "We hold authorized partnerships with seven projector manufacturers covering installation and rental and simulation ranges. That spread lets us match a brief to laser units in the mid brightness class for interiors or to high output models for facade work. As a projection mapping company in UAE we recommend the range after the survey and not before it.",
+    answer: "GS IT supplies projectors from brands such as Barco, Epson, BenQ, Sony and Sharp/NEC. Mid-brightness laser projectors suit interiors, and high-output models suit facades. As a projection mapping company in the UAE, we recommend a model after the site survey.",
   },
 ],
 };
@@ -257,15 +273,15 @@ export const faqHeaderData = {
  
 export const WifiServicesData = {
   tag: "OUR SOLUTIONS",  
-  heading: "Dynamic Surface \n Projection & Mapping Services",
-  highlightLast: 4 ,
+  heading: "Projection Mapping Services \n for Buildings, Rooms & Objects",
+  highlightLast: 5,
   subhead:
     "GS IT's projection mapping frameworks turn architectural spaces and physical objects into active visual channels.",
  items: [
   {
     image: "/assets/images/projection-mapping/solutions1.jpeg",
     title: "Architectural Facade Mapping",
-    description: "High-lumen displays align digital content directly onto exterior building walls.",
+    description: "High-lumen projectors align digital content with exterior building walls.",
   },
   {
     image: "/assets/images/projection-mapping/solutions2.jpeg",
@@ -311,7 +327,7 @@ export const IndustriesHeaderData = {
     {
       icon: "/assets/images/icons/userroundgroup.svg",
       title: "Exhibition Halls",
-      description: "High lumen short-throw hardware cuts through ambient booth lighting.",
+      description: "Short-throw projectors suit tight booths, with the brightness set from a light reading in the hall.",
       href: "",
     },
     {
@@ -381,7 +397,7 @@ export const postdevelopmentData = {
   {
     number: "05",
     title: "Rigging & Alignment",
-    description: "On-site crews mount display units, adjust optical focus, and blend overlaps.",
+    description: "On-site crews mount the projectors, adjust the focus and blend the overlaps.",
   },
   {
     number: "06",

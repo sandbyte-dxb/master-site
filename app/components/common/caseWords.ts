@@ -86,7 +86,7 @@ export const CASE_WORDS: string[] = [
   "IntelliFocus", "IntelliFrame", "PanaCast", "AVer", "AVHub", "XBar", "XBoard", "XCore", "SkyWave",
   "ControlSpace", "IntelliMix", "SpeechLine", "MobileConnect", "ProVisionaire", "TouchFlow", "DesignMax", "EdgeMax",
   "FreeSpace", "ArenaMatch", "ShowMatch", "PowerShare", "VoiceLift", "PoleVault", "WallVault", "TouchLink",
-  "ShareLink", "RealPresence", "SoundStation", "BeaconHD", "AirMedia", "XProtect", "OneScreen", "EShare", "GoBright", "QuizWiz", "SuprNotes", "SnapCam", "LearningHub",
+  "ShareLink", "RealPresence", "SoundStation", "BeaconHD", "AirMedia", "XProtect", "OneScreen", "EShare", "GoBright", "BenQ", "QuizWiz", "SuprNotes", "SnapCam", "LearningHub",
   "NoiseBlockAI", "DirectorAI", "CryptoGuard", "VideoGuard", "ActiveProtection", "BreakingPoint",
 
   // Synology
@@ -113,7 +113,7 @@ export const NAME_WORDS: string[] = [
   "Teams Rooms", "Azure", "Intune", "Entra", "Copilot", "Mimecast", "Barracuda", "Proofpoint", "Palo Alto Networks", "Prisma", "Cloudflare", "Kubernetes", "Python", "Microsoft Defender", "Falcon Insight", "Falcon Complete", "Qualys", "Active Directory", "Juniper", "Linux", "Telnet", "Safetica", "Sennheiser",
   "Shure", "Sophos", "Synology", "Ubiquiti", "Veeam", "Yamaha", "Yealink", "Yeastar", "Linkus", "Mitel", "HP Poly", "Poly", "Neat",
   "Zoom Rooms", "Google Meet", "Google", "Android", "Apple", "Samsung", "Hikvision", "Dahua", "Bosch",
-  "Honeywell", "Genetec", "Avigilon", "Kramer", "Dell", "Dell Technologies", "Hewlett Packard Enterprise", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom", "Chromebook",
+  "Honeywell", "Genetec", "Avigilon", "Kramer", "Epson", "Dell", "Dell Technologies", "Hewlett Packard Enterprise", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom", "Chromebook",
   "Hubware", "Mali", "Etisalat", "Facebook", "Instagram", "Canva", "Bluetooth", "Cortex", "Dante",
   "Dropbox", "Zimbra", "Zoho", "Zoho Mail", "Plesk", "Gmail", "Google Workspace", "Exchange Online", "Sony", "Polywall", "Panoptec",
 

@@ -1,4 +1,3 @@
-import { portfolioFormatted } from "@/app/components/common/data";
 import { portfolioData } from "../common/data";
 
 export const bannerData = {
@@ -10,10 +9,10 @@ export const bannerData = {
   mobbanner: "/assets/images/bgm-solutions/mob-banner.jpeg",
   backgroundImageAlt: "Black wall-mounted background music speaker beside a light strip on a white wall",
   points: [
-    { value: `${portfolioData.years}+ Years`, desc: "Delivering AV & IT projects in the UAE" },
-    { value: "100V Line", desc: "Distribution for long speaker runs across floors" },
-    { value: 'Multi-Zone', desc: "Independent source & volume control per area" },
-    { value: "IP66 Rated", desc: "Weather options for terrace & poolside units" }
+    { value: `${portfolioData.years}+ years`, desc: "Delivering AV and IT projects in the UAE" },
+    { value: "100V line", desc: "Distribution for long speaker runs across floors" },
+    { value: "Multi-zone", desc: "Independent source and volume control per area" },
+    { value: "IP66 rated", desc: "Weatherproof speakers for terraces and pool areas" }
   ],
   buttons: [
     {
@@ -25,11 +24,12 @@ export const bannerData = {
       hideUrl: true,
     },
     {
-      text: "Talk to <uppercase>BGM</uppercase> experts",
+      text: "Book a consultation",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/contact-it-services-dubai",
+      href: "#contact",
+      hideUrl: true,
     },
   ],
 };
@@ -56,7 +56,7 @@ export const servicesData = {
   {
     icon: "ClockArrowUp",
     title: "Scheduled Music Programming",
-    description: "Playback schedules adjust automatically, removing the need for manual site checks.",
+    description: "Music and volume follow a preset daily schedule, with no need for staff to change them by hand.",
     href: "#",
     featured: true,
   },
@@ -77,7 +77,7 @@ export const servicesData = {
   {
     icon: "SlidersHorizontal",
     title: "System Upgrades & Retrofits",
-    description: "Control units update to modern specs without altering functional speaker networks.",
+    description: "We replace outdated controls and amplifiers, and keep the speakers and cabling that still work.",
     href: "#",
     featured: true,
   },
@@ -132,7 +132,7 @@ export const whyChooseUsData = {
   tag: "WHY CHOOSE US",
   heading: "Measured Acoustic Precision \n Executed by Certified AV Experts",
   highlightLast: 5,
-  subhead: `GS IT's engineering discipline and site-specific planning ensure background music for streaming performs reliably for every business across the UAE.`,
+  subhead: "GS IT plans, tunes and documents each background music system, for venues across the UAE.",
   points: [
     {
       title: "Peak Occupancy Calibration",
@@ -168,7 +168,7 @@ export const throwDistanceData = {
   heading: "Site-Specific \n BGM Architecture",
   highlightLast: 2 ,
   subhead:
-    "Our background music services balance coverage requirements and input routing to match the operational demands of each space.",
+    "These are typical music zones and speaker layouts for our background music services. Paging can add more zones, and the final number is confirmed after the site survey.",
   tablecolumn: [
   { key: "key1", label: "Space Type" },
   { key: "key2", label: "Typical Zones" },
@@ -215,7 +215,7 @@ items: [
 ],
 cta: { 
   title: "Need a custom BGM layout for your commercial space?",
-  description:"Every property demands a distinct zone configuration; our engineers build specialized BGM sound system customized to your exact layout.",
+  description:"Every property needs its own zone plan. Our engineers design the BGM sound system to match your floor layout.",
   button:'Book a consultation',
   href: "/contact-it-services-dubai",
   background:"bg-[#F5F9FC]", 
@@ -223,20 +223,18 @@ cta: {
 };
 
 export const partnersHeaderData = {
-  tag: "Our Partners",
+  tag: "Technology partners",
   heading: "Brands We Integrate ",
   highlightLast: 1,
 }
+// Logo files from /professional-audio-pa-systems. JBL, QSC and Biamp are small files, so they stay at their own size to keep sharp edges.
 export const partnerslogoData = [
-  { src: "/assets/images/bgm-solutions/partner1.svg", alt: "Sony" },
-  { src: "/assets/images/bgm-solutions/partner2.svg", alt: "Marshall" },
-  { src: "/assets/images/bgm-solutions/partner3.svg", alt: "Bose" },
-  { src: "/assets/images/bgm-solutions/partner4.svg", alt: "Bowers & Wilkins" },
-  { src: "/assets/images/bgm-solutions/partner5.svg", alt: "JBL" },  
-  { src: "/assets/images/bgm-solutions/partner6.svg", alt: "Denon" },  
-  { src: "/assets/images/bgm-solutions/partner7.svg", alt: "Shure" },
-  { src: "/assets/images/bgm-solutions/partner8.svg", alt: "Sonos" },
-  { src: "/assets/images/bgm-solutions/partner9.svg", alt: "Yamaha" },   
+  { src: "/assets/images/partners/bose.svg", alt: "Bose Professional", className: "h-auto max-h-[38px] max-w-full lg:max-h-[50px] 2xl:max-h-[73px]" },
+  { src: "/assets/images/partners/jbl-by-harman.webp", alt: "JBL", className: "h-auto max-h-[46px] max-w-full" },
+  { src: "/assets/images/partners/yamaha.svg", alt: "Yamaha", className: "h-auto max-h-[38px] max-w-full lg:max-h-[50px] 2xl:max-h-[73px]" },
+  { src: "/assets/images/partners/q-sys.webp", alt: "QSC Q-SYS", className: "h-auto max-h-[30px] max-w-full" },
+  { src: "/assets/images/partners/biamp.webp", alt: "Biamp", className: "h-auto max-h-[28px] max-w-full" },
+  { src: "/assets/images/partners/shure.svg", alt: "Shure", className: "h-auto max-h-[38px] max-w-full lg:max-h-[50px] 2xl:max-h-[73px]" },
 ];
 
 
@@ -246,14 +244,25 @@ export const partnerslogoData = [
 export const recomData = {
   backgroundImage: "/assets/images/bgm-solutions/ctabanner.jpeg",
   mobbanner: "/assets/images/bgm-solutions/mob-ctabanner.jpeg",
-  backgroundImageAlt: "Black wall-mounted background music speaker above a wooden reception desk in a bright lobby",
-  tag: "",
-  heading: "Start your BGM project with \n complete engineering support and \n custom design.",
-  highlightLast: 13,
+  imageAlt: "Black wall-mounted background music speaker above a wooden reception desk in a bright lobby",
+  altOnDesktop: true,
+  tag: "Get Started",
+  heading: "Start Your BGM Project with \n Engineering Support & Custom Design",
+  highlightLast: 5,
   description: "Talk to our technical specialists to align zone requirements, coverage needs, and installation schedules.",
-  points:["Site Walkthrough at No Cost","Existing Cabling Assessed for Reuse","Room Left for Future Upgrades","Extended Support through AMC"],
-  cta: "Book a consultation",
-  ctaHref: "/contact-it-services-dubai",
+  points: ["Site walkthrough at no cost", "Existing cabling assessed for reuse", "Room left for future upgrades", "Extended support through an AMC"],
+  // Enquiry form beside the text; same fields as the ending form on /wireless-presentation
+  form: {
+    title: "Request a Consultation",
+    submitText: "Submit request",
+    fields: [
+      { name: "name", label: "Name", type: "text" as const, required: true, autoComplete: "name", half: true },
+      { name: "company", label: "Company name", type: "text" as const, autoComplete: "organization", half: true },
+      { name: "email", label: "Email", type: "email" as const, required: true, autoComplete: "email", half: true },
+      { name: "phone", label: "Phone number", type: "tel" as const, required: true, autoComplete: "tel", half: true },
+      { name: "message", label: "Message", type: "textarea" as const, rows: 3 },
+    ],
+  },
 };
 
  
@@ -262,12 +271,12 @@ export const recomData = {
  
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Common Questions on BGM Solutions",
-  highlightLast: 6,
+  heading: "Frequently Asked Questions \n on BGM Solutions",
+  highlightLast: 3,
   faqData: [
   {
     question: "How many BGM zones does our building actually need?",
-    answer: "The total number of BGM zones is determined by how many areas require independent volume controls and distinct music sources. Small retail floors typically operate on two or three zones, whereas hotels may require ten or more. We confirm this count during our floor plan walkthrough to set the precise amplifier channel requirements for your background music & multi-zone audio solutions.",
+    answer: "The total number of BGM zones is determined by how many areas require independent volume controls and distinct music sources. Small retail floors typically operate on two or three zones, whereas hotels may require ten or more. We confirm the number during the site survey and set the amplifier channels for your background music and multi-zone audio solutions.",
   },
   {
     question: "Can a BGM system be installed in a building that is already trading?",
@@ -283,20 +292,20 @@ export const faqHeaderData = {
   },
   {
     question: "Will the BGM systems run over our existing office network?",
-    answer: "Yes, a background music system for office use typically runs over standard IT cabling alongside existing network traffic. We review switch capacity and PoE availability during the initial survey to set up required VLAN and QoS parameters. If your current network handles heavy data traffic, the audio distribution is separated into its own network segment.",
+    answer: "Yes, the audio signal and the controls of a background music system for office use can run over standard IT cabling. Speakers on a 100V line still need their own speaker cable. We check your switches and PoE during the survey, and give the audio its own network segment if traffic is heavy.",
     links: [{ text: "standard IT cabling", href: "/structured-cabling-company" }],
   },
   {
     question: "Which manufacturers do you work with?",
-    answer: "As an experienced background music provider, GS IT supplies reliable BGM systems from leading audio brands such as Bose, JBL, Yamaha, Shure and Sony. Selection depends on your specific acoustic needs and physical mounting space. Equipment choices are finalized only after the coverage design is fully approved.",
+    answer: "GS IT supplies BGM systems from audio brands such as Bose Professional, JBL, Yamaha, QSC and Biamp, with Shure for microphones. The choice depends on your acoustic needs and mounting space, and it is final once you approve the coverage design.",
   },
   {
     question: "How long does an installation usually take?",
     answer: "Single-zone installations are completed within a few days of hardware delivery. Larger multi-floor projects typically span several weeks to align with broader fit-out schedules. You receive a structured timetable once coverage plans are finalized, with every major milestone confirmed in advance.",
   },
   {
-    question: "What happens if a speaker or amplifier fails after a handover?",
-    answer: "Hardware issues fall under the standard manufacturer warranty. On-site labor and hardware replacement by our engineers are included for clients with an active GS IT AMC contract. Non-contract sites can request pay-as-you-go service calls, though remote monitoring is only provided under the AMC.",
+    question: "What happens if a speaker or amplifier fails after handover?",
+    answer: "Faulty equipment falls under the manufacturer's warranty. An active GS IT AMC contract adds on-site fixing, preventive visits and remote health checks, while replacement parts are quoted separately. Without a contract, you can still request a paid service call.",
     links: [{ text: "GS IT AMC contract", href: "/av-annual-maintenance-contract" }],
   },
   {
@@ -350,7 +359,7 @@ export const WifiServicesData = {
     image: "/assets/images/bgm-solutions/speaker4.jpeg",
     imageAlt: "Black pendant loudspeaker hanging from a suspended ceiling",
     title: "Pendant & Open-Ceiling Loudspeakers",
-    description: "Suspended hardware projects audio downward via high, open plenum structures.",
+    description: "Suspended speakers direct sound downward in spaces with high or exposed ceilings.",
   },
   {
     image: "/assets/images/bgm-solutions/speaker5.jpeg",
@@ -394,7 +403,7 @@ export const IndustriesHeaderData = {
   {
     icon: "Building",
     title: "Corporate Offices & IT Parks",
-    description: "Lobbies play ambient music while open desk spaces remain undisturbed.",
+    description: "Lobbies and cafeterias play ambient music, while office floors have their own low volume or stay silent.",
     href: "",
   },
   {
@@ -406,7 +415,7 @@ export const IndustriesHeaderData = {
   {
     icon: "Hospital",
     title: "Healthcare Facilities",
-    description: "Soft music calms waiting areas without bleeding into clinical rooms.",
+    description: "Soft music calms waiting areas and stays out of clinical rooms.",
     href: "",
   },
   {
@@ -418,7 +427,7 @@ export const IndustriesHeaderData = {
 ],
 industryCTA: {
   title: "Your Environment",
-  description: `Trusted by ${portfolioFormatted.clients}+ clients, we can adapt the BGM setups to your venue.`,
+  description: "Have a different type of venue? We can plan a BGM system for it.",
   href: "/contact-it-services-dubai",
 },
 };
@@ -437,7 +446,7 @@ export const postdevelopmentData = {
   {
     number: "02",
     title: "Zone & Coverage Design",
-    description: "Map speaker coordinates and zone boundaries directly onto floor CAD layouts.",
+    description: "Mark each speaker and zone on your floor plan, and share it for your approval.",
   },
   {
     number: "03",

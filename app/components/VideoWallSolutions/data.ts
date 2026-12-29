@@ -9,10 +9,10 @@ export const bannerData = {
   mobbanner: "/assets/images/videowall-solutions/mob-banner.jpeg", 
   backgroundImageAlt: "Hotel guest checking a phone in front of a lobby video wall showing weather and wayfinding information",
   points:[
-   { value: `${portfolioData.years}+ Years`, desc:"of AV & IT \n delivery across the UAE"},
-   { value: `0.7mm`, desc:"Fine pitch options for close viewing"},
-   { value: `24/7`, desc:"Panel grades rated for continuous use"},
-   { value: `4K/8K`, desc:"Playback driven by the processing layer "}
+   { value: `${portfolioData.years}+ years`, desc:"Delivering AV and IT projects across the UAE"},
+   { value: `0.7 mm`, desc:"Fine-pitch LED options for close viewing"},
+   { value: `24/7`, desc:"Panels rated for continuous use"},
+   { value: `4K/8K`, desc:"Playback through the wall processor"}
   ],
   buttons: [
     {
@@ -52,8 +52,8 @@ export const bannerData = {
   {
     type: "card",
     icon: "/assets/images/icons/usershield.svg",
-    title: "Same Engineers, End-to-End",
-    description: "The same engineers who survey your site mount the displays and configure the video processing systems.",
+    title: "One Point of Contact",
+    description: "You have one contact for the project, while our AV, cabling and network specialists each do their part.",
   },
   {
     type: "image",
@@ -70,8 +70,8 @@ export const bannerData = {
   {
     type: "card",
     icon: "HardDrive",
-    title: "Displays & Network with One Team",
-    description: "GS IT handles both display hardware and network routing, preventing vendor conflict across your setup.",
+    title: "Displays & Network Under One Contract",
+    description: "GS IT handles the display hardware and the network behind it, which avoids disputes between separate vendors.",
   },
   {
     type: "card",
@@ -171,9 +171,9 @@ const card = (n: string, title: string, description: string) => ({
 // "Technical Components": four tabs of photo cards (no links)
 export const componentsData = {
   tag: "Technical Components",
-  heading: "Display, Process and Control. \nOne Accountable Team.",
+  heading: "Displays, Processing & Control \nUnder One Contract",
   highlightLast: 3,
-  subhead: "The wall, the processing, the control and the infrastructure underneath, delivered end to end. No gaps between an AV vendor, a cabling contractor and your IT team.",
+  subhead: "GS IT supplies and connects the whole system, which saves you from coordinating separate AV, cabling and network suppliers.",
   cardData: [
     { id: "displays", label: "Displays", cards: [
       card("01", "Fine-Pitch LED", "Near gap-free picture with high brightness and wide viewing angles."),
@@ -194,8 +194,8 @@ export const componentsData = {
       card("12", "Saved Scenes", "One press sets the wall for each use."),
     ] },
     { id: "infrastructure", label: "Infrastructure", cards: [
-      card("13", "Structured Cabling", "TIA/EIA-standard cabling, Fluke tested."),
-      card("14", "Separate Wall Network", "Wall traffic kept apart from other AV networks through switching and routing."),
+      card("13", "Structured Cabling", "ANSI/TIA-standard cabling, Fluke tested."),
+      card("14", "Separate Wall Network", "Wall traffic kept off the office network through switching and routing."),
       card("15", "Power & UPS", "Clean, protected power for the wall and its rack."),
       card("16", "Mounting", "Rigid frames and brackets with front or rear service access."),
     ] },
@@ -212,7 +212,7 @@ export const howItWorksData = {
     { title: "Sources", text: "Cameras, dashboards, maps, media, video calls and laptops." },
     { title: "Processing", text: "A wall processor places any source in any window and saves the layout." },
     { title: "Outputs", text: "The video wall, operator screens and conferencing, run from one touch panel." },
-    { title: "Underneath", text: "Fluke-tested cabling and a wall network kept separate from other AV networks." },
+    { title: "Underneath", text: "Fluke-tested cabling and a wall network kept separate from the office network." },
   ],
   flow: {
     title: "How a video wall is wired",
@@ -225,9 +225,9 @@ export const howItWorksData = {
 
 const P = "/assets/images/partners";
 const C = "/assets/images/crisis-room-av-solutions";
-// "Authorized Partners & Certifications": brand groups, then the engineers' certification badges
+// "Technology Partners & Certifications": brand groups, then the engineers' certification badges
 export const partnersData = {
-  tag: "Authorized Partners & Certifications",
+  tag: "Technology Partners & Certifications",
   heading: "Proven Platforms. \nCertified Hands.",
   highlightLast: 2,
   subhead: "We specify from brands built for long hours and large formats, chosen for your room and your existing systems, and installed by trained engineers.",
@@ -263,23 +263,24 @@ export const partnersData = {
 // "Deployment Procedure": six stages, two of them gated on your approval
 export const deploymentData = {
   tag: "Deployment Procedure",
-  heading: "Six Stages. \nTwo Approvals. One Team.",
+  heading: "Your Approval Before Ordering \n& Again at Handover",
   highlightLast: 4,
-  subhead: "You approve the design and see the device before anything is ordered, and you approve the wall after commissioning.",
+  subhead: "You approve the design and see the display before anything is ordered, and you approve the wall after commissioning.",
+  hideStageTotal: true, // "Stage 01" instead of "Stage 01 of 06"
   labels: { list: "What happens", you: "Your involvement", out: "Output of this stage", time: "Typical duration" },
   nav: { prev: "← Previous", next: "Next stage →" },
   stages: [
     { title: "Assess", summary: "Room, sources and content", lead: "We start with the room, the content and the people who watch the wall. Everything that follows is sized to what we find here.",
       list: ["Room dimensions, seating and viewing distances measured", "Sources that must reach the wall listed", "Existing displays, cabling and network reviewed", "Power and wall structure conditions checked", "Operators and remote participants identified"],
       you: "A walkthrough with your operations, facilities and IT contacts", out: "Assessment report and a scoped recommendation", time: "Usually one or two site visits" },
-    { title: "Design & Demo", gate: "Your approval", summary: "Layouts, signal flow, on-site demo", lead: "You see what will be built, and the device itself, before anything is ordered.",
+    { title: "Design & Demo", gate: "Your approval", summary: "Layouts, signal flow, on-site demo", lead: "We turn the assessment into a design and show you the display at your site.",
       list: ["Wall size and pixel pitch set from the viewing distance", "Layouts drafted for each use", "Signal flow and system schematic issued", "On-site device demo at your premises", "Network, power and mounting agreed with IT and fit-out teams"],
-      you: "Review the design, see the demo and approve. Nothing is ordered until you agree.", out: "Approved design pack and final bill of materials", time: "Moves at the pace of design approvals" },
+      you: "Review the design, see the demo and approve both.", out: "Approved design pack and final bill of materials", time: "Moves at the pace of design approvals" },
     { title: "Build & Program", summary: "Rack built and tested off site", lead: "The rack is built, wired and programmed in our workshop, so faults are found there, not in your room.",
       list: ["Equipment ordered against the approved bill of materials", "Rack assembled, wired and labeled off site", "Devices powered up and firmware updated", "Control code and saved scenes written", "Bench test of every source and output"],
       you: "None needed. We share progress and delivery dates.", out: "Tested rack, ready for site", time: "Depends on equipment lead times" },
     { title: "Integrate", summary: "Install the wall, connect sources", lead: "We install alongside your fit-out contractors and connect the wall to the systems you already run.",
-      list: ["Cabling run and certified to TIA/EIA standards", "Wall frame and display tiles mounted and aligned", "Pre-built rack and control positions installed", "Cameras, dashboards and other sources connected", "Wall network kept separate from other AV networks through switching and routing"],
+      list: ["Cabling run and certified to ANSI/TIA standards", "Wall frame and display tiles mounted and aligned", "Pre-built rack and control positions installed", "Cameras, dashboards and other sources connected", "Wall network separated from the office network through switching and routing"],
       you: "Site access and coordination with your IT team", out: "All hardware installed and connected", time: "Depends on wall size" },
     { title: "Commission", summary: "Calibrate, tune and test", lead: "This is where the wall is tuned and proven, source by source and layout by layout.",
       list: ["Brightness and color calibrated across tiles", "Every layout checked against the approved design", "Conferencing tested on your chosen platforms", "Failover and power behavior tested", "Scenes refined with your operators"],
@@ -300,13 +301,13 @@ export const problemsData = {
   problemLabel: "Common problems",
   solutionLabel: "How we solve them",
   rows: [
-    row("Poor Visibility From Certain Angles", "Some seats see washed-out color, glare or a dim picture because of the viewing angle, room lighting or wall height.", "Eye", "Viewing Angles Checked First", "We review seating positions, lighting and wall height at design stage, then show you the display on site before you commit."),
-    row("Visible Seams and Mismatched Tiles", "Tiles differ in color or brightness, or bezel lines cut across faces and small text.", "LayoutGrid", "Calibrated Across Tiles", "Brightness and color are calibrated across the wall at commissioning, and the right display type is chosen for your content."),
-    row("Sources Do Not Show Up", "The wall works with a laptop, but not the cameras, dashboards or video calls the team actually needs.", "Cable", "Every Source Planned In", "We list every source in the assessment, test it on the processor and integrate it before handover."),
-    row("Video Traffic Slows the Network", "Streams from many sources load the office network and slow down other systems.", "Network", "Separate Wall Network", "The wall network is kept apart from other AV networks through switching and routing, agreed with your IT team."),
-    row("Difficult for End Users to Operate", "Routing sources and changing layouts needs a technician, so the wall sits unused when the specialist is away.", "TabletSmartphone", "Simple Control, Built for Your Team", "A touch panel with saved scenes, and where needed custom software from our Digital team integrated with the wall system, so staff use buttons they understand."),
-    row("Weak Mounting and Power", "A wall hung on the wrong frame, or fed by unprotected power, fails early or drifts out of alignment.", "PlugZap", "Infrastructure Designed First", "Power, containment, mounting structure and service access are agreed with your fit-out team before install."),
-    row("No Support After Handover", "A fault appears, and the vendor who installed the wall is hard to reach.", "LifeBuoy", "AV AMC With an SLA", "Preventive visits, remote monitoring and SLA-backed response from the team that built it."),
+    row("Poor visibility from certain angles", "Some seats see washed-out color, glare or a dim picture because of the viewing angle, room lighting or wall height.", "Eye", "Viewing angles checked first", "We review seating positions, lighting and wall height at design stage, then show you the display on site before you commit."),
+    row("Visible seams and mismatched tiles", "Tiles differ in color or brightness, or bezel lines cut across faces and small text.", "LayoutGrid", "Calibrated across tiles", "Brightness and color are calibrated across the wall at commissioning, and the right display type is chosen for your content."),
+    row("Sources do not show up", "The wall works with a laptop, but not the cameras, dashboards or video calls the team actually needs.", "Cable", "Every source planned in", "We list every source in the assessment, test it on the processor and integrate it before handover."),
+    row("Video traffic slows the network", "Streams from many sources load the office network and slow down other systems.", "Network", "Separate wall network", "The wall runs on its own network segment, kept apart from your office network and agreed with your IT team."),
+    row("Difficult for end users to operate", "Routing sources and changing layouts needs a technician, so the wall sits unused when the specialist is away.", "TabletSmartphone", "Simple control for your team", "A touch panel with saved scenes, and where needed custom software from our Digital team integrated with the wall system, so staff use buttons they understand."),
+    row("Weak mounting and power", "A wall hung on the wrong frame, or fed by unprotected power, fails early or drifts out of alignment.", "PlugZap", "Infrastructure designed first", "Power, containment, mounting structure and service access are agreed with your fit-out team before install."),
+    row("No support after handover", "A fault appears, and the vendor who installed the wall is hard to reach.", "LifeBuoy", "AV AMC with an SLA", "Preventive visits, remote health checks and SLA-backed response from GS IT."),
   ],
 };
 
@@ -333,9 +334,9 @@ export const whyData = {
     { title: "Sized to Your Room", description: "Pitch and wall size follow your viewing distance." },
     { title: "Existing Systems Integrated", description: "Your cameras and dashboards join without replacement." },
     { title: "Control Programmed by Us", description: "Our team writes your control code. Changes are fast." },
-    { title: "Demo Before You Commit", description: "See the device on site first. We order only after you agree." },
+    { title: "Demo Before You Commit", description: "See the display in your own space before you approve the design." },
     { title: "Content Support", description: "Our Digital team can build content for the wall." },
-    { title: "10-Minute Critical Response", description: "SLA-backed support for clients on an AMC." },
+    { title: "0–10 Minute Remote Response", description: "SLA-backed support for AMC clients during their support hours." },
   ],
 };
 
@@ -347,32 +348,32 @@ export const amcData = {
   subhead: "LED and LCD walls drift in brightness and color, and firmware ages. An AV AMC keeps the wall calibrated, updated and supported.",
   lead: {
     title: "Care that keeps the wall consistent.",
-    text: "Every visit ends with a written report: what was checked, what was fixed and what needs a decision. Clients on an AMC get a 10-minute critical response.",
-    kpis: [{ value: "10 min", label: "Critical response, AMC clients" }],
+    text: "Standard and Premium plans include a written report after each on-site visit. Clients on an AMC get a remote response within 10 minutes during support hours.",
+    kpis: [{ value: "0–10 min", label: "Remote response, AMC clients" }],
   },
   items: [
     { icon: "ListChecks", title: "Preventive Visits", text: "Tiles, power supplies and connections checked on schedule." },
-    { icon: "Activity", title: "Remote Monitoring", text: "Device faults flagged before your team finds them." },
+    { icon: "Activity", title: "Remote Health Checks", text: "Regular remote checks help us find device faults early." },
     { icon: "SunMedium", title: "Recalibration", text: "Brightness and color brought back into line across tiles." },
     { icon: "RefreshCw", title: "Firmware & Updates", text: "Controllers and panels kept current and stable." },
-    { icon: "LayoutDashboard", title: "Layout Changes", text: "New layouts and sources added as your needs change." },
-    { icon: "Clock", title: "SLA-Backed Response", text: "Engineers on call when the wall is in use." },
+    { icon: "LayoutDashboard", title: "Layout Changes", text: "Saved layouts adjusted as your needs change. New equipment is quoted separately." },
+    { icon: "Clock", title: "SLA-Backed Response", text: "On-site visits follow the priority of the fault and the response times in your plan." },
   ],
   cta: { title: "Already have a video wall?", text: "We can take over support of an existing installation, starting with a health check of what is there today.", button: "Ask about AV AMC", href: "/av-annual-maintenance-contract" },
 };
 
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Common Questions on \nVideo Wall Solutions",
-  highlightLast: 3,
+  heading: "Frequently Asked Questions \non Video Wall Solutions",
+  highlightLast: 4,
   faqData: [
     { question: "What is a video wall solution?", answer: "It combines a tiled display (LED or LCD), a processor that places sources on it, and a control system that runs it. Cabling, network and power sit underneath.", links: [{ text: "Cabling", href: "/structured-cabling-company" }] },
-    { question: "LED or LCD: which should we choose?", answer: "Fine-pitch LED gives a near gap-free picture and suits larger walls and closer viewing. Narrow-bezel LCD suits smaller walls and long hours. We recommend on your viewing distance, content and budget." },
+    { question: "LED or LCD: which should we choose?", answer: "Fine-pitch LED gives a near gap-free picture and suits larger walls and wide seating. It also works at close range with a fine enough pixel pitch, but costs more than LCD at small sizes. Narrow-bezel LCD suits smaller walls, long hours and operators who sit close, with thin lines between the tiles. We recommend one after checking your viewing distance, content and budget." },
     { question: "How big should the wall be?", answer: "It depends on how far the furthest viewer sits and how small the smallest detail is. We measure the room during the assessment and show the options in the design." },
     { question: "Can the wall show many sources at once?", answer: "Yes. A wall processor shows cameras, dashboards, maps and video calls together, in layouts you save for each use." },
     { question: "Can you integrate our existing systems?", answer: "Yes. We connect existing cameras, dashboards and conferencing platforms, so you do not replace what already works." },
     { question: "Can it be used for video calls?", answer: "Yes. Teams, Zoom or Webex can run on the wall, with cameras and microphones set up for the room.", links: [{ text: "Teams, Zoom or Webex", href: "/video-conferencing-solutions" }] },
-    { question: "Can we see the display before we buy?", answer: "Yes. We arrange an on-site device demo at your premises. Equipment is ordered only after you agree." },
+    { question: "Can we see the display before we buy?", answer: "Yes. We arrange a display demo at your premises. Equipment is ordered only after you agree." },
     { question: "Can the wall be expanded later?", answer: "Often, yes. We plan spare capacity into processing, cabling and control. Expansion depends on the display system chosen." },
     { question: "Does GS IT handle installation end to end?", answer: "Yes. We assess, design, install, integrate, commission and train, then support the wall after handover under an AV AMC.", links: [{ text: "AV AMC", href: "/av-annual-maintenance-contract" }] },
     { question: "How do we start?", answer: "Book an assessment. Share your room, the sources you need on the wall and your existing infrastructure, and our team will recommend a design sized to your space." },
@@ -387,11 +388,23 @@ export const contactCtaData = {
   heading: "Start With the Room and the Content. \nWe'll Size the Wall Around Them.",
   highlightLast: 0,
   description: "Tell us where the wall goes, what it needs to show and who watches it. An engineer will assess your space and come back with a design, not a catalog quote.",
-  points: ["Free On-Site Assessment", "Existing Displays and Systems Reviewed for Reuse", "Wall Sized to Your Viewing Distance", "One Team from Design Through Support"],
-  cta: "Talk to an AV specialist",
-  ctaHref: "mailto:hello@gs-it.ae",
-  secondaryCta: "+971 4 578 6518",
-  secondaryCtaHref: "tel:+97145786518",
+  points: ["Free on-site assessment", "Existing displays and systems reviewed for reuse", "Wall sized to your viewing distance", "One contact from design to support"],
+  cta: "+971 4 578 6518",
+  ctaHref: "tel:+97145786518",
+  ctaOutline: true, // white button, as the phone number had before
+  ctaIcon: "Phone",
+  // Enquiry form beside the text; same fields as the ending forms on /wireless-presentation and /bgm-solutions
+  form: {
+    title: "Request a Consultation",
+    submitText: "Submit request",
+    fields: [
+      { name: "name", label: "Name", type: "text" as const, required: true, autoComplete: "name", half: true },
+      { name: "company", label: "Company name", type: "text" as const, autoComplete: "organization", half: true },
+      { name: "email", label: "Email", type: "email" as const, required: true, autoComplete: "email", half: true },
+      { name: "phone", label: "Phone number", type: "tel" as const, required: true, autoComplete: "tel", half: true },
+      { name: "message", label: "Message", type: "textarea" as const, rows: 3 },
+    ],
+  },
 };
 
 // "Related Services"
@@ -406,7 +419,7 @@ export const relatedData = {
     { image: `${C}/usecase6.jpeg`, title: "Boardroom AV", text: "Executive rooms with large-format displays and one-touch control.", href: "/boardroom-av-solutions" },
     { image: `${C}/usecase4.jpeg`, title: "Meeting Room Solutions", text: "The same simple control across your meeting rooms.", href: "/meeting-room-solutions" },
     { image: `${C}/usecase1.jpeg`, title: "Video Conferencing", text: "Reliable calls in every room that has a screen.", href: "/video-conferencing-solutions" },
-    { image: `${C}/usecase5.jpeg`, title: "Structured Cabling", text: "TIA/EIA-standard, Fluke-tested cabling to the rack.", href: "/structured-cabling-company" },
+    { image: `${C}/usecase5.jpeg`, title: "Structured Cabling", text: "ANSI/TIA-standard, Fluke-tested cabling to the rack.", href: "/structured-cabling-company" },
     { image: `${C}/usecase3.jpeg`, title: "IT AMC", text: "SLA-backed support for the network the wall depends on.", href: "/it-amc-dubai" },
   ],
 };

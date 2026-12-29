@@ -12,7 +12,7 @@ import Testimonials from "@/app/components/common/Testimonials";
 import WhyChooseUs from "@/app/components/common/AvSections/WhyChooseUs";
 import AmcSection from "@/app/components/common/AvSections/AmcSection";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
-import ContactCta from "@/app/components/common/Banner/FooterCta";
+import FooterCtaWithForm from "@/app/components/common/Banner/FooterCtaWithForm";
 import RelatedCards from "@/app/components/common/Sections/RelatedCards";
 import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
 import {
@@ -34,17 +34,17 @@ const Index = () => {
         <Components data={componentsData} gridcount="4" variant="defaultBorder" subtitleClass="max-w-[52ch]" />
       </div>
       <HowItWorks data={howItWorksData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
-      <PartnerGroups data={partnersData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
       <DeploymentStages data={deploymentData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
       <ProblemSolution data={problemsData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
       <Testimonials data={testimonialsData.review} header={reviewsHeader} />
       <WhyChooseUs data={whyData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
+      <PartnerGroups data={partnersData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
       <AmcSection data={amcData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
+      <RelatedCards data={relatedData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant="default" numberOfListLeft={5} />
       <div id="contact" className="scroll-mt-8">
-        <ContactCta data={contactCtaData} descclass="max-w-[56ch]" sectionspace="pt-[calc((100vw-32px)*0.806+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]" />
+        <FooterCtaWithForm data={contactCtaData} form={contactCtaData.form} mobileImageHeight={340} formKey="it_amc_footer_callback" floatingErrors tabletOverlay whiterForm descclass="max-w-[56ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]" />
       </div>
-      <RelatedCards data={relatedData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
     </>
   );
 };

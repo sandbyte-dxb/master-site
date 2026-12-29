@@ -191,6 +191,9 @@ export const FORM_REGISTRY: Record<FormKey, FormDefinition> = {
       if (path.includes("immersive-room")) return "Immersive room enquiry";
       if (path.includes("townhall")) return "Townhall enquiry";
       if (path.includes("wireless-presentation")) return "Wireless presentation enquiry";
+      if (path.includes("bgm-solutions")) return "BGM enquiry";
+      if (path.includes("video-wall-solutions")) return "Video wall enquiry";
+      if (path.includes("projection-mapping")) return "Projection mapping enquiry";
       return undefined;
     },
     summary: ["users", "roomType", "Timeline", "audience"],

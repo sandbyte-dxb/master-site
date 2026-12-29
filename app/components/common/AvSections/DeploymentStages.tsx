@@ -24,6 +24,7 @@ export interface DeploymentDataType {
   subhead: string;
   labels: { list: string; you: string; out: string; time: string };
   stages: Stage[];
+  hideStageTotal?: boolean; // opt-in: label reads "Stage 01" instead of "Stage 01 of 06" (default off)
   nav?: { prev: string; next: string }; // Previous / Next buttons under the panel
   after?: { title: string; text: string; button: string; href: string };
 }
@@ -135,7 +136,7 @@ export default function DeploymentStages({ data, variant, subtitleClass }: Props
           <div role="tabpanel" aria-live="polite" className="flex min-w-0 flex-col rounded-2xl bg-[#F6F6F6] p-[22px] md:p-9">
             <div className="mb-[26px] border-b border-[#D3D3D3] pb-[22px]">
               <span className="text-[14px] uppercase tracking-[0.06em] text-paragraph">
-                Stage {pad(cur + 1)} of {pad(stages.length)}
+                Stage {pad(cur + 1)}{data.hideStageTotal ? "" : ` of ${pad(stages.length)}`}
               </span>
               <h3 className="mt-1.5 text-[clamp(26px,2.4vw,34px)] font-normal leading-[1.2] tracking-[-0.01em] text-primary">{stage.title}</h3>
             </div>

@@ -48,7 +48,7 @@ export async function projectionMappingMetadata(): Promise<Metadata> {
 }
 
 // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at
-// the shared ProfessionalService). Offers: the visible "Dynamic Surface Projection & Mapping Services" cards.
+// the shared ProfessionalService). Offers: the visible "Projection Mapping Services for Buildings, Rooms & Objects" cards.
 export const projectionMappingService = serviceSchema({
   path: PATH,
   name: "Projection Mapping Services in Dubai",
