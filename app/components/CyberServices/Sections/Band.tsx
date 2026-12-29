@@ -19,7 +19,7 @@ export default function Band({ id, head, note, noteLinks, children }: { id?: str
 // links: phrases in the note that link to another page (underlined, blue)
 export function Note({ text, links }: { text: string; links?: Links }) {
   return (
-    <p className="mt-6 text-[14px] leading-[1.55] text-paragraph/85">
+    <p className="mt-6 text-18 text-paragraph/85">
       {links ? <Linked value={{ text, links }} className="text-primary underline underline-offset-[3px] hover:no-underline" /> : text}
     </p>
   );
