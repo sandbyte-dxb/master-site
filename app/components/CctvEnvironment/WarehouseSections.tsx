@@ -49,11 +49,12 @@ const Tick = ({ className }: { className: string }) => (
   </svg>
 );
 
-export const WhBtn = ({ text, href, outline = false, onDark = false }: { text: string; href: string; outline?: boolean; onDark?: boolean }) =>
+// hideUrl (optional): a same-page target renders as a button, so no address shows on hover
+export const WhBtn = ({ text, href, hideUrl, outline = false, onDark = false }: { text: string; href: string; hideUrl?: boolean; outline?: boolean; onDark?: boolean }) =>
   outline ? (
-    <CustomButton text={text} href={href} icon="ArrowRight" bgButton="bg-white" dark={false} hoverBg="bg-[#fafafa]" className={onDark ? "!border-white" : ""} />
+    <CustomButton text={text} href={href} hideUrl={hideUrl} icon="ArrowRight" bgButton="bg-white" dark={false} hoverBg="bg-[#fafafa]" className={onDark ? "!border-white" : ""} />
   ) : (
-    <CustomButton text={text} href={href} icon="ArrowRight" bgButton="bg-primary" dark />
+    <CustomButton text={text} href={href} hideUrl={hideUrl} icon="ArrowRight" bgButton="bg-primary" dark />
   );
 
 const NoteView = ({ note }: { note: Note }) => (
@@ -67,7 +68,7 @@ const NoteView = ({ note }: { note: Note }) => (
 
 const RowView = ({ row }: { row: Row }) => (
   <div className="mt-52 flex flex-col items-start gap-4 md:flex-row md:items-center md:gap-6">
-    {row.button && <WhBtn text={row.button.text} href={row.button.href} />}
+    {row.button && <WhBtn text={row.button.text} href={row.button.href} hideUrl={row.button.hideUrl} />}
     <p className="text-[16px] leading-[1.5] text-paragraph min-[1680px]:text-[18px]">
       <Linked value={row.text} />
     </p>
@@ -330,7 +331,7 @@ export function Steps({ data }: { data: StepsSection }) {
         </div>
         <div className="flex flex-wrap gap-4 lg:shrink-0 lg:flex-nowrap">
           {data.cta.buttons.map((b, i) => (
-            <WhBtn key={b.href} text={b.text} href={b.href} outline={i > 0} />
+            <WhBtn key={b.href} text={b.text} href={b.href} hideUrl={b.hideUrl} outline={i > 0} />
           ))}
         </div>
       </div>

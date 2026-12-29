@@ -15,18 +15,20 @@ export const data: EnvPageContent = {
     "mobbanner": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-mob-banner.jpeg",
     "buttons": [
       {
-        "text": "Request a Warehouse Site Survey",
+        "text": "View camera plan",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#wh-quote"
+        "href": "#wh-coverage",
+        "hideUrl": true
       },
       {
-        "text": "Call {phone}",
+        "text": "Book a site survey",
         "icon": "",
         "bgButton": "bg-white",
         "dark": false,
-        "href": "{phone_href}"
+        "href": "#wh-quote",
+        "hideUrl": true
       }
     ],
     "points": [
@@ -36,7 +38,7 @@ export const data: EnvPageContent = {
       },
       {
         "value": "Gate to racking aisle",
-        "desc": "Every warehouse zone covered"
+        "desc": "Camera plan for each zone"
       },
       {
         "value": "24/7 support",
@@ -44,7 +46,7 @@ export const data: EnvPageContent = {
       },
       {
         "value": "{years}+ years",
-        "desc": "IT & security systems in Dubai"
+        "desc": "IT and security systems in the UAE"
       }
     ]
   },
@@ -62,8 +64,8 @@ export const data: EnvPageContent = {
       "id": "wh-services",
       "head": {
         "tag": "Our services",
-        "heading": "Our Warehouse CCTV\n Services",
-        "highlightLast": 1,
+        "heading": "Warehouse CCTV Services\n for Storage & Logistics Sites",
+        "highlightLast": 5,
         "intro": {
           "text": "One team surveys, installs and supports your warehouse CCTV, so stock discrepancies, dispatch disputes and incidents can be traced to clear footage."
         }
@@ -73,7 +75,7 @@ export const data: EnvPageContent = {
           "icon": "<path d=\"M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z\"/><path d=\"M9 4v14M15 6v14\"/>",
           "title": "Site Survey & Camera Plan",
           "text": {
-            "text": "We walk your gate, yard, bays and aisles, measure heights and cable runs, and mark every camera on your layout."
+            "text": "We visit the site to check the lighting, stock areas and working hours, and show the camera positions on your floor plan."
           },
           "outcome": {
             "text": "You get: a camera plan showing what each camera will see."
@@ -133,9 +135,9 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z\"/>",
-          "title": "Maintenance after Handover",
+          "title": "Maintenance After Handover",
           "text": {
-            "text": "Quarterly preventive visits, cleaning and fault repairs, backed by 24/7 remote technicians for troubleshooting and emergency response."
+            "text": "Quarterly preventive visits, cleaning and fault repairs, backed by 24/7 remote technicians for fault checks."
           },
           "outcome": {
             "text": "You get: the annual maintenance contract that SIRA requires for regulated warehouses.",
@@ -288,13 +290,13 @@ export const data: EnvPageContent = {
         "heading": "New Warehouse or\n Existing System?",
         "highlightLast": 2,
         "intro": {
-          "text": "Tell us where you are. The plan, timing and quote follow from it."
+          "text": "The plan, schedule and quote depend on whether the building is new or already has cameras."
         }
       },
       "cards": [
         {
           "label": "New build or fit-out",
-          "title": "Starting from scratch",
+          "title": "Cameras Planned With the Fit-Out",
           "items": [
             "Camera plan agreed with your racking layout",
             "Cabling routed before racking is installed",
@@ -304,9 +306,9 @@ export const data: EnvPageContent = {
         },
         {
           "label": "Existing system",
-          "title": "Cameras already in place",
+          "title": "Cameras Already in Place",
           "items": [
-            "Check of cameras, recorder, storage & cabling",
+            "Check of cameras, recorder, storage and cabling",
             "Good cabling and cameras kept",
             "Blind spots covered, analog cameras replaced",
             "Work scheduled with you to limit disruption"
@@ -317,7 +319,8 @@ export const data: EnvPageContent = {
       "row": {
         "button": {
           "text": "Book a Site Survey",
-          "href": "#wh-quote"
+          "href": "#wh-quote",
+          "hideUrl": true
         },
         "text": {
           "text": "Send your floor plan and we’ll mark up the camera positions."
@@ -343,8 +346,8 @@ export const data: EnvPageContent = {
             "width": 84,
             "height": 84
           },
-          "title": "Does your warehouse need",
-          "highlight": "SIRA approval?",
+          "title": "Does Your Warehouse Need",
+          "highlight": "SIRA Approval?",
           "chips": [
             "General warehouses",
             "Warehouse compounds",
@@ -354,7 +357,7 @@ export const data: EnvPageContent = {
             "Air cargo"
           ],
           "text": {
-            "text": "Regulated sites keep recordings for at least 31 days, and self-storage facilities for 90 days. A small storeroom inside an office or shop follows the main premises."
+            "text": "The retention period is at least 31 days, or 90 days for self-storage. We check the rules for your license activity before the design starts."
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
@@ -368,7 +371,7 @@ export const data: EnvPageContent = {
             "width": 95,
             "height": 84
           },
-          "title": "Keep it recording after handover",
+          "title": "Keep Your Cameras Recording After Handover",
           "text": {
             "text": "Dust, heat and forklifts take their toll on cameras. Our CCTV annual maintenance contract covers preventive visits, cleaning, recording checks and repairs."
           },
@@ -461,15 +464,15 @@ export const data: EnvPageContent = {
       },
       "steps": [
         {
-          "title": "Site survey",
+          "title": "Site Survey",
           "text": {
             "text": "We walk the gate, yard, bays and aisles, measure racking heights and cable runs, and check any existing system."
           }
         },
         {
-          "title": "Camera plan & quote",
+          "title": "Camera Plan & Quote",
           "text": {
-            "text": "You see every camera on your layout, what it will show and an itemized quotation before work starts."
+            "text": "You see the position and view of all cameras, with an itemized quotation. For a regulated warehouse, SIRA approves the plan before installation."
           }
         },
         {
@@ -479,7 +482,7 @@ export const data: EnvPageContent = {
           }
         },
         {
-          "title": "Configure & test",
+          "title": "Configuration & Testing",
           "text": {
             "text": "We set angles, recording schedules, retention and remote viewing, then test every camera."
           }
@@ -497,7 +500,8 @@ export const data: EnvPageContent = {
         "buttons": [
           {
             "text": "Request a Site Survey",
-            "href": "#wh-quote"
+            "href": "#wh-quote",
+            "hideUrl": true
           },
           {
             "text": "Call {phone}",
@@ -525,7 +529,7 @@ export const data: EnvPageContent = {
             "width": 88,
             "height": 68
           },
-          "title": "Camera plan before the price",
+          "title": "Camera Plan Before the Price",
           "text": {
             "text": "See where every camera goes and what it covers before you approve the quote."
           }
@@ -536,9 +540,9 @@ export const data: EnvPageContent = {
             "width": 107,
             "height": 68
           },
-          "title": "Scalable as you grow",
+          "title": "Room to Add More Cameras",
           "text": {
-            "text": "Start with what you need now. Add cameras, thermal imaging or LPR later, and keep the parts that still work on every upgrade."
+            "text": "Start with what you need now. Add cameras, thermal imaging or ANPR later and reuse the equipment you already have where it still meets the need."
           }
         },
         {
@@ -547,7 +551,7 @@ export const data: EnvPageContent = {
             "width": 93,
             "height": 68
           },
-          "title": "One team for cabling, CCTV & integration",
+          "title": "One Team for Cabling, CCTV & Integration",
           "text": {
             "text": "Long runs, network cabinets and cameras are planned together, with warehouse cabling and access control for restricted areas from the same team.",
             "links": [
@@ -568,10 +572,37 @@ export const data: EnvPageContent = {
             "width": 92,
             "height": 68
           },
-          "title": "24/7 remote technicians",
+          "title": "24/7 Remote Technicians",
           "text": {
-            "text": "Round-the-clock support with remote troubleshooting and emergency response coordination when a camera or recorder fails."
+            "text": "Our technicians check a failed camera or recorder remotely at any hour and arrange a site visit when it is needed."
           }
+        }
+      ]
+    },
+    {
+      "type": "partners",
+      "id": "wh-partners",
+      "head": {
+        "tag": "Technology partners",
+        "heading": "CCTV Brands\n We Work With",
+        "highlightLast": 3
+      },
+      "logos": [
+        {
+          "src": "/assets/images/cctv-solutions/partners/dahua.svg",
+          "alt": "Dahua"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-hanwha-vision.svg",
+          "alt": "Hanwha Vision"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-axis.svg",
+          "alt": "Axis Communications"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/avigilon.svg",
+          "alt": "Avigilon"
         }
       ]
     },
@@ -580,8 +611,8 @@ export const data: EnvPageContent = {
       "id": "wh-related",
       "head": {
         "tag": "Related services",
-        "heading": "Related\n Services",
-        "highlightLast": 1,
+        "heading": "Cabling & CCTV\n for the Rest of Your Site",
+        "highlightLast": 6,
         "intro": {
           "text": "Other GS IT services that warehouse projects often need."
         }
@@ -591,28 +622,28 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-main1.jpg",
           "alt": "Technician fitting a dome CCTV camera",
-          "title": "All CCTV solutions",
+          "title": "All CCTV Solutions",
           "text": "Installation for every type of property in Dubai.",
           "href": "/cctv-solutions"
         },
         {
           "image": "/assets/images/cctv-env/warehouse-sv2-imgs-ss14.jpg",
           "alt": "Network cabinet with blue patch cables",
-          "title": "Warehouse cabling",
+          "title": "Warehouse Cabling",
           "text": "Long cable runs, zone cabinets and fiber links.",
           "href": "/warehouse-cabling"
         },
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss20.jpg",
           "alt": "Outdoor bullet CCTV camera on a pole",
-          "title": "Outdoor & perimeter CCTV",
+          "title": "Outdoor & Perimeter CCTV",
           "text": "Fences, gates and parking in heat and dust.",
           "href": "/outdoor-cctv-camera-setup-dubai"
         },
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss10.jpg",
           "alt": "Commercial office towers",
-          "title": "Commercial buildings",
+          "title": "Commercial Buildings",
           "text": "Lobbies, car parks and loading docks across floors.",
           "href": "/commercial-building-cctv-surveillance-system"
         }
@@ -621,8 +652,8 @@ export const data: EnvPageContent = {
   ],
   "faq": {
     "tag": "FAQs",
-    "heading": "Warehouse CCTV\n Questions",
-    "highlightLast": 1,
+    "heading": "Frequently Asked Questions\n on Warehouse CCTV Systems",
+    "highlightLast": 4,
     "subhead": "",
     "contact": true,
     "faqData": [
@@ -641,20 +672,26 @@ export const data: EnvPageContent = {
         ]
       },
       {
-        "question": "Can the cameras see in dark aisles & at night?",
+        "question": "Can the cameras see in dark aisles and at night?",
         "answer": "Yes. IR cameras record clear images in dark aisles and yards, and extra lighting can be added where detail matters, such as at dock doors. Thermal cameras detect people on unlit fence lines, but they cannot identify faces or read labels, so they are paired with standard cameras."
       },
       {
         "question": "How long is warehouse CCTV footage stored?",
-        "answer": "We size the recorder to the retention period you need. SIRA-regulated warehouses must keep recordings for at least 31 days, and self-storage facilities for 90 days. Retention depends on the number of cameras, resolution, frame rate and whether recording is continuous or motion-based, so storage is calculated for your system. Footage is kept on an on-site recorder, with cloud storage available for off-site backup and long-term archives."
+        "answer": "We size the recorder to the retention period you need. SIRA-regulated warehouses must keep recordings for at least 31 days, and self-storage facilities for 90 days. The storage size depends on the number of cameras, resolution, frame rate and recording mode, and we calculate it for your system. Footage is kept on an on-site recorder, with cloud storage available for off-site backup and long-term archives."
       },
       {
         "question": "Does my warehouse need SIRA approval?",
-        "answer": "General warehouses, warehouse compounds, hazardous and valuable-materials warehouses, tobacco warehouses, self-storage and air cargo warehouses fall under SIRA requirements. A small storeroom inside an office or shop follows the rules of the main premises. See our SIRA CCTV services for the approval process."
+        "answer": "In most cases, yes. SIRA requirements apply to general warehouses, warehouse compounds, hazardous and valuable-materials warehouses, tobacco warehouses, self-storage and air cargo warehouses. Your trade license activity decides which rules you follow. A small storeroom inside an office or shop follows the rules of the main premises. See our SIRA CCTV services for the approval process.",
+        "links": [
+          {
+            "text": "SIRA CCTV services",
+            "href": "/sira-approved-cctv-company-dubai"
+          }
+        ]
       },
       {
         "question": "Is SIRA remote connectivity mandatory for warehouse NOC approval?",
-        "answer": "Yes. Every regulated warehouse must connect its CCTV system to VideoGuard, SIRA’s remote monitoring platform, which verifies that cameras and recorders are working and triggers alerts if the system goes offline. SIRA will not issue an NOC until the connection is active. GS IT sets it up as part of every SIRA-approved installation."
+        "answer": "Yes. Every regulated warehouse must connect its CCTV system to VideoGuard, SIRA’s remote monitoring platform, which verifies that cameras and recorders are working and triggers alerts if the system goes offline. SIRA checks the connection during its audit, before it issues the Security System Certification, often called the SIRA NOC. GS IT sets up the connection as part of the project."
       },
       {
         "question": "Can you install CCTV without stopping warehouse operations?",
@@ -666,7 +703,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "Can your warehouse CCTV integrate with our WMS?",
-        "answer": "Yes. Our warehouse CCTV installations support API integration with warehouse management system (WMS) platforms, so live footage can be linked to stock movements for visual verification. Discrepancies are flagged automatically, which improves traceability across the warehouse."
+        "answer": "Yes. We can connect the cameras to warehouse management system (WMS) platforms that offer an API. Your team can open the footage of a stock movement and check what happened."
       },
       {
         "question": "How can CCTV analytics improve warehouse operations?",
@@ -674,7 +711,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "Can we view the cameras from the office or a phone?",
-        "answer": "Yes. We set up live and recorded viewing on office screens, computers and phones, with a separate login and permissions for each manager. Your existing internet connection is usually enough; larger systems may need a dedicated network for the cameras. Several warehouses can be viewed from one platform. Cameras sit on their own network segment (VLAN), with encrypted access and firmware kept up to date."
+        "answer": "Yes. We set up live and recorded viewing on office screens, computers and phones, with a separate login and permissions for each manager. Your existing internet connection is usually enough for remote viewing. Several warehouses can be viewed from one platform. The cameras run on a separate network with encrypted access, and SIRA-regulated sites need a network used only for security systems."
       },
       {
         "question": "What maintenance does warehouse CCTV need in dusty conditions?",
@@ -703,7 +740,7 @@ export const data: EnvPageContent = {
       }
     ],
     "help": {
-      "text": "Useful to include: warehouse area & racking height, number of gates & loading bays, whether SIRA applies, and any cameras already installed.",
+      "text": "Useful to include: warehouse area and racking height, number of gates and loading bays, whether SIRA applies, and any cameras already installed.",
       "links": [
         {
           "text": "Useful to include:"
@@ -739,7 +776,7 @@ export const data: EnvPageContent = {
       ],
       "messageLabel": "Tell us about your warehouse",
       "messagePlaceholder": "Warehouse in Al Quoz, 3 loading bays, 8 m racking, 16 old cameras…",
-      "submitText": "Request a Site Survey",
+      "submitText": "Submit request",
       "doneText": "Thanks. We have received your request and will be in touch shortly."
     }
   }
