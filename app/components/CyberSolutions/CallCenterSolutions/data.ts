@@ -1264,7 +1264,7 @@ export const callCenterSolutions: CyberSolutionContent = {
       },
     ],
     image:
-      "/assets/images/unified-communications/call-center-solutions-cta.webp",
+      "/assets/images/unified-communications/call-center-solutions-cta-v2.webp",
     imageAlt: "Contact center team members wearing headsets at their computers",
     contacts: CONTACTS,
     formId: "call-center-quote",
@@ -1284,9 +1284,11 @@ export const callCenterBanner: BannerData = {
   highlightLast: 5,
   description:
     "Connect customers with the right support, simplify call management, and give your teams the tools to deliver better service.",
-  backgroundImage: "/assets/images/call-center-solutions/banner.jpeg",
+  // Figma photo (1222px) on the right of the 1856×765 banner, white behind the copy
+  backgroundImage: "/assets/images/call-center-solutions/hero-banner.webp",
   backgroundImageAlt: "Contact center agent wearing a headset at a computer in an office",
-  mobbanner: "/assets/images/call-center-solutions/mob-banner.jpeg",
+  // Phones: the photo alone, no white part (JPEG, like the other mobile banners)
+  mobbanner: "/assets/images/call-center-solutions/mob-banner-v2.jpg",
   buttons: [
     {
       text: "Explore the solutions",
