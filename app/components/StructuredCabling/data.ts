@@ -282,8 +282,8 @@ export const contactSectionData: ContactSectionData = {
   heading: "Plan the Cabling Once & Build\n Everything Else on It.",
   highlightLast: 10,
   description:
-    "Send us your floor plan or describe the space. A GS IT engineer will survey it, count the points and send an itemized BOQ within 48 hours of the survey.",
-  points: ["Floor plan or floor area", "Desks, rooms and devices", "Wi-Fi, CCTV and access-control needs", "Fit-out timeline"],
+    "Tell us about your space and what you need to connect. A GS IT engineer will survey the site, count the points and send an itemized BOQ within 48 hours of the survey.",
+  points: ["Floor area and number of floors", "Desks, rooms and devices", "Wi-Fi, CCTV and access-control needs", "Fit-out timeline"],
   steps: [],
   phone: contactData.phone,
   phoneHref: contactData.phoneHref,

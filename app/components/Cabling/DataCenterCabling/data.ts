@@ -420,11 +420,11 @@ const contactData: ContactSectionData = {
   tag: "Request a survey",
   heading: "Tell Us About Your Data Room.\nWe Will Plan Every Link.",
   description:
-    "A rack layout helps, but it is not required. A few details are enough to get started.",
+    "A few details about your racks are enough to get started.",
   steps: [
     [
       "We Review Your Requirement",
-      "An engineer looks at your details, rack layout and any drawings.",
+      "An engineer looks at your room type, rack count and timeline.",
     ],
     [
       "Site Survey",

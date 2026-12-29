@@ -351,7 +351,7 @@ export const contactData = {
   imageAlt: "Gloved hand feeding a yellow optical fiber into a blue splice-on connector",
   tag: "Request fiber work",
   heading: "Tell Us About Your Fiber.\nWe Will Splice and Test It.",
-  description: "A route description or drawing helps, but it is not required.",
+  description: "A short description of the route is enough to get started.",
   steps: [
     ["We Review Your Details", "An engineer checks the route, fiber type and number of fibers."],
     ["Site Survey", "We inspect the route, splice points and existing panels."],

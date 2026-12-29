@@ -185,9 +185,9 @@ const contactData: ContactSectionData = {
   imageAlt: "Warehouse cabling site survey",
   tag: "Request a Site Survey",
   heading: "Tell Us About Your Warehouse.\nWe Will Plan Every Zone.",
-  description: "A floor plan or racking layout helps, but it is not required. A few details are enough to get started.",
+  description: "A few details about the building are enough to get started.",
   steps: [
-    ["We Review Your Requirement", "An engineer looks at your details and any plans you share."],
+    ["We Review Your Requirement", "An engineer looks at your floor area, timeline and the zones you need cabled."],
     ["Site Survey", "We check racking, roof height, docks, cold rooms and the yard."],
     ["Itemized Quotation", "You receive a quote by zone and a proposed program."],
   ],

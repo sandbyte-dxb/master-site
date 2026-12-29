@@ -79,7 +79,7 @@ const explainer = {
   } satisfies SectionHeaderData,
   image: audioVideoCablingAssets.explainer,
   imageMobile: audioVideoCablingAssets.explainerMobile,
-  imageAlt: "Cat6A and HDMI cables terminated behind a meeting room display",
+  imageAlt: "White and red RCA audio plugs connected to the rear panel of an AV device",
   desktopAlt: true,
   paragraphs: [
     "Audio video cabling is the cable, containment and termination that carries video, sound, control and power between displays, cameras, microphones, speakers and the AV rack. Most of it is now Cat6A inside walls and ceilings; HDMI and USB cover only the last few meters.",
@@ -458,7 +458,7 @@ const relatedServices = {
       title: "AV Cabling",
       description: "Every run between the AV devices and the rack",
       image: audioVideoCablingAssets.relatedServices,
-      imageAlt: "Cat6A AV cable terminated on a labeled rack patch panel",
+      imageAlt: "White and red RCA audio plugs in front of the audio and HDMI ports of an AV device",
       href: "/audio-video-cabling",
     },
     {
@@ -589,17 +589,17 @@ const faq = {
 const contact: ContactSectionData = {
   image: audioVideoCablingAssets.contact,
   mobileImage: audioVideoCablingAssets.contactMobile,
-  imageAlt: "Meeting room AV cable routes being planned on a room layout",
+  imageAlt: "Audio cables plugged into a sound mixer",
   tag: "Start with the room",
-  heading: "Send Us the Room Layout.\nWe Will Plan Every AV Run.",
+  heading: "Tell Us About Your Space.\nWe Will Plan Every AV Run.",
   // ContactSection colors exactly the last N words: 6 keeps the second line blue, as on the live page.
   highlightLast: 6,
   description:
-    "New fit-out, extra rooms or a room that keeps failing: share what you have and we will come back with a cabling plan and an itemized quote.",
+    "New fit-out, extra rooms or a room that keeps failing: describe the job and we will come back with a cabling plan and an itemized quote.",
   // ContactSection fills its points row by row, so they are listed in reading order:
-  // layout | positions, rack | fit-out (the same order the live page shows).
+  // rooms | positions, rack | fit-out (the same order the live page shows).
   points: [
-    "Room layout or AV schematic",
+    "Number of rooms and their sizes",
     "Display, camera and speaker positions",
     "AV rack or credenza location",
     "Fit-out stage and target dates",

@@ -585,9 +585,9 @@ const contact: ContactSectionData = {
   // ContactSection colors exactly the last N words: 5 keeps the second line blue, as on the live page.
   highlightLast: 5,
   description:
-    "Tell us whether this is a new installation, an upgrade or additional AP cabling. If available, have your floor plan, approximate access-point count and project timeline ready for the first discussion.",
+    "Tell us whether this is a new installation, an upgrade or additional AP cabling. Add any of the details below that you have.",
   points: [
-    "Floor plan and number of floors",
+    "Floor area and number of floors",
     "Network-room locations",
     "Approximate access-point count",
     "Ceiling access and project timeline",
