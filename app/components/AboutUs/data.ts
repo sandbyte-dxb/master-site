@@ -6,14 +6,15 @@ export const aboutIntroData = {
   highlightLast: 2,
   subhead:
     "From designing your infrastructure to securing it and keeping it running, GS IT handles every technology need UAE businesses have with a single accountable team built to see it through.",
-  services: ["Infrastructure.", "Security.", "Cloud. AV."],
-  badge: { icon: "ShieldCheck", text: "SIRA Approved Vendor" },
+ 
   button: {
-    text: "Discover our Story",
-    icon: "ArrowRight",
+    text: "Meet Our Team",
+    icon: "ArrowDown",
     bgButton: "bg-primary",
     dark: true,
-    href: "/about-us",
+    href: "#our-people",
+    hoverScroll: true,
+    hideUrl: true,
   },
   // employee-001.png ... employee-114.png in /public/assets/images/about/employees/.
   // The first 12 keep the design's order; the rest follow, and the collage scrolls up through all of them.
@@ -33,8 +34,8 @@ export const drivesData = {
   items: [
     { icon: "Lock", title: "Secure by Design", description: "Security is our first priority; built into every single technology layer we deploy." },
     { icon: "Zap", title: "Responsive & Reliable", description: "Fast support with strict SLAs, clear escalation, and defined response times." },
-    { icon: "Handshake", title: "One Accountable Partner", description: "Trade chaotic, constant repair bills for a transparent, monthly rate." },
-    { icon: "TrendingUp", title: "Focused on Business Outcomes", description: "Over 150 specialists, from 24/7 helpdesk to dedicated engineers." },
+    { icon: "Handshake", title: "One Accountable Partner", description: "One team designs, installs and supports your systems, so you always know who is responsible." },
+    { icon: "TrendingUp", title: "Focused on Business Outcomes", description: "We start with what your business needs to achieve, then recommend the technology that supports it." },
   ],
 };
 
@@ -53,9 +54,9 @@ export const valuesData = {
   heading: "Our Values",
   highlightLast: 1,
   items: [
-    { icon: "LaptopMinimalCheck", title: "Comprehensive AMC", description: "We recommend what your business actually needs after proper site assessments." },
-    { icon: "Star", title: "Proactive", description: "Our team resolves system issues before they can impact your daily business operations." },
-    { icon: "Target", title: "Precise", description: "Every implementation is executed to your exact needs and specifications without error." },
+    { icon: "LaptopMinimalCheck", title: "Honest", description: "We recommend what your business actually needs after proper site assessments." },
+    { icon: "Star", title: "Proactive", description: "Our team monitors and maintains your systems to catch issues early and reduce disruption." },
+    { icon: "Target", title: "Precise", description: "Every implementation is planned around your needs and tested before handover." },
     { icon: "HeartHandshake", title: "Transparent", description: "All project scopes, timelines, and expenses are fully finalized prior to signing contracts." },
     { icon: "ShieldUser", title: "Responsible", description: "Our engineers own accountability for your system from the initial scope through support." },
     { icon: "SearchCheck", title: "Committed", description: "We focus on building long-term corporate partnerships through reliable project delivery." },
@@ -77,8 +78,8 @@ export const teamData = {
   ],
   stats: [
     { value: "150+", desc: "Specialists across IT, cloud, security & AV, including 100+ certified engineers" },
-    { value: "24/7", desc: "Remote helpdesk always-on-support" },
-    { value: "L1–L3", desc: "Tiered engineers with right expertise" },
+    { value: "24/7", desc: "Always-on remote helpdesk" },
+    { value: "L1–L3", desc: "Engineers at every support level" },
     { value: "UAE", desc: "Compliance-aligned with SIRA, TDRA & more" },
   ],
 };
@@ -125,7 +126,7 @@ export const clientsData = {
   stats: [
     { value: "98%", label: "of clients stay with us" },
     { value: "4.8/5", label: "Google rating", icon: "/assets/images/about/google.svg" },
-    { value: `${portfolioData.years}+ years`, label: "of clients stay with us" },
+    { value: `${portfolioData.years}+ years`, label: "serving UAE businesses" },
   ],
   logos: [
     { src: "/assets/images/about/dubai-municipality.svg", alt: "Dubai Municipality", width: 190, height: 107 },

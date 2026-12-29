@@ -27,7 +27,7 @@ export default function OurTeam({ data, variant = "default" }: OurTeamProps) {
   const [thumbs, setThumbs] = useState<SwiperClass | null>(null);
 
   return (
-    <section className="bg-white py-82 rounded-2xl">
+    <section id="our-people" className="scroll-mt-4 bg-white py-82 rounded-2xl">
       <div className="container">
         <SectionHeader
           data={data}

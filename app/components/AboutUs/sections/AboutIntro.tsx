@@ -12,9 +12,7 @@ export interface AboutIntroData {
   tag: string;
   heading: string;
   highlightLast: number;
-  subhead: string;
-  services: string[];
-  badge: { icon: string; text: string };
+  subhead: string; 
   button: {
     text: string;
     icon: string;
@@ -22,6 +20,7 @@ export interface AboutIntroData {
     dark: boolean;
     href: string;
     hoverScroll?: boolean;
+    hideUrl?: boolean;
   };
   team: string[];
 }
@@ -107,22 +106,7 @@ export default function AboutIntro({ data }: AboutIntroProps) {
                       {data.subhead}
                       </p>
                </div>
-            <div className="mt-6  flex flex-wrap items-center gap-x-6 gap-y-3">
-              <ul className="flex flex-wrap gap-x-4 gap-y-1">
-                {data.services.map((service) => (
-                  <li key={service} className="text-18-medium text-primary">
-                    {service}
-                  </li>
-                ))}
-              </ul>
-
-              <span className="hidden sm:block w-px self-stretch bg-[#D3D3D3]" aria-hidden="true" />
-
-              <p className="flex items-center gap-2 text-16 leading-4 font-semibold capitalize text-primary">
-                <LucideIcon name={data.badge.icon} className="w-6 h-6 shrink-0" strokeWidth={1.5} />
-                {data.badge.text}
-              </p>
-            </div>
+             
 
             <div className="mt-52 flex flex-col sm:flex-row">
               <CustomButton {...data.button} />

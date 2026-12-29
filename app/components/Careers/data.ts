@@ -1,11 +1,11 @@
-import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
+import { portfolioFormatted } from "@/app/components/common/data";
 
 // Fixed text for the careers pages. The jobs themselves come from the admin
 // Careers page (published jobs only), see app/lib/careers.ts.
 
 const IMG = "/assets/images/careers";
 
-export const CAREERS_EMAIL = "careers@globalsurf.ae";
+export const CAREERS_EMAIL = "careers@gs-it.ae";
 
 export const seo = {
   title: "Careers at GS IT | IT & AV Jobs in Dubai",
@@ -27,19 +27,12 @@ export const heroData = {
   imageAlt: "GS IT engineers at work in the Dubai office",
 };
 
-const NUMBER_WORDS = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten"];
-
-/** "Two roles in Dubai." from the number of published jobs. */
-export function openingsHeading(count: number) {
-  if (count === 0) return { heading: "Current openings. \n None open right now.", highlightLast: 4 };
-  const number = NUMBER_WORDS[count] ?? String(count);
-  return { heading: `Current openings. \n ${number} ${count === 1 ? "role" : "roles"} in Dubai.`, highlightLast: 4 };
-}
-
 export const openingsData = {
   tag: "Open roles",
+  heading: "Current openings at GS IT",
+  highlightLast: 2,
   subhead:
-    "Every role is based at our Dubai office. Open a role to read the full description and apply with your CV.",
+    "Browse our open positions by team. Open a role to read the full description and apply with your CV.",
   emptyText: "We have no openings right now, but we still read every CV we receive.",
 };
 
@@ -51,14 +44,26 @@ export const noRoleData = {
 
 export const whyData = {
   tag: "Why GS IT",
-  heading: "One team. \n Every layer of IT.",
-  highlightLast: 4,
-  subhead: `You'll work alongside ${portfolioFormatted.employees}+ specialists who design, install and support IT, AV, cloud and security systems for UAE businesses.`,
-  stats: [
-    { value: `${portfolioData.years}+`, unit: "Years", label: "years serving UAE businesses" },
-    { value: `${portfolioFormatted.employees}+`, label: "specialists across IT, AV, cloud and security" },
-    { value: `${portfolioFormatted.clients}+`, label: "clients, from single offices to government sites" },
-    { value: "98%", label: "client retention" },
+  heading: "Why build your career at GS IT",
+  highlightLast: 2,
+  subhead: "Work with specialists across IT, AV, cloud and security on projects for businesses throughout the UAE.",
+  cards: [
+    {
+      title: "Work Across Technologies",
+      text: "Our projects cover IT infrastructure, audio visual, cloud, cybersecurity and ELV, so you see how the systems fit together.",
+    },
+    {
+      title: "Learn from Specialists",
+      text: `You'll work alongside ${portfolioFormatted.employees}+ people with experience in design, installation, support and sales.`,
+    },
+    {
+      title: "Projects You Can See",
+      text: "From meeting rooms to full office networks, you'll help deliver systems that people use every day.",
+    },
+    {
+      title: "An Established Company",
+      text: `GS IT has worked in the UAE since 2013 and serves ${portfolioFormatted.clients}+ clients.`,
+    },
   ],
   image: `${IMG}/team.jpeg`,
   imageAlt: "Audience at a GS IT event",

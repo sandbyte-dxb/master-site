@@ -98,8 +98,8 @@ export const digitalsignageData = {
       titleLine2: "",
       description:
         "Commercial digital displays chosen for viewing distance, brightness and daily running hours.",
-      image: "/assets/images/digitalsignage/ds1.jpeg",
-      alt: "Colleagues preparing video content on a dual-monitor editing workstation",
+      image: "/assets/images/digitalsignage/digital-signage-display-screens.jpg",
+      alt: "Three portrait digital signage screens showing ads on a shopping mall wall",
       highlighted: true,
       url: "",
     },

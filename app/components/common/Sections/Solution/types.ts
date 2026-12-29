@@ -287,7 +287,7 @@ export type Section =
   // "Why GS IT" cards on a light tint, dark: the navy lead card (RoleCards; data protection pages)
   | (Base & { type: "roles"; items: (IconItem & { dark?: boolean })[] })
   // Brand logos in dashed tiles under a section heading, then optional partner page links (PartnerTiles); columns 2: optional, two wide tiles in one row at every width, for a pair of brands (BCDR page)
-  | (Base & { type: "partners"; columns?: 2 | 3; logos: PartnerTile[]; links?: { title: string; text: string; href: string }[] })
+  | (Base & { type: "partners"; columns?: 2 | 3 | 7; logos: PartnerTile[]; links?: { title: string; text: string; href: string }[] })
   // Numbered channel cards joined by a dashed line (FlowCards)
   | (Base & { type: "flow"; items: { icon: string; title: string; text: string }[] })
   // Photo link cards to related service pages (RelatedCards)
@@ -455,6 +455,9 @@ export interface CyberSolutionPage {
     narrowForm?: boolean; // optional: form card at most 542px wide, like the IT AMC page (BaaS)
     noImage?: boolean; // optional: photo layout on a plain white section, without the photo or its fade; default off
     steps?: { title: string; text: string }[];
+    stepsTitle?: string; // optional title above the steps (navy layout), e.g. "Helpful Details to Include:"
+    companyLabel?: string; // optional label of the Company field, e.g. "School or organization"
+    smallText?: string; // optional line beside the submit button, in place of "A GS IT {engineer} will review…"
     ticks?: string[]; // photo layout, opt-in: ticked points under the text, in place of numbered steps
     fields?: EnquiryField[]; // more fields after the select, e.g. hosting
     messageLabel?: string;

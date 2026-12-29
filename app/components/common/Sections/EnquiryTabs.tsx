@@ -393,6 +393,7 @@ export default function EnquiryTabs({
               ))}
             </h2>
             {dark.sub && <p className="text-18 !leading-[1.45] text-[#d3dcf0]">{dark.sub}</p>}
+            {data.stepsTitle && <p className="mt-2 text-18 font-medium text-white">{data.stepsTitle}</p>}
             {data.steps.length > 0 && (
             <ol className="mt-2 grid list-none gap-2.5 p-0 ">
               {data.steps.map((step, i) => (
@@ -661,7 +662,7 @@ export default function EnquiryTabs({
                 {CONTACT.filter((c) => !(data.personalContact && c.name === "company")).map((c) => (
                   <div key={c.name} className={`relative grid min-w-0 grid-cols-1 content-start gap-1.5 ${data.personalContact && c.name === "name" ? "sm:col-span-2" : ""}`}>
                     <label htmlFor={`${id}-${c.name}`} className={labelCls}>
-                      {data.personalContact && c.name === "email" ? "Email" : c.label}{c.name !== "company" && <span className="text-[#c41a1a]" aria-hidden="true"> *</span>}
+                      {data.personalContact && c.name === "email" ? "Email" : c.name === "company" ? (data.companyLabel ?? c.label) : c.label}{c.name !== "company" && <span className="text-[#c41a1a]" aria-hidden="true"> *</span>}
                     </label>
                     <input
                       ref={c.name === "name" ? nameRef : undefined}
