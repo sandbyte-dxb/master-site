@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import CustomButton from "@/app/components/common/CustomButton";
+import LogoSlider from "@/app/components/common/LogoSlider";
 import { Linked } from "@/app/components/common/TextLinks";
 import { AmcHead, Section } from "@/app/components/CctvAmc/Sections/parts";
 import CoveragePlan from "./CoveragePlan";
@@ -12,6 +13,7 @@ import type {
   EnvSection,
   FormatsSection,
   NeedsSection,
+  PartnersSection,
   PosCard,
   PositionsSection,
   ProcessSection,
@@ -419,6 +421,18 @@ function Related({ data }: { data: RelatedSection }) {
   );
 }
 
+/* ---------- Technology partners: logo strip, same boxes as on /cctv-solutions ---------- */
+function Partners({ data }: { data: PartnersSection }) {
+  return (
+    <Section id={data.id}>
+      <AmcHead data={data.head} />
+      <div className="mt-52">
+        <LogoSlider partnersData={data.logos} slidecount={5} imgheight="h-11 w-[163px] lg:h-[62px] lg:w-[229px] object-contain mx-auto" />
+      </div>
+    </Section>
+  );
+}
+
 /* ---------- Numbered checklist cards ---------- */
 function Checklist({ data }: { data: ChecklistSection }) {
   return (
@@ -513,6 +527,8 @@ export function EnvSectionView({ section }: { section: EnvSection }) {
       return <Why data={section} />;
     case "related":
       return <Related data={section} />;
+    case "partners":
+      return <Partners data={section} />;
     case "checklist":
       return <Checklist data={section} />;
     case "cameras":

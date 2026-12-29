@@ -95,11 +95,9 @@ export const footerData = {
     { logo: "/assets/images/gs-av.svg", alt: "GS.AV", href: "#" },
   ],
   legal: [
-    { label: "Legal Page", href: "/" },
     { label: "Privacy", href: "/" },
-    { label: "Modern Slavery Statement", href: "/" },
   ],
-  copyright: "©2026 GS.IT. All rights reserved",
+  copyright: "GS IT. All rights reserved", // the footer puts "©" and the current year in front
 };
 // data/headerData.ts
 export const headerData = {
@@ -108,7 +106,6 @@ export const headerData = {
   nav: [
     { label: "Solutions", href: "/", menu: "solutions" },
     { label: "Product & licensing", href: "/", menu: "products" },
-    { label: "Case studies", href: "/" },
     { label: "Company", href: "/", menu: "company" },
     { label: "Contact", href: "/contact-it-services-dubai" },
   ] as { label: string; href: string; menu?: "solutions" | "products" | "company" }[],

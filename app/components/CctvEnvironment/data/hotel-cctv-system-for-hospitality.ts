@@ -1,51 +1,9 @@
-import type { EnvPageData } from "../types";
-import { CANONICAL_SITE } from "@/app/components/common/site";
-import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
+import type { EnvPageContent } from "../types";
 
-// Schema IDs and URLs on the live domain
-const URL = `${CANONICAL_SITE}/hotel-cctv-system-for-hospitality`;
-const TITLE = "Hotel CCTV System in Dubai | Hospitality Security Cameras | GS IT";
-const DESCRIPTION =
-  "Hotel CCTV installation in Dubai for lobbies, entrances, parking and shared areas, with SIRA-compliant design, AI analytics and 24/7 support.";
-
+// Page content. The SEO (meta, OG, schema, Service) is in ../seo/hotel-cctv-system-for-hospitality.ts
 // Generated from the CCTV handoff page hotel-cctv-system-for-hospitality.html
-export const data: EnvPageData = {
+export const data: EnvPageContent = {
   slug: "/hotel-cctv-system-for-hospitality",
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    ogTitle: "Hotel & Hospitality CCTV in Dubai | SIRA-Ready Surveillance | GS IT",
-    ogDescription:
-      "Protect guests and property with discreet, SIRA-ready CCTV for hotels and resorts in Dubai, planned zone by zone around guest privacy.",
-    // Share image: app/(user)/hotel-cctv-system-for-hospitality/page.tsx takes it from the banner (mobile banner, real size and type, banner alt)
-    image: "/assets/images/cctv-hotel/hotel-cctv-system-dubai-hero.jpg",
-    imageWidth: 920,
-    imageHeight: 765,
-    imageAlt:
-      "Hotel reception desk in a bright lobby with a dome security camera on the wall",
-    crumb: "Hotel CCTV",
-  },
-  // Schema from the SEO handoff, each block printed as its own script by the page.
-  // The FAQPage questions follow the visible FAQ (envPageJsonLd in ../seo.ts).
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${URL}#faq`,
-      url: URL,
-    },
-    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
-    serviceSchema({
-      path: "/hotel-cctv-system-for-hospitality",
-      name: "Hotel and Hospitality CCTV Solutions in Dubai",
-      alternateName: "Hotel CCTV Systems",
-      serviceType: "Hotel CCTV Installation",
-      category: "ELV and Physical Security",
-      description:
-        "GS IT designs and installs SIRA-compliant hotel CCTV in Dubai for lobbies, entrances, parking, restaurants and back-of-house areas.",
-      audience: { audienceType: "Hotels and hospitality properties" },
-    }),
-  ],
   bannerOverlayHideFrom: 1450, // no fade over the banner photo from 1400px up
   banner: {
     crumbs: [
@@ -61,11 +19,11 @@ export const data: EnvPageData = {
         label: "Hotel CCTV",
       },
     ],
-    tag: "CCTV Solutions · Hotels & Hospitality",
+    tag: "Guest & Property Security · Dubai & UAE",
     heading: "Hotel & Hospitality CCTV\n Solutions in Dubai",
     highlightLast: 3,
     description:
-      "SIRA-approved hotel CCTV systems that protect guests and property while working quietly in the background, from parking and lobbies to restaurants and back-of-house.",
+      "GS IT designs and installs hotel CCTV across the UAE for lobbies, corridors, restaurants, parking and back-of-house areas. For hotels in Dubai, we plan the system to SIRA requirements.",
      
     backgroundImage:
       "/assets/images/cctv-hotel/hotel-cctv-system-dubai-hero.webp",
@@ -75,19 +33,20 @@ export const data: EnvPageData = {
       "Hotel reception desk in a bright lobby with a dome security camera on the wall",
     buttons: [
       {
-        text: "Get a Free Consultation",
+        text: "View camera zones",
         icon: "ArrowRight",
         bgButton: "bg-primary",
         dark: true,
-        href: "#ht-quote",
+        href: "#ht-coverage",
         hideUrl: true,
       },
       {
-        text: "Call {phone}",
+        text: "Book a site survey",
         icon: "",
         bgButton: "bg-white",
         dark: false,
-        href: "{phone_href}",
+        href: "#ht-quote",
+        hideUrl: true,
       },
     ],
     points: [
@@ -101,7 +60,7 @@ export const data: EnvPageData = {
       },
       {
         value: "1080p to 4K",
-        desc: "360° & low-light cameras",
+        desc: "360° and low-light cameras",
       },
       {
         value: "24/7 support",
@@ -136,9 +95,9 @@ export const data: EnvPageData = {
         },
         {
           icon: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>',
-          title: "Total Coverage Systems",
+          title: "Cameras & Installation",
           text: {
-            text: "360-degree, dome, bullet and fisheye cameras with 1080p to 4K imaging, so every public and staff area is covered.",
+            text: "Dome, bullet and fisheye cameras with 1080p to 4K images, placed to cover the public and staff areas in your plan.",
           },
           outcome: {
             text: "You get: cabling and cameras from one team.",
@@ -184,10 +143,10 @@ export const data: EnvPageData = {
           icon: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
           title: "Maintenance & 24/7 Support",
           text: {
-            text: "Onsite maintenance from our Dubai team and 24/7 technical support. SIRA also requires an active maintenance contract.",
+            text: "On-site maintenance from our Dubai team, with remote support at any time of day.",
           },
           outcome: {
-            text: "You get: an annual maintenance contract that keeps you compliant.",
+            text: "You get: the annual maintenance contract that SIRA requires for hotels.",
             links: [
               {
                 text: "annual maintenance contract",
@@ -234,7 +193,7 @@ export const data: EnvPageData = {
         {
           title: "Corridors & elevators",
           verb: "Observe",
-          text: "hallways and lifts, including the floor indicator, without looking into rooms.",
+          text: "hallways and elevators, including the floor number, without looking into rooms.",
         },
         {
           title: "Restaurant",
@@ -272,7 +231,7 @@ export const data: EnvPageData = {
           title: "Theft & Break-Ins",
           need: "Guest belongings, inventory and cash are all targets.",
           do: {
-            text: "24/7 monitoring of guest areas, stores and cash-handling zones.",
+            text: "Cameras record public areas, storerooms and cash desks day and night, which helps staff check a reported loss.",
           },
         },
         {
@@ -286,9 +245,9 @@ export const data: EnvPageData = {
         {
           icon: '<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/>',
           title: "Threats & Emergencies",
-          need: "Unattended packages, visible weapons, medical emergencies.",
+          need: "Unattended bags and medical emergencies in public areas.",
           do: {
-            text: "AI spots suspicious objects early, and real-time views help staff respond fast.",
+            text: "AI analytics can alert staff to an unattended object, and live views help them respond.",
           },
         },
         {
@@ -315,7 +274,7 @@ export const data: EnvPageData = {
       cards: [
         {
           label: "Covered",
-          title: ["Public &", "staff areas"],
+          title: ["Public &", "Staff Areas"],
           kind: "tick",
           items: [
             "Lobbies, entrances & reception",
@@ -326,7 +285,7 @@ export const data: EnvPageData = {
         },
         {
           label: "Never covered",
-          title: ["Private", "guest spaces"],
+          title: ["Private", "Guest Spaces"],
           kind: "cross",
           items: [
             "Guest rooms",
@@ -372,7 +331,7 @@ export const data: EnvPageData = {
           text: "CCTV on a shared hotel network",
         },
         {
-          text: "Cabling below Cat 6",
+          text: "Cabling below Cat6",
         },
         {
           text: "No active maintenance contract",
@@ -384,7 +343,7 @@ export const data: EnvPageData = {
           text: "Coded camera names instead of locations",
         },
         {
-          text: "Time and date not synced with SIRA systems",
+          text: "Recorder time and date not correct or not synced",
         },
         {
           text: "No footage extraction log",
@@ -420,14 +379,13 @@ export const data: EnvPageData = {
             width: 84,
             height: 84,
           },
-          title: ["Hotel CCTV is", "mandatory in Dubai"],
+          title: ["Hotel CCTV Is", "Mandatory in Dubai"],
           chips: [
             "Luxury hotels",
             "Tourist hotels",
-            "Administrative Resolution No. 13 of 2025",
           ],
           text: {
-            text: "The Preventive Systems Manual sets the minimum standard, and a SIRA NOC is needed before the building completion certificate is issued.",
+            text: "The 2025 Preventive Systems Manual (Administrative Resolution No. 13 of 2025) has a chapter for each of these hotel types. SIRA certifies the system after its audit.",
           },
           button: {
             text: "Explore  <uppercase>SIRA CCTV</uppercase> Services",
@@ -442,9 +400,9 @@ export const data: EnvPageData = {
             width: 95,
             height: 84,
           },
-          title: ["Keep your hotel compliant", "& recording"],
+          title: ["Keep Your Hotel System", "Compliant & Recording"],
           text: {
-            text: "SIRA requires an active maintenance contract. Ours covers scheduled visits, recording checks and repairs, with 24/7 support from our Dubai team.",
+            text: "The annual contract covers at least four preventive visits, recording checks and repairs.",
           },
           button: {
             text: "Explore <uppercase>CCTV</uppercase> Maintenance",
@@ -469,31 +427,31 @@ export const data: EnvPageData = {
       columns: 5,
       steps: [
         {
-          title: "Property survey & zone plan",
+          title: "Property Survey & Zone Plan",
           text: {
             text: "We assess every zone and agree coverage with your security and operations teams.",
           },
         },
         {
-          title: "SIRA-ready design & drawings",
+          title: "SIRA-Ready Design & Drawings",
           text: {
-            text: "Cameras, network, UPS and storage are designed to the Preventive Systems Manual, with matching drawings.",
+            text: "We design the cameras, network, UPS and storage to the Preventive Systems Manual and submit the drawings to SIRA for approval before installation.",
           },
         },
         {
-          title: "Phased installation",
+          title: "Phased Installation",
           text: {
             text: "Work is planned zone by zone within the agreed timeline, keeping the impact on guests to a minimum.",
           },
         },
         {
-          title: "Control room & mobile setup",
+          title: "Control Room & Mobile Setup",
           text: {
             text: "All cameras feed the VMS in your security office, with named views and secure mobile access.",
           },
         },
         {
-          title: "Testing, inspection & handover",
+          title: "Testing, Inspection & Handover",
           text: {
             text: "We test every camera against SIRA’s checklist, support the inspection and train your team.",
           },
@@ -546,7 +504,7 @@ export const data: EnvPageData = {
             width: 88,
             height: 68,
           },
-          title: "SIRA-approved CCTV partner",
+          title: "SIRA-Approved CCTV Partner",
           text: {
             text: "High-performance hotel CCTV that meets Dubai’s hospitality standards and SIRA requirements.",
           },
@@ -557,7 +515,7 @@ export const data: EnvPageData = {
             width: 107,
             height: 68,
           },
-          title: "Hospitality-specific expertise",
+          title: "Hospitality Expertise",
           text: {
             text: "Surveillance designed around each hotel’s size, style and zones, not a generic layout.",
           },
@@ -568,9 +526,9 @@ export const data: EnvPageData = {
             width: 93,
             height: 68,
           },
-          title: "Customizable solutions",
+          title: "Customizable Solutions",
           text: {
-            text: "From compact wireless cameras to large-scale hotel systems that grow with your property.",
+            text: "Start with the public areas and add cameras when you open new floors, restaurants or another property.",
           },
         },
         {
@@ -579,7 +537,7 @@ export const data: EnvPageData = {
             width: 92,
             height: 68,
           },
-          title: "Local presence & 24/7 support",
+          title: "Local Team & 24/7 Support",
           text: {
             text: "Dubai-based installation, maintenance and support, with rapid responses to any issue.",
           },
@@ -587,12 +545,27 @@ export const data: EnvPageData = {
       ],
     },
     {
+      type: "partners",
+      id: "ht-partners",
+      head: {
+        tag: "Technology partners",
+        heading: "CCTV Brands\n We Work With",
+        highlightLast: 3,
+      },
+      logos: [
+        { src: "/assets/images/cctv-solutions/partners/dahua.svg", alt: "Dahua" },
+        { src: "/assets/images/cctv-solutions/partners/partner-hanwha-vision.svg", alt: "Hanwha Vision" },
+        { src: "/assets/images/cctv-solutions/partners/partner-axis.svg", alt: "Axis Communications" },
+        { src: "/assets/images/cctv-solutions/partners/avigilon.svg", alt: "Avigilon" },
+      ],
+    },
+    {
       type: "related",
       id: "ht-related",
       head: {
         tag: "Related services",
-        heading: "Related\n Services",
-        highlightLast: 1,
+        heading: "CCTV Beyond\n the Hotel Building",
+        highlightLast: 3,
         intro: {
           text: "Other GS IT services that hotel projects often need.",
         },
@@ -601,28 +574,28 @@ export const data: EnvPageData = {
         {
           image: "/assets/images/cctv-env/cctv-install-new-page-main1.jpg",
           alt: "Technician fitting a dome CCTV camera",
-          title: "All CCTV solutions",
+          title: "All CCTV Solutions",
           text: "Installation for every type of property in Dubai.",
           href: "/cctv-solutions",
         },
         {
           image: "/assets/images/cctv-env/cctv-install-new-page-ss10.jpg",
           alt: "Commercial office towers",
-          title: "Commercial buildings",
+          title: "Commercial Buildings",
           text: "Towers, malls and mixed-use buildings.",
           href: "/commercial-building-cctv-surveillance-system",
         },
         {
           image: "/assets/images/cctv-env/cctv-install-new-page-ss20.jpg",
           alt: "Outdoor bullet CCTV camera on a pole",
-          title: "Outdoor & perimeter CCTV",
+          title: "Outdoor & Perimeter CCTV",
           text: "Parking, gates and grounds in heat and dust.",
           href: "/outdoor-cctv-camera-setup-dubai",
         },
         {
           image: "/assets/images/cctv-env/cctv-install-new-page-ss16.jpg",
           alt: "Row of residential houses",
-          title: "Residential buildings",
+          title: "Residential Buildings",
           text: "Hotel apartments and residential towers.",
           href: "/residential-building-cctv-system",
         },
@@ -631,15 +604,15 @@ export const data: EnvPageData = {
   ],
   faq: {
     tag: "FAQs",
-    heading: "Hotel CCTV\n Questions",
-    highlightLast: 1,
+    heading: "Frequently Asked Questions\n on Hotel CCTV Systems",
+    highlightLast: 4,
     subhead: "",
     contact: true,
     faqData: [
       {
         question: "Is CCTV mandatory for hotels in Dubai?",
         answer:
-          "Yes. Hotels in Dubai, including luxury and tourist hotels, must install CCTV that meets SIRA’s Preventive Systems Manual. A SIRA NOC is needed before the building completion certificate is issued, and the system must stay maintained under an active maintenance contract.",
+          "Yes. Hotels in Dubai, including luxury and tourist hotels, must install CCTV that meets SIRA’s Preventive Systems Manual. SIRA approves the security plan before installation, audits the finished system and issues the certification.",
       },
       {
         question: "Where can cameras be installed in a hotel?",
@@ -670,17 +643,17 @@ export const data: EnvPageData = {
       {
         question: "Will installation disturb our guests?",
         answer:
-          "We plan the work zone by zone within an agreed timeline, schedule noisy tasks for quiet hours and keep guest areas tidy, so the impact on guests stays minimal.",
+          "We plan the work zone by zone within an agreed timeline, schedule noisy work for times with fewer guests nearby and keep guest areas tidy, so the impact on guests stays minimal.",
       },
       {
         question: "Can managers view hotel cameras remotely?",
         answer:
-          "Yes. Every camera feeds an integrated VMS in your security office, and managers and owners get secure mobile access to live and recorded footage.",
+          "Yes. Approved managers and owners can open the system on a phone or computer. Each user sees only the cameras that the hotel allows.",
       },
       {
         question: "How does AI analytics help hotel security?",
         answer:
-          "AI analytics flag unusual activity and unattended objects, tell people, animals and objects apart to cut false alarms, and let your team search footage quickly instead of scrolling through hours of video.",
+          "AI analytics alert your team to events such as an unattended bag or movement in a closed area. Staff can also search recordings by person, vehicle or time, which is faster than watching hours of video.",
       },
       {
         question: "Can you upgrade our existing hotel CCTV?",
@@ -690,7 +663,7 @@ export const data: EnvPageData = {
       {
         question: "What maintenance does hotel CCTV need?",
         answer:
-          "Scheduled visits for cleaning, recording and storage checks, firmware updates and repairs. SIRA requires an active maintenance contract, and our CCTV AMC covers this with 24/7 support.",
+          "A SIRA-regulated hotel needs at least four preventive visits a year. Each visit covers cleaning, recording and storage checks, and firmware updates. Our CCTV AMC includes these visits.",
       },
       {
         question: "How does a hotel CCTV system work?",
@@ -759,7 +732,7 @@ export const data: EnvPageData = {
       messageLabel: "Tell us about your hotel",
       messagePlaceholder:
         "4-star hotel in Deira, 180 rooms, 2 restaurants, pool & basement parking…",
-      submitText: "Get a Free Consultation",
+      submitText: "Submit request",
       doneText:
         "Thanks. We have received your request and will be in touch shortly.",
     },

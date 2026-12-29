@@ -18,7 +18,7 @@ export const data: EnvPageContent = {
         "label": "Hospital CCTV"
       }
     ],
-    "tag": "CCTV Solutions · Hospitals & Clinics",
+    "tag": "Healthcare Security Systems · Dubai & UAE",
     "heading": "Hospital CCTV\n Solutions in Dubai",
     "highlightLast": 3,
     "description": "Healthcare facilities can’t tolerate safety failures or privacy breaches. GS IT delivers hospital and clinic CCTV built for compliance, operational control and patient comfort.",
@@ -28,24 +28,26 @@ export const data: EnvPageContent = {
     "backgroundImageAlt": "Doctor and nurse talking at a hospital reception with a ceiling CCTV camera and a patient in a wheelchair",
     "buttons": [
       {
-        "text": "Get a Free Consultation",
+        "text": "View camera zones",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#hp-quote"
+        "href": "#hp-coverage",
+        "hideUrl": true
       },
       {
-        "text": "Call {phone}",
+        "text": "Book a site survey",
         "icon": "",
         "bgButton": "bg-white",
         "dark": false,
-        "href": "{phone_href}"
+        "href": "#hp-quote",
+        "hideUrl": true
       }
     ],
     "points": [
       {
         "value": "{years}+ years",
-        "desc": "Regulated surveillance projects"
+        "desc": "Security projects in the UAE"
       },
       {
         "value": "SIRA approved",
@@ -57,7 +59,7 @@ export const data: EnvPageContent = {
       },
       {
         "value": "24/7 support",
-        "desc": "Routine audits & remote help"
+        "desc": "Maintenance and remote help"
       }
     ]
   },
@@ -69,10 +71,10 @@ export const data: EnvPageContent = {
       "id": "hp-services",
       "head": {
         "tag": "Our services",
-        "heading": "CCTV in Hospitals:\n Uninterrupted Security Coverage",
-        "highlightLast": 3,
+        "heading": "Hospital CCTV Services\n for Clinical & Public Areas",
+        "highlightLast": 5,
         "intro": {
-          "text": "With {years}+ years of regulated surveillance projects, we install hospital CCTV that protects patients, staff and medical assets, speeds up emergency response and gives clear evidence when facts must be verified."
+          "text": "We plan hospital CCTV around patient care, visitor movement and SIRA rules. One team handles the survey, installation and support."
         }
       },
       "items": [
@@ -161,42 +163,42 @@ export const data: EnvPageContent = {
       "items": [
         {
           "icon": "<path d=\"M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z\"/><path d=\"M14 3v6h6M8 13h8M8 17h5\"/>",
-          "title": "Regulatory readiness",
+          "title": "Regulatory Readiness",
           "text": {
             "text": "Designed in line with SIRA requirements to help hospitals prepare for inspections."
           }
         },
         {
           "icon": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"1.5\"/><path d=\"M7 20h10M12 16v4\"/>",
-          "title": "Stronger incident evidence",
+          "title": "Stronger Incident Evidence",
           "text": {
             "text": "Recorded footage gives clear visual proof when facts must be verified."
           }
         },
         {
           "icon": "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z\"/>",
-          "title": "Improved patient safety",
+          "title": "Improved Patient Safety",
           "text": {
             "text": "Sensitive areas can be monitored without compromising patient privacy."
           }
         },
         {
           "icon": "<path d=\"M13 2L4 14h7l-1 8 9-12h-7z\"/>",
-          "title": "Faster emergency response",
+          "title": "Faster Emergency Response",
           "text": {
             "text": "Live feeds let security teams assess incidents and act without delay."
           }
         },
         {
           "icon": "<rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4M12 15v2\"/>",
-          "title": "Medical asset protection",
+          "title": "Medical Asset Protection",
           "text": {
             "text": "High-value equipment under continuous surveillance is less likely to be lost or misused."
           }
         },
         {
           "icon": "<circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M5 21v-2a7 7 0 0 1 14 0v2\"/>",
-          "title": "Staff safety support",
+          "title": "Staff Safety Support",
           "text": {
             "text": "Visible surveillance discourages aggressive behavior and supports the safety of hospital personnel."
           }
@@ -208,7 +210,7 @@ export const data: EnvPageContent = {
       "id": "hp-coverage",
       "head": {
         "tag": "Coverage zones",
-        "heading": "CCTV Coverage Zones for\n Complete Hospital Visibility",
+        "heading": "CCTV Coverage Zones\n in a Hospital",
         "highlightLast": 3,
         "intro": {
           "text": "Each zone gets the camera type it needs. Patient rooms and treatment areas stay camera-free, unless the rules allow it and your hospital documents a specific clinical or security need."
@@ -239,7 +241,7 @@ export const data: EnvPageContent = {
         {
           "title": "ICU entry & nurse station",
           "verb": "Identify",
-          "text": "who enters critical care, without viewing patient beds."
+          "text": "who enters the ICU and operating rooms, without viewing patient beds."
         },
         {
           "title": "Pharmacy & lab",
@@ -249,7 +251,7 @@ export const data: EnvPageContent = {
         {
           "title": "Emergency bay & service areas",
           "verb": "Detect",
-          "text": "movement at night with PTZ and thermal cameras, plus loading and perimeter lines."
+          "text": "movement at the emergency bay, loading area and perimeter, with PTZ and thermal cameras for night hours."
         },
         {
           "title": "Control room & IT",
@@ -323,17 +325,17 @@ export const data: EnvPageContent = {
       "rows": [
         {
           "icon": "<path d=\"M3 18V8M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5\"/><circle cx=\"7\" cy=\"11\" r=\"2\"/>",
-          "title": "Wards & Patient Rooms",
+          "title": "Wards and patient rooms",
           "text": {
             "text": "Patients expect privacy and confidentiality."
           },
           "solution": {
-            "text": "Cameras cover ward entrances and circulation paths, not beds or treatment areas."
+            "text": "Cameras face the ward entrance and the corridor. Beds and treatment areas stay out of view."
           }
         },
         {
           "icon": "<path d=\"M3 12h4l2-5 4 10 2-5h6\"/>",
-          "title": "ICU & Critical Care",
+          "title": "ICU and critical care",
           "text": {
             "text": "Access must be controlled without intruding on patients."
           },
@@ -343,7 +345,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/>",
-          "title": "Pharmacy & Medicine Stores",
+          "title": "Pharmacy and medicine stores",
           "text": {
             "text": "Controlled drugs need a clear audit trail."
           },
@@ -353,7 +355,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<path d=\"M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>",
-          "title": "Who Sees the Footage",
+          "title": "Access to footage",
           "text": {
             "text": "Recordings contain sensitive patient information."
           },
@@ -378,8 +380,8 @@ export const data: EnvPageContent = {
         {
           "label": "Usually kept",
           "title": [
-            "What we",
-            "can reuse"
+            "What We",
+            "Can Reuse"
           ],
           "kind": "tick",
           "items": [
@@ -391,8 +393,8 @@ export const data: EnvPageContent = {
         {
           "label": "Usually replaced",
           "title": [
-            "What needs",
-            "upgrading"
+            "What Needs",
+            "Upgrading"
           ],
           "kind": "tick",
           "items": [
@@ -406,7 +408,8 @@ export const data: EnvPageContent = {
       "row": {
         "button": {
           "text": "Get a Free Consultation",
-          "href": "#hp-quote"
+          "href": "#hp-quote",
+          "hideUrl": true
         },
         "text": {
           "text": "We assess your system and tell you exactly what needs upgrading."
@@ -433,11 +436,11 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "What SIRA requires in",
-            "healthcare facilities"
+            "What SIRA Requires in",
+            "Healthcare Facilities"
           ],
           "chips": [
-            "31 days retention at high quality",
+            "31-day retention at high quality",
             "Wired connections",
             "Wireless only with written approval",
             "Cameras to SIRA specifications"
@@ -458,8 +461,8 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "Keep hospital CCTV",
-            "compliant"
+            "Keep Hospital CCTV",
+            "Compliant"
           ],
           "text": {
             "text": "Our CCTV maintenance contract covers routine inspections, recording quality and storage checks, and repairs, with 24/7 remote support."
@@ -480,43 +483,43 @@ export const data: EnvPageContent = {
         "heading": "Hospital CCTV\n Implementation Procedures",
         "highlightLast": 2,
         "intro": {
-          "text": "Every stage is documented and validated, from design approval to ongoing maintenance."
+          "text": "SIRA approves the plan before installation, and we test all cameras before handover."
         }
       },
       "columns": 3,
       "steps": [
         {
-          "title": "Site survey & consultation",
+          "title": "Site Survey & Consultation",
           "text": {
             "text": "We assess hospital risk zones and operational flow before planning the system."
           }
         },
         {
-          "title": "SIRA-compliant design",
+          "title": "SIRA-Compliant Design",
           "text": {
-            "text": "Layouts are engineered to Dubai SIRA standards and patient privacy requirements."
+            "text": "We prepare the camera layout to SIRA standards and your privacy rules, and submit it for approval."
           }
         },
         {
-          "title": "Professional installation",
+          "title": "Professional Installation",
           "text": {
-            "text": "SIRA-approved engineers install cameras with minimal disruption to ongoing medical activity."
+            "text": "We agree the working hours with each department before any work near patients starts."
           }
         },
         {
-          "title": "DVR/NVR & VMS setup",
+          "title": "DVR/NVR & VMS Setup",
           "text": {
-            "text": "Recording and central platforms are configured for consistent footage retention."
+            "text": "We set up recording and the central platform, and test the image, storage and playback of each camera."
           }
         },
         {
-          "title": "Remote access & mobile view",
+          "title": "Remote Access & Mobile Viewing",
           "text": {
             "text": "Authorized personnel get secure, encrypted remote access."
           }
         },
         {
-          "title": "Preventive maintenance & AMC",
+          "title": "Preventive Maintenance & AMC",
           "text": {
             "text": "Routine inspections keep the system compliant and recording year-round."
           }
@@ -534,7 +537,8 @@ export const data: EnvPageContent = {
         "buttons": [
           {
             "text": "Get a Consultation",
-            "href": "#hp-quote"
+            "href": "#hp-quote",
+            "hideUrl": true
           },
           {
             "text": "Call {phone}",
@@ -567,7 +571,7 @@ export const data: EnvPageContent = {
             "width": 88,
             "height": 68
           },
-          "title": "SIRA-approved expertise",
+          "title": "SIRA-Approved Expertise",
           "text": {
             "text": "Hospital CCTV installation that follows SIRA-approved specifications for compliance in Dubai."
           }
@@ -578,7 +582,7 @@ export const data: EnvPageContent = {
             "width": 107,
             "height": 68
           },
-          "title": "Healthcare-focused design",
+          "title": "Healthcare-Focused Design",
           "text": {
             "text": "Systems engineered around clinical workflows, not adapted from generic security layouts."
           }
@@ -589,7 +593,7 @@ export const data: EnvPageContent = {
             "width": 93,
             "height": 68
           },
-          "title": "Staged project execution",
+          "title": "Staged Project Delivery",
           "text": {
             "text": "From site study to commissioning, every stage is documented and validated."
           }
@@ -600,10 +604,37 @@ export const data: EnvPageContent = {
             "width": 92,
             "height": 68
           },
-          "title": "Dedicated AMC support",
+          "title": "Dedicated AMC Support",
           "text": {
-            "text": "Routine audits and 24/7 remote support keep hospital CCTV performing."
+            "text": "Preventive visits and 24/7 remote support keep the cameras and recorders working."
           }
+        }
+      ]
+    },
+    {
+      "type": "partners",
+      "id": "hp-partners",
+      "head": {
+        "tag": "Technology partners",
+        "heading": "CCTV Brands\n We Work With",
+        "highlightLast": 3
+      },
+      "logos": [
+        {
+          "src": "/assets/images/cctv-solutions/partners/dahua.svg",
+          "alt": "Dahua"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-hanwha-vision.svg",
+          "alt": "Hanwha Vision"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-axis.svg",
+          "alt": "Axis Communications"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/avigilon.svg",
+          "alt": "Avigilon"
         }
       ]
     },
@@ -612,8 +643,8 @@ export const data: EnvPageContent = {
       "id": "hp-related",
       "head": {
         "tag": "Related services",
-        "heading": "Related\n Services",
-        "highlightLast": 1,
+        "heading": "CCTV for Medical Centers\n & Other Sites",
+        "highlightLast": 3,
         "intro": {
           "text": "Other GS IT services that healthcare projects often need."
         }
@@ -622,14 +653,14 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-main1.jpg",
           "alt": "Technician fitting a dome CCTV camera",
-          "title": "All CCTV solutions",
+          "title": "All CCTV Solutions",
           "text": "Installation for every type of property in Dubai.",
           "href": "/cctv-solutions"
         },
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss10.jpg",
           "alt": "Commercial office towers",
-          "title": "Commercial buildings",
+          "title": "Commercial Buildings",
           "text": "Medical centers inside towers and malls.",
           "href": "/commercial-building-cctv-surveillance-system"
         },
@@ -643,7 +674,7 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss20.jpg",
           "alt": "Outdoor bullet CCTV camera on a pole",
-          "title": "Outdoor & perimeter CCTV",
+          "title": "Outdoor & Perimeter CCTV",
           "text": "Parking, gates and perimeters.",
           "href": "/outdoor-cctv-camera-setup-dubai"
         }
@@ -652,8 +683,8 @@ export const data: EnvPageContent = {
   ],
   "faq": {
     "tag": "FAQs",
-    "heading": "Hospital CCTV\n Questions",
-    "highlightLast": 1,
+    "heading": "Frequently Asked Questions\n on Hospital CCTV Systems",
+    "highlightLast": 4,
     "subhead": "",
     "contact": true,
     "faqData": [
@@ -675,7 +706,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "How do hospital security cameras support accreditation audits?",
-        "answer": "Facilities must show active monitoring controls during compliance reviews. Hospital CCTV provides documented evidence of oversight in sensitive zones and shows that safety systems operate consistently with approved standards."
+        "answer": "They show the auditor how the hospital controls its sensitive areas. You can present the camera layout, the list of authorized users, the maintenance reports and sample footage from entrances and medicine storage."
       },
       {
         "question": "What monitoring approach works best for multi-building hospitals?",
@@ -712,15 +743,15 @@ export const data: EnvPageContent = {
     "image": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-cta-banner.webp",
     "steps": [
       {
-        "title": "Tell us about your facility",
+        "title": "Tell Us About Your Facility",
         "text": "Type, buildings, departments and existing cameras."
       },
       {
-        "title": "Site survey",
+        "title": "Site Survey",
         "text": "We assess risk zones, workflows and SIRA needs."
       },
       {
-        "title": "SIRA-compliant design & quote",
+        "title": "SIRA-Compliant Design & Quote",
         "text": "Every camera and privacy area, with an itemized price."
       }
     ],
@@ -757,7 +788,7 @@ export const data: EnvPageContent = {
       ],
       "messageLabel": "Tell us about your facility",
       "messagePlaceholder": "Clinic in Al Barsha, 2 floors, pharmacy, lab & 12 old analog cameras…",
-      "submitText": "Get a Free Consultation",
+      "submitText": "Submit request",
       "doneText": "Thanks. We have received your request and will be in touch shortly."
     }
   }

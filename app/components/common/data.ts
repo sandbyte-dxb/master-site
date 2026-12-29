@@ -47,7 +47,7 @@ export const statsData = [
   {
     value: `${portfolioData.years}+`,
     label: "Years",
-    description: "Serving the UAE businesses",
+    description: "Serving UAE businesses",
   },
   {
     value: `${portfolioData.clients}+`,
@@ -57,7 +57,7 @@ export const statsData = [
   {
     value: `${portfolioData.employees}+`,
     label: "Experts",
-    description: "Fast, focused & certified",
+    description: "Across dedicated technical departments",
   },
   {
     value: `${portfolioData.projects}+`,
