@@ -20,7 +20,7 @@ export const seo = {
 };
 
 export const bannerData: FeatureItem = {
-  badge: { label: "Authorized Partner", alt: "Authorized Synology Partner", mark: { text: "SYNOLOGY", accent: "" } },
+  
   tag: "Authorized Synology Partner",
   heading: "Synology’s Trusted Technology\n Delivered with GS IT’s Expertise",
   highlightLast: 5,

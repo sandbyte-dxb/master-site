@@ -658,10 +658,10 @@ export default function EnquiryTabs({
                 <p className="border-t border-[#dfe6f2] pt-4 text-[13px] font-medium uppercase tracking-[0.06em] text-paragraph sm:col-span-2">
                   {data.detailsTitle}
                 </p>
-                {CONTACT.map((c) => (
-                  <div key={c.name} className="relative grid min-w-0 grid-cols-1 content-start gap-1.5">
+                {CONTACT.filter((c) => !(data.personalContact && c.name === "company")).map((c) => (
+                  <div key={c.name} className={`relative grid min-w-0 grid-cols-1 content-start gap-1.5 ${data.personalContact && c.name === "name" ? "sm:col-span-2" : ""}`}>
                     <label htmlFor={`${id}-${c.name}`} className={labelCls}>
-                      {c.label}{c.name !== "company" && <span className="text-[#c41a1a]" aria-hidden="true"> *</span>}
+                      {data.personalContact && c.name === "email" ? "Email" : c.label}{c.name !== "company" && <span className="text-[#c41a1a]" aria-hidden="true"> *</span>}
                     </label>
                     <input
                       ref={c.name === "name" ? nameRef : undefined}

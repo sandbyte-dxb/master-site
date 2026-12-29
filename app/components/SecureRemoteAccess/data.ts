@@ -6,50 +6,49 @@ import type { CyberPageData } from "@/app/components/CyberServices/types";
 const data = fillPortfolio<CyberPageData>({
   slug: "secure-remote-access-dubai",
   hero: {
-    tag: "Secure Remote Access · Dubai, UAE",
+    tag: "Secure Remote Access · Dubai & UAE",
     heading: "Secure Remote Access (VPN & ZTNA)\nSolutions in Dubai",
     highlightLast: 3,
-    description: "GS IT provides VPN solutions in Dubai and across the UAE, giving staff safe access from anywhere: a business VPN, zero trust network access (ZTNA), or both, with every device checked first.",
+    description: "GS IT provides VPN solutions in Dubai and across the UAE, giving staff secure access from anywhere through a business VPN, zero trust network access (ZTNA), or both, with device checks where the setup supports them.",
     backgroundImage: "/assets/images/secure-remote-access-dubai/sra-hero.webp",
     backgroundImageAlt: "Employee working on a laptop at a desk in a bright office",
     mobbanner: "/assets/images/secure-remote-access-dubai/mobile-bnr.jpg",
     mobbannerAlt: "Employee working on a laptop at a desk in a bright office",
     buttons: [
       {
-        text: "Book a Remote Access Review",
-        shortText: "Book a Review",
+        text: "View remote access solutions",
+        shortText: "View solutions",
         icon: "ArrowRight",
         bgButton: "bg-primary",
         dark: true,
-        href: "#ia-quote",
+        href: "#ia-solutions",
         hideUrl: true,
       },
       {
-        text: "View Remote Access Solutions",
-        shortText: "View Solutions",
+        text: "Book a consultation",
         icon: "ArrowRight",
         bgButton: "bg-white",
         dark: false,
-        href: "#ia-solutions",
+        href: "#ia-quote",
         hideUrl: true,
       },
     ],
     points: [
       {
-        value: "{years}+ Years",
-        desc: "Securing UAE Businesses",
+        value: "{years}+ years",
+        desc: "Securing UAE businesses",
       },
       {
-        value: "App-Level",
-        desc: "Access, Not the Whole Network",
+        value: "App-level",
+        desc: "Access with ZTNA",
       },
       {
-        value: "Device-Checked",
-        desc: "Before Each Connection",
+        value: "Verified",
+        desc: "Devices on ZTNA connections",
       },
       {
-        value: "UAE-Wide",
-        desc: "On-Site Deployment Coverage",
+        value: "UAE-wide",
+        desc: "On-site deployment coverage",
       },
     ],
   },
@@ -59,15 +58,15 @@ const data = fillPortfolio<CyberPageData>({
       type: "overview",
       head: {
         tag: "Overview",
-        heading: "Work From Anywhere\nWithout Opening Your Network to Everyone",
-        highlightLast: 6,
+        heading: "Work from Anywhere\nWithout Exposing Your Network",
+        highlightLast: 4,
         subhead: "",
       },
       paragraphs: [
-        "Secure remote access is the set of tools that lets staff reach company apps and files from home, client sites or abroad without exposing those systems to the internet. A VPN does this with an encrypted tunnel into the office network. Zero trust network access (ZTNA) goes further: it checks the user and the laptop on each connection, then opens a path to one approved app only. Most businesses run a mix of both while they move apps across.",
+        "Secure remote access lets your staff work from home, client sites or abroad with the same company apps and files they use in the office, without leaving those systems open to the internet. A VPN creates an encrypted tunnel into the office network, while zero trust network access (ZTNA) checks who is connecting and from which device, and opens only the app they need. The two often work side by side, with the VPN supporting older systems while ZTNA covers newer apps.",
       ],
       callout: {
-        text: "Our VPN solutions connect remote users, branch offices and your head office to the apps they need. We look first at what your remote staff actually open each day, and where those apps live: on an office server, in a data center or in the cloud. We then set up IPsec VPN or ZTNA on your FortiGate or Sophos firewall, add device checks, tune split tunneling so Microsoft 365 traffic doesn’t detour through the office, and test from real home connections before rollout.",
+        text: "Our VPN solutions connect remote users, branch offices and your head office to company systems hosted on-site, in a data center or in the cloud. The way your staff use those systems today decides whether IPsec VPN, ZTNA or a mix of both is the right fit. We configure the setup on your existing firewall or a cloud-based platform with device checks and split tunneling, which sends Microsoft 365 traffic directly to the internet. A trial from staff home networks confirms the connection performs well before rollout.",
       },
       image: {
         src: "/assets/images/secure-remote-access-dubai/sra-overview-home-worker.webp",
@@ -81,35 +80,35 @@ const data = fillPortfolio<CyberPageData>({
       id: "ia-problem",
       type: "threats",
       head: {
-        tag: "The problem",
-        heading: "Remote Access Set Up in a Hurry\nLeaves Gaps Attackers Find",
+        tag: "The Problem",
+        heading: "Remote Access Set Up Quickly\nOften Leaves Security Gaps",
         highlightLast: 4,
-        subhead: "Many VPNs were switched on quickly for remote work and never revisited, and that’s where the weak points sit.",
+        subhead: "As teams, devices and cloud apps grow, an older VPN setup may no longer match the way your business operates. Knowing where problems usually start makes them easier to fix before they interrupt staff or expose company data.",
       },
       items: [
         {
-          title: "VPN That Opens the Whole Network",
-          text: "One stolen VPN login can reach every server on the office network, not only the app needed.",
+          title: "Stolen Logins Expose Your Data",
+          text: "A VPN without strict access rules can open most of the network and give an attacker a wide reach.",
         },
         {
-          title: "Unpatched VPN Gateways",
-          text: "Internet-facing VPN gateways are a favorite attack target, and one missed firmware update leaves them exposed.",
+          title: "Hackers Enter Through the VPN",
+          text: "VPN gateways face the internet, and a missed firmware update can leave a known weakness open.",
         },
         {
-          title: "Unmanaged Home Laptops",
-          text: "Personal laptops with no antivirus or updates connect straight into your network over the VPN.",
+          title: "Home Laptops Bring In Malware",
+          text: "Personal laptops often lack antivirus and updates, and the VPN can carry an infection into your network.",
         },
         {
-          title: "Slow Cloud Apps",
-          text: "Full-tunnel VPNs send Microsoft 365 traffic through the office first, so Teams calls and file sync crawl.",
+          title: "Teams Calls Freeze at Home",
+          text: "Microsoft 365 traffic travels through the office VPN first, which slows video calls and file syncing.",
         },
         {
-          title: "Shared VPN Accounts",
-          text: "One VPN login shared by a team means you can’t tell who connected or cut off one person.",
+          title: "Former Staff Still Have Access",
+          text: "When a team shares one VPN login, removing one person’s access means changing it for everyone.",
         },
         {
-          title: "No Record of Who Connected",
-          text: "Without connection logs tied to users and devices, you can’t see who reached which system last night.",
+          title: "Incidents Are Hard to Trace",
+          text: "Without logs tied to users and devices, there is no clear record of who opened which system or when.",
         },
       ],
     },
@@ -118,15 +117,15 @@ const data = fillPortfolio<CyberPageData>({
       type: "cards",
       head: {
         tag: "Solutions",
-        heading: "Secure Remote Access Solutions\nVPN, ZTNA & Everything Between",
-        highlightLast: 5,
-        subhead: "We set up the access model that fits your apps, then tighten it as you move more of them to ZTNA.",
+        heading: "Secure Remote Access Solutions\nCovering VPN, ZTNA & Device Checks",
+        highlightLast: 6,
+        subhead: "We set up the access model that fits your apps and reduce broad network access as more of them move to ZTNA.",
       },
       items: [
         {
           icon: "<rect x=\"2\" y=\"9\" width=\"5\" height=\"6\" rx=\"1\"/><rect x=\"17\" y=\"9\" width=\"5\" height=\"6\" rx=\"1\"/><path d=\"M7 12h10\"/><path d=\"M10 10l-1.5 2 1.5 2M14 10l1.5 2-1.5 2\"/>",
           title: "Remote Access VPN Design",
-          text: "IPsec VPN on your FortiGate or Sophos firewall, sized for your user count and set with split tunneling.",
+          text: "IPsec VPN configured on your office firewall, sized for your user count and set with split tunneling.",
         },
         {
           icon: "<path d=\"M4 7h13l-3-3M20 17H7l3 3\"/>",
@@ -136,32 +135,32 @@ const data = fillPortfolio<CyberPageData>({
         {
           icon: "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><rect x=\"15\" y=\"4\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"15\" y=\"15\" width=\"6\" height=\"5\" rx=\"1\" stroke-dasharray=\"2 2\"/><path d=\"M7.5 12h3.5V6.5H15\"/>",
           title: "Zero Trust Network Access (ZTNA)",
-          text: "Users reach only the named apps they’re allowed, after identity and device checks, instead of the whole network.",
+          text: "After identity and device checks, users connect only to the apps approved for their role or project.",
         },
         {
           icon: "<rect x=\"4\" y=\"4\" width=\"16\" height=\"11\" rx=\"1.5\"/><path d=\"M2 19h20\"/><path d=\"M10 9.5l1.5 1.5L14 8.5\"/>",
           title: "Device Posture Checks",
-          text: "Laptops must show current updates, antivirus and disk encryption before a connection opens.",
+          text: "Laptops must meet your security rules, such as active antivirus, before a ZTNA connection opens.",
         },
         {
           icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 9h18M6.5 6.5h.01M9 6.5h.01\"/>",
           title: "Clientless Browser Access",
-          text: "Contractors open approved internal web apps from a browser, with no software to install on their laptop.",
+          text: "Contractors open approved web apps from a browser with no software to install, on supported platforms.",
         },
         {
           icon: "<rect x=\"2\" y=\"4\" width=\"7\" height=\"6\" rx=\"1\"/><rect x=\"15\" y=\"14\" width=\"7\" height=\"6\" rx=\"1\"/><path d=\"M9 7h4a2 2 0 0 1 2 2v5M9 8.5h3\"/>",
           title: "Site-to-Site & Branch VPN",
-          text: "Encrypted tunnels link branches, warehouses and data centers, with failover across two internet links.",
+          text: "Encrypted tunnels link branches, warehouses and data centers, with failover where a second link is available.",
         },
       ],
-      note: "User accounts, MFA and SSO are covered on our IAM & MFA page. Admin and vendor sessions to servers are covered on our Privileged Access Management page.",
+      note: "Add MFA and SSO to remote sign-ins through identity and access management, and protect admin and vendor sessions with privileged access management.",
       noteLinks: [
         {
-          text: "IAM & MFA page",
+          text: "identity and access management",
           href: "/identity-and-access-management-solutions",
         },
         {
-          text: "Privileged Access Management page",
+          text: "privileged access management",
           href: "/privileged-access-management-dubai",
         },
       ],
@@ -171,9 +170,9 @@ const data = fillPortfolio<CyberPageData>({
       type: "methods",
       head: {
         tag: "Comparison",
-        heading: "VPN or ZTNA\nWhich Fits the Way Your Teams Work",
-        highlightLast: 7,
-        subhead: "Both encrypt the connection. The difference is how much of your network a user can reach once connected.",
+        heading: "VPN or ZTNA\nWhich One Suits Your Team?",
+        highlightLast: 5,
+        subhead: "VPN and ZTNA both protect remote connections with encryption, but they differ in how much of your network each user can reach. That difference affects security, the apps you can support and how easily you can give contractors access.",
       },
       label: "Remote access VPN, ZTNA and both together compared by access level",
       columns: [
@@ -195,7 +194,7 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           method: "ZTNA",
-          how: "Checks user and device on each connection, then opens a path to one app only",
+          how: "Verifies the user and device before granting access to a single app",
           level: {
             text: "Narrow",
             tone: "low",
@@ -210,8 +209,8 @@ const data = fillPortfolio<CyberPageData>({
             text: "Mixed",
             tone: "mid",
           },
-          detail: "Narrowing as apps move",
-          use: "Most businesses partway through a move to ZTNA",
+          detail: "Access narrows as more apps move to ZTNA",
+          use: "Businesses with a mix of modern and legacy apps",
         },
       ],
     },
@@ -226,14 +225,14 @@ const data = fillPortfolio<CyberPageData>({
           height: 1150,
         },
         heading: {
-          text: "Is Your FortiGate\nStill Running SSL VPN?",
-          highlightLast: 4,
+          text: "Is Your VPN Setup\nReady for the Next Update?",
+          highlightLast: 5,
         },
-        text: "FortiOS 7.6.3 and later no longer include SSL VPN tunnel mode, and recent firmware turns automatic upgrades on by default. We check your firewall version and plan the move to IPsec or ZTNA before an update cuts staff off.",
+        text: "Firewall updates can change or remove the VPN features your staff depend on, including SSL VPN. We review your firewall version, VPN setup and licenses, and plan any move to IPsec or ZTNA before an upgrade interrupts remote access.",
         buttons: [
           {
-            text: "Book a Remote Access Review",
-            shortText: "Book a Review",
+            text: "Book a remote access review",
+            shortText: "Book a review",
             href: "#ia-quote",
             outline: false,
             hideUrl: true,
@@ -246,16 +245,16 @@ const data = fillPortfolio<CyberPageData>({
       type: "steps",
       columns: 5,
       head: {
-        tag: "Our approach",
-        heading: "How We Move Remote Access\nOne Team & One App at a Time",
-        highlightLast: 8,
-        subhead: "Staff keep working throughout, because the old VPN stays on until the new route is proven.",
+        tag: "Our Approach",
+        heading: "Phased Migration,\nMinimal Disruption",
+        highlightLast: 2,
+        subhead: "Staff can keep working during the move, because the old VPN stays on until the new route is proven.",
       },
       items: [
         {
           number: "01",
-          title: "Map Who Needs What",
-          description: "We list remote users, the apps each one opens and where those apps live, office or cloud.",
+          title: "Map Users & Apps",
+          description: "We list your remote users, the apps each one opens and whether those apps run in the office or the cloud.",
         },
         {
           number: "02",
@@ -264,7 +263,7 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           number: "03",
-          title: "Pilot With One Team",
+          title: "Pilot with One Team",
           description: "One department moves to the new VPN or ZTNA setup first, and their feedback shapes the rollout.",
         },
         {
@@ -274,8 +273,8 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           number: "05",
-          title: "Close the Old Door",
-          description: "Once every user has moved, the old SSL VPN portal and unused firewall rules get switched off.",
+          title: "Retire the Old SSL VPN",
+          description: "Once every user has moved, we disable the old SSL VPN portal and remove unused firewall rules.",
         },
       ],
     },
@@ -283,8 +282,8 @@ const data = fillPortfolio<CyberPageData>({
       id: "ia-why",
       type: "why",
       head: {
-        tag: "Why choose us",
-        heading: "Why GS IT for Remote Access\nUpgrades Planned, Access Kept",
+        tag: "Why Choose Us",
+        heading: "Experienced Engineers\nfor Safer Remote Access",
         highlightLast: 4,
         subhead: "Remote access breaks most often during firmware changes and rushed migrations, so we plan around both.",
       },
@@ -292,7 +291,7 @@ const data = fillPortfolio<CyberPageData>({
         icon: "<circle cx=\"12\" cy=\"9\" r=\"6\"/><path d=\"m8.5 14-1.5 7 5-3 5 3-1.5-7\"/>",
         value: "14+",
         title: "Years of Experience",
-        text: "Our engineers have configured VPNs on UAE firewalls long enough to know which settings break on the next upgrade.",
+        text: "Our engineers have set up and upgraded VPNs on UAE business firewalls since 2013, and that experience helps them spot settings a new firmware release could break.",
       },
       items: [
         {
@@ -308,12 +307,12 @@ const data = fillPortfolio<CyberPageData>({
         {
           icon: "<circle cx=\"6\" cy=\"19\" r=\"2\"/><circle cx=\"18\" cy=\"5\" r=\"2\"/><path d=\"M8 19h8a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h8\"/>",
           title: "Fallback Kept During Migration",
-          text: "The VPN stays available until each ZTNA app is proven, so nobody loses access mid-change.",
+          text: "Users keep their current connection until each app works reliably through ZTNA, which limits disruption.",
         },
         {
           icon: "<path d=\"M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5v.01\"/>",
-          title: "Tested From Real Home Connections",
-          text: "We test from home internet and mobile hotspots, where remote access problems actually show up.",
+          title: "Tested from Real Home Connections",
+          text: "We test from home internet and mobile hotspots, where connection problems are most likely to appear.",
         },
       ],
     },
@@ -323,9 +322,9 @@ const data = fillPortfolio<CyberPageData>({
       cols: 3,
       head: {
         tag: "Platforms",
-        heading: "Remote Access Platforms We Deploy\nBuilt Into Firewalls You May Own",
-        highlightLast: 6,
-        subhead: "Most of our remote access projects run on the firewall already in your rack.",
+        heading: "VPN & ZTNA Technologies\nThat Fit Your Environment",
+        highlightLast: 4,
+        subhead: "We recommend a platform based on the firewalls, identity tools and apps your business already uses, which often means keeping existing equipment.",
       },
       cards: [
         {
@@ -358,6 +357,66 @@ const data = fillPortfolio<CyberPageData>({
             },
           ],
         },
+        {
+          logo: {
+            src: "/assets/images/partners/cisco-logo.svg",
+            alt: "Cisco logo",
+            width: 52,
+            height: 28,
+          },
+          vendor: "Cisco",
+          title: "Cisco Secure Client (AnyConnect VPN)",
+          blocks: [
+            {
+              text: "Remote access VPN for Cisco Secure Firewall, with optional posture modules that assess each device.",
+            },
+          ],
+        },
+        {
+          logo: {
+            src: "/assets/images/partners/palo-alto-networks-logo.png",
+            alt: "Palo Alto Networks logo",
+            width: 464,
+            height: 92,
+          },
+          vendor: "Palo Alto Networks",
+          title: "GlobalProtect",
+          blocks: [
+            {
+              text: "Extends Palo Alto Networks firewall policies to remote users, with device checks available by license.",
+            },
+          ],
+        },
+        {
+          logo: {
+            src: "/assets/images/partners/cloudflare-logo.svg",
+            alt: "Cloudflare logo",
+            width: 512,
+            height: 76,
+          },
+          vendor: "Cloudflare",
+          title: "Cloudflare Access",
+          blocks: [
+            {
+              text: "Cloud-delivered ZTNA that lets staff and contractors open internal web apps from a browser.",
+            },
+          ],
+        },
+        {
+          logo: {
+            src: "/assets/images/identity-and-access-management-solutions/logo-microsoft.webp",
+            alt: "Microsoft logo",
+            width: 376,
+            height: 80,
+          },
+          vendor: "Microsoft",
+          title: "Microsoft Entra Private Access",
+          blocks: [
+            {
+              text: "Identity-based ZTNA for private apps, controlled by Conditional Access policies in Microsoft Entra.",
+            },
+          ],
+        },
       ],
     },
     {
@@ -372,61 +431,48 @@ const data = fillPortfolio<CyberPageData>({
       items: [
         {
           question: "What is secure remote access?",
-          answer: "Secure remote access is a set of tools that lets staff reach company apps and files from outside the office without exposing those systems to the internet. It usually combines an encrypted connection, through a VPN or ZTNA, with checks on who the user is and whether their device is safe. The aim is that a stolen password or an infected home laptop can’t reach your internal systems on its own. User accounts and MFA themselves are part of identity and access management.",
-          links: [
-            {
-              text: "identity and access management",
-              href: "/identity-and-access-management-solutions",
-            },
-          ],
+          answer: "Secure remote access gives staff a protected way to use company systems from outside the office while keeping those systems off the public internet. It usually combines an encrypted connection, through a VPN or ZTNA, with checks on who the user is and whether their device is safe. The aim is that a stolen password or an infected home laptop can’t reach your internal systems on its own. User accounts and MFA themselves are part of identity and access management.",
+          links: [{ text: "identity and access management", href: "/identity-and-access-management-solutions" }],
         },
         {
           question: "VPN or ZTNA: which is better for a business?",
-          answer: "Most businesses end up using both: ZTNA for the apps it supports and a VPN for the few that need full network access. ZTNA suits web apps, RDP and SSH to named servers, and contractors, because each user reaches only the apps they’re allowed. A VPN still fits file shares, older desktop apps that expect to sit on the office network, and very small teams with simple needs. The right split depends on how many of your apps can sit behind ZTNA today.",
+          answer: "The right choice comes down to your apps, and many businesses use both. ZTNA is the stronger option for web apps, contractor access, and RDP or SSH sessions, where people should reach only what they need. For shared drives and legacy software that expect a direct office connection, a VPN remains the practical answer.",
         },
         {
           question: "Is it legal to use a VPN for business in the UAE?",
-          answer: "Yes, businesses in the UAE can use VPNs for legitimate work, such as staff connecting to company systems. The UAE telecoms regulator, now TDRA, has stated that companies may use VPNs in their normal operations. Federal Decree-Law No. 34 of 2021 on Combating Rumours and Cybercrimes, Article 10, penalizes using a VPN or a false IP address to commit or hide a crime, with fines of AED 500,000 to AED 2,000,000. Using a VPN to reach blocked services, such as unlicensed calling apps, is also an offense. This is general information, not legal advice.",
+          answer: "Yes, businesses in the UAE can use a VPN for legitimate purposes, such as connecting staff to company systems, and the telecoms regulator (TDRA) has confirmed this. What the law penalizes is misuse: under Article 10 of Federal Decree-Law No. 34 of 2021 on Countering Rumors and Cybercrimes, using a VPN or a false IP address to commit or hide a crime can lead to imprisonment, a fine of AED 500,000 to AED 2,000,000, or both. Reaching blocked services through a VPN, such as unlicensed calling apps, may also breach UAE rules. This is general information, not legal advice.",
         },
         {
           question: "How much does a secure remote access setup cost?",
-          answer: "Most of the cost of a secure remote access setup comes from the number of remote users, whether your current firewall can carry the load, and whether you add ZTNA licenses. Remote access VPN is part of the Sophos Firewall base license, while Fortinet’s Universal ZTNA needs a FortiClient EMS license per endpoint or user. Site-to-site links and a second internet line for failover add to the scope. GS IT quotes after a firewall and VPN health check, because the existing hardware decides most of the cost.",
-          links: [
-            { text: "Sophos Firewall", href: "/sophos-firewall-products" },
-            { text: "Site-to-site links", href: "/sd-wan-branch-connectivity-dubai" },
-          ],
+          answer: "Secure remote access is priced mainly on the number of remote users, the capacity of your current firewall and any ZTNA licenses you need. Remote access VPN comes with the Sophos Firewall base license, while ZTNA is licensed separately: per user with Sophos, and per endpoint or user through FortiClient EMS with Fortinet. Licensing for the other platforms varies by product and number of users. Site-to-site links or a second internet line for failover increase the scope, and GS IT confirms the price once a health check shows whether your existing hardware can stay.",
+          links: [{ text: "Sophos Firewall", href: "/sophos-firewall-products" }, { text: "Site-to-site links", href: "/sd-wan-branch-connectivity-dubai" }],
         },
         {
           question: "How long does a move from VPN to ZTNA take?",
-          answer: "The length of a VPN to ZTNA move for a mid-size business is confirmed after the firewall and VPN health check, and depends on how many apps need to sit behind ZTNA. Web apps and RDP servers move fastest, while older desktop apps can take longer or stay on the VPN. A straight upgrade of an existing VPN, such as SSL VPN to IPsec, is shorter because the apps don’t change. A pilot team goes first, so the rest of the rollout runs on tested settings.",
+          answer: "The number and age of your apps decide the timeline, which we confirm after a firewall and VPN health check. Web apps and RDP servers usually move to ZTNA first, while older desktop software may take longer or stay on the VPN. If you only need to replace SSL VPN with IPsec, the change is quicker because the apps stay the same.",
         },
         {
           question: "Our FortiGate uses SSL VPN. Do we need to change it?",
-          answer: "Yes, if your FortiGate will run FortiOS 7.6.3 or later, because that release removed SSL VPN tunnel mode, which FortiClient uses. Fortinet says existing SSL VPN tunnel settings are not carried over during the upgrade, so users lose access unless you migrate first. The replacement is IPsec VPN, which can run on TCP port 443, or ZTNA. Automatic firmware upgrades are on by default from FortiOS 7.4.5 and 7.6.1, so we check that setting during the health check.",
+          answer: "Yes, your FortiGate needs a different remote access method before it moves to FortiOS 7.6.3 or later, because that release removed the SSL VPN tunnel mode FortiClient uses. Some entry-level models, including the 40F, 60F and 90G, lose SSL VPN support in earlier releases. The replacements are ZTNA and IPsec VPN, which can run on TCP port 443. Existing settings do not carry over, and automatic patch upgrades are on by default on many FortiGates from FortiOS 7.4.5 and 7.6.1, which makes early planning important.",
           links: [{ text: "FortiGate", href: "/fortinet-firewall-products" }],
         },
         {
           question: "Can we keep our existing firewall for ZTNA?",
-          answer: "Yes, most current FortiGate and Sophos firewalls can act as the ZTNA gateway, so ZTNA rarely needs new hardware. On Fortinet, the FortiGate works with FortiClient EMS, which reports each laptop’s security status to the firewall. Sophos Firewall includes a built-in ZTNA gateway from version 19.5 MR3. Older or entry-level models may lack the memory or features for your user count, and FortiGate 90G and smaller G-series models don’t support SSL VPN at all.",
+          answer: "In most cases, current FortiGate and Sophos firewalls can act as the ZTNA gateway without new hardware. Fortinet setups use FortiClient EMS to tell the firewall whether a device is safe to connect, while Sophos Firewall has a built-in gateway from version 19.5 MR3. The main exception is entry-level FortiGate models with 2 GB of RAM, such as the 40F and 60F, which don’t support full ZTNA on recent firmware.",
         },
         {
           question: "Does secure remote access help with UAE compliance?",
-          answer: "It can, if remote access is limited by role, protected with MFA and logged against named users and devices. Auditors working to the UAE Information Assurance Regulation or the Dubai Electronic Security Center (DESC) Information Security Regulation usually ask who can connect remotely, from which devices, and where the logs are kept. Cloud-delivered ZTNA services route traffic through the vendor’s points of presence, so check where those sit if your data must stay in the UAE. A firewall-based ZTNA gateway keeps that traffic on your own equipment.",
+          answer: "Secure remote access can support compliance when it is limited by role, protected with MFA and logged by user and device. These controls matter most to government entities and critical operators audited under the UAE Information Assurance Regulation or the Dubai Electronic Security Center (DESC) Information Security Regulation. If your data must stay in the UAE, check where ZTNA traffic is routed: a FortiGate gateway can keep it on your own equipment, while Sophos Firewall gateways, Cloudflare Access and Microsoft Entra Private Access use the vendor’s cloud.",
         },
         {
           question: "Does ZTNA replace our firewall?",
-          answer: "No, ZTNA runs on or alongside your firewall rather than replacing it. On FortiGate and Sophos, the firewall itself acts as the ZTNA gateway that checks users and devices before opening an app. The same firewall still filters internet traffic, runs site-to-site VPNs and protects the office network. Replacing the firewall only makes sense if it’s too old to run ZTNA for your user count.",
-          links: [{ text: "your firewall", href: "/next-generation-firewall" }],
+          answer: "No, ZTNA controls who can open each app, while your firewall still filters internet traffic, runs site-to-site VPNs and protects the office network. Many firewalls include a ZTNA gateway, and a replacement is worth considering once yours reaches end of support or can’t handle the number of users.",
+          links: [{ text: "firewall", href: "/next-generation-firewall" }],
         },
         {
           question: "Does GS IT support remote access after setup?",
-          answer: "Yes, GS IT supports remote access after setup under an AMC or managed services contract. That covers firmware upgrades that change VPN behavior, certificate renewals before they expire, and adding new users and apps to ZTNA. Without a contract, your team handles these using the handover documents we provide. You can add one of our AMC support plans at any point.",
-          links: [
-            {
-              text: "AMC support plans",
-              href: "/it-amc-dubai",
-            },
-          ],
+          answer: "Yes, GS IT provides ongoing support through an AMC or managed services contract. Depending on the agreed scope, it can include firmware upgrades, certificate renewals, and adding new users or apps to ZTNA. Without a contract, your team manages the system using our handover documents, and you can add an AMC support plan later.",
+          links: [{ text: "AMC support plan", href: "/it-amc-dubai" }],
         },
       ],
     },
@@ -435,15 +481,15 @@ const data = fillPortfolio<CyberPageData>({
     id: "ia-quote",
     image: "/assets/images/secure-remote-access-dubai/sra-hero.webp",
     narrowForm: true,
-    tag: "",
-    heading: "Book a Remote\nAccess Review",
-    highlightLast: 2,
+    tag: "Get Started",
+    heading: "Plan Secure Access\nfor Your Remote Team",
+    highlightLast: 4,
     lead: "",
     steps: [
-      "Firewall & VPN Health Check",
-      "Clear VPN-or-ZTNA Recommendation",
-      "Fixed Scope Before Work Starts",
-      "UAE-Based Engineers on Rollout Day",
+      "Firewall & VPN health check",
+      "Clear VPN-or-ZTNA recommendation",
+      "Fixed scope before work starts",
+      "UAE-based engineers on rollout day",
     ],
     contacts: [
       {
@@ -455,8 +501,8 @@ const data = fillPortfolio<CyberPageData>({
         text: "hello@gs-it.ae",
       },
     ],
-    formTitle: "Book a Remote Access Review",
-    formSub: "Tell us how your teams sign in today and we’ll come back with a written plan.",
+    formTitle: "Request a Consultation",
+    formSub: "Tell us how your teams connect today, and we’ll suggest the right starting point.",
     select: {
       name: "Service",
       label: "What do you need?",
@@ -479,7 +525,7 @@ const data = fillPortfolio<CyberPageData>({
     },
     messageLabel: "Tell us about your environment",
     messagePlaceholder: "About 80 remote staff, FortiGate on SSL VPN, Microsoft 365, 2 branches…",
-    submit: "Book a Remote Access Review",
+    submit: "Submit request",
   },
 });
 

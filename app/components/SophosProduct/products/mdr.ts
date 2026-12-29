@@ -14,7 +14,7 @@ export const mdr: SophosProductData = {
     description: "Sophos MDR in Dubai: 24/7 managed detection and response by Sophos analysts. Licensed and onboarded by GS IT, a Sophos Gold Partner. Request a quote.",
   },
   name: "Sophos Managed Detection & Response (MDR)",
-  image: "/assets/images/sophos/products/sophos-mdr.webp",
+  image: "/assets/images/sophos/products/sophos-mdr.jpg",
   category: { label: "Sophos Endpoint Security", href: "/sophos-endpoint-security" },
   heroData: {
     crumbs: [
@@ -23,7 +23,7 @@ export const mdr: SophosProductData = {
       { label: "Sophos", brand: true },
       { label: "Sophos MDR" },
     ],
-    image: { src: "/assets/images/sophos/products/sophos-mdr.webp", alt: "Sophos MDR product visual" },
+    image: { src: "/assets/images/sophos/products/sophos-mdr.jpg", alt: "IT analyst at a desk viewing Sophos MDR, Managed Detection and Response, on a curved monitor", cover: true },
     badge: sophosBadge,
     tag: "24/7 Security Operations Service",
     heading: ["Sophos", "Managed Detection & Response (MDR)"],

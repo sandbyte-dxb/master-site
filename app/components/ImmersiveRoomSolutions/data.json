@@ -1,6 +1,6 @@
 {
   "bannerData": {
-    "tag": "Immersive Room AV in Dubai & the UAE",
+    "tag": "Immersive Room AV · Dubai & UAE",
     "heading": "Immersive Room Solutions in Dubai",
     "highlightLast": 2,
     "description": "GS IT designs and installs immersive room solutions that turn walls and floors into one responsive space. Guests step into your story while your staff runs each visit via intuitive controls.",
@@ -17,7 +17,7 @@
         "hideUrl": true
       },
       {
-        "text": "Request a site survey",
+        "text": "Book a consultation",
         "icon": "ArrowRight",
         "hoverScroll": true,
         "bgButton": "bg-white",
@@ -28,20 +28,20 @@
     ],
     "points": [
       {
-        "value": "{years}+ Years",
+        "value": "{years}+ years",
         "desc": "Delivering AV & IT projects in the UAE"
       },
       {
-        "value": "100+",
-        "desc": "Certified engineers across various domains"
+        "value": "15+",
+        "desc": "Certified AV engineers"
       },
       {
-        "value": "One Contract",
+        "value": "One partner",
         "desc": "For AV, cabling, network & creative"
       },
       {
-        "value": "AMC Coverage",
-        "desc": "SLA-backed support after handover"
+        "value": "AMC support",
+        "desc": "Optional SLA-backed plans"
       }
     ]
   },
@@ -49,7 +49,7 @@
     "tag": "Overview",
     "heading": "Rooms That Respond \n to Your Guests",
     "highlightLast": 3,
-    "subhead": "GS IT's immersive room solutions account for the dimensions, lighting, and sound behavior of your space, so audio carries cleanly and visuals stay sharp with easy-to-use controls.",
+    "subhead": "GS IT's immersive room solutions account for the dimensions, lighting, and sound behavior of your space. Audio carries cleanly, visuals stay sharp, and staff can run the room with simple controls.",
     "items": [
       {
         "type": "card",
@@ -91,7 +91,7 @@
     "tag": "Room Types",
     "heading": "Pick a Starting Point \n for Your Immersive Space",
     "highlightLast": 4,
-    "subhead": "Select a surface layout to preview how projector setup, audio coverage, and room requirements change with each layout.",
+    "subhead": "Select a surface layout to compare its display, sensing and audio setup.",
     "planLabel": "Illustrative view",
     "legend": [
       {
@@ -129,7 +129,7 @@
         "title": "Audio & Control"
       }
     ],
-    "fitLabel": "Typical fit",
+    "fitLabel": "Typical Fit",
     "segments": [
       {
         "label": "Feature Wall",
@@ -137,7 +137,7 @@
         "image": "/assets/images/immersive-room/one.jpeg",
         "alt": "Single feature wall immersive room: one large projected image in front of the visitor",
         "disp": "A single wall in wide format",
-        "proj": "Blended projection or a fine-pitch <a href='/video-wall-solutions' class='font-semibold no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>LED wall</a>",
+        "proj": "Blended projection or a <a href='/video-wall-solutions' class='font-semibold no-underline text-primary transition-colors duration-200 hover:text-[#4578FF]'>fine-pitch LED wall</a>",
         "sens": "Touch sensing on the wall as an option",
         "aud": "Stereo sound with one-touch tablet control",
         "fit": "Lobbies and brand walls in sales galleries. It adds an immersive moment to an existing space with little disruption."
@@ -179,27 +179,27 @@
     "features": [
       {
         "title": "Real estate",
-        "text": "sales galleries"
+        "text": "Sales galleries"
       },
       {
         "title": "Brands",
-        "text": "experience centers"
+        "text": "Experience centers"
       },
       {
         "title": "Culture",
-        "text": "museums & visitor centers"
+        "text": "Museums & visitor centers"
       },
       {
         "title": "Education",
-        "text": "immersive classrooms"
+        "text": "Immersive classrooms"
       },
       {
         "title": "Healthcare",
-        "text": "sensory & wellness rooms"
+        "text": "Sensory & wellness rooms"
       },
       {
         "title": "Corporate",
-        "text": "executive briefing centers"
+        "text": "Executive briefing centers"
       }
     ],
     "rules": [
@@ -209,7 +209,7 @@
       },
       {
         "title": "Throw Distance",
-        "text": "Room depth sets the lens choice. Short-throw mounting helps keep visitor shadows off the image."
+        "text": "Room depth and image width set the lens choice. Short-throw lenses help reduce visitor shadows."
       },
       {
         "title": "Ceiling Height",
@@ -226,9 +226,9 @@
   },
   "equipmentData": {
     "tag": "What We Deliver",
-    "heading": "Image, Sound & Sensing \n Handled by a Single Team",
-    "highlightLast": 5,
-    "subhead": "Our immersive room solutions cover the picture and sound together with the control and network that keep a room running.",
+    "heading": "Image, Sound & Sensing \n Brought Together by Specialists",
+    "highlightLast": 4,
+    "subhead": "Our immersive room solutions combine visuals, sound and interaction with the control and network systems that keep the room running.",
     "cardData": [
       {
         "id": "audio-qa",
@@ -243,7 +243,7 @@
           {
             "titleLine1": "Fine-Pitch LED",
             "titleLine2": "",
-            "description": "Direct-view panels for bright rooms and close viewing.",
+            "description": "Direct-view panels that stay clear in daylit spaces.",
             "image": "/assets/images/immersive-room/ip2.jpeg"
           },
           {
@@ -267,7 +267,7 @@
           {
             "titleLine1": "Touch & Motion Sensing",
             "titleLine2": "",
-            "description": "Depth cameras and LiDAR sensors read guest gestures as input.",
+            "description": "Depth cameras and LiDAR sensors read touch and movement as input.",
             "image": "/assets/images/immersive-room/is1.jpeg"
           },
           {
@@ -309,13 +309,13 @@
           {
             "titleLine1": "Cabling & AVoIP",
             "titleLine2": "",
-            "description": "TIA/EIA-standard cabling, Fluke tested, to the rack.",
+            "description": "ANSI/TIA-standard cabling, Fluke tested and ready for AV-over-IP signals.",
             "image": "/assets/images/immersive-room/ci3.jpeg"
           },
           {
             "titleLine1": "Network, Power & Cooling",
             "titleLine2": "",
-            "description": "AV segmented, UPS-backed and kept within heat limits.",
+            "description": "Segmented AV network with UPS backup and coordinated cooling.",
             "image": "/assets/images/immersive-room/ci4.jpeg"
           }
         ]
@@ -331,14 +331,14 @@
     {
       "icon": "Box",
       "title": "Real-Time 3D Tours",
-      "description": "Visitors explore a live 3D model played via the tablet.",
+      "description": "Visitors explore a live 3D model guided from the tablet.",
       "featured": false,
       "href": ""
     },
     {
       "icon": "WifiSync",
       "title": "Low-Latency Tracking",
-      "description": "Wall touches and floor steps register with minimal delay.",
+      "description": "Visitor movement registers with minimal delay.",
       "featured": false,
       "href": ""
     },
@@ -373,7 +373,7 @@
     {
       "icon": "MonitorCog",
       "title": "Real-Time Diagnostics",
-      "description": "Built-in alerts flag device faults and thermal warnings.",
+      "description": "Supported devices flag faults and thermal warnings.",
       "featured": false,
       "href": ""
     },
@@ -404,7 +404,7 @@
     "heading": "Common Pitfalls & \n How We Plan for Them",
     "highlightLast": 5,
     "subhead": "Most issues guests notice in an immersive room trace back to early design choices that are simpler to fix before buildout.",
-    "problemLabel": "The problem",
+    "problemLabel": "The Problem",
     "solutionLabel": "Our Solution",
     "rows": [
         {
@@ -422,8 +422,8 @@
         {
           "problem": {
             "title": "Images washed out by room light",
-            "text": "Uncontrolled ambient light washes out projections and makes dark tones look gray.",
-            "tagline": "Visuals look washed out"
+            "text": "Uncontrolled ambient light lowers projection contrast and makes dark tones look gray.",
+            "tagline": "Visuals lose their impact"
           },
           "solution": {
             "title": "Light readings before display selection",
@@ -447,7 +447,7 @@
           "problem": {
             "title": "Only the installer can change content",
             "text": "Simple media updates require a technician visit, leaving displays outdated for months.",
-            "tagline": "Displays stay outdated for months"
+            "tagline": "Visitors see old content"
           },
           "solution": {
             "title": "Scene & playlist control for your team",
@@ -469,7 +469,7 @@
         },
         {
           "problem": {
-            "title": "AV, content & IT blame each other",
+            "title": "No single owner when AV, IT or content fails",
             "text": "When playback fails, each vendor blames another team's hardware or network setup.",
             "tagline": "Faults stay unresolved for weeks"
           },
@@ -490,11 +490,11 @@
   "plan": {
     "title": "Immersive AV AMC",
     "description":
-      "Get scheduled preventive visits and remote monitoring under one SLA-backed contract, managed by the team who built your room.",
+      "Get scheduled preventive visits and remote health checks under one SLA-backed contract, managed by the team who built your room.",
     "rows": [
       { "label": "Critical response", "value": "As agreed in your SLA" },
       { "label": "Preventive visits", "value": "Scheduled per contract" },
-      { "label": "Monitoring", "value": "Remote, where network allows" },
+      { "label": "Reporting", "value": "Monthly ticket summary" },
       { "label": "Spares", "value": "Critical spares plan agreed" }
     ],
     "cta": { "text": "Ask about AV AMC", "href": "#contact", "hideUrl": true }
@@ -513,9 +513,9 @@
         "Projector hours are logged to plan replacements in advance."
     },
     {
-      "icon": "Monitor",
-      "title": "Remote Monitoring",
-      "description": "Our support team monitors your equipment remotely and responds promptly to alerts."
+      "icon": "Database",
+      "title": "Configuration Backups",
+      "description": "Control and audio settings are saved, which speeds up recovery after a fault."
     },
     {
       "icon": "FileText",
@@ -536,7 +536,7 @@
 },
   "reviewsHeader": {
     "tag": "Client Reviews",
-    "heading": "Trusted by \n {clients_formatted}+ Dubai Businesses",
+    "heading": "Trusted by \n {clients_formatted}+ UAE Businesses",
     "highlightLast": 3
   },
 "whyData": {
@@ -565,7 +565,7 @@
         "tag": "Network"
       }, 
       {
-        "label": "AMC & SLA-backed support",
+        "label": "Optional AMC support",
         "tag": "Managed"
       }
     ]
@@ -634,7 +634,7 @@
     },
     {
       "id": "audio-dsp",
-      "title": "LED & display",
+      "title": "LED & Display",
       "logos": [
         {
           "src": "/assets/images/video-conf/tech-partner/samsung.svg",
@@ -646,7 +646,7 @@
         } ,
         {
           "src": "/assets/images/immersive-room/tp3.svg",
-          "alt": ""
+          "alt": "Absen"
         }, 
         {
           "src": "/assets/images/immersive-room/tp4.svg",
@@ -695,7 +695,7 @@
     },
     {
       "id": "control",
-      "title": "Control & signal",
+      "title": "Control & Signal",
       "logos": [
         {
           "src": "/assets/images/video-conf/tech-partner/crestron.svg",
@@ -721,9 +721,9 @@
     },
     {
   "id": "media-sensing",
-  "title": "Media servers & sensing",
+  "title": "Media Servers & Sensing",
   "logos": [
-    { "src": "/assets/images/video-conf/tech-partner/mss1.svg", "alt": "THSENSE" },
+    { "src": "/assets/images/video-conf/tech-partner/mss1.svg", "alt": "7thSense" },
     { "src": "/assets/images/video-conf/tech-partner/mss2.svg", "alt": "Dataton" },
     { "src": "/assets/images/video-conf/tech-partner/mss3.svg", "alt": "Disguise" },
     { "src": "/assets/images/video-conf/tech-partner/mss4.svg", "alt": "Pixera" },
@@ -733,13 +733,13 @@
 }
   ],
    "certificateData": {
-  "title": "Certified engineers",
+  "title": "Certified Engineers",
   "description":
     "The engineers who design, program and support your room hold industry and manufacturer certifications."
 },
   "deploymentData": {
     "tag": "How We Work",
-    "heading": "A Clear Process With \n Your Approval Built In",
+    "heading": "A Clear Process with \n Your Approval Built In",
     "highlightLast": 4,
     "subhead": "Each stage produces a defined output you can review. This keeps decisions traceable and progress visible throughout the project.",
     "labels": {
@@ -769,10 +769,10 @@
       {
         "title": "Design & Drawings",
         "summary": "Layouts, with 2D or 3D drawings as needed",
-        "lead": "You review and approve the room layout before we order equipment, with 2D and 3D drawings provided on request.",
+        "lead": "You review and approve the room layout before we order equipment. 2D drawings come as standard, with 3D available on request.",
         "list": [
           "Room layout prepared to your requirements", 
-             "2D and 3D drawings issued on request", 
+             "2D drawings issued, with 3D on request", 
              "Surface layout and projector throws drawn to your plan", 
              "Blend zones and resolution set per surface", 
              "Sensor, camera and speaker coverage plotted", 
@@ -781,14 +781,14 @@
              "Final bill of materials prepared"
         ],
         "you": "Share feedback on the layout and confirm the equipment list",
-        "out": "Approved design pack and bill of materials",
+        "out": "Approved design pack, bill of materials and quotation",
         "time": "Layout issues are resolved before ordering",
         "gate": "Your approval"
       },
       {
         "title": "Interior Fit-Out",
         "summary": "The space made ready",
-        "lead": "Surfaces, lighting and building services are prepared to the approved design before content and hardware go in.",
+        "lead": "Your fit-out contractor prepares surfaces, lighting and building services to the approved design before content and hardware go in.",
         "list": [
           "Fit-out requirements issued from the approved drawings",
           "Wall and floor surfaces finished for projection or LED",
@@ -814,9 +814,10 @@
           "Agency content checked against the canvas specification",
           "Test clips checked on our playback system before install"
         ],
-        "you": "Review storyboards and approve the final content. If you have your own content team, we coordinate with them through final testing.",
+        "you": "Review storyboards and approve the final content. Your own content team can work directly with ours.",
         "out": "Approved content and software built for your room",
-        "time": "Media and software match the room's real canvas"
+        "time": "Media and software match the room's real canvas",
+        "gate": "Your approval"
       },
       {
         "title": "Build & Installation",
@@ -824,11 +825,11 @@
         "lead": "Equipment is prepared and tested off site, then installed in the finished room.",
         "list": [
           "Media servers and control tested in our workshop first",
-          "Cabling run with your fit-out contractors",
+          "Cabling run through the containment prepared during fit-out",
           "Projectors and LED panels mounted to approved drawings",
           "Sensors, cameras and speakers mounted as planned",
           "Racks installed with ventilation and UPS",
-          "Cabling tested to TIA/EIA standards"
+          "Cabling tested to ANSI/TIA standards"
         ],
         "you": "Site access and a fit-out coordination contact",
         "out": "All hardware installed and connected",
@@ -837,7 +838,7 @@
       {
         "title": "Calibration & Tuning",
         "summary": "Image blending and sensor tuning",
-        "lead": "Installed hardware is adjusted to the room until it performs as a single working experience.",
+        "lead": "We align, tune and test the installed equipment until the whole room performs as designed.",
         "list": [
           "Projectors aligned and warped to each surface",
           "Color and brightness matched across all the outputs",
@@ -848,7 +849,7 @@
           "Scenes programmed with lighting and blinds"              
         ],
         "you": "IT team on hand for network and security settings",
-        "out": "A fully calibrated and working room ",
+        "out": "A fully calibrated and working room",
         "time": "Picture, sound and sensing respond as one setup"
       },
       {
@@ -856,10 +857,10 @@
         "summary": "Live runs before final sign-off",
         "lead": "Your staff run real visits in the finished room before the project is signed off.",
         "list": [
-          "Final content loaded and reviewed on each wall surface",
+          "Final content loaded and reviewed on each surface",
           "Full visitor runs with your staff",
           "Each scene and sensor checked on a signed list",
-          "Open snag items logged and closed before sign-off",
+          "Open punch-list items closed before sign-off",
           "Operators, marketing, and IT trained on site",
           "Show files and drawings handed over as one full pack"
         ],
@@ -883,7 +884,7 @@
     "faqData": [
       {
         "question": "How long does an immersive room in Dubai take to build?",
-        "answer": "Project timelines depend on surface count and hardware lead times for your immersive room in Dubai. Once we complete the site survey, you receive a dated project schedule mapping out each stage through completion."
+        "answer": "The timeline for an immersive room in Dubai depends on the number of surfaces, content production, fit-out and hardware lead times. Once the design is approved, you receive a dated schedule covering each stage through to handover."
       }, 
       {
         "question": "Do you create the content for immersive room technology as well?",
@@ -891,7 +892,7 @@
       }, 
       {
         "question": "What do you need from us before the site survey?",
-        "answer": "Please share a floor plan showing ceiling heights, site photos, and the goals for your immersive room. Knowing your target launch window and maximum visitor capacity also helps our engineers prepare accurate measurements and light tests during the initial site visit."
+        "answer": "Please share a floor plan showing ceiling heights, site photos, and the goals for your immersive room. Knowing your target launch window and maximum visitor capacity also helps our engineers plan the site visit and the room layout."
       },
       {
         "question": "Projection or LED: which suits our immersive room?",
@@ -900,19 +901,19 @@
       },
       {
         "question": "What decides the hardware needed for an immersive room?",
-        "answer": "Surface dimensions and target image clarity determine the hardware specification for an immersive room. Larger walls or detailed visuals require higher-lumen projectors or finer LED pixel pitches, which we finalize during design based on your site survey and content goals."
+        "answer": "Surface dimensions, viewing distance and target image clarity determine the hardware specification for an immersive room. Larger walls need higher-lumen projectors, while detailed visuals seen up close call for a finer LED pixel pitch. We finalize both during design, based on your site survey and content goals."
       },
       {
         "question": "Can you add touch or motion interaction to an immersive room?",
-        "answer": "Yes, depth cameras and LiDAR sensors turn walls and floors into responsive touch or motion surfaces. Our engineers map sensor coverage during design and fine-tune tracking accuracy on site with real visitors."
+        "answer": "Yes, depth cameras and LiDAR sensors turn walls and floors into responsive touch or motion surfaces. Our engineers map sensor coverage during design and fine-tune tracking accuracy on site during commissioning."
       },
       {
         "question": "Do we need a technician to run an immersive room?",
-        "answer": "No, daily operation needs no specialist technical skills. We program named presets that launch media, audio, and lighting from a single control tablet, enabling your sales or front-desk staff to host sessions confidently after brief handover training."
+        "answer": "No, daily operation needs no specialist technical skills. We program named presets that launch media, audio, and lighting from one screen, enabling your sales or front-desk staff to host sessions confidently after brief handover training."
       },
       {
         "question": "How often does an immersive room need maintenance?",
-        "answer": "Quarterly or biannual maintenance works best for an immersive room. Even with long-lasting laser projectors, scheduled AMC visits help maintain image blends and color accuracy while catching hardware wear early.",
+        "answer": "An immersive room needs preventive maintenance at least once a quarter, with more frequent visits for rooms in daily use. Even with long-lasting laser projectors, scheduled AMC visits help maintain image blends and color accuracy while catching hardware wear early.",
         "links": [{ "text": "scheduled AMC visits", "href": "/av-annual-maintenance-contract" }]
       },
       {
@@ -931,14 +932,14 @@
     "imageAlt": "Visitor and host in an immersive room lit by flowing aurora-style projections",
     "altOnDesktop": true,
     "tag": "Start Your Project",
-    "heading": "Ready to make your space \n the talk of the town?",
+    "heading": "Ready to Make Your Space \n the Talk of the Town?",
     "highlightLast": 10,
-    "description": "Speak with our AV specialists and start planning the immersive room experience that suits your space.",
+    "description": "Speak with our AV specialists and start planning an immersive room experience for your visitors.",
     "points": [
-      "Free Site Survey & Light Readings",
-      "Layout Advice for Your Space",
-      "Creative & Technical Plan Together",
-      "Itemized Proposal for Your Sign-Off"
+      "Free site survey and light readings",
+      "Layout advice for your space",
+      "Combined creative and technical plan",
+      "Itemized proposal for your sign-off"
     ],
     "cta": "hello@gs-it.ae",
     "ctaHref": "mailto:hello@gs-it.ae",
@@ -946,8 +947,8 @@
     "secondaryCtaHref": "{phone_href}",
     "form": {
       "title": "Request a Call Back",
-      "subtitle": "Let's discuss your immersive room project",
-      "submitText": "Request Call Back",
+      "subtitle": "Share your immersive room requirements",
+      "submitText": "Submit request",
       "fields": [
         { "name": "name", "label": "Name", "type": "text", "required": true, "autoComplete": "name" },
         { "name": "email", "label": "Email", "type": "email", "required": true, "autoComplete": "email", "half": true },
@@ -966,7 +967,7 @@
           "label": "Timeline",
           "type": "select",
           "required": true,
-          "placeholder": "Select room type",
+          "placeholder": "Select timeline",
           "options": ["Within 3 months", "3 to 6 months", "6 months or more", "Exploring options"],
           "half": true
         }
@@ -975,7 +976,7 @@
   },
     "relatedServicesData": {
       "tag": "Related Services",
-      "heading": "Services That Pair With \n Immersive Rooms",
+      "heading": "Services That Pair with \n Immersive Rooms",
       "highlightLast": 2,
       "subhead": "These services cover the wider AV and IT environment connected to an immersive room or experience space.",
       "data": [
@@ -1003,17 +1004,17 @@
     },
     "journeyData": {
   "tag": "Inside the Room",
-  "heading": "Follow a Visit \n From Entry to Exit",
+  "heading": "Follow a Visit \n from Entry to Exit",
   "highlightLast": 4,
   "subhead":"See how immersive interactive rooms respond as a guest moves through the space. Select a number to view each stage of the visit.",
-  "note": "This example uses a three-wall room. The same visit works on a single feature wall or in a full 360° space.",
+  "note": "This example uses a three-wall room. Each stage can be adapted to a feature wall, corner or full 360° space.",
   "steps": [
     {
       "label": "Arrival",
       "experience":
-        "The room is already playing a calm ambient loop on the walls and floor as they enter.",
+        "A calm ambient loop plays on the walls and floor as visitors enter.",
       "system":
-        "Occupancy detection activates the AV rack from standby and triggers the opening scene.",
+        "Occupancy detection wakes the room from idle mode and starts the welcome loop.",
       "image": "/assets/images/immersive-room/rt1.jpeg",
       "alt": "Visitor entering an immersive room with coastal projections"
     },
@@ -1031,7 +1032,7 @@
       "experience":
         "One image flows across three walls and the floor without any seams that visitors notice.",
       "system":
-        "Media servers play synchronized outputs. Blending and warping merge every projector into one picture.",
+        "Media servers play synchronized outputs. Blending and warping align all projected images into a continuous view.",
       "image": "/assets/images/immersive-room/rt3.jpeg",
       "alt": "Visitor experiencing panoramic coastal projections"
     },
@@ -1040,14 +1041,14 @@
       "experience":
         "They reach toward a wall and the content reacts right where their hand touches.",
       "system":
-        "Depth cameras or LiDAR sensors map each gesture and pass it to the media server in real time.",
+        "Depth cameras or LiDAR sensors map each touch or movement and pass it to the media server in real time.",
       "image": "/assets/images/immersive-room/rt4.jpeg",
       "alt": "Visitor interacting with a projected display"
     },
     {
       "label": "Sound That Moves",
       "experience":
-        "Sound shifts with what they are watching, so the story feels close, like an immersive reality.",
+        "Sound follows the visuals and draws visitors further into the story.",
       "system":
         "Audio processing places sound across zoned speakers to match the action on the walls.",
       "image": "/assets/images/immersive-room/rt5.jpeg",

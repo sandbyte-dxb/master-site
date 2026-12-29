@@ -21,8 +21,8 @@ const assetRoot = "/assets/images/cabling/wifi";
 export const wifiCablingAssets = {
   heroDesktop: `${assetRoot}/hero-desktop.webp`,
   heroMobile: `${assetRoot}/wifi-cabling-hero-mobile.jpg`,
-  intro: `${assetRoot}/wifi-access-point-ceiling.webp`,
-  introMobile: `${assetRoot}/wifi-access-point-ceiling-mobile.jpg`,
+  intro: `${assetRoot}/wifi-access-point-ceiling.jpeg`,
+  introMobile: `${assetRoot}/wifi-access-point-ceiling-mobile-large.jpg`,
   cables: {
     cat6: `${assetRoot}/cat6-copper.jpg`,
     cat6a: `${assetRoot}/cat6a-copper.jpg`,

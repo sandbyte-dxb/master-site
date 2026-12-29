@@ -8,7 +8,9 @@ import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 
 export const sophosCategoryMetadata = (data: SophosCategoryData): Metadata => {
   const url = `${SITE}/${data.slug}`;
-  const image = `${SITE}${data.seo.image}`;
+  const src = `${SITE}${data.seo.image}`;
+  // with its real size, type and alt where the data gives them
+  const image = data.seo.imageInfo ? { url: src, ...data.seo.imageInfo } : src;
   return {
     title: data.seo.title,
     description: data.seo.description,

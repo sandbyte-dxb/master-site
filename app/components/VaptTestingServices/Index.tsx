@@ -36,7 +36,7 @@ const Index = () => {
       <CardsSection data={outcomes} />
       <TextBlock data={uae} />
       <RelatedSection data={related} />
-      <FaqBlock data={faq} />
+      <FaqBlock data={faq} showAllOnMobile />
       <CyberEnquiry data={data} />
     </>
   );

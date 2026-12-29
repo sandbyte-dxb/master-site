@@ -1,8 +1,8 @@
-// Built word for word from the design handoff (gsit-wifi-pages-handoff/pages/hospitality-wifi-solutions.html), on the shared solution-page sections.
+// Built from the design handoff (hospitality-wifi-edited.html), on the shared solution-page sections.
 // Visible content only: the head tags and JSON-LD are in ./seo.ts (AGENTS.md "SEO files: one per page").
 import type { CyberSolutionContent } from "../types";
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
-import { CONTACTS, ROUTES } from "../shared/it-infrastructure-shared";
+import { CONTACTS, ROUTES, partnerLogo } from "../shared/it-infrastructure-shared";
 
 const SLUG = "hospitality-wifi-solutions";
 const FORM = "#enquiry";
@@ -30,19 +30,19 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
   pageName: "Hospitality Wi-Fi Solutions", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
     crumbs: [{ label: "Home", href: "/" }, { label: "Wi-Fi Solutions", href: ROUTES.wifi }, { label: "Hospitality Wi-Fi" }],
-    tag: "Hospitality Wi-Fi solutions",
+    tag: "Hospitality Wi-Fi Solutions · Dubai & UAE",
     heading: "Wi-Fi for Hotels\nand Resorts in Dubai",
     highlightLast: 4,
     description:
-      "Guests notice hotel Wi-Fi when it fails, and then they mention it in the review. GS IT designs, installs and supports Wi-Fi for hotels, resorts and serviced apartments across the UAE, from the guest room to the pool deck.",
+      "Reliable Wi-Fi shapes how guests rate their stay. GS IT designs, installs and supports Wi-Fi for hotels, resorts and serviced apartments across the UAE, from the guest room to the pool deck.",
     buttons: [
-      { text: "Book a site survey", href: FORM, outline: false, hideUrl: true },
-      { text: "Compare hotel designs", href: "#placement", outline: true, hideUrl: true },
+      { text: "Compare hotel designs", href: "#placement", outline: false, hideUrl: true },
+      { text: "Book a site survey", href: FORM, outline: true, hideUrl: true },
     ],
     points: [
-      { value: `${portfolioData.years}+ Years`, desc: "Serving businesses in the UAE" },
-      { value: `${portfolioFormatted.clients}+ Clients`, desc: "Across the UAE" },
-      { value: "10 Minutes", desc: "Remote critical response for AMC clients" },
+      { value: `${portfolioData.years}+ years`, desc: "Serving businesses in the UAE" },
+      { value: `${portfolioFormatted.clients}+`, desc: "Clients across the UAE" },
+      { value: "0–10 min", desc: "Remote response for AMC clients" },
       { value: "Up to 24/7", desc: "Remote support, depending on your plan" },
     ],
     image: { src: `${IMG}/hotel-wifi-hero.webp`, alt: HERO_ALT, width: 1886, height: 834 },
@@ -54,7 +54,7 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
       type: "partners",
       head: {
         tag: "Hospitality clients",
-        heading: "Trusted by Hotels\nand Resorts Across the UAE",
+        heading: "Trusted by Hotels\n& Resorts Across the UAE",
         highlightLast: 5,
         subhead: "Our clients include luxury hotels and international hotel groups.",
       },
@@ -69,26 +69,26 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
       id: "overview",
       type: "tiles",
       head: {
-        tag: "Overview",
-        heading: "One Hotel Network.\nThree Groups Depend on It.",
+        tag: "Network Requirements",
+        heading: "Hotel Wi-Fi Planned Around\nGuests, Staff & Building Systems",
         highlightLast: 5,
-        subhead: "Guests judge the Wi-Fi, but the hotel runs on it too. We plan for all three groups before choosing a single access point.",
+        subhead: "Hotel Wi-Fi carries guest devices, staff applications and building systems at the same time. GS IT plans coverage, capacity and security to support them all from one network.",
       },
       items: [
         {
           icon: I.people,
-          title: "Your guests",
-          text: "They arrive with a phone, a laptop and often a tablet. They expect one login, a video call that holds and a film that plays after dinner, when every other room is doing the same.",
+          title: "Your Guests",
+          text: "Guests expect a simple login, stable video calls and smooth streaming on several devices, even during the busiest evening hours.",
         },
         {
           icon: I.bell,
-          title: "Your team",
-          text: "Housekeeping apps, mobile check-in and tableside ordering move with the person carrying them. A dead spot in a service corridor slows the whole shift.",
+          title: "Your Team",
+          text: "Consistent coverage in rooms and service corridors supports housekeeping apps, mobile check-in and tableside ordering.",
         },
         {
           icon: I.building,
-          title: "Your building",
-          text: "Door locks, room controls, TVs, cameras and payment terminals share the cabling and switches. They need their own space on the network, away from guests.",
+          title: "Your Building",
+          text: "Door locks, room controls, TVs, cameras and payment terminals need a separate part of the network, protected from guest traffic.",
         },
       ],
     },
@@ -99,38 +99,38 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
         tag: "Access point placement",
         heading: "The Best Wi-Fi System for Hotels\nStarts in the Guest Room",
         highlightLast: 5,
-        subhead: "Where the access points go matters more than the brand on them. These are the three designs hotels use, and how they compare.",
+        subhead: "Placement affects coverage more than the brand. Compare the common hotel designs and where each one fits.",
       },
       items: [
         {
           badge: "Recommended",
           featured: true,
           image: { src: `${IMG}/placement-1.svg`, alt: "Hotel floor plan with an access point in every guest room and even signal in all rooms", width: 400, height: 250 },
-          title: "One in every room",
-          text: "Each room gets its own access point, so the signal does not have to cross a bathroom, a wardrobe or a fire door. A wall unit can also feed the TV and phone from the same cable.",
+          title: "One in Every Room",
+          text: "Direct in-room signal avoids walls and fire doors, and a wall unit can also connect the TV and phone.",
           rows: [
             { label: "Best for", text: "New hotels, full refurbishments and rooms with heavy walls" },
-            { label: "What to weigh up", text: "Most access points and one cable run to each room" },
+            { label: "Key considerations", text: "Most access points and one cable run to each room" },
           ],
         },
         {
           badge: "Good for lighter walls",
           image: { src: `${IMG}/placement-2.svg`, alt: "Hotel floor plan with one access point shared by about three rooms, placed in alternating rooms", width: 400, height: 250 },
-          title: "One for about three rooms",
-          text: "Access points sit in alternating rooms on either side of the corridor. Neighboring rooms share the signal, so results depend on what your walls are made of.",
+          title: "One for About Three Rooms",
+          text: "Access points in alternating rooms share their signal with neighboring rooms through lighter walls.",
           rows: [
             { label: "Best for", text: "Partition walls and tighter project scopes" },
-            { label: "What to weigh up", text: "A survey has to prove the signal reaches the rooms in between" },
+            { label: "Key considerations", text: "A survey has to prove the signal reaches the rooms in between" },
           ],
         },
         {
           badge: "Weakest in the rooms",
           image: { src: `${IMG}/placement-3.svg`, alt: "Hotel floor plan with access points only in the corridor and signal fading toward the windows", width: 400, height: 250 },
-          title: "Along the corridor",
-          text: "The signal has to pass the door and the bathroom before it reaches the bed and the desk. It is the quickest to install and the hardest to live with.",
+          title: "Along the Corridor",
+          text: "Installation is quick, but doors and bathrooms weaken the signal before it reaches the bed and desk.",
           rows: [
             { label: "Best for", text: "Corridor roaming, alongside in-room units" },
-            { label: "What to weigh up", text: "Weak signal by the window, where guests sit and work" },
+            { label: "Key considerations", text: "Weak signal by the window, where guests sit and work" },
           ],
         },
       ],
@@ -153,18 +153,18 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
       columns: ["Area", "What it has to handle", "How we design it"],
       plainLast: true,
       rows: [
-        { label: "Guest rooms", cells: ["Streaming, video calls and smart TVs, all peaking in the evening", "In-room or alternating access points, with a speed limit per device so one room cannot slow the floor"] },
-        { label: "Lobby and reception", cells: ["Arrivals connecting at once, plus mobile check-in", "Access points placed for the crowd at the desk, and hardware agreed with your interior designer"] },
-        { label: "Restaurants and bars", cells: ["Tableside ordering and card terminals next to guest phones", "Staff and payment devices on their own network, with priority over guest traffic"] },
-        { label: "Ballrooms and meeting rooms", cells: ["Hundreds of people connecting within minutes", "A high-density design that allows for about three devices per delegate, and can give each event its own network"] },
-        { label: "Pool, beach and gardens", cells: ["Heat, dust and open space with few places to mount", "Weather-rated access points, wired where a cable can reach, with antennas aimed at the seating"] },
-        { label: "Back of house", cells: ["Housekeeping, engineering, stores and staff areas", "Access points planned for service corridors, stairwells and basements as well as offices"] },
+        { label: "Guest Rooms", cells: ["Streaming, video calls and smart TVs, all peaking in the evening", "In-room or alternating access points, with a speed limit per device to reduce the effect of heavy use in one room"] },
+        { label: "Lobby & Reception", cells: ["Arrivals connecting at once, plus mobile check-in", "Access points placed for the crowd at the desk, and hardware agreed with your interior designer"] },
+        { label: "Restaurants & Bars", cells: ["Tableside ordering and card terminals next to guest phones", "Staff and payment devices on their own network, with priority over guest traffic"] },
+        { label: "Ballrooms & Meeting Rooms", cells: ["Hundreds of people connecting within minutes", "A high-density design that allows for about three devices per delegate, and can give each event its own network"] },
+        { label: "Pool, Beach & Gardens", cells: ["Heat, dust and open space with few places to mount", "Weather-rated access points, wired where a cable can reach, with antennas aimed at the seating"] },
+        { label: "Back of House", cells: ["Housekeeping, engineering, stores and staff areas", "Access points planned for service corridors, stairwells and basements as well as offices"] },
       ],
       after: [
         {
           kind: "band",
-          title: "Not sure where your weak spots are?",
-          text: "Tell us which floors and areas draw complaints. We start the survey there.",
+          title: "Get a Wi-Fi plan for your whole property",
+          text: "Our engineers survey your guest rooms, public areas and outdoor spaces, and recommend a design that suits your hotel.",
           buttons: [{ text: "Book a site survey", href: FORM, hideUrl: true }],
         },
       ],
@@ -175,17 +175,17 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
       columns: 3,
       head: {
         tag: "What we deliver",
-        heading: "Hospitality Wi-Fi Solutions\nFrom Cabling to Guest Login",
+        heading: "Hospitality Wi-Fi Solutions\nfrom Cabling to Guest Login",
         highlightLast: 5,
         subhead: "Take the full project or only the part you need. Each piece works with what you already have where it is worth keeping.",
       },
       items: [
-        { icon: I.key, title: "Guest login and PMS link", text: "Guests sign in with a room number and surname, or a code. With a supported property management system, access can end at checkout." },
-        { icon: I.bars, title: "Bandwidth control", text: "Set fair limits per device or per room, and offer a faster tier to suites, loyalty members or paying guests." },
-        { icon: I.event, title: "Event and conference Wi-Fi", text: "Give each event its own network name, login and share of the bandwidth, then switch it off when the event ends." },
-        { icon: I.shield, title: "Content filtering", text: "Block harmful and unsuitable sites on the guest network and keep guest devices apart." },
-        { icon: I.cabling, title: "Cabling and switching", text: "Every access point needs a cable and power. We install both, and test the cabling with Fluke equipment." },
-        { icon: I.monitor, title: "Monitoring and reports", text: "See which access points are down, where the network is busiest and which floors need attention." },
+        { icon: I.key, title: "Guest Login & PMS Link", text: "Guests sign in with a room number and surname, or a code. With a supported property management system, access can end at checkout." },
+        { icon: I.bars, title: "Bandwidth Control", text: "Set fair limits per device or per room, and offer a faster tier to suites, loyalty members or paying guests." },
+        { icon: I.event, title: "Event & Conference Wi-Fi", text: "Give each event its own network name, login and share of the bandwidth, then switch it off when the event ends." },
+        { icon: I.shield, title: "Content Filtering", text: "Limit access to harmful and unsuitable sites on the guest network and keep guest devices apart." },
+        { icon: I.cabling, title: "Cabling & Switching", text: "Access points need power and a network link. We install both and test the cabling with Fluke equipment." },
+        { icon: I.monitor, title: "Monitoring & Reports", text: "See which access points are down, where the network is busiest and which floors need attention." },
       ],
       after: [
         {
@@ -201,15 +201,15 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
       type: "dividedFeatures",
       head: {
         tag: "Network separation",
-        heading: "Guests on One Network.\nHotel Systems on Another.",
+        heading: "Guests on One Network,\nHotel Systems on Another",
         highlightLast: 4,
         subhead: "They share the same cables and access points. The rules between them keep a guest’s laptop away from your reservations.",
       },
       items: [
-        { icon: I.bed, title: "Guest network", text: "Internet access only. Hotel systems and other guests’ devices are kept out of reach." },
-        { icon: I.bell, title: "Staff network", text: "Tablets, handsets and laptops sign in individually, so a leaver loses access without a password change for everyone." },
-        { icon: I.card, title: "Payment network", text: "Card terminals and points of sale stay on their own segment, which helps your PCI DSS assessment." },
-        { icon: I.building, title: "Building network", text: "Locks, TVs, cameras and room controls run separately, which helps keep a fault there from affecting guests." },
+        { icon: I.bed, title: "Guest Network", text: "Guest devices connect to the internet only, without access to hotel systems or the devices of other visitors." },
+        { icon: I.bell, title: "Staff Network", text: "Personal logins on tablets, handsets and laptops let you remove access when an employee leaves." },
+        { icon: I.card, title: "Payment Network", text: "A dedicated segment for card terminals and points of sale supports your PCI DSS assessment." },
+        { icon: I.building, title: "Building Network", text: "Faults in locks, cameras or room controls are easier to contain when building systems run separately." },
       ],
     },
     {
@@ -219,11 +219,11 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
         tag: "Project types",
         heading: "Opening a New Hotel or\nUpgrading a Busy One",
         highlightLast: 4,
-        subhead: "The design principles are the same. The way we work around your building is not.",
+        subhead: "The same design principles apply to new and operating hotels, with schedules planned around construction or guest activity.",
       },
       columns: [
         {
-          title: "New hotel or refurbishment",
+          title: "New Hotel or Refurbishment",
           items: [
             "Access points are marked on the reflected ceiling and MEP drawings.",
             "Cable runs go in before the ceilings close.",
@@ -233,7 +233,7 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
           ],
         },
         {
-          title: "Operating hotel",
+          title: "Operating Hotel",
           dark: true,
           items: [
             "Existing cabling is tested first, so sound cable can stay.",
@@ -253,15 +253,15 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
         tag: "How it works",
         heading: "From Site Survey\nto Tested Handover",
         highlightLast: 3,
-        subhead: "Six steps, from the first walk-through to the final signal check.",
+        subhead: "A planned process takes your hotel Wi-Fi from the first walk-through to the final signal check.",
       },
       items: [
-        { number: "01", title: "Site survey", description: "We walk the rooms, public areas and back of house, and measure the signal and interference you have today." },
-        { number: "02", title: "Design and sign-off", description: "You get access point positions on your floor plans, a parts list and the login journey to approve." },
-        { number: "03", title: "Cabling and switching", description: "Cables, racks and power are installed, labeled and tested before any access point goes up." },
-        { number: "04", title: "Access points and networks", description: "Units are mounted and tuned. Guest, staff, payment and building networks are kept apart." },
-        { number: "05", title: "Login and PMS testing", description: "We test guest sign-in, and any link to your property management system, with your front desk." },
-        { number: "06", title: "Verification and handover", description: "We check the signal in rooms and public areas, then hand over the drawings and logins." },
+        { number: "01", title: "Site Survey", description: "We walk the rooms, public areas and back of house, and measure the signal and interference you have today." },
+        { number: "02", title: "Design & Sign-Off", description: "You get access point positions on your floor plans, an equipment list and the login journey to approve." },
+        { number: "03", title: "Cabling & Switching", description: "Cables, racks and power are installed, labeled and tested before any access point goes up." },
+        { number: "04", title: "Access Points & Networks", description: "Units are mounted and tuned. Guest, staff, payment and building networks are kept apart." },
+        { number: "05", title: "Login & PMS Testing", description: "We test guest sign-in, and any link to your property management system, with your front desk." },
+        { number: "06", title: "Verification & Handover", description: "We check the signal in rooms and public areas, then hand over the drawings and logins." },
       ],
     },
     {
@@ -279,8 +279,8 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
           items: [
             {
               icon: I.cabling,
-              title: "The whole path, not just the signal",
-              text: { text: "Cabling, switches, firewall and Wi-Fi come from one company. When a room goes offline, you have one company to call." },
+              title: "Complete Network Support",
+              text: { text: "Cabling, switches, firewall and Wi-Fi come from one company, giving you a single contact when a room goes offline." },
             },
             {
               icon: I.building,
@@ -296,9 +296,9 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
             },
             {
               icon: I.clock,
-              title: "Support after opening",
+              title: "Support After Opening",
               text: {
-                text: "Remote support is available 24/7. Clients on an annual maintenance contract get a 10-minute remote response to critical faults.",
+                text: "Clients on an annual maintenance contract get a remote response within 0–10 minutes, with up to 24/7 support by plan.",
                 links: [{ text: "annual maintenance contract", href: ROUTES.itAmc }],
               },
             },
@@ -309,12 +309,12 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
     {
       id: "partners",
       type: "choices",
-      columns: 5,
+      columns: 3,
       head: {
         tag: "Technology partners",
-        heading: "Hotel Wi-Fi Brands\nWe Supply and Install",
+        heading: "Hotel Wi-Fi Brands\nWe Supply & Install",
         highlightLast: 4,
-        subhead: "We work with five Wi-Fi brands and recommend one after the site survey.",
+        subhead: "GS IT recommends a Wi-Fi brand after the site survey, based on your property layout, existing systems and budget.",
       },
       groups: [
         {
@@ -325,6 +325,12 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
               text: { text: "Wall-plate access points for guest rooms and ceiling models for public areas, run from the cloud or a controller on site." },
               rows: [{ label: "Often a fit for", text: "Hotel groups that standardize on Cisco", blue: true }],
               link: { text: "Cisco access points", href: "/cisco-wireless-access-points" },
+            },
+            {
+              logo: partnerLogo("hpe-logo.png", "HPE logo"),
+              title: "HPE Aruba Networking",
+              text: { text: "Hospitality access points with wired ports for in-room devices, managed from the cloud or on site." },
+              rows: [{ label: "Often a fit for", text: "Hotel groups that want one view across properties", blue: true }],
             },
             {
               logo: { src: "/assets/images/partners/fortinet-logo.svg", alt: "Fortinet logo" },
@@ -341,18 +347,17 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
               link: { text: "Huawei access points", href: "/huawei-wlan-solutions" },
             },
             {
-              logo: { src: "/assets/images/partners/sophos-logo-2.svg", alt: "Sophos logo" },
-              title: "Sophos",
-              text: { text: "Ceiling and outdoor access points with a guest login page, vouchers and guest isolation, run from Sophos Central." },
-              rows: [{ label: "Often a fit for", text: "Smaller hotels already using Sophos Firewall", blue: true }],
-              link: { text: "Sophos access points", href: "/sophos-access-points" },
-            },
-            {
               logo: { src: "/assets/images/partners/ubiquiti-unifi-logo-2.png", alt: "Ubiquiti UniFi logo" },
               title: "Ubiquiti UniFi",
               text: { text: "In-wall, ceiling and outdoor access points, all managed from one UniFi console." },
               rows: [{ label: "Often a fit for", text: "Boutique hotels and serviced apartments", blue: true }],
               link: { text: "UniFi access points", href: "/ubiquiti-scalable-wi-fi" },
+            },
+            {
+              logo: partnerLogo("omada-tp-link-logo.png", "Omada by TP-Link logo"),
+              title: "TP-Link Omada",
+              text: { text: "Wall-plate, ceiling and outdoor access points with a branded guest login page, run from one Omada controller." },
+              rows: [{ label: "Often a fit for", text: "Budget-conscious hotels and serviced apartments", blue: true }],
             },
           ],
         },
@@ -372,7 +377,7 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
         {
           question: "What is the best Wi-Fi system for hotels?",
           answer:
-            "The best Wi-Fi system for hotels puts an access point in each guest room, separates guest and hotel traffic, and links the login to your property management system. The right brand depends on your room count, wall type and who manages the network, so choose it after a site survey, not before.",
+            "The best Wi-Fi system for hotels suits the building's walls, separates guest and hotel traffic, and can link the login to your property management system. An access point in each guest room gives the strongest coverage, while a shared design can work where walls are light. We recommend the brand after a site survey.",
         },
         {
           question: "How many access points does a hotel need?",
@@ -382,18 +387,18 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
         {
           question: "Can hotel Wi-Fi connect to our property management system?",
           answer:
-            "Yes, where your property management system supports the link. Guests can then sign in with a room number and surname, access can end at checkout and paid upgrades can go to the room bill. We check compatibility with your system’s provider during the design stage, before you commit to a login platform.",
+            "Yes, where your property management system supports the link. The link can verify guests at login, close access after departure and add paid upgrades to the room bill. We check compatibility with your system's provider during the design stage, before you commit to a login platform.",
         },
         {
           question: "Can you upgrade our Wi-Fi without closing the hotel?",
           answer:
-            "Yes. Work is planned floor by floor around the rooms you can release, and each switchover is agreed with your team in advance. Existing cabling is tested first, and sound cable can be reused, which means less time inside guest rooms. Noisy work is scheduled around your guests.",
-          links: [{ text: "Existing cabling is tested first", href: ROUTES.cabling }],
+            "Yes. We upgrade the hotel in stages, using the rooms you can release and quiet hours for noisy tasks. Existing cabling is checked at the start, and reusing sound cable means less time inside guest rooms.",
+          links: [{ text: "Existing cabling is checked", href: ROUTES.cabling }],
         },
         {
           question: "How much internet bandwidth does a hotel need?",
           answer:
-            "Plan for the busiest evening hour, not the daily average. Occupancy, devices per guest, TV streaming and events all count. We look at your current peak usage, or your room count and event capacity for a new hotel, then recommend a line size to order from your internet provider.",
+            "Plan bandwidth around the busiest evening hour. Occupancy, devices per guest, TV streaming and events all count. We look at your current peak usage, or your room count and event capacity for a new hotel, then recommend a line size to order from your internet provider.",
         },
         {
           question: "How do you keep guest Wi-Fi separate from hotel systems?",
@@ -409,8 +414,7 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
         {
           question: "Do you support hotel Wi-Fi after installation?",
           answer:
-            "Yes. You can add the Wi-Fi to an annual maintenance contract or choose a managed service with remote monitoring and health checks. Remote support is available 24/7, and clients on an annual maintenance contract get a 10-minute remote response to critical faults. Equipment also carries its manufacturer’s warranty.",
-          // Each phrase links its first match, in order: only the first "annual maintenance contract" is linked
+            "Yes. You can add the Wi-Fi to an annual maintenance contract or choose a managed service with remote monitoring and health checks. Support hours depend on your plan, up to 24/7. Equipment also carries its manufacturer's warranty.",
           links: [
             { text: "annual maintenance contract", href: ROUTES.itAmc },
             { text: "managed service", href: ROUTES.managedWifi },
@@ -432,7 +436,7 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
     ],
     contacts: CONTACTS,
     formId: "enquiry",
-    formTitle: "Book a hotel Wi-Fi survey",
+    formTitle: "Book a Hotel Wi-Fi Survey",
     formSub: "A GS IT specialist will contact you to arrange it.",
     select: {
       name: "rooms",
@@ -447,6 +451,6 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
     messageLabel: "What do you need to solve?",
     messagePlaceholder: "For example: slow Wi-Fi on floors 4 to 6 every evening.",
     engineer: "Wi-Fi specialist",
-    submit: "Book a site survey",
+    submit: "Submit request",
   },
 };

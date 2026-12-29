@@ -39,13 +39,14 @@ interface ctaProps {
   hideOverlay?: boolean; // from 768px: leave out the white gradient over the photo (default off)
   hideMobileFade?: boolean; // phones, opt-in: leave out the white fade at the bottom of the photo (default off)
   hideOverlay3xl?: boolean; // opt-in: keep the white gradient below 3xl (1715px) and leave it out from 3xl up
+  lightOverlay?: boolean; // opt-in: from 1280px a shorter white gradient that ends before the right side, so the subject there stays clear; 768-1279px: points in one column (default off)
   stackPoints?: boolean; // opt-in: points in one column at every width, for longer points such as next steps (default: two columns from 768px)
   // No longer used: phones now show the photo as its own block above the text. Kept so existing pages still compile.
   mobileBgSize?: string;
   mobileFadeRatio?: string;
 }
 
-export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, stackPoints = false }: ctaProps) {
+export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, lightOverlay = false, stackPoints = false }: ctaProps) {
   return (
     <section
       className="relative flex w-full flex-col overflow-hidden rounded-2xl bg-white md:min-h-[60dvh] md:flex-row md:items-center md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--cta-bg)] xl:min-h-[81.913dvh]"
@@ -79,7 +80,7 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
       )}
       {/* White behind the text, fading to transparent on the right (desktop) */}
       {!hideOverlay && (
-        <div className={`hidden md:block ${hideOverlay3xl ? "3xl:hidden " : ""}absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent`} />
+        <div className={`hidden md:block ${hideOverlay3xl ? "3xl:hidden " : ""}absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent${lightOverlay ? " xl:from-36% xl:via-white/60 xl:via-50% xl:to-68%" : ""}`} />
       )}
       <div className="container relative z-[1] rounded-2xl">
         <div className="" >
@@ -101,7 +102,7 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
              {data.description &&(<div><p className={`text-18 text-paragraph ${descclass} mt-4 2xl:mt-6`}>{data.description}</p></div>)}
             </div>
             {data?.points && data?.points.length > 0 &&(
-            <div className={`grid grid-cols-1 w-fit gap-2 ${stackPoints ? "md:gap-3" : "md:grid-cols-[max-content_max-content] md:gap-6 xl:md:gap-x-[52px]"}`}>
+            <div className={`grid grid-cols-1 w-fit gap-2 ${stackPoints ? "md:gap-3" : "md:grid-cols-[max-content_max-content] md:gap-6 xl:md:gap-x-[52px]"}${lightOverlay ? " md:max-xl:grid-cols-1! md:max-xl:gap-3!" : ""}`}>
               {data.points.map((item, i) => (
                 <div className="flex gap-2 items-center" key={i}>
                   <div className="flex shrink-0 gap-2 items-center w-5 h-5 rounded-full bg-primary justify-center">

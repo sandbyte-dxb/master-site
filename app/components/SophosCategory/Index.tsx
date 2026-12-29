@@ -9,7 +9,7 @@ import ModelGroups, { type ModelGroupsData } from "./Sections/ModelGroups";
 // one icon-card section, FAQ and the quote form. Each page has a data file in ./data.
 export interface SophosCategoryData {
   slug: string;
-  seo: { title: string; description: string; image: string };
+  seo: { title: string; description: string; image: string; imageInfo?: { width: number; height: number; type: string; alt: string } };
   jsonLd: Record<string, unknown>[]; // from the handoff, with its production URLs
   hero: PartnerHeroData;
   models: ModelGroupsData;

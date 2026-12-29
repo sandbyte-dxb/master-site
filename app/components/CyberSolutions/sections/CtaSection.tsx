@@ -2,7 +2,9 @@ import FooterCta from "@/app/components/common/Banner/FooterCta";
 import Anchor from "./Anchor";
 import type { SectionOf } from "./pick";
 
-export default function CtaSection({ s, w = "max-w-[52ch]" }: { s: SectionOf<"cta">; w?: string }) {
+// lightOverlay: optional (default off), a shorter white fade on desktop that keeps the right side of the photo clear;
+// tablets get a narrower text block, so it stays off the subject
+export default function CtaSection({ s, w = "max-w-[52ch]", lightOverlay = false }: { s: SectionOf<"cta">; w?: string; lightOverlay?: boolean }) {
   return (
     <Anchor id={s.id}>
       <FooterCta
@@ -19,7 +21,8 @@ export default function CtaSection({ s, w = "max-w-[52ch]" }: { s: SectionOf<"ct
           ctaHref: s.button.href,
           ctaHideUrl: s.button.hideUrl,
         }}
-        descclass="max-w-[60ch]"
+        descclass={lightOverlay ? "max-w-[60ch] md:max-xl:max-w-[38ch]" : "max-w-[60ch]"}
+        lightOverlay={lightOverlay}
         sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135px]"
       />
     </Anchor>

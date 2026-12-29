@@ -7,7 +7,9 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
   "seo": {
     "title": "Sophos Endpoint Security in Dubai & UAE | EDR, MDR | GS IT",
     "description": "Sophos Endpoint, EDR, XDR, MDR and workload protection in Dubai and the UAE. A 2026 Gartner Leader for endpoint, supplied and set up by GS IT.",
-    "image": "/assets/images/sophos/sophos-endpoint-hero.webp"
+    // Share image: the mobile banner
+    "image": "/assets/images/sophos/sophos-endpoint-banner-mobile-v2.jpg",
+    "imageInfo": { "width": 760, "height": 722, "type": "image/jpeg", "alt": "Sophos logo on a desktop monitor beside a laptop and a phone on a white desk" }
   },
   "jsonLd": [
     {
@@ -40,13 +42,11 @@ const data: Omit<SophosCategoryData, "enquiry"> = {
     }
   ],
   "hero": {
-    "art": "/assets/images/sophos/sophos-endpoint-hero.webp",
-    "artFocus": {
-      "ratio": "1851 / 850",
-      "x": 0.704,
-      "y": 0.424
+    "photo": {
+      "desktop": "/assets/images/sophos/sophos-endpoint-banner.jpg",
+      "mobile": "/assets/images/sophos/sophos-endpoint-banner-mobile-v2.jpg",
+      "alt": "Sophos logo on a desktop monitor beside a laptop and a phone on a white desk"
     },
-     
     "tag": "Device & Workload Defense",
     "heading": [
       "Sophos Endpoint Security",

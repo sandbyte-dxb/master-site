@@ -48,6 +48,7 @@ export function StepsSection({ data: s }: { data: SectionOf<"steps"> }) {
         subtitleClass="max-w-[60ch]"
         approachData={{ ...s.head, data: s.items }}
         {...(s.columns === 5 ? { gridclass: "grid-cols-1 md:grid-cols-3 xl:grid-cols-5" } : {})}
+        {...(s.columns === 4 ? { gridclass: "grid-cols-1 md:grid-cols-2 lg:grid-cols-3 3xl:grid-cols-4" } : {})}
       >
         {s.note && <Note text={s.note} />}
         {s.proc && <ProcPanel data={s.proc} />}
@@ -80,10 +81,11 @@ export function RelatedSection({ data: s }: { data: SectionOf<"related"> }) {
   );
 }
 
-export function FaqBlock({ data: s }: { data: SectionOf<"faq"> }) {
+// showAllOnMobile: opt-in, phones show every question with no "See All" button (default off)
+export function FaqBlock({ data: s, showAllOnMobile }: { data: SectionOf<"faq">; showAllOnMobile?: boolean }) {
   return (
     <div id={s.id} className="scroll-mt-8">
-      <FaqSection variant="defaultBorder" faqHeaderData={s.head} faqData={s.items} />
+      <FaqSection variant="defaultBorder" faqHeaderData={s.head} faqData={s.items} showAllOnMobile={showAllOnMobile} />
     </div>
   );
 }

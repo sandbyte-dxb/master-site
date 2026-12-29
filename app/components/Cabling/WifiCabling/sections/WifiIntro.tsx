@@ -56,18 +56,20 @@ export default function WifiIntro({ data }: { data: WifiIntroData }) {
   return (
     <section id="overview" className="relative isolate overflow-hidden rounded-2xl bg-white">
       {/* Desktop photo: a full-width image with the access point on the right and its own
-          white fade on the left, so it covers the whole section, anchored right. */}
+          white fade on the left, so it covers the whole section, anchored right.
+          `unoptimized`: recompressing blurs the access point and puts bands in the soft fade. */}
       <div className="absolute inset-0 -z-10 hidden lg:block">
-        <Image src={data.image} alt={data.imageAlt} fill sizes="100vw" className="object-cover object-right" />
+        <Image src={data.image} alt={data.imageAlt} fill sizes="100vw" unoptimized className="object-cover object-right" />
       </div>
 
-      {/* Mobile / tablet photo */}
+      {/* Mobile / tablet photo, `unoptimized` for the same reason */}
       <div className="relative h-[300px] sm:h-[374px] lg:hidden">
         <Image
           src={data.imageMobile ?? data.image}
           alt={data.imageAlt}
           fill
           sizes="100vw"
+          unoptimized
           className="object-cover"
           style={{
             WebkitMaskImage: "linear-gradient(to bottom, #000 70%, transparent 100%)",

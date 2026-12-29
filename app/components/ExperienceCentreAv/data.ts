@@ -5,32 +5,32 @@ const data = {
     tag: "Experience Center AV Solutions · Dubai & UAE",
     heading: "Experience Center AV \n Solutions in Dubai",
     highlightLast: 3,
-    description: "Every visitor should follow the story, hear the host and leave convinced. GS IT designs, programs and supports experience center AV, and runs the cabling, network and security behind it. One team, accountable for every zone.",
+    description: "Every visitor should follow the story, hear the host and leave convinced. GS IT designs, programs and supports experience center AV, and runs the cabling, network and security behind it. One partner, accountable for every zone.",
     backgroundImage: "/assets/images/experience-center/banner.jpeg",
     mobbanner: "/assets/images/experience-center/mob-banner.jpeg",
     backgroundImageAlt: "Experience center gallery with tall vertical display screens, carved wood panels and visitors walking through",
     buttons: [
       {
-        text: "Book a free site survey",
+        text: "Explore center types",
         icon: "ArrowRight",
         bgButton: "bg-primary",
         dark: true,
-        href: "#contact",
+        href: "#center-types",
         hideUrl: true,
       },
       {
-        text: "Explore center types",
+        text: "Book a site survey",
         icon: "ArrowRight",
         hoverScroll: true,
         bgButton: "bg-white",
         dark: false,
-        href: "#center-types",
+        href: "#contact",
         hideUrl: true,
       },
     ],
     points: [
       {
-        value: "{years}+ Years",
+        value: "{years}+ years",
         desc: "Delivering AV & IT in the UAE",
       },
       {
@@ -49,7 +49,7 @@ const data = {
   },
   overviewData: {
     tag: "Overview",
-    heading: "Complete AV Systems Integrated \n for Showrooms and Experience Centers",
+    heading: "Complete AV Systems Integrated \n for Showrooms & Experience Centers",
     highlightLast: 5,
     subhead: "GS IT plans each experience center around your audience, your space and the story you need to tell.",
     items: [
@@ -74,14 +74,14 @@ const data = {
       {
         type: "card",
         icon: "Users",
-        title: "One Accountable Team",
-        description: "The engineers who survey the space also program the center and stay through handover.",
+        title: "One Accountable Partner",
+        description: "Our AV, content and network specialists work to one plan, with one point of contact through handover.",
       },
       {
         type: "card",
         icon: "ShieldCheck",
         title: "Only the Experience Shows",
-        description: "Players, racks and cabling sit in joinery and back-of-house, so guests see the story, not the kit.",
+        description: "Players, racks and cabling stay hidden in joinery and back-of-house areas, keeping attention on the story.",
       },
       {
         type: "image",
@@ -95,7 +95,7 @@ const data = {
     tag: "Center Types",
     heading: "Different Audiences. \n Different Centers.",
     highlightLast: 2,
-    subhead: "A showroom sells one product. A visitor center informs thousands of walk-ins. Who visits decides how many zones you need and what goes in each. Pick the closest match. Your site survey confirms it.",
+    subhead: "The number of zones and the technology in each depend on who visits. Pick the closest match, and your site survey will confirm the final plan.",
     tabsLabel: "Center type",
     specs: [
       {
@@ -119,7 +119,7 @@ const data = {
         title: "Control & Tour",
       },
     ],
-    fitLabel: "Typical fit",
+    fitLabel: "Typical Fit",
     tiers: [
       {
         label: "Showroom",
@@ -130,7 +130,7 @@ const data = {
         int: "Touch kiosk beside the hero product, wall touch panel at the entrance",
         snd: "Two to three zones, background music plus product audio",
         ctl: "One tablet for open, close and launch scenes, with lighting",
-        fit: "automotive, luxury and retail showrooms. Fewer zones, so every screen has to earn its place next to the product.",
+        fit: "Automotive, luxury and retail showrooms. Fewer zones, so every screen has to earn its place next to the product.",
       },
       {
         label: "Sales Gallery",
@@ -139,9 +139,9 @@ const data = {
         alt: "Real estate sales gallery with a lit scale model, LED city wall, touch table and immersive room entrance",
         disp: "Vision wall, projection mapped onto the scale model and an immersive room",
         int: "Model touch table to light up units, amenities and views",
-        snd: "Four to five zones, with directional audio at the model",
+        snd: "Four to five audio zones, with directional audio at the model",
         ctl: "Guided tour mode linking model, wall and immersive room",
-        fit: "real estate sales galleries. The model and the immersive room carry the sale, so they get the most planning.",
+        fit: "Real estate sales galleries. The model and the immersive room carry the sale, so they get the most planning.",
       },
       {
         label: "Corporate",
@@ -152,7 +152,7 @@ const data = {
         int: "Touch tables and kiosks at each demo, RFID triggers where useful",
         snd: "Six to seven zones, briefing room tuned for video calls",
         ctl: "Tour mode, audience playlists and briefing room VC on one system",
-        fit: "technology, energy and corporate solution centers that host clients, partners and delegations every week.",
+        fit: "Technology, energy and corporate solution centers that host clients, partners and delegations every week.",
       },
       {
         label: "Visitor Center",
@@ -163,33 +163,33 @@ const data = {
         int: "Waist-height touchscreen exhibits along both sides of the gallery",
         snd: "Zoned audio per exhibit, multi-language options",
         ctl: "Self-guided mode with floor wayfinding lights and a host override",
-        fit: "government vision centers, museums and visitor centers where most guests explore on their own.",
+        fit: "Government vision centers, museums and visitor centers where most guests explore on their own.",
       },
     ],
     industries: [
       {
         title: "Real estate",
-        text: "sales galleries",
+        text: "Sales galleries",
       },
       {
         title: "Automotive",
-        text: "brand showrooms",
+        text: "Brand showrooms",
       },
       {
         title: "Technology",
-        text: "solution & innovation centers",
+        text: "Solution & innovation centers",
       },
       {
         title: "Government",
-        text: "visitor & vision centers",
+        text: "Visitor & vision centers",
       },
       {
         title: "Energy & utilities",
-        text: "customer centers",
+        text: "Customer centers",
       },
       {
         title: "Corporate",
-        text: "executive briefing centers",
+        text: "Executive briefing centers",
       },
     ],
     rules: [
@@ -216,8 +216,8 @@ const data = {
   },
   systemData: {
     tag: "The Complete System",
-    heading: "Every Zone of the Center. \n One Accountable Team.",
-    highlightLast: 3,
+    heading: "Screens, Sound & Control \n for a Connected Visitor Tour",
+    highlightLast: 5,
     subhead: "Displays, interaction, control and the infrastructure underneath, delivered end to end. No gaps between content, AV and IT.",
     cardData: [
       {
@@ -330,12 +330,12 @@ const data = {
     highlightLast: 3,
     imageSrc: "/assets/images/video-conf/GS.AV.svg",
     imageAlt: "GS AV",
-    rightDescription: "We design with the brands your IT team already trusts, chosen for each zone, not for a margin.",
+    rightDescription: "We design with established AV and media brands chosen to suit each zone.",
   },
   partnersCategories: [
     {
       id: "display",
-      title: "Projection & display",
+      title: "Projection & Display",
       logos: [
         {
           src: "/assets/images/partners/barco.svg",
@@ -383,7 +383,7 @@ const data = {
     },
     {
       id: "control",
-      title: "Control & signal",
+      title: "Control & Signal",
       logos: [
         {
           src: "/assets/images/video-conf/tech-partner/crestron.svg",
@@ -409,7 +409,7 @@ const data = {
     },
     {
       id: "content",
-      title: "Content, interactive & media platforms",
+      title: "Content, Interactive & Media Platforms",
       logos: [
         {
           src: "/assets/images/video-conf/tech-partner/mss1.svg",
@@ -484,7 +484,7 @@ const data = {
       },
       {
         icon: "Rss",
-        title: "Remote Monitoring",
+        title: "Device Alerts",
         description: "Faults flagged before a VIP tour starts.",
         featured: false,
         href: "",
@@ -501,11 +501,11 @@ const data = {
   },
   challengesData: {
     tag: "The Problem & Our Solution",
-    heading: "Six Ways Experience Centers Fail. \n How We Design Them Out.",
+    heading: "Why Experience Centers Underperform \n & What We Do Differently",
     highlightLast: 5,
     subhead: "Most centers that disappoint were designed zone by zone, by different suppliers. Each problem below has a fix that starts at the survey.",
-    problemLabel: "The problem",
-    solutionLabel: "Our solution",
+    problemLabel: "The Problem",
+    solutionLabel: "Our Solution",
     rows: [
       {
         problem: {
@@ -551,7 +551,7 @@ const data = {
         },
         solution: {
           title: "Hardware sized for the software",
-          text: "Players and PCs specified to the content's real demands, tested with the final build and watched remotely after launch.",
+          text: "Players and PCs specified to the content's real demands and tested before launch, with health checks available under an AV AMC.",
           tagline: "Responsive from the first touch",
         },
       },
@@ -569,12 +569,12 @@ const data = {
       },
       {
         problem: {
-          title: "AV, content and IT blame each other",
+          title: "Suppliers dispute who should fix the issue",
           text: "When a screen goes dark before a VIP visit, the agency points at the hardware and the integrator points at the network.",
           tagline: "Faults that stay open for weeks",
         },
         solution: {
-          title: "One team owns the AV and the network",
+          title: "One partner for the AV and the network",
           text: "GS IT produces the content and runs the AV, cabling, network and security. One team works to one specification.",
           tagline: "One owner for every fault",
         },
@@ -592,8 +592,8 @@ const data = {
     highlightLast: 5,
     subhead: "An experience center runs more screens, players and network traffic than most offices. Most faults sit between AV and IT. We own both sides, so nothing falls between them.",
     feature: {
-      title: "One partner. Every zone of the center.",
-      text: "A typical experience center involves an AV integrator, a content agency, a fit-out contractor, a network team and an MEP consultant. With GS IT, it is one contract and one point of accountability, from the content on screen to the cabling behind it.",
+      title: "One Partner Behind the Full Center",
+      text: "A typical experience center involves an AV integrator, a content agency and a network team, working with your fit-out contractor and MEP consultant. GS IT brings AV, content and network together under one contract and one point of accountability.",
       layers: [
         {
           label: "Films, motion graphics & interactive apps",
@@ -616,7 +616,7 @@ const data = {
           tag: "Cyber Security Department",
         },
         {
-          label: "AMC & SLA-backed support",
+          label: "Optional AMC support",
           tag: "Managed Services Department",
         },
       ],
@@ -636,7 +636,7 @@ const data = {
       },
       {
         title: "Rehearsed Before Approval",
-        description: "Your hosts run real tours before we close the project.",
+        description: "Hosts practice full tours before the center is signed off.",
       },
       {
         title: "Fit-Out Coordination",
@@ -650,9 +650,9 @@ const data = {
   },
   deploymentData: {
     tag: "How We Work",
-    heading: "Six Stages. \n Two Approvals. One Team.",
-    highlightLast: 4,
-    subhead: "You approve the 2D and 3D design before anything is ordered, and you approve the center before we close the project. The engineers who survey your space stay with it to handover.",
+    heading: "A Clear Path from \n First Visit to Final Rehearsal",
+    highlightLast: 5,
+    subhead: "You approve the design before anything is ordered, the content before installation, and the center before handover.",
     labels: {
       list: "What happens",
       you: "Your involvement",
@@ -720,6 +720,7 @@ const data = {
         you: "Approve storyboards and final content",
         out: "Final content for every zone",
         time: "Depends on the number of zones and films",
+        gate: "Your approval",
       },
       {
         title: "Installation & Programming",
@@ -755,7 +756,7 @@ const data = {
     ],
     after: {
       title: "After handover",
-      text: "Early issues are usually small: a new content file or a software update. We stay reachable through the settling-in period. An AV AMC adds monitoring, preventive visits and pre-tour checks.",
+      text: "Early issues are usually small: a new content file or a software update. We stay reachable through the settling-in period. An AV AMC adds preventive visits, remote health checks and pre-tour testing.",
       button: "Ask about AV AMC",
       href: "/av-annual-maintenance-contract",
     },
@@ -767,7 +768,7 @@ const data = {
     faqData: [
       {
         question: "How long does an experience center project take?",
-        answer: "It depends on the number of zones, the fit-out program and equipment lead times. AV design should start alongside interior design, not after it. We give you a dated program after the survey.",
+        answer: "It depends on the number of zones, the fit-out program and equipment lead times. AV design should start alongside interior design. You receive a dated schedule once the design is approved.",
         links: [
           {
             text: "AV design",
@@ -835,14 +836,14 @@ const data = {
     backgroundImage: "/assets/images/experience-center/cta-banner.jpeg",
     mobbanner: "/assets/images/experience-center/mob-cta-banner-v2.jpeg",
     tag: "Planning an Experience Center?",
-    heading: "Start With Your Audience. \n We'll Build the Center Around It.",
+    heading: "Start with Your Audience. \n We'll Build the Center Around It.",
     highlightLast: 10,
-    description: "Tell us who visits and when you plan to open. An engineer will survey your space and come back with a zoned design sized to it, not a catalog quote.",
+    description: "Tell us who visits and when you plan to open. An engineer will survey your space and prepare a zoned design sized to it.",
     points: [
-      "Free Site Survey and Space Measurement",
-      "Zone Plan Built Around Your Audience",
-      "Content and AV Planned by One Team",
-      "One Team from Drawing Through Handover",
+      "Free site survey and space measurement",
+      "Zone plan for your audience",
+      "Content and AV planned together",
+      "One point of contact through handover",
     ],
     cta: "Talk to an AV specialist",
     ctaHref: "mailto:hello@gs-it.ae",
@@ -853,7 +854,7 @@ const data = {
     tag: "Related Services",
     heading: "Fully Integrated Experience Centers, \n Zero Handover Gaps",
     highlightLast: 3,
-    subhead: "The services that sit behind an experience center, delivered by the same team.",
+    subhead: "These services cover the displays, rooms and network that support an experience center.",
     data: [
       {
         title: "Immersive Room AV",
@@ -862,7 +863,7 @@ const data = {
       },
       {
         title: "Digital Signage",
-        description: "Welcome and wayfinding screens on one CMS.",
+        description: "Visitor screens managed from one platform.",
         href: "/digital-signage-solutions",
       },
       {
