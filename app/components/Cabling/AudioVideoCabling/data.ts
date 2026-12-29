@@ -9,8 +9,8 @@ import { testimonials } from "../CableRearrangement/data";
 const assetRoot = "/assets/images/cabling/av-cabling";
 
 export const audioVideoCablingAssets = {
-  heroDesktop: `${assetRoot}/av-cabling-hero-meeting-room.webp`,
-  heroMobile: `${assetRoot}/av-cabling-hero-meeting-room-mobile.jpg`,
+  heroDesktop: `${assetRoot}/av-cabling-hero-video-meeting.webp`,
+  heroMobile: `${assetRoot}/av-cabling-hero-video-meeting-mobile.jpg`,
   explainer: `${assetRoot}/av-cabling-explained-desktop.webp`,
   explainerMobile: `${assetRoot}/av-cabling-explained-mobile.jpg`,
   services: {

@@ -1,6 +1,7 @@
 import BannerMain from "@/app/components/common/Banner/BannerMain";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
+import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import { TrustedbyData, cablingTestimonialsData } from "@/app/components/common/data";
 
 import Services from "@/app/components/CablingServicePage/Sections/Services";
@@ -36,11 +37,20 @@ export default function CableRearrangement() {
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
 
-      <Services data={data.services} />
+      {/* The hero's "See our services" button lands here, at the section title (the shared section keeps #services on its card grid) */}
+      <div id="our-services">
+        <Services data={data.services} />
+      </div>
       <Attention data={data.attention} />
       <RackComparison data={data.rackComparison} />
       <LiveWork data={data.liveWork} />
       <RepairProcess data={data.repairProcess} />
+      {/* Maintenance visits: a short title-and-text block, with the same section and heading styles as the others */}
+      <section className="rounded-2xl bg-white py-82">
+        <div className="container">
+          <SectionHeader data={data.maintenanceVisits.header} variant="subtitle" className="pt-0 xl:pt-0" />
+        </div>
+      </section>
       <Pricing data={data.pricing} />
       <Testimonials data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />
       <RelatedServices data={data.relatedServices} />
