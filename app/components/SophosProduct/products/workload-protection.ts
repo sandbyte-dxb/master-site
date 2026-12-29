@@ -14,7 +14,7 @@ export const workloadProtection: SophosProductData = {
     description: "Sophos Workload Protection in Dubai: security for Windows and Linux servers, containers and cloud workloads. Deployed by GS IT, a Sophos Gold Partner.",
   },
   name: "Sophos Workload Protection",
-  image: "/assets/images/sophos/products/sophos-workload-protection.webp",
+  image: "/assets/images/sophos/products/sophos-workload-protection.jpg",
   category: { label: "Sophos Endpoint Security", href: "/sophos-endpoint-security" },
   heroData: {
     crumbs: [
@@ -24,8 +24,9 @@ export const workloadProtection: SophosProductData = {
       { label: "Sophos Workload Protection" },
     ],
     image: {
-      src: "/assets/images/sophos/products/sophos-workload-protection.webp",
-      alt: "Sophos Workload Protection product visual",
+      src: "/assets/images/sophos/products/sophos-workload-protection.jpg",
+      alt: "Sophos shield protecting two server stacks and a group of containers, all linked to one threat detection panel",
+      cover: true,
     },
     badge: sophosBadge,
     tag: "Server & Container Security",

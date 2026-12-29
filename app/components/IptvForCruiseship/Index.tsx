@@ -27,7 +27,7 @@ const Index = () => {
       <DeliveryProcess approachData={howweworkData} variant={'subtitleBorder'} />
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />  
       <Testimonials data={testimonialsData.review.filter((r) => !hiddenReviewNames.includes(r.name))} header={testimonialsData.Header} />
-      <FooterCta data={recomData} descclass="max-w-[68ch]" sectionspace="pt-[calc((100vw-32px)*1.029+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />
+      <FooterCta data={recomData} mobileImageHeight={340} descclass="max-w-[68ch]" sectionspace="pt-[calc((100vw-32px)*1.029+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} /> 
     </>
   );

@@ -2,16 +2,16 @@ import { portfolioFormatted } from "@/app/components/common/data";
 import { portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: "WI-FI 6/6E/7 DEPLOYMENT · DUBAI, UAE",
+  tag: "WI-FI 6/6E/7 DEPLOYMENT · DUBAI & UAE",
   heading: "Scalable Wi-Fi Solutions in Dubai for \n Modern Workplaces",
   highlightLast: 3,
-  description: "GS IT designs and deploys secure, scalable wireless networks across UAE, built for high-density environments, outdoor coverage, and enterprise-grade performance.",
+  description: "GS IT designs and deploys secure, scalable wireless networks across the UAE, built for high-density environments, outdoor coverage, and enterprise-grade performance.",
   backgroundImage: "/assets/images/wi-fi-solutions/banner.jpeg",
   mobbanner: "/assets/images/wi-fi-solutions/mob-banner.jpeg",
   backgroundImageAlt: "Smiling professional working on a laptop in a bright office",
   points: [
-    { value: `${portfolioData.years}+`, desc: "Years in IT Deployment" },
-    { value: "Wi-Fi 6/6E/7", desc: "Future-ready solutions" },
+    { value: `${portfolioData.years}+`, desc: "Years in IT deployment" },
+    { value: "6, 6E & 7", desc: "Wi-Fi standards deployed" },
     { value: 'Secure', desc: "Access & policy control" },
     { value: "UAE", desc: "Indoor & outdoor coverage" }
   ],
@@ -25,7 +25,7 @@ export const bannerData = {
       hideUrl: true,
     },
     {
-      text: "Connect with <uppercase>W</uppercase>i-<uppercase>F</uppercase>i experts",
+      text: "Book a consultation",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
@@ -38,26 +38,26 @@ export const servicesData = {
   tag: "What We Fix",
   heading: "Major Wi-Fi \n Challenges We Solve",
   highlightLast: 3,
-  subhead: "Dubai's complex buildings, dense commercial environments, and extreme heat make basic consumer routers unreliable. These are the issues our professional Wi-Fi setup resolves.",
+  subhead: "Thick walls, crowded channels and high user numbers can quickly expose the limits of consumer routers. Our professional Wi-Fi setup addresses the causes behind weak and unstable connections.",
 servicesData: [
   {
     icon: "AlignHorizontalSpaceAround",
     title: "Patchy Coverage & Dead Zones",
-    description: "Consumer APs fail in large spaces, so we provide complete signal coverage across all areas.",
+    description: "Consumer APs struggle in large spaces. We plan access point placement around the areas you need covered.",
     href: "#",
     featured: true,
   },
   {
     icon: "SignalHigh",
     title: "Network Instability Under Load",
-    description: "We build networks that stay stable during peak usage, preventing crashes when traffic spikes.",
+    description: "We plan capacity for peak usage to help the network stay stable when traffic spikes.",
     href: "#",
     featured: true,
   },
   {
     icon: "ShieldQuestion",
     title: "Weak Security Controls",
-    description: "Our teams deliver isolated, policy-driven segments that successfully protect every user type.",
+    description: "Our teams set up isolated, policy-driven segments for staff, guests and connected devices.",
     href: "#",
     featured: true,
   },
@@ -78,7 +78,7 @@ servicesData: [
   {
     icon: "Cast",
     title: "Roaming Drops Across APs",
-    description: "We steer devices to the nearest signal dynamically, preventing drops as people walk.",
+    description: "Careful tuning of access point overlap and roaming settings helps devices stay connected as people move.",
     href: "#",
     featured: true,
   },
@@ -87,15 +87,17 @@ servicesData: [
 
 
 export const partnersHeaderData = {
-  tag: "Our Partners",
+  tag: "Wi-Fi Partners",
   heading: "Our Technology Partners ",
   highlightLast: 1,
 }
 export const partnerslogoData = [
-  { src: "/assets/images/wi-fi-solutions/partner1.svg", alt: "Synology" },
-  { src: "/assets/images/wi-fi-solutions/partner3.svg", alt: "QNAP" },
-  { src: "/assets/images/wi-fi-solutions/partner4.svg", alt: "NetApp" },
-  { src: "/assets/images/wi-fi-solutions/partner5.svg", alt: "Hewlett Packard Enterprise" },
+  { src: "/assets/images/partners/cisco-logo.svg", alt: "Cisco logo" },
+  { src: "/assets/images/partners/hpe-logo.png", alt: "HPE logo" },
+  { src: "/assets/images/partners/fortinet-logo.svg", alt: "Fortinet logo" },
+  { src: "/assets/images/partners/ubiquiti-unifi-logo.png", alt: "Ubiquiti UniFi logo" },
+  { src: "/assets/images/partners/omada-tp-link-logo.png", alt: "Omada by TP-Link logo" },
+  { src: "/assets/images/partners/huawei-logo.png", alt: "Huawei logo" },
 ];
 
 
@@ -105,12 +107,12 @@ export const partnerslogoData = [
 export const recomData = {
   backgroundImage: "/assets/images/wi-fi-solutions/ctabanner.jpeg",
   mobbanner: "/assets/images/wi-fi-solutions/mob-ctabanner.jpg",
-  tag: "",
-  heading: "Ready to switch to professional Wi-Fi \n solutions for network stability? ",
+  tag: "Get Started",
+  heading: "Ready to Switch to Professional Wi-Fi \n Solutions for Network Stability?",
   highlightLast: 11,
-  description: "Connect with GS IT for expert Wi-Fi installation in Dubai. We handle everything from design and deployment to ongoing support, backed by SLA commitments.",
+  description: "Connect with GS IT for expert Wi-Fi installation in Dubai, including design, deployment and ongoing support through an AMC or managed Wi-Fi plan.",
 
-  cta: "Book your free consultation",
+  cta: "Book a consultation",
   ctaHref: "/contact-it-services-dubai",
 };
 
@@ -118,58 +120,58 @@ export const recomData = {
 
 export const industriesData = {
   tag: "INDUSTRIES WE SERVE  ",
-  heading: "Wi-Fi Solutions for \n Every Industry Across UAE",
-  highlightLast: 4,
+  heading: "Wi-Fi Solutions for \n Every Industry Across the UAE",
+  highlightLast: 5,
   subhead:
     "GS IT deploys Wi-Fi solutions across the UAE's major sectors to meet high client density and cloud-based workflow requirements.",
   data: [
     {
       icon: "Handshake",
       title: "Hospitality",
-      description: "Wi-Fi for hotel guests, digital check-in & IoT locks.",
+      description: "Wi-Fi for hotel guests, digital check-in and IoT locks.",
       href: "",
     },
     {
       icon: "Building",
       title: "Commercial",
-      description: "Stable network for business apps & busy office floors.",
+      description: "Stable network for business apps and busy office floors.",
       href: "",
     },
     {
       icon: "GraduationCap",
       title: "Education",
-      description: "Scalable networks for e-learning platforms & devices.",
+      description: "Scalable networks for e-learning platforms and devices.",
       href: "",
     },
     {
       icon: "Hospital",
       title: "Healthcare",
-      description: "Secure Wi-Fi protects patient records & communication.",
+      description: "Secure Wi-Fi protects patient records and communication.",
       href: "",
     },
     {
       icon: "Landmark",
       title: "Government",
-      description: "Secure, high-availability Wi-Fi for CCTV and IoT.",
+      description: "Secure Wi-Fi for staff, visitors and IoT devices.",
       href: "",
     },
     {
       icon: "MapPinHouse",
       title: "Residential",
-      description: "Wi-Fi for multiple residents, IoT, & shared amenities.",
+      description: "Wi-Fi for multiple residents, IoT and shared amenities.",
       href: "",
     },
     {
       icon: "ShoppingCart",
       title: "Retail",
-      description: "Unified network for POS systems, kiosks, & displays.",
+      description: "Unified network for POS systems, kiosks and displays.",
       href: "",
     },
   ],
 
   industryCTA: {
     title: "Your Industry",
-    description: `${portfolioFormatted.clients}+ clients across all sectors—we've got you covered.`,
+    description: `${portfolioFormatted.clients}+ clients across all sectors. Let's discuss your needs.`,
     href: "/contact-it-services-dubai",
   },
 };
@@ -178,7 +180,7 @@ export const industriesData = {
   heading: "Wi-Fi Built for \n Business-Grade Connectivity",
   highlightLast: 2 ,
   subhead:
-    "GS IT steps in to design and deliver secure and scalable wireless networks across the UAE. Our business Wi-Fi solutions are characterized by local engineers, precise planning, scalable designs, and end-to-end support.",
+    "Our business Wi-Fi solutions combine local engineers, precise planning and end-to-end support. GS IT designs each network to be secure, scalable and suited to daily business use.",
  items: [
   {
     type: "image",
@@ -190,25 +192,25 @@ export const industriesData = {
     type: "card",
     icon: "Grid2x2",
     title: "Precise Signal Mapping Before Setup",
-    description: "Technicians map exact signal coverage across your building, sizing access points precisely to space needs.",
+    description: "Technicians map signal coverage across your building to plan the number and position of access points.",
   },
   {
     type: "card",
     icon: "UserCog",
-    title: "One Team from Survey to Support",
-    description: "GS IT engineers handle surveys, cabling, mounting, setup, and support without relying on outside subcontractors.",
+    title: "One Partner from Survey to Support",
+    description: "GS IT coordinates surveys, cabling, mounting, setup and support through one point of contact.",
   },
   {
     type: "card",
     icon: "ThermometerSnowflake",
     title: "Engineered for UAE Conditions",
-    description: "Designs withstand local concrete, high heat, dust, and TDRA mandates where consumer hardware usually fails.",
+    description: "Designs account for local concrete, high heat and dust, with equipment that meets TDRA requirements.",
   },
   {
     type: "card",
     icon: "Network",
     title: "Scales Without a Complete Rebuild",
-    description: "Centralized policies let new floors or branch offices join your current network without full platform rebuilds.",
+    description: "Centralized policies let new floors or branch offices join your current network as your business grows.",
   },
   {
     type: "image",
@@ -228,14 +230,14 @@ export const industriesData = {
   {
     type: "card",
     icon: "Grid2x2X",
-    title: "Remove Weak Zones",
-    description: "Expert RF modeling and professional AP placement eliminate dead spots for uniform facility coverage.",
+    title: "Strengthen Weak Zones",
+    description: "Expert RF modeling and professional AP placement help reduce dead spots across your facility.",
   },
   {
     type: "card",
     icon: "Rocket",
     title: "Boost Device Speeds",
-    description: "Planned network designs and capacity assessments prevent congestion to support bandwidth-heavy apps.",
+    description: "Planned network designs and capacity assessments reduce congestion and support bandwidth-heavy apps.",
   },
   {
     type: "card",
@@ -247,7 +249,7 @@ export const industriesData = {
     type: "card",
     icon: "GlobeLock",
     title: "Better Network Security",
-    description: "Multi-layered protection secures vital business data and internal company operations from cyberattacks.",
+    description: "Multi-layered protection helps reduce the risk of unauthorized access to business data and systems.",
   },
   {
     type: "card",
@@ -259,7 +261,7 @@ export const industriesData = {
     type: "card",
     icon: "Split",
     title: "Cross-Building Roaming",
-    description: "Unified infrastructure keeps users fully connected across floors without experiencing dropped sessions.",
+    description: "Unified infrastructure helps users stay connected as they move between floors and buildings.",
   },
 ],
 };
@@ -316,100 +318,100 @@ export const faqHeaderData = {
   faqData: [
   {
     question: "Why do organizations in Dubai need advanced Wi-Fi solutions?",
-    answer: "Dubai's complex buildings, dense commercial environments, and extreme heat make basic routers unreliable. Advanced wireless internet in Dubai means stable coverage, smooth operations, stronger security, and consistent performance. GS IT delivers the best Wi-Fi solutions with scalable designs, centralized management, 24/7 support, and local maintenance, which are fully customized to each business's environment and requirements.",
+    answer: "Business networks in Dubai often serve many users across concrete buildings and shared towers, where basic routers struggle. Advanced wireless internet in Dubai supports stable coverage, stronger security and consistent performance. GS IT provides Wi-Fi solutions with scalable designs, centralized management and local maintenance, customized to your environment.",
   },
   {
     question: "What is the typical Wi-Fi cost in Dubai for a business network?",
     links: [{ text: "cabling needs", href: "/wifi-cabling" }],
-    answer: "The Wi-Fi price in Dubai for a business setup depends on network size, density, cabling needs, and security requirements. GS IT offers flexible, cost effective Wi Fi solutions with transparent pricing after an initial assessment, so you know the budget before any work begins.",
+    answer: "The Wi-Fi price in Dubai for a business setup depends on network size, density, cabling needs, and security requirements. GS IT offers flexible, cost-effective Wi-Fi solutions with transparent, itemized pricing after a site survey, so you know the budget before any work begins.",
   },
   {
     question: "How quickly can you install a new Wi-Fi network in the UAE?",
-    answer: "Most Wi-Fi installation Dubai projects complete within a short timeline post-survey. Smaller setups can often be done as same day Wi-Fi installation for urgent needs, while larger facilities need extended RF planning for full indoor and outdoor coverage. GS IT manages the entire process with minimum disruption.",
+    answer: "The timeline for a Wi-Fi installation depends on the size of the site, cabling and access. A medium-sized building usually takes two to four weeks from survey to handover, while larger facilities need extended RF planning for indoor and outdoor coverage.",
   },
   {
     question: "Is your support available 24/7 across Dubai and the UAE?",
-    links: [{ text: "AMC", href: "/it-amc-dubai" }, { text: "managed Wi-Fi", href: "/managed-wifi-solutions-dubai" }],
-    answer: "Yes. AMC and managed Wi-Fi clients receive 24/7 remote support with health checks, monitoring, and alerts. This guarantees immediate response to wireless internet UAE issues, especially for operations running beyond standard hours. Preventive monitoring keeps your network consistently operational.",
+    links: [{ text: "Managed Wi-Fi", href: "/managed-wifi-solutions-dubai" }, { text: "AMC", href: "/it-amc-dubai" }],
+    answer: "Yes. Managed Wi-Fi clients receive 24/7 remote monitoring and support, while AMC clients can receive up to 24/7 support, depending on the plan. For AMC clients, remote response begins within 0–10 minutes on all priorities, including wireless internet issues across the UAE.",
   },
   {
     question: "What makes GS IT a reliable Wi-Fi company in Dubai?",
-    answer: "GS IT is recognized for professional Wi-Fi solutions because we design enterprise-grade networks built for the city's unique challenges. Our Wi-Fi technicians in Dubai bring structured design, centralized management, and local on-site maintenance along with same day Wi-Fi installation for urgent business needs when required.",
+    answer: `GS IT is a Wi-Fi company in Dubai with ${portfolioData.years}+ years of experience and certified technicians. We provide professional Wi-Fi solutions with structured design, centralized management and local on-site maintenance.`,
   },
   {
     question: "How is office Wi-Fi different from standard home setup?",
     links: [{ text: "home setups", href: "/villa-wifi-solutions" }],
-    answer: "Office Wi-Fi solutions handle more users, heavier applications, and stricter security needs than home setups. They rely on multiple APs, strategic design, and centralized control to keep every device stable. This is why businesses need professional wireless internet solutions rather than consumer-grade equipment.",
+    answer: "Office Wi-Fi solutions handle more users, heavier applications, and stricter security needs than home setups. They rely on multiple APs, strategic design and centralized control to support stable connections. This is why businesses need professional wireless internet solutions rather than consumer-grade equipment.",
   },
   {
     question: "How does managed Wi-Fi work?",
     links: [{ text: "managed Wi-Fi services", href: "/managed-wifi-solutions-dubai" }],
-    answer: "Under managed Wi-Fi services, GS IT handles configuration, monitoring, updates, and troubleshooting. This reduces IT workload considerably while keeping networks optimized for high-density environments. It is ideal for businesses looking for reliable Wi-Fi solutions in Dubai without the stress of daily maintenance.",
+    answer: "Under managed Wi-Fi services, GS IT handles configuration, monitoring, updates, and troubleshooting. This reduces IT workload and keeps the network optimized as user numbers change. It is ideal for businesses looking for reliable Wi-Fi solutions in Dubai without the stress of daily maintenance.",
   },
   {
-    question: "Do you provide wi-fi solutions for multi-floor offices in Dubai?",
+    question: "Do you provide Wi-Fi solutions for multi-floor offices in Dubai?",
     links: [{ text: "commercial Wi-Fi network solutions", href: "/enterprise-wifi-solutions" }],
-    answer: "Yes. We provide commercial Wi-Fi network solutions built for multi-floor offices with high device usage. Using smart AP placement and advanced RF tuning, we guarantee dead zone elimination and network continuity. These deployments help businesses achieve a unified wireless network infrastructure that operates consistently across floors, meeting productivity and mobility needs.",
+    answer: "Yes. We provide commercial Wi-Fi network solutions built for multi-floor offices with high device usage. Smart AP placement and advanced RF tuning support dead zone elimination and network continuity. These deployments help businesses achieve a unified wireless network infrastructure that operates consistently across floors, meeting productivity and mobility needs.",
   },
   {
     question: "Is cloud-managed Wi-Fi an option for my business?",
     links: [{ text: "multi-site businesses", href: "/sd-wan-branch-connectivity-dubai" }],
-    answer: "Yes. Cloud-managed Wi-Fi enables centralized monitoring, remote configuration, and automated updates. It simplifies management while improving performance in Wi-Fi solutions for multi-site businesses. Companies using cloud control can easily manage the network from anywhere and experience stronger lifecycle oversight.",
+    answer: "Yes. Cloud-managed Wi-Fi enables centralized monitoring, remote configuration, and automated updates. It simplifies management while improving performance in Wi-Fi solutions for multi-site businesses. Your team can manage the network from any location and track device status, updates and replacements in one place.",
   },
   {
     question: "Can your solutions scale as our business expands?",
-    answer: "Yes. Our wireless internet UAE deployments are designed with scalable architecture that grows with your business. Whether you are adding floors, employees, or new devices, the network expands without impacting ongoing operations or requiring a rebuild of the existing infrastructure.",
+    answer: "Yes. Our wireless internet deployments in the UAE are designed with scalable architecture that grows with your business. Whether you are adding floors, employees or new devices, the network can expand with limited disruption and without a full rebuild.",
   },
   {
     question: "Can you design Wi-Fi for large facilities with high user density?",
     links: [{ text: "educational campuses", href: "/enterprise-wifi-solutions" }],
-    answer: "Yes. We design smart Wi-Fi systems for large facilities like logistics centers, commercial buildings, educational campuses, and event spaces. Careful AP placement, RF planning, and load distribution prevent overloads and enable consistent, long-range performance under high-demand conditions.",
+    answer: "Yes. We design smart Wi-Fi systems for large facilities like logistics centers, commercial buildings, educational campuses, and event spaces. Careful AP placement, RF planning and load distribution help prevent overloads and support consistent performance under high-demand conditions.",
   },
   {
     question: "Can GS IT fix weak signals and dead zones in an existing building?",
-    answer: "Absolutely. GS IT analyzes floor plans, material obstructions, and interference reasons to implement targeted adjustments that improve coverage. Through dead zone elimination and professional AP installation, your unified wireless network infrastructure gains stronger consistency over every business corner.",
+    answer: "Yes. GS IT analyzes floor plans, building materials and sources of interference to find the cause of weak signals and dead zones. Targeted adjustments, such as repositioning or adding access points, then improve coverage.",
   },
 ],
 };
 
 export const BridgingData = {
   tag: "After Handover",
-  heading: "What You Own and \n What We Manage",
+  heading: "What You Receive & \n What We Manage",
   highlightLast: 3,
-  subhead: "Your Wi-Fi hardware, admin access and documentation stay with you. GS IT manages monitoring, support and changes when you choose an AMC or managed Wi-Fi plan.",
+  subhead: "GS IT hands over a documented Wi-Fi network. Monitoring, support and changes are available through an AMC or managed Wi-Fi plan.",
  headers: {
-  scenario: "What You Own",
+  scenario: "What You Receive",
   with: "What We Manage (AMC/Managed Services)",
 },
 table: [
   {
-    scenariotitle: "The hardware",
-    scenario: "Fully owned by you with warranties directly registered in your name.",
-    withtittle: "24/7 remote support",
-    with: "Round-the-clock technical assistance backed by guaranteed response and resolution timeframes (SLAs).",
+    scenariotitle: "The Hardware",
+    scenario: "Installed and tested equipment, with manufacturer warranty details included.",
+    withtittle: "Up to 24/7 Remote Support",
+    with: "Technical assistance based on your plan, with response and resolution targets set in your SLA.",
   },
   {
-    scenariotitle: "Admin access",
-    scenario: "Full administrator privileges and credentials to manage your dashboard directly.",
-    withtittle: "Proactive monitoring",
-    with: "Real-time system monitoring to detect and fix issues before users notice or report them.",
+    scenariotitle: "Admin Access",
+    scenario: "Dashboard access and permissions set according to your platform and agreed scope.",
+    withtittle: "Proactive Monitoring",
+    with: "Real-time system monitoring to detect and address issues, often before users notice or report them.",
   },
   {
     scenariotitle: "Documentation",
     scenario: "Complete records of AP placement, cabling, configurations, and test results.",
-    withtittle: "Firmware and changes",
+    withtittle: "Firmware & Changes",
     with: "Off-hours updates, maintenance, and network adjustments (moves, adds, changes).",
   },
   {
-    scenariotitle: "The right to leave",
+    scenariotitle: "Freedom to Switch Providers",
     scenario: "Switch providers without needing to rebuild your network infrastructure.",
-    withtittle: "On-site attendance",
+    withtittle: "On-Site Attendance",
     with: "Across Dubai and the wider UAE, with capacity reviews as you grow.",
   },
 ],
 cta:{
   title: "Prefer to leave network maintenance to the experts?",
-  description:"Maintain a fast and secure Wi-Fi network with GS IT's proactive monitoring and guaranteed SLAs.",
+  description:"Maintain a fast and secure Wi-Fi network with proactive monitoring and SLA-backed support from GS IT.",
   button:'Get in touch',
   href: "/contact-it-services-dubai",
   background:"bg-[#F5F9FC]",
@@ -417,41 +419,41 @@ cta:{
 };
  export const  longtermValueData = {
   tag: "Core Features ",
-  heading: "What Comes \n Standard in Each Installation",
-  highlightLast: 4,
+  heading: "Key Capabilities \n for Business Wi-Fi",
+  highlightLast: 3,
   image: "/assets/images/server-and-storage/main.jpeg",
-  subhead: "The technologies that define every installation of Wi-Fi solution in Dubai.",
+  subhead: "The features included in your Wi-Fi solution in Dubai depend on your site, user numbers and chosen platform.",
 
  cards: [
   {
     id: "high-density-support",
     titleLine1: "High-Density",
     titleLine2: "Support",
-    description: "Smart load balancing and radio management easily handle thousands of active user devices.",
+    description: "Smart load balancing and radio management support high device numbers, based on the network design.",
   },
   {
     id: "smart-bandwidth-control",
     titleLine1: "Smart",
     titleLine2: "Bandwidth Control",
-    description: "Dynamic QoS policies and traffic shaping prioritize business-critical applications without lag.",
+    description: "Dynamic QoS policies and traffic shaping give business-critical applications priority at busy times.",
   },
   {
     id: "wifi-6-7-ready",
     titleLine1: "Wi-Fi",
-    titleLine2: "6/7 Ready",
-    description: "Advanced OFDMA and high PHY rates deliver highly scalable network speeds for future gear.",
+    titleLine2: "6/6E/7 Ready",
+    description: "Advanced OFDMA and higher data rates support faster connections for current and future devices.",
   },
   {
     id: "segmented-security",
     titleLine1: "Segmented",
     titleLine2: "Security",
-    description: "Guest isolation and strict access controls protect corporate data across all connected devices.",
+    description: "Guest isolation and strict access controls help keep corporate data separate from guest and IoT traffic.",
   },
   {
     id: "cloud-dashboard",
     titleLine1: "Cloud",
     titleLine2: "Dashboard",
-    description: "A single centralized interface gives you complete real-time analytics and visibility anywhere.",
+    description: "A single centralized interface shows network analytics, device status and usage across your sites.",
   },
   {
     id: "zero-touch-deployment",
@@ -463,17 +465,17 @@ cta:{
 };
 export const whyChooseUsData = {
   tag: "Why Choose Us",
-  heading: "Certified Technicians. \n Custom UAE Deployments.",
+  heading: "Certified Technicians, \n Custom UAE Deployments",
   highlightLast: 3,
-  subhead: `Businesses across Dubai and the UAE trust GS IT for professional Wi-Fi setup because we combine regional expertise with structured, standards-driven deployment practices.`,
+  subhead: `Companies choose GS IT for regional expertise and structured, standards-driven Wi-Fi deployment across the UAE.`,
   points: [
     {
       title: "UAE Market Expertise",
-      description: "Deploying Wi-Fi solutions in Dubai means our designs fit regional layouts and compliance rules.",
+      description: "Our Wi-Fi solutions in Dubai are designed around local building types and compliance rules.",
     },
     {
       title: "End-to-End Support",
-      description: "From site surveys to final reporting, our internal team covers your complete Wi-Fi services workflow.",
+      description: "GS IT manages your complete Wi-Fi services workflow, including site surveys, installation and final reporting.",
     },
     {
       title: "Certified Wi-Fi Technicians",
@@ -485,11 +487,11 @@ export const whyChooseUsData = {
     },
     {
       title: "All-in-One Wi-Fi Partner",
-      description: "Routing, switching, security, and cabling are handled by one Wi-Fi company to ease vendor tracking.",
+      description: "One Wi-Fi company coordinates routing, switching, security and cabling through dedicated specialists.",
     },
     {
       title: "SLA-Backed Support",
-      description: "Managed packages feature fixed response windows and resolution commitments for steady uptime.",
+      description: "Managed packages include response and resolution targets, written into your SLA to support uptime.",
     },
   ],
 }
@@ -498,7 +500,7 @@ export const postdevelopmentData = {
   heading: "The Professional \n Wi-Fi Implementation Process in Dubai",
   highlightLast: 5,
   subhead:
-    "At GS IT, we follow a structured and locally informed process that guarantees every Wi-Fi installation in Dubai meets the performance requirements of the specific industry.",
+    "GS IT follows a structured process for Wi-Fi installation in Dubai, shaped by local building conditions and the performance requirements of your industry.",
 data: [
   {
     number: "01",
@@ -518,7 +520,7 @@ data: [
   {
     number: "04",
     title: "Validate",
-    description: "RF tuning, heat map verification, and load tests guarantee full speed across zones.",
+    description: "RF tuning, heat map verification and load tests confirm performance in agreed zones.",
   },
   {
     number: "05",
@@ -528,7 +530,7 @@ data: [
   {
     number: "06",
     title: "Support",
-    description: "An AMC or Managed Wi-Fi plan unlocks 24/7 remote monitoring and on-site support.",
+    description: "An AMC or managed Wi-Fi plan adds on-site support and up to 24/7 remote monitoring.",
     url: "/managed-wifi-solutions-dubai"
   },
 ],
@@ -538,18 +540,18 @@ export const wstartData = {
   heading: "Every Wi-Fi Design \n Begins with RF Analysis",
   highlightLast: 4,
   subhead:
-    "Wi-Fi uses radio waves that concrete walls, floor slabs, and metal racking may block. With GS IT, an engineer attends your site, measures how your building affects coverage, and designs the Wi-Fi network around those readings.",
+    "Wi-Fi uses radio waves that concrete walls, floor slabs and metal racking may block. GS IT studies how your building affects coverage through a predictive or on-site survey and designs the Wi-Fi network around the results.",
   secondtitle:"What Our \n Engineers Measure",
 data: [
   {
     number: "01",
     title: "Floor Plan & Usage Study",
-    description: "Pre-visit, we record user counts, devices, and apps, plus study your floor plans, walls, and ceiling heights.",
+    description: "Before the visit, we review your floor plans, walls, ceiling heights, user counts, devices and applications.",
   },
   {
     number: "02",
     title: "An Engineer-Led Site Survey",
-    description: "Live readings taken room by room with professional survey kit, at desk height where the devices are kept.",
+    description: "Engineers take live readings room by room with professional equipment, measured at desk height.",
   },
   {
     number: "03",
@@ -562,7 +564,7 @@ servicesData: [
   {
     icon: "Wifi",
     title: "Signal & Obstacles",
-    description: "Signal strength and loss caused by walls or glass at desk height.",
+    description: "Signal strength, and the loss caused by walls, glass and other barriers.",
     href: "#",
     featured: true,
   }, {
@@ -588,7 +590,7 @@ servicesData: [
   },
 ],
 cta:{
-  title: "Get your site surveyed with certified Wi-Fi engineers.",
+  title: "Get your site surveyed with certified Wi-Fi engineers",
   description:"At GS IT, we measure exact RF conditions and deliver customized AP layouts before you buy hardware.",
   button:'Book your site survey',
   href: "/contact-it-services-dubai",

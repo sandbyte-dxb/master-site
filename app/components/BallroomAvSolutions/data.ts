@@ -2,7 +2,7 @@
 // Meta, OG/Twitter and schema are in ./seo.ts. {years}, {phone} and similar placeholders are filled by fillPortfolio.
 const data = {
   bannerData: {
-    tag: "Ballroom Audio Visual Solutions · Dubai, UAE · Since 2013",
+    tag: "Ballroom Audio Visual Solutions · Dubai & UAE",
     heading: "Ballroom AV \n Solutions in Dubai",
     highlightLast: 3,
     description: "GS IT transforms ballroom spaces through integrated AV infrastructure, helping your venue teams run formal events, high-stakes galas, and banquets with total confidence.",
@@ -20,7 +20,7 @@ const data = {
         hideUrl: true,
       },
       {
-        text: "Talk to <uppercase>AV</uppercase> experts",
+        text: "Book a site survey",
         icon: "ArrowRight",
         bgButton: "bg-white",
         dark: false,
@@ -38,11 +38,11 @@ const data = {
         desc: "Audio & video that follow air walls",
       },
       {
-        value: "Even Sound",
+        value: "Even sound",
         desc: "Matched levels at front & rear tables",
       },
       {
-        value: "End-to-End",
+        value: "End-to-end",
         desc: "Survey to installation & staff handover",
       },
     ],
@@ -63,13 +63,13 @@ const data = {
         type: "card",
         icon: "DoorClosed",
         title: "High-Resolution Visuals",
-        description: "Direct-view LED screens maintain crisp 4K visibility while precision projection aligns feeds across complex walls.",
+        description: "Direct-view LED screens keep content bright and sharp, while projection covers large or irregular walls.",
       },
       {
         type: "card",
         icon: "Volume2",
         title: "Speech-First Audio Tuning",
-        description: "Digital processors tune each speaker zone, and active feedback suppressors block high-frequency room ringing.",
+        description: "Digital processors tune each speaker zone, and feedback control reduces microphone ringing.",
       },
       {
         type: "card",
@@ -133,7 +133,7 @@ const data = {
         title: "Control Panels",
       },
     ],
-    fitLabel: "Typical use",
+    fitLabel: "Typical Use",
     segments: [
       {
         label: "Three Separate Events",
@@ -187,7 +187,7 @@ const data = {
       },
       {
         title: "Throw Distance",
-        text: "Room depth sets the lens choice. Short-throw mounting helps keep presenter shadows off the image.",
+        text: "Image size and room depth guide lens choice. Short-throw lenses reduce presenter shadows.",
       },
       {
         title: "Ceiling Height",
@@ -237,7 +237,7 @@ const data = {
         label: "Speakers & Listening",
         cards: [
           {
-            titleLine1: "Line Arrays System",
+            titleLine1: "Line Array Systems",
             titleLine2: "",
             description: "Rigged speaker clusters project clear audio across deep, tall halls.",
             image: "/assets/images/ballroom/sl1.jpeg",
@@ -281,7 +281,7 @@ const data = {
           {
             titleLine1: "Ceiling & Audience Microphones",
             titleLine2: "",
-            description: "Ceiling arrays suit lower sections while roving mics take audience Q&A.",
+            description: "Ceiling arrays suit low-ceiling sections while roving mics take audience Q&A.",
             image: "/assets/images/ballroom/mm3.jpeg",
           },
           {
@@ -299,7 +299,7 @@ const data = {
           {
             titleLine1: "Audio DSP Processors",
             titleLine2: "",
-            description: "Handheld mics fit panel talks, and headsets free walking presenters.",
+            description: "Processors manage levels, delays and feedback control for each zone.",
             image: "/assets/images/ballroom/pc1.jpeg",
           },
           {
@@ -341,7 +341,7 @@ const data = {
           {
             titleLine1: "Streaming Encoders & Recording",
             titleLine2: "",
-            description: "Networked matrix switchers route video sources to target displays.",
+            description: "Encoders send the live feed online while recording it for later use.",
             image: "/assets/images/ballroom/si3.jpeg",
           },
           {
@@ -442,42 +442,42 @@ const data = {
     tag: "The Problem & Our Solution",
     heading: "Tackling Everyday \n Ballroom AV Challenges",
     highlightLast: 3,
-    subhead: "Persistent ballroom AV flaws ruin guest experience unless addressed directly at the system design stage.",
-    problemLabel: "The problem",
+    subhead: "Most ballroom AV issues are easier to prevent when they are addressed at the design stage.",
+    problemLabel: "The Problem",
     solutionLabel: "Our Solution",
     rows: [
       {
         problem: {
-          title: "Rear Tables Hear Blurred Speech",
+          title: "Rear tables hear blurred speech",
           text: "High ceilings and long rooms blur speech. Turning up the front speakers only makes it worse.",
           tagline: "",
         },
         solution: {
-          title: "Distributed & Time-Aligned Sound",
+          title: "Distributed & time-aligned sound",
           text: "Zoned ceiling speakers reach far tables with delays that keep each voice in time with the stage.",
           tagline: "",
         },
       },
       {
         problem: {
-          title: "Microphones Drop Out Mid-Speech",
+          title: "Microphones drop out mid-speech",
           text: "Hotel radio traffic is dense. Mics on random channels can clash with it and drop out mid-speech.",
           tagline: "",
         },
         solution: {
-          title: "A Frequency Plan for Your Venue",
+          title: "A frequency plan for your venue",
           text: "We scan the RF spectrum on site and assign clear channels before any microphone goes live.",
           tagline: "",
         },
       },
       {
         problem: {
-          title: "Each Event Brings Its Own Rig",
+          title: "Each event brings its own rig",
           text: "When the house system falls short, clients hire outside AV and that revenue leaves the venue.",
           tagline: "",
         },
         solution: {
-          title: "A House System Sized for Your Events",
+          title: "A house system sized for your events",
           text: "A ballroom setup sized for your largest event format covers most bookings without hired gear.",
           tagline: "",
         },
@@ -491,7 +491,7 @@ const data = {
     subhead: "Routine maintenance addresses daily wear across your ballroom AV setup and keeps performance consistent over time.",
     plan: {
       title: "Ballroom AV AMC",
-      description: "Get scheduled preventive visits and remote monitoring under one SLA-backed contract, managed by the team who built your room.",
+      description: "Keep your ballroom event-ready with planned maintenance visits and remote health checks under one SLA-backed contract.",
       rows: [
         {
           label: "Critical response",
@@ -502,8 +502,8 @@ const data = {
           value: "Scheduled per contract",
         },
         {
-          label: "Monitoring",
-          value: "Remote, where network allows",
+          label: "Reporting",
+          value: "Monthly ticket summary",
         },
         {
           label: "Spares",
@@ -527,9 +527,9 @@ const data = {
         description: "Projector hours are logged to plan replacements in advance.",
       },
       {
-        icon: "Monitor",
-        title: "Remote Monitoring",
-        description: "Our support team monitors your equipment remotely and responds promptly to alerts.",
+        icon: "Database",
+        title: "Preset & Settings Backups",
+        description: "Event presets and DSP settings are saved for quick recovery after a fault.",
       },
       {
         icon: "FileText",
@@ -559,7 +559,7 @@ const data = {
     highlightLast: 4,
     subhead: "GS IT delivers scalable ballroom AV setups that adapt as venue demands and event formats change over time.",
     feature: {
-      title: "One Team for the AV & IT Behind Your Ballroom",
+      title: "One Partner for the AV & IT Behind Your Ballroom",
       text: "Ballroom projects often involve an AV vendor and a cabling contractor with a network team on top. GS IT handles all three under one contract with one point of contact.",
       layers: [
         {
@@ -635,7 +635,7 @@ const data = {
   ],
   deploymentData: {
     tag: "Deployment",
-    heading: "How a Ballroom Project \n Moves From Survey to Handover",
+    heading: "How a Ballroom Project \n Moves from Survey to Handover",
     highlightLast: 5,
     subhead: "Our structured deployment workflow aligns site engineering and rack staging with venue operating schedules.",
     labels: {
@@ -664,7 +664,7 @@ const data = {
       {
         title: "System Design & Drawings",
         summary: "Speaker plots & signal flow",
-        lead: "Speaker plots and screen sizes are sent for approval with signal flow schematics.",
+        lead: "Speaker plots and screen sizes are sent for your review with signal flow schematics.",
         list: [
           "Speaker and screen positions drawn to scale",
           "Audio zones and delays planned for each stage position",
@@ -686,14 +686,14 @@ const data = {
           "Shortlisted displays shown with your content",
           "Microphones tested by your own presenters",
           "Touch panel layouts walked through with banquet staff",
-          " Options compared against budget and design",
-          " Final equipment list confirmed after your feedback",
-          " Lead times and delivery dates confirmed",
+          "Options compared against budget and design",
+          "Final equipment list confirmed after your feedback",
+          "Lead times and delivery dates confirmed",
         ],
         you: "Attend the demo and approve the final equipment list",
         out: "Signed equipment list and purchase order",
         time: "Equipment choices are confirmed before purchase",
-        gate: "Your Approval",
+        gate: "Your approval",
       },
       {
         title: "Staging & Pre-Configuration",
@@ -735,11 +735,11 @@ const data = {
           "Speaker zones tuned and aligned to the stage",
           "Each air wall combination programmed and tested",
           "Wireless channels set to the frequency plan",
-          "Event presets built and saved with your banquet team",
+          "Event presets built and saved for your regular bookings",
           "All AV devices placed on a dedicated network segment",
           "Lighting scenes linked to each event preset",
         ],
-        you: "Input on presets from your banquet and IT teams ",
+        you: "Input on presets from your banquet and IT teams",
         out: "A tuned ballroom with working presets",
         time: "Each layout is tested and verified before handover",
       },
@@ -751,7 +751,7 @@ const data = {
           "Rehearsal run with your most used preset",
           "Each layout checked against a test list",
           "Banquet and engineering staff trained in the ballroom",
-          "Open snag items closed before final project sign-off",
+          "Open punch-list items closed before sign-off",
           "As-built drawings and manuals handed over",
           "Control file backups handed to your team",
         ],
@@ -763,7 +763,7 @@ const data = {
     ],
     after: {
       title: "Need support after handover?",
-      text: "Our AV AMC covers preventive visits and SLA-based response to keep your ballroom audio visual solutions running.",
+      text: "Our AV AMC covers scheduled maintenance and agreed response targets to keep your ballroom audio visual solutions running.",
       button: "Explore AV AMC",
       href: "/av-annual-maintenance-contract",
     },
@@ -824,8 +824,8 @@ const data = {
         ],
       },
       {
-        question: "Do you provide monitoring and support after handover?",
-        answer: "Post-handover monitoring and proactive technical maintenance are available through an annual maintenance contract (AMC) with GS IT. AMC subscribers receive routine system checks and scheduled site visits under defined response windows. Outside an active AMC, project scope ends at handover sign-off, and future service calls are quoted individually.",
+        question: "Do you provide maintenance and support after handover?",
+        answer: "Preventive maintenance and technical support are available after handover through an annual maintenance contract (AMC) with GS IT. AMC subscribers receive routine system checks and scheduled site visits under defined response windows. Outside an active AMC, project scope ends at handover sign-off, and future service calls are quoted individually.",
         links: [
           {
             text: "through an annual maintenance contract (AMC) with GS IT",
@@ -840,14 +840,14 @@ const data = {
     // Phones: the photo part of the desktop CTA (no white part), shown 340px tall above the text
     mobbanner: "/assets/images/ballroom/cta-mob-banner.webp",
     tag: "Planning a Ballroom AV Project?",
-    heading: "Elevate Every Gathering \n With Customized Ballroom AV",
+    heading: "Elevate Every Gathering \n with Customized Ballroom AV",
     highlightLast: 10,
-    description: "Partner with GS IT to deliver clear visual routing and balanced acoustics across your ballroom venues in the UAE.",
+    description: "Partner with GS IT to deliver clear visuals and balanced acoustics across your ballroom venues in the UAE.",
     points: [
-      "Ballroom Site Survey",
-      "Coverage & Sightline Plans",
-      "Itemized Equipment Scope",
-      "Preset Training for Staff",
+      "Ballroom site survey",
+      "Coverage and sightline plans",
+      "Itemized equipment scope",
+      "Preset training for staff",
     ],
     cta: "Book a consultation",
     ctaHref: "/contact-it-services-dubai",
@@ -891,7 +891,7 @@ const data = {
       {
         number: "01",
         title: "Ceiling Height & Rigging Points",
-        description: "Height sets display and speaker choices; rigging loads match validated plan.",
+        description: "Ceiling height guides display and speaker choices, and rigging loads are verified.",
       },
       {
         number: "02",

@@ -1,7 +1,7 @@
-// Generated word for word from the design handoff (pages/managed-wifi-solutions-dubai.html).
+// Text follows the edited handoff managed-wifi-edited.html.
 // Visible content only: the head tags and JSON-LD are in ./seo.ts (AGENTS.md "SEO files: one per page").
 import type { CyberSolutionContent } from "../types";
-import { contactData, portfolioData, portfolioFormatted } from "@/app/components/common/data";
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { CONTACTS, ROUTES, WIFI_CLIENT_LOGOS, partnerLogo } from "../shared/it-infrastructure-shared";
 
 const QUOTE = "#wifi-quote";
@@ -42,19 +42,19 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
   slug: "managed-wifi-solutions-dubai",
   pageName: "Managed Wi-Fi Solutions in Dubai", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
-    tag: "Managed Wi-Fi Dubai",
+    tag: "Managed Wi-Fi · Dubai & UAE",
     heading: "Completely Managed\nWi-Fi Solutions for Businesses in Dubai",
     highlightLast: 6,
     description:
-      "Through managed Wi-Fi services in Dubai, GS IT gives your business a fully operated wireless network with secure, consistent coverage for employees, guests, voice devices and operational systems. Our engineers handle design, deployment, security and day-to-day monitoring under a structured SLA.",
+      "Through managed Wi-Fi services in Dubai and across the UAE, GS IT designs, installs and manages your wireless network under a structured SLA, with consistent coverage for employees, guests, voice devices and operational systems.",
     buttons: [
-      { text: "Get a Free Wi-Fi Consultation", href: QUOTE, outline: false, hideUrl: true },
-      { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
+      { text: "See what's included", href: "#whats-included", outline: false, hideUrl: true },
+      { text: "Book a site survey", href: QUOTE, outline: true, hideUrl: true },
     ],
     points: [
-      { value: `${portfolioData.years}+`, desc: "Years Experience" },
-      { value: "Survey-Led", desc: "Access point placement" },
-      { value: "Controller or Cloud", desc: "Central management" },
+      { value: `${portfolioData.years}+`, desc: "Years of experience" },
+      { value: "Survey-led", desc: "Access point placement" },
+      { value: "Centralized", desc: "Controller or cloud management" },
       { value: "24/7", desc: "Remote monitoring" },
     ],
     image: {
@@ -75,7 +75,7 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
         tag: "Overview",
         heading: "Managed Wi-Fi Services,\nDesigned and Run for You",
         highlightLast: 5,
-        subhead: "One GS IT team surveys, designs, installs and then operates your business Wi-Fi, so you deal with one partner from the first heatmap to day-to-day support.",
+        subhead: "GS IT surveys, designs, installs and operates your business Wi-Fi through one point of contact, with day-to-day support after handover.",
       },
       layout: "side",
       tiles: [
@@ -93,7 +93,7 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
           icon: I.layers,
           title: "Design to Delivery",
           dim: "",
-          text: ["From predictive or onsite RF site surveys to controller- or cloud-managed deployment, we build your wireless connectivity end to end."],
+          text: ["From predictive or on-site RF site surveys to controller- or cloud-managed deployment, we build your wireless connectivity end to end."],
         },
         {
           variant: "light",
@@ -107,7 +107,7 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
           icon: I.tool,
           title: "Long-Term Support",
           dim: "",
-          text: ["GS IT's 24/7 remote monitoring and SLA-defined responses keep your network running without straining your internal IT team."],
+          text: ["GS IT's 24/7 remote monitoring and SLA-defined responses support your network and reduce the load on your internal IT team."],
         },
         {
           variant: "light",
@@ -141,7 +141,7 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
         { icon: I.wifiOff, title: "Frequent Downtime", description: "Unexpected outages disrupt work. Proactive monitoring helps GS IT spot faults early." },
         { icon: I.target, title: "Dead Zones & Patchy Coverage", description: "Strategic access point placement and heatmap design fix the poor RF planning that limits signal range." },
         { icon: I.lock, title: "Security Vulnerabilities", description: "Role-based SSIDs, user and device authentication and access controls separate employee, guest and IoT traffic to protect internal data." },
-        { icon: I.apps, title: "High-Density Congestion", description: "Capacity planning and Wi-Fi 6/7 access points keep performance steady under heavy device loads." },
+        { icon: I.apps, title: "High-Density Congestion", description: "Capacity planning and Wi-Fi 6, 6E and 7 access points keep performance steady under heavy device loads." },
         { icon: I.coin, title: "Unpredictable IT Costs", description: "Subscription models turn surprise maintenance and aging hardware bills into fixed monthly expenses." },
         { icon: I.monitor, title: "Lack of Unified Control", description: "Controller or cloud dashboards replace tedious one-by-one access point management with a single, high-visibility interface." },
       ],
@@ -153,14 +153,14 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
         tag: "Industries we serve",
         heading: "Managed Wireless Networks\nfor Diverse Sectors",
         highlightLast: 3,
-        subhead: "High-demand environments across the UAE rely on GS IT for wireless networks that hold up under tough conditions and growing device loads.",
+        subhead: "Organizations across the UAE rely on GS IT for wireless networks designed for demanding environments and growing device loads.",
       },
       columns: 4,
       items: [
         { icon: I.office, title: "Commercial", description: "Centralized management supports density-based, multi-floor access point deployment." },
         { icon: I.hotel, title: "Hospitality", description: "Property-wide roaming and automated guest portals reduce IT overhead." },
-        { icon: I.health, title: "Healthcare", description: "Isolated guest access protects clinical systems and telemetry equipment." },
-        { icon: I.store, title: "Retail", description: "Dedicated branch Wi-Fi keeps POS terminals and inventory tools online." },
+        { icon: I.health, title: "Healthcare", description: "Isolated guest access helps protect clinical and telemetry systems." },
+        { icon: I.store, title: "Retail", description: "Dedicated branch Wi-Fi supports the daily use of POS terminals and inventory tools." },
         { icon: I.cap, title: "Education", description: "Custom content controls and campus Wi-Fi handle high student density." },
         { icon: I.warehouse, title: "Warehousing & Logistics", description: "Industrial access points maintain coverage through high metal racks and open bays." },
         { icon: I.gov, title: "Government & Public Sector", description: "Strict network segmentation and access point policies isolate sensitive data." },
@@ -186,9 +186,9 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
       layout: "row",
       tiles: [
         { variant: "light", icon: I.cloud, title: "Cloud-Based Management", dim: "", text: ["One central controller or cloud dashboard gives visibility and policy control across every site."] },
-        { variant: "light", icon: I.target, title: "Complete Coverage Design", dim: "", text: ["Predictive or onsite surveys and RF planning deliver strong, consistent indoor and outdoor signal."] },
-        { variant: "light", icon: I.route, title: "Seamless Roaming", dim: "", text: ["Access points are planned and tuned together, so users and voice devices stay connected as they move between floors and areas."] },
-        { variant: "light", icon: I.key, title: "Secure User Access", dim: "", text: ["Role-based SSIDs, user and device authentication and network isolation keep guests, users and IoT data apart."] },
+        { variant: "light", icon: I.target, title: "Complete Coverage Design", dim: "", text: ["Predictive or on-site surveys and RF planning deliver strong, consistent indoor and outdoor signal."] },
+        { variant: "light", icon: I.route, title: "Smooth Roaming", dim: "", text: ["Access points are tuned together to help users and voice devices stay connected between floors."] },
+        { variant: "light", icon: I.key, title: "Secure User Access", dim: "", text: ["Network isolation keeps guest, employee and IoT data apart, with access based on each user's role."] },
         { variant: "light", icon: I.sliders, title: "Smart Traffic Control", dim: "", text: ["QoS policies prioritize voice and video calls over less critical traffic."] },
         { variant: "light", icon: I.chart, title: "High-Density Performance", dim: "", text: ["Wi-Fi 6, 6E and 7 access points can serve hundreds of concurrent devices, depending on model and design."] },
         { variant: "light", icon: I.globe, title: "Branded Guest Wi-Fi", dim: "", text: ["Custom portals offer secure guest logins, company branding and visitor insights."] },
@@ -232,7 +232,7 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
               tone: "white",
               title: "Plan and build",
               feats: [
-                { icon: N("01"), title: "Site Survey & RF Mapping", text: "Engineers carry out a predictive or onsite survey, mapping signals and checking interference to build precise coverage heatmaps." },
+                { icon: N("01"), title: "Site Survey & RF Mapping", text: "Engineers carry out a predictive or on-site survey, mapping signals and checking interference to build precise coverage heatmaps." },
                 {
                   icon: N("02"),
                   title: "Design & Capacity Planning",
@@ -248,7 +248,7 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
               feats: [
                 { icon: N("05"), title: "Full Deployment", text: "Access points are installed where the survey places them, covering indoor and outdoor areas." },
                 { icon: N("06"), title: "Security & Segmentation", text: "VLAN segmentation and role-based access isolate employee data from guest zones." },
-                { icon: N("07"), title: "Training & Documentation", text: "Handover sessions and documentation help your staff handle minor faults." },
+                { icon: N("07"), title: "Training & Documentation", text: "Handover sessions and documents help staff report issues and request changes." },
                 { icon: N("08"), title: "Monitoring & Optimization", text: "After go-live, GS IT provides proactive monitoring and regular network and RF optimization." },
               ],
             },
@@ -269,7 +269,7 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
       columns: ["Area", "GS IT", "Your team"],
       plainLast: true,
       rows: [
-        { label: "Survey & design", cells: ["Predictive or onsite survey, heatmaps, capacity plan and platform recommendation", "Floor plans, site access and your list of users, devices and priority areas"] },
+        { label: "Survey & design", cells: ["Predictive or on-site survey, heatmaps, capacity plan and platform recommendation", "Floor plans, site access and your list of users, devices and priority areas"] },
         { label: "Installation & setup", cells: ["Access point installation, SSIDs, authentication, guest portal and segmentation", "Approval of the design and access policies"] },
         { label: "Monitoring & faults", cells: ["24/7 monitoring, fault response within your SLA targets and RF optimization", "Reporting issues users see on site and giving engineers access when a visit is needed"] },
         { label: "Changes & updates", cells: ["Firmware updates, policy and guest-setting changes, and regular policy reviews", "Requests for new users, sites or rules"] },
@@ -341,7 +341,7 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
               {
                 label: "Visibility & Reporting",
                 values: [
-                  { text: "Visibility exists only if someone builds and maintains a monitoring setup. Most self-managed networks have no structured reporting." },
+                  { text: "Visibility depends on an internal monitoring setup, and reporting varies with the time available to maintain it." },
                   { text: "GS IT provides regular network health reports, usage analytics and performance summaries, so you always have a clear picture of your wireless network." },
                 ],
               },
@@ -404,7 +404,7 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
               title: "HPE Aruba Networking Wi-Fi",
               text: { text: "Cloud-managed business Wi-Fi that scales from a single office to multi-site enterprises." },
               rows: [
-                { label: "Management", text: "Aruba Central cloud platform or a simple app-based setup" },
+                { label: "Management", text: "HPE Aruba Networking Central cloud platform" },
                 { label: "Key capabilities", text: "AI-driven RF tuning, identity-based access, guest Wi-Fi" },
                 { label: "Best for", text: "Growing businesses that want scalable, cloud-run Wi-Fi", blue: true },
               ],
@@ -444,7 +444,7 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
               title: "Huawei eKit Wi-Fi",
               text: { text: "SMB-focused business Wi-Fi with simplified deployment and easy day-to-day management." },
               rows: [
-                { label: "Management", text: "eKit cloud app or local controller" },
+                { label: "Management", text: "eKit cloud app" },
                 { label: "Key capabilities", text: "Quick deployment, guest access, remote monitoring" },
                 { label: "Best for", text: "SMB and mid-size sites that want easy-to-manage Wi-Fi", blue: true },
               ],
@@ -460,7 +460,7 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
         tag: "Why choose us",
         heading: "Proactive Wireless Management\nfor UAE Businesses",
         highlightLast: 3,
-        subhead: `Backed by ${portfolioData.years}+ years of UAE network work, GS IT provides managed wireless network solutions that fit your budget and the way you operate.`,
+        subhead: `With ${portfolioData.years}+ years of experience in the UAE, GS IT provides managed wireless network solutions that fit your budget and the way you operate.`,
       },
       columns: 3,
       items: [
@@ -469,13 +469,13 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
         { title: "Logging & Audit Support", description: "User logging and data retention are configured to your policy, so you have records to share with auditors." },
         { title: "Customized Wi-Fi Design", description: "Every setup is designed around your actual workspace, user count and data needs, based on a site survey." },
         { title: "Future-Ready Wi-Fi Standards", description: "Designs use Wi-Fi 6, 6E or 7 where your devices support it, with 24/7 remote support and scheduled maintenance after go-live." },
-        { title: "One Partner for the Whole Network", description: "The same team can look after the switching, cabling and IT support behind your Wi-Fi, so faults don't bounce between suppliers." },
+        { title: "One Partner for the Whole Network", description: "GS IT coordinates the switching, cabling and IT support behind your Wi-Fi, with specialists in each area." },
       ],
     },
     {
       id: "client-reviews",
       type: "reviews",
-      head: { tag: "Client reviews", heading: `Trusted by\n${portfolioFormatted.clients}+ Dubai Businesses`, highlightLast: 3, subhead: "" },
+      head: { tag: "Client reviews", heading: `Trusted by\n${portfolioFormatted.clients}+ UAE Businesses`, highlightLast: 3, subhead: "" },
     },
     {
       id: "related-services",
@@ -516,7 +516,7 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
         {
           question: "How do managed Wi-Fi services in Dubai work for businesses?",
           answer:
-            "With managed Wi-Fi services in Dubai, a managed Wi-Fi provider takes over your wireless network. GS IT handles the design, deployment, security and ongoing monitoring, so your internal team doesn't have to. For your business, this means fewer IT escalations, more predictable infrastructure costs and a wireless network that GS IT keeps tuned. Connectivity becomes a business utility rather than an ongoing IT task.",
+            "Managed Wi-Fi services in Dubai begin with a site survey, which shapes the network design, installation and security setup. After go-live, GS IT works as your managed Wi-Fi provider, monitoring the network, applying updates and resolving faults under your SLA. This means fewer IT escalations, more predictable infrastructure costs and less routine work for your internal team.",
         },
         {
           question: "How much do managed Wi-Fi services cost in Dubai?",
@@ -530,34 +530,34 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
         {
           question: "What is Wi-Fi as a Service and how is it different from managed Wi-Fi?",
           answer:
-            "Both models move day-to-day Wi-Fi operations to a provider. With managed Wi-Fi, GS IT designs, deploys, secures and monitors your wireless network under an SLA. Wi-Fi as a Service is a subscription model that turns surprise maintenance and aging hardware bills into a fixed monthly expense. GS IT scopes the approach around your budget and operating preferences.",
+            "Both models move day-to-day Wi-Fi operations to a provider. With managed Wi-Fi, GS IT designs, deploys, secures and monitors your wireless network under an SLA. Wi-Fi as a Service is a subscription model that spreads equipment and upkeep into a fixed monthly expense. GS IT scopes the approach around your budget and operating preferences.",
         },
         {
           question: "How secure are managed wireless network solutions?",
           answer:
-            "Security is part of the design. Role-based SSIDs separate employees, guests, voice devices and operational systems, users and devices are authenticated before they connect, and VLAN segmentation keeps guest traffic away from internal data. GS IT also reviews and updates access policies, guest settings and segmentation rules as your business changes.",
+            "Security is part of the design. User groups are separated by SSID or role, devices are authenticated before they connect, and VLAN segmentation keeps guest traffic away from internal data. GS IT also reviews and updates access policies, guest settings and segmentation rules as your business changes.",
         },
         {
           question: "Does GS IT manage both indoor and outdoor Wi-Fi coverage in Dubai?",
           answer:
-            "Yes. Predictive or onsite surveys and RF planning cover indoor and outdoor areas, and access points are installed where the survey shows they are needed, including demanding spaces such as warehouses with high metal racks and open bays. Outdoor access points are chosen to suit the location.",
+            "Yes. Predictive or on-site surveys and RF planning cover indoor and outdoor areas, and access points are installed where the survey shows they are needed, including demanding spaces such as warehouses with high metal racks and open bays. Outdoor access points are chosen to suit the location.",
         },
         {
           question: "Can the network support many users and devices simultaneously?",
           answer:
-            "Yes, when it is designed for it. Capacity planning starts from user density and real bandwidth needs, and Wi-Fi 6, 6E and 7 access points can serve hundreds of concurrent devices, depending on the model and the design. QoS policies prioritize voice and video so business-critical traffic stays responsive under load.",
+            "Yes, when it is designed for it. Capacity planning starts from user density and real bandwidth needs, which determine the number and type of access points. QoS policies give voice and video priority under load.",
         },
         {
-          question: "What does the cloud managed Wi-Fi dashboard let me do?",
+          question: "What does the cloud-managed Wi-Fi dashboard let me do?",
           answer:
-            "A central controller or cloud dashboard gives one view of every access point and site. It is used for policy control, SSID and guest access settings, roaming and usage visibility. GS IT runs it day to day and shares regular network health reports, usage analytics and performance summaries with you.",
+            "A central controller or cloud dashboard gives one view of every access point and site. It is used for policy control, SSID and guest access settings, roaming and usage visibility. Client dashboard access and administrative permissions depend on the selected platform and agreed management scope. GS IT handles day-to-day network operations and provides regular performance reports.",
         },
         {
           question: "Is the managed Wi-Fi service scalable as my business grows?",
           answer:
-            "Yes. Centralized provisioning lets you add new sites or access points without re-engineering the network, and Wi-Fi 6, 6E and 7 access points give room for growing device numbers.",
+            "Yes. New sites and access points can join the existing setup under the same policies, and Wi-Fi 6, 6E and 7 access points give room for growing device numbers.",
           links: [
-            { text: "new sites", href: "/sd-wan-branch-connectivity-dubai" },
+            { text: "New sites", href: "/sd-wan-branch-connectivity-dubai" },
           ],
         },
         {
@@ -614,7 +614,7 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
     steps: [
       { title: "We review your space", text: "A GS IT engineer looks at your floors, users, devices and current Wi-Fi." },
       { title: "We suggest a design", text: "You receive a survey plan, a recommended platform and a support model." },
-      { title: "You get an itemized proposal", text: "Hardware, licenses, installation and support, listed separately." },
+      { title: "You get an itemized proposal", text: "After the site survey, hardware, licenses, installation and support are listed separately." },
     ],
     image: "/assets/images/network-solutions/managed-wifi-cta.webp",
     contacts: CONTACTS,
@@ -630,6 +630,6 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
     engineer: "network engineer",
     messageLabel: "Tell us about your site",
     messagePlaceholder: "Two floors in Business Bay, 120 staff plus visitors. Weak signal in the meeting rooms.",
-    submit: "Request a Wi-Fi Consultation",
+    submit: "Submit request",
   },
 };

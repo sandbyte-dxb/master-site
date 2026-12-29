@@ -1,4 +1,4 @@
-// Generated word for word from the design handoff (html/gsit-cybersecurity-handoff/pages/dlp-solutions.html).
+// Text follows the edited handoff dlp-solutions-edited.html.
 // Page content only: meta, OG/Twitter and schema are in ./seo.ts, joined by app/(user)/dlp-solutions/page.tsx.
 // Images: public/assets/images/dlp-solutions. Icons: lucide names where lucide has the same icon, otherwise the design's SVG.
 import type { CyberSolutionContent } from "../types";
@@ -22,22 +22,22 @@ export const dlpSolutions: CyberSolutionContent = {
   slug: SLUG,
   hero: {
     tag: "Data loss prevention services · Dubai, UAE · Since 2013",
-    heading: "Know Where Your Data Goes:\nDLP Solutions in Dubai",
+    heading: "Protect Your Sensitive Data With\nDLP Solutions in Dubai",
     highlightLast: 4,
     description:
-      "Sensitive data moves through emails, laptops and cloud apps every working hour. GS IT keeps that movement visible and controlled under one consistent policy across your business, tuned after go-live to cut false alerts.",
+      "Sensitive data moves through emails, laptops and cloud apps throughout the working day. GS IT provides DLP solutions across the UAE that give you visibility and control through consistent policies, tuned to reduce false alerts.",
     buttons: [
-      { text: "Book your data risk audit", href: FORM, outline: false, hideUrl: true },
-      { text: "Explore DLP channels", href: "#offer", outline: true, hideUrl: true },
+      { text: "Explore DLP channels", href: "#offer", outline: false, hideUrl: true },
+      { text: "Book your data risk review", href: FORM, outline: true, hideUrl: true },
     ],
     points: [
       {
-        value: `${portfolioData.years}+ Years`,
-        desc: "Securing UAE Businesses",
+        value: `${portfolioData.years}+ years`,
+        desc: "Securing UAE businesses",
       },
-      { value: "4 Layers", desc: "Endpoint, Email, Cloud & Network" },
-      { value: "Policy Tuning", desc: "Fewer False Alerts After Go-Live" },
-      { value: "Dubai-Based", desc: "Remote & On-Site Engineers" },
+      { value: "15+", desc: "Certified cybersecurity engineers" },
+      { value: "4 channels", desc: "Endpoint, email, cloud & network" },
+      { value: "Policy tuning", desc: "Based on real usage data" },
     ],
     image: {
       src: `${IMG}/dlp-hero.webp`,
@@ -57,14 +57,14 @@ export const dlpSolutions: CyberSolutionContent = {
         heading: "Advanced Data Loss Prevention\nSecurity in Dubai",
         highlightLast: 3,
         subhead:
-          "DLP has moved from a compliance checkbox to a daily operational need as UAE businesses share more data across cloud apps and remote devices.",
+          "DLP has become a daily operational need as UAE businesses share more data across cloud apps and remote devices.",
       },
       card: {
         icon: "ShieldCheck",
-        title: "One policy that finds,",
-        muted: "watches & controls data",
-        text: "Data loss prevention is a set of tools and policies that finds sensitive information, watches where it moves and blocks, restricts or flags transfers that break your rules, across endpoints, email, cloud apps and the network. Rules are adjusted after go-live as your business and its data change.",
-        link: { text: "Book your data risk audit", href: FORM, hideUrl: true },
+        title: "Policies That Find,",
+        muted: "Watch & Control Data",
+        text: "Data loss prevention is a set of tools and policies that finds sensitive information, watches where it moves and blocks, restricts or flags transfers that break your rules, across endpoints, email, cloud apps and the network. GS IT designs and configures these rules to suit how your business uses its data.",
+        link: { text: "Book your data risk review", href: FORM, hideUrl: true },
       },
       caption: "What DLP protects",
       // no "Step N" line on these items in the handoff
@@ -73,25 +73,25 @@ export const dlpSolutions: CyberSolutionContent = {
           icon: "Users",
           meta: "",
           title: "Client & customer records",
-          text: "Customer lists, CRM exports and client files, matched against your approved reference records.",
+          text: "Customer lists, CRM exports and client files, matched against approved reference records where supported.",
         },
         {
           icon: "Coins",
           meta: "",
           title: "Financial data",
-          text: "Finance reports, payment and account details kept off USB drives, personal email and unapproved apps.",
+          text: "Finance reports, payment details and account information, restricted from USB drives, personal email and unapproved apps.",
         },
         {
           icon: "BadgeCheck",
           meta: "",
           title: "IDs & personal data",
-          text: "ID numbers and personal details, including text inside images and screenshots through OCR.",
+          text: "ID numbers and personal details, including text in supported images and screenshots through OCR.",
         },
         {
           icon: "FileLock",
           meta: "",
           title: "Confidential business files",
-          text: "Contracts and sensitive documents, recognized through data fingerprinting even when copied or shared.",
+          text: "Contracts and sensitive documents, which data fingerprinting can recognize when copied or shared.",
         },
       ],
     },
@@ -103,13 +103,13 @@ export const dlpSolutions: CyberSolutionContent = {
         heading: "Operational Risks Driving\nthe Need for DLP",
         highlightLast: 4,
         subhead:
-          "Dubai businesses face data risks from every direction. Each one maps to a DLP control.",
+          "Dubai businesses can lose sensitive data through mistakes, misuse or weak access settings, and DLP helps control each of these risks.",
       },
       items: [
         {
           icon: "Users",
           title: "Insider Exploitation Risk",
-          text: "Users with legitimate access may accidentally or intentionally share sensitive information beyond their responsibilities.",
+          text: "Users with legitimate access may misuse it to share sensitive information outside their role.",
           fix: addressed("endpoint DLP & behavioral analytics"),
         },
         {
@@ -127,20 +127,20 @@ export const dlpSolutions: CyberSolutionContent = {
         {
           icon: USB_ICON,
           title: "Unmonitored Removable Media",
-          text: "Files copied to personal drives or USB devices can leave without authorization or visibility.",
+          text: "Files copied to USB or personal drives can leave the business without approval.",
           fix: addressed("endpoint DLP (USB control)"),
         },
         {
           icon: "Wifi",
-          title: "Vulnerable Remote Networks",
-          text: "Hybrid teams share sensitive files across locations, devices and networks.",
-          fix: addressed("network & endpoint DLP"),
+          title: "Uncontrolled Remote File Sharing",
+          text: "Files shared outside the office network can bypass the security controls applied on site.",
+          fix: addressed("endpoint & cloud DLP"),
         },
         {
           icon: "TriangleAlert",
           title: "Manual Errors Repeated at Scale",
           text: "Everyday mistakes add up, increasing the risk of data reaching the wrong people.",
-          fix: addressed("one policy across every channel"),
+          fix: addressed("consistent rules across covered channels"),
         },
       ],
     },
@@ -149,8 +149,8 @@ export const dlpSolutions: CyberSolutionContent = {
       type: "flow",
       head: {
         tag: "Our DLP solutions",
-        heading: "Data Protection Across\nEvery Channel",
-        highlightLast: 2,
+        heading: "Data Protection Across\nKey Business Channels",
+        highlightLast: 3,
         subhead:
           "Targeted DLP controls on the channels your business uses to share, store and move data.",
       },
@@ -158,12 +158,12 @@ export const dlpSolutions: CyberSolutionContent = {
         {
           icon: "Laptop",
           title: "Endpoint DLP",
-          text: "Stops sensitive files leaving company laptops and desktops through USB drives, unapproved apps and copy, print or screenshot actions.",
+          text: "Controls sensitive files leaving laptops and desktops through USB drives, unapproved apps, copying, printing and, where supported, screenshots.",
         },
         {
           icon: "Mail",
           title: "Email DLP",
-          text: "Scans outgoing messages and attachments to external recipients for sensitive content before they are sent.",
+          text: "Scans outgoing messages and attachments to external recipients for sensitive content before delivery.",
         },
         {
           icon: "Cloud",
@@ -173,7 +173,7 @@ export const dlpSolutions: CyberSolutionContent = {
         {
           icon: NETWORK_ICON,
           title: "Network DLP",
-          text: "Inspects supported outbound web traffic and file transfers to unapproved destinations.",
+          text: "Inspects supported outbound web traffic and flags or blocks file transfers to unapproved destinations.",
         },
       ],
     },
@@ -182,10 +182,10 @@ export const dlpSolutions: CyberSolutionContent = {
       type: "platform",
       head: {
         tag: "Policy in action",
-        heading: "One Policy Across\nEvery Channel",
-        highlightLast: 2,
+        heading: "Consistent Rules for\nSensitive Data Transfers",
+        highlightLast: 3,
         subhead:
-          "Every transfer is checked against the same rules, and every action is logged for audit.",
+          "Transfers through covered channels are checked against your policies, and policy actions are logged for audit.",
       },
       image: {
         src: `${IMG}/dlp-policy.webp`,
@@ -194,19 +194,19 @@ export const dlpSolutions: CyberSolutionContent = {
         height: 756,
       },
       imagePosition: "66% 50%",
-      title: "What a DLP policy can do",
-      text: "Depending on the configured policy, the platform can block a transfer, restrict it, send an alert or ask for approval before sensitive data leaves the business. Every action is recorded, so your team can review events and show auditors how data is handled.",
+      title: "What a DLP Policy Can Do",
+      text: "Depending on the configured policy, the platform can block a transfer, restrict it, send an alert or ask for approval before sensitive data leaves the business. Policy events are recorded, giving your team and auditors a clear view of how data is handled.",
       button: {
-        text: "Book your data risk audit",
-        shortText: "Book a risk audit",
+        text: "Book your data risk review",
+        shortText: "Book a risk review",
         href: FORM,
         hideUrl: true,
       },
       checks: [
-        "Protects client records, financial details, IDs & confidential files",
-        "Covers endpoints, email, cloud & SaaS apps and network traffic",
+        "Protects client records, financial details, IDs and confidential files",
+        "Covers endpoints, email, cloud and SaaS apps, and network traffic",
         "Blocks, restricts, alerts or requires approval",
-        "Keeps activity records & reports for reviews and audits",
+        "Records policy events for your team and auditors",
       ],
     },
     {
@@ -253,13 +253,18 @@ export const dlpSolutions: CyberSolutionContent = {
         },
         {
           icon: "Zap",
-          title: "AI Triage Agent",
+          title: "AI Alert Triage",
           text: "Uses AI-based analysis, where the platform supports it, to prioritize alerts and reduce manual review.",
         },
         {
           icon: USB_ICON,
           title: "USB & Device Control",
           text: "Blocks or restricts transfers to removable drives based on policy and administrator approval.",
+        },
+        {
+          icon: "Bot",
+          title: "Generative AI Controls",
+          text: "Restricts sensitive files and text shared with AI assistants on supported platforms.",
         },
       ],
       note: "Feature availability depends on the selected DLP platform. We confirm which capabilities apply to your environment during discovery.",
@@ -272,7 +277,7 @@ export const dlpSolutions: CyberSolutionContent = {
         heading: "Our DLP Deployment\nProcedures",
         highlightLast: 1,
         subhead:
-          "Eight steps from discovery to ongoing reporting, following established DLP best practice.",
+          "A planned rollout helps your teams adjust to new data policies with limited disruption, following established DLP best practice.",
       },
       items: [
         {
@@ -297,7 +302,7 @@ export const dlpSolutions: CyberSolutionContent = {
           number: "04",
           title: "Deployment & Enforcement",
           description:
-            "Deploys and activates protection policies across supported endpoints, cloud applications and email.",
+            "Activates protection policies across supported endpoints, email, cloud apps and network traffic.",
         },
         {
           number: "05",
@@ -309,19 +314,19 @@ export const dlpSolutions: CyberSolutionContent = {
           number: "06",
           title: "Monitoring & Response",
           description:
-            "Reviews DLP alerts and policy violations to investigate and address potential exposure.",
+            "Sets up alert review and response steps for policy violations and potential exposure.",
         },
         {
           number: "07",
           title: "Reporting & Audit Trails",
           description:
-            "Maintains activity records and reports for internal reviews and compliance audits.",
+            "Compiles DLP activity into clear reports for management, compliance teams and auditors.",
         },
         {
           number: "08",
           title: "Ongoing Support & Review",
           description:
-            "Updates policies as your team, applications and business requirements change.",
+            "Supports policy updates as your team, applications and requirements change.",
         },
       ],
     },
@@ -349,7 +354,7 @@ export const dlpSolutions: CyberSolutionContent = {
               badge: "01",
               title: "Fewer Accidental Leaks",
               text: {
-                text: "Everyday mistakes are identified and controlled by policy before sensitive information is exposed.",
+                text: "Everyday mistakes can be identified and controlled by policy before sensitive information is exposed.",
               },
             },
             {
@@ -388,7 +393,7 @@ export const dlpSolutions: CyberSolutionContent = {
               badge: "04",
               title: "Faster Incident Response",
               text: {
-                text: "Security teams see policy violations and potential exposure, so incidents are investigated more efficiently.",
+                text: "Alerts can show the user, file and channel involved, helping security teams investigate incidents sooner.",
               },
             },
             {
@@ -414,7 +419,7 @@ export const dlpSolutions: CyberSolutionContent = {
               badge: "06",
               title: "Reduced Compliance Effort",
               text: {
-                text: "Central policies, activity records and reports cut the manual work in data protection reviews.",
+                text: "Centralized policies and consistent reporting cut the manual work involved in data protection reviews.",
               },
             },
           ],
@@ -474,12 +479,12 @@ export const dlpSolutions: CyberSolutionContent = {
       links: [
         {
           title: "Acronis DLP",
-          text: "Advanced DLP add-on for Acronis Cyber Protect Cloud.",
+          text: "Data loss prevention for Acronis Cyber Platform, formerly Acronis Cyber Protect Cloud.",
           href: "/acronis-dlp",
         },
         {
           title: "Safetica DLP",
-          text: "Endpoint-focused DLP & insider risk protection.",
+          text: "DLP and insider risk protection for endpoints, cloud apps and external devices.",
           href: "/safetica-dlp-solutions",
         },
       ],
@@ -492,33 +497,33 @@ export const dlpSolutions: CyberSolutionContent = {
         heading: "Strategic Data Loss\nPrevention Expertise in Dubai",
         highlightLast: 4,
         subhead:
-          "What GS IT brings to a DLP deployment designed for businesses in the UAE.",
+          `A strong DLP deployment takes a clear understanding of the IT systems that hold your data. GS IT brings ${portfolioData.years}+ years of IT and security experience with UAE businesses, backed by certified security engineers.`,
       },
       items: [
         {
           dark: true,
           icon: "SlidersHorizontal",
           title: "Policies Built Around Real Workflows",
-          text: "Controls target high-risk activities while standard business workflows continue smoothly.",
+          text: "Controls target high-risk activities, limiting interruption to standard business workflows.",
         },
         {
           icon: POLICY_ICON,
           title: "UAE Compliance Alignment",
-          text: "We consider applicable UAE data protection requirements and relevant international standards when planning policies.",
+          text: "We plan policies to support applicable UAE laws, including the PDPL, and standards such as ISO 27001.",
         },
         {
           icon: "RefreshCw",
-          title: "Continuous Policy Refinement",
-          text: "Regular reviews keep protection relevant while reducing unnecessary alerts and false positives.",
+          title: "Data-Driven Policy Refinement",
+          text: "Alert history and user activity guide policy changes that reduce false positives.",
         },
         {
           icon: "Layers2",
-          title: "All-Channel Threat Defense",
+          title: "Multi-Channel Data Protection",
           text: "Endpoints, email, cloud applications and supported network traffic covered under one framework.",
         },
         {
           icon: "MapPin",
-          title: "Engineers You Can Reach",
+          title: "Local Engineering Support",
           text: "Dubai-based experts provide technical help, with on-site support when remote support is not enough.",
         },
         {
@@ -532,17 +537,17 @@ export const dlpSolutions: CyberSolutionContent = {
       type: "cta",
       id: "contact",
       tag: "Get started",
-      heading: "Is your sensitive data\nactually under control?",
+      heading: "Is Your Sensitive Data\nActually Under Control?",
       image: `${IMG}/lively-team.webp`, // WebP of "Lively Team Collaboration Meeting (1).png" (2.2 MB), same size
       imageAlt: "Team members smiling and talking around a table during a meeting",
       highlightLast: 3,
-      text: "Schedule a brief consultation to evaluate your current data paths. We’ll then build a deployment plan that fits your environment.",
+      text: "Schedule a brief consultation to review how sensitive data moves through your business. We’ll then build a deployment plan that fits your environment.",
       button: { text: "Request a data risk review", href: FORM, hideUrl: true },
       checks: [
-        "Full data discovery assessment",
+        "Review of your sensitive data and channels",
         "Policies mapped to your channels",
         "Compliance-supporting reporting",
-        "Ongoing tuning support",
+        "Alert tuning for fewer interruptions",
       ],
     },
     {
@@ -553,7 +558,7 @@ export const dlpSolutions: CyberSolutionContent = {
         heading: "Related Data Protection\nServices",
         highlightLast: 1,
         subhead:
-          "DLP stops data leaving. Encryption and backup protect it when devices are lost or systems fail.",
+          "DLP works best as part of a wider data protection plan that keeps business information secure, recoverable and available.",
       },
       items: [
         {
@@ -572,7 +577,7 @@ export const dlpSolutions: CyberSolutionContent = {
           href: "/business-continuity-disaster-recovery-dubai",
           image: `${IMG}/bcdr-related.webp`,
           title: "Business Continuity & Disaster Recovery",
-          text: "Keep operations running and bring IT back after an incident.",
+          text: "Keep operations running and restore IT systems after an incident.",
         },
       ],
     },
@@ -589,7 +594,7 @@ export const dlpSolutions: CyberSolutionContent = {
       },
       items: [
         {
-          question: "What are DLP solutions & why does my business need them?",
+          question: "What are DLP solutions and why does my business need them?",
           answer:
             "DLP solutions are tools and policies that help prevent sensitive data from leaving your business without authorization. Most companies in Dubai handle client records, financial details and confidential business information that need protecting. Data loss prevention solutions show you where that data moves and let you control risky transfers.",
         },
@@ -597,7 +602,7 @@ export const dlpSolutions: CyberSolutionContent = {
           question:
             "How is data loss prevention different from a firewall or antivirus?",
           answer:
-            "Data loss prevention focuses on the content being shared or transferred, rather than only on threats trying to enter your network. A firewall controls network traffic, and antivirus software identifies malicious files and programs. DLP inspects sensitive information shared through email, uploads and file transfers to help prevent unauthorized sharing.",
+            "Data loss prevention focuses on the content being shared or transferred, rather than only on threats trying to enter your network. A firewall controls network traffic, and antivirus software identifies malicious files and programs. DLP inspects content shared through email, uploads and file transfers to find sensitive information and help prevent unauthorized sharing.",
           links: [
             { text: "firewall", href: "/next-generation-firewall" },
             { text: "antivirus software", href: "/endpoint-security" },
@@ -611,7 +616,7 @@ export const dlpSolutions: CyberSolutionContent = {
         {
           question: "Will DLP software slow down how my team works day to day?",
           answer:
-            "Well-configured data loss prevention software runs in the background and steps in only when a defined policy is triggered. GS IT tunes alert thresholds and policy settings during deployment to minimize unnecessary interruptions while keeping appropriate data protection controls in place.",
+            "Well-configured data loss prevention software runs in the background and intervenes only when a defined policy is triggered, although scanning large files may briefly slow a transfer. GS IT tunes alert thresholds and policy settings during deployment to minimize unnecessary interruptions while keeping appropriate data protection controls in place.",
         },
         {
           question:
@@ -633,12 +638,12 @@ export const dlpSolutions: CyberSolutionContent = {
         {
           question: "How long does it take to deploy DLP in Dubai?",
           answer:
-            "A focused deployment covering core channels typically takes a few weeks from initial assessment to go-live. A full rollout across endpoint, email, cloud and network layers may take longer, depending on the number of users, systems, locations and integrations involved.",
+            "A focused deployment covering core channels typically takes a few weeks from initial assessment to go-live. A full rollout across endpoint, email, cloud and network channels may take longer, depending on the number of users, systems, locations and integrations involved.",
         },
         {
           question: "What happens when a DLP policy flags a potential leak?",
           answer:
-            "Depending on the configured policy, the system may block the action, restrict the transfer, generate an alert or require additional approval. The responsible security or IT team then reviews the event to decide the appropriate response.",
+            "The system may block the action, restrict the transfer, generate an alert or require additional approval, according to the rule that was triggered. The responsible security or IT team then reviews the event to decide the appropriate response.",
         },
         {
           question:
@@ -658,7 +663,7 @@ export const dlpSolutions: CyberSolutionContent = {
         {
           question: "Do we still need DLP if we already use Microsoft 365?",
           answer:
-            "Microsoft 365 includes DLP policies through Microsoft Purview, and what they cover depends on your license. A dedicated platform such as Acronis DLP or Safetica can cover channels that your Microsoft 365 license does not. GS IT reviews your licenses and data channels during discovery and recommends the combination that fits.",
+            "Some Microsoft 365 plans include DLP policies through Microsoft Purview, and what they cover depends on your license. A dedicated platform such as Acronis DLP or Safetica can cover channels that your Microsoft 365 license does not. GS IT reviews your licenses and data channels during discovery and recommends the combination that fits.",
           links: [
             { text: "Microsoft Purview", href: "/microsoft-purview" },
             { text: "Acronis DLP", href: "/acronis-dlp" },
@@ -671,9 +676,9 @@ export const dlpSolutions: CyberSolutionContent = {
   // Closing form: photo layout with the copy and next steps over the hero photo
   contact: {
     tag: "Free consultation",
-    heading: "Book Your Data\nRisk Audit",
-    highlightLast: 2,
-    text: "Tell us about your team, systems and the data you need to protect. We’ll map where it moves today and recommend a DLP setup that fits.",
+    heading: "Safer Data Sharing\nStarts With Clear Visibility",
+    highlightLast: 4,
+    text: "Tell us about your team, systems and the data you need to protect. We’ll review how it moves today and recommend a DLP setup that fits.",
     contacts: [
       {
         label: "Call us",
@@ -688,21 +693,21 @@ export const dlpSolutions: CyberSolutionContent = {
     ],
     formId: "get-in-touch",
     formTitle: "Request a Data Risk Review",
-    formSub: "Tell us about your data and we’ll map where it moves today.",
-    submit: "Request a Data Risk Review",
+    formSub: "Share your contact details and any specific data concerns.",
+    submit: "Submit request",
     image: `${IMG}/dlp-hero.webp`,
     narrowForm: true,
     steps: [
       {
-        title: "Data discovery assessment",
-        text: "We map where sensitive data lives and how it moves.",
+        title: "Current Data Review",
+        text: "We discuss where your sensitive data is stored and who uses it.",
       },
       {
-        title: "Policies mapped to your channels",
-        text: "Endpoint, email, cloud and network rules around real workflows.",
+        title: "Channel Recommendations",
+        text: "Suggested endpoint, email, cloud and network controls for your data.",
       },
       {
-        title: "Deployment plan & quote",
+        title: "Deployment Plan & Quote",
         text: "Platform, scope, timeline and support, itemized.",
       },
     ],

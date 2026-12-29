@@ -6,10 +6,11 @@ export interface GalleryImage {
   src: string;
   alt: string;
   thumb: string;
+  cover?: boolean; // fills the frame (photos with their own background)
 }
 
 // Main product image; with more than one image, a row of thumbnails swaps it with a short fade
-export default function Gallery({ image, images }: { image: { src: string; alt: string }; images?: GalleryImage[] }) {
+export default function Gallery({ image, images }: { image: { src: string; alt: string; cover?: boolean }; images?: GalleryImage[] }) {
   const [cur, setCur] = useState(0);
   const [shown, setShown] = useState(0); // image in the frame; lags `cur` while fading out
   const [fading, setFading] = useState(false);
@@ -45,7 +46,7 @@ export default function Gallery({ image, images }: { image: { src: string; alt: 
           width={1320}
           height={998}
           fetchPriority="high"
-          className={`block aspect-[1320/998] h-auto w-full object-contain drop-shadow-[0_24px_28px_rgba(17,34,80,0.16)] transition-opacity duration-[250ms] ${fading ? "opacity-0" : "opacity-100"}`}
+          className={`block aspect-[1320/998] h-auto w-full ${main.cover ? "object-cover" : "object-contain"} drop-shadow-[0_24px_28px_rgba(17,34,80,0.16)] transition-opacity duration-[250ms] ${fading ? "opacity-0" : "opacity-100"}`}
         />
       </div>
       {images && images.length > 1 && (

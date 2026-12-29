@@ -8,6 +8,7 @@ import DividedFeaturesSection from "../sections/DividedFeaturesSection";
 import RangesSection from "../sections/RangesSection";
 import CheckColumnsSection from "../sections/CheckColumnsSection";
 import StepsSection from "../sections/StepsSection";
+import LogosSection from "../sections/LogosSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
 import { largeHomeWifiSolutions as page } from "./data";
@@ -28,7 +29,8 @@ const Index = () => (
     <CheckColumnsSection s={section(page, 6, "checkColumns")} /> {/* #project-types */}
     <StepsSection s={section(page, 7, "steps")} /> {/* #process */}
     <TilesSection s={section(page, 8, "tiles")} /> {/* #why */}
-    <FaqBlock s={section(page, 9, "faq")} /> {/* #faqs */}
+    <LogosSection s={section(page, 9, "logos")} />
+    <FaqBlock s={section(page, 10, "faq")} /> {/* #faqs */}
     <Enquiry page={page} />
   </>
 );

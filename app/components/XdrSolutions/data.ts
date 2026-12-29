@@ -63,7 +63,7 @@ const data = fillPortfolio<CyberPageData>({
       },
       type: "overview",
       paragraphs: [
-        "When a phishing email leads to a stolen password and a compromised laptop, XDR shows how the events relate. Analysts can identify the affected users and devices and take approved containment actions, such as isolating a laptop from the network, where the product and permissions allow.",
+        "GS IT connects XDR to supported endpoint, email and identity tools across your environment. When an alert appears, analysts can investigate where the threat started, which users are affected and whether a device should be isolated from the network.",
       ],
       list: [
         {
@@ -198,7 +198,7 @@ const data = fillPortfolio<CyberPageData>({
         tag: "Core XDR Capabilities",
         heading: "Better Visibility for\nSecurity Investigations",
         highlightLast: 2,
-        subhead: "XDR adds context from supported tools to each alert, which makes it easier to judge what happened and decide how to respond.",
+        subhead: "XDR adds context from supported tools to related alerts, which makes it easier to judge what happened and decide how to respond.",
       },
       type: "cards",
       items: [
@@ -273,7 +273,7 @@ const data = fillPortfolio<CyberPageData>({
           href: "/microsoft-defender",
           blocks: [
             {
-              text: "Correlates signals from licensed Defender products across endpoints, identities, email and cloud apps, with automated investigation and response.",
+              text: "Correlates signals from licensed Defender products across endpoints, identities, email and cloud apps, with automated response on eligible plans.",
             },
           ],
         },
@@ -435,7 +435,7 @@ const data = fillPortfolio<CyberPageData>({
       items: [
         {
           question: "What is XDR in cybersecurity?",
-          answer: "Extended Detection and Response (XDR) helps security teams detect and investigate threats that span endpoints, identities, email, networks or cloud services. “Extended” refers to coverage beyond a single security tool, which gives analysts a wider view of how an attack develops.",
+          answer: "Extended Detection and Response (XDR) helps security teams detect and investigate threats that span endpoints, identities, email, networks or cloud services. “Extended” refers to coverage beyond endpoints, which gives analysts a wider view of how an attack develops.",
         },
         {
           question: "How does XDR work?",

@@ -29,7 +29,7 @@ const Index = () => {
       <IndustriesWeServe data={industriesData} variant={'subtitle'} subtitleClass="max-w-[134ch]" />
       <DeploymentPhases approachData={postdevelopmentData} variant={'subtitleBorder'} subtitleClass="max-w-[240ch]" gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 3xl:grid-cols-3   2xl:!gap-x-7.5   " />
       <WhyChooseUs data={ITArchitectureData} variant={'subtitle'} subtitleClass="max-w-full" />
-      <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} />
+      <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} imgheight="h-[26px] w-[80px] max-w-full md:h-[32px] md:w-[104px] lg:h-[36px] lg:w-[124px] 2xl:h-[42px] 2xl:w-[144px] object-contain mx-auto" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <FooterCta data={recomData} descclass="max-w-[74ch]" sectionspace="pt-[calc((100vw-32px)*0.831+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[175.5px]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
