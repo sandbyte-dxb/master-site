@@ -179,7 +179,7 @@ export const safeticaDlpSolutions: SecurityPartnerData = {
       {
         icon: "Headphones",
         title: "Managed DLP",
-        description: "Alert review, policy updates, reporting and renewals after go-live. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        description: "Alert review, policy updates, reporting and renewals after go-live. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
       },
     ],
     related: {

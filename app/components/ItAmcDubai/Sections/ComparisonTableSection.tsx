@@ -74,6 +74,7 @@ const W4 = {
   c4: "w-[31%] md:w-[32%] lg:w-[25.2%]",
 };
 // 3 columns: label, one comparison column, highlighted column
+// Phones: the table is at most 142% of the screen area, so a strip of the last column always shows and hints at scrolling
 const W3 = {
   c1: "w-[28%] md:w-[28%] lg:w-[30%]",
   c2: "w-[36%] md:w-[37%] lg:w-[35%]",
@@ -210,7 +211,7 @@ export const ComparisonTableSection: React.FC<ComparisonTableSectionProps> = ({
           tabIndex={0}
           className="overflow-x-auto mt-3 lg:mt-6 pt-[42px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
-          <div className={`relative w-full ${three ? "min-w-[520px] md:min-w-[680px]" : "min-w-[596px] md:min-w-[720px]"} lg:min-w-[820px]`}>
+          <div className={`relative w-full ${three ? "min-w-[min(500px,148%)] md:min-w-[680px]" : "min-w-[596px] md:min-w-[720px]"} lg:min-w-[820px]`}>
             {/* Highlighted column background: ONE continuous gradient + shadow */}
             <span
               aria-hidden="true"

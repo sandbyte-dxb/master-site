@@ -291,7 +291,7 @@ export const page: MicrosoftPageContent = {
         tag: "How we deliver",
         heading: "Sized, piloted,\nthen rolled out",
         highlightLast: 3,
-        subhead: "A Cloud PC that is too small frustrates users. One that is too big wastes money. We size from real usage before anyone moves. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        subhead: "A Cloud PC that is too small frustrates users. One that is too big wastes money. We size from real usage before anyone moves. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
         data: [
           {
             title: "Assess",

@@ -190,7 +190,7 @@ export const jabraPartner: AvPartnerData = {
       {
         icon: "Headphones",
         title: "Support after go-live",
-        description: "Firmware updates, user handover and a 10-minute remote response on critical issues for clients on our AV maintenance contract.",
+        description: "Firmware updates, user handover and a 0–10 minute remote response on all priorities for clients on our AV maintenance contract.",
         links: [
           { text: "AV maintenance contract", href: "/av-annual-maintenance-contract" },
         ],
@@ -287,7 +287,7 @@ export const jabraPartner: AvPartnerData = {
       },
       {
         question: "Do you support Jabra systems after installation?",
-        answer: "Yes. We provide user handover, documentation, firmware updates and ongoing maintenance. Clients on a GS IT AMC get a 10-minute remote response on critical issues, handled by the team that installed the room.",
+        answer: "Yes. We provide user handover, documentation, firmware updates and ongoing maintenance. Clients on a GS IT AMC get a 0–10 minute remote response on all priorities, handled by the team that installed the room.",
       },
     ],
   },

@@ -190,7 +190,7 @@ export const extronPartner: AvPartnerData = {
       {
         icon: "Headphones",
         title: "Support after go-live",
-        description: "Firmware updates, user handover and a 10-minute remote response on critical issues for clients on our AV maintenance contract.",
+        description: "Firmware updates, user handover and a 0–10 minute remote response on all priorities for clients on our AV maintenance contract.",
         links: [
           { text: "AV maintenance contract", href: "/av-annual-maintenance-contract" },
         ],
@@ -287,7 +287,7 @@ export const extronPartner: AvPartnerData = {
       },
       {
         question: "Do you support Extron systems after installation?",
-        answer: "Yes. We provide user handover, documentation, firmware updates and ongoing maintenance. Clients on a GS IT AMC get a 10-minute remote response on critical issues, handled by engineers who know your system.",
+        answer: "Yes. We provide user handover, documentation, firmware updates and ongoing maintenance. Clients on a GS IT AMC get a 0–10 minute remote response on all priorities, handled by engineers who know your system.",
       },
     ],
   },
@@ -302,7 +302,8 @@ export const extronPartner: AvPartnerData = {
     ],
     backgroundImage: `${IMG}/extron-partner-dubai-cta-banner.webp`, // was a plain dark band
     imageAlt: "",
-    button: { text: "Talk to an AV engineer", href: "/contact-it-services-dubai" },
+    button: { text: "Talk to an AV engineer", href: "/contact-it-services-dubai" },
+
     phone: ctaPhone,
     email: ctaEmail,
   },

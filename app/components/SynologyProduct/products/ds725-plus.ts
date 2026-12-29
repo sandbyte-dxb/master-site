@@ -369,7 +369,7 @@ export const ds725Plus: SynologyProductData = {
       { question: "Does it have 2.5GbE networking?", answer: "One of its two RJ-45 ports runs at 2.5GbE. The other runs at 1GbE." },
       { question: "How far can memory be upgraded?", answer: "Memory goes up to 32 GB across two slots using Synology D4ES03-16G modules. The DS725neo+ also accepts the non-ECC D4NS01-4G." },
       { question: "What do the M.2 slots support?", answer: "NVMe drives in these slots can work as an SSD cache or form a pool of their own. Hot-swapping is not supported for them." },
-      { question: "Does GS IT offer ongoing support after installation?", answer: "Yes. Standard service tracks licence and warranty dates and handles renewals. An optional AMC adds firmware updates, user support, fault fixes and a 10-minute remote response on critical issues." },
+      { question: "Does GS IT offer ongoing support after installation?", answer: "Yes. Standard service tracks licence and warranty dates and handles renewals. An optional AMC adds firmware updates, user support, fault fixes and a 0–10 minute remote response on all priorities." },
       { question: "What ships with the unit?", answer: "Besides the main unit, you get one accessory pack, one power adapter with its AC cord, and two RJ-45 network cables." },
     ],
   },

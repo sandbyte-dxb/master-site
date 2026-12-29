@@ -274,7 +274,7 @@ export const servicesData = {
     {
       icon: "Headphones",
       title: "Support after go-live",
-      description: "Monitoring, firmware updates, policy reviews and renewals. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+      description: "Monitoring, firmware updates, policy reviews and renewals. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
     },
   ],
 };

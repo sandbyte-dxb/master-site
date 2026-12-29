@@ -148,7 +148,7 @@ export const servicesData: ServicesDataType = {
       icon: "Headset",
       title: "Support after go-live",
       description:
-        "Firmware updates, user handover and an AV maintenance contract, with a 10-minute remote response on critical issues for AMC clients.",
+        "Firmware updates, user handover and an AV maintenance contract, with a 0–10 minute remote response on all priorities for AMC clients.",
     },
   ],
 };

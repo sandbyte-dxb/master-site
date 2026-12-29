@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import Image from "next/image";
 import Link from "next/link";
+import type { CSSProperties } from "react";
 import { ArrowRight } from "lucide-react";
 import CustomButton from "@/app/components/common/CustomButton";
 import HashButton from "@/app/components/common/HashButton";
@@ -58,7 +59,11 @@ export function Overview({ s }: { s: Of<"overview"> }) {
             </ul>
           )}
         </div>
-        <figure className="relative min-h-[280px] lg:min-h-[340px] overflow-hidden rounded-2xl border border-[#efefef] shadow-[0_18px_40px_rgba(17,74,159,.10)]  ">
+        {/* fullImage: below 1280px the box takes the photo's own shape, so nothing is cropped */}
+        <figure
+          className={`relative overflow-hidden rounded-2xl border border-[#efefef] shadow-[0_18px_40px_rgba(17,74,159,.10)] ${s.fullImage ? "w-full max-xl:aspect-(--photo-ratio) max-xl:self-center xl:min-h-[340px]" : "min-h-[280px] lg:min-h-[340px]"}`}
+          style={s.fullImage ? ({ "--photo-ratio": `${s.image.width} / ${s.image.height}` } as CSSProperties) : undefined}
+        >
           <Image src={s.image.src} alt={s.image.alt} fill sizes="(min-width:1024px) 45vw, 100vw" className="object-cover" />
         </figure>
       </div>

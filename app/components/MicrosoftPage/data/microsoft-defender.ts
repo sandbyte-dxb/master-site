@@ -351,7 +351,7 @@ export const page: MicrosoftPageData = {
         tag: "How we deliver",
         heading: "Rolled out in stages\nyour team can absorb",
         highlightLast: 4,
-        subhead: "We run Defender policies in audit mode on a test group first, then replace the old antivirus. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        subhead: "We run Defender policies in audit mode on a test group first, then replace the old antivirus. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
         data: [
           {
             title: "Review",

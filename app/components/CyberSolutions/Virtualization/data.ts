@@ -27,7 +27,7 @@ export const virtualization: CyberSolutionContent = {
       },
       { value: "1,500+", desc: "UAE clients" },
       { value: "150+", desc: "In-house specialists" },
-      { value: "10 min", desc: "AMC remote critical response" },
+      { value: "10 min", desc: "AMC remote response" },
     ],
     image: {
       src: `${IMG}/virtualization-bnr.webp`,
@@ -465,7 +465,7 @@ export const virtualization: CyberSolutionContent = {
             {
               title: "10 min",
               text: {
-                text: "Remote response on critical issues for clients on an AMC.",
+                text: "Remote response on all priorities for clients on an AMC",
               },
               dark: true,
             },

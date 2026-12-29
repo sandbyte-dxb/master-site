@@ -186,7 +186,7 @@ export const servicesData: ServicesDataType = {
       icon: "Headphones",
       title: "Support after go-live",
       description:
-        "Updates through Neat Pulse, user handover, and a 10-minute remote response on critical issues for clients on an AV support agreement.",
+        "Updates through Neat Pulse, user handover, and a 0–10 minute remote response on all priorities for clients on an AV support agreement.",
     },
   ],
   related: {
@@ -284,7 +284,7 @@ export const faqHeaderData = {
     {
       question: "Can GS IT support our Neat rooms after installation?",
       answer:
-        "Yes. We hand over each room with documentation and offer ongoing support, including Neat Pulse management. Clients on a GS IT AV support agreement get a 10-minute remote response on critical issues.",
+        "Yes. We hand over each room with documentation and offer ongoing support, including Neat Pulse management. Clients on a GS IT AV support agreement get a 0–10 minute remote response on all priorities.",
     },
   ],
 };

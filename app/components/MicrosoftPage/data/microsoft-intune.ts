@@ -349,7 +349,7 @@ export const page: MicrosoftPageData = {
         tag: "How we deliver",
         heading: "Rolled out in stages\nyour team can absorb",
         highlightLast: 4,
-        subhead: "We enroll a test group first, then move the rest of your devices in waves. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+        subhead: "We enroll a test group first, then move the rest of your devices in waves. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
         data: [
           {
             title: "Audit",
