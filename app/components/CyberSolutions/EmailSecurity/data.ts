@@ -1,6 +1,7 @@
 // Generated word for word from the design handoff (pages/email-security.html).
 // Page content only: meta, OG/Twitter and schema are in ./seo.ts (joined in app/(user)/email-security/page.tsx).
 import type { CyberSolutionPage } from "../types";
+import { partnerLogo } from "../shared/network-security-shared";
 import { contactData, portfolioData } from "@/app/components/common/data";
 
 export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
@@ -43,8 +44,8 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         desc: "UAE IT experience",
       },
       {
-        value: "Certified",
-        desc: "Email security engineers",
+        value: `${portfolioData.cybersecurity_engineers}+`,
+        desc: "Certified Cybersecurity engineers",
       },
       {
         value: "Multi-layer",
@@ -425,6 +426,26 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
           description: "Our team reviews alerts, updates policies and monitors threats as part of your support plan.",
         },
       ],
+    },
+    {
+      // Email security partner logos, in the strip used on the AI application security page.
+      // Trustifi has no logo in the repo yet: add it here once supplied.
+      type: "logos",
+      label: "Email Security Partners",
+      logos: [
+        {
+          src: "/assets/images/dlp-solutions/dlp-logo-proofpoint.webp",
+          alt: "Proofpoint logo",
+          // the wordmark fills 71% of the file's height: taller by the same amount, so it shows at the shared size
+          className: "h-[28px] lg:h-[36px] 3xl:h-[42px] max-w-full object-contain mx-auto",
+        },
+        { src: "/assets/images/technology-partners/logos/mimecast.webp", alt: "Mimecast logo" }, // tightly cropped wordmark: the shared height
+        partnerLogo("fortinet-logo.svg", "Fortinet logo"),
+        partnerLogo("microsoft-logo.png", "Microsoft logo"),
+        partnerLogo("sophos-logo.svg", "Sophos logo"),
+      ],
+      logoClass: "h-[20px] lg:h-[26px] 3xl:h-[30px] max-w-full object-contain mx-auto", // wide wordmarks: shorter than the default logo strip
+      maxVisible: 4, // 4 at a time (3 on phones), so the logos fade in and out in turn
     },
     {
       type: "why",

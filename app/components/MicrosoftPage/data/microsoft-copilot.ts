@@ -491,7 +491,7 @@ export const page: MicrosoftPageData = {
       "You get a plan with licenses, scope and quote."
     ],
     glance: {
-      strong: "Microsoft partner in Dubai",
+      strong: "Microsoft Solutions Partner in Dubai",
       text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every plan on our Microsoft 365 page.`,
       links: [
         {

@@ -8,12 +8,12 @@ import {
 } from "../common/logos";
 
 export const bannerData = {
-  tag: "Meeting Room Solutions Dubai, UAE · Since 2013 ",
+  tag: "Meeting Room Solutions Dubai, UAE ",
   heading:
     "All-Inclusive Customized \n Meeting Room Solutions for Businesses  ",
   highlightLast: 5,
   description:
-    "From compact huddle spaces to complete boardrooms, we survey, install, and support every meeting room technology layer in businesses across UAE.",
+    "From compact huddle spaces to complete boardrooms, we survey, install, and support every meeting room technology layer in businesses across the UAE.",
   backgroundImage: "/assets/images/meetingroom/banner1.webp",
   backgroundImageAlt:
     "Presenter standing beside a wall display during a hybrid meeting in a modern meeting room",
@@ -21,7 +21,7 @@ export const bannerData = {
   mobbannerAlt:
     "Presenter standing beside a wall display while a colleague joins the meeting from the table",
   points: [
-    { value: `${portfolioData.years}+ Years`, desc: "Deploying AV in UAE" },
+    { value: `${portfolioData.years}+ Years`, desc: "Deploying AV in the UAE" },
     { value: "One Touch", desc: "Instant Meeting Join" },
     { value: "Any Room Size", desc: "Huddle Spaces to Training Rooms" },
     { value: "Certified", desc: "Teams, Zoom & Webex Hardware" },
@@ -299,13 +299,13 @@ export const roomConfigTabsData = {
 
 
 export const partnerBrandsData = {
-  tag: "Our Partners",
-  heading: "Hardware Backed by\nDirect Manufacturer Partnerships",
-  highlightLast: 3,
+  tag: "Brands We Work With",
+  heading: "Trusted AV Brands\nfor Every Meeting Room",
+  highlightLast: 4,
   aside: {
     logo: "/assets/images/meetingroom/gsav.svg",
     logoAlt: "GS.AV",
-    text: "Working directly with manufacturers helps us recommend equipment that suits the room and support it throughout its service life.",
+    text: "Working with a wide range of brands helps us recommend equipment that suits the room and support it throughout its service life.",
   },
   groups: [
     {
