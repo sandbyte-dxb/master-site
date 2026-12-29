@@ -17,10 +17,10 @@ export const page: MicrosoftPageData = {
     ogDescription:
       "Mailboxes and OneDrive pre-staged in the background, specialist tools for Teams and SharePoint, and one planned cutover window for your domain. Based in Dubai.",
     // Share image: app/(user)/tenant-to-tenant-migration-services/page.tsx takes it from the banner (mobile banner, real size and type, banner alt)
-    image: "/assets/images/microsoft/microsoft-migration-monitor-mobile.webp",
-    imageWidth: 1000,
-    imageHeight: 807,
-    imageType: "image/webp",
+    image: "/assets/images/microsoft/tenant-to-tenant-migration-services-mobile-banner.jpg",
+    imageWidth: 1714,
+    imageHeight: 1660,
+    imageType: "image/jpeg",
     imageAlt:
       "Monitor showing Microsoft 365 data moving between two tenants, with Teams, OneDrive, SharePoint and Outlook icons",
   },
@@ -74,6 +74,9 @@ export const page: MicrosoftPageData = {
     }),
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroMobileImageHeight: 340, // phones: banner photo 340px tall
+  heroMobileImagePosition: "center 33%", // large phones: keeps the artwork in view when the height is cropped
+  heroTabletOverlay: true, // tablets: extra white fade, as the copy runs over the photo there
   heroOverlay: true, // white fade on the left, behind the copy
   hero: {
     tag: "Tenant to tenant migration",
@@ -82,11 +85,10 @@ export const page: MicrosoftPageData = {
     highlightLast: 5,
     description:
       "When companies merge, split or rebrand, their Microsoft 365 (formerly Office 365) tenants have to follow. GS IT moves mailboxes, OneDrive, Teams, SharePoint and domains between tenants, keeps the switch short, and reconnects users and devices afterwards.",
-    backgroundImage: "/assets/images/microsoft/microsoft-migration-banner.jpg",
+    backgroundImage: "/assets/images/microsoft/tenant-to-tenant-migration-services-banner.jpeg",
     backgroundImageAlt:
       "Monitor showing Microsoft 365 data moving between two tenants, with Teams, OneDrive, SharePoint and Outlook icons",
-    mobbanner:
-      "/assets/images/microsoft/microsoft-migration-monitor-mobile.webp",
+    mobbanner: "/assets/images/microsoft/tenant-to-tenant-migration-services-mobile-banner.jpg",
     buttons: [
       {
         text: "See what moves",

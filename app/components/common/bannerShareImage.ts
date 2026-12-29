@@ -32,7 +32,7 @@ export async function bannerShareImage(banner: BannerImages) {
   if (!src) return undefined;
   const { width, height, format } = await sharp(path.join(/* turbopackIgnore: true */ process.cwd(), "public", src)).metadata();
   return {
-    url: `${await shareImageOrigin()}${src}`,
+    url: `${await shareImageOrigin()}${encodeURI(src)}`, // encoded: a file name may contain spaces
     type: `image/${format}`,
     width: width as number,
     height: height as number,

@@ -2,13 +2,13 @@ import { portfolioData } from "../common/data";
 
 export const bannerData = {
   tag: "ENTERPRISE IPTV SOLUTION PROVIDER · DUBAI & UAE",
-  heading: "Enterprise \n IPTV Solutions in Dubai",
-  highlightLast: 4,
+  heading: "IPTV for  \n Business in Dubai",
+  highlightLast:3,
   description: "GS IT designs, installs and supports enterprise IPTV systems for hotels, hospitals and marine properties in Dubai and across the UAE, centralizing live television, on-demand video and guest services.",
-  backgroundImage: "/assets/images/iptvsolutions/banner.jpeg",
+  backgroundImage: "/assets/images/iptvsolutions/iptv-dubai-banner.jpeg",
   // One alt for every screen size; also the share image alt (seo.ts)
-  backgroundImageAlt: "Guest seated in a yacht lounge facing a wall-mounted television",
-  mobbanner: "/assets/images/iptvsolutions/mob-banner.jpeg",
+  backgroundImageAlt: "Two hotel guests in white bathrobes sitting in bed with a TV remote",
+  mobbanner: "/assets/images/iptvsolutions/iptv-dubai-mobile-banner.jpg",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "delivering technology across the UAE" },
     { value: "IP-Based", desc: "Digital TV Setup" },
@@ -127,8 +127,8 @@ export const licensingComplianceData = {
  
 
 export const recomData = {
-  backgroundImage: "/assets/images/iptvsolutions/ctabanner.jpeg",
-  mobbanner: "/assets/images/iptvsolutions/mob-ctabanner.jpeg",
+  backgroundImage: "/assets/images/iptvsolutions/iptv-dubai-cta-banner.jpeg",
+  mobbanner: "/assets/images/iptvsolutions/iptv-dubai-cta-mobile-banner.jpg",
   tag: "",
   heading: "Planning an IPTV Rollout in the UAE \n for Your Property or Fleet?",
   highlightLast: 13,

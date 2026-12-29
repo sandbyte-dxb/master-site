@@ -64,6 +64,8 @@ export const page: MicrosoftPageData = {
   ],
   heroOverlay: true, // white fade on the left, behind the copy
   heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroMobileImageHeight: 340, // phones: banner photo 340px tall
+  heroMobileImageFitBg: "#fbf9f7", // phones: whole photo shown, on its own background colour
   hero: {
     crumbs: [
       {
