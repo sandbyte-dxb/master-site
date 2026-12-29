@@ -1,8 +1,11 @@
+"use client";
+
 // Plan comparison in the style of the site's compare table (common/Difference/ComparisonTable):
 // a soft blue panel, a plain feature column, light plan columns and one highlighted
 // plan in the dark gradient. Takes any number of plan columns.
 // Each column is its own rounded card; CSS subgrid keeps every row the same
-// height across columns, so no JS measuring is needed. Narrow screens scroll sideways.
+// height across columns. Narrow screens scroll sideways; while the table scrolls, the highlighted
+// plan moves next to the feature column so it is seen first.
 
 export interface PlanCompareData {
   columns: string[]; // first = feature label, then one per plan
@@ -11,6 +14,7 @@ export interface PlanCompareData {
   note?: string;
 }
 
+import { useEffect, useRef, useState } from "react";
 import { ArrowRight } from "lucide-react";
 
 const NOT = /^not included$/i;
@@ -29,6 +33,17 @@ export default function PlanCompareTable({ table, className = "mt-6 md:mt-52" }:
   const plans = table.columns.length - 1;
   const hl = table.highlight ?? table.columns.length - 1;
   const rowCount = table.rows.length + 1; // header + rows
+
+  // True while the table is wider than its box, i.e. it scrolls sideways
+  const scroller = useRef<HTMLDivElement>(null);
+  const [scrolls, setScrolls] = useState(false);
+  useEffect(() => {
+    const el = scroller.current;
+    if (!el) return;
+    const observer = new ResizeObserver(() => setScrolls(el.scrollWidth > el.clientWidth + 1));
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [plans]);
 
   return (
     <>
@@ -55,7 +70,7 @@ export default function PlanCompareTable({ table, className = "mt-6 md:mt-52" }:
       <div className={className}>
       <SwipeHint />
       {/* Phones: padding, and narrower columns (120px labels, 140px plans) so the edge of the next plan shows */}
-      <div aria-hidden="true" className="overflow-x-auto rounded-3xl bg-[#F3F6FB] p-3 md:p-6">
+      <div ref={scroller} aria-hidden="true" className="overflow-x-auto rounded-3xl bg-[#F3F6FB]  md:p-6">
         <div
           className="grid min-w-[calc(120px+var(--plans)*148px)] gap-x-2 [grid-template-columns:minmax(120px,1fr)_repeat(var(--plans),minmax(140px,1fr))] md:min-w-[calc(140px+var(--plans)*178px)] md:gap-x-4 md:[grid-template-columns:minmax(140px,1fr)_repeat(var(--plans),minmax(170px,1fr))] 3xl:gap-x-7.5"
           style={{
@@ -76,7 +91,8 @@ export default function PlanCompareTable({ table, className = "mt-6 md:mt-52" }:
                       ? "rounded-2xl bg-[linear-gradient(135deg,#1A2E6E_0%,#1A3FA0_100%)] shadow-[0_20px_40px_-12px_rgba(26,46,110,0.35)]"
                       : "rounded-2xl bg-[#F7FBFF]"
                 }`}
-                style={{ gridRow: `1 / span ${rowCount}` }}
+                // order: feature column, highlighted plan, then the other plans
+                style={{ gridRow: `1 / span ${rowCount}`, order: scrolls ? (feature ? -2 : dark ? -1 : 0) : undefined }}
               >
                 <div
                   className={`flex items-start border-b border-[#D3D3D3] px-2 py-5 text-[16px] leading-[1.75] tracking-[-0.03em] md:px-4 md:py-6 md:font-medium lg:text-27 lg:leading-[1.2967] ${

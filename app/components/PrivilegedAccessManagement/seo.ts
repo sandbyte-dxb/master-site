@@ -14,16 +14,14 @@ const URL = canonicalUrl("/privileged-access-management-dubai");
 const TITLE = "Privileged Access Management (PAM) Solutions Dubai | GS IT";
 const DESCRIPTION =
   "GS IT keeps your admin passwords in a secure vault, gives admin rights only when needed and records every privileged session. Book a privileged access review.";
-const OG_IMAGE = "/assets/images/privileged-access-management-dubai/privileged-access-management-dubai-og.jpg";
 const OG_TITLE = "PAM in Dubai: Admin Password Vault, Just-in-Time Rights & Session Recording";
 const OG_DESCRIPTION =
   "Stop shared admin passwords and standing admin rights. GS IT vaults privileged accounts, grants access only when needed and records every admin session for UAE businesses.";
 
-// Share image: the page's own -og.jpg from the handoff (the banner photo at 1200 × 630), with its real size and type and the
-// banner alt.
+// Share image: follows the banner by itself (mobile banner, its real size and type, and the banner alt).
 // Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
 export async function privilegedAccessManagementMetadata(): Promise<Metadata> {
-  const shareImage = await bannerShareImage({ backgroundImage: OG_IMAGE, backgroundImageAlt: data.hero.backgroundImageAlt });
+  const shareImage = await bannerShareImage(data.hero);
   return {
     title: TITLE,
     description: DESCRIPTION,
