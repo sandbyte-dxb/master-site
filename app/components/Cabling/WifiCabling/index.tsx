@@ -12,7 +12,7 @@ import WifiSituations from "./sections/WifiSituations";
 import WifiPoePlanning from "./sections/WifiPoePlanning";
 import WifiDeliverySteps from "./sections/WifiDeliverySteps";
 import WifiHandover from "./sections/WifiHandover";
-import { TrustedbyData, testimonialsData } from "../../common/data";
+import { TrustedbyData, cablingTestimonialsData } from "../../common/data";
 import { wifiCablingData as data } from "./data";
 
 export default function WifiCabling() {
@@ -38,7 +38,7 @@ export default function WifiCabling() {
       <WifiDeliverySteps data={data.delivery} />
       <WifiHandover data={data.handover} />
       <RelatedServicesMap data={data.relatedServices} />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+      <Testimonials data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />
       <FaqSection {...data.faq} />
       <LayoutRequestCTA data={data.contact} mobileImageHeight={340} />
     </>

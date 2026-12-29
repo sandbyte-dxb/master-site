@@ -11,7 +11,7 @@ import RelatedServices from "@/app/components/CablingServicePage/Sections/Relate
 import Testimonials from "@/app/components/common/Testimonials";
 import { warehouseCablingData } from "./data";
 import { WarehousePlanning } from "./Sections/WarehousePlanning";
-import { TrustedbyData, testimonialsData } from "../../common/data";
+import { TrustedbyData, cablingTestimonialsData } from "../../common/data";
 
 
 export default function WarehouseCabling() {
@@ -27,7 +27,7 @@ export default function WarehouseCabling() {
       <CablingDelivery data={data.delivery} />
       <CablingHandover data={data.handover} />
       <Pricing data={data.pricing} />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+      <Testimonials data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />
       <RelatedServices data={data.relatedServices} />
       <FaqSection {...data.faq} />
       <ContactSection data={data.contact} mobileImageHeight={340} />

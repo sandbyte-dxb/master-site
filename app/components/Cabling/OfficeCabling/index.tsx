@@ -9,7 +9,7 @@ import Pricing from "@/app/components/CablingServicePage/Sections/Pricing";
 import RelatedServices from "@/app/components/CablingServicePage/Sections/RelatedServices";
 import ContactSection from "@/app/components/CablingServicePage/Sections/ContactSection";
 
-import { TrustedbyData, testimonialsData } from "../../common/data";
+import { TrustedbyData, cablingTestimonialsData } from "../../common/data";
 
 import CablingOverview from "../../CablingServicePage/Sections/CablingOverview";
 import CablingStandards from "../../CablingServicePage/Sections/CablingStandards";
@@ -44,7 +44,7 @@ export default function OfficeCabling() {
       <CablingStandards data={data.standards} />
       <CablingHandover data={data.handover} />
       <Pricing data={data.pricing} />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+      <Testimonials data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />
       <RelatedServices data={data.relatedServices} loop={false} />
       <FaqSection {...data.faq} />
       <ContactSection data={data.contact} mobileImageHeight={340} />
