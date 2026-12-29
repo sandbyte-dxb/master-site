@@ -2,7 +2,7 @@ import BannerMain from "@/app/components/common/Banner/BannerMain";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
-import { Maintenance, Inclusions, Plans, SiraTable, Visits, Problems, Why, RelatedBox } from "./Sections/AmcSections";
+import { Maintenance, Inclusions, Plans, SiraTable, Visits, Problems, Why, Partners, RelatedBox } from "./Sections/AmcSections";
 import QuoteForm from "./Sections/QuoteForm";
 import {
   bannerData,
@@ -14,6 +14,7 @@ import {
   visitsData,
   problemsData,
   whyData,
+  partnersData,
   faqHeaderData,
   relatedLinks,
   quoteData,
@@ -31,6 +32,7 @@ const Index = () => (
     <Visits data={visitsData} />
     <Problems data={problemsData} />
     <Why data={whyData} />
+    <Partners data={partnersData} />
     <div className="rounded-2xl bg-white">
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} />
       <div className="container -mt-6 pb-82 lg:-mt-10">

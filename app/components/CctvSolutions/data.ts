@@ -491,8 +491,7 @@ const data = {
       {
         icon: "ShieldCheck",
         title: "Integrated Security",
-        description: "CCTV linked to {{access control}}, intercom and alarm events, so a door alarm opens the right camera.",
-        link: "/elv-company-in-dubai",
+        description: "CCTV linked to access control, intercom and alarm events, so a door alarm opens the right camera.",
         outcome: "Events and video in one place.",
       },
     ],
@@ -1013,7 +1012,7 @@ const data = {
       },
       {
         question: "How long is CCTV footage stored?",
-        answer: "Footage is stored for the period your business or regulator requires. SIRA-regulated facilities in Dubai keep at least 31 days, and high-risk sites such as banks keep 90. We size storage to that period and to the number and resolution of cameras.",
+        answer: "Footage is stored for the period your business or regulator requires. SIRA-regulated facilities in Dubai keep at least 31 days, and some need longer: 75 days for ATM cameras and 90 days for self-storage facilities. We size storage to that period and to the number and resolution of cameras.",
       },
       {
         question: "Which CCTV brands do you work with?",

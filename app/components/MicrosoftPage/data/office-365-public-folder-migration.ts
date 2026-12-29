@@ -1,80 +1,10 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 // Generated from the Microsoft pages handoff (a131-gsit-microsoft-pages), word for word.
-import type { MicrosoftPageData } from "../types";
-import { CANONICAL_SITE } from "@/app/components/common/site";
-import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
+import type { MicrosoftPageContent } from "../types";
 
-// Schema IDs and URLs on the live domain
-const URL = `${CANONICAL_SITE}/office-365-public-folder-migration`;
-const TITLE = "Office 365 Public Folder Migration in Dubai | GS IT";
-const DESCRIPTION =
-  "Office 365 public folder migration in Dubai. GS IT moves Exchange public folders to Exchange Online or Microsoft 365 Groups and keeps permissions.";
-const OG_DESCRIPTION =
-  "Keep public folders in Exchange Online or move teams to Microsoft 365 Groups. GS IT cleans up first, keeps permissions and plans the final switch outside working hours.";
-
-export const page: MicrosoftPageData = {
+// SEO (head tags and schema): ../seo/office-365-public-folder-migration.seo.ts
+export const page: MicrosoftPageContent = {
   slug: "office-365-public-folder-migration",
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    ogTitle: "Move Your Public Folders to Microsoft 365 with GS IT",
-    ogDescription: OG_DESCRIPTION,
-    // Share image: app/(user)/office-365-public-folder-migration/page.tsx takes it from the banner (mobile banner, real size and type, banner alt)
-    image: "/assets/images/microsoft/microsoft-365-apps-mobile.webp",
-    imageAlt:
-      "Microsoft 365 app icons for Outlook, Teams, OneDrive, Word, Excel and PowerPoint around the Microsoft 365 logo",
-  },
-  // Schema from the SEO handoff, each block printed as its own script by app/(user)/office-365-public-folder-migration/page.tsx.
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${URL}#faq`,
-      url: URL,
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${URL}#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Microsoft",
-          item: "https://www.gs-it.ae/microsoft-partner-dubai",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Microsoft 365",
-          item: "https://www.gs-it.ae/microsoft-365",
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Migration",
-          item: "https://www.gs-it.ae/microsoft-365-migration-service",
-        },
-        {
-          "@type": "ListItem",
-          position: 4,
-          name: "Public folders",
-          item: "https://www.gs-it.ae/office-365-public-folder-migration",
-        },
-      ],
-    },
-    // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
-    serviceSchema({
-      path: "/office-365-public-folder-migration",
-      name: "Public Folder Migration to Exchange Online in Dubai",
-      alternateName: "Office 365 Public Folder Migration",
-      serviceType: "Public Folder Migration",
-      category: "Microsoft Services",
-      description:
-        "GS IT moves Exchange public folders to Exchange Online or Microsoft 365 Groups in Dubai, keeps their permissions and plans the final switch outside working hours.",
-      audience: { audienceType: "Businesses with Exchange public folders" },
-    }),
-  ],
   // heroOverlayHideFrom:1500,
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   heroOverlay: true, // white fade on the left, behind the copy
@@ -83,7 +13,7 @@ export const page: MicrosoftPageData = {
     heading: "Public folder migration \nto Exchange Online",
     highlightLast: 5,
     description:
-      "Public folders often hold years of shared mail, calendars and contacts, and they are usually the last thing keeping an old Exchange server running. GS IT moves them to Exchange Online public folders or to Microsoft 365 Groups, keeps their permissions, and plans the final switch outside working hours.",
+      "Public folders often hold years of shared mail, calendars and contacts, and they are usually the last thing keeping an old Exchange server running. GS IT moves them to Exchange Online public folders or to Microsoft 365 Groups, sets up user access, and plans the final switch for a weekend or another quiet period.",
     backgroundImage:
       "/assets/images/microsoft/office-365-public-folder-migration.jpg",
     backgroundImageAlt:
@@ -96,6 +26,7 @@ export const page: MicrosoftPageData = {
         bgButton: "bg-primary",
         dark: true,
         href: "#options",
+        hideUrl: true,
       },
       {
         text: "Plan a migration",
@@ -103,6 +34,7 @@ export const page: MicrosoftPageData = {
         bgButton: "bg-white",
         dark: false,
         href: "#enq=migrate&src=Hero%3A+Plan+a+migration",
+        hideUrl: true,
       },
     ],
     points: [
@@ -111,12 +43,12 @@ export const page: MicrosoftPageData = {
         desc: "public folders or Microsoft 365 Groups",
       },
       {
-        value: "Permissions",
-        desc: "kept through the move",
+        value: "Access",
+        desc: "checked before and after the move",
       },
       {
         value: "Planned",
-        desc: "final switch outside working hours",
+        desc: "final switch at a quiet time",
       },
     ],
   },
@@ -136,12 +68,12 @@ export const page: MicrosoftPageData = {
             icon: '<path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5z"></path>',
             kicker: "Like for like",
             title: "Exchange Online public folders",
-            lead: "The folder tree, content and permissions move as they are.",
+            lead: "The folder tree, content and folder permissions move across.",
             points: [
               "Batch migration with Microsoft's migration scripts",
               "Modern public folders from Exchange 2013, 2016 and 2019",
               "Exchange 2010 public folders, moved through a newer Exchange version first",
-              "Large folders split across public folder mailboxes automatically",
+              "Folders over 25 GB reduced or split before the move",
             ],
             licence: {
               label: "Best for",
@@ -150,6 +82,7 @@ export const page: MicrosoftPageData = {
             enquire: {
               text: "Ask about it",
               href: "#enq=migrate&model=Exchange+Online+public+folders&src=Product%3A+Exchange+Online+public+folders",
+              hideUrl: true,
             },
           },
           {
@@ -157,7 +90,7 @@ export const page: MicrosoftPageData = {
             icon: '<circle cx="9" cy="8" r="3.2"></circle><circle cx="17" cy="9.5" r="2.5"></circle><path d="M3 20c.6-3.3 2.9-5 6-5s5.4 1.7 6 5M15 15.3c2.6-.3 4.6 1.2 5.2 4.7"></path>',
             kicker: "Modernize",
             title: "Microsoft 365 Groups",
-            lead: "Team folders become groups with a shared inbox, calendar and file library.",
+            lead: "Mail and calendar folders move into groups with a shared inbox, calendar and file library.",
             points: [
               "Shared mail and calendar for each team",
               "Works in Outlook, Teams and on mobile",
@@ -171,6 +104,7 @@ export const page: MicrosoftPageData = {
             enquire: {
               text: "Ask about it",
               href: "#enq=migrate&model=Microsoft+365+Groups&src=Product%3A+Microsoft+365+Groups",
+              hideUrl: true,
             },
           },
           {
@@ -191,6 +125,7 @@ export const page: MicrosoftPageData = {
             enquire: {
               text: "Ask about it",
               href: "#enq=migrate&model=Archive+and+retire&src=Product%3A+Archive+and+retire",
+              hideUrl: true,
             },
           },
         ],
@@ -242,13 +177,13 @@ export const page: MicrosoftPageData = {
             icon: '<rect x="4" y="5" width="16" height="15" rx="2"></rect><path d="M4 10h16M9 3v4M15 3v4"></path>',
             title: "A planned lock",
             description:
-              "Users cannot open public folders during the final sync, which we schedule outside working hours.",
+              "Users cannot open public folders during the final sync, which we schedule for a weekend or another quiet period.",
           },
           {
             icon: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M9 12l2 2 4-4"></path>',
             title: "Permissions kept",
             description:
-              "Folder permissions move with the content and are checked afterwards.",
+              "Folder permissions move to Exchange Online public folders. We set up Send As and Send on Behalf permissions again after the move.",
           },
           {
             icon: '<rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path>',
@@ -260,7 +195,7 @@ export const page: MicrosoftPageData = {
             icon: '<rect x="4" y="4" width="16" height="7" rx="1.5"></rect><rect x="4" y="13" width="16" height="7" rx="1.5"></rect><path d="M8 7.5h.01M8 16.5h.01"></path>',
             title: "Server retirement",
             description:
-              "Once folders move, the old Exchange server can be retired.",
+              "Once all mailboxes and public folders have moved and nothing else depends on it, the old Exchange server can be retired.",
           },
         ],
       },
@@ -273,7 +208,7 @@ export const page: MicrosoftPageData = {
         heading: "Public folders are usually part of\na wider Exchange move",
         highlightLast: 3,
         subhead:
-          "Public folder projects are usually part of a wider Exchange move.",
+          "Mailboxes should move before public folders, so we plan both together. These services cover the rest of the move.",
         data: [
           {
             icon: '<rect x="4" y="4" width="16" height="7" rx="1.5"></rect><rect x="4" y="13" width="16" height="7" rx="1.5"></rect><path d="M8 7.5h.01M8 16.5h.01"></path>',
@@ -317,13 +252,13 @@ export const page: MicrosoftPageData = {
       {
         question: "Does Exchange Online still support public folders?",
         answer:
-          "Yes. Exchange Online supports public folders, including mail-enabled folders. Your folder tree, content and permissions can move as they are.",
+          "Yes. Exchange Online supports public folders, including mail-enabled folders. Your folder tree, content and folder permissions can move across. Send As and Send on Behalf permissions do not move automatically, so we set them up again afterwards.",
       },
       {
         question:
           "Should we move public folders to Microsoft 365 Groups instead?",
         answer:
-          "For folders used by one team as a shared inbox or calendar, Groups are often better: they work in Outlook, Teams and on mobile. For large shared archives used across the company, public folders are simpler to keep.",
+          "For mail and calendar folders used by one team, Groups are often better: they work in Outlook, Teams and on mobile. Other folder types, such as contacts, cannot be moved to Groups with Microsoft's migration method. For large shared archives used across the company, public folders are simpler to keep.",
       },
       {
         question: "Is there downtime during a public folder migration?",
@@ -338,7 +273,7 @@ export const page: MicrosoftPageData = {
       {
         question: "Are public folder permissions kept?",
         answer:
-          "Yes. Permissions move with the folders. We compare them before and after the migration and fix any user who cannot be matched.",
+          "When you move to Exchange Online public folders, folder permissions move with the folders. Send As and Send on Behalf permissions do not, so we set them up again. When you move to Microsoft 365 Groups, users are added as group members or owners based on their current folder role. We compare access before and after the migration and fix any user who cannot be matched.",
       },
       {
         question: "How long does a public folder migration take?",
@@ -362,7 +297,7 @@ export const page: MicrosoftPageData = {
       "You get a plan with scope, timeline and quote.",
     ],
     glance: {
-      strong: "Microsoft partner in Dubai",
+      strong: "Microsoft Solutions Partner in Dubai",
       text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. See every migration type on our Microsoft 365 migration page.`,
       links: [
         {

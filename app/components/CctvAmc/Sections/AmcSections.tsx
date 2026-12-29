@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import CustomButton from "@/app/components/common/CustomButton";
+import LogoSlider, { type PartnerItem } from "@/app/components/common/LogoSlider";
 import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 import { AmcHead, Chip, Linked, MarkList, RoleCard, Section, type HeadData, type TextWithLinks } from "./parts";
 
@@ -51,7 +52,7 @@ export function Inclusions({ data }: { data: InclusionsData }) {
       <AmcHead data={data.head} />
       <ul className="mt-52 grid gap-3 md:grid-cols-2 md:gap-6 lg:grid-cols-3">
         {data.items.map((it, i) => (
-          <li key={it.title}>
+          <li key={it.title} className="grid">
             <RoleCard icon={it.icon} title={it.title} text={it.text} dark={i === 0} />
           </li>
         ))}
@@ -260,7 +261,7 @@ export function Problems({ data }: { data: ProblemsData }) {
       </ul>
       <div className="mt-52 grid items-stretch gap-3 rounded-2xl border border-[#e9e9e9] bg-linear-to-r from-[#eef4fd] to-white p-6 lg:grid-cols-3 lg:gap-6 lg:p-8">
         <div>
-          <h2 className="text-[24px] leading-[1.4] font-medium tracking-[-0.03em] text-primary">{choice.title}</h2>
+          <h2 className="text-[24px] leading-[1.4] font-medium tracking-[-0.03em] whitespace-pre-line text-primary">{choice.title}</h2>
           <p className="mt-2.5 text-[16px] leading-[1.55] text-paragraph">{choice.text}</p>
         </div>
         {choice.options.map((o) => (
@@ -308,6 +309,23 @@ export function Why({ data }: { data: WhyData }) {
         {data.items.map((it) => (
           <RoleCard key={it.title} icon={it.icon} title={it.title} text={it.text} />
         ))}
+      </div>
+    </Section>
+  );
+}
+
+/* ---------- Technology partners: logo strip, same boxes as on the other CCTV pages ---------- */
+export interface PartnersData {
+  head: HeadData;
+  logos: PartnerItem[];
+}
+
+export function Partners({ data }: { data: PartnersData }) {
+  return (
+    <Section id="amc-partners">
+      <AmcHead data={data.head} />
+      <div className="mt-52">
+        <LogoSlider partnersData={data.logos} slidecount={5} imgheight="h-11 w-[163px] lg:h-[62px] lg:w-[229px] object-contain mx-auto" />
       </div>
     </Section>
   );
