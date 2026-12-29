@@ -1,0 +1,609 @@
+import type { FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
+import type { ITArchitectureData } from "@/app/components/common/Boxgrid/GridwithImageCard";
+import type { FeatureItem as TabsData } from "@/app/components/common/TabCard/TabCards";
+import type { FeatureItem as IconGridData } from "@/app/components/common/IconCardGrid";
+import type { ChallengesTableData } from "@/app/components/common/AvSections/ChallengesTable";
+import type { WhyDataType } from "@/app/components/common/AvSections/WhyChooseUs";
+import type { DeploymentDataType } from "@/app/components/common/AvSections/DeploymentStages";
+import type { FeatureItem as CtaData, CallbackFormData } from "@/app/components/common/Banner/FooterCtaWithForm";
+import type { RelatedServicesData } from "@/app/components/common/AvSections/RelatedServicesSection";
+import type { RunOfShowData } from "./Sections/RunOfShow";
+import { contactData, portfolioData, portfolioFormatted } from "@/app/components/common/data";
+
+// Townhall AV solutions page (/townhall-av-solutions).
+// Visible page content only: the head tags and JSON-LD are in ./seo.ts (AGENTS.md "SEO files: one per page").
+
+export const bannerData: BannerData = {
+  tag: "Townhall AV Setup · Dubai & UAE",
+  heading: "Custom Townhall AV \n Solutions for Any Hall Size",
+  highlightLast: 5,
+  description: "GS IT equips town halls across the UAE with AV technology that keeps presenters audible, slides readable, and remote participants engaged throughout the program.",
+  backgroundImage: "/assets/images/townhall-solutions/banner.jpeg",
+  mobbanner: "/assets/images/townhall-solutions/21.jpeg",
+  backgroundImageAlt: "Leadership panel seated on stage in front of a company audience with presentation screens behind them",
+  buttons: [
+    { text: "Walk through a townhall", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#walkthrough", hideUrl: true },
+    { text: "Book a consultation", icon: "ArrowRight", hoverScroll: true, bgButton: "bg-white", dark: false, href: "#contact", hideUrl: true },
+  ],
+  points: [
+    { value: `${portfolioData.years}+`, desc: "Years delivering AV projects in the UAE" },
+    { value: "Hybrid", desc: "In-hall & remote audiences on one system" },
+    { value: "In-house", desc: "Design, programming & installation team" },
+    { value: "One touch", desc: "Saved presets for each session format" },
+  ],
+};
+
+export const overviewData: ITArchitectureData = {
+  tag: "Overview",
+  heading: "Connecting Everyone Across \n Interactive Townhall Spaces",
+  highlightLast: 3,
+  subhead: "GS IT's townhall AV setup brings clear audio, full-room control, and flexible signal routing to your venues in Dubai and across the UAE. It suits any company that gathers staff for all-hands briefings, leadership addresses and live Q&A, whether in a purpose-built hall, a cafeteria or an open-plan floor.",
+  items: [
+    {
+      type: "image",
+      image: "/assets/images/townhall-solutions/overview1.jpeg",
+      alt: "Audience in a hall facing a stage where a leadership panel is seated during a company townhall",
+      title: "",
+    },
+    {
+      type: "card",
+      icon: "DoorClosed",
+      title: "Smart Noise Filtering & Speaker Framing",
+      description: "AI noise suppression filters room noise as tracking cameras frame each presenter.",
+    },
+    {
+      type: "card",
+      icon: "Volume2",
+      title: "Immersive Voice Clarity in Every Row",
+      description: "Calibrated DSP and feedback suppression keep speech crisp from front to back.",
+    },
+    {
+      type: "card",
+      icon: "UserStar",
+      title: "Easy to Run In-House",
+      description: "Permanent equipment and saved presets remove the need for a rental crew.",
+    },
+    {
+      type: "card",
+      icon: "Users",
+      title: "Scalable AV with Network Headroom",
+      description: "AV-over-IP on your local network leaves room to add overflow zones later.",
+    },
+    {
+      type: "image",
+      image: "/assets/images/townhall-solutions/overview2.jpeg",
+      alt: "Presenter on stage in front of a projection screen with a large seated audience in a townhall hall",
+      title: "",
+    },
+  ],
+};
+
+export const runOfShowData: RunOfShowData = {
+  tag: "Run of Show",
+  heading: "A Townhall Planned \n from Walk-In to Final Q&A",
+  highlightLast: 5,
+  subhead: "Our townhall AV design services map out which mics and cameras go live in each segment along with what remote staff see.",
+  planLabel: "Townhall space · live view",
+  legend: [{ label: "Live mic", color: "#114A9F" }, { label: "Live camera", color: "#4C8BE8" }, { label: "Standby", color: "#B8BFCC" }],
+  specs: [
+    { key: "aud", icon: "AudioLines", title: "Room Audio" },
+    { key: "mic", icon: "Mic", title: "Microphones" },
+    { key: "camT", icon: "Cctv", title: "Cameras" },
+    { key: "str", icon: "User", title: "Stream View" },
+  ],
+  fitLabel: "Typical Use",
+  segments: [
+    {
+      label: "Walk-In",
+      mode: "Walk-In",
+      on: ["spk", "rear", "desk", "touch", "led"],
+      cam: "rear",
+      tgt: [10, 0, 3.8],
+      led: ["Q3 Townhall", "Starting in 05:00"],
+      aud: "Walk-in music plays at a level that still allows conversation",
+      mic: "Mics stay muted and most charge at the control desk",
+      camT: "The rear camera holds a wide shot of the stage",
+      str: "A holding slide shows the agenda with the walk-in music",
+      hint: "Muted mics keep stage conversations off the stream until the session starts.",
+      fit: "The minutes before the start as staff take their seats and remote viewers join.",
+    },
+    {
+      label: "Leadership Address",
+      mode: "Address",
+      on: ["spk", "rear", "desk", "touch", "led", "lec", "conf"],
+      cam: "rear",
+      tgt: [4.7, 1.6, 2.2],
+      led: ["Our Next Chapter", "CEO address"],
+      aud: "Speech level set for the back row, music faded out",
+      mic: "Lectern mic live, plus the presenter's headset as backup",
+      camT: "Rear camera on the lectern preset, close and steady",
+      str: "Speaker and slides side by side, in a clean stream mix",
+      hint: "The confidence monitor shows the presenter the next slide, a timer and any notes.",
+      fit: "The CEO or leadership team presenting results, strategy or changes.",
+    },
+    {
+      label: "Panel Discussion",
+      mode: "Panel",
+      on: ["spk", "rear", "side", "desk", "touch", "led", "panel", "conf"],
+      cam: "rear",
+      tgt: [13, 1.8, 1.8],
+      led: ["Leadership Panel", "Ops · Finance · People"],
+      aud: "Panel voices balanced so quiet speakers aren't lost",
+      mic: "Three panel mics live, each with its own level",
+      camT: "Rear camera follows whoever is speaking, side camera on the wide shot",
+      str: "Active speaker with name captions, switching as voices change",
+      hint: "Each panel seat has a saved camera shot, recalled when that mic picks up speech.",
+      fit: "Leadership panels, department heads, or a guest in conversation with the CEO.",
+    },
+    {
+      label: "Open Q&A",
+      mode: "Q&A",
+      on: ["spk", "side", "desk", "touch", "led", "lec", "aisle", "conf"],
+      cam: "side",
+      tgt: [10, 12.6, 2],
+      led: ["Your Questions", "Abu Dhabi office asks…"],
+      aud: "Room hears aisle questions and remote voices without echo",
+      mic: "Aisle mics and host mic live, remote audio routed in",
+      camT: "Side camera turns to the aisle mic in use",
+      str: "The person asking, then the answer from the stage",
+      hint: "Remote questions appear on the LED wall and the host's monitor alongside questions from the room.",
+      fit: "Open Q&A with questions from the room, other offices and the online queue.",
+    },
+  ],
+  rules: [
+    { title: "Echo-Free Remote Audio", text: "Echo cancellation lets remote speakers hear the room without hearing their own voice." },
+    { title: "Saved Camera Shots", text: "Each mic position has a preset camera shot that is recalled as soon as the mic goes live." },
+    { title: "Internal Streaming", text: "The stream runs on your company platform, where your existing sign-in rules control who can watch." },
+  ],
+  cta: {
+    title: "Running townhalls across several offices?",
+    description: "Share your office locations and headcounts to help us plan how each site joins the session and asks questions.",
+    button: "Discuss your townhall",
+    href: "#contact",
+  },
+};
+
+export const equipmentData: TabsData = {
+  tag: "Equipment Guide",
+  heading: "The Complete Setup. \n Designed to Work as One.",
+  highlightLast: 5,
+  subhead: "Eliminate technical guesswork with a complete, easy-to-use environment designed to support every kind of townhall event.",
+  cardData: [
+    {
+      id: "audio-qa",
+      label: "Audio & Q&A",
+      cards: [
+        {
+          titleLine1: "Lectern &",
+          titleLine2: "Presenter Mics",
+          description: "Lectern, headset and lapel mics use one frequency plan.",
+          image: "/assets/images/townhall-solutions/audio-qa/audioqa1.jpeg",
+          alt: "Gooseneck microphone mounted on a black lectern",
+        },
+        {
+          titleLine1: "Audience",
+          titleLine2: "Q&A Microphones",
+          description: "Aisle and handheld mics carry questions to the room and stream.",
+          image: "/assets/images/townhall-solutions/audio-qa/audioqa2.jpeg",
+          alt: "Presenter speaking into a handheld wireless microphone",
+        },
+        {
+          titleLine1: "Distributed Speakers & DSP",
+          titleLine2: "",
+          description: "Speech carries to the back row while remote echo is removed.",
+          image: "/assets/images/townhall-solutions/audio-qa/audioqa3.jpeg",
+          alt: "Black line array speaker cabinets mounted on a wall",
+        },
+        {
+          titleLine1: "Interpretation &",
+          titleLine2: "Assistive Listening",
+          description: "Arabic and English channels run with hearing aid support.",
+          image: "/assets/images/townhall-solutions/audio-qa/audioqa4.jpeg",
+          alt: "Tabletop speakerphone with a round mesh speaker grille",
+        },
+      ],
+    },
+    {
+      id: "cameras-streaming",
+      label: "Cameras & Streaming",
+      cards: [
+        {
+          titleLine1: "PTZ Camera Systems",
+          titleLine2: "",
+          description: "Saved shots for the lectern, every panel seat and the aisles.",
+          image: "/assets/images/townhall-solutions/cameras-streaming/cameras-streaming1.jpeg",
+          alt: "White PTZ camera on a tabletop",
+        },
+        {
+          titleLine1: "Live Production Switching",
+          titleLine2: "",
+          description: "Cameras, slides and remote guests combined into one clean feed.",
+          image: "/assets/images/townhall-solutions/cameras-streaming/cameras-streaming2.jpeg",
+          alt: "Row of monitors on a desk showing multi-camera video feeds",
+        },
+        {
+          titleLine1: "Streaming to Teams, Zoom & More",
+          titleLine2: "",
+          description: "Broadcast on the platform your company already licenses.",
+          image: "/assets/images/townhall-solutions/cameras-streaming/cameras-streaming3.jpeg",
+          alt: "Video call grid showing nine remote participants",
+        },
+        {
+          titleLine1: "Recording & On-Demand",
+          titleLine2: "",
+          description: "Every townhall recorded for staff on other shifts and time zones.",
+          image: "/assets/images/townhall-solutions/cameras-streaming/cameras-streaming4.jpeg",
+          alt: "Speaker at a lectern facing a row of video cameras on tripods",
+        },
+      ],
+    },
+    {
+      id: "screens-control",
+      label: "Screens, Control & Network",
+      cards: [
+        {
+          titleLine1: "LED Walls & Confidence",
+          titleLine2: "Monitors",
+          description: "Slides for the room. Notes, timer and questions for the presenter.",
+          image: "/assets/images/townhall-solutions/screens-control/screens-control1.jpeg",
+          alt: "LED video wall showing a globe graphic on a stage set with confidence monitors",
+        },
+        {
+          titleLine1: "One-Touch Control Panels",
+          titleLine2: "",
+          description: "Simple modes for comms teams. Advanced pages for technicians.",
+          image: "/assets/images/townhall-solutions/screens-control/screens-control2.jpeg",
+          alt: "Tabletop touch control panel showing a meeting schedule and call buttons",
+        },
+        {
+          titleLine1: "Overflow & Office Screens",
+          titleLine2: "",
+          description: "Breakout rooms and other floors watch the same feed.",
+          image: "/assets/images/townhall-solutions/screens-control/screens-control3.jpeg",
+          alt: "Auditorium with a curved LED wall on stage, rows of seats and an AV control desk",
+        },
+        {
+          titleLine1: "Cabling, AVoIP & Network",
+          titleLine2: "",
+          description: "ANSI/TIA-standard cabling, Fluke tested, on a secured AV network.",
+          image: "/assets/images/townhall-solutions/screens-control/screens-control4.jpeg",
+          alt: "Blue network cables plugged into a network switch",
+        },
+      ],
+    },
+  ],
+};
+
+export const formatsData: IconGridData = {
+  tag: "Townhall Formats",
+  heading: "Preset Modes for \n Each Kind of Company Session",
+  highlightLast: 5,
+  subhead: "Each preset sets the mics, cameras and stream for one type of session, letting your comms team start it in a single tap.",
+  servicesData: [
+    {
+      icon: "SquareUser",
+      title: "Quarterly All-Hands",
+      description: "A leadership address and slides lead into open Q&A.",
+      featured: false,
+      href: "",
+    },
+    { icon: "Replace", title: "Results Briefing", description: "Lectern audio and data slides stream internally.", featured: false, href: "" },
+    { icon: "ScanFace", title: "Fireside Chat", description: "Two lounge seats get their own mics and close shots.", featured: false, href: "" },
+    { icon: "Hourglass", title: "Urgent Update", description: "One mic and one camera can go live within minutes.", featured: false, href: "" },
+    { icon: "FilePlay", title: "Internal Launch", description: "LED content plays with video and a timed reveal cue.", featured: false, href: "" },
+    { icon: "Award", title: "Awards & Recognition", description: "Walk-up music plays as a camera covers the stage.", featured: false, href: "" },
+    { icon: "Monitor", title: "Hybrid Training", description: "Presenter audio and slides reach both audiences.", featured: false, href: "" },
+    { icon: "Coffee", title: "Back to Cafeteria", description: "Mics switch off and screens return to signage.", featured: false, href: "" },
+  ],
+  footerdata: "We set up these modes with your internal communications team during commissioning, and new formats can be added later without rewiring.",
+};
+
+export const challengesData: ChallengesTableData = {
+  tag: "Common Challenges",
+  heading: "Common Townhall \n Problems & How We Solve Them",
+  highlightLast: 6,
+  subhead: "Our townhall AV design solutions fix the audio and Q&A gaps that stop leadership messages from reaching remote staff.",
+  problemLabel: "The Problem",
+  solutionLabel: "How We Solve It",
+  rows: [
+    {
+      problem: {
+        title: "Remote staff hear echo & room noise",
+        text: "A laptop mic near a loudspeaker picks up the whole room and sends hollow, broken speech to remote viewers.",
+      },
+      solution: {
+        title: "A clean audio feed for remote staff",
+        text: "Each mic feeds the stream through its own mix, tuned for headphones and laptop speakers.",
+      },
+    },
+    {
+      problem: {
+        title: "Audience questions go unheard",
+        text: "One roaming mic slows down questions from the floor while remote questions go unread in a chat window.",
+      },
+      solution: {
+        title: "Dedicated mics & a remote Q&A queue",
+        text: "Aisle mics serve the floor and a moderated queue brings remote questions to the host on stage.",
+      },
+    },
+    {
+      problem: {
+        title: "Hours of setup before each session",
+        text: "Before each quarterly session the cafeteria is rebuilt with rented equipment and cables taped across the floor.",
+      },
+      solution: {
+        title: "One-tap start, no rebuild needed",
+        text: "Installed cameras and most mics stay ready, and your comms team starts the session from one townhall preset.",
+      },
+    },
+  ],
+};
+
+export const reviewsHeader = {
+  tag: "Client Reviews",
+  heading: `Trusted by \n ${portfolioFormatted.clients}+ UAE Businesses`,
+  highlightLast: 3,
+};
+
+export const whyData: WhyDataType = {
+  tag: "Why Choose Us",
+  heading: "Clear Sound & Visuals \n for Your Townhalls",
+  highlightLast: 3,
+  subhead: "GS IT delivers townhall technology solutions with AV and network engineering handled by specialist in-house teams.",
+  feature: {
+    title: "One Partner. Every Layer of the Townhall.",
+    text: "A townhall project usually brings together an AV vendor with a cabling contractor and a network team. GS IT covers each of these through specialist in-house teams under one contract.",
+    layers: [
+      { label: "Sound, cameras & control", tag: "AV" },
+      { label: "Cabling, Fluke tested", tag: "ICT" },
+      { label: "Switching, Wi-Fi & AVoIP", tag: "Network" },
+      { label: "Segmented AV network traffic", tag: "Security" },
+      { label: "Optional AMC & SLA-backed support", tag: "Managed" },
+    ],
+  },
+  items: [
+    { title: "Acoustics Tuned to the Hall", description: "Hall finishes and ceiling height shape the speaker plan." },
+    { title: "Remote Staff Count as Audience", description: "Off-site teams get clean audio and a clear stage view." },
+    { title: "Work Phased Around Your Hours", description: "Noisy cabling tasks are booked for evenings or weekends." },
+    { title: "Spare Capacity for Growth", description: "Unused mic inputs and network ports stay ready for expansion." },
+    { title: "UAE TDRA Compliance", description: "Wireless mics and frequencies are TDRA-approved." },
+    { title: "Coordinated With Your Fit-Out", description: "Your interior and MEP teams receive our drawings early." },
+  ],
+};
+
+export const partnersHeader = {
+  tag: "Our Partners",
+  heading: "Partner Brands \n Behind Our Townhall Systems",
+  highlightLast: 4,
+  imageSrc: "/assets/images/video-conf/GS.AV.svg",
+  imageAlt: "GS AV",
+  rightDescription: "We build our systems using proven audio and video hardware backed by industry-leading control technology.",
+};
+
+export const partnersCategories = [
+  { id: "audio-dsp", title: "Audio & DSP" },
+  { id: "cameras-streaming", title: "Cameras & Streaming" },
+  { id: "displays-led", title: "Displays & LED" },
+  { id: "control", title: "Control Systems" },
+];
+
+export const deploymentData: DeploymentDataType = {
+  tag: "Deployment Workflow",
+  heading: "How GS IT Handles \n Your Townhall AV Project",
+  highlightLast: 4,
+  subhead: "Methodical staging and rigorous testing minimize site downtime during the townhall AV setup.",
+  labels: { list: "What happens", you: "Your involvement", out: "Output of this stage", time: "Why it matters" },
+  stages: [
+    {
+      title: "Site & Brief Assessment",
+      summary: "Hall, acoustics and session types",
+      lead: "We survey the hall and review its acoustics with the session types you plan to host.",
+      list: [
+        "Hall dimensions and seating layout measured",
+        "Reverberation and background noise recorded",
+        "Session formats and remote audience numbers agreed",
+        "Power, network and cable routes checked",
+        "Existing equipment reviewed for reuse in the new design",
+      ],
+      you: "A walkthrough with your facilities and IT contacts",
+      out: "Survey notes and a scoped recommendation",
+      time: "The design starts from real room measurements",
+    },
+    {
+      title: "System Design & Drawings",
+      summary: "Coverage, sightlines and schematics",
+      lead: "You see speaker coverage, camera sightlines and signal flow before anything is ordered.",
+      list: [
+        "Speaker coverage planned for the seating layout",
+        "Camera sightlines checked for every speaker position",
+        "Mic plan set for the lectern, panel and audience Q&A",
+        "Schematics show how room and stream signals flow",
+        "Power, containment and mounting details shared with your fit-out team",
+      ],
+      you: "Review and approve the drawings",
+      out: "Approved design pack and bill of materials",
+      time: "Changes are easier to make before equipment is purchased",
+      gate: "Your approval",
+    },
+    {
+      title: "2D & 3D Drawings",
+      summary: "See the hall before installation",
+      lead: "2D drawings come as standard. On request, we also prepare 3D views to show your team the finished hall before installation starts.",
+      list: [
+        "2D layouts show equipment positions on your floor plan",
+        "3D views show the stage, screens and speakers in the hall",
+        "Sightlines checked from the back and side seats",
+        "Drawings shared with your interior and MEP teams",
+        "Changes made on the drawings, not on site",
+      ],
+      you: "Review the drawings and request 3D views if needed",
+      out: "2D and 3D drawings of the planned setup",
+      time: "Everyone sees the result before work begins on site",
+    },
+    {
+      title: "Pre-Staging & Rack Build",
+      summary: "Workshop build and programming",
+      lead: "Racks are built, programmed and tested in our workshop before anything reaches your hall.",
+      list: [
+        "Equipment ordered against the approved bill of materials",
+        "Racks assembled, wired and labeled",
+        "Firmware updated and devices tested together",
+        "Session presets and camera shots programmed in house",
+        "Faults fixed before site work begins",
+      ],
+      you: "None needed. We share progress and delivery dates.",
+      out: "Tested, programmed racks ready for site",
+      time: "Less time on site and fewer surprises during installation",
+    },
+    {
+      title: "Installation & Cabling",
+      summary: "Mounting, cabling and rack install",
+      lead: "Mounting, cabling and rack installation are scheduled around your working hours.",
+      list: [
+        "Program agreed with facilities against your office calendar",
+        "Noisy cabling work scheduled outside office hours",
+        "Speakers, cameras and screens mounted",
+        "Floor boxes and aisle mic points fitted",
+        "Cabling tested and certified to ANSI/TIA standards",
+      ],
+      you: "Site access, working hours and a coordination contact",
+      out: "All hardware installed and connected",
+      time: "Your teams keep working while the hall is fitted out",
+    },
+    {
+      title: "Tuning & Test Session",
+      summary: "Audio tuning and live rehearsals",
+      lead: "Audio is tuned to the hall and the full system is proven in live rehearsals.",
+      list: [
+        "Speakers tuned for even coverage across the seating",
+        "A separate stream mix set for remote listeners",
+        "Camera shots saved for every mic position",
+        "Echo cancellation checked with remote speakers",
+        "Rehearsal run with remote offices joining",
+      ],
+      you: "Your comms team joins the rehearsal and IT confirms platform settings",
+      out: "A tuned system with working session presets",
+      time: "Issues surface in rehearsal, not in front of the whole company",
+    },
+    {
+      title: "Training & Handover",
+      summary: "Operator training and documents",
+      lead: "Your operators are trained on the system and receive the documents to run it.",
+      list: [
+        "Hands-on training for the people who run each session",
+        "Technical walkthrough for your IT team",
+        "Quick-start cards for each preset",
+        "As-built drawings and configuration files handed over",
+        "Punch-list items closed before sign-off",
+      ],
+      you: "Attend training and sign off the completed system",
+      out: "Signed handover and full documentation",
+      time: "Your team can run sessions confidently after handover",
+      gate: "Your sign-off",
+    },
+  ],
+  after: {
+    title: "Need dedicated support after the townhall AV handover?",
+    text: "An AV AMC gives you scheduled inspections and priority technical help for your townhall AV setup.",
+    button: "Explore AV AMC solutions",
+    href: "/av-annual-maintenance-contract",
+  },
+};
+
+export const faqHeaderData = {
+  tag: "FAQs",
+  heading: "Common Questions on \n Townhall AV Solutions",
+  highlightLast: 3,
+  faqData: [
+    {
+      question: "How long does a townhall AV installation take in Dubai?",
+      answer: "The time a townhall AV installation in Dubai takes depends on equipment lead times and site readiness, and we share a schedule once the equipment list is confirmed. If the venue is under construction, hardware installation begins after walls and ceilings are completed.",
+    },
+    {
+      question: "What should we prepare before the site survey?",
+      answer: "Floor plans or ceiling drawings if you have them, the session types you plan to run, rough headcounts in the hall and online, and the meeting platform your company uses. A facilities contact and an IT contact on the day help us check power, network and cable routes.",
+    },
+    {
+      question: "Can you upgrade the AV in our existing town hall?",
+      answer: "Yes. We review the equipment already in place during the survey and keep what still fits the new design, such as displays, cabling or platform licenses. Anything we recommend replacing is listed in the scope with the reason.",
+    },
+    {
+      question: "Can one townhall AV setup handle small team updates and full company events?",
+      answer: "Yes. Saved presets cover each session type, including a one-mic update and a full all-hands with a panel and open Q&A. Your team picks the preset and the system switches.",
+    },
+    {
+      question: "Can a cafeteria or open-plan floor serve as our town hall?",
+      answer: "Often, yes. We measure the acoustics and sightlines first. Hard, open spaces usually need distributed speakers and careful mic placement, and the system switches between everyday use and townhall mode from one panel.",
+    },
+    {
+      question: "Do we need acoustic treatment in our town hall?",
+      answer: "Not always. We record reverberation and background noise at the survey. Many halls work well with careful speaker and mic placement plus DSP tuning. Very hard or echoey spaces may need panels or ceiling treatment, which we flag in the scope before you commit.",
+    },
+    {
+      question: "Will the system work with the meeting platform our company already uses?",
+      answer: "We design around the platform your company already licenses, most often Microsoft Teams or Zoom. The townhall feed joins like any other meeting, so staff use the sign-in they already have.",
+    },
+    {
+      question: "Can our townhall connect with offices in other emirates or countries?",
+      answer: "Yes. Other offices join through your meeting platform or their own room systems and can ask questions live. We check bandwidth and network paths to each site during design so the stream holds up.",
+      links: [{ text: "bandwidth and network paths", href: "/network-solutions" }],
+    },
+    {
+      question: "What happens if a microphone or the stream fails during a live session?",
+      answer: "The design includes backups, such as a spare handheld mic and a presenter headset alongside the lectern mic, and your operator can switch to them from the control panel. Room audio runs separately from the stream, so the hall keeps going while a dropped stream reconnects.",
+    },
+    {
+      question: "Is support included after installation?",
+      answer: "We stay reachable through the settling-in period after handover. Preventive visits, remote health checks and faster support come through an optional AV AMC. It is not required: the training and documents at handover let your team run the system day to day.",
+      links: [{ text: "AV AMC", href: "/av-annual-maintenance-contract" }],
+    },
+  ],
+};
+
+export const ctaData: CtaData & { form: CallbackFormData } = {
+  backgroundImage: "/assets/images/townhall-solutions/cta-banner.jpeg",
+  mobbanner: "/assets/images/townhall-solutions/mob-cta-cropped.jpg",
+  tag: "Connect with Us",
+  heading: "Unsure Which AV Setup \n Fits Your Multi-Use Townhalls?",
+  highlightLast: 8,
+  description: "A short consultation covers how your hall is used each week along with audio zoning plans and display choices.",
+  points: ["Hall acoustics review", "Hybrid audience planning", "Itemized system scope", "Staff training at handover"],
+  // Book a consultation button hidden, the form beside this section is the only action; the phone button takes its place. Original values kept in the lines below.
+  // cta: "Book a consultation",
+  // ctaHref: "mailto:hello@gs-it.ae",
+  // secondaryCta: contactData.phone,
+  // secondaryCtaHref: contactData.phoneHref,
+  cta: contactData.phone,
+  ctaHref: contactData.phoneHref,
+  form: {
+    title: "Request a Call Back",
+    subtitle: "Let's discuss your townhall AV project",
+    submitText: "Submit request",
+    fields: [
+      { name: "name", label: "Name", type: "text", required: true, autoComplete: "name" },
+      { name: "email", label: "Work email", type: "email", required: true, autoComplete: "email", half: true },
+      { name: "phone", label: "Phone number", type: "tel", required: true, autoComplete: "tel", half: true },
+      {
+        name: "audience",
+        label: "Expected in-hall audience",
+        type: "select",
+        required: true,
+        placeholder: "Select audience size",
+        options: ["Up to 50", "51 to 150", "151 to 300", "301 to 500", "Over 500"],
+      },
+    ],
+  },
+};
+
+export const relatedServicesData: RelatedServicesData = {
+  tag: "Related Services",
+  heading: "Services That Support \n Your Townhall Setup",
+  highlightLast: 3,
+  subhead: "These services cover the meeting rooms, cabling and network connected to your townhall.",
+  data: [
+    { title: "Video Conferencing", description: "Meeting rooms on the same platform as your townhall.", href: "/video-conferencing-solutions" },
+    { title: "Auditorium AV", description: "Fixed-seat venues with the same control approach.", href: "/auditorium-solutions" },
+    { title: "Network Infrastructure", description: "Switching and Wi-Fi sized for streaming traffic.", href: "/network-solutions" },
+    { title: "Structured Cabling", description: "Certified copper and fiber routes feeding the AV rack.", href: "/structured-cabling-company" },
+  ],
+};

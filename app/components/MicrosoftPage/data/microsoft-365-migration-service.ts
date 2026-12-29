@@ -60,7 +60,7 @@ export const page: MicrosoftPageData = {
     backgroundImage:
       "/assets/images/microsoft/microsoft-365-migration-service.jpg",
     backgroundImageAlt:
-      "IT engineer moving files and folders between two monitors during a migration",
+      "Microsoft 365 app icons and shapes representing a migration",
     mobbanner: "/assets/images/microsoft/microsoft-365-migration-mobile.webp",
     buttons: [
       {

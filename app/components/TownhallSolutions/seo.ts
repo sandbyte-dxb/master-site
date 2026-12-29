@@ -4,13 +4,11 @@ import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
 import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
-import { fillPortfolio } from "@/app/components/common/fillPortfolio";
-import rawData from "./data.json";
+import { bannerData, faqHeaderData } from "./data";
 
 // Head tags and JSON-LD for /townhall-av-solutions, from the SEO handoff (AGENTS.md "SEO files: one per page").
-// Visible page content, including the banner images and their alt text and the FAQs, stays in ./data.json.
+// Visible page content, including the banner images and their alt text and the FAQs, stays in ./data.ts.
 
-const data = fillPortfolio(rawData);
 const PATH = "/townhall-av-solutions";
 const URL = canonicalUrl(PATH);
 const TITLE = "Corporate Townhall AV Solutions in Dubai | GS IT";
@@ -23,7 +21,7 @@ const OG_DESCRIPTION =
 // Share image: follows the banner by itself (mobile banner, its real size and type, and the banner alt).
 // Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
 export async function townhallMetadata(): Promise<Metadata> {
-  const banner = await bannerShareImage(data.bannerData);
+  const banner = await bannerShareImage(bannerData);
   const shareImage = banner && { ...banner, secureUrl: banner.url };
   return {
     title: TITLE,
@@ -68,7 +66,7 @@ export const townhallJsonLd = () =>
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "@id": `${URL}#faq`,
-        mainEntity: faqQuestions(data.faqHeaderData.faqData),
+        mainEntity: faqQuestions(faqHeaderData.faqData),
       },
       townhallService,
     ],

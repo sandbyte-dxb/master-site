@@ -74,7 +74,8 @@ export interface EnquiryTabsData {
   ticks?: string[]; // optional ticked points under the intro (plain layout; photo layout too), e.g. what the assessment covers
   ticksAfterSteps?: boolean; // plain layout: show the ticks in a row under the steps instead of above them
   need?: { title: string; text: string }; // optional "Helpful to have ready" block under the ticks (plain layout)
-  stepsTitle?: string; // optional title above the steps (plain layout), e.g. "What happens next"
+  companyLabel?: string; // optional label of the Company field (default "Company"), e.g. "School or organization"
+  stepsTitle?: string; // optional title above the steps (plain and dark navy layouts), e.g. "What happens next"
   contacts?: { text: string; href: string }[]; // optional phone / email links under the steps (background-photo layout)
   formSub?: string; // optional line under the form title
   formSubAsParagraph?: boolean; // optional: show formSub as a <p> under the form title instead of inside its <h3> (SIRA CCTV)

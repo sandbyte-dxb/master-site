@@ -27,54 +27,54 @@ const space = (title: string, text: string, tab = "new", linkText?: string, pick
 
 export const bannerData: BannerData = {
   tag: "AV solutions · Dubai",
-  heading: "AV control & room automation in Dubai\n Rooms that are ready before you are",
-  highlightLast: 7,
+  heading: "AV Control & Room Automation \n in Dubai",
+  highlightLast: 2,
   description:
-    "GS IT designs and delivers AV control systems and room automation for Dubai and UAE workplaces. Displays, cameras, audio, lighting and blinds run from one panel, wake for booked meetings and switch off when the room empties, so meetings start on time without a call to IT.",
+    "GS IT designs and delivers AV control systems and room automation for workplaces in Dubai and across the UAE, bringing displays, cameras, audio, lighting and blinds under one control system so meetings can start on time.",
   backgroundImage: "/assets/images/av-control-room-automation/banner.webp",
   mobbanner: "/assets/images/av-control-room-automation/banner.webp",
   backgroundImageAlt: "Boardroom with a tabletop touch control panel and a wall panel with lighting, blinds and climate controls",
   buttons: [
     {
-      text: "Plan your room control",
-      icon: "ArrowRight",
-      bgButton: "bg-primary",
-      dark: true,
-      href: enquiryHref("new", { src: "Hero: Plan a controlled room" }),
-      hideUrl: true,
-    },
-    // outline button on the dark photo
-    {
       text: "See what we automate",
       icon: "ArrowRight",
       hoverScroll: true,
-      bgButton: "bg-primary md:bg-transparent md:!border-white/55", // phones: light banner, so a solid blue button
-      hoverBg: "bg-white/10",
+      bgButton: "bg-primary",
       dark: true,
       href: "#included",
       hideUrl: true,
     },
+    // outline button on the dark photo
+    {
+      text: "Plan your room control",
+      icon: "ArrowRight",
+      bgButton: "bg-primary md:bg-transparent md:!border-white/55", // phones: light banner, so a solid blue button
+      hoverBg: "bg-white/10",
+      dark: true,
+      href: enquiryHref("new", { src: "Hero: Plan a controlled room" }),
+      hideUrl: true,
+    },
   ],
   points: [
-    { value: `${years}+ years`, desc: "delivering AV in the UAE" },
-    { value: `${clients}+`, desc: "clients served" },
-    { value: `${portfolioData.employees}+`, desc: "in-house specialists" },
-    { value: "AVIXA", desc: "CTS and ANP certified AV engineers" },
+    { value: `${clients}+`, desc: "Clients served" },
+    { value: `${portfolioData.employees}+`, desc: "In-house experts" },
+    { value: `${portfolioData.av_engineers}+`, desc: "Certified AV engineers" },
+    { value: "500+", desc: "AV projects delivered" },
   ],
 };
 
 export const compareData: ContrastTableData = {
   tag: "The difference control makes",
-  heading: "Same equipment.\n A very different meeting.",
-  highlightLast: 4,
+  heading: "Same equipment,\n a better-run meeting",
+  highlightLast: 3,
   subhead:
-    "Most meeting room complaints are not hardware faults. They come from separate devices nobody has tied together. Here is how a typical day changes once conference room automation and control are in place.",
+    "Separate remotes and manual setup slow meetings down. Here is how a typical day changes once conference room automation and control are in place.",
   columns: ["What changes", "Manual meeting room", "Controlled meeting room"],
   rows: [
     {
       label: "Meeting start",
       values: [
-        "Cables, inputs and remotes eat into the first minutes of every meeting.",
+        "Cables, inputs and remotes take up the first minutes of each meeting.",
         "One touch brings up the display, audio and camera together.",
       ],
     },
@@ -82,7 +82,7 @@ export const compareData: ContrastTableData = {
       label: "Room booking",
       values: [
         "Shared calendars alone leave rooms double booked or held by no-shows.",
-        "Door panels show live status, stay in sync with the calendar and can release rooms nobody turned up for.",
+        "Door panels show live status, stay in sync with the calendar and can release unattended bookings.",
       ],
     },
     {
@@ -111,44 +111,44 @@ export const compareData: ContrastTableData = {
 
 export const includedData: FactorGroupsData = {
   tag: "What we deliver",
-  heading: "Control, automation and integration,\n scoped to each room",
+  heading: "Control, automation & integration,\n scoped to each room",
   highlightLast: 4,
   subhead:
-    "Meeting room automation systems are scoped room by room. A huddle room may need nothing more than automatic power and input switching. A boardroom or divisible training suite needs more. We scope each space to what it is used for, so you pay for the control your rooms actually need.",
+    "Meeting room automation systems are planned room by room. A huddle room may need nothing more than automatic power and input switching. A boardroom or divisible training suite needs more. We match each space to what it is used for, so you pay only for the control each room needs.",
   groups: [
     {
-      label: "Room control",
+      label: "Room Control",
       items: [
-        { title: "Touch panels and keypads", text: "Table and wall panels with layouts in plain words, matched to each room." },
-        { title: "One-touch modes", text: "Present, video call and shut down, each setting every device at once." },
-        { title: "Any source to any screen", text: "Switching, HDBaseT and AV-over-IP route laptops, room PCs and cameras to any display." },
-        { title: "Divisible rooms", text: "Rooms that combine and split from the panel, with audio and video following." },
+        { title: "Touch Panels & Keypads", text: "Table and wall panels with clear, simple layouts matched to each room." },
+        { title: "One-Touch Modes", text: "Present, video call and shut down modes configure the whole room in one press." },
+        { title: "Any Source to Any Screen", text: "Switching and AV-over-IP send laptops, room PCs and cameras to any display." },
+        { title: "Divisible Rooms", text: "Rooms that combine and split from the panel, with audio and video following." },
       ],
     },
     {
-      label: "Meetings and booking",
+      label: "Meetings & Booking",
       items: [
-        { title: "Teams, Zoom and Google Meet", text: "Calls join from the calendar invite and run from the same panel." },
-        { title: "Cameras and microphones", text: "Beamforming microphones and speaker-tracking cameras, tuned through the room's audio processor." },
-        { title: "Wireless and BYOD sharing", text: "Staff and guests share a laptop wirelessly or at the table, and the display switches to it." },
-        { title: "Scheduling panels at the door", text: "Live room status, walk-up bookings and calendar sync on panels outside each room." },
+        { title: "Teams, Zoom & Google Meet", text: "Calls join from the calendar invite on the room's certified touch console." },
+        { title: "Cameras & Microphones", text: "Tuned beamforming microphones and cameras that track whoever is speaking." },
+        { title: "Wireless & BYOD Sharing", text: "Staff and guests share a laptop wirelessly or at the table, and the display switches to it." },
+        { title: "Scheduling Panels at the Door", text: "Live room status, walk-up bookings and calendar sync on panels outside each room." },
       ],
     },
     {
-      label: "Automation and environment",
+      label: "Automation & Environment",
       items: [
-        { title: "Occupancy sensing", text: "Rooms wake when people enter and power down after they leave." },
-        { title: "Lighting scenes", text: "Presentation, video call and meeting scenes recalled with the room mode." },
-        { title: "Blinds and shades", text: "Motorized shades lower to cut screen glare and open when the meeting ends." },
-        { title: "Climate and BMS", text: "Cooling eases in empty rooms, through your BMS where it offers a control interface." },
+        { title: "Occupancy Sensing", text: "Rooms wake when people enter and power down after they leave." },
+        { title: "Lighting Scenes", text: "Presentation, video call and meeting scenes recalled with the room mode." },
+        { title: "Blinds & Shades", text: "Motorized shades lower to cut screen glare and open when the meeting ends." },
+        { title: "Climate & BMS", text: "Air conditioning follows room occupancy through your BMS, where supported." },
       ],
     },
     {
-      label: "Management and monitoring",
+      label: "Management & Monitoring",
       items: [
-        { title: "Central dashboard", text: "Status of every controlled room on one screen for your IT or facilities team." },
-        { title: "Remote help", text: "Rooms checked, adjusted and reset remotely, before an engineer needs to visit." },
-        { title: "Usage insight", text: "Room usage data, where the platform supports it, to plan space better." },
+        { title: "Central Dashboard", text: "Status of every controlled room on one screen for your IT or facilities team." },
+        { title: "Remote Help", text: "Your team can reset rooms remotely before calling out an engineer." },
+        { title: "Usage Insight", text: "Usage data, where the platform supports it, helps plan meeting space." },
       ],
     },
   ],
@@ -165,7 +165,7 @@ export const includedData: FactorGroupsData = {
   },
   note: {
     title: "Rooms already installed but hard to use?",
-    text: "Displays, cameras, speakers and switchers that offer a network, serial or IR control connection can usually be brought under a new control system. We keep what still meets the room's needs and only recommend replacing what cannot be controlled.",
+    text: "Displays, cameras and switchers already in place can usually be connected to a new control system. We recommend replacing only the equipment that cannot be controlled.",
     button: { text: "Ask about upgrading", href: enquiryHref("upgrade", { src: "Included: upgrade existing rooms" }) },
   },
   // Boardroom AV, Wireless presentation and Room scheduling join this row once their pages are built
@@ -185,14 +185,14 @@ export const flowData: ControlFlowData = {
   heading: "One processor runs the room.\n Everything else follows it.",
   highlightLast: 4,
   subhead:
-    "Every controlled room has the same three parts: what triggers an action, the control processor that decides what happens, and the devices it drives. The management layer sits above, across all your rooms.",
+    "A controlled room links triggers, a control processor that decides what happens and the devices it drives, with a management layer covering all your rooms.",
   label: "Conceptual diagram of a controlled room",
   inputs: {
     title: "Triggers",
     items: ["Touch panel or keypad", "Calendar booking", "Occupancy sensor", "Wireless or cable share", "Time schedule"],
   },
   core: {
-    title: "Control processor",
+    title: "Control Processor",
     text: "Runs the room's logic: the modes, sequences, timers and integrations programmed for that space.",
   },
   outputs: {
@@ -211,36 +211,36 @@ export const dayData: DayTimelineData = {
   heading: "A working day\n in an automated boardroom",
   highlightLast: 4,
   subhead:
-    "Here is what automation looks like in a typical boardroom. Each room's sequence is agreed with you, so it matches how your people actually meet.",
+    "The room responds to bookings, people and devices through a sequence agreed with you before programming begins.",
   steps: [
     {
       time: "Before the first meeting",
-      title: "The room prepares itself",
+      title: "The Room Prepares Itself",
       text: "A few minutes before a booked meeting, the display, camera and audio power up and the panel shows the meeting details.",
     },
     {
       time: "People walk in",
-      title: "Lights set for the meeting",
+      title: "Lights Set for the Meeting",
       text: "The occupancy sensor confirms the room is in use and recalls the meeting lighting scene.",
     },
     {
       time: "A laptop connects",
-      title: "Content on screen",
-      text: "Sharing wirelessly or by cable switches the display to that source. No input hunting.",
+      title: "Content on Screen",
+      text: "Sharing wirelessly or by cable switches the display to that source. There is no need to search for the right input.",
     },
     {
       time: "The call starts",
-      title: "Camera and audio ready",
-      text: "Joining from the room panel brings up the camera, unmutes the microphones and sets volume.",
+      title: "Camera & Audio Ready",
+      text: "Joining from the room console brings up the camera, unmutes the microphones and sets volume.",
     },
     {
       time: "Presentation mode",
-      title: "Blinds and lights adjust",
+      title: "Blinds & Lights Adjust",
       text: "One button lowers the blinds and dims the front lights so the screen reads clearly.",
     },
     {
       time: "Room empties",
-      title: "Reset to a known state",
+      title: "Reset to a Known State",
       text: "After the room is vacant, displays power down and every setting returns to default for the next meeting.",
     },
   ],
@@ -254,13 +254,13 @@ export const spacesData: SpaceCardsData = {
   linkText: "Plan this space",
   columns: 3,
   spaces: [
-    space("Boardrooms and executive rooms", "Full control of AV, lighting, blinds and climate from one panel, set up for leadership meetings."),
-    space("Meeting and huddle rooms", "Automatic power, input switching and calendar wake-up, with little or nothing to press."),
-    space("Training and divisible rooms", "Rooms that combine and split from the panel, with audio, video and lighting following."),
-    space("Auditoriums and townhalls", "Event presets for audio, projection, cameras and lighting, run by your events or facilities team."),
-    space("Experience centers and lobbies", "Scheduled content, daily start and shutdown, and show sequences started from a tablet."),
+    space("Boardrooms & Executive Rooms", "Full control of AV, lighting, blinds and climate for leadership meetings.", "new", undefined, "Boardrooms and executive rooms"),
+    space("Meeting & Huddle Rooms", "Rooms power up and switch inputs on their own, with calendar wake-up for booked meetings.", "new", undefined, "Meeting and huddle rooms"),
+    space("Training & Divisible Rooms", "Partitioned spaces reconfigure in one step as audio, video and lighting follow the layout.", "new", undefined, "Training and divisible rooms"),
+    space("Auditoriums & Town Halls", "Event presets for audio, projection, cameras and lighting, run by your events or facilities team.", "new", undefined, "Auditoriums and town halls"),
+    space("Experience Centers & Lobbies", "Scheduled content, daily start and shutdown, and show sequences started from a tablet.", "new", undefined, "Experience centers and lobbies"),
     space(
-      "Multi-room and multi-site estates",
+      "Multi-Room & Multi-Site Estates",
       "One control standard and one management view across floors, buildings and locations.",
       "multi",
       "Plan a rollout",
@@ -271,41 +271,41 @@ export const spacesData: SpaceCardsData = {
 
 export const processData: ProcessOutputsData = {
   tag: "How we deliver",
-  heading: "From room brief\n to rooms your team runs alone",
-  highlightLast: 6,
+  heading: "From room brief\n to rooms your team runs",
+  highlightLast: 5,
   subhead:
     "You agree how each room should behave before equipment is ordered. Each stage ends with something you can check and sign off.",
   outputLabel: "Output",
   steps: [
     {
-      title: "Site survey and room brief",
+      title: "Site Survey & Room Brief",
       text: "We review each space, its existing equipment and building systems, and agree what every room must do and who will run it.",
       output: "Agreed room functions",
     },
     {
-      title: "System design",
+      title: "System Design",
       text: "Our AV designers select the control platform, panels, sensors and integrations, with 2D drawings and 3D on request.",
       output: "Approved design and equipment list",
     },
     {
-      title: "Supply and installation",
+      title: "Supply & Installation",
       text: "Our installation team fits processors, panels, sensors and cabling, coordinated with your fit-out and IT team.",
       output: "Installed, tested hardware",
     },
     {
-      title: "Programming and integration",
+      title: "Programming & Integration",
       text: "Our programmers write the room logic and link calendars, lighting, blinds and building systems to it.",
       output: "Rooms behaving as agreed",
     },
     {
-      title: "Commissioning and user testing",
-      text: "Every control rule is tested on live Teams, Zoom and hybrid calls, then your team runs real meetings and we refine what they find.",
+      title: "Commissioning & User Testing",
+      text: "Modes and automations are tested on site with live Teams, Zoom and Google Meet calls. Your team then runs real meetings and we refine what they find.",
       output: "Rooms signed off by users",
     },
     {
-      title: "Training and handover",
-      text: "Staff are shown how to run each room, and schematics and control documentation are handed over. Ongoing support is available through an AV AMC.",
-      output: "Documented, supported rooms",
+      title: "Training & Handover",
+      text: "Your team receives hands-on training and full documentation. Preventive visits and remote health checks are available through an AV AMC.",
+      output: "Trained staff and documented rooms",
     },
   ],
   note: {
@@ -317,37 +317,37 @@ export const processData: ProcessOutputsData = {
 
 export const whyData: WhyCertifiedData = {
   tag: "Why GS IT",
-  heading: "One partner.\n Every layer of your IT.",
+  heading: "One partner,\n specialists across AV & IT",
   highlightLast: 5,
   subhead: `Room automation depends on your network, your calendar platform and your building systems as much as on AV. GS IT has delivered across all of them in the UAE for ${years}+ years, so your control system fits the systems around it.`,
   points: [
     {
       title: "Certified",
-      kicker: "AVIXA-certified AV engineers",
+      kicker: "AVIXA-Certified AV Engineers",
       text: "CTS and ANP certified engineers, with Crestron, AMX and Biamp credentials across our programming team.",
     },
     {
       title: "AV + IT",
-      kicker: "Built for your network",
-      text: "Control devices configured to your IT team's network and security policies, not added on top of them.",
+      kicker: "Built for Your Network",
+      text: "Control devices configured to your IT team's network and security policies.",
     },
     {
       title: "One partner",
-      kicker: "One project plan, one contact",
+      kicker: "One Project Plan, One Contact",
       text: "Design, installation and programming specialists work to one plan, so you are not managing several vendors.",
     },
-    { title: "Dubai-based", kicker: "Local engineers on site", text: "Our UAE team handles installation, on-site calibration and support visits." },
-    { title: "Tested", kicker: "Proven on live calls", text: "Every control rule is tested on live Teams, Zoom and hybrid calls before sign-off." },
+    { title: "Dubai-based", kicker: "Local Engineers on Site", text: "Our UAE team handles installation, on-site calibration and support visits." },
+    { title: "Tested", kicker: "Proven on Live Calls", text: "Rooms are signed off only after live video calls and room modes work as planned." },
     {
       title: "Documented",
-      kicker: "Records for future upgrades",
-      text: "Schematics and control documentation for every room make later changes faster.",
+      kicker: "Records for Future Upgrades",
+      text: "Wiring diagrams and room programming notes make later changes faster.",
     },
   ],
   // Same badges as the AV programming page
   certs: {
-    title: "Certifications and partnerships",
-    text: "Partner status and credentials held across our AV design, programming and audio teams.",
+    title: "Certifications & Partnerships",
+    text: "Partner status held by GS IT, backed by certified engineers in AV design, programming and audio.",
     logos: [
       { src: "/assets/images/av-consulting-design/partner6.svg", alt: "Crestron Certified Integrated Partner" },
       { src: "/assets/images/av-consulting-design/partner1.svg", alt: "Certified Crestron Programmer" },
@@ -361,63 +361,50 @@ export const whyData: WhyCertifiedData = {
 
 export const faqData = {
   tag: "FAQs",
-  heading: "AV control and room automation\n questions answered",
+  heading: "AV control & room automation\n questions answered",
   highlightLast: 2,
   faqData: [
     {
       question: "What is an AV control system?",
-      answer:
-        "An AV control system is a processor and user interface, usually a touch panel, that operates all the AV equipment in a room together. Instead of separate remotes for the display, camera and audio, users pick a mode such as present or video call and the system sets every device for it.",
+      answer: "An AV control system is a processor and user interface, usually a touch panel, that operates all the AV equipment in a room together. Instead of separate remotes for the display, camera and audio, users pick a mode such as present or video call and the system sets every device for it.",
     },
     {
       question: "How is conference room automation different from a video conferencing setup?",
-      answer:
-        "A video conferencing setup covers the camera, microphones and platform used to run a call. Conference room automation adds a control system on top, so one panel also manages displays, sources, lighting, blinds, climate and booking. The call works the same, but the whole room starts, runs and shuts down without anyone adjusting separate devices.",
+      answer: "A video conferencing setup covers the camera, microphones and platform used to run a call. Conference room automation adds a control system on top, so one panel also manages displays, sources, lighting, blinds and climate, with booking handled on the door panels. The call works the same, but the whole room starts, runs and shuts down without anyone adjusting separate devices.",
       links: [{ text: "video conferencing setup", href: "/video-conferencing-solutions" }],
     },
     {
       question: "Can existing AV hardware be reused with a new control system?",
-      answer:
-        "Yes, in most cases. Displays, speakers, cameras and switchers that offer a network, serial or IR control connection can usually be brought under a new control system. We assess existing hardware during the site survey, keep what still meets the room's needs and only recommend replacing equipment that cannot be controlled.",
+      answer: "Yes, in most cases. Displays, speakers, cameras and switchers that offer a network, serial or IR control connection can usually be brought under a new control system. We assess existing hardware during the site survey, keep what still meets the room's needs and only recommend replacing equipment that cannot be controlled.",
     },
     {
       question: "Does room control work with Teams, Zoom and Google Meet?",
-      answer:
-        "Yes. With certified conferencing hardware, the control panel runs Microsoft Teams, Zoom or Google Meet, and calls can be joined straight from the calendar invite. People follow the same steps whichever platform the meeting was booked on.",
+      answer: "Yes. Certified Teams, Zoom and Google Meet room systems run the call from their own console, while the control system powers the room up and sets it for the meeting. Calls can be joined straight from the calendar invite.",
     },
     {
       question: "Can AV control link to our lighting, blinds and air conditioning?",
-      answer:
-        "Yes, where those systems offer a compatible control interface. We check what your lighting, blinds and building management systems support during the site survey, then agree which functions are linked to the room's control panel and automation.",
+      answer: "Yes, where those systems offer a compatible control interface. We check what your lighting, blinds and building management systems support during the site survey, then agree which functions are linked to the room's control panel and automation.",
     },
     {
       question: "Which control platforms do you work with?",
-      answer:
-        "We deliver control and automation on Crestron, Q-SYS, Extron, AMX and Biamp. If your rooms already use one of these, we usually build on it. For new rooms, we recommend a platform based on room size, integrations and how you want to manage rooms centrally.",
+      answer: "We deliver control and automation on Crestron, Q-SYS, Extron, AMX and Biamp. If your rooms already use one of these, we usually build on it. For new rooms, we recommend a platform based on room size, integrations and how you want to manage rooms centrally.",
     },
     {
       question: "Do automated meeting rooms need a dedicated IT team?",
-      answer:
-        "No. Once tested and handed over, automated meeting rooms run day to day from the control panel and scheduling system. Central device management lets your IT team monitor, troubleshoot and update rooms remotely when needed. GS IT trains your staff at handover, and an AV annual maintenance contract is available for ongoing support.",
-      links: [
-        { text: "automated meeting rooms", href: "/meeting-room-solutions" },
-        { text: "AV annual maintenance contract", href: "/av-annual-maintenance-contract" },
-      ],
+      answer: "No. Once tested and handed over, automated meeting rooms run day to day from the control panel and scheduling system. GS IT trains your staff at handover, and an AV annual maintenance contract is available for ongoing support.",
+      links: [{ text: "automated meeting rooms", href: "/meeting-room-solutions" }, { text: "AV annual maintenance contract", href: "/av-annual-maintenance-contract" }],
     },
     {
       question: "Can we monitor all our rooms from one place?",
-      answer:
-        "Yes, on platforms that offer central management. Your IT or facilities team can see room status, receive alerts and reset rooms remotely. We set this up during commissioning and hand it over to your team.",
+      answer: "Yes, on platforms that offer central management. Your IT or facilities team can see room status, receive alerts and reset rooms remotely. We set this up during commissioning and hand it over to your team.",
     },
     {
       question: "How long does it take to install and program a meeting room control system?",
-      answer:
-        "It depends on the number of rooms and how much each one integrates. A single standard room is the quickest. Boardrooms and multi-room projects take longer because they involve more cabling, signal distribution, camera positioning and integration testing. You receive a project timeline once room count and scope are confirmed at the design stage.",
+      answer: "It depends on the number of rooms and how much each one integrates. A single standard room is the quickest. Boardrooms and multi-room projects take longer because they involve more cabling, signal distribution, camera positioning and integration testing. You receive a project timeline once room count and scope are confirmed at the design stage.",
     },
     {
       question: "What affects the cost of AV control and room automation?",
-      answer:
-        "Mainly room size, how many devices the control system runs, how much existing hardware can be reused, how many building systems are integrated and the number of rooms. A huddle room needs far less than a full boardroom. We scope each room after a site survey rather than pricing from a fixed package.",
+      answer: "Cost depends mainly on room size, the devices the control system runs, how much hardware can be reused, the building systems integrated and the number of rooms. A huddle room needs far less than a full boardroom, and each room is scoped after a site survey.",
     },
   ],
 };
@@ -426,16 +413,16 @@ const spaces = [
   "Boardrooms and executive rooms",
   "Meeting and huddle rooms",
   "Training and divisible rooms",
-  "Auditoriums and townhalls",
+  "Auditoriums and town halls",
   "Experience centers and lobbies",
 ];
 
 export const ctaData: EnquiryTabsData = {
   tag: "Get started",
-  heading: "Rooms that run themselves\n start with one conversation",
+  heading: "Bring control & automation\n to your meeting rooms",
   highlightLast: 4,
   steps: [
-    "Tell us about your rooms and what you want them to do.",
+    "Share details of your rooms and how they are used.",
     "Our AV team reviews your spaces, equipment and building systems.",
     "You receive a proposal with the control scope, design and timeline.",
   ],
@@ -447,10 +434,10 @@ export const ctaData: EnquiryTabsData = {
   },
   legend: "What do you need?",
   tabs: [
-    { value: "new", label: "New rooms", title: "Plan control for new rooms", pickName: "New rooms", doneName: "room control" },
-    { value: "upgrade", label: "Upgrade existing rooms", title: "Upgrade control in existing rooms", pickName: "Upgrade existing rooms", doneName: "upgrade" },
-    { value: "multi", label: "Multiple rooms or sites", title: "Plan control across rooms or sites", pickName: "Multiple rooms or sites", doneName: "multi-room" },
-    { value: "expert", label: "Talk to an AV engineer", title: "Talk to an AV engineer", pickName: "Talk to an AV engineer", doneName: "consultation" },
+    { value: "new", label: "New rooms", title: "Plan Control for New Rooms", pickName: "New rooms", doneName: "room control" },
+    { value: "upgrade", label: "Upgrade existing rooms", title: "Upgrade Control in Existing Rooms", pickName: "Upgrade existing rooms", doneName: "upgrade" },
+    { value: "multi", label: "Multiple rooms or sites", title: "Plan Control Across Rooms or Sites", pickName: "Multiple rooms or sites", doneName: "multi-room" },
+    { value: "expert", label: "Talk to an AV engineer", title: "Talk to an AV Engineer", pickName: "Talk to an AV engineer", doneName: "consultation" },
   ],
   fields: [
     { name: "space_type", label: "Type of space", type: "select", show: ["new", "upgrade", "multi"], full: true, halfIn: ["multi"], empty: "Not sure yet", options: spaces },
@@ -505,7 +492,7 @@ export const ctaData: EnquiryTabsData = {
   page: "av-control-room-automation",
   formKey: "service_tabbed_enquiry",
   endpoint: "/api/lets-talk",
-  submitText: "Get consultation",
+  submitText: "Submit request",
   sendingText: "Sending…",
   smallText: "A GS IT AV specialist will review your request and reply with next steps.",
   errorText: `Sorry, your request did not send. Please try again, or call ${contactData.phone}.`,

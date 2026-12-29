@@ -19,13 +19,13 @@ import {
   certificationLogos as certs,
 } from "@/app/components/common/logos";
 
-// Smart classroom AV page content. Placeholders such as {years}, {clients}, {google_score}, {email} and {phone}
+// Smart classroom AV page content. Placeholders such as {years}, {clients}, {email} and {phone}
 // are filled from the shared portfolio and contact data by fillPortfolio at the end of this file.
 
 const bannerData: BannerData = {
-  tag: "AV for Education · Dubai, UAE · Since 2013",
-  heading: "Smart Classroom AV Solutions in Dubai",
-  highlightLast: 6,
+  tag: "AV for Education · Dubai & UAE",
+  heading: "Smart Classroom \n AV Solutions in Dubai",
+  highlightLast: 4,
   description: "GS IT delivers smart classroom systems for schools and universities across the UAE. Whether you are upgrading a single room or executing a full campus AV integration, we set up the audio-visual systems alongside the core network.",
   backgroundImage: "/assets/images/smartclassroom/banner.jpeg",
   mobbanner: "/assets/images/smartclassroom/13.jpeg",
@@ -40,13 +40,13 @@ const bannerData: BannerData = {
       href: "#environments",
       hideUrl: true,
     },
-    { text: "Book a free consultation", icon: "ArrowRight", bgButton: "bg-white", dark: false, href: "#contact", hideUrl: true },
+    { text: "Book a consultation", icon: "ArrowRight", bgButton: "bg-white", dark: false, href: "#contact", hideUrl: true },
   ],
   points: [
     { value: "{years}+ years", desc: "Of experience in AV & IT integration" },
-    { value: "End-to-End", desc: "Survey, design, install & staff training" },
-    { value: "Off-Hours", desc: "Installs planned around class schedules" },
-    { value: "AMC Plans", desc: "Optional support after handover" },
+    { value: "End-to-end", desc: "Survey, design, install & staff training" },
+    { value: "Off-hours", desc: "Installs planned around class schedules" },
+    { value: "AMC plans", desc: "Optional support after handover" },
   ],
 };
 
@@ -99,7 +99,7 @@ const environmentsData: EnvironmentTabsData = {
   tag: "Learning Environments",
   heading: "Rooms We Equip Across \n Schools & Universities",
   highlightLast: 3,
-  subhead: "Are seminar room and lecture hall AV requirements identical? Rarely, which is why GS IT plans AV solutions for universities and schools by room type and teaching format.",
+  subhead: "Seminar room and lecture hall AV requirements are rarely identical, which is why GS IT plans AV solutions for universities and schools by room type and teaching format.",
   listLabel: "What goes in",
   tabs: [
     {
@@ -122,7 +122,7 @@ const environmentsData: EnvironmentTabsData = {
       title: "Everyday Classrooms",
       image: "/assets/images/smartclassroom/le2.jpeg",
       alt: "Teacher pointing to a data chart on a wall-mounted interactive display in front of seated students",
-      text: "Teachers can begin classes without setup friction because each smart classroom shares identical touch panel controls and screen interfaces.",
+      text: "Teachers can start lessons quickly because each smart classroom shares the same touch panel controls and screen layout.",
       items: [
         "Interactive flat panel",
         "Interactive whiteboard",
@@ -179,7 +179,7 @@ const environmentsData: EnvironmentTabsData = {
     },
   ],
   cta: {
-    title: "Which Setup Suits Your Rooms?",
+    title: "Which setup suits your rooms?",
     description: "Share your floor plans and class sizes, and we will send a smart classroom setup plan for each room.",
     button: "Connect with us",
     href: "#contact",
@@ -277,8 +277,8 @@ const outcomesData: OutcomesData = {
     {
       icon: "LayoutGrid",
       title: "Consistent Rooms Campus-Wide",
-      text: "Matching control interfaces across every hall eliminates tech confusion for instructors.",
-      outcome: "Teachers adapt to any room instantly.",
+      text: "Matching control interfaces across every hall make each room familiar to instructors.",
+      outcome: "Teachers can change rooms without extra training.",
     },
     {
       icon: "Ear",
@@ -297,8 +297,8 @@ const outcomesData: OutcomesData = {
 
 const reviewsData: FeaturedReviewData = {
   tag: "Client Reviews",
-  heading: "Trusted by {clients_formatted}+ UAE Clients, \n From Classrooms to Boardrooms",
-  highlightLast: 4,
+  heading: "Trusted by \n {clients_formatted}+ UAE Businesses",
+  highlightLast: 3,
   subhead: "Clear timelines and a smooth handover matter most when classrooms must be ready for the start of term.",
   feature: {
     clientLabel: "Education client",
@@ -317,7 +317,7 @@ const reviewsData: FeaturedReviewData = {
     initials: "MC",
     org: "Raha International School",
   },
-  ratings: ["{google_score}/5 on Google", "{clients}+ clients across UAE", "{years}+ years in the UAE"],
+  ratings: ["K-12 & university projects", "{clients}+ clients across UAE", "{years}+ years in the UAE"],
 };
 
 const whyData: WhyDataType = {
@@ -387,11 +387,11 @@ const processData: ProcessData = {
       title: "Train",
       description: "Teachers and IT staff complete practical walk-throughs on room controls.",
     },
-    { number: "07", title: "Support", description: "Optional AMC agreements cover scheduled checks and fault calls." },
+    { number: "07", title: "Support", description: "An AMC keeps the classroom equipment maintained after handover." },
     { number: "08", title: "Scale", description: "New rooms follow the same design, so staff find familiar controls." },
   ],
   cta: {
-    title: "Need Support After the Handover?",
+    title: "Need support after the handover?",
     description: "Our AMC plans provide campus AV support with scheduled preventive visits and agreed fault response times.",
     button: "View AMC plans",
     href: "/av-annual-maintenance-contract",
@@ -407,14 +407,14 @@ const costData: CostData = {
   headers: { scenario: "Requirement", without: "Lower-complexity setup", with: "Advanced setup" },
   table: [
     { scenario: "Display", without: "Single interactive display", with: "Multiple displays or large-format LED" },
-    { scenario: "Audio", without: "Built-in display speakers", with: "Ceiling microphone arrays with DSP" },
+    { scenario: "Audio", without: "Built-in display speakers", with: "Distributed speakers and ceiling microphones with DSP" },
     { scenario: "Video", without: "Basic USB camera", with: "PTZ camera with preset room views" },
     { scenario: "Collaboration", without: "Wireless presentation", with: "Room conferencing with lecture capture" },
     { scenario: "Control", without: "Display remote or touch panel", with: "Central touch-panel automation" },
     { scenario: "Management", without: "Room-by-room management", with: "Campus-wide room management" },
   ],
   cta: {
-    title: "Need a Budget Range for Your Rooms?",
+    title: "Need a budget range for your rooms?",
     description: "A short call with our team is enough to discuss a realistic budget range based on your room count and features.",
     button: "Request a callback",
     href: "#contact",
@@ -452,15 +452,15 @@ const faqHeaderData = {
     },
     {
       question: "How long does a full campus rollout take?",
-      answer: "Single classrooms take one to three days. Larger deployments take several weeks as we work, building by building. Whether you are upgrading one room or a whole campus, every project includes a dedicated testing phase before final sign-off.",
+      answer: "A single classroom typically takes one to three days. Larger deployments take several weeks because we work building by building. Every project includes a dedicated testing phase before final sign-off.",
     },
     {
       question: "Will the rooms work with the video platform we already use?",
-      answer: "Yes. We install cameras and microphones certified for major platforms like Teams, Zoom, and Google Meet. Compatibility is verified during design, and we configure the room accounts and licenses each platform needs.",
+      answer: "Yes. We install cameras and microphones that work with major platforms such as Teams, Zoom, and Google Meet. Compatibility is verified during design, and we configure the room accounts and licenses each platform needs.",
     },
     {
       question: "Is ongoing support included after installation?",
-      answer: "No, ongoing support is provided only under an Annual Maintenance Contract (AMC). An AMC keeps your AV integrated smart classroom in good condition through preventive visits and SLA-backed responses. Irrespective of AMC, each project includes staff training and full documentation at handover.",
+      answer: "No, ongoing support is not part of the project and is offered through an Annual Maintenance Contract (AMC). An AMC keeps your AV integrated smart classroom in good condition through preventive visits and SLA-backed responses. Irrespective of AMC, each project includes staff training and full documentation at handover.",
       links: [{ text: "Annual Maintenance Contract (AMC)", href: "/av-annual-maintenance-contract" }],
     },
     {
@@ -487,10 +487,10 @@ const ctaData: CtaData = {
   highlightLast: 4,
   description: "Connect with us to explore technical options and setup budgets for an AV integrated smart classroom in the UAE.",
   points: [
-    "Planned for Your Teaching Style",
-    "Familiar Controls in Each Room",
-    "Hands-On Staff Training",
-    "AMC Support Plans Available",
+    "Planned for your teaching style",
+    "Familiar controls in each room",
+    "Hands-on staff training",
+    "AMC support plans available",
   ],
   cta: "{email}",
   ctaHref: "{email_href}",

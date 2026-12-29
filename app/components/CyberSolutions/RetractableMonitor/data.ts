@@ -248,7 +248,7 @@ export const retractableMonitor: CyberSolutionPage = {
           ],
         },
         { variant: "light", icon: I.users, title: "Specialists at each stage", dim: "", text: ["Design, installation, programming and support are handled by dedicated teams."] },
-        { variant: "light", icon: I.pin, title: "Dubai-based team", dim: "", text: ["Our engineers work from SIT Tower, Dubai Silicon Oasis, and on site across the UAE, with remote support available 24/7."] },
+        { variant: "light", icon: I.pin, title: "Dubai-based team", dim: "", text: ["Our engineers work from SIT Tower, Dubai Silicon Oasis, and on site across the UAE."] },
       ],
     },
     // 6
@@ -270,7 +270,7 @@ export const retractableMonitor: CyberSolutionPage = {
         { question: "What does a retractable monitor need under the table?", answer: "Each lift needs clear depth for its mechanism, a power supply and a cable path for video and control. Vertical models need the most depth, roughly the height of the screen. We plan these routes with your furniture maker before the table is built or cut." },
         { question: "Can retractable monitors work with video conferencing and room control?", answer: "Yes. Each screen can show a laptop, the meeting room PC or the video call, and the lifts can be raised and lowered from a control panel together with lighting and the camera. How far this goes depends on the monitor models and the control system in the room." },
         { question: "How long does a retractable monitor installation take?", answer: "It depends on the number of seats, whether the table is new or existing, and how much integration the room needs. Table work usually sets the pace. We agree the schedule in the quotation and plan on-site work around your office hours where needed." },
-        { question: "Does GS IT maintain retractable monitors after installation?", answer: "Yes. Our AV annual maintenance contract covers preventive visits, checks on lifts, screens and controls, and fault response. Regular inspection catches wear on lifts and hinges early, so we recommend starting the contract at handover, on the day the room goes live. Remote support is available 24/7." },
+        { question: "Does GS IT maintain retractable monitors after installation?", answer: "Yes. Our AV annual maintenance contract covers preventive visits, checks on lifts, screens and controls, and fault response. Regular inspection catches wear on lifts and hinges early, so we recommend starting the contract at handover, on the day the room goes live." },
       ],
       related: {
         label: "Related",

@@ -11,13 +11,14 @@ import HowWeDeliver from '@/app/components/common/Numbox/NumberBox';
 import TechPartners from "@/app/components/common/PartnersSlider";
 import WhyChooseUs from "../common/WhyChooseUsSection"; 
 import PodcastRoomSolutions from "@/app/components/common/PostDevelopmentSection"; 
+import RelatedServicesSection from "@/app/components/common/AvSections/RelatedServicesSection";
 import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
 import { bannerData, recomData, OurSolutionData, partnersHeaderData,partnerslogoData,featuresData, postdevelopmentData, whyChooseUsData, sixFeaturesGridData, 
-   faqHeaderData, servicesData } from "./data";
+   faqHeaderData, servicesData, relatedServicesData } from "./data";
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} classpointdes="lg:w-[177px]  3xl:w-[195px]" descstyle="max-w-[59ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[115px]  3xl:py-[115px]'} />
+      <BannerMain bannerData={bannerData} classpointdes="lg:w-[177px]  3xl:w-[195px]" descstyle="max-w-[59ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[115px]  3xl:py-[115px]'} mobileImageHeight={340} mobileImageFullWidth />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <OurSolutions data={OurSolutionData} variant={'subtitle'} id="solutions" />
       <PodcastRoomSolutions data={sixFeaturesGridData} variant={'defaultBorder'} subtitleClass="lg:max-w-[38ch] xl:max-w-[67ch]"/>
@@ -27,8 +28,10 @@ const Index = () => {
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} />
-      <FooterCta data={recomData} descclass="max-w-[68ch]" sectionspace="pt-[calc((100vw-32px)*0.815+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />
+       <RelatedServicesSection data={relatedServicesData} variant={'defaultBorder'} />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
+      <FooterCta data={recomData} descclass="max-w-[68ch]" sectionspace="pt-[calc((100vw-32px)*0.815+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />
+     
     </>
   );
 };
