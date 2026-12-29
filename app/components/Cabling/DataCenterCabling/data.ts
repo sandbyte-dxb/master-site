@@ -22,7 +22,7 @@ export const dataCenterAssets = {
   heroDesktop: `${assetRoot}/hero-desktop.jpg`,
   heroMobile: `${assetRoot}/hero-mobile.jpg`,
   overview: `${assetRoot}/data-center-overview.webp`,
-  standards: `${assetRoot}/data-center-standards.webp`,
+  standards: `${assetRoot}/data-center-server-racks.webp`,
   contact: `${assetRoot}/contact.jpg`,
   contactMobile: `${assetRoot}/data-center-contact-mobile.jpg`,
 };
@@ -497,8 +497,8 @@ export const dataCenterCablingData = {
   standards: {
     header: standardsHeader,
     image: dataCenterAssets.standards,
-    imageAlt: "Technician working on cabling inside a white equipment cabinet",
-    caption: "Checking cable terminations inside a cabinet.",
+    imageAlt: "Row of server racks with mesh doors and green-lit cabling, and yellow fiber patch cords in an open rack",
+    caption: "Labeled fiber patch cords, routed through managers.",
     items: standardsItems,
   },
   delivery: {
