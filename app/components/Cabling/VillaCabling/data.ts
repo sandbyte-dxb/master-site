@@ -14,7 +14,7 @@ export const villaAssets = {
   heroDesktop: `${assetRoot}/villa-cabling-hero.webp`,
   heroMobile: `${assetRoot}/villa-cabling-hero-mobile.jpg`,
   overview: `${assetRoot}/overview.jpg`,
-  standards: `${assetRoot}/villa-cabling-installation.webp`,
+  standards: `${assetRoot}/villa-cabling-patch-panel.webp`,
   contact: `${assetRoot}/villa-contact-desktop.webp`,
   contactMobile: `${assetRoot}/villa-contact-mobile-wide.jpg`, // phones: the sharp villa part of the desktop photo, near the 340px block's shape (less zoomed than the old tall villa-contact-mobile.jpg)
 };
@@ -511,7 +511,7 @@ export const villaCablingData = {
   standards: {
     header: standardsHeader,
     image: villaAssets.standards,
-    imageAlt: "Technician testing network cables at a patch panel",
+    imageAlt: "Technician plugging a blue network cable into a patch panel",
     caption: "Every cable is tested before the walls and ceilings are closed.",
     items: standards,
   },

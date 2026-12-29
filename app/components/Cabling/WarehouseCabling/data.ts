@@ -18,7 +18,7 @@ export const warehouseAssetPlaceholders = {
   heroDesktop: `${assetRoot}/warehouse-cabling-hero.webp`,
   heroMobile: `${assetRoot}/warehouse-caling-mobile-bnr.jpg`,
   overview: `${assetRoot}/warehouse-cabling-overview.webp`,
-  protection: `${assetRoot}/warehouse-cabling-protection.webp`,
+  protection: `${assetRoot}/warehouse-cabling-cable-trays.webp`, // cable trays under the roof: the photo part of the Figma frame, without its blurred left side
   survey: `${assetRoot}/warehouse-cabling-survey.webp`,
   surveyMobile: `${assetRoot}/warehouse-cabling-survey-mobile.jpg`, // phones: the two workers and racks cut from the desktop photo, without the white fade
 };
