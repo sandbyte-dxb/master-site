@@ -138,7 +138,7 @@ export const clientReviews = {
     role: "Head of Client Services-Heritage Corporate Services Limited",
     companyLogo: "/assets/images/icons/review2.svg",
     quote:
-      "Excellent service provider. The remote support team is very hands on and quick to respond. Highly recommended! Do you like this personality?",
+      "Excellent service provider. The remote support team is very hands on and quick to respond. Highly recommended!",
   },
 };
 

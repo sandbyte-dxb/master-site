@@ -118,7 +118,7 @@ export const p5KeyQuestionsToAskAnItCompanyInDubai: BlogPostContent = {
     ]
   },
   "keepReading": [
-    "it-amc-dubai-cut-costs-prevent-downtime-2026",
+    "it-amc-dubai-cut-costs-prevent-downtime",
     "reduce-it-effort-with-centralized-data-backup",
     "ransomware-in-uae-prepare-for-ai-powered-cyberattacks"
   ]

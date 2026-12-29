@@ -10,6 +10,6 @@ export const replacingPbxWithMicrosoftTeamsSbcIntegrationDubaiSeo: BlogPostSeo =
   "headline": "Replacing an Office PBX with Microsoft Teams Phone in the UAE",
   "schemaDescription": "Compare Teams Phone with Direct Routing, a hosted PBX and keeping your current system. Covers UAE carrier options, number retention, pilot, cutover and rollback.",
   "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-29",
   "articleSection": "IT Infrastructure"
 };

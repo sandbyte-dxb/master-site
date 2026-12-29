@@ -159,6 +159,14 @@ const nextConfig: NextConfig = {
         ["/xdr", "/xdr-solutions-dubai"], 
         ["/yamaha", "/yamaha-audio-partner-dubai"],  
         ["/blog", "/blogs"],
+        // Blog addresses without the year (blog corrections handoff, Dec 2026)
+        ["/blogs/it-amc-dubai-cut-costs-prevent-downtime-2026", "/blogs/it-amc-dubai-cut-costs-prevent-downtime"],
+        ["/blogs/why-biometric-access-control-systems-need-upgrade-2026", "/blogs/why-biometric-access-control-systems-need-upgrade"],
+        // Old IT AMC blogs merged into one article
+        ["/blogs/why-it-amc-matters-in-2026-uae-businesses", "/blogs/it-amc-dubai-cut-costs-prevent-downtime"],
+        ["/blogs/benefits-of-buying-an-it-annual-maintenance-contract-in-dubai", "/blogs/it-amc-dubai-cut-costs-prevent-downtime"],
+        ["/blogs/why-is-it-amc-essential-for-businesses", "/blogs/it-amc-dubai-cut-costs-prevent-downtime"],
+        ["/blogs/reasons-you-should-choose-it-amc-for-your-business", "/blogs/it-amc-dubai-cut-costs-prevent-downtime"],
         ["/on-call-it-support-dubai", "/oncall-it-support-dubai"],
         ["/iot-solutions-dubai", "/iot-services"],
         ["/structured-cabling", "/structured-cabling-company"],

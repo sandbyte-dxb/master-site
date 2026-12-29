@@ -29,8 +29,8 @@ import { siraPreventiveSystemsManualChanges2025Dubai } from "./data/sira-prevent
 import { siraPreventiveSystemsManualChanges2025DubaiSeo } from "./seo/sira-preventive-systems-manual-changes-2025-dubai.seo";
 import { top7EmailThreatsInUae } from "./data/top-7-email-threats-in-uae";
 import { top7EmailThreatsInUaeSeo } from "./seo/top-7-email-threats-in-uae.seo";
-import { itAmcDubaiCutCostsPreventDowntime2026 } from "./data/it-amc-dubai-cut-costs-prevent-downtime-2026";
-import { itAmcDubaiCutCostsPreventDowntime2026Seo } from "./seo/it-amc-dubai-cut-costs-prevent-downtime-2026.seo";
+import { itAmcDubaiCutCostsPreventDowntime } from "./data/it-amc-dubai-cut-costs-prevent-downtime";
+import { itAmcDubaiCutCostsPreventDowntimeSeo } from "./seo/it-amc-dubai-cut-costs-prevent-downtime.seo";
 import { blogWindows10SecurityUpdatesExtendedTo2027 } from "./data/blog-windows-10-security-updates-extended-to-2027";
 import { blogWindows10SecurityUpdatesExtendedTo2027Seo } from "./seo/blog-windows-10-security-updates-extended-to-2027.seo";
 import { overcomingVideoConferencingChallengesWithAdvancedTech } from "./data/overcoming-video-conferencing-challenges-with-advanced-tech";
@@ -39,8 +39,8 @@ import { voipSecurityWhyOfficeCallsAreCyberTargets } from "./data/voip-security-
 import { voipSecurityWhyOfficeCallsAreCyberTargetsSeo } from "./seo/voip-security-why-office-calls-are-cyber-targets.seo";
 import { aiDrivenNextGenerationFirewalls } from "./data/ai-driven-next-generation-firewalls";
 import { aiDrivenNextGenerationFirewallsSeo } from "./seo/ai-driven-next-generation-firewalls.seo";
-import { whyBiometricAccessControlSystemsNeedUpgrade2026 } from "./data/why-biometric-access-control-systems-need-upgrade-2026";
-import { whyBiometricAccessControlSystemsNeedUpgrade2026Seo } from "./seo/why-biometric-access-control-systems-need-upgrade-2026.seo";
+import { whyBiometricAccessControlSystemsNeedUpgrade } from "./data/why-biometric-access-control-systems-need-upgrade";
+import { whyBiometricAccessControlSystemsNeedUpgradeSeo } from "./seo/why-biometric-access-control-systems-need-upgrade.seo";
 import { helpfulOfficeRelocationTipsForASuccessfulMove } from "./data/helpful-office-relocation-tips-for-a-successful-move";
 import { helpfulOfficeRelocationTipsForASuccessfulMoveSeo } from "./seo/helpful-office-relocation-tips-for-a-successful-move.seo";
 import { azureFirewallForWindowsVirtualDesktopProtection } from "./data/azure-firewall-for-windows-virtual-desktop-protection";
@@ -65,12 +65,12 @@ export const posts: BlogPost[] = [
   { ...howStructuredDataCablingWorksAndItsImportanceToYourBusiness, seo: howStructuredDataCablingWorksAndItsImportanceToYourBusinessSeo },
   { ...siraPreventiveSystemsManualChanges2025Dubai, seo: siraPreventiveSystemsManualChanges2025DubaiSeo },
   { ...top7EmailThreatsInUae, seo: top7EmailThreatsInUaeSeo },
-  { ...itAmcDubaiCutCostsPreventDowntime2026, seo: itAmcDubaiCutCostsPreventDowntime2026Seo },
+  { ...itAmcDubaiCutCostsPreventDowntime, seo: itAmcDubaiCutCostsPreventDowntimeSeo },
   { ...blogWindows10SecurityUpdatesExtendedTo2027, seo: blogWindows10SecurityUpdatesExtendedTo2027Seo },
   { ...overcomingVideoConferencingChallengesWithAdvancedTech, seo: overcomingVideoConferencingChallengesWithAdvancedTechSeo },
   { ...voipSecurityWhyOfficeCallsAreCyberTargets, seo: voipSecurityWhyOfficeCallsAreCyberTargetsSeo },
   { ...aiDrivenNextGenerationFirewalls, seo: aiDrivenNextGenerationFirewallsSeo },
-  { ...whyBiometricAccessControlSystemsNeedUpgrade2026, seo: whyBiometricAccessControlSystemsNeedUpgrade2026Seo },
+  { ...whyBiometricAccessControlSystemsNeedUpgrade, seo: whyBiometricAccessControlSystemsNeedUpgradeSeo },
   { ...helpfulOfficeRelocationTipsForASuccessfulMove, seo: helpfulOfficeRelocationTipsForASuccessfulMoveSeo },
   { ...azureFirewallForWindowsVirtualDesktopProtection, seo: azureFirewallForWindowsVirtualDesktopProtectionSeo },
   { ...aiInVideoConferencing2027, seo: aiInVideoConferencing2027Seo },

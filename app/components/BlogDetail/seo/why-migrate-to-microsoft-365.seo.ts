@@ -10,6 +10,6 @@ export const whyMigrateToMicrosoft365Seo: BlogPostSeo = {
   "headline": "Microsoft 365 Migration Planning Guide",
   "schemaDescription": "Plan a Microsoft 365 migration step by step: discovery, licensing, mailbox and file migration, pilot, cutover, rollback and post-migration support.",
   "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-29",
   "articleSection": "Cloud & AI"
 };

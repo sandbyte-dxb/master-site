@@ -115,7 +115,7 @@ export const reduceItEffortWithCentralizedDataBackup: BlogPostContent = {
   },
   "keepReading": [
     "ransomware-in-uae-prepare-for-ai-powered-cyberattacks",
-    "it-amc-dubai-cut-costs-prevent-downtime-2026",
+    "it-amc-dubai-cut-costs-prevent-downtime",
     "why-migrate-to-microsoft-365"
   ]
 };
