@@ -28,12 +28,12 @@ export const dataCenterAssets = {
 };
 
 const heroData: FeatureItem = {
-  tag: "Data center cabling services · Dubai",
+  tag: "Rack & Fiber Infrastructure · Dubai & UAE",
   heading: "Data Center Cabling in Dubai",
   highlightLast: 0,
   subheading: "Clean, labeled cabling for server rooms and data halls.",
   description:
-    "GS IT installs the fiber and copper links between your racks, keeps them tidy and clear of the cooling, and labels every port. In live rooms we work in agreed time windows, so your systems keep running.",
+    "GS IT provides data center cabling for server rooms, data halls and colocation racks across the UAE. We install fiber and copper links and plan work in live rooms around your business hours.",
   backgroundImage: dataCenterAssets.heroDesktop,
   backgroundImageAlt: "Hands plugging patch cords into a network switch in a server rack",
   mobbanner: dataCenterAssets.heroMobile,
@@ -45,19 +45,19 @@ const heroData: FeatureItem = {
   ],
   buttons: [
     {
-      text: "Request a survey",
+      text: "See what we install",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "#request",
+      href: "#what-we-install",
       hideUrl: true,
     },
     {
-      text: "See what we install",
+      text: "Book a site survey",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "#what-we-install",
+      href: "#request",
       hideUrl: true,
     },
   ],
@@ -73,27 +73,27 @@ const overviewHeader: SectionHeaderData = {
 
 const overviewServices = [
   {
-    title: "Rack-to-rack links",
+    title: "Rack-to-Rack Links",
     description: "Fiber and copper between server and network racks.",
   },
   {
-    title: "Patch panels and cable management",
-    description: "Correct-length cords and managers, so racks stay tidy.",
+    title: "Patch Panels & Cable Management",
+    description: "Panels, cable managers and patch cords in the right length for each rack.",
   },
   {
-    title: "Labels and port maps",
+    title: "Labels & Port Maps",
     description: "One ID for every port and cable, recorded in drawings.",
   },
   {
-    title: "Fiber backbone",
+    title: "Fiber Backbone",
     description: "Links to other rooms, floors and the building telecom room.",
   },
   {
-    title: "Overhead pathways",
+    title: "Overhead Cable Trays",
     description: "Trays above the racks, clear of the cooling.",
   },
   {
-    title: "Changes and clean-ups",
+    title: "Changes & Old Cable Removal",
     description: "New links, moves and old cable removed in live rooms.",
   },
 ];
@@ -144,10 +144,10 @@ const roomPlans = [
 
 const standardsHeader: SectionHeaderData = {
   tag: "Installation standards",
-  heading: "Built for Airflow,\nDensity and Change",
+  heading: "Built for Airflow,\nDensity & Change",
   highlightLast: 3,
   subhead:
-    "Data rooms change often and depend on cooling. Our cabling stays tidy through years of changes and keeps air moving.",
+    "Data rooms change often and need steady cooling. We plan cable routes that do not block the airflow and leave space for new links.",
 };
 
 const standardsItems = [
@@ -159,27 +159,27 @@ const standardsItems = [
   },
   {
     icon: "Layers3",
-    title: "Full racks",
+    title: "High-Density Racks",
     description:
-      "Correct-length cords and managers keep busy racks tidy and easy to work on.",
+      "Slim patch cords and cable managers keep ports easy to reach in busy racks.",
   },
   {
     icon: "Cable",
-    title: "Power and data apart",
-    description: "Separate routes, so changes to one never disturb the other.",
+    title: "Separate Power & Data",
+    description: "Power and data cables use separate routes. This lowers the risk of interference and makes changes safer.",
   },
   {
     icon: "ChartNoAxesColumnIncreasing",
-    title: "Room to grow",
+    title: "Spare Capacity",
     description:
-      "Spare tray space, panel positions and fibers for the next racks.",
+      "We leave free ports, spare fibers and tray space in the design.",
   },
 ];
 
 const deliveryHeader: SectionHeaderData = {
   tag: "How we deliver",
-  heading: "Installed Without\nTaking the Room Down",
-  highlightLast: 4,
+  heading: "Installation Planned\nAround Your Uptime",
+  highlightLast: 3,
   subhead:
     "New rooms are cabled before equipment arrives. Live rooms are changed step by step, with your team in control of every window.",
 };
@@ -190,11 +190,11 @@ const deliverySteps = [
     description: "We check racks, live ports, cooling and existing labels.",
   },
   {
-    title: "Design & quote",
+    title: "Design & Quote",
     description: "Links, routes and lengths planned, with an itemized quote.",
   },
   {
-    title: "Change plan",
+    title: "Change Plan",
     description: "Time windows and method agreed with your team.",
   },
   {
@@ -202,7 +202,7 @@ const deliverySteps = [
     description: "Links installed or moved in the agreed windows.",
   },
   {
-    title: "Test & document",
+    title: "Test & Document",
     description: "Every link tested, labeled and added to the port map.",
   },
 ];
@@ -241,18 +241,18 @@ const pricingData: PricingData = {
   factors: [
     [
       "01",
-      "Racks and links",
+      "Racks & Links",
       "The number of racks, ports and links between them.",
     ],
     [
       "02",
-      "Fiber and copper",
+      "Fiber & Copper",
       "The mix of media, and pre-terminated or spliced fiber.",
     ],
     ["03", "Pathways", "Overhead trays, raceways and rack cable management."],
     [
       "04",
-      "Live-room work",
+      "Work in Live Rooms",
       "Change windows at night or weekends, and facility access rules.",
     ],
   ],
@@ -317,25 +317,25 @@ const relatedServicesData: RelatedServicesData = {
   services: [
     [
       "Hardware",
-      "Server solutions",
+      "Server Solutions",
       "Servers and storage, supplied and supported.",
       "/server-and-storage",
     ],
     [
       "Backbone",
-      "Optic fiber splicing",
+      "Fiber Optic Splicing",
       "Fiber links spliced and tested between rooms.",
       "/optic-fiber-splicing",
     ],
     [
       "Moves",
-      "Data center relocation",
+      "Data Center Relocation",
       "Racks and systems moved with minimal downtime.",
       "/it-relocation",
     ],
     [
       "Clean-ups",
-      "Cable rearrangement",
+      "Cable Rearrangement",
       "Untidy racks re-dressed, labeled and documented.",
       "/cable-rearrangement-issue-fixing-and-maintenance",
     ],
@@ -345,8 +345,8 @@ const relatedServicesData: RelatedServicesData = {
 const faqData: FaqData = {
   faqHeaderData: {
     tag: "FAQs",
-    heading: "Data Center Cabling Questions",
-    highlightLast: 2,
+    heading: "Frequently Asked Questions\non Data Center Cabling Services",
+    highlightLast: 5,
   },
   variant: "default",
   numberOfListLeft: 5,
@@ -382,7 +382,7 @@ const faqData: FaqData = {
     {
       question: "Can you re-cable a live server room without downtime?",
       answer:
-        "Yes, with planning. We agree change windows and a written method with your team, work on one side of redundant links at a time, and test each change before the window closes. Abandoned cable is removed, and the port map is updated as we go, so the room stays documented throughout.",
+        "In most cases, yes. We agree change windows with your team, work on one side of a redundant link at a time and test each change before the window closes. A link without a second path needs a short planned outage. Abandoned cable is removed, and the port map is updated as we go, so the room stays documented throughout.",
       links: [
         {
           text: "Abandoned cable is removed",
@@ -393,7 +393,7 @@ const faqData: FaqData = {
     {
       question: "How do you label data center cabling?",
       answer:
-        "Every rack, panel, port and cable gets a unique ID based on its position, following the TIA-606 labeling framework. The same IDs appear on the labels, port map, rack drawings and test results, so your team can trace any connection on paper before touching the rack.",
+        "Every rack, panel, port and cable gets a unique ID based on its position, following the TIA-606 labeling framework. The same IDs appear on the labels, port map, rack drawings and test results.",
     },
     {
       question: "Do you work in colocation data centers?",
@@ -423,15 +423,15 @@ const contactData: ContactSectionData = {
     "A rack layout helps, but it is not required. A few details are enough to get started.",
   steps: [
     [
-      "We review your requirement",
+      "We Review Your Requirement",
       "An engineer looks at your details, rack layout and any drawings.",
     ],
     [
-      "Survey, where needed",
+      "Site Survey",
       "We check racks, pathways, cooling paths and existing labels.",
     ],
     [
-      "Itemized quotation",
+      "Itemized Quotation",
       "You receive a quote, a change plan and a proposed program.",
     ],
   ],
@@ -439,11 +439,11 @@ const contactData: ContactSectionData = {
   phone: siteContact.phone,
   phoneHref: siteContact.phoneHref,
   formTitle: "What do you need?",
-  formSubtitle: "Let's discuss your IT support needs",
+  formSubtitle: "Let's discuss your data center cabling needs",
   messageLabel: "Tell us more",
   messagePlaceholder: "Timeline, rack count, room type",
   uploadLabel: "Rack layout",
-  submitText: "Send inquiry",
+  submitText: "Submit request",
   submitHref: "mailto:hello@gs-it.ae?subject=Data%20center%20cabling%20survey",
   formFields: [
     { label: "Name*", type: "text" },
@@ -474,22 +474,22 @@ export const dataCenterCablingData = {
     header: overviewHeader,
     image: dataCenterAssets.overview,
     imageAlt: "Technician in a hard hat and hi-vis vest checking server cabinets in a data room",
-    imageCaption: "Patch panels with managers and correct-length cords.",
+    imageCaption: "Checking cabinets before a cabling change.",
     services: overviewServices,
     outcomesLabel: "What this means for you",
     outcomes: [
       {
-        title: "Faster fault finding",
-        description: "Trace any link on the port map before opening a rack.",
+        title: "Faster Fault Finding",
+        description: "The port map shows where a link starts and ends.",
       },
       {
-        title: "Clear airflow",
+        title: "Clear Airflow",
         description: "Cables stay out of the paths your cooling depends on.",
       },
       {
-        title: "Room to grow",
+        title: "Space for Growth",
         description:
-          "Spare panel space, fibers and tray capacity for the next racks.",
+          "New racks can be added without replacing the main cabling.",
       },
     ],
   },
@@ -498,7 +498,7 @@ export const dataCenterCablingData = {
     header: standardsHeader,
     image: dataCenterAssets.standards,
     imageAlt: "Technician working on cabling inside a white equipment cabinet",
-    caption: "Labeled fiber patch cords, routed through managers.",
+    caption: "Checking cable terminations inside a cabinet.",
     items: standardsItems,
   },
   delivery: {
