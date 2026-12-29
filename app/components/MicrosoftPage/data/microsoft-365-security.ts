@@ -44,7 +44,13 @@ export const page: MicrosoftPageData = {
     },
   ],
   heroPhoto: true, // full-width photo banner (was a framed product shot)
-  heroNoFade: true, // no white fade over the banner photo
+  heroOverlay: true, // white fade on the left, behind the copy
+  heroOverlayHideFrom: 1715, // only below 3xl (1715px); from there the copy is clear of the shield and laptop
+  // white up to "solid", clear from "end" (% of the banner width)
+  heroOverlayFade: [
+    { solid: 52, end: 92 },
+    { from: 1280, solid: 48, end: 82 },
+  ],
   heroMobileImageHeight: 340, // phones: banner photo 340px tall
   hero: {
     tag: "Microsoft 365 Security",
