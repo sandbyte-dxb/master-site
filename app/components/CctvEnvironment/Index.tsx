@@ -18,6 +18,7 @@ const Index = ({ data: raw }: { data: EnvPageContent }) => {
         bannerData={data.banner}
         descstyle="max-w-[65ch]"
         desktopOverlay
+        sideFadeVariant="light"
         customFade={data.bannerNoFade ? "none" : undefined}
         tabletOverlay={data.bannerNoFade && !data.bannerDark}
         darkMode={data.bannerDark} darkModeDesktopOnly

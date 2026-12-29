@@ -303,7 +303,7 @@ faqData: [
   {
     question: "When should we bring an IT partner into a new office project?",
     answer:
-      "As early as possible, ideally when the floor plan is still being finalized. Cable containment, floor boxes, comms-room ventilation, and power are far easier to plan when designing an IT setup for new office spaces than trying to retrofit them after ceilings and partitions are built.",
+      "As early as possible, ideally when the floor plan is still being finalized. Cable containment, floor boxes, comms-room ventilation and power are far easier to plan at the design stage than to retrofit after ceilings and partitions are built.",
   },
   {
     question: "Who should manage a complete office technology deployment?",

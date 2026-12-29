@@ -1,7 +1,7 @@
 import { portfolioData } from "@/app/components/common/data";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import { contactData } from "@/app/components/common/data";
-import type { MaintenanceData, InclusionsData, PlansData, SiraTableData, VisitsData, ProblemsData, WhyData } from "./Sections/AmcSections";
+import type { MaintenanceData, InclusionsData, PlansData, SiraTableData, VisitsData, ProblemsData, WhyData, PartnersData } from "./Sections/AmcSections";
 import type { QuoteData } from "./Sections/QuoteForm";
 
 // CCTV AMC page (/cctv-amc-services-dubai), from the CCTV handoff (pages/cctv-amc-services-dubai.html)
@@ -15,24 +15,24 @@ export const bannerData: FeatureItem = {
     { label: "CCTV Solutions", href: "/cctv-solutions" },
     { label: "CCTV AMC and Maintenance" },
   ],
-  tag: "CCTV AMC · Dubai",
+  tag: "Security System Maintenance · Dubai & UAE",
   heading: "CCTV AMC & Maintenance\n Contracts in Dubai",
   highlightLast: 3,
   description:
-    "GS IT keeps business CCTV systems in Dubai working and inspection-ready. Our annual maintenance contracts include regular servicing visits, help when something breaks and a written report after every visit.",
+    "GS IT maintains business CCTV systems in Dubai and across the UAE. Our annual maintenance contracts cover scheduled visits, fault support and service reports for your records.",
   backgroundImage: `${IMG}/cctv-amc-maintenance-dubai-hero.webp`,
   mobbanner: `${IMG}/cctv-amc-maintenance-dubai-mob-banner.jpeg`,
   // One alt for every screen; also the share image alt
   backgroundImageAlt: "Technician in a hard hat adjusting a bullet CCTV camera with a screwdriver during a maintenance visit",
   buttons: [
-    { text: "Request a CCTV AMC Quote", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: QUOTE, hideUrl: true },
-    { text: "Call {phone}", icon: "", bgButton: "bg-white", dark: false, href: "{phone_href}" },
+    { text: "Compare plans", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#amc-options", hideUrl: true },
+    { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: QUOTE, hideUrl: true },
   ],
   points: [
     { value: `${portfolioData.years}+ years`, desc: "Security and IT services in the UAE" },
     { value: "SIRA-licensed technicians", desc: "For regulated facilities" },
     { value: "4+ visits a year", desc: "Scheduled preventive maintenance" },
-    { value: "24/7 remote support", desc: "Minor faults checked right away" },
+    { value: "24/7 remote support", desc: "Response within 0 to 10 minutes" },
   ],
 };
 
@@ -42,8 +42,8 @@ export const maintenanceData: MaintenanceData = {
     heading: "CCTV Maintenance\n & Repair Under Your AMC",
     highlightLast: 5,
     intro: {
-      text: "What our engineers check, service and repair during your AMC visits. Need a new system or a one-time service? See our CCTV installation and maintenance services.",
-      links: [{ text: "CCTV installation and maintenance services", href: "/cctv-installation-and-maintenance" }],
+      text: "Our engineers check the cameras, recorder, power and network on each visit. If you need a new system, see our CCTV installation services.",
+      links: [{ text: "CCTV installation services", href: "/cctv-solutions" }],
     },
   },
   image: `${IMG}/cctv-amc-technician-repair.webp`,
@@ -51,27 +51,27 @@ export const maintenanceData: MaintenanceData = {
   cards: [
     {
       icon: "<path d=\"M3 7h11l2 3v4l-2 3H3z\"/><circle cx=\"9\" cy=\"12\" r=\"2.5\"/><path d=\"M16 10l5-2v8l-5-2\"/>",
-      title: "CCTV preventive maintenance",
+      title: "CCTV Preventive Maintenance",
       text: "Scheduled camera servicing that keeps every camera clear and recording.",
-      points: ["Lens and housing cleaning", "Focus, alignment, night vision & motion detection checks", "Image quality verified camera by camera"],
+      points: ["Lens and housing cleaning", "Focus, alignment, night vision and motion detection checks", "Image quality verified camera by camera"],
     },
     {
       icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"6\" rx=\"1.5\"/><rect x=\"3\" y=\"13\" width=\"18\" height=\"6\" rx=\"1.5\"/><path d=\"M7 8h.01M7 16h.01M11 8h6M11 16h6\"/>",
-      title: "Recording & storage checks",
+      title: "Recording & Storage Checks",
       text: "Makes sure footage is recorded, saved and easy to find.",
       points: ["Hard drive health, capacity and backup", "Recording schedule, retention and playback", "Correct date and time on footage"],
     },
     {
       icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M8 20h8M12 16v4M8 10l2 2 4-4\"/>",
-      title: "DVR/NVR maintenance, network & power",
+      title: "DVR/NVR Maintenance, Network & Power",
       text: "Keeps recorders, network links and power supplies reliable.",
-      points: ["Firmware updates, user access & cyber security checks", "Cabling, switch and PoE checks", "Power supply and UPS backup checks"],
+      points: ["Firmware updates, user access and cybersecurity checks", "Cabling, switch and PoE checks", "Power supply and UPS backup checks"],
     },
     {
       icon: "<path d=\"M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17v3h3l5.3-5.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z\"/>",
-      title: "CCTV repair & troubleshooting",
+      title: "CCTV Repair & Troubleshooting",
       text: "We find and fix the problem when part of the system stops working.",
-      points: ["Fault diagnosis and testing", "Repair or replacement of failed parts", "Repair quoted before parts are replaced"],
+      points: ["Fault diagnosis and testing", "Repair or replacement of failed parts", "Parts replaced or quoted, depending on your plan"],
     },
   ],
 };
@@ -84,21 +84,21 @@ export const inclusionsData: InclusionsData = {
     intro: { text: "A CCTV AMC is a yearly contract. GS IT services your system on a set schedule and handles faults on agreed terms." },
   },
   items: [
-    { icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4M8 14l2.5 2.5L16 13\"/>", title: "Scheduled preventive visits", text: "Visits at the frequency agreed for your site, each following the same four-step checklist." },
-    { icon: "<path d=\"M13 2L4 14h7l-1 8 9-12h-7z\"/>", title: "Fault visits", text: "We diagnose and fix problems you report between scheduled visits, within the response times set in your SLA." },
-    { icon: "<path d=\"M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M12 19.5h.01\"/>", title: "24/7 remote assistance", text: "Round-the-clock remote support checks minor faults before they escalate, where secure remote access is set up." },
-    { icon: "<rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4M10 10h4v4h-4z\"/>", title: "Firmware & settings", text: "Recorder and camera firmware, recording settings and user access kept current." },
-    { icon: "<path d=\"M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z\"/><path d=\"M14 3v5h5M9 13l2 2 4-4\"/>", title: "Service report", text: "A written record after every visit, building your system's maintenance history." },
-    { icon: "<path d=\"M21 8l-9-5-9 5v8l9 5 9-5z\"/><path d=\"M3 8l9 5 9-5M12 13v8\"/>", title: "Replacement parts", text: "Included in the comprehensive AMC. Quoted for your approval in the non-comprehensive plan." },
+    { icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4M8 14l2.5 2.5L16 13\"/>", title: "Scheduled Preventive Visits", text: "At least four visits a year, on dates agreed with you." },
+    { icon: "<path d=\"M13 2L4 14h7l-1 8 9-12h-7z\"/>", title: "Fault Visits", text: "We diagnose and fix problems you report between scheduled visits, within the response times set in your SLA." },
+    { icon: "<path d=\"M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M12 19.5h.01\"/>", title: "24/7 Remote Assistance", text: "Round-the-clock remote support checks minor faults before they escalate, where secure remote access is set up." },
+    { icon: "<rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4M10 10h4v4h-4z\"/>", title: "Firmware & Settings", text: "Recorder and camera firmware, recording settings and user access kept current." },
+    { icon: "<path d=\"M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z\"/><path d=\"M14 3v5h5M9 13l2 2 4-4\"/>", title: "Service Report", text: "A written record after every visit, building your system's maintenance history." },
+    { icon: "<path d=\"M21 8l-9-5-9 5v8l9 5 9-5z\"/><path d=\"M3 8l9 5 9-5M12 13v8\"/>", title: "Replacement Parts", text: "Included in the comprehensive AMC. Quoted for your approval in the non-comprehensive plan." },
   ],
   agreed: {
     label: "Agreed before you sign",
-    title: "Agreed in your contract",
+    title: "Agreed in Your Contract",
     items: ["Cameras, recorders and sites covered", "Visit schedule and response arrangements", "Parts included or quoted", "Contract term and renewal"],
   },
   excluded: {
     label: "Not covered by default",
-    title: "Typically quoted separately",
+    title: "Typically Quoted Separately",
     items: [
       "Physical or accidental damage and vandalism",
       "Damage from power surges, water or fire",
@@ -114,7 +114,7 @@ export const plansData: PlansData = {
     tag: "Comprehensive vs non-comprehensive AMC",
     heading: "Compare\n CCTV Maintenance Plans",
     highlightLast: 3,
-    intro: { text: "Both plans include scheduled preventive visits and a written report after every visit." },
+    intro: { text: "The plans differ in how fault visits, labor and parts are charged. The preventive visits are the same." },
   },
   plans: [
     {
@@ -162,8 +162,8 @@ export const siraData: SiraTableData = {
     },
     { label: "Technicians", values: ["SIRA-licensed technicians required", "Qualified GS IT technicians"] },
     { label: "Preventive visits", values: ["At least 4 a year", "At least 4 a year"] },
-    { label: "Footage retention", values: ["31 days as standard; 90 days for high-risk sites such as banks", "Based on recorder capacity and your needs"] },
-    { label: "System changes", values: ["Major changes may need SIRA approval or notification", "Handled internally as your business needs"] },
+    { label: "Footage retention", values: ["At least 31 days; 75 days for ATM cameras and 90 days for self-storage", "Based on recorder capacity and your needs"] },
+    { label: "System changes", values: ["SIRA must be told about changes to the system design, components or layout", "Handled internally as your business needs"] },
     { label: "Health monitoring", values: ["24/7 connection to SIRA's VideoGuard portal", "Private monitoring through apps or manual checks"] },
     { label: "Audits", values: ["Official SIRA inspections; audit logs must be kept", "Internal or client-driven reviews"] },
   ],
@@ -172,7 +172,8 @@ export const siraData: SiraTableData = {
     links: [
       {
         text: "Preventive Systems Manual",
-        href: "https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20(13)%20of%202025%20System%20Manual.html",
+        // Same PDF as on the SIRA page (MANUAL in SiraCctv/data.ts)
+        href: "https://www.sira.gov.ae/assets/4768cdc/Administrative%20Resolution%20No.%2013%20of%202025%20Approving%20the%20Preventive%20System%20Manual_638911154861069357.pdf.aspx",
       },
       { text: "See SIRA-approved CCTV", href: "/sira-approved-cctv-company-dubai" },
     ],
@@ -195,13 +196,13 @@ export const visitsData: VisitsData = {
     tag: "Maintenance visits",
     heading: "How a CCTV Maintenance\n Visit Works",
     highlightLast: 2,
-    intro: { text: "Visits are scheduled at the frequency agreed for your site. Each one follows the same four steps and ends with a written report." },
+    intro: { text: "Here is what our engineer does from arrival to the final report." },
   },
   steps: [
-    { icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M8 20h8M12 16v4M7 10h2l1.5-2.5L13 12l1.5-2H17\"/>", title: "Arrival & status check", text: "We check the recorder, its alerts and logs, and the live view from every camera." },
-    { icon: "<path d=\"M14 4l6 6M3 21l8.5-8.5M13 7l4 4-6.5 6.5a2 2 0 0 1-2.8 0l-1.2-1.2a2 2 0 0 1 0-2.8z\"/><path d=\"M19 15l.8 1.7L21.5 17.5l-1.7.8L19 20l-.8-1.7-1.7-.8 1.7-.8z\"/>", title: "Cleaning & inspection", text: "We clean and inspect lenses, housings, mounts and cable connections." },
-    { icon: "<path d=\"M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3\"/><path d=\"M7.5 15h9\"/>", title: "Testing & fixes", text: "We test recording, playback, storage, network and power, then fix faults or note them for repair." },
-    { icon: "<path d=\"M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z\"/><path d=\"M14 3v5h5M9 13l2 2 4-4\"/>", title: "Report handed over", text: "You get a written record of what we checked, found and fixed, with recommendations." },
+    { icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M8 20h8M12 16v4M7 10h2l1.5-2.5L13 12l1.5-2H17\"/>", title: "Arrival & Status Check", text: "We check the recorder, its alerts and logs, and the live view from every camera." },
+    { icon: "<path d=\"M14 4l6 6M3 21l8.5-8.5M13 7l4 4-6.5 6.5a2 2 0 0 1-2.8 0l-1.2-1.2a2 2 0 0 1 0-2.8z\"/><path d=\"M19 15l.8 1.7L21.5 17.5l-1.7.8L19 20l-.8-1.7-1.7-.8 1.7-.8z\"/>", title: "Cleaning & Inspection", text: "We clean and inspect lenses, housings, mounts and cable connections." },
+    { icon: "<path d=\"M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3\"/><path d=\"M7.5 15h9\"/>", title: "Testing & Repairs", text: "We test recording, playback, storage, network and power, then fix faults or note them for repair." },
+    { icon: "<path d=\"M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z\"/><path d=\"M14 3v5h5M9 13l2 2 4-4\"/>", title: "Report & Recommendations", text: "You get a written record of what we checked, found and fixed, with recommendations." },
   ],
 };
 
@@ -213,31 +214,31 @@ export const problemsData: ProblemsData = {
     intro: { text: "Typical CCTV faults and how our engineers fix them." },
   },
   problems: [
-    { title: "Camera offline or no video", text: "We test the power supply, cable and camera to find the fault, then fix it." },
-    { title: "Recording stopped or footage missing", text: "We check the hard drives, recording settings and power to the recorder." },
-    { title: "Blurry, foggy or dark image", text: "We clean, refocus and realign the camera and check its night vision." },
-    { title: "Hard drive full or failing", text: "We test the drive, adjust how long footage is kept and replace the drive if needed." },
-    { title: "Remote viewing not working", text: "We get live and recorded footage working again on your phone and computer, securely." },
-    { title: "Wrong date & time on footage", text: "We set the recorder to keep the correct time, so footage can be used as evidence." },
+    { title: "Camera Offline or No Video", text: "We test the power supply, cable and camera to find the fault, then fix it." },
+    { title: "Recording Stopped or Footage Missing", text: "We check the hard drives, recording settings and power to the recorder." },
+    { title: "Blurry, Foggy or Dark Image", text: "We clean, refocus and realign the camera and check its night vision." },
+    { title: "Hard Drive Full or Failing", text: "We test the drive, check the recording settings against your retention period and replace the drive if needed." },
+    { title: "Remote Viewing Not Working", text: "We get live and recorded footage working again on your phone and computer, securely." },
+    { title: "Wrong Date & Time on Footage", text: "We set the recorder to keep the correct time, so footage can be used as evidence." },
   ],
   choice: {
-    title: "One-time repair or an annual maintenance contract?",
+    title: "One-Time Repair or\nAnnual Maintenance Contract?",
     text: "A repair fixes today's fault. An AMC keeps the system checked so faults are found before footage is lost.",
     options: [
       {
-        title: "One-time repair visit",
+        title: "One-Time Repair Visit",
         text: "When you need one fault fixed, without an ongoing contract.",
         label: "Choose this when",
         points: [
           "A camera, recorder or connection has stopped working",
-          "You need a one-off service or health check",
-          "The system is new or was recently serviced",
+          "You need a one-time service or health check",
+          "SIRA does not regulate your site and you do not need planned visits",
         ],
         button: { text: "Request a repair visit", shortText: "Request a repair", href: QUOTE },
       },
       {
         main: true,
-        title: "Annual maintenance contract",
+        title: "Annual Maintenance Contract",
         text: "For systems that need to keep recording all year.",
         label: "Choose this when",
         points: [
@@ -261,19 +262,35 @@ export const whyData: WhyData = {
   items: [
     {
       icon: "<path d=\"M4 8h13l-3-3M20 16H7l3 3\"/>",
-      title: "Support for your existing system",
+      title: "Support for Your Existing System",
       text: "Even if another company installed your CCTV, we can assess it for maintenance. We document existing faults and confirm what your AMC covers before you sign.",
     },
     {
       icon: "<circle cx=\"9\" cy=\"8\" r=\"3\"/><circle cx=\"17\" cy=\"9\" r=\"2.5\"/><path d=\"M3 20a6 6 0 0 1 12 0M14 20a5 5 0 0 1 7-4.6\"/>",
-      title: "One team for CCTV & network faults",
+      title: "One Team for CCTV & Network Faults",
       text: "If a camera goes offline, our engineers check the camera, power, cabling, switch and recorder. You have one point of contact throughout.",
     },
     {
       icon: "<path d=\"M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4z\"/><path d=\"M14 5v14\" stroke-dasharray=\"2 2\"/><path d=\"M7 10h4M7 14h3\"/>",
-      title: "Account manager, engineer & portal",
+      title: "Account Manager, Engineer & Portal",
       text: "A dedicated account manager coordinates visits and documents, an assigned engineer who knows your system handles faults, and every request is logged and tracked in the GS IT support portal.",
     },
+  ],
+};
+
+// Technology partners, below Why GS IT: the logo files from /cctv-solutions
+const PARTNERS = "/assets/images/cctv-solutions/partners";
+export const partnersData: PartnersData = {
+  head: {
+    tag: "Technology partners",
+    heading: "CCTV Brands\n We Work With",
+    highlightLast: 3,
+  },
+  logos: [
+    { src: `${PARTNERS}/dahua.svg`, alt: "Dahua" },
+    { src: `${PARTNERS}/partner-hanwha-vision.svg`, alt: "Hanwha Vision" },
+    { src: `${PARTNERS}/partner-axis.svg`, alt: "Axis Communications" },
+    { src: `${PARTNERS}/avigilon.svg`, alt: "Avigilon" },
   ],
 };
 
@@ -290,8 +307,8 @@ export const clientLogos = [
 
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "CCTV AMC &\n Maintenance FAQs",
-  highlightLast: 2,
+  heading: "Frequently Asked Questions\n on CCTV AMC Services",
+  highlightLast: 4,
   subhead: "",
   contact: true,
   faqData: [
@@ -313,12 +330,13 @@ export const faqHeaderData = {
     {
       question: "How often should CCTV cameras be serviced?",
       answer:
-        "It depends on the number of cameras, how exposed they are to dust, heat and humidity, and how critical the footage is. Outdoor and dusty sites need more frequent cleaning and checks. SIRA-regulated facilities need at least four preventive maintenance visits a year. The frequency for your site is agreed in the AMC.",
+        "It depends on the number of cameras, how exposed they are to dust, heat and humidity, and how critical the footage is. Outdoor and dusty sites need more frequent cleaning and checks. Each GS IT AMC has at least four preventive visits a year, which is also the SIRA minimum. We add visits when your site needs them.",
     },
     {
       question: "Is a CCTV maintenance contract mandatory in Dubai?",
       answer:
         "For facilities regulated by SIRA, yes. SIRA's Preventive Systems Manual (Administrative Resolution No. 13 of 2025) requires an annual maintenance contract with a company registered with SIRA, including at least four preventive maintenance visits a year. For other businesses and buildings it is not a legal requirement, but it is the most reliable way to keep the system recording. See SIRA-approved CCTV.",
+      links: [{ text: "SIRA-approved CCTV", href: "/sira-approved-cctv-company-dubai" }],
     },
     {
       question: "Can you maintain an existing CCTV system installed by another company?",
@@ -352,7 +370,7 @@ export const relatedLinks = {
   title: "Related",
   links: [
     { text: "CCTV company in Dubai", href: "/cctv-solutions" },
-    { text: "CCTV installation and maintenance services", href: "/cctv-installation-and-maintenance" },
+    { text: "SIRA-approved CCTV", href: "/sira-approved-cctv-company-dubai" },
     { text: "CCTV cabling", href: "/cctv-cabling" },
     { text: "IT AMC", href: "/it-amc-dubai" },
   ],
@@ -370,13 +388,13 @@ export const quoteData: QuoteData = {
     { icon: "<rect x=\"2.5\" y=\"5\" width=\"19\" height=\"14\" rx=\"2\"/><path d=\"M3 6.5l9 6.5 9-6.5\"/>", text: contactData.email, href: contactData.emailHref },
   ],
   form: {
-    title: "Tell us about your system",
+    title: "Tell Us About Your System",
     serviceLabel: "What do you need?",
     servicePlaceholder: "Select a service",
     services: ["Comprehensive CCTV AMC", "Non-comprehensive CCTV AMC", "CCTV repair", "One-time service or health check", "Not sure yet"],
     messageLabel: "System details or fault",
     messagePlaceholder: "Example: Three Dubai branches, 24 cameras. Two cameras at our warehouse have stopped recording.",
-    submitText: "Request a Quote",
+    submitText: "Submit request",
     sendingText: "Sending…",
     doneText: "Thanks. We have received your request and will be in touch shortly.",
     errorText: `Sorry, your request did not send. Please try again, or call us on ${contactData.phone}.`,

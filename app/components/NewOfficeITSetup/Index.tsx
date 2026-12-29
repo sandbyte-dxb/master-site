@@ -58,6 +58,7 @@ const Index = () => {
         variant={'default'}
         subtitleClass="max-w-[40ch]"
       />
+      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
       {/* Callback form (moved here from the banner); keeps the same form key so submissions stay grouped in admin.
           Banner "Book a consultation" scrolls here (#get-started). */}
       <div id="get-started" className="scroll-mt-4">
@@ -72,7 +73,6 @@ const Index = () => {
         sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]"
       />
       </div>
-      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
 
     </>
   );

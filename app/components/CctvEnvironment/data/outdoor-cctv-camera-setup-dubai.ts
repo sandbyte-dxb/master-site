@@ -21,20 +21,20 @@ export const data: EnvPageContent = {
     "backgroundImageAlt": BANNER_ALT,
     "buttons": [
       {
-        "text": "Book a Free Site Audit",
+        "text": "View camera types",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#od-quote",
+        "href": "#od-cameras",
         "hideUrl": true
       },
       {
-        "text": "Call {phone}",
+        "text": "Book a site survey",
         "icon": "",
-        "bgButton": "bg-transparent !border-white",
-        "hoverBg": "bg-white/10",
-        "dark": true,
-        "href": "{phone_href}"
+        "bgButton": "bg-white",
+        "dark": false,
+        "href": "#od-quote",
+        "hideUrl": true
       }
     ],
     "points": [
@@ -48,7 +48,7 @@ export const data: EnvPageContent = {
       },
       {
         "value": "IP66/IP67 rated",
-        "desc": "Sealed against dust & water"
+        "desc": "Sealed against dust and water"
       },
       {
         "value": "24/7 support",
@@ -64,8 +64,8 @@ export const data: EnvPageContent = {
       "id": "od-services",
       "head": {
         "tag": "Our services",
-        "heading": "Our Outdoor CCTV\n Services",
-        "highlightLast": 1,
+        "heading": "Outdoor CCTV Services\n for Perimeters & Open Areas",
+        "highlightLast": 5,
         "intro": {
           "text": "We deliver outdoor CCTV solutions that combine intelligent cameras with recording systems built for demanding outdoor environments, cutting manual patrols, speeding up response and giving clear evidence for incidents and claims."
         }
@@ -88,14 +88,14 @@ export const data: EnvPageContent = {
             "text": "Cameras along fence lines and at every entry point, with AI line-crossing and intrusion alerts for after-hours movement."
           },
           "outcome": {
-            "text": "You get: an alert the moment someone crosses the boundary."
+            "text": "You get: alerts for movement across the lines you set."
           }
         },
         {
           "icon": "<path d=\"M5 17h14M6 17l1.5-5h9L18 17\"/><circle cx=\"8\" cy=\"17.5\" r=\"1.5\"/><circle cx=\"16\" cy=\"17.5\" r=\"1.5\"/><path d=\"M4 12h16\"/>",
           "title": "Parking & Vehicle Monitoring",
           "text": {
-            "text": "Car parks, driveways and dock areas covered for daily vehicle movement, with LPR cameras logging plates at the gates."
+            "text": "Car parks, driveways and dock areas covered for daily vehicle movement, with ANPR cameras logging plates at the gates."
           },
           "outcome": {
             "text": "You get: vehicles and plates on record for every entry."
@@ -131,7 +131,7 @@ export const data: EnvPageContent = {
           "icon": "<path d=\"M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z\"/>",
           "title": "Maintenance & 24/7 Support",
           "text": {
-            "text": "Scheduled onsite maintenance to clear dust and check every view, plus 24/7 remote support when a camera goes offline."
+            "text": "Scheduled on-site maintenance to clear dust and check every view, plus 24/7 remote support when a camera goes offline."
           },
           "outcome": {
             "text": "You get: an annual maintenance contract, which SIRA requires for regulated sites.",
@@ -205,8 +205,8 @@ export const data: EnvPageContent = {
       "id": "od-climate",
       "head": {
         "tag": "Built for Dubai",
-        "heading": "Outdoor CCTV Systems Designed\n for Dubai Climate",
-        "highlightLast": 3,
+        "heading": "Outdoor CCTV Systems for\n Dubai’s Climate",
+        "highlightLast": 2,
         "intro": {
           "text": "Outdoor camera systems in the UAE must operate through heat, dust and harsh weather. We deploy cameras engineered for stable monitoring across external spaces."
         }
@@ -263,36 +263,36 @@ export const data: EnvPageContent = {
         {
           "label": "Fence lines & open ground",
           "title": [
-            "Detect movement",
-            "early"
+            "Detect Movement",
+            "Early"
           ],
           "kind": "tick",
           "items": [
             "Bullet cameras looking along the fence line",
             "Thermal cameras on unlit boundaries",
-            "AI line-crossing & intrusion alerts",
+            "AI line-crossing and intrusion alerts",
             "Operators alerted during unusual activity"
           ]
         },
         {
           "label": "Gates, entrances & car parks",
           "title": [
-            "Identify people",
-            "& vehicles"
+            "Identify People",
+            "& Vehicles"
           ],
           "kind": "tick",
           "items": [
             "4K cameras for faces at close range",
-            "LPR cameras angled for each gate lane",
+            "ANPR cameras angled for each gate lane",
             "WDR for glare at doorways and gates",
-            "Clear footage for investigations & claims"
+            "Clear footage for investigations and claims"
           ],
           "dark": true
         }
       ],
       "row": {
         "button": {
-          "text": "Book a Free Site Audit",
+          "text": "Book a Free Site Survey",
           "href": "#od-quote",
           "hideUrl": true
         },
@@ -318,7 +318,7 @@ export const data: EnvPageContent = {
       "rows": [
         {
           "icon": "<path d=\"M12 22V6M8 22h8\"/><rect x=\"9\" y=\"2\" width=\"9\" height=\"5\" rx=\"1.5\"/><path d=\"M18 4.5h2\"/>",
-          "title": "Poles & Mounting",
+          "title": "No wall for mounting",
           "text": {
             "text": "Long fences and open car parks often have no wall to mount on."
           },
@@ -328,7 +328,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<rect x=\"3\" y=\"9\" width=\"12\" height=\"11\" rx=\"1\"/><path d=\"M3 13h12M3 17h12M7 9v11M11 9v11\"/><circle cx=\"19\" cy=\"5\" r=\"2.5\"/>",
-          "title": "Power Where There Is None",
+          "title": "No power point nearby",
           "text": {
             "text": "Remote corners and boundary walls are far from a power point."
           },
@@ -338,7 +338,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<path d=\"M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M12 19.5h.01\"/>",
-          "title": "Network over Distance",
+          "title": "Long distance to the recorder",
           "text": {
             "text": "Gates and fence lines can sit hundreds of meters from the recorder."
           },
@@ -374,8 +374,8 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "Do your outdoor areas need",
-            "SIRA coverage?"
+            "Which Outdoor Areas Must",
+            "Regulated Sites Cover?"
           ],
           "chips": [
             "Entry gates",
@@ -384,7 +384,7 @@ export const data: EnvPageContent = {
             "Loading zones"
           ],
           "text": {
-            "text": "Regulated facilities must cover these zones. Wired cameras are recommended, and wireless cameras need SIRA’s prior approval."
+            "text": "SIRA expects cameras in these zones at regulated facilities, and it approves the plan before installation."
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
@@ -400,11 +400,11 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "Keep outdoor cameras",
-            "clear & recording"
+            "Keep Outdoor Cameras",
+            "Clear & Recording"
           ],
           "text": {
-            "text": "Beyond installation, GS IT provides scheduled onsite maintenance and 24/7 remote support, so sun, sand and dust never leave a camera blind for long."
+            "text": "Beyond installation, GS IT provides scheduled on-site maintenance and 24/7 remote support, to clean the lenses and find faults early."
           },
           "button": {
             "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
@@ -451,7 +451,7 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-main-cam4.png",
           "alt": "ANPR camera",
-          "title": "LPR / ANPR Cameras",
+          "title": "ANPR Cameras",
           "text": "Read and log number plates on a gate lane.",
           "best": "Gates & barriers"
         },
@@ -492,25 +492,25 @@ export const data: EnvPageContent = {
       "columns": 5,
       "steps": [
         {
-          "title": "Site survey & risk assessment",
+          "title": "Site Survey & Risk Assessment",
           "text": {
             "text": "We assess coverage zones, perimeter risks, site conditions and SIRA needs."
           }
         },
         {
-          "title": "System design & camera specification",
+          "title": "System Design & Camera Specification",
           "text": {
-            "text": "Camera placement and storage planning are structured around site exposure, with an itemized quote."
+            "text": "We draw the camera positions, size the storage and send an itemized quote. For regulated sites, we get SIRA approval before installation."
           }
         },
         {
-          "title": "Installation & integration",
+          "title": "Installation & Integration",
           "text": {
             "text": "Outdoor CCTV systems are installed and linked with your existing security platforms."
           }
         },
         {
-          "title": "Commissioning, training & support",
+          "title": "Commissioning, Training & Support",
           "text": {
             "text": "Every system is tested thoroughly, and we provide user training and ongoing support."
           }
@@ -522,11 +522,11 @@ export const data: EnvPageContent = {
         "caption": "Every camera is tested before handover."
       },
       "panel": {
-        "title": "Book a free outdoor site audit",
+        "title": "Book a Free Outdoor Site Survey",
         "text": "Our technicians are SIRA approved, with experience across multiple industries throughout the UAE.",
         "buttons": [
           {
-            "text": "Book a Site Audit",
+            "text": "Book a Site Survey",
             "href": "#od-quote",
             "hideUrl": true
           },
@@ -536,10 +536,10 @@ export const data: EnvPageContent = {
           }
         ],
         "checklist": [
-          "Perimeter, gates & parking walked on site",
-          "Sun direction & exposure checked",
+          "Walk along the perimeter, gates and parking",
+          "Sun direction and exposure checked",
           "SIRA requirements confirmed",
-          "Itemized camera, pole & cable plan"
+          "Itemized camera, pole and cable plan"
         ]
       }
     },
@@ -561,7 +561,7 @@ export const data: EnvPageContent = {
             "width": 88,
             "height": 68
           },
-          "title": "SIRA-approved implementation",
+          "title": "SIRA-Approved Installation",
           "text": {
             "text": "Where required, outdoor camera installation follows SIRA compliance guidelines to meet Dubai security regulations."
           }
@@ -572,7 +572,7 @@ export const data: EnvPageContent = {
             "width": 107,
             "height": 68
           },
-          "title": "Flexible camera options",
+          "title": "Wired, Wireless & Solar Cameras",
           "text": {
             "text": "Wired, wireless and solar-powered cameras support surveillance across every type of outdoor area."
           }
@@ -583,7 +583,7 @@ export const data: EnvPageContent = {
             "width": 93,
             "height": 68
           },
-          "title": "Existing security integration",
+          "title": "Links to Your Access Control",
           "text": {
             "text": "Outdoor cameras integrate with your access control infrastructure for unified security management.",
             "links": [
@@ -600,10 +600,37 @@ export const data: EnvPageContent = {
             "width": 92,
             "height": 68
           },
-          "title": "Complete technical support",
+          "title": "Training & Technical Support",
           "text": {
             "text": "System training, maintenance support and 24/7 remote assistance keep outdoor video surveillance stable."
           }
+        }
+      ]
+    },
+    {
+      "type": "partners",
+      "id": "od-partners",
+      "head": {
+        "tag": "Technology partners",
+        "heading": "CCTV Brands\n We Work With",
+        "highlightLast": 3
+      },
+      "logos": [
+        {
+          "src": "/assets/images/cctv-solutions/partners/dahua.svg",
+          "alt": "Dahua"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-hanwha-vision.svg",
+          "alt": "Hanwha Vision"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-axis.svg",
+          "alt": "Axis Communications"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/avigilon.svg",
+          "alt": "Avigilon"
         }
       ]
     },
@@ -612,8 +639,8 @@ export const data: EnvPageContent = {
       "id": "od-related",
       "head": {
         "tag": "Related services",
-        "heading": "Related\n Services",
-        "highlightLast": 1,
+        "heading": "CCTV & Cabling\n for the Wider Site",
+        "highlightLast": 4,
         "intro": {
           "text": "Other GS IT services that outdoor projects often need."
         }
@@ -622,7 +649,7 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-main1.jpg",
           "alt": "Technician fitting a dome CCTV camera",
-          "title": "All CCTV solutions",
+          "title": "All CCTV Solutions",
           "text": "Installation for every type of property in Dubai.",
           "href": "/cctv-solutions"
         },
@@ -636,14 +663,14 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-outdoor/ss14.jpg",
           "alt": "Workers on an active construction site",
-          "title": "Temporary site CCTV",
+          "title": "Temporary Site CCTV",
           "text": "Construction sites and events that change over time.",
           "href": "/temporary-site-surveillance-cctv"
         },
         {
           "image": "/assets/images/cctv-env/warehouse-sv2-imgs-ss14.jpg",
           "alt": "Network cabinet with blue patch cables",
-          "title": "CCTV cabling",
+          "title": "CCTV Cabling",
           "text": "Long cable runs to gates, poles and fence lines.",
           "href": "/cctv-cabling"
         }
@@ -652,14 +679,14 @@ export const data: EnvPageContent = {
   ],
   "faq": {
     "tag": "FAQs",
-    "heading": "Outdoor CCTV\n Questions",
-    "highlightLast": 1,
+    "heading": "Frequently Asked Questions\n on Outdoor CCTV Installation",
+    "highlightLast": 4,
     "subhead": "",
     "contact": true,
     "faqData": [
       {
         "question": "How much does outdoor CCTV installation cost in Dubai?",
-        "answer": "Cost depends on the length of the perimeter, the number and type of cameras, whether poles are needed, cable distances, power at each location and how long footage must be stored. After a free site audit, GS IT provides an itemized quotation showing every camera, pole and cable run."
+        "answer": "Cost depends on the length of the perimeter, the number and type of cameras, whether poles are needed, cable distances, power at each location and how long footage must be stored. After a free site survey, GS IT provides an itemized quotation showing every camera, pole and cable run."
       },
       {
         "question": "Can outdoor CCTV cameras operate reliably in UAE weather conditions?",
@@ -675,7 +702,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "Are wireless outdoor CCTV camera systems suitable for commercial facilities?",
-        "answer": "Yes, when designed properly. Wireless cameras suit parking areas, yards and remote corners where cabling is difficult, with central viewing over a stable internet connection. For SIRA-regulated facilities, wired systems are recommended, and wireless cameras need SIRA’s prior approval."
+        "answer": "Yes, when designed properly. Wireless cameras suit parking areas, yards and remote corners where cabling is difficult, with central viewing over a stable internet connection. SIRA-regulated facilities must use wired cameras unless SIRA approves a wireless link."
       },
       {
         "question": "Can you install cameras where there is no power supply?",
@@ -706,7 +733,7 @@ export const data: EnvPageContent = {
   },
   "consult": {
     "id": "od-quote",
-    "tag": "Free site audit",
+    "tag": "Free Site Survey",
     "heading": "Need Proactive\n Outdoor Security?",
     "highlightLast": 2,
     "text": "Speak with GS IT’s outdoor surveillance specialists for a free site assessment. We evaluate your perimeter, identify coverage requirements and recommend the right outdoor CCTV system.",
@@ -717,7 +744,7 @@ export const data: EnvPageContent = {
         "text": "A site plan or photos of the gates, fences and parking."
       },
       {
-        "title": "Free site audit",
+        "title": "Free Site Survey",
         "text": "We walk the perimeter and identify coverage gaps."
       },
       {
@@ -726,7 +753,7 @@ export const data: EnvPageContent = {
       }
     ],
     "form": {
-      "title": "Book a Free Outdoor Site Audit",
+      "title": "Book a Free Outdoor Site Survey",
       "sub": "Useful to include: perimeter length, number of gates, parking size, whether SIRA applies, and any cameras already installed.",
       "companyPlaceholder": "Company name",
       "serviceLabel": "What do you need?",
@@ -758,7 +785,7 @@ export const data: EnvPageContent = {
       ],
       "messageLabel": "Tell us about your site",
       "messagePlaceholder": "Office compound in DIP, 400 m fence, 2 gates, parking for 60 cars…",
-      "submitText": "Book a Free Site Audit",
+      "submitText": "Submit request",
       "doneText": "Thanks. We have received your request and will be in touch shortly."
     }
   }

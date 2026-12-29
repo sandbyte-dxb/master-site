@@ -8,7 +8,7 @@ export const data: EnvPageContent = {
   "slug": "/temporary-site-surveillance-cctv",
   "bannerMobileImageHeight": 340,
   "banner": { 
-    "tag": "CCTV Solutions · Construction & Events",
+    "tag": "Construction & Event Security · Dubai & UAE",
     "heading": "Temporary Site CCTV\n Solutions in Dubai",
     "highlightLast": 3,
     "description": "Short-term projects face theft, safety risks and blind spots from day one. GS IT deploys temporary CCTV for construction sites, events, exhibitions and remote worksites, with flexible power and remote viewing. ",
@@ -18,19 +18,20 @@ export const data: EnvPageContent = {
     "backgroundImageAlt": BANNER_ALT,
     "buttons": [
       {
-        "text": "Get a Free Consultation",
+        "text": "View CCTV services",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#ts-quote",
+        "href": "#ts-services",
         "hideUrl": true
       },
       {
-        "text": "Call {phone}",
+        "text": "Book a site survey",
         "icon": "",
         "bgButton": "bg-white",
         "dark": false,
-        "href": "{phone_href}"
+        "href": "#ts-quote",
+        "hideUrl": true
       }
     ],
     "points": [
@@ -40,7 +41,7 @@ export const data: EnvPageContent = {
       },
       {
         "value": "SIRA approved",
-        "desc": "Compliant event & exhibition setups"
+        "desc": "Compliant event and exhibition setups"
       },
       {
         "value": "Solar & battery",
@@ -63,7 +64,7 @@ export const data: EnvPageContent = {
         "heading": "Temporary CCTV Systems for\n Rapid Deployment",
         "highlightLast": 2,
         "intro": {
-          "text": "We plan, deploy, move and remove temporary CCTV, with support from planning to the last day on site."
+          "text": "You can rent the full system for the length of your project. We install it, move the cameras when the site changes and remove it at the end."
         }
       },
       "items": [
@@ -253,8 +254,8 @@ export const data: EnvPageContent = {
         {
           "label": "Construction",
           "title": [
-            "Months-long,",
-            "always changing"
+            "Long Projects",
+            "with Changing Zones"
           ],
           "kind": "tick",
           "items": [
@@ -267,14 +268,14 @@ export const data: EnvPageContent = {
         {
           "label": "Events & exhibitions",
           "title": [
-            "Short, busy",
-            "& high-value"
+            "Short Events",
+            "with Large Crowds"
           ],
           "kind": "tick",
           "items": [
             "Runs for days or weeks, with setup and teardown",
-            "Fast wireless deployment, removed after the event",
-            "Main risk is crowds, entrances and back-of-house",
+            "Quick setup, with wireless links only where SIRA allows them",
+            "Main risks are crowding, lost property and entry to staff areas",
             "High-value exhibitions need SIRA-compliant CCTV"
           ],
           "dark": true
@@ -331,8 +332,8 @@ export const data: EnvPageContent = {
       "id": "ts-power",
       "head": {
         "tag": "Power & connectivity",
-        "heading": "Power & Connectivity\n Where There Is None",
-        "highlightLast": 4,
+        "heading": "Cameras Without Fixed Power\n or Internet",
+        "highlightLast": 2,
         "intro": {
           "text": "Most temporary sites have no fixed power or internet at first. This is how we keep cameras running and connected."
         }
@@ -342,7 +343,7 @@ export const data: EnvPageContent = {
       "rows": [
         {
           "icon": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"/>",
-          "title": "Solar Power",
+          "title": "No power at far corners",
           "text": {
             "text": "Far corners of the site have no power supply."
           },
@@ -352,7 +353,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<rect x=\"2\" y=\"7\" width=\"18\" height=\"10\" rx=\"2\"/><path d=\"M22 11v2M6 10v4M10 10v4\"/>",
-          "title": "Battery & Generator",
+          "title": "Changing power supply",
           "text": {
             "text": "Site power changes as the project moves on."
           },
@@ -362,7 +363,7 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<path d=\"M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M12 19.5h.01\"/>",
-          "title": "Wireless & Cellular Links",
+          "title": "No fixed internet",
           "text": {
             "text": "No fixed internet on site."
           },
@@ -372,12 +373,12 @@ export const data: EnvPageContent = {
         },
         {
           "icon": "<circle cx=\"6\" cy=\"6\" r=\"2.5\"/><circle cx=\"18\" cy=\"6\" r=\"2.5\"/><circle cx=\"12\" cy=\"18\" r=\"2.5\"/><path d=\"M8 7.5l3 8M16 7.5l-3 8M8.5 6h7\"/>",
-          "title": "Hybrid Wired & Wireless",
+          "title": "Large sites with mixed connections",
           "text": {
             "text": "Large sites need a stable backbone."
           },
           "solution": {
-            "text": "Wired connections where cabling exists, wireless for the rest, so coverage doesn’t drop."
+            "text": "We use wired connections where cabling exists and wireless links for the other areas, and we test the signal at each camera."
           }
         }
       ]
@@ -390,7 +391,7 @@ export const data: EnvPageContent = {
         "heading": "Temporary Site CCTV Deployment:\n What You Need",
         "highlightLast": 3,
         "intro": {
-          "text": "Six things every temporary system should get right."
+          "text": "We check these points before the first camera is installed."
         }
       },
       "items": [
@@ -412,7 +413,7 @@ export const data: EnvPageContent = {
         },
         {
           "title": "Weather resistance",
-          "text": "IP66-rated cameras for UAE heat, dust and wind."
+          "text": "IP66-rated cameras keep out dust and water, on mounts chosen for wind."
         },
         {
           "title": "Remote access",
@@ -440,8 +441,8 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "When temporary sites",
-            "need SIRA compliance"
+            "When Temporary Sites",
+            "Need SIRA Compliance"
           ],
           "chips": [
             "Jewelry & gemstone exhibitions",
@@ -450,7 +451,7 @@ export const data: EnvPageContent = {
             "Wireless only with SIRA approval"
           ],
           "text": {
-            "text": "Compliant CCTV must run for the whole event period. Other temporary sites may need approval depending on the risk."
+            "text": "The cameras must record from setup to the end of the event. We check whether your project needs approval during the site survey."
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
@@ -466,8 +467,8 @@ export const data: EnvPageContent = {
             "height": 84
           },
           "title": [
-            "Keep cameras",
-            "recording on site"
+            "Keep Cameras",
+            "Recording on Site"
           ],
           "text": {
             "text": "Dust, heat and moving work take their toll. We check, clean, repair and reposition cameras while your site is live, with 24/7 remote support."
@@ -495,13 +496,13 @@ export const data: EnvPageContent = {
       "columns": 3,
       "steps": [
         {
-          "title": "Site survey",
+          "title": "Site Survey",
           "text": {
             "text": "We walk the site, note power and connectivity, and agree on the zones that matter most."
           }
         },
         {
-          "title": "Camera plan & quote",
+          "title": "Camera Plan & Quote",
           "text": {
             "text": "A marked-up plan with camera positions, power options and recording, with an itemized price."
           }
@@ -509,23 +510,23 @@ export const data: EnvPageContent = {
         {
           "title": "Deployment",
           "text": {
-            "text": "Our SIRA-approved team installs pre-configured cameras, power and links."
+            "text": "Where SIRA approval is needed, we get the plan approved first. Our team then installs the cameras, power and links."
           }
         },
         {
-          "title": "Remote viewing & alerts",
+          "title": "Remote Viewing & Alerts",
           "text": {
             "text": "We set up live access, tamper alerts and cloud or local recording, and test every camera."
           }
         },
         {
-          "title": "Move & scale",
+          "title": "Move & Scale",
           "text": {
             "text": "As the project changes, we relocate, add or remove cameras."
           }
         },
         {
-          "title": "Removal at project end",
+          "title": "Removal at Project End",
           "text": {
             "text": "Equipment comes down when the site closes, and recordings are handed over."
           }
@@ -534,7 +535,7 @@ export const data: EnvPageContent = {
       "image": {
         "src": "/assets/images/cctv-temporary-site/event-site-temporary-cctv.webp",
         "alt": "Crowds walking between stalls at a night market event",
-        "caption": "Cameras that move with the site."
+        "caption": "Temporary CCTV for event entrances and crowds."
       },
       "panel": {
         "title": "Get a free temporary CCTV consultation",
@@ -552,8 +553,8 @@ export const data: EnvPageContent = {
           }
         ],
         "checklist": [
-          "Site walk & zone plan",
-          "Power & connectivity options",
+          "Site walk and zone plan",
+          "Power and connectivity options",
           "Cameras moved as you build",
           "24/7 remote support"
         ]
@@ -577,7 +578,7 @@ export const data: EnvPageContent = {
             "width": 88,
             "height": 68
           },
-          "title": "{years}+ years in UAE surveillance",
+          "title": "{years}+ Years in UAE Surveillance",
           "text": {
             "text": "Temporary systems designed by a team that has deployed CCTV across the UAE since 2013."
           }
@@ -588,7 +589,7 @@ export const data: EnvPageContent = {
             "width": 107,
             "height": 68
           },
-          "title": "SIRA-approved team",
+          "title": "SIRA-Approved Team",
           "text": {
             "text": "Compliant setups for exhibitions and other regulated temporary sites."
           }
@@ -599,7 +600,7 @@ export const data: EnvPageContent = {
             "width": 93,
             "height": 68
           },
-          "title": "Flexible & scalable",
+          "title": "Systems That Change with the Site",
           "text": {
             "text": "Modular systems with solar, battery or hybrid power that grow or shrink with the site."
           }
@@ -610,10 +611,37 @@ export const data: EnvPageContent = {
             "width": 92,
             "height": 68
           },
-          "title": "24/7 remote support",
+          "title": "24/7 Remote Support",
           "text": {
             "text": "Our team is available around the clock while your site is live."
           }
+        }
+      ]
+    },
+    {
+      "type": "partners",
+      "id": "ts-partners",
+      "head": {
+        "tag": "Technology partners",
+        "heading": "CCTV Brands\n We Work With",
+        "highlightLast": 3
+      },
+      "logos": [
+        {
+          "src": "/assets/images/cctv-solutions/partners/dahua.svg",
+          "alt": "Dahua"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-hanwha-vision.svg",
+          "alt": "Hanwha Vision"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/partner-axis.svg",
+          "alt": "Axis Communications"
+        },
+        {
+          "src": "/assets/images/cctv-solutions/partners/avigilon.svg",
+          "alt": "Avigilon"
         }
       ]
     },
@@ -622,8 +650,8 @@ export const data: EnvPageContent = {
       "id": "ts-related",
       "head": {
         "tag": "Related services",
-        "heading": "Related\n Services",
-        "highlightLast": 1,
+        "heading": "Permanent CCTV\n for Completed Sites",
+        "highlightLast": 3,
         "intro": {
           "text": "When the project ends, permanent CCTV often follows."
         }
@@ -632,14 +660,14 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-main1.jpg",
           "alt": "Technician fitting a dome CCTV camera",
-          "title": "All CCTV solutions",
+          "title": "All CCTV Solutions",
           "text": "Installation for every type of property in Dubai.",
           "href": "/cctv-solutions"
         },
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss20.jpg",
           "alt": "Outdoor bullet CCTV camera on a pole",
-          "title": "Outdoor & perimeter CCTV",
+          "title": "Outdoor & Perimeter CCTV",
           "text": "Permanent coverage for gates, parking and boundaries.",
           "href": "/outdoor-cctv-camera-setup-dubai"
         },
@@ -653,7 +681,7 @@ export const data: EnvPageContent = {
         {
           "image": "/assets/images/cctv-env/cctv-install-new-page-ss10.jpg",
           "alt": "Commercial office towers",
-          "title": "Commercial buildings",
+          "title": "Commercial Buildings",
           "text": "Permanent CCTV once the building is handed over.",
           "href": "/commercial-building-cctv-surveillance-system"
         }
@@ -662,8 +690,8 @@ export const data: EnvPageContent = {
   ],
   "faq": {
     "tag": "FAQs",
-    "heading": "Temporary Site CCTV\n Questions",
-    "highlightLast": 1,
+    "heading": "Frequently Asked Questions\n on Temporary Site CCTV",
+    "highlightLast": 4,
     "subhead": "",
     "contact": true,
     "faqData": [
@@ -677,7 +705,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "How fast can you deploy temporary CCTV in Dubai?",
-        "answer": "Quickly. We use pre-configured cameras with wireless links and solar or battery power, so there is no cabling to wait for. The exact timing depends on the size of the site and access, and we confirm it with your quote."
+        "answer": "It depends on the size of the site, access and the number of cameras. Solar or battery cameras with wireless links are the quickest to install because they need little cabling. Sites that need SIRA approval take longer. We confirm the dates in your quote."
       },
       {
         "question": "Which cameras are best for construction sites?",
@@ -702,7 +730,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "Do temporary cameras work in extreme weather?",
-        "answer": "Yes. Our outdoor cameras are IP66-rated for heat, dust and rain, with sturdy mounts for windy, exposed sites."
+        "answer": "Yes. We use IP66-rated cameras, which are sealed against dust and rain. For summer heat, we choose models with a suitable operating temperature, and we fix them on strong mounts at windy sites."
       },
       {
         "question": "Can temporary cameras work with our existing security systems?",
@@ -788,7 +816,7 @@ export const data: EnvPageContent = {
       ],
       "messageLabel": "Tell us about your site",
       "messagePlaceholder": "Construction site in Dubai South, 8 months, no grid power yet, 1 gate & material yard…",
-      "submitText": "Get a Free Consultation",
+      "submitText": "Submit request",
       "doneText": "Thanks. We have received your request and will be in touch shortly."
     }
   }
