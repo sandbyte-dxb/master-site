@@ -1,7 +1,7 @@
 import { portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: "ENTERPRISE IPTV SOLUTION PROVIDER · DUBAI & UAE · SINCE 2013",
+  tag: "ENTERPRISE IPTV SOLUTION PROVIDER · DUBAI & UAE",
   heading: "Enterprise \n IPTV Solutions in Dubai",
   highlightLast: 4,
   description: "GS IT designs, installs and supports enterprise IPTV systems for hotels, hospitals and marine properties in Dubai and across the UAE, centralizing live television, on-demand video and guest services.",
@@ -11,9 +11,9 @@ export const bannerData = {
   mobbanner: "/assets/images/iptvsolutions/mob-banner.jpeg",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "delivering technology across the UAE" },
-    { value: "4K-Ready", desc: "live TV and on-demand video" },
-    { value: 'H.265', desc: "compression for more channels per link" },
-    { value: "Licensed", desc: "feeds sourced via authorized distributors" }
+    { value: "IP-Based", desc: "Digital TV Setup" },
+    { value: 'Centralised', desc: "Content management" },
+    { value: "End-to-End", desc: "Deployment and support" }
   ],
   buttons: [
     {

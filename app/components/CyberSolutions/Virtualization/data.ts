@@ -11,7 +11,7 @@ export const virtualization: CyberSolutionContent = {
   slug: "virtualization",
   pageName: "Virtualization", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
-    tag: "Server & desktop virtualization · Dubai & UAE · Since 2013",
+    tag: "Server & desktop virtualization · Dubai & UAE",
     heading: "Virtualization Services\nin Dubai",
     highlightLast: 2,
     description:

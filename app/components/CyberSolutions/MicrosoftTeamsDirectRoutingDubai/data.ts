@@ -33,7 +33,7 @@ export const microsoftTeamsDirectRouting: CyberSolutionPage = {
   },
   hero: {
     
-    tag: "Unified Communications · Dubai & UAE · Since 2013",
+    tag: "Unified Communications · Dubai & UAE",
     heading: "Microsoft Teams Direct Routing\nin Dubai",
     highlightLast: 2,
     description:

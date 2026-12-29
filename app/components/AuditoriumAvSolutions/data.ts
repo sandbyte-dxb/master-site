@@ -1,7 +1,7 @@
 // Page content (moved from data.json). Tokens such as {years} or {clients_formatted} are filled in by fillPortfolio where the page uses it.
 const data = {
   bannerData: {
-    tag: "Audio Video System for Auditoriums · Dubai & UAE · Since 2013",
+    tag: "Audio Video System for Auditoriums · Dubai & UAE",
     heading: "Auditorium AV \n Solutions in Dubai",
     highlightLast: 3,
     description: "GS IT customizes auditorium audio visual solutions to match your venue's unique seating capacity and layout, so every seat hears clearly and sees the stage.",

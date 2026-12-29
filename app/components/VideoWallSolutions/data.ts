@@ -1,7 +1,7 @@
  import { portfolioData } from "../common/data";
 
 export const bannerData = {
-  tag: "VIDEO WALL DISPLAYS · DUBAI & UAE · SINCE 2013 ",
+  tag: "VIDEO WALL DISPLAYS · DUBAI & UAE ",
   heading: "Video Wall Solutions: \n Panels That Read as One Screen",
   highlightLast: 6,
   description: "GS IT delivers video wall solutions for indoor spaces and outdoor facades across the UAE, handling display sourcing, signal processing, and full installation under a single contract.",

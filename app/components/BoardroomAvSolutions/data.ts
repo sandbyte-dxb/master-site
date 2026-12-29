@@ -23,7 +23,7 @@ import {
 // are filled from the shared portfolio and contact data by fillPortfolio at the end of this file.
 
 const bannerData: BannerData = {
-  tag: "Boardroom AV Solutions · Dubai & UAE · Since 2013",
+  tag: "Boardroom AV Solutions · Dubai & UAE",
   heading: "Executive Boardroom AV \n Solutions in Dubai",
   highlightLast: 3,
   description: "Better board meetings start with a room where people hear clearly, read the content and join without delay. GS IT designs, programs and supports boardroom AV solutions across the UAE, with cabling, network and security coordinated through one point of contact.",
@@ -53,7 +53,7 @@ const bannerData: BannerData = {
     { value: "{years}+ Years", desc: "Delivering across the UAE" },
     { value: "One Panel", desc: "Unified audio, display & camera control" },
     { value: "Fully Managed", desc: "Design, programming & deployment" },
-    { value: "10 to 24+ Seats", desc: "Boardroom sizes covered" },
+    { value: "All Sizes", desc: "Boardrooms covered" },
   ],
 };
 
