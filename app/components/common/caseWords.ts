@@ -63,7 +63,7 @@ export const CASE_WORDS: string[] = [
   "Type-C", "PnP", "GB", "TB", "MB", "SIM", "TOPS", "ARM", "VPS",
 
   // Units (letters only; numbers stay with them: "5 GHz", "48 dB")
-  "GHz", "MHz", "kHz", "dB", "dBA", "dBi", "dBm", "kV", "kW", "mA", "mAh", "Hz", "VAC", "RH", "Wh",
+  "GHz", "MHz", "kHz", "dB", "dBA", "dBi", "dBm", "kV", "kW", "mA", "mAh", "Hz", "VAC", "RH", "Wh", "Gb/s",
 
   // Operating systems and software
   "macOS", "iOS", "iPadOS", "IOS", "ChromeOS", "webOS", "RoomOS", "CollabOS", "HarmonyOS", "VideoOS", "iPhone", "iPad",

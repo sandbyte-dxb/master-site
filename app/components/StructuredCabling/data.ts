@@ -1,4 +1,5 @@
- import { contactData, portfolioData } from "../common/data";
+ import { contactData, portfolioData, portfolioFormatted } from "../common/data";
+import type { ContactSectionData } from "../CablingServicePage/types";
 
 export const bannerData = {
   tag: `Certification-Tested Cabling · Dubai, UAE · ${portfolioData.years}+ Years`,
@@ -9,22 +10,24 @@ export const bannerData = {
     "GS IT equips UAE offices, industrial warehouses and commercial spaces with Cat6, Cat6A and fiber optic network infrastructure through initial design, installation, testing and documentation.",
   backgroundImage: "/assets/images/structured-cabling/banner.jpeg",
   mobbanner: "/assets/images/structured-cabling/mob-banner.jpeg",
-  mobbannerAlt: "Engineer in a hard hat and safety glasses checking a wired equipment cabinet with a tablet",
-   bullets: ["Standards-based designs", "Documented handover", "Dubai & UAE projects"],
+  backgroundImageAlt: "Engineer in a hard hat and safety glasses checking a wired equipment cabinet with a tablet",
+   bullets: ["Standards-based designs", "Free site survey", "Dubai & UAE projects"],
   buttons: [
     {
-      text: "Book a free space survey",
+      text: "Our cabling solutions",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "#contact",
+      href: "#cabling-types", // "Cabling Types We Provide" section
+      hideUrl: true,
     },
     {
-      text: "Compare cable types",
+      text: "Book a site survey",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "#cable-types",
+      href: "#contact", // the form in the closing section
+      hideUrl: true,
     },
   ],
 };   
@@ -78,16 +81,16 @@ export const servicesProvideData = {
 // "When to upgrade your cabling", shown after "Complete Structured Cabling Services" (common NumberedReasons)
 export const upgradeMilestonesData = {
   tag: "When to Upgrade Your Cabling",
-  heading: "Built for Every\n Business Milestone",
-  highlightLast: 2,
+  heading: "Cabling for Moves,\n Growth & Repairs",
+  highlightLast: 3,
   subhead:
     "A properly planned cabling system prevents rework and makes future changes easier. We help businesses build the right foundation before ceilings close, equipment moves or teams grow.",
-  button: { text: "Discuss your project", href: "#contact" },
+  button: { text: "Discuss your project", href: "#contact", hideUrl: true },
   items: [
     { title: "New Office or Facility", text: "Install network points, racks and backbone connections before move-in." },
     { title: "Office Relocation or Expansion", text: "Extend and reorganize cabling for new desks, rooms and floors." },
     { title: "Slow or Unreliable Connections", text: "Find faults in terminations, links, patching and aging cable." },
-    { title: "Higher Bandwidth Needs", text: "Assess Cat6A upgrades or fiber for 10G uplinks, newer access points and higher-power PoE." },
+    { title: "Higher Bandwidth Needs", text: "Assess Cat6A for newer access points and higher-power PoE, and fiber for 10G uplinks." },
     { title: "More CCTV, Wi-Fi or Access Control", text: "Add planned Ethernet drops for connected building systems." },
     { title: "Network Room Clean-Up", text: "Re-label, re-patch and document busy racks for easier support." },
   ],
@@ -105,15 +108,15 @@ export const cableChoiceData = {
     {
       label: "Cat6",
       title: "Cat6 Network Cabling",
-      badge: "Everyday desks",
+      badge: "1 Gb/s devices",
       text: "Copper cabling rated to 250 MHz that suits devices needing up to 1 Gb/s. The TDRA Buildings Telecommunications Network Specifications Manual (V3.0) sets Cat6 as the minimum for building cabling in new developments, with Cat6A as an option.",
       stats: [
         { label: "Typical capability", value: "1 Gb/s to 100 m" },
-        { label: "Common application", value: "Desks, phones, printers" },
+        { label: "Common application", value: "Phones, printers, existing desks" },
       ],
       bestFit: {
         label: "Best fit",
-        text: "Workstations, IP phones, printers and cameras that do not need 10 Gb/s at the outlet. 10 Gb/s over Cat6 reaches only about 37–55 m, depending on alien crosstalk.",
+        text: "IP phones, printers, fixed cameras and existing desks that run at 1 Gb/s. 10 Gb/s over Cat6 reaches only about 37–55 m, depending on alien crosstalk.",
       },
     },
     {
@@ -152,11 +155,11 @@ export const cableChoiceData = {
 // "Quality you can verify" with an example test report card, shown after the cable choice tabs (common ReportCardSection)
 export const qualityVerifyData = {
   tag: "Quality You Can Verify",
-  heading: "Installed Right.\n Tested to Perform.",
+  heading: "How We Test\n Every Cabling Link",
   highlightLast: 3,
   subhead:
     "Connectivity alone does not prove a link meets its category standards. Certification testing checks installed links against specified technical benchmarks, such as Cat6A permanent link limits, and confirms pass or fail status. GS IT conducts required performance testing and provides full documentation for future troubleshooting and expansion.",
-  checks: ["Copper link certification", "Fiber loss / OTDR testing", "Data point & port labeling", "As-built handover records"],
+  checks: ["Copper link certification", "Fiber loss / OTDR testing", "Data point and port labeling", "Measured results for each link"],
   report: {
     title: "Copper Cabling Test Report",
     subtitle: "Example layout · Cat6A permanent link",
@@ -173,10 +176,10 @@ export const qualityVerifyData = {
 
 // "Project handover" documents and warranty, shown after "Quality you can verify" (common IconCardsFeatured)
 export const handoverData = {
-  tag: "Project Handover",
+  tag: "What You Receive",
   heading: "Structured Cabling\n Testing & Project Handover",
   highlightLast: 4,
-  subheading: "Every connection tested. Every port documented.",
+  subheading: "Records you can use long after the installation.",
   description:
     "GS IT provides testing, labeling and documentation at handover, so your IT team can identify connections, troubleshoot issues and plan future network expansion with confidence.",
   cards: [
@@ -203,8 +206,8 @@ export const whyChooseData = {
     "GS IT, a brand of Global Surf IT Infrastructure, brings together cabling, switching and routing, Wi-Fi, CCTV, access control and AV expertise. That means fewer coordination gaps between your network infrastructure and the systems it needs to serve.",
   stats: [
     { value: "1,000+", label: "Structured cabling projects" },
-    { value: "150+", label: "Fiber optic projects" },
-    { value: "300+", label: "Network & server rooms" },
+    { value: "100+", label: "Certified engineers" },
+    { value: `${portfolioFormatted.clients}+`, label: "UAE clients" }, // 1,500+, the site-wide client count
   ],
   items: [
     { icon: "Workflow", title: "Integrated Expertise", text: "Network, wireless, security and AV infrastructure planned together." },
@@ -220,11 +223,11 @@ export const pricingFactorsData = {
   heading: "What Affects\n Structured Cabling Cost in Dubai?",
   highlightLast: 5,
   subhead: "Accurate cabling estimates depend on the overall network requirements and scale of your business in the UAE.",
-  button: { text: "Request an itemized BOQ", href: "#contact" },
+  button: { text: "Request an itemized BOQ", href: "#contact", hideUrl: true },
   dividers: true,
   items: [
-    { icon: "Building2", title: "Number of Data Points", text: "How many workstations and devices need wired connections?" },
-    { icon: "Cable", title: "Cabling Type", text: "Cat6, Cat6A and fiber materials have different specifications." },
+    { icon: "Building2", title: "Number of Data Points", text: "More workstations and devices mean more cable, outlets and labor." },
+    { icon: "Cable", title: "Cabling Type", text: "Cat6, Cat6A and fiber differ in material, termination and testing costs." },
     { icon: "Route", title: "Site & Cable Routes", text: "Distances, containment, access conditions and installation complexity." },
     { icon: "Radio", title: "Testing & Handover", text: "Certification scope, documentation and warranty requirements." },
   ],
@@ -238,7 +241,7 @@ export const cablingTypesData = {
   heading: "Structured Cabling\n for Every Requirement",
   highlightLast: 3,
   subhead:
-    "Find your project by the building, the system you are connecting or the work needed on existing cabling. The same standards, testing and documentation apply to all of them.",
+    "Find your project by the building, the system you are connecting or the work needed on existing cabling. We follow the applicable installation standards, testing procedures and documentation requirements for each cabling system.",
   groups: [
     {
       title: "By Building",
@@ -259,30 +262,46 @@ export const cablingTypesData = {
       ],
     },
     {
-      title: "Fiber and existing cabling",
+      title: "Fiber & Existing Cabling",
       cards: [
-        { image: `${SC_IMG}/opticfibresplicing.jpeg`, alt: "Ethernet patch cables beside glowing fiber optic strands",href:"/optic-fiber-splicing", title: "Optic Fiber Splicing", text: "Fusion splicing, termination and loss testing" },
+        { image: `${SC_IMG}/opticfibresplicing.jpeg`, alt: "Ethernet patch cables beside glowing fiber optic strands",href:"/optic-fiber-splicing", title: "Fiber Optic Splicing", text: "Fusion splicing, termination and loss testing" },
         { image: `${SC_IMG}/cable-rearrangement-repair.jpeg`, alt: "Technician holding a bundle of labeled cables at a rack",href:"/cable-rearrangement-issue-fixing-and-maintenance", title: "Cable Rearrangement & Repair", text: "Fault fixing, re-labeling and rack tidy-ups" },
       ],
     },
   ],
 };
 
-// Closing CTA banner (common FooterCta). Index wraps it in id="contact", the target of the "#contact" buttons on this page.
-export const ctaBannerData = {
-  backgroundImage: `${SC_IMG}/ctabanner.jpeg`,
-  mobbanner: `${SC_IMG}/mob-ctabanner.jpeg`,
+// Closing section with the site survey form (CablingServicePage ContactSection, as on /office-cabling), in place of the CTA banner.
+// Index wraps it in id="contact", the target of the "#contact" buttons on this page (banner, upgrade, pricing).
+// The ending text, points and phone number are the ones the CTA banner had; the form replaces its "Request a site survey" button.
+export const contactSectionData: ContactSectionData = {
+  image: `${SC_IMG}/ctabanner.jpeg`,
+  mobileImage: `${SC_IMG}/mob-ctabanner.jpeg`, // phones: the photo alone (patch cables), shown 340px tall above the copy
+  imageAlt: "", // decorative, as in the CTA banner
   tag: "Planning a Structured Cabling Project?",
   heading: "Plan the Cabling Once & Build\n Everything Else on It.",
   highlightLast: 10,
   description:
     "Send us your floor plan or describe the space. A GS IT engineer will survey it, count the points and send an itemized BOQ within 48 hours of the survey.",
   points: ["Floor plan or floor area", "Desks, rooms and devices", "Wi-Fi, CCTV and access-control needs", "Fit-out timeline"],
-  cta: "Request a site survey",
-  ctaHref: "/contact-it-services-dubai",
-  secondaryCta: contactData.phone,
-  secondaryCtaHref: contactData.phoneHref,
-  secondaryIcon: "Phone",
+  steps: [],
+  phone: contactData.phone,
+  phoneHref: contactData.phoneHref,
+  // Form wording approved by the user (the sheet gives none)
+  formTitle: "Request a site survey",
+  formFields: [
+    { label: "Name*", type: "text" },
+    { label: "Company", type: "text" },
+    { label: "Phone*", type: "tel" },
+    { label: "Email*", type: "email" },
+  ],
+  messageLabel: "Tell us more",
+  messagePlaceholder: "Floor area, desks and devices, Wi-Fi, CCTV and access-control needs, fit-out timeline",
+  tallMessageOnPhones: true, // the placeholder runs to three lines on phones
+  uploadLabel: "Floor plan",
+  emptyFileText: "No file chosen",
+  uploadButtonText: "Upload file",
+  submitText: "Request a site survey",
 };
 
 // "Cabling & test brands" logos, shown after "Project pricing" (common PartnersSlider / TechPartners)
@@ -302,8 +321,8 @@ export const logoData = [
 // FAQs (restored from the live page; the FAQPage schema is built from these), shown above the closing CTA banner
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Frequently Asked Questions ",
-  highlightLast:3,
+  heading: "Frequently Asked Questions\n on Structured Cabling Services",
+  highlightLast: 4,
   faqData: [
   {
     question: "What is structured cabling?",
@@ -331,12 +350,12 @@ export const faqHeaderData = {
   },
   {
     question: "Do we still need structured cabling if we use Wi-Fi?",
-    answer: "Yes. Every Wi-Fi access point connects to the network through a cable that also powers it with PoE, and so do IP phones, CCTV cameras, door controllers and meeting-room equipment. Wired links remain the fastest and most reliable option for desks, printers and servers. Good Wi-Fi depends on well-placed, well-tested cabling.",
-    links: [{ text: "Wi-Fi access point", href: "/wifi-cabling" }],
+    answer: "Yes. Most office Wi-Fi access points connect to the network through a cable that also carries PoE power, and so do many IP phones, CCTV cameras and door controllers. Wired links remain the fastest and most reliable option for desks, printers, servers and meeting-room equipment. Good Wi-Fi depends on well-placed, well-tested cabling.",
+    links: [{ text: "Wi-Fi access points", href: "/wifi-cabling" }],
   },
   {
     question: "Will cabling work disrupt our office?",
-    answer: "GS IT phases cabling in occupied offices and can work after hours or on weekends. Engineers use trunking and cable management, protect work areas and tidy up after each session, so teams keep working while new points are added or old cabling is replaced.",
+    answer: "There is usually some disruption, but it can be kept small. GS IT works in phases in occupied offices and can schedule the work after hours or on weekends. Engineers protect the work area and clean it after each session, and your team can keep working in the other areas.",
   },
   {
     question: "Can GS IT audit or upgrade our existing cabling?",

@@ -5,10 +5,9 @@ interface WifiPoePlanningData {
   header: SectionHeaderData;
   steps: readonly { chip: string; title: string; description: string }[];
   before: { label: string; text: string };
-  note: { title: string; description: string };
 }
 
-/** "Plan Power and Cable Pathways Before Installation" — 3 linked PoE checks + notes. */
+/** "Plan Power & Cable Pathways Before Installation" — 3 linked PoE checks + the "Before installation" line. */
 export default function WifiPoePlanning({ data }: { data: WifiPoePlanningData }) {
   const last = data.steps.length - 1;
 
@@ -40,16 +39,10 @@ export default function WifiPoePlanning({ data }: { data: WifiPoePlanningData })
           ))}
         </ol>
 
-        <div className="mt-9 flex flex-col gap-6 lg:mt-[66px]">
-          <p className="flex flex-col gap-1 border-t border-[#D3D3D3] pt-4 text-18 text-paragraph lg:flex-row lg:gap-4">
-            <span className="shrink-0 text-primary">{data.before.label}</span>
-            <span>{data.before.text}</span>
-          </p>
-          <div className="flex flex-col gap-3 rounded-2xl bg-[#F5F9FC] p-6">
-            <h3 className="text-24-medium text-primary">{data.note.title}</h3>
-            <p className="text-18 text-paragraph">{data.note.description}</p>
-          </div>
-        </div>
+        <p className="mt-9 flex flex-col gap-1 border-t border-[#D3D3D3] pt-4 text-18 text-paragraph lg:mt-[66px] lg:flex-row lg:gap-4">
+          <span className="shrink-0 text-primary">{data.before.label}</span>
+          <span>{data.before.text}</span>
+        </p>
       </div>
     </section>
   );
