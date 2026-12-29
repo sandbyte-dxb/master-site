@@ -9,11 +9,13 @@ import Pricing from "@/app/components/CablingServicePage/Sections/Pricing";
 import RelatedServices from "@/app/components/CablingServicePage/Sections/RelatedServices";
 import ContactSection from "@/app/components/CablingServicePage/Sections/ContactSection";
 
-import { TrustedbyData, cablingTestimonialsData } from "../../common/data";
+import { TrustedbyData, cablingTestimonialsData, cablingPartnersHeader } from "../../common/data";
 
 import CablingOverview from "../../CablingServicePage/Sections/CablingOverview";
 import CablingStandards from "../../CablingServicePage/Sections/CablingStandards";
 import Testimonials from "@/app/components/common/Testimonials";
+import TechPartners from "@/app/components/common/PartnersSlider";
+import { logoData } from "@/app/components/StructuredCabling/data";
 import OfficeFitoutSection from "./section/fitout";
 import OfficePlanningSection from "./section/planning";
 import { officeCablingData } from "./data";
@@ -45,6 +47,7 @@ export default function OfficeCabling() {
       <CablingHandover data={data.handover} />
       <Pricing data={data.pricing} />
       <Testimonials data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />
+      <TechPartners headerData={cablingPartnersHeader} variant={"subtitle"} logo={logoData} />
       <RelatedServices data={data.relatedServices} loop={false} />
       <FaqSection {...data.faq} />
       <ContactSection data={data.contact} mobileImageHeight={340} />
