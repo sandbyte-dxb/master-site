@@ -10,9 +10,11 @@ import ExistingSystemIssues from "@/app/components/CablingServicePage/Sections/E
 import CablingProcessTimeline from "@/app/components/CablingServicePage/Sections/CablingProcessTimeline";
 import RelatedServicesMap from "@/app/components/CablingServicePage/Sections/RelatedServicesMap";
 import Testimonials from "@/app/components/common/Testimonials";
+import TechPartners from "@/app/components/common/PartnersSlider";
+import { logoData } from "@/app/components/StructuredCabling/data";
 import ContactSection from "@/app/components/CablingServicePage/Sections/ContactSection";
 import MeetingRoomLayout from "./section/MeetingRoomLayout";
-import { TrustedbyData, testimonialsData } from "../../common/data";
+import { TrustedbyData, testimonialsData, cablingPartnersHeader } from "../../common/data";
 import { audioVideoCablingData as data } from "./data";
 
 export default function AudioVideoCabling() {
@@ -46,6 +48,7 @@ export default function AudioVideoCabling() {
       <Pricing data={data.pricing} />
       <RelatedServicesMap data={data.relatedServices} />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+      <TechPartners headerData={cablingPartnersHeader} variant={"subtitle"} logo={logoData} />
       <FaqSection {...data.faq} />
       <ContactSection data={data.contact} mobileImageHeight={340} />
     </>
