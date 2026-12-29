@@ -36,6 +36,7 @@ export const aiVideoAnalyticsAnpr: ElvPage = {
         "GS IT surveys your camera positions and use cases, selects edge cameras or server-based analytics, and sets up rules, zones and plate lists. After optimizing detection with your security team, we link alerts to your control room and access control system. The tested settings are documented for handover.",
       ],
       image: { src: `${IMG}/ai-overview.webp`, alt: "AI video analytics detecting vehicles on a busy road at dusk", width: 1114, height: 627 },
+      fullImage: true, // phones and tablets: the whole photo, uncropped
     },
     {
       id: "risks",

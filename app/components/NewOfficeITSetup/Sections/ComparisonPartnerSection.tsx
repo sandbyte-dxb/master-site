@@ -50,7 +50,7 @@ const ROW = "flex w-max md:grid md:w-full md:grid-cols-[22fr_42fr_36fr]";
 const COL1 =
   "sticky left-0 z-10 w-[40cqw] min-w-[152px] shrink-0 bg-white  md:static md:w-auto md:min-w-0 md:shadow-none ";
 const COL2 = "w-[46cqw] shrink-0 md:w-auto";
-const COL3 = "w-[72cqw] shrink-0 md:w-auto shadow-[-18px_13px_24px_2px_#4545453d]";
+const COL3 = "w-[55cqw] shrink-0 md:w-auto shadow-[-3px_0px_11px_2px_#4545453d]";
 
 export default function ComparisonPartnerSection({
   data,
@@ -115,10 +115,10 @@ export default function ComparisonPartnerSection({
                 </div>
 
                 <div
-                  className={`${COL3} flex items-center gap-3 border-b border-[#2D50BE] bg-[#1239AA] px-4 py-4   text-white md:px-6  text-18 ${
+                  className={`${COL3}  flex flex-col  md:flex-row  md:items-center gap-3 border-b border-[#2D50BE] bg-[#1239AA] px-4 py-4   text-white md:px-6  text-18 ${
                     isLast
-                      ? "rounded-b-2xl shadow-[-18px_13px_24px_2px_#4545453d]"
-                      : " shadow-[-18px_13px_24px_2px_#4545453d]"
+                      ? "rounded-b-2xl shadow-[-3px_0px_11px_2px_#4545453d]"
+                      : " shadow-[-3px_0px_11px_2px_#4545453d]"
                   }`}
                 >
                   <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#B2DFC366] md:h-6 md:w-6">

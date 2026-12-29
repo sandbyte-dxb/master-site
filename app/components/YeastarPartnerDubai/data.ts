@@ -395,7 +395,7 @@ export const amcData = {
   icon: "ShieldCheck",
   tag: "After handover",
   strong: "Want continued support for your Yeastar system?",
-  text: "An AMC from GS IT covers firmware updates, help with user queries, fault resolution and a 10-minute remote response on critical issues.",
+  text: "An AMC from GS IT covers firmware updates, help with user queries, fault resolution and a 0–10 minute remote response on all priorities.",
 };
 
 export const whyData = {
@@ -471,7 +471,7 @@ export const faqHeaderData = {
     {
       question: "Is an Annual Maintenance Contract required?",
       answer:
-        "An AMC is optional. Clients who choose one get firmware updates, help with user questions, fault resolution and a 10-minute remote response on critical issues. Without an AMC, we still track your licence and warranty dates, remind you before they expire and handle renewals.",
+        "An AMC is optional. Clients who choose one get firmware updates, help with user questions, fault resolution and a 0–10 minute remote response on all priorities. Without an AMC, we still track your licence and warranty dates, remind you before they expire and handle renewals.",
     },
   ],
 };

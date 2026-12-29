@@ -238,7 +238,7 @@ export const page: MicrosoftPageContent = {
         heading: "Rolled out in stages\nyour team can absorb",
         highlightLast: 4,
         subhead:
-          "Security changes how people work, so new agents are piloted with a small group before they reach everyone. Clients on a GS IT AMC contract get a 10-minute remote response on critical issues.",
+          "Security changes how people work, so new agents are piloted with a small group before they reach everyone. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
         data: [
           { title: "Check", text: "Licenses, Defender roles and which security products are live." },
           { title: "Estimate", text: "Expected usage and a monthly budget, agreed before anything runs." },

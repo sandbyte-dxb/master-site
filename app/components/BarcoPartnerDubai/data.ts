@@ -161,7 +161,7 @@ export const servicesData = {
     { icon: "ShieldCheck", title: "Genuine Barco Supply", description: "Units come through Barco's official channel with full warranty." },
     { icon: "Monitor", title: "Room AV Integration", description: "We connect ClickShare to most room displays, cameras and audio." },
     { icon: "Network", title: "Network & Security Setup", description: "Our IT team sets up network access, security and guest sharing." },
-    { icon: "Headset", title: "Customized Support Plans", description: "AMC plans with firmware updates and a 10-minute remote response on critical issues." },
+    { icon: "Headset", title: "Customized Support Plans", description: "AMC plans with firmware updates and a 0–10 minute remote response on all priorities." },
   ],
 };
 
@@ -292,7 +292,7 @@ export const faqHeaderData = {
     {
       question: "Do you support ClickShare after installation?",
       answer:
-        "Yes, through an optional Annual Maintenance Contract (AMC). It covers firmware updates, user queries and fault resolution, with a 10-minute remote response on critical issues.",
+        "Yes, through an optional Annual Maintenance Contract (AMC). It covers firmware updates, user queries and fault resolution, with a 0–10 minute remote response on all priorities.",
     },
   ],
 };

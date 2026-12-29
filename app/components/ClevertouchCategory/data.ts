@@ -234,7 +234,7 @@ export const faqHeaderData = {
     {
       question: "Do you offer support after installation?",
       answer:
-        "Yes, through an optional Annual Maintenance Contract. AMC covers firmware updates, user queries and fault resolution. AMC clients also receive a 10-minute remote response on critical issues.",
+        "Yes, through an optional Annual Maintenance Contract. AMC covers firmware updates, user queries and fault resolution. AMC clients also receive a 0–10 minute remote response on all priorities.",
     },
   ],
 };
