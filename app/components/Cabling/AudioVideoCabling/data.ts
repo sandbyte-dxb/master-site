@@ -200,7 +200,7 @@ const meetingRoomLayout = {
     heading: "Planned Behind the Wall,\nUnder the Floor & Above the Ceiling",
     highlightLast: 7,
     subhead:
-      "A video meeting room needs cabling in three places. Select one to see what goes in and where it runs.",
+      "The display, speakers and table each need their own cable routes. Select an area to see what goes in and where it runs.",
   } satisfies SectionHeaderData,
   figureTitle: "Illustrative meeting room",
   figureSubtitle: "Front view · cable routes",

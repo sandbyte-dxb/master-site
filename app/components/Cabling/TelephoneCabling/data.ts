@@ -120,7 +120,7 @@ const services = {
     heading: "Telephone Cabling Services\n From the Line to Every Desk",
     highlightLast: 6,
     subhead:
-      "Six cabling services that cover every phone and line in the office, quoted as one itemized scope alongside your data cabling.",
+      "We install new phone cabling and update existing lines. It can be quoted together with your data cabling.",
   } satisfies SectionHeaderData,
   services: [
     {
@@ -282,7 +282,7 @@ const whenToCall = {
     heading: "New Office or\n New Phone System?",
     highlightLast: 3,
     subhead:
-      "Telephone cabling work usually starts with one of these six moments. Tell us which one applies and we will plan the cabling around it.",
+      "New phone cabling is usually needed for a move, a system change or a growing team. Tell us your plan and we will suggest the right cabling.",
   } satisfies SectionHeaderData,
   items: [
     {
@@ -414,7 +414,7 @@ const pricing: PricingSectionData = {
     heading: "What Affects the Cost\n of Telephone Cabling?",
     highlightLast: 3,
     subhead:
-      "Send your floor plan and phone list and we will price each of these four items separately, so the quote shows exactly what you are paying for.",
+      "Send us your floor plan and phone list. The quote lists phones, equipment, analog lines and labor separately.",
   },
   factors: [
     [

@@ -212,7 +212,7 @@ const situations = {
     heading: "Common Reasons\nfor New Wi-Fi Cabling",
     highlightLast: 4,
     subhead:
-      "Most Wi-Fi cabling projects start with one of these six situations. If one of them sounds like yours, we can survey the site and give you a plan.",
+      "Most projects start with a move, weak signal or an upgrade to newer access points. We can survey your site and prepare a cabling plan.",
   } satisfies SectionHeaderData,
   actionLabel: "What we do:",
   items: [

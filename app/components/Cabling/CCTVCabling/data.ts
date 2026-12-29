@@ -119,7 +119,7 @@ const services = {
     heading: "CCTV Cabling Services\n From Camera to Recorder",
     highlightLast: 4,
     subhead:
-      "Six cabling services that cover every camera run on site, from the cable at the camera to its termination at the rack, quoted as one itemized scope.",
+      "We cable new camera systems and repair or extend existing ones. Your quote lists each part of the work separately.",
   } satisfies SectionHeaderData,
   services: [
     {
