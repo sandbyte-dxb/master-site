@@ -24,7 +24,7 @@ export const cctvCablingAssets = {
   cableBySystem: {
     ipCameras: `${assetRoot}/ip-cameras.jpg`,
     fibreLinks: `${assetRoot}/fibre-links.jpg`,
-    analogueCoax: `${assetRoot}/analogue-hd-over-coax.jpg`,
+    analogueCoax: `${assetRoot}/coax-cables-bnc-connectors.webp`,
   },
   relatedServices: `${assetRoot}/related-services-cctv-cabling-clean.png`,
   contact: `${assetRoot}/cctv-cabling-request-desktop.webp`,
