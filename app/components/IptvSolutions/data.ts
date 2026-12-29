@@ -2,8 +2,8 @@ import { portfolioData } from "../common/data";
 
 export const bannerData = {
   tag: "ENTERPRISE IPTV SOLUTION PROVIDER · DUBAI & UAE",
-  heading: "Enterprise \n IPTV Solutions in Dubai",
-  highlightLast: 4,
+  heading: "IPTV for  \n Business in Dubai",
+  highlightLast:3,
   description: "GS IT designs, installs and supports enterprise IPTV systems for hotels, hospitals and marine properties in Dubai and across the UAE, centralizing live television, on-demand video and guest services.",
   backgroundImage: "/assets/images/iptvsolutions/iptv-dubai-banner.jpeg",
   // One alt for every screen size; also the share image alt (seo.ts)
