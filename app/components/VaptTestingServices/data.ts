@@ -1,4 +1,5 @@
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
+import { portfolioData } from "@/app/components/common/data";
 import type { CyberPageData } from "@/app/components/CyberServices/types";
 
 // Page content for /vapt-testing-services. Head tags and JSON-LD are in ./seo.ts.
@@ -17,22 +18,28 @@ const data = fillPortfolio<CyberPageData>({
     mobbannerAlt: "Security assessment dashboard with risk alerts beside a shield and magnifying glass",
     buttons: [
       {
-        text: "Discuss Your Requirements",
+        text: "View testing options",
         icon: "ArrowRight",
         bgButton: "bg-primary",
         dark: true,
-        href: "#vp-quote",
+        href: "#vp-services",
         hideUrl: true,
       },
       {
-        text: "Call {phone}",
+        text: "Book a consultation",
         icon: "ArrowRight",
         bgButton: "bg-white",
         dark: false,
-        href: "{phone_href}",
+        href: "#vp-quote",
+        hideUrl: true,
       },
     ],
-    points: [],
+    points: [
+      { value: `${portfolioData.years}+`, desc: "Years securing UAE businesses" },
+      { value: "Specialist", desc: "Third-party VAPT delivery" },
+      { value: "Authorized", desc: "Testing under written approval" },
+      { value: "Risk-rated", desc: "Findings to guide your fixes" },
+    ],
   },
   sections: [
     {
@@ -45,19 +52,19 @@ const data = fillPortfolio<CyberPageData>({
       },
       type: "overview",
       paragraphs: [
-        "A vulnerability assessment identifies and prioritizes known security weaknesses. Penetration testing goes further by testing selected weaknesses under controlled conditions through an authorized engagement to understand their potential impact.",
+        "A vulnerability assessment finds and ranks known security weaknesses. Penetration testing is a controlled, authorized attempt to exploit selected weaknesses, showing the damage a real attack could cause. It can also uncover weaknesses that a vulnerability assessment does not detect.",
       ],
       list: [
         {
           n: "01",
           kicker: "GS IT’s role",
-          title: "Clear requirements. Suitable specialist providers.",
+          title: "Clear Requirements & Suitable Providers",
           text: "GS IT helps businesses understand their testing requirements, define the assessment scope and explore suitable specialist providers for delivery.",
         },
       ],
       callout: {
         strong: "Important:",
-        text: "GS IT does not conduct VAPT testing in-house. Testing is delivered by a selected third-party provider under a separately agreed engagement.",
+        text: "GS IT does not conduct VAPT in-house. Testing is delivered by a selected third-party provider under a separately agreed engagement.",
       },
       image: {
         src: "/assets/images/cybersecurity/security-pages/vapt-hero-pen-tester.webp",
@@ -70,8 +77,8 @@ const data = fillPortfolio<CyberPageData>({
       id: "vp-risks",
       head: {
         tag: "Business risks",
-        heading: "What Can Unidentified Security\nWeaknesses Put at Risk?",
-        highlightLast: 4,
+        heading: "Common Weak Points\nin Business Security",
+        highlightLast: 3,
         subhead: "Without a defined assessment, security gaps can remain hidden across the systems your business depends on.",
       },
       type: "cards",
@@ -79,22 +86,32 @@ const data = fillPortfolio<CyberPageData>({
         {
           icon: "<rect x=\"9\" y=\"2\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"2\" y=\"17\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"16\" y=\"17\" width=\"6\" height=\"5\" rx=\"1\"/><path d=\"M12 7v5M5 17v-3h14v3\"/>",
           title: "Exposed Network Services",
-          text: "Internet-facing systems and internal network components may contain weaknesses that are not visible without a defined security assessment.",
+          text: "Internet-facing and internal systems may contain flaws that routine checks miss.",
         },
         {
           icon: "<path d=\"M8 8l-5 4 5 4M16 8l5 4-5 4M14 4l-4 16\"/>",
           title: "Application Security Gaps",
-          text: "Web applications, mobile apps and APIs may contain weaknesses affecting authentication, access control and data handling.",
+          text: "Weak login or access controls can expose web, mobile and API data.",
         },
         {
           icon: "<path d=\"M5 21V4M5 4h11l-2 4 2 4H5\"/>",
           title: "Unclear Security Priorities",
-          text: "Without validated findings and risk ratings, teams may struggle to identify which security issues need attention first.",
+          text: "Without risk ratings, teams may not know which security issues to fix first.",
         },
         {
           icon: "<path d=\"M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z\"/><path d=\"M14 3v6h6M8 13h8M8 17h5\"/>",
           title: "Limited Testing Evidence",
-          text: "Organizations may lack documented findings and technical evidence to support security reviews and improvement decisions.",
+          text: "Security reviews may lack documented findings and technical evidence.",
+        },
+        {
+          icon: "<path d=\"M20 11a8 8 0 0 0-14.3-4.9L3 9M3 4v5h5M4 13a8 8 0 0 0 14.3 4.9L21 15M21 20v-5h-5\"/>",
+          title: "Untested System Changes",
+          text: "New systems, updates and integrations can introduce weaknesses after a review.",
+        },
+        {
+          icon: "<circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 20a6.5 6.5 0 0 1 13 0M16 11h6M19 8l3 3-3 3\"/>",
+          title: "Third-Party Access",
+          text: "Compromised vendor or partner accounts can expose your network.",
         },
       ],
     },
@@ -117,7 +134,7 @@ const data = fillPortfolio<CyberPageData>({
         {
           icon: "<path d=\"M8 8l-5 4 5 4M16 8l5 4-5 4M14 4l-4 16\"/>",
           title: "Web Application Penetration Testing",
-          text: "Test web applications for weaknesses involving authentication, access control, input validation and application security.",
+          text: "Test web applications for weaknesses involving authentication, access control, input validation and session management.",
         },
         {
           icon: "<rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2\"/><path d=\"M11 18h2\"/>",
@@ -156,14 +173,14 @@ const data = fillPortfolio<CyberPageData>({
           dark: false,
           label: "Inside the network",
           title: "Internal",
-          muted: "testing",
+          muted: "Testing",
           text: "Examines selected systems and network components from within the organization’s network.",
         },
         {
           dark: true,
           label: "Internet-facing",
           title: "External",
-          muted: "testing",
+          muted: "Testing",
           text: "Evaluates approved internet-facing systems, services and network assets.",
         },
       ],
@@ -180,28 +197,28 @@ const data = fillPortfolio<CyberPageData>({
       items: [
         {
           number: "01",
-          title: "Scope definition",
+          title: "Scope Definition",
           description: "Identify the systems, networks, applications and assets to be assessed.",
         },
         {
           number: "02",
           title: "Authorization",
-          description: "Agree on permissions, methods, timelines, limitations and escalation contacts.",
+          description: "Agree on permissions, methods, timelines, limitations and escalation contacts with the selected provider.",
         },
         {
           number: "03",
-          title: "Security testing",
-          description: "The selected specialist provider conducts the agreed assessment and testing.",
+          title: "Security Testing",
+          description: "The provider conducts the agreed assessment and testing.",
         },
         {
           number: "04",
-          title: "Findings & reporting",
+          title: "Findings & Reporting",
           description: "Review validated findings, technical evidence, severity and potential business impact.",
         },
         {
           number: "05",
-          title: "Recommendations",
-          description: "Receive corrective actions and arrange optional retesting where agreed.",
+          title: "Remediation & Retesting",
+          description: "Plan corrective actions from the report and arrange optional retesting where agreed.",
         },
       ],
     },
@@ -213,27 +230,27 @@ const data = fillPortfolio<CyberPageData>({
         highlightLast: 2,
         subhead: "A VAPT report helps your organization understand identified security weaknesses and determine which actions should be prioritized.",
       },
-      note: "Report format and deliverables vary by provider and the agreed engagement scope.",
+      note: "Report format and deliverables vary by provider and agreed scope.",
       type: "numbered",
       items: [
         {
-          title: "Executive summary",
+          title: "Executive Summary",
           text: "Overview of the assessment, scope and key findings.",
         },
         {
-          title: "Identified vulnerabilities",
+          title: "Identified Vulnerabilities",
           text: "Security weaknesses discovered within the agreed scope.",
         },
         {
-          title: "Risk ratings",
-          text: "Severity classifications to help prioritize findings.",
+          title: "Risk Ratings",
+          text: "Ratings based on severity and potential impact.",
         },
         {
-          title: "Technical evidence",
+          title: "Technical Evidence",
           text: "Supporting details for validated findings.",
         },
         {
-          title: "Business impact",
+          title: "Business Impact",
           text: "Potential consequences of identified weaknesses.",
         },
         {
@@ -241,7 +258,7 @@ const data = fillPortfolio<CyberPageData>({
           text: "Suggested actions to address the findings.",
         },
         {
-          title: "Retest results",
+          title: "Retest Results",
           text: "Verification status where retesting is included.",
         },
       ],
@@ -252,29 +269,30 @@ const data = fillPortfolio<CyberPageData>({
         tag: "GS IT support",
         heading: "Finding the Right VAPT\nAssessment for Your Business",
         highlightLast: 4,
-        subhead: "GS IT helps businesses understand their assessment requirements and explore suitable third-party providers for service delivery.",
+        subhead: "A clear scope makes VAPT providers easier to compare. GS IT supports you with requirements, provider selection and coordination.",
       },
-      note: "The delivery team, testing approach and engagement responsibilities are confirmed during scoping. Testing is carried out by qualified security professionals under written authorization and the agreed engagement scope.",
+      note: "The selected provider’s team, methods and responsibilities are confirmed before testing starts. Its qualified security professionals work under written authorization and within the agreed scope.",
       type: "steps",
+      columns: 4, // four in a row from 3xl
       items: [
         {
           number: "01",
-          title: "Understand requirements",
+          title: "Understand Requirements",
           description: "Identify the systems, applications and infrastructure that need security testing.",
         },
         {
           number: "02",
-          title: "Define the scope",
+          title: "Define the Scope",
           description: "Clarify testing areas, engagement boundaries and expected deliverables.",
         },
         {
           number: "03",
-          title: "Explore providers",
-          description: "Consider third-party providers based on their testing capabilities and your requirements.",
+          title: "Explore Providers",
+          description: "Consider third-party providers based on their testing capabilities, certifications and your requirements.",
         },
         {
           number: "04",
-          title: "Support coordination",
+          title: "Support Coordination",
           description: "Coordinate discussions on scope, timelines, reporting and retesting arrangements with the selected provider.",
         },
       ],
@@ -285,13 +303,13 @@ const data = fillPortfolio<CyberPageData>({
           width: 1536,
           height: 1024,
         },
-        caption: "Scope first, then testing.",
+        caption: "Scope Agreed Before Testing",
         title: "Ready to define your VAPT scope?",
         titleAs: "p", // SEO: a paragraph, not a heading
-        text: "Understand which systems need testing and explore suitable specialist providers for your vulnerability assessment and penetration testing requirements.",
+        text: "GS IT helps you decide what to include, what to leave out and what to request in the final report.",
         buttons: [
           {
-            text: "Discuss Your Requirements",
+            text: "Discuss your requirements",
             href: "#vp-quote",
             outline: false,
             hideUrl: true,
@@ -303,10 +321,10 @@ const data = fillPortfolio<CyberPageData>({
           },
         ],
         checks: [
-          "Systems & apps to test",
-          "Scope & deliverables defined",
+          "Systems and apps to test",
+          "Scope and deliverables defined",
           "Suitable providers explored",
-          "Retesting arrangements agreed",
+          "Optional retesting discussed",
         ],
       },
     },
@@ -431,13 +449,13 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           icon: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/>",
-          title: "Validate Selected Risks",
+          title: "Validate Findings",
           text: "Use controlled testing to evaluate the potential impact of selected weaknesses.",
         },
         {
           icon: "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>",
           title: "Assess Applications",
-          text: "Assess applications and services that support business operations and handle information.",
+          text: "Examine business applications and services for flaws that could expose sensitive data.",
         },
         {
           icon: "<path d=\"M3 17l6-6 4 4 8-8M15 7h6v6\"/>",
@@ -445,8 +463,13 @@ const data = fillPortfolio<CyberPageData>({
           text: "Use technical findings and recommendations to guide corrective actions.",
         },
         {
+          icon: "<path d=\"M4 20V10M10 20V4M16 20v-7M21 20H3\"/>",
+          title: "Plan Security Budgets",
+          text: "Direct security spending to the systems and controls that need it most.",
+        },
+        {
           icon: "<path d=\"M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z\"/><path d=\"M14 3v6h6M8 13h8M8 17h5\"/>",
-          title: "Support Security Reviews",
+          title: "Prepare for Audits & Reviews",
           text: "Maintain documented findings for applicable internal, customer and regulatory reviews.",
         },
       ],
@@ -462,11 +485,11 @@ const data = fillPortfolio<CyberPageData>({
       type: "text",
       paragraphs: [
         "Businesses across the UAE rely on networks, cloud platforms, business applications and connected IT infrastructure. Security testing can help assess weaknesses in these environments and support better-informed security decisions.",
-        "For organizations subject to applicable UAE cybersecurity requirements, VAPT may form part of wider security assessment activities. Requirements depend on the organization, sector and relevant regulatory framework.",
+        "Some regulated and government-related organizations must carry out VAPT to meet UAE cybersecurity requirements. Requirements depend on the organization, sector and relevant regulatory framework.",
       ],
       buttons: [
         {
-          text: "Discuss Your Requirements",
+          text: "Discuss your requirements",
           href: "#vp-quote",
           outline: false,
           hideUrl: true,
@@ -477,29 +500,29 @@ const data = fillPortfolio<CyberPageData>({
       id: "vp-related",
       head: {
         tag: "Related services",
-        heading: "Related\nSecurity Services",
-        highlightLast: 2,
-        subhead: "Other GS IT cybersecurity services that work alongside this one.",
+        heading: "Continuous Protection\nBetween VAPT Engagements",
+        highlightLast: 3,
+        subhead: "GS IT cybersecurity services that help you monitor threats and manage weaknesses over time.",
       },
       type: "related",
       items: [
         {
           href: "/xdr-solutions-dubai",
           image: "/assets/images/cybersecurity/security-pages/xdr-hero-data-hub.webp",
-          title: "XDR solutions",
-          text: "Correlated detection across endpoints, identity, email & cloud.",
+          title: "XDR Solutions",
+          text: "Correlated detection across endpoints, identity, email and cloud.",
         },
         {
           href: "/soc-as-a-service",
           image: "/assets/images/cybersecurity/security-pages/soc-hero-shield.webp",
           title: "Managed SOC & MDR",
-          text: "Monitoring, investigation & response support.",
+          text: "Monitoring, investigation and response support.",
         },
         {
           href: "/vulnerability-management",
           image: "/assets/images/cybersecurity/security-pages/vm-hero-risk-desk.webp",
-          title: "Vulnerability management",
-          text: "Find, prioritize & track security weaknesses.",
+          title: "Vulnerability Management",
+          text: "Find, prioritize and track security weaknesses.",
         },
       ],
     },
@@ -520,7 +543,7 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           question: "What is the difference between vulnerability assessment and penetration testing?",
-          answer: "A vulnerability assessment identifies and prioritizes security weaknesses. Penetration testing goes further by attempting to validate selected weaknesses through controlled and authorized testing.",
+          answer: "A vulnerability assessment identifies and prioritizes security weaknesses, often with scanning tools. Penetration testing uses controlled, authorized attacks to confirm which weaknesses can be exploited, and it can reveal flaws that automated scans miss.",
         },
         {
           question: "What systems can be tested through VAPT?",
@@ -532,7 +555,7 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           question: "What is included in a VAPT report?",
-          answer: "A VAPT report typically includes an executive summary, identified vulnerabilities, severity ratings, technical evidence, potential business impact and recommended corrective actions. Retest results may be included if agreed.",
+          answer: "A VAPT report typically includes an executive summary, identified vulnerabilities, risk ratings, technical evidence, potential business impact and recommended corrective actions. Retest results may be included if agreed.",
         },
         {
           question: "How often should a business conduct VAPT?",
@@ -540,11 +563,11 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           question: "Is VAPT mandatory for businesses in Dubai?",
-          answer: "Requirements depend on the organization, industry and applicable regulatory framework. Certain regulated or government-related environments have specific security assessment requirements. There is no single requirement that applies to every business.",
+          answer: "VAPT is mandatory for some organizations in Dubai, but no single rule applies to every business. Dubai government, semi-government and critical infrastructure entities must use providers certified under the DESC Cyber Force program for penetration testing. Financial institutions and other regulated sectors follow their own requirements, which should be confirmed with the relevant regulator.",
         },
         {
-          question: "Does GS IT perform VAPT testing directly?",
-          answer: "No. GS IT does not perform VAPT in-house. We help businesses understand their testing requirements and explore suitable specialist third-party providers for assessment delivery.",
+          question: "Does GS IT perform VAPT directly?",
+          answer: "No, GS IT does not perform VAPT in-house. A specialist third-party provider carries out the testing under a separately agreed engagement. GS IT works with you on the scope, introduces suitable providers and coordinates discussions on timelines, reporting and retesting.",
         },
         {
           question: "What affects the cost and timeline of a VAPT engagement?",
@@ -552,7 +575,7 @@ const data = fillPortfolio<CyberPageData>({
         },
         {
           question: "Is VAPT safe for live business systems?",
-          answer: "Testing is carried out under written authorization and an agreed scope. Testing methods, exclusions, timing and escalation contacts are agreed before testing starts, so higher-risk checks can be limited or scheduled around business operations.",
+          answer: "VAPT can be carried out on live business systems with the right controls, although some tests carry a risk of disruption. Methods, exclusions, timing and escalation contacts are agreed in writing beforehand, which allows higher-risk checks to be limited or scheduled around business operations.",
         },
         {
           question: "How is VAPT different from vulnerability management?",
@@ -566,9 +589,9 @@ const data = fillPortfolio<CyberPageData>({
     id: "vp-quote",
     image: "/assets/images/cybersecurity/security-pages/vapt-assessment-dashboard.webp",
     tag: "Free consultation",
-    heading: "Discuss Your VAPT\nRequirements With GS IT",
+    heading: "Discuss Your VAPT\nRequirements with GS IT",
     highlightLast: 4,
-    lead: "Understand which systems need testing and explore suitable specialist providers for your vulnerability assessment and penetration testing requirements.",
+    lead: "Share what you want tested, and GS IT will help you plan a vulnerability assessment and penetration testing engagement with a specialist provider.",
     steps: [
       {
         title: "Tell us what to test",
@@ -576,11 +599,11 @@ const data = fillPortfolio<CyberPageData>({
       },
       {
         title: "Define the scope",
-        text: "Testing areas, boundaries and expected deliverables.",
+        text: "Agree on systems, limits and reporting needs.",
       },
       {
         title: "Explore providers",
-        text: "Suitable specialist providers for your requirements.",
+        text: "Compare specialists with relevant testing experience.",
       },
     ],
     contacts: [
@@ -593,14 +616,14 @@ const data = fillPortfolio<CyberPageData>({
         text: "hello@gs-it.ae",
       },
     ],
-    formTitle: "Discuss Your VAPT Requirements",
+    formTitle: "Request a VAPT Consultation",
     formSub: "Tell us which systems need testing and any deadlines or compliance drivers.",
     select: {
       name: "Service",
       label: "What do you need?",
       empty: "Select a service",
       options: [
-        "Network or infrastructure testing",
+        "Network, infrastructure or Wi-Fi testing",
         "Web or mobile application testing",
         "API or cloud testing",
         "Retest after remediation",
@@ -609,7 +632,7 @@ const data = fillPortfolio<CyberPageData>({
     },
     messageLabel: "What needs testing?",
     messagePlaceholder: "Customer portal, 2 APIs and external network, needed before an audit in…",
-    submit: "Get a Free Consultation",
+    submit: "Submit request",
   },
 });
 

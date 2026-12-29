@@ -1,7 +1,7 @@
 // Visible content only: the head tags and JSON-LD are in ./seo.ts (AGENTS.md "SEO files: one per page").
 import type { CyberSolutionContent } from "../types";
 import { portfolioData } from "@/app/components/common/data";
-import { CONTACTS, ROUTES } from "../shared/it-infrastructure-shared";
+import { CONTACTS, ROUTES, partnerLogo } from "../shared/it-infrastructure-shared";
 
 const SLUG = "villa-wifi-solutions";
 const FORM = "#home-wifi-enquiry";
@@ -43,20 +43,20 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
   pageName: "Large Home Wi-Fi Solutions", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
     crumbs: [{ label: "Home", href: "/" }, { label: "Wi-Fi Solutions", href: ROUTES.wifi }, { label: "Large Home Wi-Fi" }],
-    tag: "Large home Wi-Fi · Dubai, UAE · Since 2013",
+    tag: "Large Home Wi-Fi · Dubai & UAE · Since 2013",
     heading: "Large Home & Villa Wi-Fi Solutions\nfor Multi-Floor Houses & Estates",
     highlightLast: 5,
     description:
-      "GS IT designs and installs Wi-Fi systems for villas and large homes across Dubai and the UAE, covering the signal survey, cabling and access point setup under one in-house team.",
+      "GS IT designs and installs Wi-Fi systems for villas and large homes across Dubai and the UAE, covering the signal survey, cabling and access point setup through one partner.",
     buttons: [
       { text: "Explore our solutions", href: "#solutions", outline: false, hideUrl: true },
-      { text: "Talk to home Wi-Fi experts", shortText: "Talk to our experts", href: FORM, outline: true, hideUrl: true },
+      { text: "Book a consultation", href: FORM, outline: true, hideUrl: true },
     ],
     points: [
-      { value: `${portfolioData.years}+ Years`, desc: "Installing Wi-Fi networks in the UAE" },
-      { value: "Wi-Fi 6E & 7", desc: "Tri-band & quad-band APs supported" },
-      { value: "IP67-Rated", desc: "Weather-proof units for gardens & pools" },
-      { value: "Survey-Led", desc: "Layouts confirmed on-site before setup" },
+      { value: `${portfolioData.years}+ years`, desc: "Installing Wi-Fi networks in the UAE" },
+      { value: "6E & 7", desc: "Tri-band & quad-band Wi-Fi" },
+      { value: "IP67-rated", desc: "Weatherproof units for gardens & pools" },
+      { value: "Survey-led", desc: "Layouts confirmed on-site before setup" },
     ],
     image: { src: HERO, alt: HERO_ALT, width: 1926, height: 817 },
   },
@@ -76,7 +76,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
         {
           icon: I.people,
           title: "One Partner, Start to Finish",
-          text: "With no handoffs between contractors, the coverage plan you approve is the network that gets built.",
+          text: "GS IT coordinates the project from survey to handover, based on the coverage plan you approve.",
         },
         {
           icon: I.home,
@@ -88,7 +88,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
         {
           icon: I.corners,
           title: "Coverage at the Far Corners",
-          text: "The bedroom at the far end of a wing gets reliable signal, not only the rooms beside the main router.",
+          text: "Access points are planned to bring reliable signal to far bedrooms and wings, as well as the rooms beside the main router.",
         },
         {
           icon: I.grow,
@@ -102,28 +102,28 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
       type: "solutionCards",
       head: {
         tag: "Signal obstacles",
-        heading: "The Conditions that Weaken\nCoverage in a Large Residence",
+        heading: "The Conditions That Weaken\nCoverage in a Large Residence",
         highlightLast: 5,
         subhead: "Physical barriers and signal loss determine how we plan Wi-Fi coverage across your large residential property.",
       },
       items: [
         {
           icon: I.slabs,
-          title: "Concrete Slabs & Blockwork",
+          title: "Concrete slabs and blockwork",
           text: "Reinforced slabs and solid blockwork absorb the signal and cut how far it travels on each level.",
           fix: { label: SOLUTION, text: "Cat6A cabling feeds access points through dense walls." },
         },
         {
           icon: I.floors,
-          title: "Distance Across the Floors",
+          title: "Distance across the floors",
           text: "Signal weakens over range, so a far wing or an upper bedroom falls outside what one router can reach.",
           fix: { label: SOLUTION, text: "Strategic AP placement covers far wings and upper levels." },
         },
         {
           icon: I.glass,
-          title: "Interference & Coated Glass",
+          title: "Interference and coated glass",
           text: "Neighboring networks crowd the channels, and coated glazing reflects signal back across the interior.",
-          fix: { label: SOLUTION, text: "RF channel allocation and band steering clear interference." },
+          fix: { label: SOLUTION, text: "Channel planning reduces interference, and access points are placed around coated glass." },
         },
       ],
     },
@@ -153,7 +153,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
         },
         {
           label: "Large family residence",
-          values: [{ text: "8,000 to 12,000 sq ft" }, { text: "Three" }, { text: "6 to 9", strong: true }, { text: "Centralized access point array (fed from a central rack)" }, { text: "90 to 140 devices" }],
+          values: [{ text: "8,000 to 12,000 sq ft" }, { text: "Three" }, { text: "6 to 9", strong: true }, { text: "Cabled access points (fed from a central rack)" }, { text: "90 to 140 devices" }],
         },
         {
           label: "Estate with grounds",
@@ -167,7 +167,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
       after: [
         {
           kind: "band",
-          title: "Plan your large home Wi-Fi layout with us.",
+          title: "Plan your large home Wi-Fi layout with us",
           text: "Speak with our technical specialists and build a custom coverage strategy.",
           buttons: [{ text: "Request a callback", href: FORM, hideUrl: true }],
         },
@@ -181,7 +181,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
         tag: "Our solutions",
         heading: "Unified, Reliable Coverage:\nWi-Fi Solutions for Large Homes",
         highlightLast: 5,
-        subhead: "Multi-floor access points, dedicated wiring, and weather-rated outdoor units configured by one team.",
+        subhead: "GS IT combines multi-floor access points, dedicated wiring and weather-rated outdoor units in one planned network.",
       },
       items: [
         { icon: I.backhaul, title: "Wired Backhaul & Cabling", text: "Cat6A links connect each access point to a central switch for full-speed delivery." },
@@ -213,8 +213,8 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
       items: [
         { icon: I.sun, title: "Thermal Protection & Shading", text: "Mounting heat-tolerant APs in shaded areas limits solar exposure." },
         { icon: I.wind, title: "Ingress & Sand Resistance", text: "Sealed IP67 enclosures block airborne dust and fine desert sand." },
-        { icon: I.drop, title: "Salt-Air & Humidity Proofing", text: "Anti-corrosive coating protects RJ45 connectors from salt-air rust." },
-        { icon: I.buried, title: "Heat-Resistant Subsurface Cabling", text: "Buried conduit carries PoE to nearby gates and fiber to the more distant ones." },
+        { icon: I.drop, title: "Salt-Air & Humidity Protection", text: "Protective treatment helps limit salt-air corrosion on RJ45 connectors." },
+        { icon: I.buried, title: "Heat-Resistant Subsurface Cabling", text: "Buried conduit protects PoE cabling to nearby gates and fiber to distant ones." },
       ],
     },
     {
@@ -232,7 +232,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
           percent: 56,
           color: "#114A9F",
           label: "Optimal design target",
-          value: "−30 to −67 dBm",
+          value: "−67 dBm or stronger",
           text: "Your main living areas are kept in this range for smooth calls and 4K streaming.",
         },
         {
@@ -248,7 +248,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
           color: "#C8453B",
           label: "Critical deficit",
           value: "Below −75 dBm",
-          text: "Weak zones below −75 dBm are cleared by adding an access point or adjusting the channel width.",
+          text: "Weak zones below −75 dBm are corrected by moving or adding an access point, or adjusting transmit power.",
         },
       ],
     },
@@ -259,7 +259,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
         tag: "Wi-Fi project types",
         heading: "Wiring a New Build &\nRetrofitting an Occupied Home",
         highlightLast: 4,
-        subhead: "How GS IT's Wi-Fi deployment approaches adapt to early-stage construction timelines versus active large residential spaces.",
+        subhead: "GS IT adapts each Wi-Fi installation to the construction schedule of a new home or the daily routine of an occupied one.",
       },
       columns: [
         {
@@ -267,7 +267,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
           items: [
             "Cable routes are set before plastering and ceiling work finishes.",
             "Access point locations are marked directly on MEP drawings.",
-            "Rack space allocation inside a temperature-controlled utility zone.",
+            "Rack space is allocated inside a temperature-controlled utility zone.",
             "Outdoor conduits are laid ahead of the landscaping work.",
             "We coordinate directly with your main contractor and designer.",
           ],
@@ -287,7 +287,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
       after: [
         {
           kind: "band",
-          title: "Get a custom Wi-Fi deployment plan for your large home.",
+          title: "Get a custom Wi-Fi deployment plan for your large home",
           text: "Talk to our engineers to align Wi-Fi deployment with your specific home requirements.",
           buttons: [{ text: "Book your consultation", href: FORM, hideUrl: true }],
         },
@@ -299,7 +299,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
       plain: true,
       head: {
         tag: "Deployment process",
-        heading: "How the Installation is\nSequenced Across a Large Home",
+        heading: "How the Installation Is\nSequenced Across a Large Home",
         highlightLast: 5,
         subhead: "In a large home, Wi-Fi installation in Dubai runs floor by floor to avoid household interruptions.",
       },
@@ -307,7 +307,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
         { number: "01", title: "Site Assessment Visit", description: "Engineers inspect room layout and cable pathways across the entire property." },
         { number: "02", title: "RF Design & AP Positioning", description: "Engineers map signal propagation on floor plans to position every access point." },
         { number: "03", title: "Network Rack Installation", description: "Network switches and PoE equipment are mounted inside a ventilated utility cabinet." },
-        { number: "04", title: "Concealed Cable Routing", description: "Data lines are routed through hidden pathways floor by floor to protect interiors." },
+        { number: "04", title: "Concealed Cable Routing", description: "Data lines are routed through hidden pathways to protect interiors." },
         { number: "05", title: "AP Calibration & VLANs", description: "Frequency channels are set while separating smart home devices and guest Wi-Fi." },
         { number: "06", title: "Signal Validation & Handover", description: "Engineers verify signal strength and hand over layout drawings and admin logins." },
       ],
@@ -322,12 +322,25 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
         subhead: "Our engineers plan every large home project around your finishes, your routine and complete coverage.",
       },
       items: [
-        { icon: I.tool, title: "Installers Who Respect the Finish", text: "Our installers work around stone, joinery and ceiling detail without leaving any damage." },
+        { icon: I.tool, title: "Installers Who Respect the Finish", text: "Our installers take care around stone, joinery and ceiling detail throughout the project." },
         { icon: I.eye, title: "Discretion Inside an Occupied Home", text: "Our teams work to household hours and keep the disruption away from your family areas." },
         { icon: I.height, title: "Double-Height Spaces Accounted For", text: "Atriums and high ceilings change the mounting height and the angle each unit is set to." },
         { icon: I.roam, title: "Roaming Tuned Across the Floors", text: "Roaming between access points is tuned so a video call holds as you move between floors." },
         { icon: I.map, title: "Cable Routes Agreed Before Drilling", text: "Your walls and ceilings stay untouched until you approve the cable routing plan." },
         { icon: I.verified, title: "Coverage Verified Room by Room", text: "Readings are taken in each room after installation and shown to you before we sign off." },
+      ],
+    },
+    {
+      type: "logos",
+      label: "Wi-Fi Partners",
+      small: true,
+      logos: [
+        partnerLogo("cisco-logo.svg", "Cisco logo"),
+        partnerLogo("hpe-logo.png", "HPE logo"),
+        partnerLogo("fortinet-logo.svg", "Fortinet logo"),
+        partnerLogo("ubiquiti-unifi-logo.png", "Ubiquiti UniFi logo"),
+        partnerLogo("omada-tp-link-logo.png", "Omada by TP-Link logo"),
+        partnerLogo("huawei-logo.png", "Huawei logo"),
       ],
     },
     {
@@ -355,7 +368,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
         {
           question: "Will installing a mesh Wi-Fi system for large homes damage our walls?",
           answer:
-            "Rarely, because we route cables through existing voids, service risers or painted trunking. Any wall or ceiling work that cannot be avoided is agreed with you first, then repaired and repainted before handover.",
+            "Rarely, because we route cables through existing voids, service risers or painted trunking. Any wall or ceiling work that cannot be avoided is agreed with you first, and we restore the surface afterward.",
           links: [{ text: "we route cables through existing voids", href: "/villa-cabling" }],
         },
         {
@@ -366,18 +379,18 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
         {
           question: "Can guests connect without being given the family password?",
           answer:
-            "Yes, guests can join a separate network that keeps the family password private and blocks access to your personal devices, storage and security systems. The centralized management feature of the mesh network for large homes enables families to update guest or staff access conveniently.",
+            "Yes, guests can join a separate network that keeps the family password private and blocks access to your personal devices, storage and security systems. Centralized management of the mesh network for large homes also makes it easy to update guest or staff access.",
         },
         {
           question: "Will the same network carry our cameras and home automation?",
           answer:
-            "Yes. Cameras, lighting and climate controls can all share one physical network. Each group of devices runs on its own isolated segment, so one system never slows down another. Planning a single large house Wi-Fi system this way also lets you add smart devices later without running new cables.",
+            "Yes. Cameras, lighting and climate controls can all share one physical network. Each group of devices runs on its own isolated segment, and traffic rules help keep one system from slowing down another. Planning a single large house Wi-Fi system this way also lets you add wireless smart devices later without running new cables.",
           links: [{ text: "Cameras", href: "/home-cctv-camera" }],
         },
         {
           question: "Is mesh Wi-Fi enough for a three-story home?",
           answer:
-            "Yes, as long as the mesh nodes are connected to each other by cable. Concrete floors weaken wireless signal, so a node that relies on a wireless link loses speed for every floor the signal has to cross. A cabled link avoids that loss and keeps speeds consistent on every floor, which is why our mesh Wi-Fi for large home installations is always cabled.",
+            "Yes, as long as the mesh nodes are connected to each other by cable. Concrete floors weaken wireless signal, so a node that relies on a wireless link loses speed for every floor the signal has to cross. A cabled link avoids that loss and keeps speeds consistent on every floor, which is why we cable mesh Wi-Fi for large home installations between floors.",
           links: [{ text: "cabled link", href: "/wifi-cabling" }],
         },
         {
@@ -393,7 +406,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
         {
           question: "Do you provide support after the project is handed over?",
           answer:
-            "All hardware is covered by the standard manufacturer warranty. Even the best Wi-Fi for big house setups needs tuning as devices and usage change, so we also offer an optional managed service agreement with remote monitoring, scheduled health checks, site visits and faster response.",
+            "All hardware is covered by the standard manufacturer warranty. Even the best Wi-Fi for big house setups needs tuning as devices and usage change, so we also offer an optional managed service agreement with remote monitoring, regular reviews, site visits and faster response.",
           links: [{ text: "managed service agreement", href: ROUTES.managedWifi }],
         },
       ],
@@ -412,7 +425,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
     ],
     contacts: CONTACTS,
     formId: "home-wifi-enquiry",
-    formTitle: "Book a Wi-Fi consultation",
+    formTitle: "Book a Wi-Fi Consultation",
     formSub: "A GS IT specialist will get in touch to discuss your coverage needs.",
     select: {
       name: "property",
@@ -425,6 +438,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
       { name: "area", label: "Area or community", type: "text", show: ["consultation"], full: true, placeholder: "For example, Dubai Hills" },
     ],
     engineer: "Wi-Fi engineer",
-    submit: "Book consultation",
+    submit: "Submit request",
+    personalContact: true, // homeowners: no Company field, and "Email" instead of "Work email"
   },
 };

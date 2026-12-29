@@ -12,6 +12,7 @@ const TILE = "flex min-h-[110px] items-center justify-center rounded-xl border b
 // links: tinted cards to partner pages under the tiles, two to a row from 768px
 // oneRow (opt-in, eight brands on /network-solutions): two to a row on phones, four from 768px, all in one row from 1440px
 // columns 2 (opt-in, a pair of brands on the BCDR page): two wide tiles in one row at every width
+// columns 3 (opt-in, three brands on /device-encryption): three in one row from 768px; on phones two, then the third full width
 export default function PartnerTiles({
   logos,
   links,
@@ -21,9 +22,9 @@ export default function PartnerTiles({
   logos: PartnerTile[];
   links?: { title: string; text: string; href: string }[];
   oneRow?: boolean;
-  columns?: 2;
+  columns?: 2 | 3;
 }) {
-  const cols = columns === 2 ? "" : oneRow ? "md:grid-cols-4 2xl:grid-cols-8" : logos.length > 4 ? "md:grid-cols-3 xl:grid-cols-6" : "md:grid-cols-4";
+  const cols = columns === 2 ? "" : columns === 3 ? "md:grid-cols-3 max-md:[&>*:last-child]:col-span-2" : oneRow ? "md:grid-cols-4 2xl:grid-cols-8" : logos.length > 4 ? "md:grid-cols-3 xl:grid-cols-6" : "md:grid-cols-4";
   return (
     <>
       <div className={`mt-52 grid grid-cols-2 gap-4 ${oneRow ? "" : "xl:gap-6"} ${cols}`}>

@@ -32,10 +32,11 @@ const Index = () => {
       <WhyGsit data={whygsData} minheight="sm:min-h-[225px] 2xl:min-h-[275px] 3xl:min-h-[325px]" variant={'subtitleBorder'} subtitleClass="max-w[200ch]" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       {/* The hero's "Book a site assessment" button scrolls here (#contact) */}
+
+      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
       <div id="contact" className="scroll-mt-8">
         <FooterCtaWithForm data={recomData} form={recomData.form} mobileImageHeight={340} formKey="it_amc_footer_callback" floatingErrors customSubmit descclass="max-w-[74ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[171.5px]" />
       </div>
-      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
     </>
   );
 };

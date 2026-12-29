@@ -4,7 +4,7 @@ const data = {
     tag: "Audio Video System for Auditoriums · Dubai & UAE",
     heading: "Auditorium AV \n Solutions in Dubai",
     highlightLast: 3,
-    description: "GS IT customizes auditorium audio visual solutions to match your venue's unique seating capacity and layout, so every seat hears clearly and sees the stage.",
+    description: "GS IT customizes auditorium audio visual solutions across the UAE to match your venue's seating capacity and layout, helping audiences hear clearly and follow the screens from every seat.",
     backgroundImage: "/assets/images/auditorium-solutions/banner.jpeg",
     mobbanner: "/assets/images/auditorium-solutions/12.jpeg",
     backgroundImageAlt: "Auditorium with rows of blue seats rising toward the back of the hall and a dark stage curtain",
@@ -29,19 +29,19 @@ const data = {
     ],
     points: [
       {
-        value: "{years}+ Years",
+        value: "{years}+ years",
         desc: "Delivering AV & IT in the UAE"
       },
       {
-        value: "Wall to Wall",
-        desc: "Speaker coverage reaching every corner"
+        value: "Even sound",
+        desc: "Speaker coverage planned for the full hall"
       },
       {
-        value: "One Interface",
-        desc: "Controls sound, screens, & lighting"
+        value: "One system",
+        desc: "Controls sound, screens & lighting"
       },
       {
-        value: "Any Hall Size",
+        value: "Any size",
         desc: "Lecture halls through main auditoriums"
       }
     ]
@@ -80,7 +80,7 @@ const data = {
         type: "card",
         icon: "Scaling",
         title: "Built to Grow with You",
-        description: "Existing gear reused where it performs, with room left for future upgrades."
+        description: "Existing equipment reused where suitable, with room for future upgrades."
       },
       {
         type: "image",
@@ -117,7 +117,7 @@ const data = {
         title: "Control & Operation"
       }
     ],
-    fitLabel: "Typical fit",
+    fitLabel: "Typical Fit",
     tiers: [
       {
         label: "Up to 150 Seats",
@@ -127,7 +127,7 @@ const data = {
         disp: "Laser projector and screen, sized to the back row",
         cam: "One PTZ camera for lecture capture and recording",
         ctl: "Wall touch panel with lecture and presentation scenes",
-        fit: "lecture theaters and corporate training halls. One trained staff member can run all events.",
+        fit: "Lecture theaters and corporate training halls. One trained staff member can run all events.",
         rules: [
           {
             title: "Back-Row Legibility",
@@ -144,14 +144,14 @@ const data = {
         ]
       },
       {
-        label: "150 to 400 Seats",
+        label: "151 to 400 Seats",
         image: "/assets/images/auditorium-solutions/as2.jpeg",
         alt: "Curved auditorium with tiered seating facing a wide screen behind the stage, with hanging speakers",
         snd: "Left, center and right speakers with a dedicated DSP",
         disp: "Large projection or an LED wall behind the stage",
         cam: "Two PTZ cameras with presenter tracking",
         ctl: "Touch panel plus a compact mixing position at the rear",
-        fit: "school auditoriums, conference halls and corporate presentation halls.",
+        fit: "School auditoriums, conference halls and corporate presentation halls.",
         rules: [
           {
             title: "Back-Row Legibility",
@@ -168,14 +168,14 @@ const data = {
         ]
       },
       {
-        label: "400 to 800 Seats",
+        label: "401 to 800 Seats",
         image: "/assets/images/auditorium-solutions/as3.jpeg",
         alt: "Large auditorium with a central screen and two side screens, seen from a rear control desk and AV rack",
         snd: "Line arrays with time-aligned delay speakers for rear rows",
         disp: "Central LED wall with side screens for close-ups",
         cam: "Three cameras switched for screens and streaming",
         ctl: "Front-of-house desk, DSP and a networked AV rack",
-        fit: "convention halls, government and community auditoriums. Rear rows now need delay speakers.",
+        fit: "Convention halls, government and community auditoriums. Rear rows need delay speakers at this size.",
         rules: [
           {
             title: "Back-Row Legibility",
@@ -192,14 +192,14 @@ const data = {
         ]
       },
       {
-        label: "800+ Seats",
+        label: "Over 800 Seats",
         image: "/assets/images/auditorium-solutions/as4.jpeg",
         alt: "Large hall with a balcony level, suspended speaker arrays and cameras on tripods beside the stage",
         snd: "Line arrays with delays and under-balcony fills per level",
         disp: "LED wall, side screens and stage confidence monitors",
         cam: "Four or more cameras under a production switcher",
         ctl: "Control booth with redundant DSP, recording and streaming",
-        fit: "performance halls and flagship venues. Redundancy matters because the event can't stop.",
+        fit: "Performance halls and flagship venues. Redundancy matters because the event can't stop.",
         rules: [
           {
             title: "Back-Row Legibility",
@@ -226,7 +226,7 @@ const data = {
   },
   equipmentData: {
     tag: "The Complete System",
-    heading: "What Goes Into a \n Well-Run Auditorium",
+    heading: "What Goes into a \n Well-Run Auditorium",
     highlightLast: 2,
     subhead: "Integrated auditorium AV engineering that connects high-fidelity sound and visuals to simple control and a network backbone.",
     cardData: [
@@ -319,7 +319,7 @@ const data = {
           {
             titleLine1: "Cabling & AVoIP",
             titleLine2: "",
-            description: "TIA-standard cabling, Fluke tested, to the rack.",
+            description: "Fluke-tested cabling to ANSI/TIA standards for AV-over-IP.",
             image: "/assets/images/auditorium-solutions/csi3.jpeg",
             alt: "Blue network cables plugged into a network switch"
           },
@@ -364,7 +364,7 @@ const data = {
       {
         icon: "Activity",
         title: "AI Noise Reduction",
-        description: "Filters HVAC hum and keeps remote calls echo-free.",
+        description: "Filters HVAC hum and room noise for clearer calls.",
         featured: false,
         href: ""
       },
@@ -403,8 +403,8 @@ const data = {
     heading: "Where Halls Fall Short \n & How We Design Around It",
     highlightLast: 6,
     subhead: "Most complaints about an auditorium trace back to early design choices. We address each issue during the survey and design stages.",
-    problemLabel: "The problem",
-    solutionLabel: "Our solution",
+    problemLabel: "The Problem",
+    solutionLabel: "Our Solution",
     rows: [
       {
         problem: {
@@ -438,7 +438,7 @@ const data = {
         },
         solution: {
           title: "Time-aligned delay & fill speakers",
-          text: "Delay speakers cover rear rows and balcony seats in time with the stage sound.",
+          text: "Delay speakers cover rear rows and the balcony, timed to match the stage.",
           tagline: "Even volume from front to back"
         }
       },
@@ -451,7 +451,7 @@ const data = {
         solution: {
           title: "Screen size set from the farthest seat",
           text: "Image height is calculated from the back row. Deep halls also get side screens.",
-          tagline: "Slides readable from the back row"
+          tagline: "Slides readable throughout the hall"
         }
       },
       {
@@ -482,16 +482,16 @@ const data = {
   },
   reviewsHeader: {
     tag: "Client Reviews",
-    heading: "Trusted by \n {clients_formatted}+ Dubai Businesses",
+    heading: "Trusted by \n {clients_formatted}+ UAE Businesses",
     highlightLast: 3
   },
   whyData: {
     tag: "Why Choose Us",
-    heading: "AV Expertise Paired \n With Network Know-How",
+    heading: "AV Expertise Paired \n with Network Know-How",
     highlightLast: 3,
     subhead: "Every auditorium project starts with exact on-site measurements and years of hands-on experience across UAE venues of varying capacities and layouts.",
     feature: {
-      title: "One partner. Every layer of the hall.",
+      title: "One Partner. Every Layer of the Hall.",
       text: "Splitting AV and network installations between different vendors often leads to design gaps and handover delays. GS IT handles both scopes under one point of accountability.",
       layers: [
         {
@@ -511,7 +511,7 @@ const data = {
           tag: "Security"
         },
         {
-          label: "AMC & SLA-backed support",
+          label: "Optional AMC support",
           tag: "Managed"
         }
       ]
@@ -523,11 +523,11 @@ const data = {
       },
       {
         title: "Measured Before Specification",
-        description: "We map room acoustics and sightlines before buying gear."
+        description: "We map room acoustics and sightlines before any purchase."
       },
       {
         title: "Acoustic Precision for Any Capacity",
-        description: "Ensure clear speech irrespective of fifty or a thousand seats."
+        description: "Speaker design keeps speech clear in halls of any size."
       },
       {
         title: "Existing Hardware Kept in Use",
@@ -558,7 +558,7 @@ const data = {
     },
     {
       id: "displays-led",
-      title: " Displays & Projection"
+      title: "Displays & Projection"
     },
     {
       id: "control",
@@ -573,7 +573,7 @@ const data = {
     tag: "Project Execution",
     heading: "The Path to a \n Reliable Auditorium Setup",
     highlightLast: 3,
-    subhead: "Every stage we navigate to deliver a fully calibrated auditorium space.",
+    subhead: "Clear stages and agreed approval points guide your auditorium project to a calibrated, event-ready handover.",
     labels: {
       list: "What happens",
       you: "Your involvement",
@@ -600,7 +600,7 @@ const data = {
       },
       {
         title: "Design & Drawings",
-        gate: "Your Approval",
+        gate: "Your approval",
         summary: "Coverage maps and signal flow",
         lead: "Scaled drawings show where each speaker and screen will go. You approve the layout before anything is ordered.",
         list: [
@@ -618,7 +618,7 @@ const data = {
       },
       {
         title: "Product Demo",
-        summary: "Shortlisted gear shown live",
+        summary: "Shortlisted equipment shown live",
         lead: "You hear and see the shortlisted equipment working before the final selection is confirmed.",
         list: [
           "Shortlisted speakers played with speech and music",
@@ -696,7 +696,7 @@ const data = {
           "Commissioning reports and test certificates issued",
           "Event quick guides and support contact lists provided",
           "Hands-on training for operators and IT staff",
-          "Snag items closed before final sign-off"
+          "Punch-list items closed before final sign-off"
         ],
         you: "Run the rehearsal and sign off the hall",
         out: "Signed handover and complete documentation",
@@ -713,7 +713,7 @@ const data = {
   faqHeaderData: {
     tag: "FAQs",
     heading: "Common Questions on \n Auditorium AV Solutions",
-    highlightLast: 6,
+    highlightLast: 3,
     faqData: [
       {
         question: "How much does an auditorium sound system cost in the UAE?",
@@ -757,11 +757,11 @@ const data = {
       },
       {
         question: "Is a music system for auditorium performances different from a speech focused setup?",
-        answer: "Yes. A music system for auditorium performances carries a wider frequency range and higher headroom because live instruments push differently than a speaking voice. Subwoofers and extra stage monitoring usually get added when performance use is part of the brief. GS IT designs around the primary use case identified during the needs assessment."
+        answer: "Yes. A music system for auditorium performances carries a wider frequency range and higher headroom because live instruments cover more low and high frequencies than speech. Subwoofers and extra stage monitoring usually get added when performance use is part of the brief. GS IT designs around the primary use case identified during the needs assessment."
       },
       {
-        question: "Does GS IT provide ongoing monitoring after an auditorium AV system goes live?",
-        answer: "Ongoing monitoring is not part of a standard project and gets offered separately through a managed services or AMC agreement. Standard projects include hands-on training, so in-house staff can run the system daily without outside help. Businesses that want continued oversight can add this as a separate arrangement.",
+        question: "Does GS IT provide ongoing support after an auditorium AV system goes live?",
+        answer: "Ongoing support is offered separately from a standard project through a managed services or AMC agreement. Standard projects include hands-on training, so in-house staff can run the system daily without outside help. Businesses that want continued oversight can add this as a separate arrangement.",
         links: [
           {
             text: "AMC agreement",
@@ -779,14 +779,14 @@ const data = {
     backgroundImage: "/assets/images/auditorium-solutions/ctabanner.jpeg",
     mobbanner: "/assets/images/auditorium-solutions/mob-cta.jpeg",
     tag: "Get in Touch",
-    heading: "Setting up AV for your \n auditorium in the UAE?",
+    heading: "Setting Up AV for Your \n Auditorium in the UAE?",
     highlightLast: 9,
     description: "Connect with an AV specialist to build a high-performance system customized to your needs.",
     points: [
-      "On-Site Acoustic Walkthrough",
-      "Equipment Matched to Your Hall",
-      "Built to Handle Future Upgrades",
-      "One Point of Contact Throughout"
+      "On-site acoustic walkthrough",
+      "Equipment matched to your hall",
+      "Capacity for future upgrades",
+      "One point of contact throughout"
     ],
     cta: "Talk to an AV specialist",
     ctaHref: "mailto:hello@gs-it.ae",
@@ -795,8 +795,8 @@ const data = {
   },
   relatedServicesData: {
     tag: "Related Services",
-    heading: "More Ways We Support",
-    highlightLast: 4,
+    heading: "More Ways We Support \n Your Facility",
+    highlightLast: 2,
     subhead: "Beyond the auditorium hall, we also handle the underlying building infrastructure and room systems across your facility.",
     data: [
       {

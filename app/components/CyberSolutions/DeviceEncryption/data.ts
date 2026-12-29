@@ -1,4 +1,4 @@
-// Generated word for word from the design handoff (html/gsit-cybersecurity-handoff/pages/device-encryption.html).
+// Text follows the edited handoff device-encryption-edited.html.
 // Page content only: meta, OG/Twitter and schema are in ./seo.ts, joined by app/(user)/device-encryption/page.tsx.
 // Images: public/assets/images/device-encryption. Icons: lucide names where lucide has the same icon, otherwise the design's SVG.
 import type { CyberSolutionContent } from "../types";
@@ -15,25 +15,25 @@ const GEAR_ICON =
 const FILE_ICON = '<path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8l-5-5Z"/><path d="M14 3v5h5"/><path d="M12 12v4M12 18.5v.01"/>';
 const USB_ICON = '<path d="M9 2h6v6H9z"/><rect x="7" y="8" width="10" height="14" rx="2"/><path d="M11 4.5h.01M13 4.5h.01"/>';
 
-const stop = (text: string) => ({ label: "How we stop it:", text });
+const stop = (text: string) => ({ label: "How we address it:", text });
 
 export const deviceEncryption: CyberSolutionContent = {
   slug: SLUG,
   hero: {
-    tag: "Device encryption solutions · Dubai, UAE",
+    tag: "Device encryption solutions · Dubai & UAE",
     heading: "Lost Laptop, Locked Data:\nDevice Encryption Solutions in Dubai",
     highlightLast: 5,
     description:
-      "Data on business devices is at constant risk, especially when laptops, phones or drives are lost or stolen. GS IT encrypts that data so it stays unreadable to anyone without the right credentials, and lets you see every device’s status from one console.",
+      "Lost or stolen laptops, phones and drives can expose confidential business data. GS IT secures this information with device encryption solutions for businesses across the UAE, covering setup, policy management and ongoing support.",
     buttons: [
-      { text: "Request a consultation", href: FORM, outline: false, hideUrl: true },
-      { text: "See encryption types", href: "#types", outline: true, hideUrl: true },
+      { text: "See encryption types", href: "#types", outline: false, hideUrl: true },
+      { text: "Book a consultation", href: FORM, outline: true, hideUrl: true },
     ],
     points: [
-      { value: `${portfolioData.years}+ Years`, desc: "IT & Security Services in the UAE" },
-      { value: "Every Device Type", desc: "Laptops, Desktops, Mobile & USB" },
-      { value: "One Console", desc: "Policies, Status & Recovery Keys" },
-      { value: "Dubai-Based", desc: "Setup, Changes & Troubleshooting" },
+      { value: `${portfolioData.years}+ years`, desc: "IT & security services in the UAE" },
+      { value: "Full-disk", desc: "Plus file, mobile & USB encryption" },
+      { value: "Centralized", desc: "Policies, status & recovery keys" },
+      { value: "Dubai-based", desc: "Engineers for setup & support" },
     ],
     image: {
       src: `${IMG}/encryption-hero.webp`,
@@ -53,40 +53,40 @@ export const deviceEncryption: CyberSolutionContent = {
         heading: "Device Encryption Services\nfor Businesses in Dubai",
         highlightLast: 4,
         subhead:
-          "We implement and manage encryption across your business devices, configured around your device types, operating systems and existing IT environment.",
+          "GS IT implements and manages encryption across your business devices, configured around your device types, operating systems and existing IT environment.",
       },
       card: {
         icon: "Lock",
-        title: "Data that stays unreadable,",
-        muted: "even off the premises",
-        text: "Device encryption converts the data stored on a device into an encoded format that can only be read with the right authentication credentials or encryption key. Even if a laptop, phone or drive falls into the wrong hands, its data stays protected, while access stays simple for authorized users.",
-        link: { text: "Request a consultation", href: FORM, hideUrl: true },
+        title: "Protected Business Data,",
+        muted: "Inside & Outside the Office",
+        text: "Device encryption turns stored data into an unreadable format that only the correct credentials or encryption key can unlock. If a laptop, phone or drive is lost or stolen, this helps keep the information protected, while authorized users sign in with little change to their routine.",
+        link: { text: "Book a consultation", href: FORM, hideUrl: true },
       },
       caption: "How we deliver",
       steps: [
         {
           icon: "Search",
           meta: "Step 1",
-          title: "Device & environment assessment",
-          text: "We review your laptops, desktops, mobile devices and storage to understand encryption requirements and compatibility.",
+          title: "Device & Environment Assessment",
+          text: "A review of your laptops, desktops, mobile devices and storage confirms what needs encryption and what is compatible.",
         },
         {
           icon: "SlidersHorizontal",
           meta: "Step 2",
-          title: "Solution selection & policy configuration",
-          text: "We choose suitable encryption technology, then define policies, authentication requirements, key management and administrator access.",
+          title: "Solution Selection & Policy Configuration",
+          text: "The assessment guides the choice of encryption and the setup of policies, authentication, key management and administrator access.",
         },
         {
           icon: "Download",
           meta: "Step 3",
-          title: "Deployment & verification",
-          text: "We deploy encryption across the agreed devices, then verify encryption status, access controls and recovery procedures.",
+          title: "Deployment & Verification",
+          text: "Encryption goes live on the agreed devices, followed by checks on status, access controls and recovery procedures.",
         },
         {
           icon: GEAR_ICON,
           meta: "Step 4",
-          title: "Ongoing management & support",
-          text: "We help monitor encryption status, review policies and manage configurations as your IT environment changes.",
+          title: "Ongoing Management & Support",
+          text: "After rollout, our engineers help monitor encryption status, review policies and update configurations as your IT environment changes.",
         },
       ],
     },
@@ -99,50 +99,50 @@ export const deviceEncryption: CyberSolutionContent = {
         heading: "A Company Laptop Is Lost.\nWhat Happens Next?",
         highlightLast: 3,
         subhead:
-          "Without encryption, a lost or stolen device is a data breach waiting to happen. With it, the device is just hardware.",
+          "An unencrypted device can expose client, financial and internal data once it leaves your control. Encryption helps keep that information protected if the hardware is lost or stolen.",
       },
       items: [
         {
           icon: "Laptop",
           tag: "Risk 01",
-          title: "Drive Is Readable",
-          text: "Anyone who removes the drive can read the files stored on it.",
-          fix: stop("full-disk encryption"),
+          title: "Exposed Laptop Drives",
+          text: "Anyone who removes an unencrypted drive can read the files stored on it.",
+          fix: stop("Full-disk encryption"),
         },
         {
           icon: FILE_ICON,
           tag: "Risk 02",
-          title: "Client & Financial Data Copied",
-          text: "Confidential records can be copied straight off the device.",
-          fix: stop("file & folder encryption"),
+          title: "Stolen Client & Financial Data",
+          text: "Confidential records on the device can be copied and opened by others.",
+          fix: stop("File & folder encryption"),
         },
         {
           icon: "ShieldCheck",
           tag: "With device encryption",
           solution: true,
           title: "Data stays unreadable",
-          muted: "without the right credentials.",
-          text: "Files, apps and system data are protected, and the device’s encryption status is on record for review.",
+          muted: "without the right credentials",
+          text: "When a laptop is lost, encryption limits the impact on your business by protecting the client records, financial data and internal files saved on it.",
           list: [
-            "Unreadable without credentials or keys",
-            "Recovery keys held centrally",
-            "Status reports ready for review",
+            "The drive stays encrypted, even if moved to another computer",
+            "Centrally managed recovery keys let IT unlock the laptop if found",
+            "Status records provide proof of encryption for audits and clients",
           ],
           dark: true,
         },
         {
           icon: USB_ICON,
           tag: "Risk 03",
-          title: "Lost USB Drives",
-          text: "Files on misplaced or unauthorized drives are exposed.",
+          title: "USB Drive Data Leaks",
+          text: "Files on lost, unencrypted USB drives are open to anyone who finds them.",
           fix: stop("USB & removable storage encryption"),
         },
         {
           icon: "Eye",
           tag: "Risk 04",
-          title: "No Proof It Was Encrypted",
+          title: "Missing Proof of Encryption",
           text: "Without status records, you can’t show whether the lost device was protected.",
-          fix: stop("central encryption status & reports"),
+          fix: stop("Central encryption status & reports"),
         },
       ],
     },
@@ -155,29 +155,29 @@ export const deviceEncryption: CyberSolutionContent = {
         heading: "Types of Device\nEncryption Solutions",
         highlightLast: 2,
         subhead:
-          "Four ways to encrypt business data, matched to the device and how sensitive the information is.",
+          "The right type of encryption depends on the device in use and the sensitivity of the data it holds.",
       },
       items: [
         {
           dark: true,
           icon: "Laptop",
-          title: "Full Disk Encryption",
-          text: "Encrypts the entire drive, including the operating system, applications and user files. Used for laptops & desktops, with built-in options such as BitLocker on Windows and FileVault on macOS.",
+          title: "Full-Disk Encryption",
+          text: "Encrypts the entire drive, including the operating system, applications and user files. Suited to laptops and desktops, with built-in options such as BitLocker on Windows Pro or Enterprise and FileVault on macOS.",
         },
         {
           icon: "Folder",
           title: "File & Folder Encryption",
-          text: "Encrypts selected files and folders that hold confidential information. Used for sensitive files & folders.",
+          text: "Encrypts selected files and folders that hold confidential information, such as contracts and payroll data.",
         },
         {
           icon: "Smartphone",
           title: "Mobile Device Encryption",
-          text: "Protects information on supported iOS and Android smartphones and tablets for remote and traveling staff.",
+          text: "Enforces encryption and screen-lock policies on supported iOS and Android smartphones and tablets.",
         },
         {
           icon: USB_ICON,
-          title: "USB & Removable Storage",
-          text: "Secures USB drives and other removable media when they’re misplaced or misused.",
+          title: "USB & Removable Storage Encryption",
+          text: "Encrypts USB drives and other removable media, keeping files protected if a drive is lost or stolen.",
         },
       ],
     },
@@ -189,14 +189,14 @@ export const deviceEncryption: CyberSolutionContent = {
         heading: "Full-Disk Encryption\nvs File Encryption",
         highlightLast: 3,
         subhead:
-          "The choice depends on whether you need to protect a whole device or specific sensitive information. Many businesses use both.",
+          "Full-disk encryption secures everything stored on the drive, while file encryption secures selected information. Many businesses use both for wider protection.",
       },
       caption: "Comparison",
       label: "Full-disk encryption compared with file and folder encryption",
       columns: [
         {
           label: "Full-Disk Encryption",
-          badge: "Every business laptop",
+          badge: "Recommended baseline",
           short: "Full-Disk Encryption",
         },
         {
@@ -219,15 +219,15 @@ export const deviceEncryption: CyberSolutionContent = {
         {
           label: "Best For",
           values: [
-            { text: "Laptops and computers that could be lost or stolen" },
-            { text: "Specific confidential data, by sensitivity" },
+            { text: "Laptops and desktops that could be lost or stolen" },
+            { text: "Confidential data that needs extra protection" },
           ],
         },
         {
           label: "Protects When",
           values: [
-            { text: "The device is lost, stolen or its drive is removed" },
-            { text: "Files are stored, transferred or shared" },
+            { text: "The device is lost or stolen, or its drive is removed" },
+            { text: "Files are stored, or sent while still encrypted" },
           ],
         },
         {
@@ -239,12 +239,12 @@ export const deviceEncryption: CyberSolutionContent = {
         },
       ],
       overlap: {
-        title: "Why many businesses use both",
+        title: "Why Businesses Combine Both:",
         items: [
-          "Full-disk protects the device if it’s lost",
-          "File encryption protects data once it leaves the device",
-          "Both are managed from one console",
-          "Policies set by data sensitivity",
+          "Full-disk encryption protects data on a lost device",
+          "File encryption protects selected data shared in encrypted form",
+          "Both can be managed centrally where the platform allows",
+          "Policies can reflect how sensitive the data is",
         ],
       },
     },
@@ -257,7 +257,7 @@ export const deviceEncryption: CyberSolutionContent = {
         heading: "Device Encryption\nFeatures We Deliver",
         highlightLast: 3,
         subhead:
-          "What your IT team gets once encryption is deployed and managed centrally.",
+          "Central management gives your IT team clearer control over encryption policies, device status and recovery.",
       },
       items: [
         {
@@ -268,12 +268,12 @@ export const deviceEncryption: CyberSolutionContent = {
         {
           icon: "LayoutDashboard",
           title: "Centralized Control",
-          text: "Manage encryption policies, monitor device encryption status and oversee supported endpoints from a single console.",
+          text: "Manage encryption policies, monitor device encryption status and oversee supported endpoints with central tools.",
         },
         {
           icon: "Eye",
           title: "Device Visibility",
-          text: "See the encryption status of supported devices and spot those that need encryption or policy attention.",
+          text: "Identify which supported devices are encrypted and which still need encryption or a policy update.",
         },
         {
           icon: "ClipboardList",
@@ -283,7 +283,7 @@ export const deviceEncryption: CyberSolutionContent = {
         {
           icon: "FileLock",
           title: "Secure File & Removable Media Encryption",
-          text: "Encrypt selected files, folders and supported removable storage so information stays protected when it is transferred or shared.",
+          text: "Encrypt selected files, folders and supported removable storage before information is transferred or shared.",
         },
         {
           icon: "Zap",
@@ -293,26 +293,42 @@ export const deviceEncryption: CyberSolutionContent = {
       ],
     },
     {
+      id: "partners",
+      type: "partners",
+      columns: 3,
+      head: {
+        tag: "Technology partners",
+        heading: "Brands We Deploy & Support",
+        highlightLast: 3,
+        subhead: "",
+      },
+      logos: [
+        { src: "/assets/images/technology-partners/logos/microsoft.webp", alt: "Microsoft logo", width: 350, height: 74, href: "/microsoft-partner-dubai" },
+        { src: "/assets/images/technology-partners/logos/sophos.webp", alt: "Sophos logo", width: 350, height: 60, href: "/sophos-partner-dubai" },
+        { src: "/assets/images/technology-partners/logos/eset.webp", alt: "ESET logo", width: 350, height: 138, href: "/eset-partner-dubai" },
+      ],
+    },
+    {
       id: "why",
       type: "roles",
       head: {
         tag: "Why choose us",
-        heading: "Why Choose GS IT for\nDevice Encryption in Dubai?",
+        heading: "An Experienced Partner for\nDevice Encryption in Dubai",
         highlightLast: 4,
         subhead:
-          "Encryption that fits your devices and your team, with support after it goes live.",
+          "GS IT plans encryption to suit your devices and working patterns, and continues to provide support after deployment.",
       },
       items: [
         {
           dark: true,
           icon: "Target",
           title: "Business-Focused Encryption Solutions",
-          text: "We recommend encryption based on your devices, data protection requirements and existing IT environment.",
+          text: "We recommend encryption based on your devices, the data they hold and the systems you already use.",
         },
         {
           icon: "LayoutDashboard",
           title: "Centralized Device Management",
-          text: "Manage supported encrypted endpoints from central admin tools, with better visibility and control for IT teams.",
+          text: "Give IT teams a central view of encrypted devices, recovery keys and policy settings on supported platforms.",
         },
         {
           icon: "House",
@@ -322,11 +338,11 @@ export const deviceEncryption: CyberSolutionContent = {
         {
           icon: "ListChecks",
           title: "Structured Implementation",
-          text: "Assessment, configuration, testing and verification for a smooth rollout.",
+          text: "Assessment, configuration, deployment and verification follow a plan agreed with your IT team.",
         },
         {
           icon: "UserCheck",
-          title: "Technical Support",
+          title: "Hands-On Engineer Support",
           text: "Help with encryption configuration, device management and ongoing technical requirements within the agreed scope.",
         },
         {
@@ -340,14 +356,15 @@ export const deviceEncryption: CyberSolutionContent = {
       type: "cta",
       id: "contact",
       tag: "Get started",
-      heading: "Are your laptops, phones &\ndrives protected?",
-      highlightLast: 2,
-      image: `${IMG}/Smiling-Professional.webp`, // WebP of the 1.8 MB PNG, same size
+      heading: "Ready to Encrypt Your\nLaptops, Phones & Drives?",
+      highlightLast: 4,
+      image: `${IMG}/encryption-cta-desktop.webp`, // the photo zoomed out and moved right, clear of the text
+      mobImage: `${IMG}/Smiling-Professional.webp`, // phones: the original photo
       imageAlt: "Smiling professional working on a laptop at an office desk",
-      text: "GS IT helps businesses in Dubai encrypt stored information and see the encryption status of every endpoint.",
-      button: { text: "Request a consultation", href: FORM, hideUrl: true },
+      text: "GS IT helps businesses in Dubai encrypt stored information and confirm which supported endpoints are protected.",
+      button: { text: "Book a consultation", href: FORM, hideUrl: true },
       checks: [
-        "Full-disk & endpoint encryption",
+        "Full-disk & file encryption",
         "Laptop & mobile device protection",
         "Removable storage encryption",
         "Centralized encryption management",
@@ -361,20 +378,20 @@ export const deviceEncryption: CyberSolutionContent = {
         heading: "Related Data Protection\nServices",
         highlightLast: 1,
         subhead:
-          "Encryption protects stored data. DLP controls where it goes, and backup brings it back.",
+          "Encryption works best as part of a wider data protection plan that also includes data loss prevention, backup and device management.",
       },
       items: [
         {
           href: "/dlp-solutions",
           image: `${IMG}/dlp-related.webp`,
           title: "Data Loss Prevention (DLP)",
-          text: "Stop sensitive data leaving the business.",
+          text: "Reduce the risk of sensitive data leaving through email, cloud or USB drives.",
         },
         {
           href: "/backup-as-a-service",
           image: `${IMG}/baas-related.webp`,
           title: "Backup as a Service",
-          text: "Managed, monitored backups with tested restores.",
+          text: "Restore files and systems from managed, monitored and tested backups.",
         },
         {
           href: "/device-management-solutions",
@@ -399,7 +416,7 @@ export const deviceEncryption: CyberSolutionContent = {
         {
           question: "What is device encryption?",
           answer:
-            "Device encryption converts readable data stored on a device into an encoded format that can only be accessed with the appropriate authentication credentials or encryption key. It helps protect information on laptops, desktops, smartphones and other supported devices against unauthorized access.",
+            "Device encryption is a security method that uses cryptography to make stored data unreadable without an authorized password, PIN or key. It helps protect information on laptops, desktops, smartphones and other supported devices against unauthorized access.",
         },
         {
           question: "Why is device encryption important for businesses?",
@@ -409,7 +426,7 @@ export const deviceEncryption: CyberSolutionContent = {
         {
           question: "How does device encryption work?",
           answer:
-            "Device encryption uses cryptographic algorithms and encryption keys to convert readable information into an encoded format. When an authorized user accesses the device, the data is decrypted so it can be used normally. The encryption method and authentication process depend on the selected solution and device.",
+            "Device encryption uses cryptographic algorithms and encryption keys to convert readable information into an unreadable format. When an authorized user opens a file, it is decrypted for use while the stored copy stays encrypted. The encryption method and authentication process depend on the selected solution and device.",
         },
         {
           question: "What types of devices should be encrypted?",
@@ -419,7 +436,7 @@ export const deviceEncryption: CyberSolutionContent = {
         },
         {
           question:
-            "What is the difference between full-disk encryption & file encryption?",
+            "What is the difference between full-disk encryption and file encryption?",
           answer:
             "Full-disk encryption protects the entire storage drive, including the operating system, applications and stored files. File encryption protects selected files or folders. The choice depends on whether an organization needs protection across an entire device or for specific sensitive information.",
         },
@@ -427,7 +444,7 @@ export const deviceEncryption: CyberSolutionContent = {
           question:
             "Does device encryption protect data if a laptop is stolen?",
           answer:
-            "Yes. Full-disk encryption helps prevent unauthorized users from accessing the information stored on a protected laptop. Protection depends on correct encryption configuration, authentication controls and how the device is accessed.",
+            "Yes. Full-disk encryption helps prevent unauthorized users from accessing the information stored on a protected laptop. Protection depends on correct configuration, strong authentication and whether the laptop was locked or powered off when it was stolen.",
         },
         {
           question: "Can device encryption affect device performance?",
@@ -448,7 +465,7 @@ export const deviceEncryption: CyberSolutionContent = {
         {
           question: "Does GS IT provide device encryption services in Dubai?",
           answer:
-            "Yes. GS IT helps businesses in Dubai and across the UAE with device encryption solution selection, deployment, configuration and technical support. The exact service scope depends on the selected platform and organizational requirements.",
+            "Yes. GS IT helps businesses in Dubai and across the UAE with device and endpoint encryption solution selection, deployment, configuration and technical support. The exact service scope depends on the selected platform and organizational requirements.",
         },
       ],
     },
@@ -458,7 +475,7 @@ export const deviceEncryption: CyberSolutionContent = {
     tag: "Get in touch",
     heading: "Protect Your Business Devices\n& Confidential Data",
     highlightLast: 3,
-    text: "Tell us how many laptops, phones and drives your team uses and what data they hold. We’ll recommend the right encryption and how to manage it.",
+    text: "Tell us how many laptops, phones and drives your team uses and what kind of data is stored on them. We’ll recommend suitable encryption and explain how it can be managed.",
     contacts: [
       {
         label: "Call us",
@@ -474,13 +491,14 @@ export const deviceEncryption: CyberSolutionContent = {
     formId: "get-in-touch",
     formTitle: "Request a Consultation",
     formSub:
-      "Tell us about your devices and we’ll recommend the right encryption.",
-    submit: "Request a Consultation",
+      "Share a few details about your devices and requirements.",
+    submit: "Submit request",
+    messageLabel: "Your devices and requirements",
     image: `${IMG}/encryption-hero.webp`,
     narrowForm: true,
     steps: [
       {
-        title: "Device & environment assessment",
+        title: "Review of your current setup",
         text: "Device types, operating systems and current protection.",
       },
       {

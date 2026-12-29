@@ -60,6 +60,7 @@ export interface EnquiryTabsData {
   detailsTitle: string; // "Your details"
   messageLabel: string;
   messagePlaceholder: string;
+  personalContact?: boolean; // optional (default off): for private customers, no Company field and "Email" instead of "Work email"
   tallMessageOnPhones?: boolean; // optional (default off): below 640px the message box has room for 4 lines instead of 3
   initial?: Record<string, string>; // starting values, e.g. the product page's own model
   page: string; // hidden "page" field

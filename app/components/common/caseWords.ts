@@ -53,7 +53,7 @@ export const CASE_WORDS: string[] = [
   "MFA", "SSO", "SAML", "SCIM", "LDAP", "PKI", "TPM", "OTP", "TOTP", "HOTP", "OATH", "TLS", "S/MIME", "SSL", "SSH", "AES", "DMARC", "DKIM",
   "SPF", "BEC", "DoS", "DDoS", "MDM", "MAM", "UEM", "EMS", "EPP", "EPM", "LAPS", "AMSI", "DSPM", "KQL", "MITRE", "OpenID",
   "reCAPTCHA", "eDiscovery", "BitLocker", "FileVault", "TrustZone", "SnortML", "ESET", "CrowdStrike",
-  "SentinelOne", "NinjaOne", "KuppingerCole", "SpiderLabs", "InsightVM", "TruRisk", "SecPod", "X-Ops", "VBSpam", "AIRS",
+  "SentinelOne", "GlobalProtect", "AnyConnect", "NinjaOne", "KuppingerCole", "SpiderLabs", "InsightVM", "TruRisk", "SecPod", "X-Ops", "VBSpam", "AIRS",
 
   // Compute, storage and cloud
   "NAS", "SAN", "DAS", "QNAP", "NetApp", "RAID", "SSD", "HDD", "NVMe", "PCIe", "SATA", "iSCSI", "NFS", "eMMC", "ECC", "RAM", "DRAM", "CPU", "vCPU", "GPU",

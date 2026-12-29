@@ -24,7 +24,7 @@ const Index = ({ page }: { page: CyberSolutionPage }) => {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
-      <Hero page={page} />
+      <Hero page={page} mobileImageHeight={340} />
       <DeliverSection s={section(page, 0, "deliver")} w={W} /> {/* #wwd */}
       <RisksSection s={section(page, 1, "risks")} w={W} /> {/* #problem */}
       <ChoicesSection s={section(page, 2, "choices")} w={W} /> {/* #offer */}

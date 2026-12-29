@@ -1,4 +1,4 @@
-// Generated word for word from the design handoff (html/gsit-cybersecurity-handoff/pages/business-continuity-disaster-recovery-dubai.html).
+// Text follows the edited handoff business-continuity-disaster-recovery-edited.html.
 // Head tags and JSON-LD: this page's own SEO file, ./seo.ts
 // Images: public/assets/images/business-continuity-disaster-recovery-dubai. Icons: lucide names where lucide has the same icon, otherwise the design's SVG.
 import type { CyberSolutionContent } from "../types";
@@ -35,9 +35,9 @@ const POLICY_ICON =
 const NETWORK_ICON =
   '<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5 6.5 17M12 11.5l5.5 5.5"/>';
 
-// "With a BCDR plan:" line with its bold phrase
+// "How BCDR helps:" line with its bold phrase
 const plan = (bold: string, rest: string) => ({
-  label: "With a BCDR plan:",
+  label: "How BCDR helps:",
   text: { text: `${bold}${rest}`, links: [{ text: bold }] },
 });
 
@@ -45,28 +45,28 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
   slug: SLUG,
   pageName: NAME, // page name sent with the enquiry form
   hero: {
-    tag: "Business Continuity & Disaster Recovery · Dubai, UAE",
+    tag: "BCP & DRaaS Services · Dubai & UAE",
     heading:
-      "Stay Running Through Any Disruption:\nBusiness Continuity & Disaster Recovery Solutions in Dubai",
-    highlightLast: 8,
+      "Business Continuity & Disaster Recovery\nSolutions in Dubai",
+    highlightLast: 3,
     description:
-      "A server fails, a cyber attack locks your files or a key system goes offline. GS IT provides business continuity and disaster recovery solutions that keep essential work going and bring your IT systems back, with a plan built around how your business actually works.",
+      "Server failures, cyberattacks and outages can interrupt any business. GS IT provides business continuity and disaster recovery solutions across the UAE that prepare your teams to respond and set clear recovery targets for your critical systems.",
     buttons: [
-      { text: "Get a BCDR assessment", href: FORM, hideUrl: true, outline: false },
-      { text: "Explore our services", href: "#offer", hideUrl: true, outline: true },
+      { text: "Explore our services", href: "#offer", hideUrl: true, outline: false },
+      { text: "Get a BCDR assessment", href: FORM, hideUrl: true, outline: true },
     ],
     // "\n" in desc: line break from 1280px up; smaller screens show it as a space
     points: [
       {
-        value: `${portfolioData.years}+ Years`,
-        desc: "IT & Security Services\nAcross the UAE",
+        value: `${portfolioData.years}+ years`,
+        desc: "IT & security services\nacross the UAE",
       },
       {
         value: "BCP + DR",
-        desc: "Continuity Planning &\nIT Recovery, One Team",
+        desc: "Continuity planning &\nIT recovery",
       },
-      { value: "RTO & RPO", desc: "Agreed for Every\nCritical Function" },
-      { value: "Tested", desc: "Recovery Tests &\nContinuity Exercises" },
+      { value: "RTO & RPO", desc: "Agreed for every\ncritical function" },
+      { value: "Tested", desc: "Recovery tests &\ncontinuity exercises" },
     ],
     image: {
       src: `${IMG}/bcdr-hero.webp`,
@@ -82,17 +82,17 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
       id: "wwd",
       type: "deliver",
       head: {
-        tag: "What we do",
-        heading: "What Are Business Continuity &\nDisaster Recovery Solutions?",
-        highlightLast: 3,
+        tag: "Overview",
+        heading: "Plan Ahead, Recover Faster",
+        highlightLast: 2,
         subhead:
-          "Business continuity and disaster recovery (BCDR) keeps your critical operations running during a disruption and restores your IT systems, applications and data afterwards.",
+          "GS IT’s business continuity and disaster recovery (BCDR) solutions help keep your critical operations running during a disruption while your IT systems, applications and data are restored.",
       },
       card: {
         icon: "ShieldCheck",
-        title: "One plan for people,",
-        muted: "processes & IT systems",
-        text: "Business continuity looks after people, processes and essential business functions. Disaster recovery looks after technology and IT infrastructure. GS IT brings both together, from the first assessment through to planning, implementation and ongoing recovery support.",
+        title: "One Plan for People,",
+        muted: "Processes & IT Systems",
+        text: "Business continuity covers people, processes and essential business functions, while disaster recovery covers technology and IT infrastructure. GS IT brings both together through assessment, planning, implementation and ongoing recovery support.",
         link: { text: "Get a BCDR assessment", href: FORM, hideUrl: true },
       },
       caption: "How we deliver",
@@ -100,26 +100,26 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         {
           icon: "Search",
           meta: "Step 1",
-          title: "Assess & analyze business impact",
-          text: "We review your operations, IT infrastructure and risks, then identify critical functions, their dependencies and the real cost of downtime.",
+          title: "Assess & Analyze Business Impact",
+          text: "We review your operations, IT infrastructure and risks, then identify critical functions, their dependencies and the likely cost of downtime.",
         },
         {
           icon: "Target",
           meta: "Step 2",
-          title: "Define recovery objectives",
-          text: "We agree RTO and RPO targets for each critical business function and IT workload.",
+          title: "Define Recovery Objectives",
+          text: "GS IT works with your team to set RTO and RPO targets for each critical business function and IT workload.",
         },
         {
           icon: "UserCheck",
           meta: "Step 3",
-          title: "Design, implement & document",
+          title: "Design, Implement & Document",
           text: "We build continuity procedures and the disaster recovery setup, document every step and assign responsibilities.",
         },
         {
           icon: "RefreshCw",
           meta: "Step 4",
-          title: "Test & review",
-          text: "We run continuity exercises and recovery tests, review the results and fix any gaps before a real incident does.",
+          title: "Test & Review",
+          text: "Continuity exercises and recovery tests show how well the plan performs, and our team closes any gaps they reveal.",
         },
       ],
     },
@@ -129,10 +129,10 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
       highlight: -1,
       head: {
         tag: "Understanding your recovery needs",
-        heading: "Business Continuity vs Disaster\nRecovery vs Backup",
+        heading: "Business Continuity vs. Disaster\nRecovery vs. Backup",
         highlightLast: 3,
         subhead:
-          "These three are often confused, but each does a different job. Backup keeps copies of your data, disaster recovery brings your IT systems back, and business continuity keeps the business itself running while that happens.",
+          "Backup, disaster recovery and business continuity are often confused, although each has a separate purpose. Backup keeps copies of your data, disaster recovery restores your IT systems, and business continuity keeps essential operations running during the recovery.",
       },
       caption: "Aspect",
       label: "Business continuity, disaster recovery and backup compared",
@@ -169,9 +169,9 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         {
           label: "Recovery Targets",
           values: [
-            { text: "Backup frequency and retention" },
+            { text: "RPO and RTO for data restores" },
             { text: "Agreed RTO and RPO" },
-            { text: "Recovery priorities for critical functions" },
+            { text: "Recovery time targets for critical functions" },
           ],
         },
         {
@@ -186,16 +186,17 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         },
       ],
       overlap: {
-        title: "A complete resilience strategy usually needs all three",
+        title: "A Complete Resilience Strategy Usually Needs All Three",
         items: [
           {
-            text: "Backup gives you data to recover, through our managed backup services",
+            text: "Backup provides recoverable copies of your data through our managed backup services",
             links: [
               { text: "managed backup services", href: "/backup-as-a-service" },
             ],
           },
           "Disaster recovery gives you a tested way to restore IT services",
-          "Business continuity sets out how essential work carries on in the meantime",
+          "Business continuity sets out how essential work continues during recovery",
+          "Regular testing and review keep all three aligned as your systems change",
         ],
       },
     },
@@ -207,7 +208,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         heading: "Is Your Business Ready for\nan Unexpected Disruption?",
         highlightLast: 3,
         subhead:
-          "Most disruptions don’t come with a warning. Without a clear continuity and recovery plan, businesses face longer downtime, lost data and confusion at the worst possible moment. Here’s what a plan changes.",
+          "Most disruptions happen without warning. A clear continuity and recovery plan helps your business limit downtime, protect its data and respond in an organized way.",
       },
       items: [
         {
@@ -222,16 +223,16 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         {
           icon: "FileText",
           title: "No Recovery Plan",
-          text: "Without written recovery steps, valuable time is lost working out how to get back up and running.",
+          text: "Without written recovery steps, valuable time is lost deciding which systems to restore and in what order.",
           fix: plan(
-            "a faster, calmer response",
+            "a faster, more organized response",
             ", with responsibilities and recovery steps agreed in advance.",
           ),
         },
         {
           icon: "Database",
           title: "Data Loss",
-          text: "Accidental deletion, corrupted systems or a cyber attack can leave important business data out of reach.",
+          text: "Accidental deletion, corrupted systems or a cyberattack can leave important business data lost or inaccessible.",
           fix: plan(
             "better data recovery",
             ", with critical business information backed up and recoverable.",
@@ -240,7 +241,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         {
           icon: "Users",
           title: "Unclear Responsibilities",
-          text: "When nobody knows who does what, the response slows down and mistakes happen.",
+          text: "When recovery roles are not clearly defined, the response slows down and mistakes become more likely.",
           fix: plan(
             "clear roles",
             ", so employees and response teams know what they are responsible for.",
@@ -252,7 +253,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
           text: "Staff, customers, suppliers and day-to-day processes all feel the impact when critical services go down.",
           fix: plan(
             "stronger resilience",
-            " against infrastructure failures, cyber incidents and other surprises.",
+            " against infrastructure failures, cyber incidents and other unexpected events.",
           ),
         },
         {
@@ -260,8 +261,8 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
           title: "Recovery Uncertainty",
           text: "Without agreed recovery targets and testing, you can’t say how long recovery will take or how much data could be lost.",
           fix: plan(
-            "visibility of readiness",
-            ", with documented RTO and RPO targets and test records that show how ready you really are.",
+            "clear evidence of readiness",
+            ", with documented RTO and RPO targets and recovery test records.",
           ),
         },
       ],
@@ -274,7 +275,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         heading: "Business Continuity & Disaster\nRecovery Services We Provide",
         highlightLast: 4,
         subhead:
-          "We help with both sides of resilience: planning how your business keeps working, and the technical work of getting IT systems back, with managed recovery through DRaaS.",
+          "Our services help your business maintain essential operations during a disruption and restore IT systems in the right order, with managed recovery available through DRaaS.",
       },
       items: [
         {
@@ -286,7 +287,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
           },
           title: "Business Continuity Planning (BCP) Services",
           paragraphs: [
-            "A business continuity plan tells your team how to keep essential work going during a disruption. We identify your critical business functions, assess operational risks and put clear procedures in place.",
+            "A business continuity plan gives your team clear steps for maintaining essential operations during a disruption. We identify your critical business functions, assess operational risks and document the procedures to follow.",
           ],
           button: {
             text: "Discuss your business continuity requirements",
@@ -309,7 +310,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
             },
             {
               title: "Crisis Communication Planning",
-              text: "Agree who tells employees, stakeholders and partners what, and when, during a disruption.",
+              text: "Define who communicates with employees, stakeholders and partners during a disruption, what they share and when.",
             },
             {
               title: "Business Continuity Management & Review",
@@ -327,10 +328,10 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
           },
           title: "Disaster Recovery Solutions",
           paragraphs: [
-            "Disaster recovery gets your critical IT systems, applications and data back after an infrastructure failure, cyber incident or other disruption. GS IT designs and implements recovery across on-premises, cloud and hybrid environments.",
+            "Disaster recovery restores your critical IT systems, applications and data after an infrastructure failure, cyber incident or other disruption. GS IT designs and implements recovery across on-premises, cloud and hybrid environments.",
           ],
           button: {
-            text: "Explore disaster recovery solutions",
+            text: "Plan your disaster recovery",
             shortText: "Get a consultation",
             href: enquiryHref("disaster-recovery"),
             hideUrl: true,
@@ -367,7 +368,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
           },
           title: "Disaster Recovery as a Service (DRaaS)",
           paragraphs: [
-            "DRaaS gives you disaster recovery as a managed service. It suits businesses that don’t want to run their own secondary site or manage the full recovery setup in-house.",
+            "DRaaS provides disaster recovery as a managed service, covering replication, monitoring, testing and failback support without the need to run your own secondary site.",
           ],
           note: {
             label: "Best for:",
@@ -432,9 +433,9 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
       label:
         "Business continuity and disaster recovery service options compared",
       columns: [
-        { label: "Complete BCDR Program", badge: "Most complete" },
+        { label: "Complete BCDR Program", badge: "Widest scope" },
         { label: "BCP Consulting" },
-        { label: "Managed Disaster Recovery" },
+        { label: "Managed Disaster Recovery (DRaaS)" },
       ],
       rows: [
         {
@@ -447,7 +448,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
               text: "Businesses that need a structured business continuity plan",
             },
             {
-              text: "Businesses that need a clear plan to restore critical IT systems",
+              text: "Businesses that want IT recovery planned, tested and managed for them",
             },
           ],
         },
@@ -455,13 +456,13 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
           label: "Scope Can Include",
           values: [
             {
-              text: "BCP and DR planning, business impact and risk assessment, recovery architecture and objectives, testing, ongoing review",
+              text: "Everything in BCP Consulting and Managed Disaster Recovery, delivered as one program with ongoing review",
             },
             {
               text: "Business impact analysis, risk assessment, continuity strategy and policy, roles and communication, continuity exercises",
             },
             {
-              text: "DR architecture, replication planning, recovery runbooks, RTO and RPO definition, recovery testing and monitoring (where included)",
+              text: "DR architecture, recovery environment setup, replication, recovery runbooks, RTO and RPO definition, recovery testing, monitoring and failback support",
             },
           ],
         },
@@ -469,7 +470,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
           label: "Key Deliverables",
           values: [
             {
-              text: "Integrated BCDR documentation, recovery procedures, test records",
+              text: "Integrated BCDR plan, BIA report, recovery procedures, agreed test records",
             },
             {
               text: "Business continuity plan, BIA report, agreed test records",
@@ -481,7 +482,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         },
       ],
       overlap: {
-        title: "What drives the cost of a BCDR engagement",
+        title: "What Drives the Cost of a BCDR Engagement",
         items: [
           "Number of business functions & IT workloads in scope",
           "Your RTO & RPO targets",
@@ -498,34 +499,34 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         heading: "Business Continuity Services\nfor Businesses of Every Size",
         highlightLast: 5,
         subhead:
-          "We scope BCDR around your most critical functions and IT systems, and work within your resources.",
+          "The right BCDR scope depends on the size of your business, the way its sites and systems are connected and any regulations it must meet.",
       },
       items: [
         {
           dark: true,
           icon: "Users",
           title: "SMEs",
-          text: "Start with the most critical functions & systems.",
+          text: "Start with the functions and systems you rely on most.",
         },
         {
           icon: NETWORK_ICON,
           title: "Multi-Site Businesses",
-          text: "Branches, shared systems & dependencies.",
+          text: "Coordinate recovery across branches and the systems they share.",
         },
         {
           icon: "Cloud",
           title: "Cloud & Hybrid IT",
-          text: "On-premises, cloud or a mix of both.",
+          text: "Protect workloads that run on your own servers and in the cloud.",
         },
         {
           icon: POLICY_ICON,
           title: "Regulated Organizations",
-          text: "Sector-specific continuity obligations.",
+          text: "Prepare for the continuity obligations that apply to your sector.",
         },
         {
           icon: "UserCheck",
           title: "Lean IT Teams",
-          text: "Managed recovery through DRaaS.",
+          text: "Hand over day-to-day recovery management through DRaaS.",
         },
       ],
     },
@@ -538,13 +539,13 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         heading: "Key Capabilities of Our\nBCDR Solutions",
         highlightLast: 2,
         subhead:
-          "Planning, recovery technology and clear documentation, so your team knows exactly what to do when something goes wrong.",
+          "Planning, recovery technology and clear documentation work together to prepare your team for a disruption and support a controlled recovery.",
       },
       items: [
         {
           icon: "Clock",
           title: "Recovery Time Objective (RTO)",
-          text: "The maximum acceptable time to restore a system or business function after an interruption.",
+          text: "The target time to restore a system or business function after an interruption.",
         },
         {
           icon: "Database",
@@ -559,7 +560,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         {
           icon: "Copy",
           title: "Workload Replication",
-          text: "Up-to-date recovery copies of selected systems and workloads.",
+          text: "Recovery copies of selected systems and workloads, refreshed to match your agreed RPO.",
         },
         {
           icon: "RefreshCw",
@@ -569,7 +570,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         {
           icon: "Database",
           title: "Protected Backup Integration",
-          text: "Your backup and recovery arrangements built into the wider disaster recovery strategy.",
+          text: "Protected backup copies connected to your wider disaster recovery strategy.",
         },
         {
           icon: "CircleCheck",
@@ -592,14 +593,14 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
           "Why Choose GS IT for Business\nContinuity & Disaster Recovery in Dubai?",
         highlightLast: 5,
         subhead:
-          "Good BCDR takes more than backup software. GS IT brings operational planning and technical recovery together.",
+          "Effective BCDR involves more than backup software, which is why GS IT brings operational planning and technical recovery together.",
       },
       items: [
         {
           dark: true,
           icon: "Target",
           title: "Business-Focused Planning",
-          text: "We start with your critical business functions and dependencies, not the technology.",
+          text: "We identify critical functions and dependencies before recommending technology.",
         },
         {
           icon: "Search",
@@ -632,9 +633,9 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
       type: "cta",
       id: "contact",
       tag: "Get started",
-      heading: "Not sure which service\nyou need?",
+      heading: "Not Sure Which Service\nYou Need?",
       highlightLast: 2,
-      text: "Tell us about your business and IT environment. We’ll assess your continuity and recovery needs and recommend a practical scope.",
+      text: "Describe your operations and current IT setup, and GS IT will recommend the services that fit your priorities.",
       button: { text: "Talk to GS IT", href: FORM, hideUrl: true },
       image: `${IMG}/bcdr-office-discussion.webp`,
       imageAlt: "Colleagues discussing work together at office computers",
@@ -653,7 +654,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         heading: "Related Data Protection\nServices",
         highlightLast: 1,
         subhead:
-          "BCDR keeps the business running and brings IT back. These services protect the data itself.",
+          "Backup, data loss prevention and encryption strengthen your recovery plan by protecting the information your business depends on.",
       },
       items: [
         {
@@ -666,7 +667,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
           href: "/dlp-solutions",
           image: `${IMG}/dlp-related.webp`,
           title: "Data Loss Prevention (DLP)",
-          text: "Stop sensitive data leaving the business.",
+          text: "Stop sensitive data from leaving the business.",
         },
         {
           href: "/device-encryption",
@@ -690,13 +691,13 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
       items: [
         {
           question:
-            "What is the difference between a business continuity plan & a disaster recovery plan?",
+            "What is the difference between a business continuity plan and a disaster recovery plan?",
           answer:
             "A business continuity plan keeps essential business operations running during a disruption. A disaster recovery plan restores IT systems, applications and data. Together, they help a business prepare for and recover from unexpected incidents.",
         },
         {
           question:
-            "What do business continuity & disaster recovery services include?",
+            "What do business continuity and disaster recovery services include?",
           answer:
             "They typically include business impact analysis, risk assessment, continuity planning, disaster recovery architecture, RTO and RPO definition, recovery procedures and testing. The exact scope depends on your business and IT requirements.",
         },
@@ -707,13 +708,13 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         },
         {
           question:
-            "What is the difference between backup & disaster recovery?",
+            "What is the difference between backup and disaster recovery?",
           answer:
             "Backup makes copies of your data so it can be restored. Disaster recovery uses planned procedures and recovery infrastructure to bring IT systems and services back after an incident. Backup is an important part of most disaster recovery strategies, but on its own it is not a recovery plan.",
           links: [{ text: "copies of your data", href: "/backup-as-a-service" }],
         },
         {
-          question: "What are RTO & RPO in disaster recovery?",
+          question: "What are RTO and RPO in disaster recovery?",
           answer:
             "RTO (Recovery Time Objective) is the target time to restore a system or business function. RPO (Recovery Point Objective) is the maximum acceptable data loss, measured in time. Both are set according to your business priorities and technical requirements.",
         },
@@ -721,13 +722,13 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
           question:
             "Can disaster recovery help a business recover from ransomware?",
           answer:
-            "Yes. A disaster recovery strategy supports ransomware recovery through protected backups, tested recovery procedures and isolated restore environments. It does not prevent an attack, and it cannot guarantee that every affected system will be restored.",
+            "Yes. A disaster recovery strategy supports ransomware recovery through protected backups, tested recovery procedures and, where the chosen solution supports them, isolated restore environments. It does not prevent an attack, and it cannot guarantee that every affected system will be restored.",
         },
         {
           question:
-            "How much do business continuity & disaster recovery services cost in Dubai?",
+            "How much do business continuity and disaster recovery services cost in Dubai?",
           answer:
-            "Cost depends on the number of business functions and IT workloads in scope, your RTO and RPO targets, the recovery infrastructure and how much ongoing management you need. GS IT assesses your requirements first, then prepares a clear scope and quotation.",
+            "There is no fixed price, because each project differs in the functions and workloads included, the recovery targets, the type of recovery infrastructure and the level of ongoing management. GS IT assesses your requirements and then prepares a clear scope and quotation.",
         },
         {
           question:
@@ -738,13 +739,13 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
         {
           question: "How often should a BCDR plan be tested?",
           answer:
-            "Test often enough to match your business risks, any regulatory or contractual requirements and the pace of change in your IT environment. Schedule recovery tests and continuity exercises regularly, and test again after any significant change.",
+            "A BCDR plan should be tested at least once a year and again after any significant change. Critical systems, regulatory requirements or frequent IT changes may call for more regular recovery tests.",
         },
         {
           question:
-            "Does GS IT provide business continuity & disaster recovery for SMEs?",
+            "Does GS IT provide business continuity and disaster recovery for SMEs?",
           answer:
-            "Yes. We scope BCDR for small and medium-sized businesses as well as larger organizations, starting with the most critical business functions and IT systems and working within your resources.",
+            "Yes. GS IT provides business continuity and disaster recovery for small and medium-sized businesses as well as larger organizations. An SME can begin with a smaller scope, such as a business impact analysis or recovery planning for a few key systems, and extend it over time.",
         },
         {
           question:
@@ -767,7 +768,7 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
     tag: "BCDR assessment",
     heading: "Prepare Your Business\nfor the Unexpected",
     highlightLast: 3,
-    text: "A disruption affects more than your IT systems. It can stop operations, delay services and shake customer confidence. Work with GS IT to assess your continuity and recovery needs and build a practical plan for your business.",
+    text: "A disruption affects more than your IT systems. It can stop operations, delay services and weaken customer confidence. Work with GS IT to assess your continuity and recovery needs and build a practical plan for your business.",
     contacts: [
       {
         label: "Call us",
@@ -786,21 +787,22 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
       "Tell us about your business and IT environment, and we’ll scope the right plan.",
     tabs: TABS,
     noDefaultTab: true,
-    submit: "Get a BCDR Assessment",
+    submit: "Submit request",
+    engineer: "specialist", // "A GS IT specialist will review your request…" under the form
     image: `${IMG}/bcdr-hero.webp`,
     narrowForm: true,
     steps: [
       {
         title: "Understand your recovery requirements",
-        text: "Identify critical systems & dependencies.",
+        text: "Identify critical systems and dependencies.",
       },
       {
         title: "Set realistic RTO & RPO targets",
-        text: "Matched to each business function & workload.",
+        text: "Matched to each critical function and workload.",
       },
       {
         title: "Discuss the right recovery strategy",
-        text: "For your IT environment.",
+        text: "Compare options that suit your IT environment.",
       },
     ],
   },
