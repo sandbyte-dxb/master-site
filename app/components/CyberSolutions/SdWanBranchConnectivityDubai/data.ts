@@ -6,7 +6,7 @@ import { CLIENT_LOGOS, CONTACTS, ROUTES, partnerLogo } from "../shared/it-infras
 
 const QUOTE = "#sdwan-quote";
 // Phone banner, also the social-share image (mobile banner stays JPEG)
-const MOBILE = "/assets/images/network-solutions/sd-wan-branch-connectivity-dubai-og.jpg";
+const MOBILE = "/assets/images/network-solutions/sd-wan-mobile.jpg";
 
 export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
   slug: "sd-wan-branch-connectivity-dubai",
@@ -28,7 +28,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
       { value: "End-to-End", desc: "Design to managed support" },
     ],
     image: {
-      src: "/assets/images/network-solutions/sd-wan-branch-connectivity-dubai-hero.webp",
+      src: "/assets/images/network-solutions/sd-wan-branch-connectivity-dubai-hero.jpg",
       // One alt for every screen (desktop and phone banner) and the share image, from the SEO handoff
       alt: "Network engineer at a desk monitoring branch connectivity across UAE sites on an SD-WAN console, with a network switch and server racks behind",
       width: 1856,
@@ -834,7 +834,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
       { title: "We suggest a design", text: "You receive a recommended platform, link mix and pilot site." },
       { title: "You get an itemized proposal", text: "Hardware, licenses, links, installation and support, listed separately." },
     ],
-    image: "/assets/images/network-solutions/sd-wan-branch-connectivity-cta.webp",
+    // image: "/assets/images/network-solutions/sd-wan-branch-connectivity-cta.webp",
     contacts: CONTACTS,
     formId: "sdwan-quote",
     formTitle: "Request an SD-WAN Assessment",
