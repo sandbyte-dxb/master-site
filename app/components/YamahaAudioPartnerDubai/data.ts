@@ -11,14 +11,7 @@ import type { DarkCtaData } from "@/app/components/common/Sections/DarkCta";
 const IMG = "/assets/images/yamaha";
 const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  url: "/yamaha-audio-partner-dubai",
-  title: "Yamaha Audio Partner Dubai | Yamaha Pro Audio Systems | GS IT",
-  description:
-    "GS IT is a Yamaha audio partner in Dubai. We supply, install and support Yamaha mixers, processors, amplifiers and speakers across the UAE.",
-  image: `${IMG}/yamaha-partner-banner.webp`,
-  imageAlt: "Yamaha powered loudspeakers, subwoofers, stage monitors and a column PA system",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData: FeatureItem = {
   tag: "Yamaha partner in Dubai",
@@ -26,10 +19,11 @@ export const bannerData: FeatureItem = {
   highlightLast: 8,
   description:
     "GS IT is a Yamaha audio partner in Dubai for auditoriums, hotels, offices, schools, places of worship and event venues. We supply, design, install and support Yamaha mixers, processors, amplifiers, speakers and conferencing systems across the UAE, and one team stays accountable after go-live.",
-  backgroundImage: seo.image,
-  mobbanner: seo.image,
+  backgroundImage: `${IMG}/yamaha-partner-banner.webp`,
+  backgroundImageAlt: "Yamaha professional loudspeaker range",
+  mobbanner: `${IMG}/yamaha-partner-banner.webp`,
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -189,7 +183,7 @@ export const servicesData: ServicesDataType = {
       icon: "Wrench",
       title: "Installation and programming",
       description:
-        "Dedicated AV installers mount and cable the system. Specialist engineers programme processing, zones and Dante routing. See our AV installation service.",
+        "Dedicated AV installers mount and cable the system. Specialist engineers program processing, zones and Dante routing. See our AV installation service.",
       links: [{ text: "AV installation service", href: "/av-installation-and-integration" }],
     },
     {

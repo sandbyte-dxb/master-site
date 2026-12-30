@@ -73,7 +73,7 @@ function ChoiceCard({ c, className = "" }: { c: Choice; className?: string }) {
               <dt className={`text-[12.5px] uppercase tracking-[0.06em] ${d ? "text-white/70" : "text-[#6d6d6d]"}`}>{r.label}</dt>
               {r.text && (
                 <dd className={`m-0 text-16 ${r.blue ? (d ? "font-medium text-white" : "font-medium text-primary") : d ? "text-white/90" : "text-[#111]"}`}>
-                  {r.text}
+                  <Linked value={{ text: r.text, links: r.links }} className={d ? "text-white underline underline-offset-[3px]" : undefined} />
                 </dd>
               )}
               {r.checks && (

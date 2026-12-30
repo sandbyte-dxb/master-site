@@ -23,7 +23,8 @@ export const reduceItEffortWithCentralizedDataBackup: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/reduce-it-effort-with-centralized-data-backup/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Four colleagues in business attire reviewing a laptop together"
   },
   "dek": "What to back up, where copies should live, how to prove restores work and who owns each part.",
   "date": "2026-12-11",
@@ -62,7 +63,7 @@ export const reduceItEffortWithCentralizedDataBackup: BlogPostContent = {
       },
       {
         "question": "Is cloud backup enough on its own?",
-        "answer": "It covers off-site protection, but restores can be slow for large systems. Many businesses keep a local copy for speed and a cloud copy for resilience."
+        "answer": "It covers off-site protection, but restores can be slow for large systems. Many businesses keep a <a href=\"/nas-solutions\">local copy</a> for speed and a cloud copy for resilience."
       }
     ]
   },

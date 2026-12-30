@@ -83,8 +83,9 @@ export interface Choice {
   title: string;
   titleAs?: "h3" | "h4" | "p"; // tag of the card title (default h3, same look); "h4" for cards under a card group; "p" for a figure that is not a heading, e.g. "150+"
   text?: Rich;
-  // label / value lines under a rule; checks: ticked lines; blue: highlighted value (e.g. "Often a fit when")
-  rows?: { label: string; text?: string; checks?: string[]; blue?: boolean }[];
+  // label / value lines under a rule; checks: ticked lines; blue: highlighted value (e.g. "Often a fit when");
+  // links: optional phrases in text that link somewhere (as in Rich); left off, the text shows as before
+  rows?: { label: string; text?: string; links?: Rich["links"]; checks?: string[]; blue?: boolean }[];
   link?: { text: string; href: string; hideUrl?: boolean }; // text link with an arrow at the bottom; hideUrl: same-page "#…" target as a button, no address on hover
   button?: { text: string; href: string; hideUrl?: boolean }; // outline pill button at the bottom; hideUrl: optional, same-page "#…" target as a button, no address on hover
   chips?: LinkItem[]; // optional small outline link pills under the link (e.g. the Wi-Fi sub-pages on /network-solutions)

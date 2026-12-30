@@ -22,7 +22,7 @@ import {
 
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData as FeatureItem} descstyle="max-w-[60ch]" desktopOverlay />
+    <BannerMain bannerData={bannerData as FeatureItem} descstyle="max-w-[60ch]" desktopOverlay useMobbannerAlt />
     <OverviewBento data={overviewData as BentoData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <ProductFamilies data={rangeData as RangeData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <ServicesGrid data={servicesData as ServicesDataType} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />

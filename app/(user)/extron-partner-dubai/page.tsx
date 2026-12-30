@@ -1,16 +1,15 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/AvPartner/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { extronPartner as data } from "@/app/components/AvPartner/data/extron-partner-dubai";
-import { avPartnerMetadata, avPartnerJsonLd } from "@/app/components/AvPartner/metadata";
-import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { extronPartnerMetadata, extronPartnerJsonLd } from "@/app/components/AvPartner/seo/extron-partner-dubai.seo";
 
-export const metadata: Metadata = avPartnerMetadata(data);
-
-const jsonLd = avPartnerJsonLd(data, "Extron", "Extron Partner Dubai");
+// Head tags and JSON-LD live in the page's SEO file (AvPartner/seo/extron-partner-dubai.seo.ts).
+export const generateMetadata = extronPartnerMetadata;
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: extronPartnerJsonLd() }} />
+        <PageSchema path="/extron-partner-dubai" />
         <Index data={data} />
     </>
 );

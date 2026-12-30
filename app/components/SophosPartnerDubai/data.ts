@@ -9,12 +9,7 @@ import type { RangeData, RangeFamily } from "./Sections/Range";
 
 // Content for /sophos-partner-dubai
 
-export const seo = {
-  title: "Sophos Partner in Dubai | Sophos Gold Partner | GS IT",
-  description:
-    "GS IT is a Sophos Gold Partner in Dubai. We supply, license, deploy and support Sophos firewalls, endpoint, email, Wi-Fi and switches across the UAE.",
-  image: `${SOPHOS_IMG}/sophos-quote-art-firewall.webp`,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const heroData: PartnerHeroData = {
   art: `${SOPHOS_IMG}/sophos-quote-art-firewall.webp`,
@@ -22,8 +17,8 @@ export const heroData: PartnerHeroData = {
   tag: "Sophos Gold Partner in Dubai",
   heading: ["Sophos Partner in Dubai", "From Firewall to Inbox"],
   sub: "GS IT is a Sophos Gold Partner. We supply, license, deploy and support Sophos firewalls, endpoint, email, Wi-Fi and switches for businesses across Dubai and the UAE, from one office to many.",
-  primary: { text: "Explore Sophos products", href: "#range" },
-  secondary: { text: "Talk to a Sophos specialist", href: "#start" },
+  primary: { text: "Explore Sophos products", href: "#range", hideUrl: true },
+  secondary: { text: "Talk to a Sophos specialist", href: "#start", hideUrl: true },
   stats: [
     { value: `${portfolioData.years}+ years`, label: "in the UAE" },
     { value: `${portfolioFormatted.clients}+`, label: "clients" },
@@ -51,7 +46,7 @@ export const trust: TrustItem[] = [
   {
     icon: '<path d="M20 11a8 8 0 0 0-14.9-3M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.9 3M20 20v-4h-4"/>',
     title: "Renewals Tracked",
-    text: "Licences reviewed before they expire",
+    text: "Licenses reviewed before they expire",
   },
 ];
 
@@ -171,7 +166,7 @@ export const rangeData: RangeData = {
   heading: "Sophos Products\nWe Supply in Dubai",
   highlightLast: 4,
   subhead:
-    "Five product families, grouped the way you buy them. Each is quoted, configured and supported by our team, with licences tracked from the first order.",
+    "Five product families, grouped the way you buy them. Each is quoted, configured and supported by our team, with licenses tracked from the first order.",
   families,
 };
 
@@ -190,7 +185,7 @@ export const servicesData: CapabilitiesData = {
     {
       icon: '<path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/>',
       title: "Design & Sizing",
-      text: "We match models and licences to your links, users and sites before you order.",
+      text: "We match models and licenses to your links, users and sites before you order.",
     },
     {
       icon: '<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',
@@ -200,7 +195,7 @@ export const servicesData: CapabilitiesData = {
     {
       icon: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>',
       title: "Support & Renewals",
-      text: "Ongoing support and renewals tracked before they lapse. AMC clients get a 10-minute remote critical response.",
+      text: "Ongoing support and renewals tracked before they lapse. AMC clients get a 0–10 minute remote response on all priorities.",
     },
   ],
 };
@@ -217,7 +212,7 @@ export const whyGsitData: OverviewData = {
     { value: `${portfolioData.years}+ years`, label: "delivering IT in the UAE" },
     { value: `${portfolioFormatted.clients}+`, label: "clients across the UAE" },
     { value: "98%", label: "client retention" },
-    { value: "10 min", label: "remote critical response for AMC clients", dark: true },
+    { value: "0–10 min", label: "Remote response on all priorities", dark: true },
   ],
   factsFirst: true,
 };
@@ -238,9 +233,9 @@ export const faqHeaderData = {
         "The full range on this page: XGS firewalls and Sophos NDR, Sophos Endpoint, EDR, XDR and MDR, Workload Protection, Sophos Mobile and Workspace Protection, Sophos Email and Email Plus, AP6 access points and Sophos switches. Each one is quoted, deployed and supported by our team.",
     },
     {
-      question: "Can you renew our existing Sophos licences?",
+      question: "Can you renew our existing Sophos licenses?",
       answer:
-        "Yes. Share your current licence details or serial numbers and we will check expiry dates and coverage, then quote the renewal. If your licences sit with another partner today, we can take over renewals and support without changing how your setup runs.",
+        "Yes. Share your current license details or serial numbers and we will check expiry dates and coverage, then quote the renewal. If your licenses sit with another partner today, we can take over renewals and support without changing how your setup runs.",
     },
     {
       question: "Can you migrate us from another firewall or antivirus?",
@@ -255,7 +250,7 @@ export const faqHeaderData = {
     {
       question: "What support do we get after installation?",
       answer:
-        "Every deployment ends with a documented handover and ongoing support from our team. Clients on a GS IT AMC get a 10-minute remote critical response and licence tracking, so renewals are raised well before anything expires and your protection never lapses.",
+        "Every deployment ends with a documented handover and ongoing support from our team. Clients on a GS IT AMC get a 0–10 minute remote response on all priorities and license tracking, so renewals are raised well before anything expires and your protection never lapses.",
     },
   ],
 };
@@ -265,10 +260,10 @@ export const enquiry: EnquiryTabsData = {
     page: "sophos-partner-dubai",
     product: "Sophos (partner page)",
     heading: "Talk to a\nSophos Specialist",
-    sub: "Tell us what you need to protect. We will recommend the right Sophos products and licences, and send a clear proposal.",
+    sub: "Tell us what you need to protect. We will recommend the right Sophos products and licenses, and send a clear proposal.",
     steps: [
       "Share your sites, users and what you run today.",
-      "We size the products and licences to fit.",
+      "We size the products and licenses to fit.",
       "You get a proposal with the design, timeline and quote.",
     ],
     links: [
@@ -293,7 +288,7 @@ export const enquiry: EnquiryTabsData = {
         type: "select",
         show: ["quote"],
         noEmpty: true,
-        options: ["New purchase", "Licence renewal", "Migration to Sophos", "Support for an existing setup"],
+        options: ["New purchase", "License renewal", "Migration to Sophos", "Support for an existing setup"],
       },
       {
         name: "users",

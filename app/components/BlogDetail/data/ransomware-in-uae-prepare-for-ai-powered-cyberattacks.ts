@@ -24,7 +24,8 @@ export const ransomwareInUaePrepareForAiPoweredCyberattacks: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/ransomware-in-uae-prepare-for-ai-powered-cyberattacks/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Laptop screen showing a ransomware warning at 50 percent while a person types"
   },
   "dek": "Who does what before an incident, how to prove recovery will work and the decisions leadership must make in the first hours.",
   "date": "2026-12-11",
@@ -51,7 +52,7 @@ export const ransomwareInUaePrepareForAiPoweredCyberattacks: BlogPostContent = {
     "items": [
       {
         "question": "What is the single most important ransomware control?",
-        "answer": "Isolated backups with tested restores are the most important control. Prevention reduces the chance of an attack, but recovery decides whether the business keeps running."
+        "answer": "<a href=\"/backup-as-a-service\">Isolated backups with tested restores</a> are the most important control. Prevention reduces the chance of an attack, but recovery decides whether the business keeps running."
       },
       {
         "question": "How often should we test restores?",
@@ -63,7 +64,7 @@ export const ransomwareInUaePrepareForAiPoweredCyberattacks: BlogPostContent = {
       },
       {
         "question": "Does antivirus stop ransomware?",
-        "answer": "Traditional antivirus alone is not enough. Endpoint detection and response, patching, multifactor authentication (MFA), segmentation and isolated backups work together."
+        "answer": "Traditional antivirus alone is not enough. Endpoint detection and response, patching, <a href=\"/identity-and-access-management-solutions\">multifactor authentication (MFA)</a>, segmentation and isolated backups work together."
       }
     ]
   },

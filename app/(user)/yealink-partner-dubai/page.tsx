@@ -1,32 +1,16 @@
-import type { Metadata } from "next";
-import Index from "../../components/YealinkPartnerDubai/Index";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/YealinkPartnerDubai/data";
+import Index from "@/app/components/YealinkPartnerDubai/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
+import { yealinkPartnerMetadata, yealinkPartnerJsonLd } from "@/app/components/YealinkPartnerDubai/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/yealink-partner-dubai") },
-  title: "Yealink Partner Dubai | Authorized Yealink Reseller | GS IT",
-  description:
-    "GS IT is a Yealink Gold Video Conferencing Partner that supplies and installs Yealink video conferencing, room devices, headsets and IP phones across the UAE. Book an on-site demo.",
-};
+// Head tags and JSON-LD live in the page's SEO file (YealinkPartnerDubai/seo.ts).
+export const generateMetadata = yealinkPartnerMetadata;
 
-const page = async () => {
-  return (
+const page = () => (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd(
-            "/yealink-partner-dubai",
-            faqHeaderData.faqData,
-          ),
-        }}
-      />
-      <Index />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: yealinkPartnerJsonLd() }} />
+        <PageSchema path="/yealink-partner-dubai" />
+        <Index />
     </>
-  );
-};
+);
 
 export default page;

@@ -23,7 +23,8 @@ export const top7EmailThreatsInUae: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/top-7-email-threats-in-uae/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Laptop showing an Outlook inbox with a phishing warning on a suspicious invoice email"
   },
   "dek": "Each common email threat paired with the controls that address it, how staff should report it and who responds.",
   "date": "2026-12-11",
@@ -58,7 +59,7 @@ export const top7EmailThreatsInUae: BlogPostContent = {
       },
       {
         "question": "Does Microsoft 365 include email security?",
-        "answer": "It includes baseline filtering. Advanced link and attachment scanning and impersonation protection depend on your plan or a third-party product. Check which protections your licenses include."
+        "answer": "It includes baseline filtering. Advanced link and attachment scanning and <a href=\"/microsoft-defender\">impersonation protection</a> depend on your plan or a third-party product. Check which protections your licenses include."
       },
       {
         "question": "What should staff do if they clicked a phishing link?",

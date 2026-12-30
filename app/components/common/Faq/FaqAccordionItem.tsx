@@ -10,10 +10,11 @@ interface FaqAccordionItemProps {
   links?: { text: string; href?: string; occurrence?: number; hideUrl?: boolean }[]; // phrases in the answer that link to another page (see common/TextLinks)
   isOpen: boolean;
   onToggle: () => void;
-  heading?: boolean; // opt-in: wrap the question button in an <h3>
+  heading?: boolean | "h4"; // opt-in: wrap the question button in an <h3> (true) or an <h4> ("h4")
 }
 
 export default function FaqAccordionItem({ number, question, answer, links, isOpen, onToggle, heading = false }: FaqAccordionItemProps) {
+  const Heading = heading === "h4" ? "h4" : "h3";
   const button = (
     <button
       onClick={(e) => {
@@ -39,7 +40,7 @@ export default function FaqAccordionItem({ number, question, answer, links, isOp
 
   return (
     <div className="border-b border-[#D3D3D3] ptfst ">
-      {heading ? <h3>{button}</h3> : button}
+      {heading ? <Heading>{button}</Heading> : button}
 
       <div
         className="grid transition-all duration-300 ease-in-out"

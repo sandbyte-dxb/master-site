@@ -4,6 +4,8 @@ const DEMO_URL = "/barco-product-demo";
 const QUOTE = { text: "Request a quote", href: "/contact-it-services-dubai" };
  import { portfolioData } from "@/app/components/common/data";
 
+// Visible content only: head tags and schema are in ./seo.ts
+
 // "Authorized Barco partner" badge shown in the banner of every Barco page
 export const barcoBadge = {
   label: "Authorized Barco partner",
@@ -19,6 +21,7 @@ export const bannerData = {
   description:
     "GS IT supplies, installs and supports Barco ClickShare wireless meeting room solutions across the UAE. We demonstrate the system in your own meeting room, recommend the right model for each space, and supply units only after you approve.",
   backgroundImage: `${CDN}/barco.jpeg`,
+  backgroundImageAlt: "Hand pressing a Barco ClickShare Button connected to a laptop",
   mobbanner: `${CDN}/barco-mob-banner-v2.jpg`, // 1000×952, cut from barco.jpeg around the ClickShare button
   buttons: [
     { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
@@ -68,8 +71,8 @@ export const overviewData = {
 
 export const rangeData = {
   tag: "The ClickShare range we supply",
-  heading: "Four ClickShare Families\nfor Every Type of Meeting Room",
-  highlightLast: 6,
+  heading: "A ClickShare Family for Every Type of Meeting Room",
+  highlightLast: 5,
   subhead:
     "Every meeting room is used differently. We help you choose the right ClickShare family for each space and quote official channel pricing, with volume rates for multi-room projects.",
   data: [
@@ -246,7 +249,7 @@ export const whyData = {
   ],
   data: [
     { value: "98%", title: "Client retention after the first project" },
-    { value: "10 min", title: "Critical remote response time for AMC clients" },
+    { value: "0–10 min", title: "Remote response on all priorities" },
     { value: `${portfolioData.employees}+`, title: "In-house specialists across disciplines" },
   ],
 };

@@ -16,7 +16,7 @@ import { sdWanBranchConnectivityDubai as page } from "./data";
 // The head tags and JSON-LD are in ./seo.ts, printed by the route's page.tsx.
 const Index = () => (
   <>
-    <Hero page={page} sideFadeVariant="medium" />
+    <Hero page={page} sideFadeVariant="light" />
     <LogosSection s={section(page, 0, "logos")} />
     <ProblemsSection s={section(page, 1, "problems")} /> {/* #why-sd-wan */}
     <OverviewSection s={section(page, 2, "overview")} /> {/* #sd-wan-services */}

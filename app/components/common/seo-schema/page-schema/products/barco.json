@@ -1,0 +1,121 @@
+{
+  "/barco/room-systems/clickshare-hub-core": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Barco ClickShare Hub Core",
+      "brand": {
+        "@type": "Brand",
+        "name": "Barco"
+      },
+      "category": "Microsoft Teams Rooms system",
+      "description": "Barco ClickShare Hub Core: modular Microsoft Teams Rooms system for small meeting rooms, with one 5th-gen ClickShare Button.",
+      "url": "https://www.gs-it.ae/barco/room-systems/clickshare-hub-core",
+      "image": [
+        "https://www.gs-it.ae/assets/images/barco/barco_hub_core_mob.jpeg"
+      ]
+    }
+  ],
+  "/barco/room-systems/clickshare-hub-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Barco ClickShare Hub Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Barco"
+      },
+      "category": "Microsoft Teams Rooms system",
+      "description": "Barco ClickShare Hub Pro is a Microsoft Teams Rooms system for medium rooms, with dual display and two ClickShare Buttons.",
+      "url": "https://www.gs-it.ae/barco/room-systems/clickshare-hub-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/barco/barco_hub_pro.jpeg"
+      ]
+    }
+  ],
+  "/barco/wireless-conferencing/clickshare-cx-20": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Barco ClickShare CX-20",
+      "brand": {
+        "@type": "Brand",
+        "name": "Barco"
+      },
+      "category": "Wireless conferencing system",
+      "description": "Barco ClickShare CX-20: one-click wireless conferencing for small meeting rooms.",
+      "url": "https://www.gs-it.ae/barco/wireless-conferencing/clickshare-cx-20",
+      "image": [
+        "https://www.gs-it.ae/assets/images/barco/cx-20-mob-banner.jpeg"
+      ]
+    }
+  ],
+  "/barco/wireless-conferencing/clickshare-cx-30": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Barco ClickShare CX-30",
+      "brand": {
+        "@type": "Brand",
+        "name": "Barco"
+      },
+      "category": "Wireless conferencing system",
+      "description": "Barco ClickShare CX-30: wireless conferencing for medium meeting rooms with two Buttons, two sources and interactivity.",
+      "url": "https://www.gs-it.ae/barco/wireless-conferencing/clickshare-cx-30",
+      "image": [
+        "https://www.gs-it.ae/assets/images/barco/cx-30-mob-banner.jpeg"
+      ]
+    }
+  ],
+  "/barco/wireless-conferencing/clickshare-cx-50": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Barco ClickShare CX-50 Gen 2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Barco"
+      },
+      "category": "Wireless conferencing system",
+      "description": "Barco ClickShare CX-50 Gen 2: wireless conferencing for boardrooms with dual screen, wired room dock and room-system switching.",
+      "url": "https://www.gs-it.ae/barco/wireless-conferencing/clickshare-cx-50",
+      "image": [
+        "https://www.gs-it.ae/assets/images/barco/cx-50-mob-banner.jpeg"
+      ]
+    }
+  ],
+  "/barco/wireless-presentation/clickshare-c-10": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Barco ClickShare C-10",
+      "brand": {
+        "@type": "Brand",
+        "name": "Barco"
+      },
+      "category": "Wireless presentation system",
+      "description": "Barco ClickShare C-10: wireless presentation for medium to large rooms with two sources and interactivity.",
+      "url": "https://www.gs-it.ae/barco/wireless-presentation/clickshare-c-10",
+      "image": [
+        "https://www.gs-it.ae/assets/images/barco/c10/support-byod.jpg"
+      ]
+    }
+  ],
+  "/barco/wireless-presentation/clickshare-c-5": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Barco ClickShare C-5",
+      "brand": {
+        "@type": "Brand",
+        "name": "Barco"
+      },
+      "category": "Wireless presentation system",
+      "description": "Barco ClickShare C-5: wireless presentation for huddle spaces and small rooms. Share from the ClickShare app.",
+      "url": "https://www.gs-it.ae/barco/wireless-presentation/clickshare-c-5",
+      "image": [
+        "https://www.gs-it.ae/assets/images/barco/c-5-mob-banner.jpeg"
+      ]
+    }
+  ]
+}

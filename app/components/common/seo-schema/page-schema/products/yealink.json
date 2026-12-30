@@ -1,0 +1,1447 @@
+{
+  "/store/video-conferencing-devices/yealink/uvc85-byod": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink UVC85-BYOD",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Premium BYOD meeting kit",
+      "model": "UVC85-BYOD",
+      "description": "Yealink UVC85-BYOD kit in Dubai from GS IT. A 4K PTZ camera with 36× HD zoom and CP50 speakerphone for medium and large meeting rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/uvc85-byod",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/uvc85-byod/gallery-1.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/uvc85-byod/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/uvc85-byod/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-deskvision-a24": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink DeskVision A24",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Teams and Zoom desktop display",
+      "model": "DeskVision A24",
+      "description": "Yealink DeskVision A24 in Dubai from GS IT. A 23.8-inch touch display with 4K camera that runs Teams or Zoom, or works as a USB-C monitor.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-deskvision-a24",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-deskvision-a24/gallery-1.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-deskvision-a24/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-deskvision-a24/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-deskvision-a24-zoom": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink DeskVision A24 for Zoom Rooms",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Zoom Rooms appliance",
+      "model": "DeskVision A24",
+      "description": "Yealink DeskVision A24 for Zoom in Dubai from GS IT. A 23.8-inch touch display with 4K camera that runs Zoom at the desk or works as a USB-C monitor.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-deskvision-a24-zoom",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-1.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingbar-a10": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBar A10 BYOD",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "BYOD video bar",
+      "model": "MeetingBar A10 BYOD",
+      "description": "Yealink MeetingBar A10 BYOD in Dubai from GS IT. A 4K 120° camera, 8-mic array and speaker in one bar for small rooms, on any meeting platform.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a10",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a10/gallery-1.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a10/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a10/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingbar-a10-2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBar A10",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Android video bar for small rooms",
+      "model": "MeetingBar A10",
+      "description": "Yealink MeetingBar A10 in Dubai from GS IT, a Yealink Gold partner. A small room video bar with 4K camera, 8-mic array and native Teams or Zoom.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a10-2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a10-2/gallery-1.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a10-2/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a10-2/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingbar-a10-teams": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBar A10 for Microsoft Teams",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Microsoft Teams Rooms on Android",
+      "model": "MeetingBar A10",
+      "mpn": "A10-025",
+      "description": "Yealink MeetingBar A10 for Microsoft Teams in Dubai from GS IT, with 4K camera, 8-mic array, CTP18 touch console and WPP30 sharing pod.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a10-teams",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a10-teams/yealink-meetingbar-a10-teams-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a10-teams/yealink-meetingbar-a10-teams-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a10-teams/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingbar-a10-zoom": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBar A10 for Zoom Rooms",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Zoom Rooms appliance",
+      "model": "MeetingBar A10",
+      "description": "Yealink MeetingBar A10 for Zoom Rooms in Dubai from GS IT. An Android video bar with a 4K camera and 8-mic array for huddle and small rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a10-zoom",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-1.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBar A25",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Android video bar for Teams and Zoom",
+      "model": "MeetingBar A25",
+      "description": "Yealink MeetingBar A25 in Dubai from GS IT. A 151° triple-lens 4K camera, 8-mic array and AI speaker tracking for small and focus rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a25",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a25/gallery-2.jpg",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a25/gallery-3.jpg"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-byom": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBar A25-BYOM",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "BYOM video bar",
+      "model": "MeetingBar A25-BYOM",
+      "description": "Yealink MeetingBar A25-BYOM in Dubai from GS IT. One USB-C cable runs any meeting platform on a 151° triple-lens video bar for focus rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-byom",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a25/gallery-4.jpg",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a25/gallery-3.jpg"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-zoom": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBar A25 for Zoom Rooms",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Zoom Rooms appliance",
+      "model": "MeetingBar A25",
+      "description": "Yealink MeetingBar A25 for Zoom Rooms in Dubai from GS IT. A 151° triple-lens 4K video bar with 8-mic array for small and focus rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-zoom",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a25/gallery-2.jpg",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a25/gallery-3.jpg"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingbar-a30": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBar A30 BYOD",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "BYOD video bar",
+      "model": "MeetingBar A30 BYOD",
+      "description": "Yealink MeetingBar A30 BYOD in Dubai from GS IT. Wide and 10× telephoto cameras, an 8-mic array and dual HDMI outputs for medium rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a30",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/meetingbar-a30.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a30/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a30/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingbar-a30-teams": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBar A30 for Microsoft Teams",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Microsoft Teams Rooms on Android",
+      "model": "MeetingBar A30",
+      "mpn": "A30-025",
+      "description": "Yealink MeetingBar A30 for Microsoft Teams in Dubai from GS IT. A dual-camera video bar for medium rooms with CTP18 console and WPP30 pod.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a30-teams",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-1.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingbar-a30-zoom": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBar A30 for Zoom Rooms",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Zoom Rooms appliance",
+      "model": "MeetingBar A30",
+      "mpn": "A30-025",
+      "description": "Yealink MeetingBar A30 for Zoom Rooms in Dubai from GS IT. A dual-camera video bar for medium rooms with CTP18 console and WPP30 pod.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a30-zoom",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a30-zoom/gallery-1.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a30-zoom/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingbar-a40": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBar A40",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Android video bar for Teams and Zoom",
+      "model": "MeetingBar A40",
+      "description": "Yealink MeetingBar A40 in Dubai from GS IT. Dual 48 MP cameras, an 8-mic array and stereo speakers, running Teams Rooms or Zoom Rooms natively.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a40",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/meetingbar-a40.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a40/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a40/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingbar-a40-zoom": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBar A40 for Zoom Rooms",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Zoom Rooms appliance",
+      "model": "MeetingBar A40",
+      "description": "Yealink MeetingBar A40 for Zoom Rooms in Dubai from GS IT. Dual 48 MP cameras, an 8-mic array and stereo speakers for small to medium rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a40-zoom",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/meetingbar-a40.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingbar-a50": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBar A50",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Android video bar for Teams and Zoom",
+      "model": "MeetingBar A50",
+      "description": "Yealink MeetingBar A50 in Dubai from GS IT. A triple 50 MP camera, 16-mic array and four speakers for medium to large Teams or Zoom rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a50",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/meetingbar-a50.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a50/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingbar-a50/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingbar-a50-zoom": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBar A50 for Zoom Rooms",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Zoom Rooms appliance",
+      "model": "MeetingBar A50",
+      "description": "Yealink MeetingBar A50 for Zoom Rooms in Dubai from GS IT. A triple 50 MP camera, 16-mic array and four speakers for medium to large rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a50-zoom",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/meetingbar-a50.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingboard-c-byod": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBoard C",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "BYOM collaboration display",
+      "model": "MeetingBoard C",
+      "description": "Yealink MeetingBoard C in Dubai from GS IT. A 4K interactive display with 50 MP camera and 8-mic array. Connect a laptop and bring your own meeting.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingboard-c-byod",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/meetingboard-c-byod.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingboard-c-byod/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingboard-c-byod/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingboard-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBoard Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Interactive display for Teams and Zoom",
+      "model": "MeetingBoard Pro",
+      "description": "Yealink MeetingBoard Pro in Dubai from GS IT. A 4K touch display with triple 50 MP camera and 16-mic array for Teams Rooms or Zoom Rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingboard-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/meetingboard-pro.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingboard-pro/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-meetingboard-pro/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-meetingboard-pro-zoom": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MeetingBoard Pro for Zoom Rooms",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Zoom Rooms appliance",
+      "model": "MeetingBoard Pro",
+      "description": "Yealink MeetingBoard Pro for Zoom Rooms in Dubai from GS IT. A 4K touch display with triple 50 MP camera, 16-mic array and Zoom whiteboard.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingboard-pro-zoom",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/meetingboard-pro.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-mvc-s50-microsoft-teams-system": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MVC S50",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Microsoft Teams Rooms on Windows",
+      "model": "MVC S50",
+      "description": "Yealink MVC S50 Microsoft Teams Rooms system in Dubai from GS IT, built on the MeetingBar A50 for medium to large rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-mvc-s50-microsoft-teams-system",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/mvc-s50.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-mvc-s80-microsoft-teams-system": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MVC S80",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Microsoft Teams Rooms on Windows",
+      "model": "MVC S80",
+      "description": "Yealink MVC S80 Microsoft Teams Rooms system in Dubai from GS IT, with the quad-lens SmartVision 80, 20× optical zoom and presenter tracking.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-mvc-s80-microsoft-teams-system",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/mvc-s80.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-mvcs40": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MVC S40",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Microsoft Teams Rooms on Windows",
+      "model": "MVC S40",
+      "description": "Yealink MVC S40 Microsoft Teams Rooms system in Dubai from GS IT, with the SmartVision 40 camera bar for small to medium rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-mvcs40",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/mvc-s40.jpg",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mvcs40/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mvcs40/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-mvcs60": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MVC S60",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Microsoft Teams Rooms on Windows",
+      "model": "MVC S60",
+      "description": "Yealink MVC S60 Microsoft Teams Rooms system in Dubai from GS IT, with the 10K 360° SmartVision 60 for rooms with seating on all sides.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-mvcs60",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/mvc-s60.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mvcs60/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mvcs60/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-mvcs90": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MVC S90",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Microsoft Teams Rooms on Windows",
+      "model": "MVC S90",
+      "description": "Yealink MVC S90 Microsoft Teams Rooms system in Dubai from GS IT, with dual UVC86 PTZ cameras and MCore Pro mini-PC for boardrooms and large rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-mvcs90",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/mvc-s90.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mvcs90/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mvcs90/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-roompanel-e2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink RoomPanel E2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Room booking panel",
+      "model": "RoomPanel E2",
+      "description": "Yealink RoomPanel E2 in Dubai from GS IT. An 8-inch Android 13 panel to book, check in and release meeting rooms, with RGB LED status bars.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-roompanel-e2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roompanel-e2/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roompanel-e2/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roompanel-e2/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-roompanel-plus-e2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink RoomPanel Plus E2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Room booking panel",
+      "model": "RoomPanel Plus E2",
+      "description": "Yealink RoomPanel Plus E2 in Dubai from GS IT. A 10.1-inch room booking panel with RGB LED bars, NFC/RFID and a gateway for room sensors.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-roompanel-plus-e2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roompanel-plus-e2/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roompanel-plus-e2/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roompanel-plus-e2/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-roomsensor": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink RoomSensor",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Room occupancy sensor",
+      "model": "RoomSensor",
+      "description": "Yealink RoomSensor in Dubai from GS IT. A battery-powered occupancy sensor that links to RoomPanel for automatic check-in and release.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-roomsensor",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roomsensor/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roomsensor/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roomsensor/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-roomsensor-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink RoomSensor Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "People counting sensor",
+      "model": "RoomSensor Pro",
+      "description": "Yealink RoomSensor Pro in Dubai from GS IT. A ceiling sensor that counts people and measures temperature, humidity and light for room analytics.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-roomsensor-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roomsensor-pro/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roomsensor-pro/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roomsensor-pro/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-smartvision-40": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SmartVision 40",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Intelligent all-in-one camera",
+      "model": "SmartVision 40",
+      "description": "Yealink SmartVision 40 in Dubai from GS IT. A Teams Rooms camera bar with dual 48 MP cameras, 8-mic array and stereo speakers.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-smartvision-40",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/smartvision-40.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-smartvision-40/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-smartvision-40/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-smartvision-60": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SmartVision 60",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Intelligent 360° camera",
+      "model": "SmartVision 60",
+      "description": "Yealink SmartVision 60 in Dubai from GS IT. A 10K 360° center-of-table camera with microphones and speaker for Microsoft Teams Rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-smartvision-60",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/smartvision-60.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-smartvision-60/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-smartvision-60/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-smartvision-80": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SmartVision 80",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Premium intelligent PTZ camera",
+      "model": "SmartVision 80",
+      "description": "Yealink SmartVision 80 in Dubai from GS IT. A four-lens AI camera with PTZ tracking and 20× optical zoom for large meeting rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-smartvision-80",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/smartvision-80.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-smartvision-80/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-smartvision-80/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-uvc34": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink UVC34",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "All-in-one USB video bar",
+      "model": "UVC34",
+      "description": "Yealink UVC34 in Dubai from GS IT. A compact USB video bar with a 4K 120° camera, 8-mic array and electric lens cap for huddle rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-uvc34",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/uvc34.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-uvc34/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-uvc34/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-uvc40-e2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink UVC40 E2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "All-in-one USB video bar",
+      "model": "UVC40 E2",
+      "description": "Yealink UVC40 E2 in Dubai from GS IT. A USB video bar with a 4K 120° camera, 8-mic array and AI speaker tracking for small rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-uvc40-e2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/uvc40-e2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-uvc40-e2/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-uvc40-e2/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/yealink/yealink-uvc86": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink UVC86",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "4K dual-eye tracking camera",
+      "model": "UVC86",
+      "description": "Yealink UVC86 in Dubai from GS IT. A dual-eye 4K PTZ camera with 12× optical zoom and AI tracking for medium and large meeting rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-uvc86",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/uvc86.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-uvc86/gallery-2.png",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-uvc86/gallery-3.png"
+      ]
+    }
+  ],
+  "/store/yealink-touch-consoles/yealink-ct200": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink CT200",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Room device navigator",
+      "model": "CT200",
+      "mpn": "1303168",
+      "description": "Yealink CT200 room controller in Dubai from GS IT. Routes AV signals, switches displays and manages Yealink and third-party devices.",
+      "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-ct200",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-ct200/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-ct200/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-ct200/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink-touch-consoles/yealink-ct300": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink CT300",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Advanced room device navigator",
+      "model": "CT300",
+      "mpn": "1303169",
+      "description": "Yealink CT300 room controller in Dubai from GS IT, with RS232, RS422/485, relay, GPIO and IR control for Pro AV and AV-over-IP rooms.",
+      "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-ct300",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-ct300/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-ct300/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-ct300/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink-touch-consoles/yealink-ctp25": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink CTP25",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Touch console for MeetingBar",
+      "model": "CTP25",
+      "description": "Yealink CTP25 in Dubai from GS IT. A 10.1-inch touch console for MeetingBar A25, A40 and A50 with one-touch join and 4K content sharing.",
+      "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-ctp25",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-ctp25/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-ctp25/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-ctp25/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink-touch-consoles/yealink-mtouch-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MTouch Plus",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Touch panel for MVC systems",
+      "model": "MTouch Plus",
+      "description": "Yealink MTouch Plus in Dubai from GS IT. An 11.6-inch touch panel for MVC Teams Rooms systems with wireless sharing and laptop charging.",
+      "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-mtouch-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mtouch-plus/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mtouch-plus/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mtouch-plus/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink-touch-consoles/yealink-mtouch-plus-ext": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MTouch Plus-EXT",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Extension touch screen",
+      "model": "MTouch Plus-EXT",
+      "description": "Yealink MTouch Plus-EXT in Dubai from GS IT. An 11.6-inch extension touch screen for the MTouch Plus. Add up to four in one room.",
+      "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-mtouch-plus-ext",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink-touch-consoles/yealink-mtouch-plus-mb": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MTouch Plus-MB",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Touch console for MeetingBoard",
+      "model": "MTouch Plus-MB",
+      "mpn": "1306072",
+      "description": "Yealink MTouch Plus-MB in Dubai from GS IT. An 11.6-inch touch console for MeetingBoard with AirPlay and Miracast sharing and PC charging.",
+      "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-mtouch-plus-mb",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink-wireless-presentation-system/yealink-mb-remote": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink MB-Remote",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Presenter remote for MeetingBoard",
+      "model": "MB-Remote",
+      "mpn": "1303133",
+      "description": "Yealink MB-Remote in Dubai from GS IT. A presenter remote for MeetingBoard with page turning, air mouse and digital laser pointer.",
+      "url": "https://www.gs-it.ae/store/yealink-wireless-presentation-system/yealink-mb-remote",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mb-remote/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mb-remote/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-mb-remote/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink-wireless-presentation-system/yealink-pa20": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink PA20",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "IP BYOD presentation assistant",
+      "model": "PA20",
+      "description": "Yealink PA20 in Dubai from GS IT. A one-press 4K presentation device that also lets a laptop use the room camera and microphones, with no driver.",
+      "url": "https://www.gs-it.ae/store/yealink-wireless-presentation-system/yealink-pa20",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-pa20/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-pa20/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-pa20/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink-wireless-presentation-system/yealink-roomcast-e2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink RoomCast E2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Wireless presentation system",
+      "model": "RoomCast E2",
+      "description": "Yealink RoomCast E2 in Dubai from GS IT. Show up to four screens on the room display in 4K from a pod, YeaCast, Miracast or AirPlay.",
+      "url": "https://www.gs-it.ae/store/yealink-wireless-presentation-system/yealink-roomcast-e2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roomcast-e2/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roomcast-e2/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-roomcast-e2/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink-wireless-presentation-system/yealink-wpp30": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink WPP30",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Wireless presentation pod",
+      "model": "WPP30",
+      "description": "Yealink WPP30 in Dubai from GS IT. A plug-and-play 4K wireless presentation pod for MeetingBar, MVC, MeetingBoard and RoomCast.",
+      "url": "https://www.gs-it.ae/store/yealink-wireless-presentation-system/yealink-wpp30",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-wpp30/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-wpp30/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/products/yealink-wpp30/overview.webp"
+      ]
+    }
+  ],
+  "/store/yealink/headset/bh70": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink BH70",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Bluetooth headset",
+      "description": "Yealink BH70 Bluetooth headset in Dubai from GS IT. Mono or dual, with three AI microphones, up to 35 hours of talk time and a busylight.",
+      "url": "https://www.gs-it.ae/store/yealink/headset/bh70",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/headsets/bh70/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/bh70/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/bh70/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/headset/bh71": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink BH71",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Mono Bluetooth earpiece",
+      "description": "Yealink BH71 single-ear Bluetooth headset in Dubai from GS IT. 18 g, 4-mic noise cancellation, in Lite, Pro and Workstation versions.",
+      "url": "https://www.gs-it.ae/store/yealink/headset/bh71",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/headsets/bh71/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/bh71/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/bh71/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/headset/bh74": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink BH74",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Bluetooth headset with hybrid ANC",
+      "description": "Yealink BH74 stereo Bluetooth headset in Dubai from GS IT, with hybrid active noise cancellation and up to 32 hours of talk time.",
+      "url": "https://www.gs-it.ae/store/yealink/headset/bh74",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/headsets/bh74/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/bh74/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/bh74/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/headset/bh78": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink BH78",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Bluetooth headset with adaptive ANC",
+      "model": "BH78",
+      "description": "Yealink BH78 stereo Bluetooth headset in Dubai from GS IT, with adaptive noise cancellation, hidden boom microphone and wireless charging stand.",
+      "url": "https://www.gs-it.ae/store/yealink/headset/bh78",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/headsets/bh78/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/bh78/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/bh78/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/headset/uh42": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink UH42",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "USB wired headset",
+      "description": "Yealink UH42 USB headset in Dubai from GS IT. Mono or dual, plug and play, with an AI noise-canceling microphone and inline call control.",
+      "url": "https://www.gs-it.ae/store/yealink/headset/uh42",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/headsets/uh42/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/uh42/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/uh42/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/headset/uh44": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink UH44",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "USB wired headset",
+      "description": "Yealink UH44 USB headset in Dubai from GS IT. Certified for Teams and Zoom, with two AI noise-canceling microphones and a busylight.",
+      "url": "https://www.gs-it.ae/store/yealink/headset/uh44",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/headsets/uh44/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/uh44/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/uh44/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/headset/uh46": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink UH46",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "USB wired headset",
+      "description": "Yealink UH46 USB headset in Dubai from GS IT, with three AI noise-canceling microphones, lift-to-mute boom and dual busylights.",
+      "url": "https://www.gs-it.ae/store/yealink/headset/uh46",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/headsets/uh46/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/uh46/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/uh46/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/headset/wh64-workstation": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink WH64 Workstation",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "DECT & Bluetooth headset",
+      "description": "Yealink WH64 Workstation in Dubai from GS IT. A DECT and Bluetooth headset with a 4-inch touch-screen base for PC and desk phone calls.",
+      "url": "https://www.gs-it.ae/store/yealink/headset/wh64-workstation",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/headsets/wh64-workstation/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/wh64-workstation/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/wh64-workstation/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/headset/wh68-workstation": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink WH68 Workstation",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "ANC DECT & Bluetooth headset",
+      "model": "WH68 Workstation",
+      "description": "Yealink WH68 Workstation in Dubai from GS IT. A DECT and Bluetooth stereo headset with active noise cancellation and a 4-inch touch-screen base.",
+      "url": "https://www.gs-it.ae/store/yealink/headset/wh68-workstation",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/headsets/wh68-workstation/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/wh68-workstation/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/wh68-workstation/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/headset/yhs36-e2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink YHS36 E2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Wired headset for desk phones",
+      "description": "Yealink YHS36 E2 wired headset in Dubai from GS IT. Plugs into Yealink IP phones by QD to RJ9 cable, with a noise-canceling microphone.",
+      "url": "https://www.gs-it.ae/store/yealink/headset/yhs36-e2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/headsets/yhs36-e2/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/yhs36-e2/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/yhs36-e2/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/headset/zenoffice32": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink ZenOffice32",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Bluetooth headset",
+      "description": "Yealink ZenOffice32 Bluetooth 6.1 headset in Dubai from GS IT, with two AI noise-canceling microphones and up to 35 hours of talk time.",
+      "url": "https://www.gs-it.ae/store/yealink/headset/zenoffice32",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/headsets/zenoffice32/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/zenoffice32/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/headsets/zenoffice32/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/ip-phone/sip-t31w": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SIP-T31W",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Entry-level Wi-Fi IP phone",
+      "model": "SIP-T31W",
+      "description": "Yealink SIP-T31W IP phone in Dubai from GS IT. An entry-level dual-line desk phone with built-in dual-band Wi-Fi, HD voice and PoE.",
+      "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t31w",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t31w/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t31w/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t31w/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/ip-phone/sip-t73u": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SIP-T73U",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "T7 series SIP phone",
+      "model": "SIP-T73U",
+      "description": "Yealink SIP-T73U IP phone in Dubai from GS IT, with a 2.8-inch color screen, 8 LED line keys, 12 SIP accounts and a USB port.",
+      "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t73u",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t73u/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t73u/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t73u/overview.webp"
+      ]
+    }
+  ],
+  "/store/yealink/ip-phone/sip-t73w": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SIP-T73W",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "T7 series SIP phone",
+      "model": "SIP-T73W",
+      "description": "Yealink SIP-T73W IP phone in Dubai from GS IT, with a 2.8-inch color screen, 12 SIP accounts and built-in Wi-Fi 6 and Bluetooth 5.0.",
+      "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t73w",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t73w/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t73w/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t73w/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/ip-phone/sip-t74u": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SIP-T74U",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "T7 series SIP phone",
+      "model": "SIP-T74U",
+      "description": "Yealink SIP-T74U IP phone in Dubai from GS IT, with a 4.3-inch color screen, 10 LED line keys and a USB port for headsets and dongles.",
+      "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t74u",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t74u/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t74u/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t74u/overview.webp"
+      ]
+    }
+  ],
+  "/store/yealink/ip-phone/sip-t74w": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SIP-T74W",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "T7 series SIP phone",
+      "model": "SIP-T74W",
+      "description": "Yealink SIP-T74W IP phone in Dubai from GS IT, with a 4.3-inch color screen, 10 LED line keys and built-in Wi-Fi 6 and Bluetooth 5.0.",
+      "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t74w",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t74w/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t74w/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/ip-phone/sip-t77u": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SIP-T77U",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "T7 series SIP phone",
+      "model": "SIP-T77U",
+      "description": "Yealink SIP-T77U IP phone in Dubai from GS IT. A 7-inch touch SIP phone with dual USB ports, Ultra-HD voice and AI noise cancellation.",
+      "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t77u",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t77u/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t77u/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t77u/overview.webp"
+      ]
+    }
+  ],
+  "/store/yealink/ip-phone/sip-t85w": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SIP-T85W",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Prime business phone",
+      "model": "SIP-T85W",
+      "description": "Yealink SIP-T85W IP phone in Dubai from GS IT, with an adjustable 5.5-inch color screen, 12 LED line keys, Wi-Fi 6 and Bluetooth 5.0.",
+      "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t85w",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t85w/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t85w/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t85w/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/ip-phone/sip-t87w": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SIP-T87W",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Prime business phone",
+      "model": "SIP-T87W",
+      "description": "Yealink SIP-T87W IP phone in Dubai from GS IT, with a 7-inch adjustable touch screen, AI noise cancellation, Wi-Fi 6 and 84 DSS keys.",
+      "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t87w",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t87w/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t87w/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t87w/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/ip-phone/sip-t88v-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SIP-T88V Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Smart video business phone",
+      "model": "SIP-T88V Pro",
+      "description": "Yealink SIP-T88V Pro video phone in Dubai from GS IT. Android 13, 7-inch touch screen, 5 MP camera and BTH88 Bluetooth handset.",
+      "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t88v-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/ip-phone/sip-t88w": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SIP-T88W",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Smart business phone",
+      "model": "SIP-T88W",
+      "description": "Yealink SIP-T88W IP phone in Dubai from GS IT. An Android 13 desk phone with a 7-inch touch screen, corded handset and Wi-Fi 6.",
+      "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t88w",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t88w/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t88w/gallery-2.webp"
+      ]
+    }
+  ],
+  "/store/yealink/ip-phone/sip-t88w-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SIP-T88W Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Smart business phone",
+      "model": "SIP-T88W Pro",
+      "description": "Yealink SIP-T88W Pro IP phone in Dubai from GS IT. An Android 13 desk phone with a 7-inch touch screen and BTH88 Bluetooth handset.",
+      "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t88w-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/sip-t88w-pro/gallery-1.webp"
+      ]
+    }
+  ],
+  "/store/yealink/ip-phone/w59r-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink W59R Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Ruggedized DECT handset",
+      "model": "W59R Pro",
+      "description": "Yealink W59R Pro DECT handset in Dubai from GS IT. IP67 ruggedized, with safety alarms and Bluetooth 5.2, for W70B, W75, W80 and W90 systems.",
+      "url": "https://www.gs-it.ae/store/yealink/ip-phone/w59r-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/w59r-pro/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/w59r-pro/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/w59r-pro/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/ip-phone/w79p-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink W79P Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Ruggedized DECT IP phone system",
+      "model": "W79P Pro",
+      "description": "Yealink W79P Pro DECT phone system in Dubai from GS IT, with the W70B base and IP67 W59R Pro handset. Up to 10 handsets and 20 calls.",
+      "url": "https://www.gs-it.ae/store/yealink/ip-phone/w79p-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/w79p-pro/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/w79p-pro/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/ip-phones/w79p-pro/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/speakerphone/cp700": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink CP700",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Portable speakerphone",
+      "model": "CP700",
+      "description": "Yealink CP700 portable speakerphone in Dubai from GS IT. USB and Bluetooth, 360° voice pickup and 9 hours of talk time in a 220 g body.",
+      "url": "https://www.gs-it.ae/store/yealink/speakerphone/cp700",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/speakerphones/cp700/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/speakerphones/cp700/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/speakerphones/cp700/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/speakerphone/cp900": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink CP900",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Portable speakerphone",
+      "model": "CP900",
+      "description": "Yealink CP900 portable speakerphone in Dubai from GS IT. USB and Bluetooth, six microphones, 360° pickup and 12 hours of talk time.",
+      "url": "https://www.gs-it.ae/store/yealink/speakerphone/cp900",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/speakerphones/cp900/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/speakerphones/cp900/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/speakerphones/cp900/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/speakerphone/sp92": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SP92",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Bluetooth speakerphone",
+      "description": "Yealink SP92 Bluetooth speakerphone in Dubai from GS IT, with AI noise cancellation, a 50 mm speaker and up to 20 hours of talk time.",
+      "url": "https://www.gs-it.ae/store/yealink/speakerphone/sp92",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/speakerphones/sp92/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/speakerphones/sp92/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/speakerphones/sp92/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/yealink/speakerphone/sp96": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yealink SP96",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "category": "Bluetooth speakerphone",
+      "model": "SP96",
+      "description": "Yealink SP96 Bluetooth speakerphone in Dubai from GS IT, with six microphones, AI noise reduction and wireless pairing for larger tables.",
+      "url": "https://www.gs-it.ae/store/yealink/speakerphone/sp96",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yealink/speakerphones/sp96/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/yealink/speakerphones/sp96/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/yealink/speakerphones/sp96/gallery-3.webp"
+      ]
+    }
+  ]
+}

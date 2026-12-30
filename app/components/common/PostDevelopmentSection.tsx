@@ -5,12 +5,14 @@ import Image from "next/image";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import IconBox from "@/app/components/common/IconBox";
 import LucideIcon from "@/app/components/common/LucideIcon";
+import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
 
 export interface FeatureItem {
   icon?: string;
   title: string;
   subtitle?: string; // optional grey line under the title (the title then shows in dark grey), e.g. CCTV solutions page
   description: string;
+  links?: TextWithLinks["links"]; // optional: phrases in the description that link somewhere (see common/TextLinks)
 }
 
 export interface dataitem {
@@ -57,7 +59,7 @@ function FeatureCard({
           {item.title}
           <span className="block text-paragraphlte">{item.subtitle}</span>
         </h3>
-        <p className="text-18 text-paragraphlte">{item.description}</p>
+        <p className="text-18 text-paragraphlte"><Linked value={{ text: item.description, links: item.links }} /></p>
       </div>
     );
 
@@ -86,7 +88,7 @@ function FeatureCard({
         <h3 className="text-primary text-24 font-medium tracking-[-3%] md:whitespace-pre-line">
           {item.title}
         </h3>
-        <p className="mt-4 text-paragraphlte text-18">{item.description}</p>
+        <p className="mt-4 text-paragraphlte text-18"><Linked value={{ text: item.description, links: item.links }} /></p>
       </div>
     </div>
   );

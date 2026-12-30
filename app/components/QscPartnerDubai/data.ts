@@ -11,25 +11,19 @@ import type { DarkCtaData } from "@/app/components/common/Sections/DarkCta";
 const IMG = "/assets/images/qsc";
 const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  url: "/qsc-partner-dubai",
-  title: "QSC Partner Dubai | Q-SYS and QSC Audio Systems | GS IT",
-  description:
-    "GS IT is a QSC partner in Dubai. We design, install and support Q-SYS meeting room AV and QSC loudspeakers across the UAE. Talk to an AV engineer today.",
-  image: `${IMG}/qsc-k2-series-hero.webp`,
-  imageAlt: "QSC K.2 Series powered loudspeakers and stage monitor",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData: FeatureItem = {
   tag: "QSC partner in Dubai",
   heading: "QSC Partner Dubai\n for networked AV and live sound",
   highlightLast: 6,
   description:
-    "GS IT is a QSC partner in Dubai for both sides of the brand: the Q-SYS platform for meeting rooms and buildings, and QSC loudspeakers for halls, venues and events. We design, install, programme and support QSC systems across the UAE, and one team stays accountable after go-live.",
-  backgroundImage: seo.image,
+    "GS IT is a QSC partner in Dubai for both sides of the brand: the Q-SYS platform for meeting rooms and buildings, and QSC loudspeakers for halls, venues and events. We design, install, program and support QSC systems across the UAE, and one team stays accountable after go-live.",
+  backgroundImage: `${IMG}/qsc-k2-series-hero.webp`,
+  backgroundImageAlt: "QSC K2 series loudspeakers on a dark stage",
   mobbanner: `${IMG}/mob-qsc-k2-hero.webp`,
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -247,7 +241,7 @@ export const faqHeaderData = {
     {
       question: "Is GS IT a QSC partner in Dubai?",
       answer:
-        "Yes. GS IT is a QSC partner in Dubai. We design, install, programme and support Q-SYS audio, video and control systems and QSC loudspeakers across the UAE, from a single meeting room to a full building or venue, and one team stays accountable after go-live.",
+        "Yes. GS IT is a QSC partner in Dubai. We design, install, program and support Q-SYS audio, video and control systems and QSC loudspeakers across the UAE, from a single meeting room to a full building or venue, and one team stays accountable after go-live.",
     },
     {
       question: "What is the difference between QSC and Q-SYS?",
@@ -272,7 +266,7 @@ export const faqHeaderData = {
     {
       question: "Can you work with our existing Q-SYS system?",
       answer:
-        "Yes. We audit existing Q-SYS designs, update firmware, reprogramme user controls and extend the system to new rooms. Where an older Core or peripheral limits the system, we recommend the current model that fits and plan the change around your working hours.",
+        "Yes. We audit existing Q-SYS designs, update firmware, reprogram user controls and extend the system to new rooms. Where an older Core or peripheral limits the system, we recommend the current model that fits and plan the change around your working hours.",
     },
     {
       question: "Do you support QSC systems after installation?",

@@ -23,7 +23,8 @@ export const voipSecurityWhyOfficeCallsAreCyberTargets: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/voip-security-why-office-calls-are-cyber-targets/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Person working on a laptop showing a shield icon protecting a call between two users"
   },
   "dek": "The controls that protect IP phone systems from toll fraud, eavesdropping and disruption, and what to do if fraud happens.",
   "date": "2026-12-11",
@@ -54,7 +55,7 @@ export const voipSecurityWhyOfficeCallsAreCyberTargets: BlogPostContent = {
       },
       {
         "question": "Should our PBX be reachable from the internet?",
-        "answer": "It should not be reachable directly. Put SIP services behind a firewall or session border controller and use VPN for remote administration."
+        "answer": "It should not be reachable directly. Put SIP services behind a firewall or session border controller and use <a href=\"/secure-remote-access-dubai\">VPN</a> for remote administration."
       },
       {
         "question": "Do cloud phone systems remove the risk?",

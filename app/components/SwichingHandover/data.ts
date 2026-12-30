@@ -34,9 +34,8 @@ export const callbackFormData = {
 // Top banner, rendered with the common BannerMain component
 export const bannerData = {
   tag: "Switching IT AMC Providers",
-  heading:
-    "Unhappy with\nYour Current IT AMC?\nSwitching Is\nEasier Than You Think.",
-  highlightLast: 6, // last 6 words: "Switching Is Easier Than You Think."
+  heading: "Switch IT AMC Providers in Dubai\nWithout the Usual Stress",
+  highlightLast: 4, // "Without the Usual Stress"
   description:
     "If your current contract is not working, you do not have to wait it out or start from zero. GS IT runs the entire handover, from assessment to first day of support, so your team keeps working the whole way through.",
 
@@ -53,6 +52,7 @@ export const bannerData = {
       bgButton: "bg-primary",
       dark: true,
       href: "#free-assessment",
+      hideUrl: true,
     },
     {
       text: "See how the handover works",
@@ -60,11 +60,14 @@ export const bannerData = {
       bgButton: "bg-white",
       dark: false,
       href: "#handover",
+      hideUrl: true,
     },
   ],
 
   // Tablet/desktop background image
-  backgroundImage: "/assets/images/structured-handover/banner.jpg",
+  backgroundImage: "/assets/images/structured-handover/banner.webp",
+  // One alt for every screen size and the share image
+  backgroundImageAlt: "IT team reviewing handover plans around a table",
   // Phone background image: add the path here when it is ready
   mobbanner: "/assets/images/structured-handover/mobile-banner.jpg",
 };
@@ -80,7 +83,7 @@ export const freeAssessmentData = {
     "A dated handover plan if you do",
   ],
   form: callbackFormData,
-  darkBackground: "/assets/images/structured-handover/cta-bg.jpg",
+  darkBackground: "/assets/images/structured-handover/cta-bg.webp",
 };
 
 export const SectionHeaderData = {
@@ -150,14 +153,16 @@ cta: {
   title: "Seeing these signs in your current AMC?",
   description:"Talk to our engineers about the faults your team faces most.",
   button:'Book an assessment',
+  href: "#free-assessment",
+  hideUrl: true,
   background:"bg-[#F5F9FC]",
 }
 };
 
 export const handoverData = {
   tag: "The Handover",
-  heading: "Four Steps.\nZero Days Without Support.",
-  highlightLast: 4,
+  heading: "A Planned IT AMC Handover, Start to Finish",
+  highlightLast: 3,
   subhead: "Every switch follows the same plan. At each stage you know what happens, who owns it, and what you receive.",
 
   whatWeDoLabel: "What We Do",
@@ -271,15 +276,17 @@ export const timelineData = {
   title: "Unsure what your old provider holds?",
   description:"Our engineers can list what to request before you serve notice.",
   button:'Book an assessment',
+  href: "#free-assessment",
+  hideUrl: true,
   background:"bg-[#F5F9FC]",
   },
 };
 
  export const assetsData = {
-  tag: "Learning Environments",
-  heading: "We Design Around Learning\nOutcomes, Not Equipment Lists.",
-  highlightLast: 4, // "Outcomes, Not Equipment Lists."
-  subhead: "Each teaching space has its own demands. Here is how we approach the five most common, and what goes into each.",
+  tag: "What We Take Over",
+  heading: "The Records Your New AMC Team Needs",
+  highlightLast: 5, // "Your New AMC Team Needs"
+  subhead: "We collect and check each of these before go-live, so support starts with a full picture of your IT.",
   items: [
     {
       icon: "FolderKanban",
@@ -374,7 +381,7 @@ export const parnerpoints = [
     { value: "0-10 mins", label: "Initial response time" },
     { value: "1-4 Hours", label: "Critical Onsite Support" },
     { value: "98%", label: "Client retention" },
-    { value: "10 min", label: "Critical remote response SLA" },
+    { value: "0–10 min", label: "Remote response on all priorities" },
     { value: `${portfolioData.clients}+`, label: "UAE clients supported" },
     { value: `${portfolioData.years}+ yrs`, label: "Supporting UAE businesses" },
   ],
@@ -384,8 +391,8 @@ export const parnerpoints = [
 
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Addressing Client Concerns \n When Switching IT Contracts ",
-  highlightLast:8,
+  heading: "Frequently Asked Questions\non Switching IT AMC Providers",
+  highlightLast: 5,
  faqData: [
   {
     question: "My contract still has months to run. Should I start planning now?",

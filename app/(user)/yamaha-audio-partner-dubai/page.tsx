@@ -1,53 +1,14 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/YamahaAudioPartnerDubai/Index";
-import { seo, faqHeaderData } from "@/app/components/YamahaAudioPartnerDubai/data";
-import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
-import { schemaFilter } from "@/app/components/common/schemaFilter";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
+import { yamahaAudioPartnerMetadata, yamahaAudioPartnerJsonLd } from "@/app/components/YamahaAudioPartnerDubai/seo";
 
-const URL = `${SITE}${seo.url}`;
-const ogImage = { url: `${SITE}${seo.image}`, width: 1983, height: 665, alt: seo.imageAlt };
-
-export const metadata: Metadata = {
-    title: seo.title,
-    description: seo.description,
-    alternates: { canonical: canonicalUrl(URL) },
-    robots: siteRobots({ index: true, follow: true, "max-image-preview": "large" }),
-    openGraph: {
-        type: "website",
-        siteName: "GS IT",
-        locale: "en_AE",
-        url: URL,
-        title: seo.title,
-        description: seo.description,
-        images: [ogImage],
-    },
-    twitter: { card: "summary_large_image", title: seo.title, description: seo.description, images: [ogImage.url] },
-};
-
-// FAQ and breadcrumb structured data
-const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: faqHeaderData.faqData.map((f) => ({
-            "@type": "Question",
-            name: f.question,
-            acceptedAnswer: { "@type": "Answer", text: f.answer },
-        })),
-    },
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-            { "@type": "ListItem", position: 2, name: "Yamaha Audio Partner Dubai", item: URL },
-        ],
-    },
-];
+// Head tags and JSON-LD live in the page's SEO file (YamahaAudioPartnerDubai/seo.ts).
+export const generateMetadata = yamahaAudioPartnerMetadata;
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: yamahaAudioPartnerJsonLd() }} />
+        <PageSchema path="/yamaha-audio-partner-dubai" />
         <Index />
     </>
 );

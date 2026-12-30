@@ -30,6 +30,7 @@ export interface CtaData {
     serviceDefault?: string; // sent as the Service when the visitor leaves it empty
     services: string[];
     serviceHelp: string;
+    placeholders?: { name: string; company: string; email: string }; // optional: replaces the default "your name", "company name" and "your email address"
     messageLabel: string;
     messagePlaceholder: string;
     submitText: string;
@@ -157,9 +158,9 @@ export default function Cta({ data }: { data: CtaData }) {
             ) : (
               <>
                 <div className="grid gap-x-4 gap-y-3 sm:grid-cols-2">
-                  {field("name", "Name", "Name", "text", "your name", "name")}
-                  {field("company", "Company", "Company", "text", "company name", "organization")}
-                  {field("email", "EmailId", "Work Email", "email", "your email address", "email")}
+                  {field("name", "Name", "Name", "text", form.placeholders?.name ?? "your name", "name")}
+                  {field("company", "Company", "Company", "text", form.placeholders?.company ?? "company name", "organization")}
+                  {field("email", "EmailId", "Work Email", "email", form.placeholders?.email ?? "your email address", "email")}
                   {field("phone", "Phone", "Phone", "tel", "+971", "tel")}
 
                   {/* Service: optional dropdown that scrolls normally and never locks the page */}

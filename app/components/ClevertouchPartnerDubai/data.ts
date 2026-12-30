@@ -12,27 +12,21 @@ import type { CategoryCardsData } from "./Sections/CategoryCards";
 // (pages/clevertouch-partner-dubai/index.html)
 const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  title: "Authorized Clevertouch Partner in Dubai | GS IT",
-  description:
-    "GS IT is an Authorized Clevertouch Partner in Dubai, supplying, installing and configuring Clevertouch interactive displays for schools and businesses.",
-  image: `${IMG}/teacher-in-front-of-a-class-with-a-clevertouch-interactive.jpg`,
-  // Share image: the page's mobile banner
-  ogImage: `${IMG}/clevertouch-partner-dubai-mob-banner.jpeg`,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData: FeatureItem = {
   badge: { label: "Authorized Clevertouch Partner", logo: `${IMG}/authorized-clevertouch-partner.png`, alt: "Authorized Clevertouch Partner" },
   tag: "Authorized Clevertouch Partner, Dubai",
-  heading: "Your Clevertouch Partner\n for Interactive Displays, UAE",
-  highlightLast: 4,
+  heading: "Clevertouch Partner in Dubai\n for Interactive Displays",
+  highlightLast: 3,
   description:
     "Discover Clevertouch interactive displays with GS IT, an Authorized Clevertouch Partner in Dubai. We supply, install and configure them for educators and business leaders across the UAE.",
   backgroundImage: `${IMG}/banner.jpeg`,
+  backgroundImageAlt: "Team looking at a wall-mounted Clevertouch interactive display in a meeting room",
   mobbanner: `${IMG}/clevertouch-partner-dubai-mob-banner.jpeg`,
   buttons: [
     { text: "Book a free consultation", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },
-    { text: "View the range", icon: "", bgButton: "bg-white", dark: false, href: "#range" },
+    { text: "View the range", icon: "", bgButton: "bg-white", dark: false, href: "#range", hideUrl: true },
   ],
   points: [
     { value: `${portfolioData.years}+ years`, desc: "in business" },
@@ -139,7 +133,7 @@ export const includedData: FeatureGridData = {
     },
     {
       icon: '<circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/>',
-      title: "Four Recognised Certifications",
+      title: "Four Recognized Certifications",
       description: "The company is certified to ISO 9001, ISO 14001 and ISO 27001, and holds Cyber Essentials.",
       outcome: "Supplier checks are easier to complete.",
     },
@@ -170,8 +164,8 @@ export const servicesData: FeatureGridData = {
     },
     {
       icon: '<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>',
-      title: "Licence & Warranty Tracking",
-      description: "Reminders go out before licences or warranties expire.",
+      title: "License & Warranty Tracking",
+      description: "Reminders go out before licenses or warranties expire.",
     },
   ],
 };
@@ -247,7 +241,7 @@ export const faqHeaderData = {
     {
       question: "Is Clevertouch software included?",
       answer:
-        "Yes, Clevertouch apps come with the displays, but licence terms vary by model. CORE includes CleverLive, LYNX Whiteboard, CleverMDM and CleverShare at no extra cost, while Pro Series 3 comes with a one-year CleverMDM licence. We confirm what is included in your proposal and remind you before any licence expires.",
+        "Yes, Clevertouch apps come with the displays, but license terms vary by model. CORE includes CleverLive, LYNX Whiteboard, CleverMDM and CleverShare at no extra cost, while Pro Series 3 comes with a one-year CleverMDM license. We confirm what is included in your proposal and remind you before any license expires.",
     },
     {
       question: "How long is the Clevertouch warranty?",
@@ -262,7 +256,7 @@ export const faqHeaderData = {
     {
       question: "What does the Annual Maintenance Contract include?",
       answer:
-        "The AMC covers firmware updates, user queries and fault resolution, with a 0–10 minute remote response on all priorities. It is optional. Licence and warranty tracking, renewals and warranty claims are part of our standard service.",
+        "The AMC covers firmware updates, user queries and fault resolution, with a 0–10 minute remote response on all priorities. It is optional. License and warranty tracking, renewals and warranty claims are part of our standard service.",
     },
   ],
 };

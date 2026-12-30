@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { connection } from "next/server";
 import Detail from "@/app/components/Careers/Detail";
-import { seo as careersSeo } from "@/app/components/Careers/data";
+import { careersShareImage, careersUrl } from "@/app/components/Careers/seo";
 import { getCareerPage, jobTypeParts } from "@/app/lib/careers";
 import { canonicalUrl } from "@/app/components/common/site";
 
@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const s = job.seo;
   const title = s.metaTitle || `${job.title} Job in Dubai | GS IT Careers`;
   const description = s.metaDescription || job.description || job.summary.slice(0, 160);
-  const url = `${careersSeo.url}/${job.slug}`;
+  const url = `${careersUrl}/${job.slug}`;
   return {
     title,
     description,
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       url,
       title: s.ogTitle || title,
       description: s.ogDescription || description,
-      images: [s.ogImage || careersSeo.image],
+      images: [s.ogImage || careersShareImage],
     },
     twitter: {
       card: "summary_large_image",
@@ -78,7 +78,7 @@ export default async function Page({ params }: PageProps) {
         addressCountry: "AE",
       },
     },
-    url: `${careersSeo.url}/${job.slug}`,
+    url: `${careersUrl}/${job.slug}`,
   };
 
   return (

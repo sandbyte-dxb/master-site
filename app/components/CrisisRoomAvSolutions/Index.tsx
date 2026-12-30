@@ -28,11 +28,11 @@ const Index = () => (
     <Overview data={data.overviewData} variant="defaultBorder" />
     <RoomSystems data={data.roomsData} variant="defaultBorder" />
     <ComponentTabs data={data.componentsData} />
-    <PartnerGroups data={data.partnersData} variant="defaultBorder" />
     <CapabilityOutcomes data={data.capabilitiesData} />
     <ProblemSolution data={data.problemsData} />
     <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
     <WhyChooseUs data={data.whyData} variant="defaultBorder" />
+    <PartnerGroups data={data.partnersData} variant="defaultBorder" />
     <DeploymentStages data={data.deploymentData} variant="defaultBorder" />
     <AmcSection data={data.amcData} variant="defaultBorder" />
     <FaqGroups data={data.faqData} />

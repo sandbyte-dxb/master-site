@@ -1,15 +1,18 @@
 import Index from "@/app/components/SecurityPartners/Index";
-import { securityMetadata, securityJsonLd } from "@/app/components/SecurityPartners/metadata";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { crowdstrikePartnerDubai as data } from "@/app/components/SecurityPartners/data/crowdstrike-partner-dubai";
-import { schemaFilter } from "@/app/components/common/schemaFilter";
+import {
+    crowdstrikePartnerMetadata,
+    crowdstrikePartnerJsonLd,
+} from "@/app/components/SecurityPartners/seo/crowdstrike-partner-dubai.seo";
 
-export const metadata = securityMetadata(data);
-
-const jsonLd = securityJsonLd(data);
+// Head tags and JSON-LD live in the page's SEO file (SecurityPartners/seo/crowdstrike-partner-dubai.seo.ts).
+export const generateMetadata = crowdstrikePartnerMetadata;
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: crowdstrikePartnerJsonLd() }} />
+        <PageSchema path="/crowdstrike-partner-dubai" />
         <Index data={data} />
     </>
 );

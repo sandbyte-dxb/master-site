@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
+import { offersFrom, serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { data, faqItems } from "./data";
 
@@ -44,8 +45,25 @@ export async function commandControlCenterMetadata(): Promise<Metadata> {
   };
 }
 
-// FAQPage, its questions and answers from the visible FAQ. The ProfessionalService block is printed on every
-// page by the shared layout (common/BusinessJsonLd.tsx).
+// Service schema with an OfferCatalog. The text fields are from the SEO sheet ("product and partner seo", row 10);
+// category is the same as on the other AV pages. The offers are read from the six visible center type cards,
+// so the schema follows the cards. provider, url and areaServed come from the helper.
+export const commandControlCenterService = serviceSchema({
+  path: PATH,
+  name: "Command & Control Center Solutions in Dubai",
+  serviceType: "Command and control center design and installation",
+  category: "Audio Visual Services",
+  description:
+    "Command and control center solutions in Dubai from GS IT: video walls, operator consoles and control systems, designed, installed and supported by one partner.",
+  audience: { audienceType: "Businesses in Dubai and the UAE" },
+  catalog: {
+    name: "Command & Control Center Solutions in Dubai",
+    offers: offersFrom(data.typesData.types, (t) => t.title, (t) => t.lead),
+  },
+});
+
+// FAQPage, its questions and answers from the visible FAQ, and the Service. The ProfessionalService block is
+// printed on every page by the shared layout (common/BusinessJsonLd.tsx); the Service provider points at it.
 export async function commandControlCenterJsonLd() {
   const blocks = [
     {
@@ -54,6 +72,7 @@ export async function commandControlCenterJsonLd() {
       "@id": `${URL}#faq`,
       mainEntity: faqQuestions(faqItems),
     },
+    commandControlCenterService,
   ];
   return JSON.stringify(blocks, schemaFilter).replace(/</g, "\\u003c");
 }

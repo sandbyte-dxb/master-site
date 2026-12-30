@@ -1,30 +1,26 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { enquiryHref as enq } from "@/app/components/common/Sections/enquiry";
-import type { SecurityPartnerData } from "../types";
+import type { SecurityPartnerContent } from "../types";
 
 const img = (file: string) => `/assets/images/security-partners/${file}`;
 
 // Generated from the security partner pages handoff: pages/sentinelone-partner-dubai.html
-export const sentinelonePartnerDubai: SecurityPartnerData = {
+// Visible content only: head tags and schema are in ../seo/sentinelone-partner-dubai.seo.ts
+export const sentinelonePartnerDubai: SecurityPartnerContent = {
   slug: "sentinelone-partner-dubai",
   heroStyle: "light",
-  seo: {
-    title: "SentinelOne Partner in Dubai | Singularity EDR | GS IT",
-    description: "GS IT is a SentinelOne partner in Dubai, supplying and managing Singularity endpoint, cloud and identity security for UAE businesses. Talk to an engineer.",
-    image: img("sentinelone/sentinelone-hero.webp"),
-    imageAlt: "SentinelOne Singularity security over the Dubai skyline",
-  },
   bannerData: {
      
     tag: "SentinelOne Partner in Dubai",
     heading: "SentinelOne partner in Dubai\n for autonomous endpoint, cloud and identity security",
     highlightLast: 7,
-    description: "GS IT is a SentinelOne partner in Dubai, supplying SentinelOne Singularity licences across the UAE. We deploy the agent, set response policies that fit your business and manage the platform, so attacks are stopped and rolled back on the device, even when nobody is watching.",
+    description: "GS IT is a SentinelOne partner in Dubai, supplying SentinelOne Singularity licenses across the UAE. We deploy the agent, set response policies that fit your business and manage the platform, so attacks are stopped and rolled back on the device, even when nobody is watching.",
     backgroundImage: img("sentinelone/sentinelone-hero.webp"),
+    backgroundImageAlt: "SentinelOne endpoint protection banner with the Dubai skyline",
     mobbanner: img("sentinelone/sentinelone-hero.webp"),
     buttons: [
-      { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-      { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }) },
+      { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+      { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }), hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "delivering IT in the UAE" },
@@ -61,7 +57,7 @@ export const sentinelonePartnerDubai: SecurityPartnerData = {
         dim: "Investigate in plain language",
         text: [
           "Ask questions like “which devices ran this file?” and get answers without writing queries.",
-          "Smaller teams investigate like a full security operations centre.",
+          "Smaller teams investigate like a full security operations center.",
         ],
       },
     ],
@@ -129,7 +125,7 @@ export const sentinelonePartnerDubai: SecurityPartnerData = {
         title: "AI SIEM and Purple AI",
         lead: "Bring your security data together and investigate faster.",
         categories: [
-          { title: "Singularity AI-SIEM", text: "Collects and analyses security data from SentinelOne and third-party tools." },
+          { title: "Singularity AI-SIEM", text: "Collects and analyzes security data from SentinelOne and third-party tools." },
           { title: "Purple AI", text: "AI analyst that answers investigation questions in plain language." },
           { title: "Prompt Security", text: "Controls how employees use generative AI tools, so sensitive data is not shared." },
         ],
@@ -185,14 +181,14 @@ export const sentinelonePartnerDubai: SecurityPartnerData = {
       },
     ],
     button: {
-      text: "Get a licence quote",
+      text: "Get a license quote",
       icon: "ArrowRight",
       bgButton: "bg-primary",
       dark: true,
       href: enq("new", { src: "Licensing: Get a licence quote" }),
     },
     secondaryButton: {
-      text: "Renew a licence",
+      text: "Renew a license",
       icon: "",
       bgButton: "bg-white",
       dark: false,
@@ -203,17 +199,17 @@ export const sentinelonePartnerDubai: SecurityPartnerData = {
     tag: "What GS IT delivers",
     heading: "From first assessment\n to support after go-live",
     highlightLast: 4,
-    subhead: "Security tools only protect you when they are set up and looked after properly. We handle the licence, the setup and the day-to-day.",
+    subhead: "Security tools only protect you when they are set up and looked after properly. We handle the license, the setup and the day-to-day.",
     data: [
       {
         icon: "Search",
         title: "Assessment and sizing",
-        description: "We review your environment, users and risks, then recommend the SentinelOne products and licence level that fit, nothing more.",
+        description: "We review your environment, users and risks, then recommend the SentinelOne products and license level that fit, nothing more.",
       },
       {
         icon: "Package",
         title: "Licensing and supply",
-        description: "Genuine SentinelOne licences registered to your organisation, with every renewal date tracked.",
+        description: "Genuine SentinelOne licenses registered to your organization, with every renewal date tracked.",
       },
       {
         icon: "Wrench",
@@ -241,9 +237,9 @@ export const sentinelonePartnerDubai: SecurityPartnerData = {
     data: [
       { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
       {
-        value: "10 min",
-        title: "Critical response on AMC",
-        text: "Remote response time on critical issues for clients on a GS IT AMC contract.",
+        value: "0–10 min",
+        title: "Remote response on all priorities",
+        text: "Remote response time for clients on a GS IT AMC contract.",
       },
       {
         value: `${portfolioData.employees}+`,
@@ -259,7 +255,7 @@ export const sentinelonePartnerDubai: SecurityPartnerData = {
     faqData: [
       {
         question: "Is GS IT a SentinelOne partner in Dubai?",
-        answer: "Yes. GS IT is a SentinelOne partner in Dubai. We supply SentinelOne Singularity licences, deploy the agent to every device, set response policies that fit your business and support the platform after go-live for organisations of every size across the UAE.",
+        answer: "Yes. GS IT is a SentinelOne partner in Dubai. We supply SentinelOne Singularity licenses, deploy the agent to every device, set response policies that fit your business and support the platform after go-live for organizations of every size across the UAE.",
       },
       {
         question: "Which Singularity package do we need?",
@@ -271,14 +267,14 @@ export const sentinelonePartnerDubai: SecurityPartnerData = {
       },
       {
         question: "Does SentinelOne work offline?",
-        answer: "Yes. Detection and response run on the device itself, so protection continues when a laptop is offline or travelling. Threats are still stopped locally, and the events sync to the SentinelOne console as soon as the device reconnects, so nothing is lost.",
+        answer: "Yes. Detection and response run on the device itself, so protection continues when a laptop is offline or traveling. Threats are still stopped locally, and the events sync to the SentinelOne console as soon as the device reconnects, so nothing is lost.",
       },
       {
         question: "Which operating systems are supported?",
         answer: "SentinelOne protects Windows, macOS and Linux laptops, desktops and servers, plus cloud workloads and containers. All of them are managed from one console, so your team sets policy once and sees every device in the same place, wherever it runs.",
       },
       {
-        question: "Can you renew SentinelOne licences bought elsewhere?",
+        question: "Can you renew SentinelOne licenses bought elsewhere?",
         answer: "Yes. We renew existing Singularity subscriptions bought from another reseller. At the same time we review your policies and check agent coverage, so any device that dropped out of protection is found and fixed before the renewal goes through, with no gap in cover.",
       },
     ],
@@ -289,8 +285,8 @@ export const sentinelonePartnerDubai: SecurityPartnerData = {
     highlightLast: 4,
     steps: [
       "Tell us your users, devices and what you need to protect.",
-      "We review your environment and recommend the right SentinelOne products and licences.",
-      "You get a clear proposal with scope, licences, timeline and quote.",
+      "We review your environment and recommend the right SentinelOne products and licenses.",
+      "You get a clear proposal with scope, licenses, timeline and quote.",
     ],
     glance: {
       strong: "SentinelOne partner in Dubai",
@@ -300,17 +296,17 @@ export const sentinelonePartnerDubai: SecurityPartnerData = {
     tabs: [
       {
         value: "new",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a SentinelOne quote",
-        pickName: "New licences",
+        pickName: "New licenses",
         doneName: "SentinelOne quote",
       },
       {
         value: "renewal",
         label: "Renewal",
-        title: "Renew your SentinelOne licence",
+        title: "Renew your SentinelOne license",
         pickName: "Renewal",
-        doneName: "licence renewal",
+        doneName: "license renewal",
       },
       {
         value: "upgrade",
@@ -339,7 +335,7 @@ export const sentinelonePartnerDubai: SecurityPartnerData = {
           "Cloud and identity security",
           "AI SIEM and Purple AI",
           "Managed detection and response",
-          "Licence renewal",
+          "License renewal",
         ],
       },
       {

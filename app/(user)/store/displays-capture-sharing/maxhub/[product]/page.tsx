@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Index from "@/app/components/CiscoProduct/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { maxhubDcsProducts } from "@/app/components/MaxhubProduct/products/displays-capture-index";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
@@ -46,6 +47,7 @@ const page = async ({ params }: PageProps) => {
     return (
         <>
             <ProductJsonLd data={data} />
+            <PageSchema path={`/store/displays-capture-sharing/maxhub/${product}`} />
             <Index data={data} />
         </>
     );

@@ -23,7 +23,8 @@ export const siraPreventiveSystemsManualChanges2025Dubai: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/sira-preventive-systems-manual-changes-2025-dubai/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "SIRA Preventive Systems Manual 2025 title graphic over a warehouse with racking and a SIRA seal"
   },
   "dek": "A dated summary of the manual approved by Administrative Resolution No. 13 of 2025, which premises it affects and what owners of existing systems should check.",
   "date": "2026-12-29",

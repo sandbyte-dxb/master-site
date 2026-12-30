@@ -31,9 +31,9 @@ export default function PartnerDirectory() {
     () => partners.filter((p) => (!cat || p.categories.includes(cat)) && haystack(p).includes(term)),
     [cat, term],
   );
-  // "All partners" with no search shows the first few until "View all partners"
+  // "All partners" with no search shows the first few until "View all partners"; the other cards and their links
+  // are in the page HTML from the first load, only hidden
   const limited = !expanded && !term && !cat;
-  const shown = limited ? matches.slice(0, d.initial) : matches;
   const showMore = !matches.length || (!term && !cat && matches.length > d.initial);
 
   const choose = (c: number) => {
@@ -97,10 +97,10 @@ export default function PartnerDirectory() {
         </div>
 
         <ul className="grid list-none grid-cols-2 gap-3 p-0 md:grid-cols-3 md:gap-5 min-[1150px]:grid-cols-4 min-[1150px]:gap-6">
-          {shown.map((p) => (
+          {matches.map((p, i) => (
             <li
               key={p.name}
-              className="group relative flex flex-col rounded-2xl border border-[#efefef] bg-white p-4 transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-[3px] hover:border-[#c7d9fb] hover:shadow-[0_12px_30px_-16px_rgb(17_74_159/0.25)] md:p-6"
+              className={`group relative ${limited && i >= d.initial ? "hidden" : "flex"} flex-col rounded-2xl border border-[#efefef] bg-white p-4 transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-[3px] hover:border-[#c7d9fb] hover:shadow-[0_12px_30px_-16px_rgb(17_74_159/0.25)] md:p-6`}
             >
               {/* The whole card opens the brand's page; a brand without a page yet opens the dialog instead */}
               {p.href ? (
@@ -185,7 +185,7 @@ export default function PartnerDirectory() {
             {open.status && <span className="w-fit rounded bg-[#eef4fd] px-2.5 py-1.5 text-[13px] leading-[1.3] text-primary">{open.status}</span>}
             <p className="text-16 leading-[1.6] text-paragraph">{partnerAsk[cat || open.categories[0]]}</p>
             <div className="mt-2 flex flex-col gap-4 md:flex-row md:items-center">
-              <CustomButton text={`Enquire about ${open.name}`} dark href={`mailto:${email}?subject=${encodeURIComponent(`${open.name} enquiry`)}`} icon={ARROW} />
+              <CustomButton text={`Inquire about ${open.name}`} dark href={`mailto:${email}?subject=${encodeURIComponent(`${open.name} inquiry`)}`} icon={ARROW} />
               {open.href && (
                 <Link href={open.href} className="text-16 font-medium text-primary underline underline-offset-4 hover:no-underline">
                   Product details

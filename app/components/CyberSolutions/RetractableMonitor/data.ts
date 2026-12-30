@@ -1,13 +1,12 @@
 // Generated word for word from the design handoff (gsit-retractable-monitor-pages-handoff/pages/retractable-monitor.html).
-import type { CyberSolutionPage } from "../types";
+// Visible page content only: meta, OG/Twitter and schema are in ./seo.ts.
+import type { CyberSolutionContent } from "../types";
 import type { PlanningFactorsData } from "./PlanningFactors";
-import { SITE } from "@/app/components/common/site";
 import { contactData, portfolioData } from "@/app/components/common/data";
-import { CONTACTS, ROBOTS, SITE_NAME } from "../shared/network-security-shared";
+import { CONTACTS } from "../shared/network-security-shared";
 
 const IMG = "/assets/images/retractable-monitor";
 const QUOTE = "#rm-quote";
-const URL = `${SITE}/retractable-monitor`;
 
 // Icons from the design's sprite (24×24 outline)
 const I = {
@@ -31,24 +30,9 @@ const I = {
 const MOST = { tone: "blue" as const };
 const DEPENDS = { tone: "neutral" as const };
 
-export const retractableMonitor: CyberSolutionPage = {
+export const retractableMonitor: CyberSolutionContent = {
   slug: "retractable-monitor",
-  seo: {
-    title: "Retractable Monitor Dubai | Pop-Up Monitor Systems | GS IT",
-    description: "Retractable monitor systems in Dubai for boardrooms and council chambers. GS IT designs, installs and integrates motorized pop-up monitors. Get a quote.",
-    robots: ROBOTS,
-    ogSiteName: SITE_NAME,
-    ogLocale: "en_AE",
-    ogTitle: "Retractable Monitor Systems in Dubai | GS IT",
-    ogDescription: "Motorized pop-up and flip-up monitors for boardrooms and council chambers, designed, installed and integrated by GS IT in Dubai.",
-    image: `${IMG}/retractable-monitor-hero.jpg`,
-    imageWidth: 1774,
-    imageHeight: 887,
-    imageAlt: "Boardroom table with retractable monitors at each seat",
-    imageType: "image/jpeg",
-    twitterTitle: "Retractable Monitor Systems in Dubai | GS IT",
-    twitterDescription: "Motorized pop-up and flip-up monitors for boardrooms and council chambers, designed, installed and integrated by GS IT in Dubai.",
-  },
+  pageName: "Retractable Monitor Systems", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
     crumbs: [{ label: "Home", href: "/" }, { label: "Audio Visual Solutions", href: "/audio-video-solutions" }, { label: "Retractable Monitor Systems" }],
     tag: "Retractable monitors Dubai",
@@ -80,7 +64,7 @@ export const retractableMonitor: CyberSolutionPage = {
       type: "choices",
       head: {
         tag: "Retractable monitor types",
-        heading: "Four Ways to Build a Screen\nInto the Table",
+        heading: "Retractable Monitor Types for Every Table",
         highlightLast: 3,
         subhead: "The right type depends on your table and on how people will use the screen.",
       },
@@ -257,8 +241,8 @@ export const retractableMonitor: CyberSolutionPage = {
       type: "faq",
       head: {
         tag: "FAQs",
-        heading: "Frequently Asked\nQuestions",
-        highlightLast: 1,
+        heading: "Frequently Asked Questions\non Retractable Monitors",
+        highlightLast: 3,
         subhead: "",
       },
       left: 4,
@@ -293,7 +277,7 @@ export const retractableMonitor: CyberSolutionPage = {
     steps: [
       { title: "Share your room", text: "Use the form, or send a drawing of the table." },
       { title: "We visit and advise", text: "We check the table, seats and existing AV." },
-      { title: "You receive options", text: "Monitor types, layout and an itemised quote." },
+      { title: "You receive options", text: "Monitor types, layout and an itemized quote." },
     ],
     image: `${IMG}/retractable-monitor.jpg`,
     contacts: CONTACTS,
@@ -317,24 +301,6 @@ export const retractableMonitor: CyberSolutionPage = {
     messageLabel: "Tell us about your room",
     submit: "Request a Quote",
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${URL}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        { "@type": "ListItem", position: 2, name: "Audio Visual Solutions", item: `${SITE}/audio-video-solutions` },
-        { "@type": "ListItem", position: 3, name: "Retractable Monitor Systems", item: URL },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${URL}#faq`,
-      mainEntity: [],
-    },
-  ],
 };
 
 // "What decides the right model" (planning factors): a section of its own, rendered by PlanningFactors
@@ -344,7 +310,7 @@ export const planningFactors: PlanningFactorsData = {
     tag: "Planning your retractable monitors",
     heading: "What Decides\nthe Right Model",
     highlightLast: 3,
-    subhead: "Six things shape the choice. We check each one on the site visit, so the table and the screens fit first time.",
+    subhead: "We check each of these points on the site visit, so the table and the screens fit the first time.",
   },
   items: [
     { title: "Table thickness and depth below", text: "Vertical lifts need space under the table for the full screen height. Flip-up models need far less." },

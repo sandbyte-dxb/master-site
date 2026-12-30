@@ -1,0 +1,526 @@
+{
+  "/store/audio-room-control/maxhub/dm30-mic-pod": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB DM30 Mic Pod",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Expansion Microphone",
+      "description": "MAXHUB DM30 Mic Pod from GS IT in Dubai. A 360° expansion microphone with eight silicon mics, one-touch mute, PoE over RJ45 and daisy-chaining for up to four pods.",
+      "url": "https://www.gs-it.ae/store/audio-room-control/maxhub/dm30-mic-pod",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-dm30-mic-pod-angled-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-dm30-mic-pod-top-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-dm30-mic-pod-in-room.webp"
+      ]
+    }
+  ],
+  "/store/audio-room-control/maxhub/panel-sp10": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB Panel SP10",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Room Scheduling Display",
+      "description": "MAXHUB Panel SP10 from GS IT in Dubai. A 10.95-inch room scheduling panel with Microsoft Teams booking, LED status bars and PoE power.",
+      "url": "https://www.gs-it.ae/store/audio-room-control/maxhub/panel-sp10",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-panel-sp10-available-screen.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-panel-sp10-front-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-panel-sp10-booking-screen.webp"
+      ]
+    }
+  ],
+  "/store/audio-room-control/maxhub/tcp30m-console": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB TCP30M Console",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Meeting Room Touch Controller",
+      "description": "MAXHUB TCP30M Console from GS IT in Dubai. An 11.6-inch touch console for the XBoard V7 Series with one-tap join and 65W USB-C charging.",
+      "url": "https://www.gs-it.ae/store/audio-room-control/maxhub/tcp30m-console",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-tcp30m-console-angled-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-tcp30m-console-front-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-tcp30m-console-in-room.webp"
+      ]
+    }
+  ],
+  "/store/audio-room-control/maxhub/uc-bm35": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB UC BM35",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Bluetooth Speakerphone",
+      "description": "MAXHUB UC BM35 from GS IT in Dubai. A portable Bluetooth speakerphone with an 8-mic array, tweeter and woofer speaker, NFC pairing and up to 15 hours of talk time.",
+      "url": "https://www.gs-it.ae/store/audio-room-control/maxhub/uc-bm35",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-uc-bm35-top-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-uc-bm35-angled-view.png",
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-uc-bm35-in-room.webp"
+      ]
+    }
+  ],
+  "/store/audio-room-control/maxhub/uc-bm45": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB UC BM45",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Meeting Room Speakerphone",
+      "description": "MAXHUB UC BM45 from GS IT in Dubai. A Microsoft Teams Rooms certified speakerphone with an 8-mic array, PoE cascading for up to six units and USB-C plug-and-play.",
+      "url": "https://www.gs-it.ae/store/audio-room-control/maxhub/uc-bm45",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-uc-bm45-front-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-uc-bm45-angled-top-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-uc-bm45-in-room.webp"
+      ]
+    }
+  ],
+  "/store/audio-room-control/maxhub/voice-lift-system": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB Voice Lift System",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Sound Reinforcement",
+      "description": "MAXHUB Voice Lift System from GS IT in Dubai. Hands-free sound reinforcement for classrooms and lecture halls, with array microphone and ceiling speaker.",
+      "url": "https://www.gs-it.ae/store/audio-room-control/maxhub/voice-lift-system",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-voice-lift-system-ac33-audio-host.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-voice-lift-system-ac33m-array-microphone.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/audio-room-control/maxhub-voice-lift-system-ac33s-ceiling-speaker.webp"
+      ]
+    }
+  ],
+  "/store/displays-capture-sharing/maxhub/capture-system-v3-4k": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB Capture System V3 (4K)",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Classroom Capture System",
+      "description": "MAXHUB Capture System V3 (4K) from GS IT in Dubai. Record and stream lessons with a touch-screen host, 4K PTZ camera and ceiling microphones.",
+      "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/capture-system-v3-4k",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-capture-system-v3-capture-host.webp"
+      ]
+    }
+  ],
+  "/store/displays-capture-sharing/maxhub/cmb-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB CMB Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Commercial Display Series",
+      "description": "MAXHUB CMB Series from GS IT. 4K commercial displays in seven sizes, 43″ to 98″, with Android 14, MAXHUB Signage OS V2, 24/7 operation and MAXHUB Share.",
+      "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/cmb-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-cmb-series-front-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-cmb-series-angled-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-cmb-series-all-sizes.webp"
+      ]
+    }
+  ],
+  "/store/displays-capture-sharing/maxhub/portable-capture-system": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB Portable Capture System",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Wireless Capture Solution",
+      "description": "MAXHUB Portable Capture System from GS IT in Dubai. A wireless recording and live streaming set with capture host, PTZ camera and microphones.",
+      "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/portable-capture-system",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-portable-capture-system-capture-host.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-portable-capture-system-ptz-camera.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-portable-capture-system-camera-and-host.webp"
+      ]
+    }
+  ],
+  "/store/displays-capture-sharing/maxhub/raptor-series-v3": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB Raptor Series V3",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "All-in-One DVLED Display",
+      "description": "MAXHUB Raptor Series V3 from GS IT. All-in-one direct-view LED displays from 120″ to 220″, with SMD and flip chip COB models, Android 13 and up to 4K resolution.",
+      "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/raptor-series-v3",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-raptor-series-v3-smd-model.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-raptor-series-v3-cob-model.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-raptor-series-v3-in-room.webp"
+      ]
+    }
+  ],
+  "/store/displays-capture-sharing/maxhub/raptor-series-v3-lite": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB Raptor Series V3 Lite",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "All-in-One LED Display",
+      "description": "MAXHUB Raptor Series V3 Lite from GS IT. An all-in-one LED display in 135″ and 162″ sizes, with COB or SMD models, 3840Hz refresh and a 31mm slim design.",
+      "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/raptor-series-v3-lite",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-raptor-series-v3-lite-front-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-raptor-series-v3-lite-cob-model.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-raptor-series-v3-lite-smd-model.webp"
+      ]
+    }
+  ],
+  "/store/displays-capture-sharing/maxhub/smart-lectern-sl22mc": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB Smart Lectern (SL22MC)",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Smart Presentation Lectern",
+      "description": "MAXHUB Smart Lectern SL22MC from GS IT. A mobile lectern with a 21.5″ touch screen, built-in PC, two gooseneck microphones and electric height adjustment.",
+      "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/smart-lectern-sl22mc",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-smart-lectern-front-view.webp"
+      ]
+    }
+  ],
+  "/store/displays-capture-sharing/maxhub/uw-series-uw105na": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB UW Series (UW105NA)",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Ultra-Wide Commercial Display",
+      "description": "MAXHUB UW Series UW105NA from GS IT. A 105″ 21:9 commercial display with 5K resolution, an Android 13 internal player, an OPS slot and MAXHUB Share.",
+      "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/uw-series-uw105na",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-uw-series-front-view.webp"
+      ]
+    }
+  ],
+  "/store/displays-capture-sharing/maxhub/wt15-dongle-wt15m-wt15s": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB WT15 Dongle",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Wireless Screen Sharing Dongle",
+      "description": "MAXHUB WT15 wireless screen sharing dongle from GS IT. WT15M and WT15S models with 4K sharing, touchback, USB-C with a USB-A adapter and wireless BYOD on the WT15M.",
+      "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/wt15-dongle-wt15m-wt15s",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/displays-capture-sharing/maxhub-wt15-dongle-dongle.webp"
+      ]
+    }
+  ],
+  "/store/interactive-displays/maxhub/b5-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB B5 Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Smart Blackboard for Classrooms",
+      "description": "MAXHUB B5 Series Smart Blackboard (B8650) from GS IT in Dubai. An 86 inch 4K touch screen between writing sideboards, with Windows 11 Pro, in black or white.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/maxhub/b5-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-b5-series-black-sideboards.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-b5-series-white-sideboards.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-b5-series-writing-on-the-board.webp"
+      ]
+    }
+  ],
+  "/store/interactive-displays/maxhub/f5-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB F5 Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Interactive Display for Classrooms",
+      "description": "MAXHUB F5 Series interactive display from GS IT in Dubai. A Windows 11 Pro classroom panel with a five-lens camera, in 75 and 86-inch sizes.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/maxhub/f5-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-f5-series-front-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-f5-series-board-mode.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-f5-series-camera-bar.webp"
+      ]
+    }
+  ],
+  "/store/interactive-displays/maxhub/u4-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB U4 Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Android Interactive Flat Panel",
+      "description": "MAXHUB U4 Series interactive flat panel from GS IT in Dubai. Android 15 with Google EDLA, 500 nits 4K, an AI camera and 8-mic array, in 65, 75 and 86 inch sizes.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/maxhub/u4-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-u4-series-front-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-u4-series-colour-comparison.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-u4-series-writing-on-screen.webp"
+      ]
+    }
+  ],
+  "/store/interactive-displays/maxhub/xboard-v7-mtr": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB XBoard V7 MTR (for Teams Rooms)",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Teams Rooms Interactive Display",
+      "description": "MAXHUB XBoard V7 MTR from GS IT in Dubai. A certified Microsoft Teams Rooms display with three 50 MP cameras and a 16-mic array, from 55 to 92 inches.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/maxhub/xboard-v7-mtr",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-xboard-v7-mtr-front-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-xboard-v7-mtr-v925t-21-9-model.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-xboard-v7-mtr-five-sizes.webp"
+      ]
+    }
+  ],
+  "/store/interactive-displays/maxhub/xboard-v7-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB XBoard V7 Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Collaboration Display for Meeting Rooms",
+      "description": "MAXHUB XBoard V7 Series from GS IT in Dubai. A Windows-based meeting display with three 50 MP cameras and a 16-mic array, from 55 to 86 inches.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/maxhub/xboard-v7-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-xboard-v7-series-front-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-xboard-v7-series-camera-module.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/interactive-displays/maxhub-xboard-v7-series-four-sizes.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/maxhub/tcp33t-universal-console": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB TCP33T Universal Console",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Universal Touch Console",
+      "description": "MAXHUB TCP33T Universal Console from GS IT in Dubai. An 11.6-inch Teams Rooms touch console with USB-C sharing and PoE.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/tcp33t-universal-console",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-tcp33t-universal-console-console.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-tcp33t-universal-console-meeting-controls.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-tcp33t-universal-console-in-room.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/maxhub/uc-p30": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB UC P30",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "4K PTZ Camera",
+      "description": "MAXHUB UC P30 from GS IT. A 4K dual-lens PTZ camera with 12x optical zoom, a 120° panoramic camera and AI tracking for medium and large meeting rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/uc-p30",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-uc-p30-front-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-uc-p30-angled-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-uc-p30-in-room.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/maxhub/xbar-u50": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB XBar U50",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "USB Video Bar",
+      "description": "MAXHUB XBar U50 from GS IT. A USB video bar with two 50MP cameras, a 12-mic array and dual 15W speakers that connects to a laptop with one cable.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/xbar-u50",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xbar-u50-angled-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xbar-u50-front-view.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xbar-u50-in-room.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/maxhub/xbar-v50-kit": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB XBar V50 Kit",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Compact Video Bar Kit",
+      "description": "MAXHUB XBar V50 Kit from GS IT. An Android video bar with two 50MP cameras, a 12-mic array, dual 15W speakers and Panel AP30, for small to medium meeting rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/xbar-v50-kit",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xbar-v50-kit-video-bar.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xbar-v50-kit-touch-panel.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xbar-v50-kit-in-room.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/maxhub/xbar-v70-kit": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB XBar V70 Kit",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Android Video Bar Kit",
+      "description": "MAXHUB XBar V70 Kit from GS IT. An Android video bar for Microsoft Teams Rooms with four 50MP cameras, a 16-mic array and Panel AP30, for medium to large rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/xbar-v70-kit",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xbar-v70-kit-full-kit.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xbar-v70-kit-video-bar.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xbar-v70-kit-touch-panel.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/maxhub/xbar-w70-kit": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB XBar W70 Kit",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Teams Rooms Video Bar Kit",
+      "description": "MAXHUB XBar W70 Kit from GS IT in Dubai. A Windows-based Teams Rooms video bar with four 50 MP cameras, a 16-mic array and touch console.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/xbar-w70-kit",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xbar-w70-kit-full-kit.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xbar-w70-kit-video-bar.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xbar-w70-kit-touch-console.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/maxhub/xcore-kit-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB XCore Kit Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Teams Rooms Compute Kit",
+      "description": "MAXHUB XCore Kit Pro from GS IT. A Microsoft Teams certified kit with the XC25T mini-PC and TCP30T touch console, dual display support and 4K content sharing.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/xcore-kit-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xcore-kit-pro-full-kit.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xcore-kit-pro-touch-console.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xcore-kit-pro-mini-pc.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/maxhub/xt20-ps-kit": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB XT20-PS Kit",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "PTZ Teams Rooms Kit",
+      "description": "MAXHUB XT20-PS Kit from GS IT in Dubai. A Teams certified kit with PTZ camera, speakerphone, touch console and mini-PC for medium to large rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/xt20-ps-kit",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xt20-ps-kit-full-kit.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xt20-ps-kit-ptz-camera.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xt20-ps-kit-speakerphone.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/maxhub/xt20-vb-kit": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "MAXHUB XT20-VB Kit",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "category": "Windows Teams Rooms Kit",
+      "description": "MAXHUB XT20-VB Kit from GS IT. A Microsoft Teams certified kit with the XBar U50 video bar, XC25T mini-PC and TCP30T touch console for small to medium rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/xt20-vb-kit",
+      "image": [
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xt20-vb-kit-full-kit.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xt20-vb-kit-video-bar.webp",
+        "https://www.gs-it.ae/assets/images/maxhub/video-conferencing/maxhub-xt20-vb-kit-console-mini-pc.webp"
+      ]
+    }
+  ]
+}

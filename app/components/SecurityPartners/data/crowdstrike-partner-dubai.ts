@@ -1,19 +1,14 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { enquiryHref as enq } from "@/app/components/common/Sections/enquiry";
-import type { SecurityPartnerData } from "../types";
+import type { SecurityPartnerContent } from "../types";
 
 const img = (file: string) => `/assets/images/security-partners/${file}`;
 
 // Generated from the security partner pages handoff: pages/crowdstrike-partner-dubai.html
-export const crowdstrikePartnerDubai: SecurityPartnerData = {
+// Visible content only: head tags and schema are in ../seo/crowdstrike-partner-dubai.seo.ts
+export const crowdstrikePartnerDubai: SecurityPartnerContent = {
   slug: "crowdstrike-partner-dubai",
   heroStyle: "dark",
-  seo: {
-    title: "CrowdStrike Partner in Dubai | Falcon Endpoint | GS IT",
-    description: "GS IT is a CrowdStrike partner in Dubai, supplying and managing CrowdStrike Falcon endpoint, identity and cloud security across the UAE. Get a quote.",
-    image: img("crowdstrike/crowdstrike-hero.webp"),
-    imageAlt: "CrowdStrike Falcon protecting laptops and cloud in Dubai",
-  },
   bannerData: {
     crumbs: [
       { label: "Cyber Security", href: "/cyber-security-solutions-dubai" },
@@ -22,12 +17,13 @@ export const crowdstrikePartnerDubai: SecurityPartnerData = {
     tag: "CrowdStrike Partner in Dubai",
     heading: "CrowdStrike partner in Dubai\n for endpoint protection and 24/7 response",
     highlightLast: 6,
-    description: "GS IT is a CrowdStrike partner in Dubai, supplying CrowdStrike Falcon licences across the UAE. We deploy the single lightweight agent, tune the policies and manage the platform day to day, so threats on your laptops, servers and cloud workloads are stopped, not just logged.",
+    description: "GS IT is a CrowdStrike partner in Dubai, supplying CrowdStrike Falcon licenses across the UAE. We deploy the single lightweight agent, tune the policies and manage the platform day to day, so threats on your laptops, servers and cloud workloads are stopped, not just logged.",
     backgroundImage: img("crowdstrike/crowdstrike-hero.webp"),
+    backgroundImageAlt: "CrowdStrike endpoint protection graphic with a red falcon above the Dubai skyline",
     mobbanner: img("crowdstrike/crowdstrike-hero.webp"),
     buttons: [
-      { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-      { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }) },
+      { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+      { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }), hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "delivering IT in the UAE" },
@@ -186,7 +182,7 @@ export const crowdstrikePartnerDubai: SecurityPartnerData = {
       {
         icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/><path d=\"M9 12l2 2 4-4\"/>",
         title: "Add modules later",
-        text: "Identity, cloud, SIEM and MDR attach to the same agent. You grow the licence, not the deployment.",
+        text: "Identity, cloud, SIEM and MDR attach to the same agent. You grow the license, not the deployment.",
       },
       {
         icon: "<rect x=\"4\" y=\"5\" width=\"16\" height=\"15\" rx=\"2\"/><path d=\"M4 10h16M9 3v4M15 3v4\"/>",
@@ -195,14 +191,14 @@ export const crowdstrikePartnerDubai: SecurityPartnerData = {
       },
     ],
     button: {
-      text: "Get a licence quote",
+      text: "Get a license quote",
       icon: "ArrowRight",
       bgButton: "bg-primary",
       dark: true,
       href: enq("new", { src: "Licensing: Get a licence quote" }),
     },
     secondaryButton: {
-      text: "Renew a licence",
+      text: "Renew a license",
       icon: "",
       bgButton: "bg-white",
       dark: false,
@@ -213,17 +209,17 @@ export const crowdstrikePartnerDubai: SecurityPartnerData = {
     tag: "What GS IT delivers",
     heading: "From first assessment\n to support after go-live",
     highlightLast: 4,
-    subhead: "Security tools only protect you when they are set up and looked after properly. We handle the licence, the setup and the day-to-day.",
+    subhead: "Security tools only protect you when they are set up and looked after properly. We handle the license, the setup and the day-to-day.",
     data: [
       {
         icon: "Search",
         title: "Assessment and sizing",
-        description: "We review your environment, users and risks, then recommend the CrowdStrike products and licence level that fit, nothing more.",
+        description: "We review your environment, users and risks, then recommend the CrowdStrike products and license level that fit, nothing more.",
       },
       {
         icon: "Package",
         title: "Licensing and supply",
-        description: "Genuine CrowdStrike licences registered to your organisation, with every renewal date tracked.",
+        description: "Genuine CrowdStrike licenses registered to your organization, with every renewal date tracked.",
       },
       {
         icon: "Wrench",
@@ -251,9 +247,9 @@ export const crowdstrikePartnerDubai: SecurityPartnerData = {
     data: [
       { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
       {
-        value: "10 min",
-        title: "Critical response on AMC",
-        text: "Remote response time on critical issues for clients on a GS IT AMC contract.",
+        value: "0–10 min",
+        title: "Remote response on all priorities",
+        text: "Remote response time for clients on a GS IT AMC contract.",
       },
       {
         value: `${portfolioData.employees}+`,
@@ -269,7 +265,7 @@ export const crowdstrikePartnerDubai: SecurityPartnerData = {
     faqData: [
       {
         question: "Is GS IT a CrowdStrike partner in Dubai?",
-        answer: "Yes. GS IT is a CrowdStrike partner in Dubai. We supply CrowdStrike Falcon licences, deploy the agent to every device, tune policies to your environment and support the platform after go-live for organisations of every size across the UAE, from small offices to enterprises.",
+        answer: "Yes. GS IT is a CrowdStrike partner in Dubai. We supply CrowdStrike Falcon licenses, deploy the agent to every device, tune policies to your environment and support the platform after go-live for organizations of every size across the UAE, from small offices to enterprises.",
       },
       {
         question: "Which Falcon bundle do we need?",
@@ -288,7 +284,7 @@ export const crowdstrikePartnerDubai: SecurityPartnerData = {
         answer: "Falcon Complete is CrowdStrike's own 24/7 managed detection and response team, which investigates and acts on threats. GS IT handles everything around it: licensing, rollout, policy changes, exceptions, reporting and local support, so you have one partner on the ground in the UAE.",
       },
       {
-        question: "Can you renew Falcon licences bought elsewhere?",
+        question: "Can you renew Falcon licenses bought elsewhere?",
         answer: "Yes. We renew existing Falcon subscriptions bought from another reseller. At the same time we review your policies and check sensor coverage, so any device that dropped out of protection is found and fixed before the renewal goes through, with no gap in cover.",
       },
     ],
@@ -299,8 +295,8 @@ export const crowdstrikePartnerDubai: SecurityPartnerData = {
     highlightLast: 4,
     steps: [
       "Tell us your users, devices and what you need to protect.",
-      "We review your environment and recommend the right CrowdStrike products and licences.",
-      "You get a clear proposal with scope, licences, timeline and quote.",
+      "We review your environment and recommend the right CrowdStrike products and licenses.",
+      "You get a clear proposal with scope, licenses, timeline and quote.",
     ],
     glance: {
       strong: "CrowdStrike partner in Dubai",
@@ -310,17 +306,17 @@ export const crowdstrikePartnerDubai: SecurityPartnerData = {
     tabs: [
       {
         value: "new",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a CrowdStrike quote",
-        pickName: "New licences",
+        pickName: "New licenses",
         doneName: "CrowdStrike quote",
       },
       {
         value: "renewal",
         label: "Renewal",
-        title: "Renew your CrowdStrike licence",
+        title: "Renew your CrowdStrike license",
         pickName: "Renewal",
-        doneName: "licence renewal",
+        doneName: "license renewal",
       },
       {
         value: "upgrade",
@@ -349,7 +345,7 @@ export const crowdstrikePartnerDubai: SecurityPartnerData = {
           "Identity and cloud security",
           "Next-Gen SIEM",
           "Falcon Complete MDR",
-          "Licence renewal",
+          "License renewal",
         ],
       },
       {

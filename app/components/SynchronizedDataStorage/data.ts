@@ -12,24 +12,13 @@ import type { ResponsibilityData } from "./Sections/ResponsibilityTable";
 // Synchronized data storage page (/synchronized-data-storage).
 // TODO: hero photo. The handoff's synchronized-data-storage-hero.webp was not supplied,
 // so the NAS storage banner stands in until it is added.
-const BANNER = "/assets/images/synchronized-data-storage/banner.png";
+const BANNER = "/assets/images/synchronized-data-storage/banner.webp";
 const BANNER_MOB = "/assets/images/synchronized-data-storage/banner-mob2.jpg";
 
 const SYNOLOGY = { text: "Synology", href: "/synology-partner-dubai" };
 const QNAP = { text: "QNAP", href: "/qnap-partner-dubai" };
 const ACRONIS = { text: "Acronis", href: "/acronis-partner-dubai" };
 const VEEAM = { text: "Veeam", href: "/veeam-partner-dubai" };
-
-export const seo = {
-  title: "Synchronized Data Storage in Dubai | File Sync | GS IT",
-  description:
-    "Synchronized data storage for UAE businesses: one current version of every file across offices, devices and Microsoft 365, delivered by GS IT in Dubai.",
-  ogTitle: "Synchronized Data Storage in Dubai | GS IT",
-  ogDescription:
-    "One current version of every file across your offices, devices and cloud. Designed, deployed and supported by GS IT in Dubai.",
-  url: "https://www.gs-it.ae/synchronized-data-storage",
-  image: BANNER,
-};
 
 export const bannerData: FeatureItem = {
   // crumbs: [
@@ -38,16 +27,16 @@ export const bannerData: FeatureItem = {
   //   { label: "Synchronized Data Storage" },
   // ],
   tag: "Synchronized Storage Solutions · Dubai & UAE",
-  heading: "Same Files, Every Office\nSynchronized Data Storage",
-  highlightLast: 3,
+  heading: "Synchronized Data Storage in Dubai\nSame Files, Every Office",
+  highlightLast: 4,
   description:
     "Update a proposal in Dubai, and your Abu Dhabi team reviews the exact same version moments later. GS IT makes this cross-office work effortless via synchronized storage solutions built on Synology, QNAP, or Microsoft 365 across the UAE.",
   backgroundImage: BANNER,
   backgroundImageAlt: "Network storage servers in a server room",
   mobbanner: BANNER_MOB,
   buttons: [
-    { text: "Book a storage assessment", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#start" },
-    { text: "Compare sync options", icon: "", bgButton: "bg-white", dark: false, href: "#options" },
+    { text: "Book a storage assessment", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#start", hideUrl: true },
+    { text: "Compare sync options", icon: "", bgButton: "bg-white", dark: false, href: "#options", hideUrl: true },
   ],
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "Delivering IT in the UAE" },
@@ -284,7 +273,7 @@ export const whyData: WhyDataType = {
     { value: "20+", title: "Acronis-certified engineers for backup and recovery." },
     { value: `${portfolioFormatted.clients}+`, title: "UAE clients, including Dubai Municipality, Emaar and Nakheel." },
     { value: "98%", title: "Client retention, because we stay accountable after go-live." },
-    { value: "10 min", title: "Remote response on critical issues for AMC clients." },
+    { value: "0–10 min", title: "Remote response on all priorities for AMC clients." },
   ],
   related: {
     text: "Related partner pages: Synology partner in Dubai, QNAP partner in Dubai, Microsoft Gold Partner, Acronis Gold Service Provider and Veeam partner in Dubai.",
@@ -300,8 +289,8 @@ export const whyData: WhyDataType = {
 
 export const faqData = {
   tag: "FAQ",
-  heading: "Common Questions About File Sync",
-  highlightLast: 3,
+  heading: "Frequently Asked Questions\non Synchronized Data Storage",
+  highlightLast: 4,
   faqData: [
     {
       question: "Is file sync the same as backup?",
@@ -311,7 +300,7 @@ export const faqData = {
     {
       question: "Can you keep files in sync between our Dubai and Abu Dhabi offices?",
       answer:
-        "Yes. Each office works from a local copy of shared folders, and changes replicate between sites over your internet links or a site-to-site VPN. How close the setup comes to real time data synchronization depends on link speed, which is why we size the design from your file volumes and connections before recommending hardware.",
+        "Yes. Each office works from a local copy of shared folders, and changes replicate between sites over your internet links or a site-to-site VPN. How close the setup comes to real-time data synchronization depends on link speed, which is why we size the design from your file volumes and connections before recommending hardware.",
     },
     {
       question: "Do we need a NAS, or is Microsoft 365 enough?",
@@ -336,7 +325,7 @@ export const faqData = {
     {
       question: "Can you keep a database in step across two servers?",
       answer:
-        "Yes, by replicating it to a standby server that can take over if the primary fails. When clients ask us to sync database between two servers, we check the database engine, edition and link speed first, then recommend an option such as SQL Server Always On or Veeam replication to a standby host.",
+        "Yes, by replicating it to a standby server that can take over if the primary fails. When clients ask us to sync a database between two servers, we check the database engine, edition and link speed first, then recommend an option such as SQL Server Always On or Veeam replication to a standby host.",
     },
     {
       question: "Can you sync data between two databases at different sites?",

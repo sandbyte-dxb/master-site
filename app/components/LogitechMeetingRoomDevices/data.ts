@@ -4,18 +4,21 @@ import { STORE } from "@/app/components/LogitechProduct/shared";
 const IMG = "/assets/images/logitech-meeting-room-devices";
 const CONTACT_URL = "/contact-it-services-dubai";
 
+// Visible content only: head tags and schema are in ./seo.ts
+
 export const bannerData = {
   badge: { label: "Logitech Partner", logo: `${IMG}/badge-logo.png`, alt: "Logitech" },
   tag: "Logitech meeting room devices",
-  heading: "Logitech Partner\n for Meeting Rooms",
-  highlightLast: 5,
+  heading: "Logitech Partner in Dubai\n for Meeting Rooms",
+  highlightLast: 3,
   description:
     "GS IT provides end-to-end implementation for Logitech meeting spaces across the UAE. We match every huddle room to boardrooms with reliable hardware, fully configured to work with your preferred video platforms.",
   backgroundImage: `${IMG}/banner-wide.webp`,
+  backgroundImageAlt: "Logitech video bar, display and touch controller in a small meeting room",
   mobbanner: `${IMG}/mob-banner.webp`,
   buttons: [
     { text: "Get a free consultation", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },
-    { text: "View the range", icon: "", bgButton: "bg-white", dark: false, href: "#range" },
+    { text: "View the range", icon: "", bgButton: "bg-white", dark: false, href: "#range", hideUrl: true },
   ],
   points: [
     { value: `${portfolioData.years}+ years`, desc: "in business" },
@@ -82,8 +85,8 @@ export const rangeData = {
       label: "Video Bars",
       items: [
         product("logitech-rally-bar-2", "Rally Bar 2", "Medium and large rooms", "Next-generation video bar with a 1-inch sensor and 115° field of view.", true),
-        product("logitech-rally-bar", "Rally Bar", "Medium and large rooms", "All-in-one video bar with a motorised PTZ camera, for up to about 20 people."),
-        product("logitech-rally-bar-mini", "Rally Bar Mini", "Small and medium rooms", "Compact all-in-one video bar with motorised pan and tilt."),
+        product("logitech-rally-bar", "Rally Bar", "Medium and large rooms", "All-in-one video bar with a motorized PTZ camera, for up to about 20 people."),
+        product("logitech-rally-bar-mini", "Rally Bar Mini", "Small and medium rooms", "Compact all-in-one video bar with motorized pan and tilt."),
         product("logitech-rally-bar-huddle", "Rally Bar Huddle", "Huddle and small rooms", "All-in-one video bar sized for rooms of up to six people."),
       ],
     },
@@ -214,7 +217,7 @@ export const whyData = {
   ],
   stats: [
     { value: "98%", text: "client retention" },
-    { value: "10 min", text: "critical remote response for AMC clients" },
+    { value: "0–10 min", text: "Remote response on all priorities" },
     { value: `${portfolioData.employees}+`, text: "in-house specialists across disciplines" },
   ],
 };

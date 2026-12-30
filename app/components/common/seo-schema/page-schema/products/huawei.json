@@ -1,0 +1,1021 @@
+{
+  "/store/interactive-display/huawei/ideahub-b3": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei IdeaHub B3",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei all-in-one meeting board",
+      "description": "IdeaHub B3 from GS IT, a Huawei partner in Dubai. All-in-one meeting board with a 4K camera, cloud meetings, bring-your-own-meeting and Wi-Fi 6 sharing.",
+      "url": "https://www.gs-it.ae/store/interactive-display/huawei/ideahub-b3",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ideahub/ideahub-b3.webp",
+        "https://www.gs-it.ae/assets/images/huawei/ideahub/ideahub-b3-in-use.webp"
+      ]
+    }
+  ],
+  "/store/interactive-display/huawei/ideahub-board-3-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei IdeaHub Board 3 Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei interactive whiteboard",
+      "description": "IdeaHub Board 3 Pro from GS IT, a Huawei partner in Dubai. Interactive whiteboard with a 4K soft-light screen, 16 ms writing and wireless 4K sharing.",
+      "url": "https://www.gs-it.ae/store/interactive-display/huawei/ideahub-board-3-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ideahub/ideahub-board-3-pro.webp",
+        "https://www.gs-it.ae/assets/images/huawei/ideahub/ideahub-board-3-pro-in-use.webp"
+      ]
+    }
+  ],
+  "/store/interactive-display/huawei/ideahub-es3": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei IdeaHub ES3",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei flagship meeting board",
+      "description": "IdeaHub ES3 from GS IT, a Huawei partner in Dubai. Flagship meeting board with on-premises 4K video conferencing, a 4K dual-lens camera and 24 mics.",
+      "url": "https://www.gs-it.ae/store/interactive-display/huawei/ideahub-es3",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ideahub/ideahub-es3.webp",
+        "https://www.gs-it.ae/assets/images/huawei/ideahub/ideahub-es3-in-use.webp"
+      ]
+    }
+  ],
+  "/store/interactive-display/huawei/ideahub-k3": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei IdeaHub K3",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei smart classroom display",
+      "description": "IdeaHub K3 from GS IT, a Huawei partner in Dubai. Classroom display with a 4K eye-care screen, HD camera and 16 ms writing, for AI classrooms.",
+      "url": "https://www.gs-it.ae/store/interactive-display/huawei/ideahub-k3",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ideahub/ideahub-k3.webp",
+        "https://www.gs-it.ae/assets/images/huawei/ideahub/ideahub-k3-in-use.webp"
+      ]
+    }
+  ],
+  "/store/interactive-display/huawei/ideahub-s3": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei IdeaHub S3",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei flagship meeting board",
+      "description": "IdeaHub S3 from GS IT, a Huawei partner in Dubai. Flagship board for cloud meetings and bring-your-own-meeting, with a 4K dual-lens camera and 24 mics.",
+      "url": "https://www.gs-it.ae/store/interactive-display/huawei/ideahub-s3",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ideahub/ideahub-s3.webp",
+        "https://www.gs-it.ae/assets/images/huawei/ideahub/ideahub-s3-in-use.webp"
+      ]
+    }
+  ],
+  "/store/network-routers/huawei/ekitengine-ar180": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei eKitEngine AR180 series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei eKit"
+      },
+      "category": "Huawei eKit Wi-Fi 7 router",
+      "description": "eKitEngine AR180 series from GS IT, a Huawei partner in Dubai. Fanless all-in-one Wi-Fi 7 router for startups and small shops: routing, switching and Wi-Fi.",
+      "url": "https://www.gs-it.ae/store/network-routers/huawei/ekitengine-ar180",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ekit/ekitengine-ar180.webp"
+      ]
+    }
+  ],
+  "/store/network-routers/huawei/ekitengine-ar280": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei eKitEngine AR280",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei eKit"
+      },
+      "category": "Huawei eKit 2.5GE router",
+      "model": "eKitEngine AR280",
+      "description": "eKitEngine AR280 from GS IT, a Huawei partner in Dubai. 2.5GE router for small offices with PoE+, application control, VPN and control of up to 16 APs.",
+      "url": "https://www.gs-it.ae/store/network-routers/huawei/ekitengine-ar280",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ekit/ekitengine-ar280.webp"
+      ]
+    }
+  ],
+  "/store/network-routers/huawei/netengine-ar5710-h": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei NetEngine AR5710-H",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei hyper-converged gateway",
+      "description": "NetEngine AR5710-H from GS IT, a Huawei partner in Dubai. Hyper-converged branch gateways with high-speed WAN, 2.5GE LAN and LTE or 5G models.",
+      "url": "https://www.gs-it.ae/store/network-routers/huawei/netengine-ar5710-h",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/routers/rack-router.webp"
+      ]
+    }
+  ],
+  "/store/network-routers/huawei/netengine-ar5710-s": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei NetEngine AR5710-S",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei SME branch router",
+      "description": "NetEngine AR5710-S from GS IT, a Huawei partner in Dubai. Fixed routers for small and mid-size branches, with 10GE WAN and PoE++, LTE and Wi-Fi 7 models.",
+      "url": "https://www.gs-it.ae/store/network-routers/huawei/netengine-ar5710-s",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/routers/desktop-router.webp"
+      ]
+    }
+  ],
+  "/store/network-routers/huawei/netengine-ar610": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei NetEngine AR610 series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei small office gateway",
+      "description": "NetEngine AR610 series from GS IT, a Huawei partner in Dubai. Small-office gateways with routing, switching, voice, security, LTE and Wi-Fi in one box.",
+      "url": "https://www.gs-it.ae/store/network-routers/huawei/netengine-ar610",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/routers/small-office-router.webp"
+      ]
+    }
+  ],
+  "/store/network-routers/huawei/netengine-ar6100": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei NetEngine AR6100",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei branch SD-WAN router",
+      "description": "NetEngine AR6100 from GS IT, a Huawei partner in Dubai. Branch routers with 5G uplink, SD-WAN, VPN and cloud management.",
+      "url": "https://www.gs-it.ae/store/network-routers/huawei/netengine-ar6100",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/routers/rack-router.webp"
+      ]
+    }
+  ],
+  "/store/network-routers/huawei/netengine-ar650": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei NetEngine AR650 series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei small business gateway",
+      "description": "NetEngine AR650 series from GS IT, a Huawei partner in Dubai. Fan-free gateways for small enterprises: routing, switching, security, LTE and Wi-Fi.",
+      "url": "https://www.gs-it.ae/store/network-routers/huawei/netengine-ar650",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/routers/desktop-router.webp"
+      ]
+    }
+  ],
+  "/store/network-routers/huawei/netengine-ar6700": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei NetEngine AR6700",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei head office router",
+      "description": "NetEngine AR6700 from GS IT, a Huawei partner in Dubai. SD-WAN routers for head offices and mid-size campus egress, with built-in Wi-Fi control.",
+      "url": "https://www.gs-it.ae/store/network-routers/huawei/netengine-ar6700",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/routers/rack-router.webp"
+      ]
+    }
+  ],
+  "/store/network-routers/huawei/netengine-ar8000": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei NetEngine AR8000",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei large campus router",
+      "description": "NetEngine AR8000 from GS IT, a Huawei partner in Dubai. Routers for large campus egress and enterprise headquarters, with up to 30 Gbps forwarding.",
+      "url": "https://www.gs-it.ae/store/network-routers/huawei/netengine-ar8000",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/routers/modular-router.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/cloudengine-8800": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei CloudEngine 8800",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei data center switch",
+      "description": "CloudEngine 8800 from GS IT, a Huawei partner in Dubai. Data center switches for spine and aggregation, with ports from 10GE to 400GE.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-8800",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/switches/data-centre-switches.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/cloudengine-s12700e": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei CloudEngine S12700E",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei modular campus core",
+      "description": "CloudEngine S12700E from GS IT, a Huawei partner in Dubai. Modular campus core that manages up to 10,240 access points and 50,000+ wireless users.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s12700e",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/switches/campus-core-switches.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/cloudengine-s12700h": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei CloudEngine S12700H",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei modular campus core",
+      "description": "CloudEngine S12700H from GS IT, a Huawei partner in Dubai. Modular core switches for high-end campus networks, with redundant control boards, power and fans.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s12700h",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/switches/campus-core-switches.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/cloudengine-s16700": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei CloudEngine S16700",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei flagship campus core",
+      "description": "CloudEngine S16700 from GS IT, a Huawei partner in Dubai. Flagship core switches for high-quality 10 Gbps campus networks, sized for up to 100,000 devices.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s16700",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/switches/campus-core-switches.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/cloudengine-s3710-h": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei CloudEngine S3710-H",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei Gigabit access switch",
+      "description": "CloudEngine S3710-H from GS IT, a Huawei partner in Dubai. Gigabit access switches for offices, with port-level authentication and PoE on selected models.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s3710-h",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/switches/access-switch.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/cloudengine-s5732-h-v2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei CloudEngine S5732-H-V2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei multi-GE access switch",
+      "description": "CloudEngine S5732-H-V2 from GS IT, a Huawei partner in Dubai. Multi-GE access switches with 10G ports and 90 W PoE for Wi-Fi 7, plus 25GE and 100GE uplinks.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s5732-h-v2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/switches/multi-gig-access-switch.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/cloudengine-s5735-l-v2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei CloudEngine S5735-L-V2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei office access switch",
+      "description": "CloudEngine S5735-L-V2 from GS IT, a Huawei partner in Dubai. Layer 3 access switches in Gigabit, 2.5GE and all-optical versions, with 10GE uplinks and PoE+.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s5735-l-v2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/switches/access-switch.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/cloudengine-s5735-s-v2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei CloudEngine S5735-S-V2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei access and aggregation switch",
+      "description": "CloudEngine S5735-S-V2 from GS IT, a Huawei partner in Dubai. Enhanced Layer 3 access and aggregation switches with 10GE uplinks and 90 W PoE on U models.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s5735-s-v2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/switches/access-switch.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/cloudengine-s5735i-h-v2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei CloudEngine S5735I-H-V2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei industrial switch",
+      "description": "CloudEngine S5735I-H-V2 from GS IT, a Huawei partner in Dubai. Fanless industrial switches for outdoor cabinets, plants and transport sites, -40°C to +75°C.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s5735i-h-v2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/switches/access-switch.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/cloudengine-s5755-h": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei CloudEngine S5755-H",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei Wi-Fi 7 access switch",
+      "description": "CloudEngine S5755-H from GS IT, a Huawei partner in Dubai. High-end Wi-Fi 7 access switches with multi-rate ports up to 10G, 90 W PoE and MACsec.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s5755-h",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/switches/multi-gig-access-switch.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/cloudengine-s6730-h-v2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei CloudEngine S6730-H-V2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei aggregation and core switch",
+      "description": "CloudEngine S6730-H-V2 from GS IT, a Huawei partner in Dubai. 25GE switches for campus aggregation and smaller cores, with 100GE uplinks and VXLAN.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s6730-h-v2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/switches/aggregation-switch.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/cloudengine-s6750-h": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei CloudEngine S6750-H",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei core and aggregation switch",
+      "description": "CloudEngine S6750-H from GS IT, a Huawei partner in Dubai. Switches for large campus aggregation, or the core of small and mid-size campuses.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s6750-h",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/switches/aggregation-switch.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/cloudengine-s6780-h": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei CloudEngine S6780-H",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei flexible-card core switch",
+      "model": "CloudEngine S6780-H4Z",
+      "description": "CloudEngine S6780-H from GS IT, a Huawei partner in Dubai. 2U core and aggregation switches with four card slots for 10GE, 25GE, 100GE and 400GE.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s6780-h",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/switches/aggregation-switch.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/ekitengine-s310": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei eKitEngine S310 series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei eKit"
+      },
+      "category": "Huawei eKit 2.5GE access switch",
+      "description": "eKitEngine S310 series from GS IT, a Huawei partner in Dubai. Managed access switches with 10GE uplinks and stacking, including a 24 x 2.5GE PoE+ model.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/ekitengine-s310",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ekit/ekitengine-s310.webp",
+        "https://www.gs-it.ae/assets/images/huawei/ekit/ekitengine-s310s.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/ekitengine-s310s": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei eKitEngine S310S series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei eKit"
+      },
+      "category": "Huawei eKit access switch",
+      "description": "eKitEngine S310S series from GS IT, a Huawei partner in Dubai. Managed PoE+ access switches with 2.5GE uplinks, including fanless 10-port models.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/ekitengine-s310s",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ekit/ekitengine-s310s.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/huawei/ekitengine-s620": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei eKitEngine S620 series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei eKit"
+      },
+      "category": "Huawei eKit 10GE core switch",
+      "description": "eKitEngine S620 series from GS IT, a Huawei partner in Dubai. 10GE core switches for SME networks, with 25GE and 100GE ports and up to 1,568 Gbps switching.",
+      "url": "https://www.gs-it.ae/store/network-switches/huawei/ekitengine-s620",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ekit/ekitengine-s620.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/huawei/ekitengine-usg6000f-s": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei eKitEngine USG6000F-S series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei eKit"
+      },
+      "category": "Huawei eKit AI firewall",
+      "description": "eKitEngine USG6000F-S series from GS IT, a Huawei partner in Dubai. AI firewalls for small businesses and branches, with IPS, antivirus and VPN.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/huawei/ekitengine-usg6000f-s",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ekit/ekitengine-usg6000f-s.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/huawei/hisecengine-usg6500f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei HiSecEngine USG6500F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei small business AI firewall",
+      "description": "HiSecEngine USG6500F from GS IT, a Huawei partner in Dubai. AI firewalls for small enterprises, branch offices and chain stores, in rack and desktop versions.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/huawei/hisecengine-usg6500f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/security/hisecengine-usg6500f.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/huawei/hisecengine-usg6500g": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei HiSecEngine USG6500G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei branch AI firewall",
+      "description": "HiSecEngine USG6500G from GS IT, a Huawei partner in Dubai. Desktop AI firewalls launched in 2026: firewall, router and switch in one box, with 5G options.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/huawei/hisecengine-usg6500g",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/security/hisecengine-usg6500g.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/huawei/hisecengine-usg6600f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei HiSecEngine USG6600F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei head office AI firewall",
+      "description": "HiSecEngine USG6600F from GS IT, a Huawei partner in Dubai. AI firewalls for head office and data center edges, 15 to 80 Gbps, with secure SD-WAN.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/huawei/hisecengine-usg6600f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/security/hisecengine-usg6600f.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/huawei/hisecengine-usg6700f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei HiSecEngine USG6700F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei large enterprise AI firewall",
+      "description": "HiSecEngine USG6700F from GS IT, a Huawei partner in Dubai. AI firewalls for large enterprises and data center edges, with up to 240 Gbps throughput.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/huawei/hisecengine-usg6700f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/security/hisecengine-usg6700f.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/huawei/hisecengine-usg6800g": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei HiSecEngine USG6800G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei HQ and data center AI firewall",
+      "description": "HiSecEngine USG6800G from GS IT, a Huawei partner in Dubai. 2U AI firewalls, new in 2026, for head offices and data centers: up to 135 Gbps threat protection.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/huawei/hisecengine-usg6800g",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/security/hisecengine-usg6800g.webp"
+      ]
+    }
+  ],
+  "/store/storage/huawei/oceanprotect-x-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei OceanProtect X series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei backup appliance",
+      "description": "OceanProtect X series from GS IT, a Huawei partner in Dubai. All-flash backup with built-in ransomware detection and up to 90:1 data reduction on X8100/X9100.",
+      "url": "https://www.gs-it.ae/store/storage/huawei/oceanprotect-x-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/storage/oceanprotect-x-series.webp"
+      ]
+    }
+  ],
+  "/store/storage/huawei/oceanstor-a600": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei OceanStor A600",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei AI storage",
+      "description": "OceanStor A600 from GS IT, a Huawei partner in Dubai. All-flash AI storage for training and inference: 160 GB/s and 3.6 million IOPS per 2U enclosure.",
+      "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-a600",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/storage/oceanstor-a600.webp"
+      ]
+    }
+  ],
+  "/store/storage/huawei/oceanstor-a800": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei OceanStor A800",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei high-performance AI storage",
+      "description": "OceanStor A800 from GS IT, a Huawei partner in Dubai. AI storage for large training clusters, with 500 GB/s per enclosure and scale to exabytes.",
+      "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-a800",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/storage/oceanstor-a800.webp"
+      ]
+    }
+  ],
+  "/store/storage/huawei/oceanstor-dorado-2100": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei OceanStor Dorado 2100",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei entry all-flash NAS",
+      "description": "OceanStor Dorado 2100 from GS IT, a Huawei partner in Dubai. Entry all-flash file storage with NAS and S3 in one system, for file sharing and backup.",
+      "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-dorado-2100",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/storage/oceanstor-dorado-2100.webp"
+      ]
+    }
+  ],
+  "/store/storage/huawei/oceanstor-dorado-3000": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei OceanStor Dorado 3000",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei entry all-flash storage",
+      "description": "OceanStor Dorado 3000 from GS IT, a Huawei partner in Dubai. Entry all-flash storage for databases, VMs and file shares, with ransomware protection.",
+      "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-dorado-3000",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/storage/oceanstor-dorado-2100.webp"
+      ]
+    }
+  ],
+  "/store/storage/huawei/oceanstor-dorado-5000-6000": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei OceanStor Dorado 5000 and 6000",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei midrange all-flash storage",
+      "description": "OceanStor Dorado 5000 and 6000 from GS IT, a Huawei partner in Dubai. Midrange all-flash for core databases and virtualization, SAN and NAS active-active.",
+      "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-dorado-5000-6000",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/storage/oceanstor-dorado-5000-6000.webp"
+      ]
+    }
+  ],
+  "/store/storage/huawei/oceanstor-dorado-8000-18000": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei OceanStor Dorado 8000 and 18000",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei high-end all-flash storage",
+      "description": "OceanStor Dorado 8000 and 18000 from GS IT, a Huawei partner in Dubai. High-end all-flash for mission-critical systems, with 0.03 ms latency.",
+      "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-dorado-8000-18000",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/storage/oceanstor-dorado-8000-18000.webp"
+      ]
+    }
+  ],
+  "/store/storage/huawei/oceanstor-hybrid-flash": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei OceanStor hybrid flash storage",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei hybrid flash storage",
+      "description": "OceanStor hybrid flash from GS IT, a Huawei partner in Dubai. SSD and HDD in one system, from the entry 5120 and 5220 to high-end models.",
+      "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-hybrid-flash",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/storage/oceanstor-hybrid-flash.webp"
+      ]
+    }
+  ],
+  "/store/storage/huawei/oceanstor-pacific-9540": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei OceanStor Pacific 9540",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei scale-out hybrid storage",
+      "description": "OceanStor Pacific 9540 from GS IT, a Huawei partner in Dubai. Scale-out hybrid storage for video, archives and large file sets, up to 864 TB per 4U node.",
+      "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-pacific-9540",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/storage/oceanstor-pacific-9540.webp"
+      ]
+    }
+  ],
+  "/store/storage/huawei/oceanstor-pacific-9926": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei OceanStor Pacific 9926",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei high-density all-flash storage",
+      "description": "OceanStor Pacific 9926 from GS IT, a Huawei partner in Dubai. Dense scale-out all-flash for data lakes, archives and backup, up to 2.2 PB per 2U node.",
+      "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-pacific-9926",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/storage/oceanstor-pacific-9900.webp"
+      ]
+    }
+  ],
+  "/store/storage/huawei/oceanstor-pacific-9928": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei OceanStor Pacific 9928",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei scale-out all-flash storage",
+      "description": "OceanStor Pacific 9928 from GS IT, a Huawei partner in Dubai. Flagship scale-out all-flash for HPC, AI data lakes and file workloads, up to 4,096 nodes.",
+      "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-pacific-9928",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/storage/oceanstor-pacific-9900.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/huawei/airengine-5773-21": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei AirEngine 5773-21",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei Wi-Fi 7 access point",
+      "model": "AirEngine 5773-21",
+      "description": "AirEngine 5773-21 from GS IT, a Huawei partner in Dubai. Dual-band Wi-Fi 7 access point for SME offices, clinics, shops and supermarkets, with BLE 5.4.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/airengine-5773-21",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/wlan/ap-square.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/huawei/airengine-5773-21hw": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei AirEngine 5773-21HW",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei in-room Wi-Fi 7 access point",
+      "model": "AirEngine 5773-21HW",
+      "description": "AirEngine 5773-21HW from GS IT, a Huawei partner in Dubai. Dual-radio Wi-Fi 7 with four wired ports, for rooms that need Wi-Fi and wired links from one device.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/airengine-5773-21hw",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/wlan/ap-wallplate.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/huawei/airengine-5776-26": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei AirEngine 5776-26",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei Wi-Fi 7 access point",
+      "description": "AirEngine 5776-26 from GS IT, a Huawei partner in Dubai. Dual-band Wi-Fi 7 with six spatial streams and up to 6.45 Gbps, for offices, schools and stores.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/airengine-5776-26",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/wlan/ap-round.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/huawei/airengine-5776i-outdoor": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei AirEngine 5776I outdoor series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei outdoor Wi-Fi 7 access point",
+      "description": "AirEngine 5776I outdoor series from GS IT, a Huawei partner in Dubai. Outdoor Wi-Fi 7 for courtyards, campus grounds, hotel pools and yards, with wireless mesh.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/airengine-5776i-outdoor",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/wlan/ap-outdoor.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/huawei/airengine-6776-57t": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei AirEngine 6776-57T",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei tri-band Wi-Fi 7 access point",
+      "model": "AirEngine 6776-57T",
+      "description": "AirEngine 6776-57T from GS IT, a Huawei partner in Dubai. Tri-band Wi-Fi 7 with eight spatial streams and up to 13.66 Gbps, for densely populated spaces.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/airengine-6776-57t",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/wlan/ap-round.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/huawei/airengine-8771-x1t": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei AirEngine 8771-X1T",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei flagship Wi-Fi 7 access point",
+      "model": "AirEngine 8771-X1T",
+      "description": "AirEngine 8771-X1T from GS IT, a Huawei partner in Dubai. Flagship tri-band Wi-Fi 7 with 12 spatial streams and up to 18.67 Gbps, for the densest spaces.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/airengine-8771-x1t",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/wlan/ap-square.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/huawei/airengine-access-controllers": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei AirEngine access controllers",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "category": "Huawei WLAN controllers",
+      "description": "AirEngine access controllers from GS IT, a Huawei partner in Dubai. Central control for large Wi-Fi networks: access point management, roaming and user policy.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/airengine-access-controllers",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/wlan/access-controller.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/huawei/ekitengine-ap371": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei eKitEngine AP371",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei eKit"
+      },
+      "category": "Huawei eKit Wi-Fi 7 access point",
+      "model": "eKitEngine AP371",
+      "description": "eKitEngine AP371 from GS IT, a Huawei partner in Dubai. Entry Wi-Fi 7 access point with smart antennas, for small offices, shops and hotel rooms.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/ekitengine-ap371",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ekit/ekitengine-ap371.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/huawei/ekitengine-ap572": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei eKitEngine AP572",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei eKit"
+      },
+      "category": "Huawei eKit Wi-Fi 7 access point",
+      "model": "eKitEngine AP572",
+      "description": "eKitEngine AP572 from GS IT, a Huawei partner in Dubai. Wi-Fi 7 access point with a 2.5GE uplink and 6.45 Gbps device rate, for busy offices and classrooms.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/ekitengine-ap572",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ekit/ekitengine-ap572.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/huawei/ekitengine-ap673": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei eKitEngine AP673",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei eKit"
+      },
+      "category": "Huawei eKit tri-radio Wi-Fi 7 access point",
+      "model": "eKitEngine AP673",
+      "description": "eKitEngine AP673 from GS IT, a Huawei partner in Dubai. Tri-radio Wi-Fi 7 access point with 13.66 Gbps and a 5GE uplink, for crowded floors and lobbies.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/ekitengine-ap673",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ekit/ekitengine-ap673.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/huawei/ekitengine-ap771": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei eKitEngine AP771",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei eKit"
+      },
+      "category": "Huawei eKit outdoor Wi-Fi 7 access point",
+      "model": "eKitEngine AP771",
+      "description": "eKitEngine AP771 from GS IT, a Huawei partner in Dubai. Outdoor Wi-Fi 7 access point with 130 m optimal coverage, for courtyards, pool areas and car parks.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/ekitengine-ap771",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ekit/ekitengine-ap771.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/huawei/ekitengine-ap772": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Huawei eKitEngine AP772 and AP772E",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei eKit"
+      },
+      "category": "Huawei eKit outdoor Wi-Fi 7 access point",
+      "description": "eKitEngine AP772 and AP772E from GS IT, a Huawei partner in Dubai. Outdoor Wi-Fi 7 for large open areas, with up to 1,024 users and 250 m coverage.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/ekitengine-ap772",
+      "image": [
+        "https://www.gs-it.ae/assets/images/huawei/ekit/ekitengine-ap772.webp"
+      ]
+    }
+  ]
+}

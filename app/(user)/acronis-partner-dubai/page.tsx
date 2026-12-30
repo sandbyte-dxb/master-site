@@ -1,28 +1,14 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/AcronisPartnerDubai/Index";
-import { seo, faqHeaderData } from "@/app/components/AcronisPartnerDubai/data";
-import { acronisJsonLd } from "@/app/components/common/acronics/shared";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
+import { acronisPartnerMetadata, acronisPartnerJsonLd } from "@/app/components/AcronisPartnerDubai/seo";
 
-const URL = `${SITE}/acronis-partner-dubai`;
-
-export const metadata: Metadata = {
-    title: seo.title,
-    description: seo.description,
-    alternates: { canonical: canonicalUrl(URL) },
-    openGraph: {
-        type: "website",
-        siteName: "GS IT",
-        url: URL,
-        title: seo.ogTitle,
-        description: seo.ogDescription,
-        images: [`${SITE}${seo.image}`],
-    },
-};
+// Head tags and JSON-LD live in the page's SEO file (AcronisPartnerDubai/seo.ts).
+export const generateMetadata = acronisPartnerMetadata;
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: acronisJsonLd(faqHeaderData.faqData) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: acronisPartnerJsonLd() }} />
+        <PageSchema path="/acronis-partner-dubai" />
         <Index />
     </>
 );

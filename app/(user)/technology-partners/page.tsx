@@ -1,7 +1,7 @@
 import TechnologyPartners from "@/app/components/TechnologyPartners/Index";
 import { technologyPartnersJsonLd, technologyPartnersMetadata } from "@/app/components/TechnologyPartners/seo";
 
-export const metadata = technologyPartnersMetadata;
+export const generateMetadata = technologyPartnersMetadata;
 
 const page = () => (
   <>

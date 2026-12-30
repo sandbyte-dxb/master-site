@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Index from "@/app/components/CiscoProduct/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { onescreenLedProducts } from "@/app/components/OneScreenProduct/products/led-index";
 import { OS_LED_STORE } from "@/app/components/OneScreenProduct/products/shared";
@@ -50,6 +51,7 @@ const page = async ({ params }: PageProps) => {
     return (
         <>
             <ProductJsonLd data={data} />
+            <PageSchema path={`/store/led-video-walls/onescreen/${product}`} />
             <Index data={data} />
         </>
     );

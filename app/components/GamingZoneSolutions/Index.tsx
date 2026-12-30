@@ -21,16 +21,16 @@ const Index = () => {
     <>
       <BannerMain bannerData={bannerData} darkMode={true} darkModeDesktopOnly classpointdes="lg:w-[170px]  2xl:w-[150px] 3xl:w-[185px]" descstyle="max-w-[59ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[146px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
-      <Overview data={overviewData} spacey="pt-[333px] pb-4 md:py-82   2xl:py-[128px]  3xl:py-[152px]" maxw="max-w-[63.3ch]" />
-      <WhatisInside data={servicesData} gridcount={3} variant={'subtitleBorder'} subtitleClass="" />
+      <Overview data={overviewData} headingAs="h2" spacey="pt-[333px] pb-4 md:py-82   2xl:py-[128px]  3xl:py-[152px]" maxw="max-w-[63.3ch]" />
+      <WhatisInside id="solutions" data={servicesData} gridcount={3} variant={'subtitleBorder'} subtitleClass="" />
       <HowprojectRun approachData={postdevelopmentData} variant={'subtitleBorder'} subtitleClass="max-w-[240ch]" gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 3xl:grid-cols-5   2xl:!gap-x-7.5   " />
       <BuiltToPerform data={ITArchitectureData} variant={'subtitleBorder'} subtitleClass=" max-w-full" />
       <VenueTypes data={featuresData} variant={'subtitleBorder'} gridclass={4} />
       <Whychoose data={whychooseData} variant={'subtitle'} subtitleClass="max-w-full" />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} />
-      <FooterCta data={recomData} descclass="max-w-[74ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[225.5px]" />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
+      <FooterCta data={recomData} descclass="max-w-[74ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[225.5px]" />
 
 
 

@@ -36,7 +36,7 @@ interface FaqProps {
   numberOfListLeft?: number;
   related?: { label: string; links: { text: string; href: string }[] }; // row of link chips under the questions
   subtitleClass?: string; // optional width of the description (default: the variant's)
-  questionHeading?: boolean; // opt-in: each question button sits in an <h3> (same look, question text unchanged)
+  questionHeading?: boolean | "h4"; // opt-in: each question button sits in an <h3>, or an <h4> with "h4" (same look, question text unchanged)
   showAllOnMobile?: boolean; // opt-in: phones show every question, with no "See All" button
 }
 export default function FaqSection({
