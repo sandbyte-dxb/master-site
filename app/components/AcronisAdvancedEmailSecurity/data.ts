@@ -30,10 +30,11 @@ export const bannerData: FeatureItem = {
   description:
     "Most attacks still start with an email: a fake invoice, a lookalike domain, a link that looks safe. Acronis Advanced Email Security checks every message, link and attachment before it reaches your team. GS IT sets it up and handles what it catches.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Acronis email security shield filtering messages before they reach the servers, Dubai",
   mobbanner: mobileBanner(BANNER),
   buttons: [
-    primaryButton("Get an email security proposal", acronisEnq.managed("Acronis Advanced Email Security", PRODUCT)),
-    outlineButton("Request an Acronis licence quote", acronisEnq.licence("Acronis licensing / co-managed")),
+    { ...primaryButton("Get an email security proposal", acronisEnq.managed("Acronis Advanced Email Security", PRODUCT)), hideUrl: true },
+    { ...outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")), hideUrl: true },
   ],
   points: acronisPoints,
 };
@@ -81,13 +82,13 @@ export const capabilitiesData: ServicesDataType = {
 export const capabilitiesCta: CtaBandData = {
   title: "Not sure you need Advanced Email Security?",
   text: "Tell us what you run today. We check whether this pack fits, or whether another Acronis pack covers the gap better.",
-  button: { text: "Book a backup review", href: acronisEnq.review("Backup health review") },
+  buttons: [{ text: "Book a backup review", href: acronisEnq.review("Backup health review"), hideUrl: true }],
 };
 
 
 export const modelsData: TechMediumTableData = {
   tag: "Engagement models",
-  heading: "Licence It, \nor Have Us Run It",
+  heading: "License It, \nor Have Us Run It",
   highlightLast: 5,
   subhead:
     "Same Acronis Advanced Email Security either way. The difference is who watches it every day and who acts when something goes wrong.",
@@ -102,10 +103,10 @@ export const modelsData: TechMediumTableData = {
     { feature: "24/7 monitoring", co: "Not included", managed: "Available as an option" },
     { feature: "Incident response on reported mail", co: "Your IT team, with escalation", managed: "GS IT, within SLA" },
     { feature: "Monthly plain-language report", co: "Console access", managed: "Included" },
-    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 10-minute critical response" },
-    { feature: "Billing", co: "Licence subscription", managed: "One predictable monthly fee" },
+    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 0–10 minute remote response on all priorities" },
+    { feature: "Billing", co: "License subscription", managed: "One predictable monthly fee" },
   ],
-  cta: { button: "Compare both options for my setup", href: acronisEnq.managed("Fully managed Acronis"), background: "!p-0" },
+  cta: { button: "Compare both options for my setup", href: acronisEnq.managed("Fully managed Acronis"), background: "!p-0", hideUrl: true },
 };
 
 export const relatedData: RelatedCardsData = {
@@ -116,7 +117,7 @@ export const relatedData: RelatedCardsData = {
     "Advanced Email Security runs on the same agent and console as the rest of Acronis Cyber Protect Cloud. Add packs as your needs grow.",
   linkLabel: "Learn more",
   items: [
-    { title: "Acronis partner hub", text: "Managed or licence-only Acronis from GS IT", href: "/acronis-partner-dubai" },
+    { title: "Acronis partner hub", text: "Managed or license-only Acronis from GS IT", href: "/acronis-partner-dubai" },
     { title: "Cyber Protect Cloud", text: "The base platform: backup and security in one agent", href: "/acronis-cyber-protect-cloud" },
     { title: "Advanced Backup", text: "Continuous protection and database backup", href: "/acronis-advanced-backup" },
     { title: "Disaster Recovery", text: "Fail over to the cloud and keep working", href: "/acronis-disaster-recovery" },
@@ -147,6 +148,6 @@ export const enquiryData = acronisEnquiry({
   steps: [
     { title: "Discovery call", text: "Tell us what you run, what you need to protect, and where your data must live." },
     { title: "Health review", text: "We check your current backup and security setup and show you the gaps." },
-    { title: "Your proposal", text: "Managed or licence-only, scoped to your environment, with the SLA in writing." },
+    { title: "Your proposal", text: "Managed or license-only, scoped to your environment, with the SLA in writing." },
   ],
 });

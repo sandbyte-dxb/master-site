@@ -30,10 +30,11 @@ export const bannerData: FeatureItem = {
   description:
     "Most data leaks are a spreadsheet sent to the wrong person or a file copied to a USB drive, not a hack. Acronis Advanced DLP blocks the transfers that should not happen. GS IT builds the policies around how your team works.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Acronis DLP checkpoint stopping a file from leaving the business network, Dubai",
   mobbanner: mobileBanner(BANNER),
   buttons: [
-    primaryButton("Get a DLP proposal", acronisEnq.managed("Acronis Advanced DLP", PRODUCT)),
-    outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")),
+    { ...primaryButton("Get a DLP proposal", acronisEnq.managed("Acronis Advanced DLP", PRODUCT)), hideUrl: true },
+    { ...outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")), hideUrl: true },
   ],
   points: acronisPoints,
 };
@@ -82,7 +83,7 @@ export const capabilitiesData: ServicesDataType = {
 export const capabilitiesCta: CtaBandData = {
   title: "Not sure you need Advanced DLP?",
   text: "Tell us what you run today. We check whether this pack fits, or whether another Acronis pack covers the gap better.",
-  button: { text: "Book a backup review", href: acronisEnq.review("Backup health review") },
+  buttons: [{ text: "Book a backup review", href: acronisEnq.review("Backup health review"), hideUrl: true }],
 };
 
 
@@ -104,10 +105,10 @@ export const modelsData: TechMediumTableData = {
     { feature: "Alert and violation review", co: "Your IT team", managed: "GS IT, every working day" },
     { feature: "Policy changes and exceptions", co: "Your IT team", managed: "GS IT, within SLA" },
     { feature: "Monthly plain-language report", co: "Console access", managed: "Included" },
-    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 10-minute critical response" },
+    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 0–10 minute remote response on all priorities" },
     { feature: "Billing", co: "License subscription", managed: "One predictable monthly fee" },
   ],
-  cta: { button: "Compare both options for my setup", href: acronisEnq.managed("Fully managed Acronis"), background: "!p-0" },
+  cta: { button: "Compare both options for my setup", href: acronisEnq.managed("Fully managed Acronis"), background: "!p-0", hideUrl: true },
 };
 
 export const relatedData: RelatedCardsData = {
