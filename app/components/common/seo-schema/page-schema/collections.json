@@ -3047,7 +3047,7 @@
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Yealink Headsets & Speakerphones in Dubai | GS IT",
-      "description": "Yealink headsets and speakerphones in Dubai: Bluetooth, DECT and USB headsets, plus SP96, SP92, CP900 and CP700 speakerphones, supplied by GS IT.",
+      "description": "Yealink headsets and speakerphones in Dubai: Bluetooth, DECT and USB headsets, plus SP96, SP92 and CP700 speakerphones, supplied by GS IT.",
       "url": "https://www.gs-it.ae/yealink-headsets-and-speakerphones",
       "inLanguage": "en-US",
       "publisher": {
@@ -3143,12 +3143,6 @@
           {
             "@type": "ListItem",
             "position": 14,
-            "name": "Yealink CP900",
-            "url": "https://www.gs-it.ae/store/yealink/speakerphone/cp900"
-          },
-          {
-            "@type": "ListItem",
-            "position": 15,
             "name": "Yealink CP700",
             "url": "https://www.gs-it.ae/store/yealink/speakerphone/cp700"
           }

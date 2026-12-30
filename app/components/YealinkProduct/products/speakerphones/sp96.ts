@@ -175,7 +175,6 @@ export const sp96: YealinkProductData = {
     items: [
       { title: "SP92", image: "/assets/images/yealink/speakerphones/sp92/gallery-1.webp", href: "/store/yealink/speakerphone/sp92" },
       { title: "YHS36 E2", image: "/assets/images/yealink/headsets/yhs36-e2/gallery-1.webp", href: "/store/yealink/headset/yhs36-e2" },
-      { title: "CP900", image: "/assets/images/yealink/speakerphones/cp900/gallery-1.webp", href: "/store/yealink/speakerphone/cp900" },
       { title: "UH42", image: "/assets/images/yealink/headsets/uh42/gallery-1.webp", href: "/store/yealink/headset/uh42" },
       { title: "CP700", image: "/assets/images/yealink/speakerphones/cp700/gallery-1.webp", href: "/store/yealink/speakerphone/cp700" },
       { title: "UH44", image: "/assets/images/yealink/headsets/uh44/gallery-1.webp", href: "/store/yealink/headset/uh44" },
