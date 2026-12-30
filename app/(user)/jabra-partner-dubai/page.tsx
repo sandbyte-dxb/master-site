@@ -1,4 +1,5 @@
 import Index from "@/app/components/AvPartner/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { jabraPartner as data } from "@/app/components/AvPartner/data/jabra-partner-dubai";
 import { jabraPartnerMetadata, jabraPartnerJsonLd } from "@/app/components/AvPartner/seo/jabra-partner-dubai.seo";
 
@@ -8,6 +9,7 @@ export const generateMetadata = jabraPartnerMetadata;
 const page = () => (
     <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jabraPartnerJsonLd() }} />
+        <PageSchema path="/jabra-partner-dubai" />
         <Index data={data} />
     </>
 );

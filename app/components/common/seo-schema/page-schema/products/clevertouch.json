@@ -1,0 +1,133 @@
+{
+  "/store/interactive-displays/clevertouch/core": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "CORE by Clevertouch",
+      "brand": {
+        "@type": "Brand",
+        "name": "Clevertouch"
+      },
+      "category": "Interactive Display for Classrooms & Meeting Rooms",
+      "description": "CORE by Clevertouch interactive display from GS IT in Dubai. Google EDLA certified, Android 16, 4K UHD and 50 touch points in 65, 75 and 86 inch sizes.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/clevertouch/core",
+      "image": [
+        "https://www.gs-it.ae/assets/images/clevertouch/front-view-of-the-core-by-clevertouch-interactive-display.webp",
+        "https://www.gs-it.ae/assets/images/clevertouch/core-by-clevertouch-in-65-75-and-86-inch-sizes.webp"
+      ]
+    }
+  ],
+  "/store/interactive-displays/clevertouch/edge": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Clevertouch Edge",
+      "brand": {
+        "@type": "Brand",
+        "name": "Clevertouch"
+      },
+      "category": "All-in-One Display for Hybrid Collaboration",
+      "description": "Clevertouch Edge from GS IT in Dubai. An all-in-one 4K interactive display with a built-in Sony camera, eight-microphone array and Google EDLA, 65 to 86 inch.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/clevertouch/edge",
+      "image": [
+        "https://www.gs-it.ae/assets/images/clevertouch/front-view-of-the-clevertouch-edge-interactive-display-with.webp",
+        "https://www.gs-it.ae/assets/images/clevertouch/integrated-sony-camera-on-clevertouch-edge-with-its-key.webp",
+        "https://www.gs-it.ae/assets/images/clevertouch/clevertouch-edge-in-65-75-and-86-inch-sizes.webp"
+      ]
+    }
+  ],
+  "/store/interactive-displays/clevertouch/impact-lux": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Clevertouch IMPACT Lux",
+      "brand": {
+        "@type": "Brand",
+        "name": "Clevertouch"
+      },
+      "category": "Interactive Display for Teaching & Meetings",
+      "description": "Clevertouch IMPACT Lux interactive display from GS IT in Dubai. Google EDLA certified, Android 13, 50 touch points, in 65, 75 and 86 inch 4K sizes.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/clevertouch/impact-lux",
+      "image": [
+        "https://www.gs-it.ae/assets/images/clevertouch/front-view-of-the-clevertouch-impact-lux-showing-its-home-screen.webp",
+        "https://www.gs-it.ae/assets/images/clevertouch/angled-view-of-the-clevertouch-impact-lux.webp",
+        "https://www.gs-it.ae/assets/images/clevertouch/side-profile-of-the-clevertouch-impact-lux.webp"
+      ]
+    }
+  ],
+  "/store/interactive-displays/clevertouch/impact-lux-2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Clevertouch IMPACT Lux 2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Clevertouch"
+      },
+      "category": "4K Interactive Display for Collaboration",
+      "description": "Clevertouch IMPACT Lux 2 interactive display from GS IT in Dubai. Google EDLA certified, Android 15, 50 touch points, in 65, 75 and 86-inch 4K sizes.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/clevertouch/impact-lux-2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/clevertouch/front-view-of-the-clevertouch-impact-lux-2-interactive-display.webp",
+        "https://www.gs-it.ae/assets/images/clevertouch/clevertouch-impact-lux-2-in-65-75-and-86-inch-sizes.webp",
+        "https://www.gs-it.ae/assets/images/clevertouch/clevertouch-impact-lux-2-home-screen-with-the-google-edla-certified.webp"
+      ]
+    }
+  ],
+  "/store/interactive-displays/clevertouch/lux-for-enterprise-2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Clevertouch LUX for Enterprise 2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Clevertouch"
+      },
+      "category": "Interactive Display for Meeting & Collaboration Spaces",
+      "description": "Clevertouch LUX for Enterprise 2 from GS IT in Dubai. Google EDLA certified, Android 15, an 8-microphone array and 50 touch points in 65, 75 and 86 inch 4K.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/clevertouch/lux-for-enterprise-2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/clevertouch/front-view-of-the-clevertouch-lux-for-enterprise-2-showing.webp",
+        "https://www.gs-it.ae/assets/images/clevertouch/lux-for-enterprise-2-in-65-75-and-86-inch-sizes.webp"
+      ]
+    }
+  ],
+  "/store/interactive-displays/clevertouch/pro-series-3": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Clevertouch Pro Series 3",
+      "brand": {
+        "@type": "Brand",
+        "name": "Clevertouch"
+      },
+      "category": "Interactive Display for Collaboration",
+      "description": "Clevertouch Pro Series 3 interactive display from GS IT in Dubai. Android 16, Google EDLA, 50 touch points, in 65, 75, 86 and 98 inch 4K sizes.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/clevertouch/pro-series-3",
+      "image": [
+        "https://www.gs-it.ae/assets/images/clevertouch/front-view-of-the-clevertouch-pro-series-3-interactive.webp",
+        "https://www.gs-it.ae/assets/images/clevertouch/angled-view-of-the-clevertouch-pro-series-3-interactive.webp",
+        "https://www.gs-it.ae/assets/images/clevertouch/clevertouch-pro-series-3-displays-shown-in-65-75-86-and-98.webp"
+      ]
+    }
+  ],
+  "/store/interactive-displays/clevertouch/secure": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Clevertouch SECURE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Clevertouch"
+      },
+      "category": "Interactive Display for Protected Environments",
+      "description": "Clevertouch SECURE interactive display from GS IT in Dubai. A locked-down 4K touchscreen with WiFi and Bluetooth disabled, in 65, 75, 86 and 98 inch sizes.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/clevertouch/secure",
+      "image": [
+        "https://www.gs-it.ae/assets/images/clevertouch/front-view-of-the-clevertouch-secure-interactive-display.webp",
+        "https://www.gs-it.ae/assets/images/clevertouch/angled-view-of-the-clevertouch-secure-interactive-display.webp",
+        "https://www.gs-it.ae/assets/images/clevertouch/clevertouch-secure-in-65-75-86-and-98-inch-sizes.webp"
+      ]
+    }
+  ]
+}

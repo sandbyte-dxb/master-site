@@ -1,0 +1,431 @@
+{
+  "/store/ip-pbx/yeastar/4g-lte-module": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar 4G LTE Module",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "Cellular telephony module",
+      "description": "Yeastar 4G LTE Module for 3G/4G voice trunks on supported Yeastar P-Series and S-Series phone systems, in E, A, AU and CE variants. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/4g-lte-module",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/4g-lte-module/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/4g-lte-module/overview.webp"
+      ]
+    }
+  ],
+  "/store/ip-pbx/yeastar/b2-module": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar B2 Module",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "ISDN BRI telephony module",
+      "description": "Yeastar B2 Module with two NT/TE ISDN BRI ports for supported Yeastar P-Series and S-Series phone systems. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/b2-module",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/b2-module/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/b2-module/overview.webp"
+      ]
+    }
+  ],
+  "/store/ip-pbx/yeastar/d30-module": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar D30 Module",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "DSP capacity module",
+      "description": "Yeastar D30 Module, a DSP board that adds 100 users and 30 concurrent calls to the Yeastar P560 or P570. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/d30-module",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/d30-module/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/d30-module/overview.webp"
+      ]
+    }
+  ],
+  "/store/ip-pbx/yeastar/ex08-expansion-board": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar EX08 Expansion Board",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "Expansion board",
+      "description": "Yeastar EX08 Expansion Board with four module slots and eight RJ11 ports for the Yeastar P560 and P570. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/ex08-expansion-board",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/ex08-expansion-board/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/ex08-expansion-board/overview.webp"
+      ]
+    }
+  ],
+  "/store/ip-pbx/yeastar/ex30-expansion-board": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar EX30 Expansion Board",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "Expansion board",
+      "description": "Yeastar EX30 Expansion Board with one E1/T1/J1 port for PRI, MFC/R2, SS7 and E&M trunks on the Yeastar P560 and P570. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/ex30-expansion-board",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/ex30-expansion-board/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/ex30-expansion-board/overview.webp"
+      ]
+    }
+  ],
+  "/store/ip-pbx/yeastar/o2-module": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar O2 Module",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "FXO telephony module",
+      "description": "Yeastar O2 Module with two FXO ports for analog PSTN lines on supported Yeastar P-Series and S-Series phone systems. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/o2-module",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/o2-module/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/o2-module/overview.webp"
+      ]
+    }
+  ],
+  "/store/ip-pbx/yeastar/p550": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar P550",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "IP PBX appliance",
+      "description": "Yeastar P550 IP PBX for 50 users and 25 concurrent calls, with Linkus UC Clients and telephony module ports. Supplied and installed in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/p550",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/p550/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/p550/angled.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/p550/rear.webp"
+      ]
+    }
+  ],
+  "/store/ip-pbx/yeastar/p560": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar P560",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "IP PBX appliance",
+      "description": "Yeastar P560 IP PBX for 100 users, expandable to 200 with a D30 module, plus one expansion slot. Supplied and installed in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/p560",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/p560/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/p560/angled.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/p560/rear.webp"
+      ]
+    }
+  ],
+  "/store/ip-pbx/yeastar/p570": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar P570",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "IP PBX appliance",
+      "description": "Yeastar P570 IP PBX for 300 users, expandable to 500 with two D30 modules, plus two expansion slots. Supplied and installed in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/p570",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/p570/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/p570/angled.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/p570/rear.webp"
+      ]
+    }
+  ],
+  "/store/ip-pbx/yeastar/s2-module": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar S2 Module",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "FXS telephony module",
+      "description": "Yeastar S2 Module with two FXS ports for analog phones and fax machines on supported Yeastar P-Series and S-Series phone systems. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/s2-module",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/s2-module/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/s2-module/overview.webp"
+      ]
+    }
+  ],
+  "/store/ip-pbx/yeastar/s20": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar S20",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "IP PBX system",
+      "description": "Yeastar S20 IP PBX for 20 users and 10 concurrent calls, with two module slots for analog, BRI and cellular lines. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/s20",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/s20/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/s20/angled.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/s20/rear.webp"
+      ]
+    }
+  ],
+  "/store/ip-pbx/yeastar/s412": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar S412",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "IP PBX system",
+      "description": "Yeastar S412 hybrid IP PBX with 8 built-in FXS ports, up to 12 analog extensions and 20 users. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/s412",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/s412/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/s412/angled.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/s412/rear.webp"
+      ]
+    }
+  ],
+  "/store/ip-pbx/yeastar/s50": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar S50",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "IP PBX system",
+      "description": "Yeastar S50 IP PBX for 50 users and 25 concurrent calls, with four module slots and Gigabit Ethernet. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/s50",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/s50/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/s50/angled.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/s50/rear.webp"
+      ]
+    }
+  ],
+  "/store/ip-pbx/yeastar/so-module": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar SO Module",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "FXS & FXO telephony module",
+      "description": "Yeastar SO Module with one FXS port, one FXO port and PSTN fallback for supported Yeastar P-Series and S-Series phone systems. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/so-module",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/so-module/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/so-module/overview.webp"
+      ]
+    }
+  ],
+  "/store/uc-clients/yeastar/linkus-desktop-client": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar Linkus Desktop Client",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "Desktop softphone",
+      "description": "Yeastar Linkus Desktop Client for Windows and macOS, with Operator Panel, Call Center Console and Teams integration. Set up in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/uc-clients/yeastar/linkus-desktop-client",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/linkus-desktop-client/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/linkus-desktop-client/operator-panel.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/linkus-desktop-client/contacts.webp"
+      ]
+    }
+  ],
+  "/store/uc-clients/yeastar/linkus-for-google": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar Linkus for Google",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "Chrome extension",
+      "description": "Yeastar Linkus for Google is a free Chrome extension with call pop-ups, click-to-call and presence controls. Set up in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/uc-clients/yeastar/linkus-for-google",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/linkus-for-google/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/linkus-for-google/in-call.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/linkus-for-google/presence.webp"
+      ]
+    }
+  ],
+  "/store/uc-clients/yeastar/linkus-mobile-client": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar Linkus Mobile Client",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "Mobile softphone app",
+      "description": "Yeastar Linkus Mobile Client for iOS and Android, with business calling, ad-hoc audio conferences, team chat and presence for Yeastar phone systems.",
+      "url": "https://www.gs-it.ae/store/uc-clients/yeastar/linkus-mobile-client",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/linkus-mobile-client/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/linkus-mobile-client/call-logs.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/linkus-mobile-client/collaboration.webp"
+      ]
+    }
+  ],
+  "/store/uc-clients/yeastar/linkus-web-client": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar Linkus Web Client",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "Browser-based UC client",
+      "description": "Yeastar Linkus Web Client brings browser calling, video meetings and voicemail transcription to P-Series phone systems. Set up in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/uc-clients/yeastar/linkus-web-client",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/linkus-web-client/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/linkus-web-client/video-call.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/linkus-web-client/video-meeting.webp"
+      ]
+    }
+  ],
+  "/store/voip-gateways/yeastar/ta-fxo-gateways": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar TA FXO Gateways",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "FXO VoIP gateway",
+      "description": "Yeastar TA410, TA810 and TA1610 FXO gateways for bringing PSTN lines or PBX extension ports onto a VoIP network, with setup and support from GS IT.",
+      "url": "https://www.gs-it.ae/store/voip-gateways/yeastar/ta-fxo-gateways",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/ta-fxo-gateways/ta410.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/ta-fxo-gateways/ta810.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/ta-fxo-gateways/ta1610.webp"
+      ]
+    }
+  ],
+  "/store/voip-gateways/yeastar/ta-fxs-gateways": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar TA FXS Gateways",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "Analog VoIP gateway",
+      "description": "Yeastar TA FXS gateways in Dubai connect analog phones and fax machines to SIP phone systems. TA400 to TA3200, supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/voip-gateways/yeastar/ta-fxs-gateways",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/ta-fxs-gateways/ta400.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/ta-fxs-gateways/ta800.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/ta-fxs-gateways/ta1600.webp"
+      ]
+    }
+  ],
+  "/store/voip-gateways/yeastar/tb-bri-gateways": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar TB Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "BRI VoIP gateway",
+      "description": "Yeastar TB200 and TB400 BRI VoIP gateways with two or four BRI ports, NT or TE modes and SIP support. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/voip-gateways/yeastar/tb-bri-gateways",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/tb-bri-gateways/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/tb-bri-gateways/tb200.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/tb-bri-gateways/tb400-angled.webp"
+      ]
+    }
+  ],
+  "/store/voip-gateways/yeastar/te-e1-t1-pri-gateways": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar TE Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "E1/T1/PRI VoIP gateway",
+      "description": "Yeastar TE100 and TE200 E1/T1/PRI VoIP gateways with one or two E1/T1/J1 ports and up to 30 or 60 concurrent calls. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/voip-gateways/yeastar/te-e1-t1-pri-gateways",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/te-e1-t1-pri-gateways/front.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/te-e1-t1-pri-gateways/te200.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/te-e1-t1-pri-gateways/te100.webp"
+      ]
+    }
+  ],
+  "/store/voip-gateways/yeastar/tg-4g-gateways": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Yeastar TG 4G Gateways",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "category": "VoIP 4G Gateway",
+      "description": "Yeastar TG 4G gateways in Dubai link IP phone systems to 4G LTE for calls, SMS and landline backup. TG200 to TG1600, supplied by GS IT.",
+      "url": "https://www.gs-it.ae/store/voip-gateways/yeastar/tg-4g-gateways",
+      "image": [
+        "https://www.gs-it.ae/assets/images/yeastar/products/tg-4g-gateways/tg200.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/tg-4g-gateways/tg400.webp",
+        "https://www.gs-it.ae/assets/images/yeastar/products/tg-4g-gateways/tg800.webp"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import Index from "@/app/components/SecurityPartners/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { crowdstrikePartnerDubai as data } from "@/app/components/SecurityPartners/data/crowdstrike-partner-dubai";
 import {
     crowdstrikePartnerMetadata,
@@ -11,6 +12,7 @@ export const generateMetadata = crowdstrikePartnerMetadata;
 const page = () => (
     <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: crowdstrikePartnerJsonLd() }} />
+        <PageSchema path="/crowdstrike-partner-dubai" />
         <Index data={data} />
     </>
 );

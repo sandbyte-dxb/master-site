@@ -1,4 +1,5 @@
 import Index from "@/app/components/SecurityPartners/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { mimecastPartnerDubai as data } from "@/app/components/SecurityPartners/data/mimecast-partner-dubai";
 import {
     mimecastPartnerMetadata,
@@ -11,6 +12,7 @@ export const generateMetadata = mimecastPartnerMetadata;
 const page = () => (
     <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: mimecastPartnerJsonLd() }} />
+        <PageSchema path="/mimecast-partner-dubai" />
         <Index data={data} />
     </>
 );

@@ -1,0 +1,588 @@
+{
+  "/store/ip-phones/cisco/desk-phone-9841": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Desk Phone 9841",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco everyday desk phone",
+      "description": "The Cisco Desk Phone 9841 in Dubai: 3.5\" backlit display, 4 line keys and AI noise removal. The successor to the IP Phone 7841.",
+      "url": "https://www.gs-it.ae/store/ip-phones/cisco/desk-phone-9841",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/ip-phones/cisco-desk-phone-9841-in-carbon-black.webp"
+      ]
+    }
+  ],
+  "/store/ip-phones/cisco/desk-phone-9851": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Desk Phone 9851",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco color desk phone",
+      "description": "The Cisco Desk Phone 9851 in Dubai: 3.7\" color display, 6 line keys and up to 46 with a key expansion module. Replaces the 7861.",
+      "url": "https://www.gs-it.ae/store/ip-phones/cisco/desk-phone-9851",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/ip-phones/cisco-desk-phone-9851-in-first-light.webp"
+      ]
+    }
+  ],
+  "/store/ip-phones/cisco/desk-phone-9861": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Desk Phone 9861",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco reception and manager desk phone",
+      "description": "The Cisco Desk Phone 9861 in Dubai: 5\" color display, 10 line keys, up to 130 with KEMs, Wi-Fi, Bluetooth and an Arabic keypad option.",
+      "url": "https://www.gs-it.ae/store/ip-phones/cisco/desk-phone-9861",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/ip-phones/cisco-desk-phone-9861-in-carbon-black.webp"
+      ]
+    }
+  ],
+  "/store/ip-phones/cisco/desk-phone-9871": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Desk Phone 9871",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco touchscreen desk phone",
+      "description": "The Cisco Desk Phone 9871 in Dubai: 5\" HD touchscreen, up to 128 lines, Wi-Fi, Bluetooth and an Arabic keypad option.",
+      "url": "https://www.gs-it.ae/store/ip-phones/cisco/desk-phone-9871",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/ip-phones/cisco-desk-phone-9871-with-touchscreen.webp"
+      ]
+    }
+  ],
+  "/store/ip-phones/cisco/ip-dect-6800-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco IP DECT 6800 Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco cordless DECT system",
+      "description": "Cisco IP DECT 6800 handsets and base stations in Dubai: 6823, 6825 and rugged IP65 6825, with up to 254 bases per site.",
+      "url": "https://www.gs-it.ae/store/ip-phones/cisco/ip-dect-6800-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/ip-phones/cisco-ip-dect-6825-ruggedized-handset-in-its-charger.webp"
+      ]
+    }
+  ],
+  "/store/ip-phones/cisco/ip-phone-8800-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco IP Phone 8800 Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco established desk phone range",
+      "description": "Cisco IP Phone 8800 Series in Dubai from GS IT: the 8841, 8851 and 8861 5-inch color desk phones with Gigabit switch and expansion options.",
+      "url": "https://www.gs-it.ae/store/ip-phones/cisco/ip-phone-8800-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/ip-phones/cisco-ip-phone-8861.webp"
+      ]
+    }
+  ],
+  "/store/ip-phones/cisco/wireless-phone-9821": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Wireless Phone 9821",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco rugged Wi-Fi handset",
+      "description": "The Cisco Wireless Phone 9821 in Dubai: rugged Wi-Fi 6E handset, IP54, push-to-talk, action button and up to 11.5 hours talk time.",
+      "url": "https://www.gs-it.ae/store/ip-phones/cisco/wireless-phone-9821",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/ip-phones/cisco-wireless-phone-9821-handset.webp"
+      ]
+    }
+  ],
+  "/store/network-routers/cisco/cisco-catalyst-112x-isrs": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco ISR 112x Routers",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco branch router",
+      "description": "Cisco ISR 1100 Series (112x) branch routers in Dubai from GS IT, with Ethernet or DSL WAN, pluggable LTE or 5G and SD-WAN options.",
+      "url": "https://www.gs-it.ae/store/network-routers/cisco/cisco-catalyst-112x-isrs",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/network-routers/cisco-isr-1100-series-branch-routers.webp"
+      ]
+    }
+  ],
+  "/store/network-routers/cisco/cisco-meraki-mx67": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Meraki MX67",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco Meraki"
+      },
+      "category": "Cisco Meraki small branch appliance",
+      "description": "The Cisco Meraki MX67 in Dubai: cloud-managed firewall, SD-WAN and VPN for small branches with up to 50 users.",
+      "url": "https://www.gs-it.ae/store/network-routers/cisco/cisco-meraki-mx67",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/network-routers/cisco-meraki-mx67-security-appliance.webp"
+      ]
+    }
+  ],
+  "/store/network-routers/cisco/cisco-meraki-mx75": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Meraki MX75",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco Meraki"
+      },
+      "category": "Cisco Meraki small branch appliance",
+      "model": "MX75",
+      "description": "The Cisco Meraki MX75 in Dubai: 1 Gbps firewall, SD-WAN and PoE+ for branches with up to 200 users.",
+      "url": "https://www.gs-it.ae/store/network-routers/cisco/cisco-meraki-mx75",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/network-routers/cisco-meraki-mx75-security-appliance.webp"
+      ]
+    }
+  ],
+  "/store/network-routers/cisco/cisco-meraki-mx85": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Meraki MX85",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco Meraki"
+      },
+      "category": "Cisco Meraki branch appliance",
+      "model": "MX85",
+      "description": "The Cisco Meraki MX85 in Dubai: rack-mount security and SD-WAN with SFP fiber for branches with up to 250 users.",
+      "url": "https://www.gs-it.ae/store/network-routers/cisco/cisco-meraki-mx85",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/network-routers/cisco-meraki-mx85-1u-security-appliance.webp"
+      ]
+    }
+  ],
+  "/store/network-routers/cisco/cisco-meraki-mx95": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Meraki MX95",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco Meraki"
+      },
+      "category": "Cisco Meraki large branch appliance",
+      "model": "MX95",
+      "description": "The Cisco Meraki MX95 in Dubai: 3 Gbps firewall, 10G SFP+ and SD-WAN for branches with up to 500 users.",
+      "url": "https://www.gs-it.ae/store/network-routers/cisco/cisco-meraki-mx95",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/network-routers/cisco-meraki-mx95-1u-security-appliance.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/cisco/cisco-catalyst-1200-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Catalyst 1200 Series Switches",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco smart managed switch",
+      "description": "Cisco Catalyst 1200 Series smart managed switches in Dubai, with 8 to 48 Gigabit ports, PoE+ up to 740 W and 10G uplinks.",
+      "url": "https://www.gs-it.ae/store/network-switches/cisco/cisco-catalyst-1200-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/network-switches/cisco-catalyst-1200-series-switches-in-8-16-24-and-48-port-sizes.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/cisco/cisco-catalyst-1300-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Catalyst 1300 Series Switches",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco managed business switch",
+      "description": "Cisco Catalyst 1300 Series managed switches in Dubai, with stacking on 10G models, multigigabit ports and up to 60 W PoE++.",
+      "url": "https://www.gs-it.ae/store/network-switches/cisco/cisco-catalyst-1300-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/network-switches/cisco-catalyst-1300-series-switches-in-8-16-24-and-48-port-sizes.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/cisco/cisco-catalyst-9200-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Catalyst 9200 Series Switches",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco enterprise access switch",
+      "description": "Cisco Catalyst 9200 Series switches in Dubai: stackable enterprise access with PoE+, multigigabit and compact 9200CX models.",
+      "url": "https://www.gs-it.ae/store/network-switches/cisco/cisco-catalyst-9200-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/network-switches/cisco-catalyst-9200-and-9200cx-switches-stacked-beside-a-laptop-showin.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/cisco/cisco-catalyst-9300-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Catalyst 9300 Series Switches",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco enterprise access switch",
+      "description": "Cisco Catalyst 9300 Series switches in Dubai: stackable enterprise access with UPOE+ up to 90 W, multigigabit and Meraki-managed 9300-M models.",
+      "url": "https://www.gs-it.ae/store/network-switches/cisco/cisco-catalyst-9300-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/network-switches/a-stack-of-four-cisco-catalyst-9300-switches.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/cisco/cisco-catalyst-9500-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Catalyst 9500 Series Switches",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco core and aggregation switch",
+      "description": "Cisco Catalyst 9500 Series core and aggregation switches in Dubai, with 25G to 400G ports and StackWise Virtual for redundancy.",
+      "url": "https://www.gs-it.ae/store/network-switches/cisco/cisco-catalyst-9500-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/network-switches/three-cisco-catalyst-9500-switches-stacked.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/cisco/cisco-meraki-ms130-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Meraki MS130 Series Switches",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco Meraki"
+      },
+      "category": "Cisco Meraki cloud-managed switch",
+      "description": "Cisco Meraki MS130 cloud-managed switches in Dubai, from compact 8-port to 48-port models with PoE+ and 2.5G options.",
+      "url": "https://www.gs-it.ae/store/network-switches/cisco/cisco-meraki-ms130-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/network-switches/cisco-meraki-ms130-switches-from-compact-8-port-to-48-port-models.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/cisco/cisco-meraki-ms150-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Meraki MS150 Series Switches",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco Meraki"
+      },
+      "category": "Cisco Meraki cloud-managed switch",
+      "description": "Cisco Meraki MS150 stackable, cloud-managed switches in Dubai, with up to 740 W PoE and 5G multigigabit models.",
+      "url": "https://www.gs-it.ae/store/network-switches/cisco/cisco-meraki-ms150-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/network-switches/two-cisco-meraki-ms150-switches-24-and-48-port.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/cisco/cisco-firepower-1000": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Firepower 1000 Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco Small Business Firewall",
+      "description": "Cisco Firepower 1000 Series in Dubai from GS IT. Next-generation firewalls for small businesses and branches, in desktop and 1U rack models.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/cisco/cisco-firepower-1000",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/cisco-firewall-solutions/cisco-firepower-1000.webp",
+        "https://www.gs-it.ae/assets/images/cisco/cisco-firewall-solutions/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/cisco/cisco-firewall-solutions/gallery-1200.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/cisco/cisco-secure-firewall-1200": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Secure Firewall 1200 Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco Branch Firewall",
+      "description": "Cisco Secure Firewall 1200 Series firewalls in Dubai, from 6 to 24 Gbps, with 10G, PoE and SD-WAN options for branches.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/cisco/cisco-secure-firewall-1200",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/cisco-firewall-solutions/gallery-1200.webp",
+        "https://www.gs-it.ae/assets/images/cisco/cisco-firewall-solutions/gallery-1.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/cisco/cisco-secure-firewall-200": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Secure Firewall 200 Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco Small Office Firewall",
+      "description": "Cisco Secure Firewall 200 Series firewalls in Dubai: fanless desktop units with SD-WAN, intrusion prevention and VPN.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/cisco/cisco-secure-firewall-200",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/cisco-firewall-solutions/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/cisco/cisco-firewall-solutions/gallery-1200.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/cisco/board-pro-g3": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Board Pro G3",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco all-in-one collaboration board",
+      "description": "The Cisco Board Pro G3 in Dubai: 55\" or 75\" 4K touch board with dual 48 MP cameras, two active pens and whiteboarding.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/cisco/board-pro-g3",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/video-conferencing/cisco-board-pro-g3-55-on-a-floor-stand.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/cisco/desk-pro-g2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Desk Pro G2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco executive desk device",
+      "description": "The Cisco Desk Pro G2 in Dubai: 27\" 4K touchscreen with dual-lens camera, 4K monitor mode and 80 W laptop charging.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/cisco/desk-pro-g2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/video-conferencing/cisco-desk-pro-g2-27-inch-touchscreen.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/cisco/room-bar": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Room Bar",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco video bar for huddle rooms",
+      "description": "The Cisco Room Bar in Dubai: all-in-one video bar with a 12 MP camera, for huddle rooms of up to 5 people. Webex, Teams or Zoom.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/cisco/room-bar",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/video-conferencing/cisco-room-bar-video-bar.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/cisco/room-bar-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Room Bar Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco video bar for medium rooms",
+      "description": "The Cisco Room Bar Pro in Dubai: dual 48 MP cameras, 16-element mic array and 3 displays, for medium meeting and training rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/cisco/room-bar-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/video-conferencing/cisco-room-bar-pro-in-first-light.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/cisco/room-kit-eq": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Room Kit EQ",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco modular kit for large rooms",
+      "description": "The Cisco Room Kit EQ in Dubai: Codec EQ, Quad Camera and Room Navigator for conference rooms, boardrooms and training rooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/cisco/room-kit-eq",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/video-conferencing/cisco-room-kit-eq-with-codec-eq-quad-camera-and-room-navigator.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/cisco/room-kit-eqx": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Room Kit EQX",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco integrated front-of-room system",
+      "description": "The Cisco Room Kit EQX in Dubai: integrated codec, Quad Camera, 6 loudspeakers and bass unit for dual 65\" to 75\" displays.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/cisco/room-kit-eqx",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/video-conferencing/cisco-room-kit-eqx-on-a-floor-stand-with-two-displays.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/cisco/room-kit-pro-g2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Room Kit Pro G2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco codec for boardrooms and auditoriums",
+      "description": "The Cisco Room Kit Pro G2 in Dubai: NVIDIA-powered codec with 5 HDMI inputs, up to 9 cameras and AV over IP for boardrooms.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/cisco/room-kit-pro-g2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/video-conferencing/cisco-room-kit-pro-g2-with-quad-camera-codec-pro-g2-and-room-navigator.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/cisco/cisco-catalyst-9136-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Catalyst 9136 Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco Wi-Fi 6E access point",
+      "description": "Cisco Catalyst 9136 Wi-Fi 6E access points in Dubai, built for high-density offices, auditoriums and campuses.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/cisco/cisco-catalyst-9136-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/wireless-access-points/cisco-catalyst-9136-series-access-point.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/cisco/cisco-catalyst-9172-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Wireless 9172 Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco Wi-Fi 7 access point",
+      "description": "Cisco Wireless 9172 Series Wi-Fi 7 access points in Dubai from GS IT, with tri-band radios and Meraki or Catalyst management.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/cisco/cisco-catalyst-9172-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/wireless-access-points/cisco-wireless-9172-series-access-points.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/cisco/cisco-meraki-mr76-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Meraki MR76",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco Meraki"
+      },
+      "category": "Outdoor cloud-managed Wi-Fi 6",
+      "model": "MR76",
+      "description": "The Cisco Meraki MR76 outdoor Wi-Fi 6 access point in Dubai: IP67-rated and cloud-managed, for yards, campuses and car parks.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/cisco/cisco-meraki-mr76-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/wireless-access-points/cisco-meraki-mr76-outdoor-access-point.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/cisco/cisco-wireless-9174-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Wireless 9174 Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco Wi-Fi 7 access point",
+      "description": "Cisco Wireless 9174 Wi-Fi 7 access points in Dubai: four streams on 5 and 6 GHz, a 5G uplink, and Meraki or Catalyst management.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/cisco/cisco-wireless-9174-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/wireless-access-points/cisco-wireless-9174-series-access-points.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/cisco/cisco-wireless-9176-series": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Cisco Wireless 9176 Series",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "category": "Cisco high-density Wi-Fi 7 access point",
+      "description": "Cisco Wireless 9176 Wi-Fi 7 access points in Dubai: three 4x4 radios and a 10G uplink for high-density offices and auditoriums.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/cisco/cisco-wireless-9176-series",
+      "image": [
+        "https://www.gs-it.ae/assets/images/cisco/wireless-access-points/cisco-wireless-9176-series-access-points.webp"
+      ]
+    }
+  ]
+}

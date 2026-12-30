@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Index from "@/app/components/CiscoProduct/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { clevertouchProducts } from "@/app/components/ClevertouchProduct/products";
 import { CT_STORE } from "@/app/components/ClevertouchProduct/products/shared";
@@ -48,6 +49,7 @@ const page = async ({ params }: PageProps) => {
     return (
         <>
             <ProductJsonLd data={data} />
+            <PageSchema path={`/store/interactive-displays/clevertouch/${product}`} />
             <Index data={data} />
         </>
     );

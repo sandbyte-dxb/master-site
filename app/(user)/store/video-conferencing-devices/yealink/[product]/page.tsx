@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Index from "@/app/components/YealinkProduct/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { yealinkProducts } from "@/app/components/YealinkProduct/products";
 import { canonicalUrl } from "@/app/components/common/site";
@@ -31,6 +32,7 @@ const page = async ({ params }: PageProps) => {
     return (
         <>
             <ProductJsonLd data={data} />
+            <PageSchema path={`/store/video-conferencing-devices/yealink/${product}`} />
             <Index data={data} />
         </>
     );

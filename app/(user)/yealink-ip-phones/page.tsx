@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "../../components/YealinkIpPhones/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { canonicalUrl } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import { faqHeaderData } from "@/app/components/YealinkIpPhones/data";
@@ -21,6 +22,7 @@ const page = async () => {
           __html: faqPageJsonLd("/yealink-ip-phones", faqHeaderData.faqData),
         }}
       />
+      <PageSchema path="/yealink-ip-phones" />
       <Index />
     </>
   );

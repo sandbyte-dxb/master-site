@@ -1,4 +1,5 @@
 import Index from "@/app/components/SecurityPartners/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { paloAltoNetworksPartnerDubai as data } from "@/app/components/SecurityPartners/data/palo-alto-networks-partner-dubai";
 import {
     paloAltoNetworksPartnerMetadata,
@@ -11,6 +12,7 @@ export const generateMetadata = paloAltoNetworksPartnerMetadata;
 const page = () => (
     <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: paloAltoNetworksPartnerJsonLd() }} />
+        <PageSchema path="/palo-alto-networks-partner-dubai" />
         <Index data={data} />
     </>
 );

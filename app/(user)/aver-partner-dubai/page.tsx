@@ -1,4 +1,5 @@
 import Index from "@/app/components/AvPartner/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { averPartner as data } from "@/app/components/AvPartner/data/aver-partner-dubai";
 import { averPartnerMetadata, averPartnerJsonLd } from "@/app/components/AvPartner/seo/aver-partner-dubai.seo";
 
@@ -8,6 +9,7 @@ export const generateMetadata = averPartnerMetadata;
 const page = () => (
     <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: averPartnerJsonLd() }} />
+        <PageSchema path="/aver-partner-dubai" />
         <Index data={data} />
     </>
 );

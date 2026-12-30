@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Index from "@/app/components/SophosProduct/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import SophosJsonLd from "@/app/components/SophosProduct/JsonLd";
 import { sophosSwitchProducts } from "@/app/components/SophosProduct/products/switch-index";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
@@ -46,6 +47,7 @@ const page = async ({ params }: PageProps) => {
     return (
         <>
             <SophosJsonLd data={data} url={`${BASE}/${data.slug}`} />
+            <PageSchema path={`/store/network-switches/sophos/${product}`} />
             <Index data={data} />
         </>
     );
