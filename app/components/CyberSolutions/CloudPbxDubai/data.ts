@@ -25,8 +25,18 @@ export const cloudPbxDubai: CyberSolutionContent = {
       "Move from on-site PBX hardware to a cloud phone system. GS IT sets up, migrates and supports cloud PBX for businesses across the UAE, letting your team answer calls on desk phones, laptops or mobiles.",
 
     buttons: [
-      { text: "Compare cloud PBX brands", href: "#cloud-pbx-brands", outline: false, hideUrl: true },
-      { text: "Book a consultation", href: QUOTE, outline: true, hideUrl: true },
+      {
+        text: "Compare cloud PBX brands",
+        href: "#cloud-pbx-brands",
+        outline: false,
+        hideUrl: true,
+      },
+      {
+        text: "Book a consultation",
+        href: QUOTE,
+        outline: true,
+        hideUrl: true,
+      },
     ],
     points: [
       { value: `${portfolioData.years}+`, desc: "Years of experience" },
@@ -319,9 +329,7 @@ export const cloudPbxDubai: CyberSolutionContent = {
           icon: "ChartColumnIncreasing",
           title: "Scales with Your Team",
           dim: "",
-          text: [
-            "Add users as you hire, and remove them when staff leave.",
-          ],
+          text: ["Add users as you hire, and remove them when staff leave."],
           list: [
             "Users added in the portal",
             "Capacity set by your plan, not hardware ports",
@@ -437,7 +445,9 @@ export const cloudPbxDubai: CyberSolutionContent = {
               {
                 label: "Office outage",
                 values: [
-                  { text: "Phones stop in a power cut without backup power; an internet outage can stop outside calls" },
+                  {
+                    text: "Phones stop in a power cut without backup power; an internet outage can stop outside calls",
+                  },
                   {
                     text: "The platform stays online; calls can go to apps or another site if failover rules are set",
                   },
@@ -543,8 +553,8 @@ export const cloudPbxDubai: CyberSolutionContent = {
                 },
               ],
               button: {
-                text: "Microsoft 365 solutions",
-                href: ROUTES.microsoft365,
+                text: "Teams Direct Routing",
+                href: "/microsoft-teams-direct-routing-dubai",
               },
             },
           ],
@@ -555,7 +565,14 @@ export const cloudPbxDubai: CyberSolutionContent = {
           kind: "band",
           title: "Not sure which platform fits?",
           text: "Share your number of users and preferred features, and GS IT will suggest the platform that suits your business.",
-          buttons: [{ text: "Get a Platform Recommendation", shortText: "Platform recommendation", href: QUOTE, hideUrl: true }],
+          buttons: [
+            {
+              text: "Get a Platform Recommendation",
+              shortText: "Platform recommendation",
+              href: QUOTE,
+              hideUrl: true,
+            },
+          ],
         },
       ],
     },
@@ -883,7 +900,12 @@ export const cloudPbxDubai: CyberSolutionContent = {
             "What happens to our calls if the office internet goes down?",
           answer:
             "The cloud PBX is not in your office, so it stays reachable. If failover rules are set, calls can go to mobile apps, another branch or forwarding numbers until the connection is back. A second internet link at the office can keep desk phones working too.",
-          links: [{ text: "second internet link", href: "/sd-wan-branch-connectivity-dubai" }],
+          links: [
+            {
+              text: "second internet link",
+              href: "/sd-wan-branch-connectivity-dubai",
+            },
+          ],
         },
         {
           question:
@@ -1050,7 +1072,9 @@ export const cloudPbxDubai: CyberSolutionContent = {
           title:
             "Want a like-for-like comparison with your current phone bills?",
           text: "Share your user count, sites and a recent phone bill. We’ll send an itemized cloud PBX quote with each cost listed separately.",
-          buttons: [{ text: "Request an Itemized Quote", href: QUOTE, hideUrl: true }],
+          buttons: [
+            { text: "Request an Itemized Quote", href: QUOTE, hideUrl: true },
+          ],
         },
       ],
     },
