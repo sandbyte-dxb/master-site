@@ -145,7 +145,7 @@ export const merakiMs130: LogitechProductData = {
     highlightLast: 3,
     paragraphs: [
       "The MS130 brings Meraki cloud management to branches, shops and small offices. Every switch is configured and monitored from the dashboard, so remote sites need no local IT staff.",
-      "GS IT sizes the right models and licences for each site, then installs, configures and supports them after go-live.",
+      "GS IT sizes the right models and licenses for each site, then installs, configures and supports them after go-live.",
     ],
     facts: [
       { value: "8 to 48", label: "ports per switch" },
@@ -199,7 +199,7 @@ export const merakiMs130: LogitechProductData = {
         {
           title: "Licensing",
           rows: [
-            { label: "Per device", value: "Enterprise or Advanced licence, by switch size" },
+            { label: "Per device", value: "Enterprise or Advanced license, by switch size" },
             { label: "Cisco Networking Subscription", value: "MS100 Small, Medium or Large, Essentials or Advantage" },
           ],
         },
@@ -228,9 +228,9 @@ export const merakiMs130: LogitechProductData = {
         answer: "No. The MS130 does not support stacking. For stacking, choose the Meraki MS150.",
       },
       {
-        question: "Does the MS130 need a licence?",
+        question: "Does the MS130 need a license?",
         answer:
-          "Yes. Every Meraki switch needs an active Meraki licence to run from the dashboard. We include the right licence term in the proposal.",
+          "Yes. Every Meraki switch needs an active Meraki license to run from the dashboard. We include the right license term in the proposal.",
       },
       {
         question: "Which models suit a shop or small office with no rack?",

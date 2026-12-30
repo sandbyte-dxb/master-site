@@ -60,7 +60,7 @@ export const wireless9176: LogitechProductData = {
   },
   modelsData: {
     tag: "Models",
-    heading: "Two 9176 models\n for open and high ceilings",
+    heading: "9176 models\n for open & high ceilings",
     highlightLast: 5,
     subhead: "Same Wi-Fi 7 radios, with omnidirectional or directional internal antennas.",
     groups: [

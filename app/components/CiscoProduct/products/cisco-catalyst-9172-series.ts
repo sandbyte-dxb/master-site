@@ -15,7 +15,7 @@ export const catalyst9172: LogitechProductData = {
   seo: {
     title: "Get Cisco Wireless 9172 Wi-Fi 7 Access Points in Dubai | GS IT",
     description:
-      "Buy Cisco Wireless 9172 Wi-Fi 7 access points in Dubai, with tri-band performance and Catalyst or Meraki management.",
+      "Buy Cisco Wireless 9172 Series Wi-Fi 7 access points in Dubai from GS IT, with tri-band radios and Meraki or Catalyst management.",
     ogTitle: "Cisco Wireless 9172 Wi-Fi 7 Access Points in Dubai | GS IT",
     ogDescription:
       "Tri-band Wi-Fi 7 Cisco Wireless 9172 access points for offices, retail and healthcare in the UAE, supplied, installed and supported by GS IT.",
@@ -61,7 +61,7 @@ export const catalyst9172: LogitechProductData = {
   },
   modelsData: {
     tag: "Models",
-    heading: "Two 9172 models\n for ceilings and wall plates",
+    heading: "9172 models\n for ceilings & wall plates",
     highlightLast: 5,
     subhead: "Same Wi-Fi 7 radios, two form factors. We pick the model for each room during the site survey.",
     groups: [
@@ -163,7 +163,7 @@ export const catalyst9172: LogitechProductData = {
             { label: "Standard", value: "Wi-Fi 7 (802.11be)" },
             { label: "Spatial streams", value: "2x2:2 on 2.4, 5 and 6 GHz; CW9172I can run 2x2:2 (2.4 GHz) plus 4x4:4 (5 GHz)" },
             { label: "Channel widths", value: "Up to 320 MHz (6 GHz), 160 MHz (5 GHz), 20 MHz (2.4 GHz)" },
-            { label: "Wi-Fi 7 features", value: "4096-QAM, multi-link operation, preamble puncturing, OFDMA, TWT, BSS colouring" },
+            { label: "Wi-Fi 7 features", value: "4096-QAM, multi-link operation, preamble puncturing, OFDMA, TWT, BSS coloring" },
             { label: "Max PHY rate", value: "Up to 9 Gbps" },
             { label: "Other radios", value: "Dedicated scanning radio, Bluetooth Low Energy and IoT" },
           ],

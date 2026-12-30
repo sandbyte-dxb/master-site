@@ -6,7 +6,8 @@ export const firewall1000: LogitechProductData = {
   slug: "cisco-firepower-1000",
   seo: {
     title: "Cisco Firepower 1000 Series Dubai | Small Business Firewall | GS IT",
-    description: "Next-generation firewalls for small businesses and branch offices, in desktop and 1U rack models.",
+    description:
+      "Cisco Firepower 1000 Series in Dubai from GS IT. Next-generation firewalls for small businesses and branches, in desktop and 1U rack models.",
   },
   name: "Cisco Firepower 1000 Series",
   sku: "firepower-1000",

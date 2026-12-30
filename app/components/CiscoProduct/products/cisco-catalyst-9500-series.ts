@@ -148,12 +148,12 @@ export const catalyst9500: LogitechProductData = {
       {
         icon: switchIcons.route,
         title: "Advanced routing",
-        description: "OSPF, BGP, EIGRP, IS-IS, MPLS and VXLAN EVPN for campus and data centre edge designs.",
+        description: "OSPF, BGP, EIGRP, IS-IS, MPLS and VXLAN EVPN for campus and data center edge designs.",
       },
       {
         icon: switchIcons.chip,
         title: "Application hosting",
-        description: "An x86 CPU with SSD storage runs containerised apps on the switch.",
+        description: "An x86 CPU with SSD storage runs containerized apps on the switch.",
       },
     ],
   },
@@ -162,7 +162,7 @@ export const catalyst9500: LogitechProductData = {
     heading: "The core of\n an enterprise campus",
     highlightLast: 3,
     paragraphs: [
-      "The Catalyst 9500 is Cisco’s fixed core and aggregation switch. It connects access stacks, servers and the WAN edge, with the speed and redundancy the centre of the network needs.",
+      "The Catalyst 9500 is Cisco’s fixed core and aggregation switch. It connects access stacks, servers and the WAN edge, with the speed and redundancy the center of the network needs.",
       "GS IT designs the core, pairs the switches with StackWise Virtual, then installs, configures and supports them after go-live.",
     ],
     facts: [
@@ -217,7 +217,7 @@ export const catalyst9500: LogitechProductData = {
           title: "Software and licensing",
           rows: [
             { label: "Operating system", value: "Cisco IOS XE" },
-            { label: "Network licence", value: "Network Essentials or Network Advantage (perpetual)" },
+            { label: "Network license", value: "Network Essentials or Network Advantage (perpetual)" },
             {
               label: "Subscription",
               value:
@@ -262,9 +262,9 @@ export const catalyst9500: LogitechProductData = {
           "No. The C9500-12Q, 24Q and 40X stopped selling on 30 April 2024, and the C9500-16X on 30 April 2026. Cisco lists the C9500-48Y4C as the replacement for the 40X and the C9500-32C for the 24Q. We support existing units and plan replacements.",
       },
       {
-        question: "What licences does the Catalyst 9500 need?",
+        question: "What licenses does the Catalyst 9500 need?",
         answer:
-          "A perpetual Network Essentials or Network Advantage licence with a matching Cisco DNA subscription, or a Cisco Switching subscription. We include the right combination in the proposal.",
+          "A perpetual Network Essentials or Network Advantage license with a matching Cisco DNA subscription, or a Cisco Switching subscription. We include the right combination in the proposal.",
       },
       {
         question: "Do you install and support the Catalyst 9500?",

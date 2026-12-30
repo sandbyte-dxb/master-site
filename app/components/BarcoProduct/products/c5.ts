@@ -20,6 +20,7 @@ export const c5Data: BarcoProductData = {
     description:
       "The C-5 is the entry point to ClickShare. It connects laptops, phones and tablets to the room display wirelessly, so any small room becomes a sharing space.",
     backgroundImage: `${CDN}/c-5-banner.jpeg`,
+    backgroundImageAlt: "Finger pressing a Barco ClickShare C-5 Button connected to a laptop",
     mobbanner: `${CDN}/c-5-mob-banner.jpeg`,
     buttons: [
       { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },

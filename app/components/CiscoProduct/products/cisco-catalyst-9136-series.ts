@@ -89,7 +89,7 @@ export const catalyst9136: LogitechProductData = {
       {
         icon: apIcons.eye,
         title: "AI-driven scanning radio",
-        description: "A dedicated radio analyses interference and security threats with Cisco CleanAir Pro.",
+        description: "A dedicated radio analyzes interference and security threats with Cisco CleanAir Pro.",
       },
       {
         icon: apIcons.pin,
@@ -193,7 +193,7 @@ export const catalyst9136: LogitechProductData = {
       {
         question: "Where does the 9136 make sense?",
         answer:
-          "Large offices, auditoriums, lecture halls, conference centres and other spaces where hundreds of devices connect at once.",
+          "Large offices, auditoriums, lecture halls, conference centers and other spaces where hundreds of devices connect at once.",
       },
       {
         question: "What do the environmental sensors measure?",

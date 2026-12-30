@@ -96,7 +96,7 @@ export const catalyst9300: LogitechProductData = {
             "Modular uplinks",
             "StackWise-480 and StackPower",
           ]),
-          model("C9300-24S / 48S", "24 or 48× 1G SFP fibre", ["Modular uplinks", "StackWise-480"]),
+          model("C9300-24S / 48S", "24 or 48× 1G SFP fiber", ["Modular uplinks", "StackWise-480"]),
         ],
       },
       {
@@ -113,7 +113,7 @@ export const catalyst9300: LogitechProductData = {
             "StackWise-1T",
           ]),
           model("C9300X-48TX", "48× multigigabit up to 10G, data only", ["Uplink modules up to 100G", "StackWise-1T"]),
-          model("C9300X-12Y / 24Y", "12 or 24× 25G/10G/1G SFP28 fibre", ["Uplink modules up to 100G", "StackWise-1T"]),
+          model("C9300X-12Y / 24Y", "12 or 24× 25G/10G/1G SFP28 fiber", ["Uplink modules up to 100G", "StackWise-1T"]),
         ],
       },
       {
@@ -154,11 +154,11 @@ export const catalyst9300: LogitechProductData = {
           model(
             "Catalyst 9300-M",
             "Selected 9300 models, including multigigabit UPOE models such as C9300-24UX-M and C9300-48UN-M",
-            ["Managed in the Meraki dashboard", "Separate Meraki licence term", "Layer 3 switching"],
+            ["Managed in the Meraki dashboard", "Separate Meraki license term", "Layer 3 switching"],
           ),
           model("Catalyst 9300L-M", "Fixed-uplink 9300L models, such as C9300L-48PF-4X-M", [
             "Managed in the Meraki dashboard",
-            "Separate Meraki licence term",
+            "Separate Meraki license term",
           ]),
         ],
       },
@@ -202,7 +202,7 @@ export const catalyst9300: LogitechProductData = {
       {
         icon: switchIcons.chip,
         title: "Application hosting",
-        description: "Run containerised apps on the switch, with external SSD storage up to 240 GB.",
+        description: "Run containerized apps on the switch, with external SSD storage up to 240 GB.",
       },
     ],
   },
@@ -212,7 +212,7 @@ export const catalyst9300: LogitechProductData = {
     highlightLast: 3,
     paragraphs: [
       "The Catalyst 9300 is Cisco’s stackable enterprise access switch. It suits large offices, campuses and networks where downtime is costly, with redundant power, high PoE budgets and full routing.",
-      "GS IT sizes the right models, network modules and licences for your network, then installs, configures and supports them after go-live.",
+      "GS IT sizes the right models, network modules and licenses for your network, then installs, configures and supports them after go-live.",
     ],
     facts: [
       { value: "1 Tbps", label: "StackWise-1T on 9300X" },
@@ -265,13 +265,13 @@ export const catalyst9300: LogitechProductData = {
           title: "Software and licensing",
           rows: [
             { label: "Operating system", value: "Cisco IOS XE" },
-            { label: "Network licence", value: "Network Essentials or Network Advantage (perpetual)" },
+            { label: "Network license", value: "Network Essentials or Network Advantage (perpetual)" },
             {
               label: "Subscription",
               value:
                 "Cisco DNA or Catalyst subscription, 3, 5 or 7 years; or Cisco Switching Essentials or Advantage, 36-month minimum",
             },
-            { label: "9300-M", value: "Meraki licence term" },
+            { label: "9300-M", value: "Meraki license term" },
           ],
         },
         {
@@ -285,7 +285,7 @@ export const catalyst9300: LogitechProductData = {
           title: "Security",
           rows: [
             { label: "MACsec", value: "AES-256 (Network Advantage)" },
-            { label: "IPsec", value: "Line rate up to 100G on 9300X, with HSEC licence" },
+            { label: "IPsec", value: "Line rate up to 100G on 9300X, with HSEC license" },
           ],
         },
       ],
@@ -310,12 +310,12 @@ export const catalyst9300: LogitechProductData = {
       {
         question: "Can the Catalyst 9300 be managed from the Meraki dashboard?",
         answer:
-          "Yes. The Catalyst 9300-M and 9300L-M models are managed in the Meraki dashboard with a Meraki licence. Cisco lists the 9300-M as the successor to the Meraki MS350.",
+          "Yes. The Catalyst 9300-M and 9300L-M models are managed in the Meraki dashboard with a Meraki license. Cisco lists the 9300-M as the successor to the Meraki MS350.",
       },
       {
-        question: "What licences does the Catalyst 9300 need?",
+        question: "What licenses does the Catalyst 9300 need?",
         answer:
-          "A perpetual Network Essentials or Network Advantage licence, plus a Cisco DNA or Catalyst subscription, or a Cisco Switching subscription. Meraki-managed models use a Meraki licence. We include the right combination in the proposal.",
+          "A perpetual Network Essentials or Network Advantage license, plus a Cisco DNA or Catalyst subscription, or a Cisco Switching subscription. Meraki-managed models use a Meraki license. We include the right combination in the proposal.",
       },
       {
         question: "Which models deliver 90 W UPOE+?",

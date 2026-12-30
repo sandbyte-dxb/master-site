@@ -7,6 +7,9 @@ export const CT_DATASHEETS = "/assets/datasheets/clevertouch";
 export const CT_STORE = "/store/interactive-displays/clevertouch";
 export const CT_CATEGORY = "/clevertouch-interactive-display-products";
 
+// Last line of the page. Without it, the page layout prints the Cisco trademark line
+export const ctFootNote = "Clevertouch and its product names are trademarks of their owner.";
+
 export const ctCrumbs = (product: string) => [
   { label: "GS IT Store", href: "" },
   { label: "Clevertouch Interactive Displays", href: CT_CATEGORY },

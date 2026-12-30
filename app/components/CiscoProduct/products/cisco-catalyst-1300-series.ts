@@ -127,10 +127,10 @@ export const catalyst1300: LogitechProductData = {
         label: "10G aggregation",
         title: "10G aggregation models",
         description:
-          "10G copper and fibre switches to connect access switches and servers. Stackable with each other.",
+          "10G copper and fiber switches to connect access switches and servers. Stackable with each other.",
         models: [
           model("C1300-12XT-2X / 24XT", "12 or 24× 10G copper", ["C1300-12XT-2X adds 2× 10G SFP+", "Stackable up to 8"]),
-          model("C1300-12XS / 24XS", "12 or 24× 10G SFP+ fibre", ["Stackable up to 8"]),
+          model("C1300-12XS / 24XS", "12 or 24× 10G SFP+ fiber", ["Stackable up to 8"]),
           model("C1300-16XTS / 24XTS", "Mix of 10G copper and 10G SFP+", ["Stackable up to 8"]),
         ],
       },
@@ -198,7 +198,7 @@ export const catalyst1300: LogitechProductData = {
     heading: "Business switching\n with room to grow",
     highlightLast: 4,
     paragraphs: [
-      "The Catalyst 1300 is a fully managed business switch: stacking, routing and multigigabit options in a range that fits small and midsize organisations, without enterprise licensing.",
+      "The Catalyst 1300 is a fully managed business switch: stacking, routing and multigigabit options in a range that fits small and midsize organizations, without enterprise licensing.",
       "GS IT sizes the right models, uplinks and stack for your network, then installs, configures and supports it after go-live.",
     ],
     facts: [
@@ -284,7 +284,7 @@ export const catalyst1300: LogitechProductData = {
       {
         question: "Should I choose the Catalyst 1300 or 9200?",
         answer:
-          "The 1300 suits small and midsize businesses that want managed switching without licences. The 9200 runs Cisco IOS XE, connects to Catalyst Center and SD-Access, and suits networks that follow enterprise standards.",
+          "The 1300 suits small and midsize businesses that want managed switching without licenses. The 9200 runs Cisco IOS XE, connects to Catalyst Center and SD-Access, and suits networks that follow enterprise standards.",
       },
       {
         question: "Can the Catalyst 1300 power Wi-Fi 7 access points?",
@@ -292,8 +292,8 @@ export const catalyst1300: LogitechProductData = {
           "Yes on the right models. Multigigabit models give access points more than 1G, and 1300X models deliver up to 60 W PoE++.",
       },
       {
-        question: "Does the Catalyst 1300 need a licence?",
-        answer: "No software licence is listed in Cisco’s datasheet. Routing and stacking come with the switch.",
+        question: "Does the Catalyst 1300 need a license?",
+        answer: "No software license is listed in Cisco’s datasheet. Routing and stacking come with the switch.",
       },
       {
         question: "Do you install and support the Catalyst 1300?",

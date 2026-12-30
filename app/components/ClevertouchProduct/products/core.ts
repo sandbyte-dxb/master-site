@@ -1,5 +1,5 @@
 import type { LogitechProductData } from "@/app/components/CiscoProduct/Index";
-import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry } from "./shared";
+import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry, ctFootNote } from "./shared";
 
 // Generated from the Clevertouch handoff: pages/store/interactive-displays/clevertouch/core/index.html
 export const core: LogitechProductData = {
@@ -96,7 +96,7 @@ export const core: LogitechProductData = {
   },
   focusData: {
     tag: "Software",
-    heading: "Four Clevertouch Apps,\n Included at No Extra Cost",
+    heading: "Clevertouch Apps\n Included at No Extra Cost",
     highlightLast: 5,
     subhead: "CORE arrives ready with integrated Clevertouch applications and Google Play support to simplify daily presenting and management.",
     imageFit: "cover",
@@ -190,7 +190,7 @@ export const core: LogitechProductData = {
             { label: "Resolution", value: "3840 × 2160" },
             { label: "Refresh rate", value: "60Hz" },
             { label: "Aspect ratio", value: "16:9" },
-            { label: "Display colours", value: "1.07 billion (8-bit + FRC)" },
+            { label: "Display colors", value: "1.07 billion (8-bit + FRC)" },
             { label: "Response time", value: "6.5ms" },
             { label: "Viewing angle", value: "178°" },
             { label: "Brightness with glass", value: "400 cd/m² typical, 350 cd/m² minimum" },
@@ -217,7 +217,7 @@ export const core: LogitechProductData = {
           title: "Computing",
           rows: [
             { label: "Operating system", value: "Android 16" },
-            { label: "Google certification", value: "EDLA (Enterprise Device Licence Agreement)" },
+            { label: "Google certification", value: "EDLA (Enterprise Device License Agreement)" },
             { label: "Google Play Store", value: "Yes, certified access" },
             { label: "Video conferencing apps", value: "Supported, for example Microsoft Teams, Google Meet and Zoom" },
             { label: "Interface", value: "Integrated LUX UI" },
@@ -237,7 +237,7 @@ export const core: LogitechProductData = {
             { label: "Speakers", value: "2 × 20W dual front-facing, bass-enhanced" },
             { label: "Sound channels", value: "2" },
             { label: "Audio out", value: "Yes" },
-            { label: "S/PDIF / fibre", value: "Yes" },
+            { label: "S/PDIF / fiber", value: "Yes" },
           ],
         },
         {
@@ -249,7 +249,7 @@ export const core: LogitechProductData = {
             { label: "Operating temperature", value: "0 to 40 °C" },
             { label: "Storage temperature", value: "−20 to 60 °C" },
             { label: "Humidity", value: "10% to 90% RH (operating and storage)" },
-            { label: "Altitude", value: "Below 5000 metres" },
+            { label: "Altitude", value: "Below 5000 meters" },
           ],
         },
       ],
@@ -405,4 +405,5 @@ export const core: LogitechProductData = {
     highlightLast: 5,
     text: "Tell us about your rooms, and GS IT will follow up on size options, availability, installation and training.",
   }, ["65″", "75″", "86″"]),
+  footNote: ctFootNote,
 };

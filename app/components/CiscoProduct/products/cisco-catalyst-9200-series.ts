@@ -307,9 +307,9 @@ export const catalyst9200: LogitechProductData = {
           title: "Software and licensing",
           rows: [
             { label: "Operating system", value: "Cisco IOS XE" },
-            { label: "Network licence", value: "Network Essentials or Network Advantage (perpetual)" },
+            { label: "Network license", value: "Network Essentials or Network Advantage (perpetual)" },
             {
-              label: "Add-on licence",
+              label: "Add-on license",
               value:
                 "Cisco DNA or Catalyst Essentials or Advantage subscription (3, 5 or 7 years), or a Cisco Switching subscription",
             },
@@ -357,9 +357,9 @@ export const catalyst9200: LogitechProductData = {
           "Yes, on PoE models. Full-PoE models deliver 30 W PoE+ on every port, enough for most access points, phones and cameras. PL models power only some ports, and the 9200CX-8UXG delivers 60 W UPOE for higher-power devices.",
       },
       {
-        question: "Does the Catalyst 9200 need a licence?",
+        question: "Does the Catalyst 9200 need a license?",
         answer:
-          "Yes. Every switch comes with a perpetual Network Essentials or Network Advantage licence, plus a Cisco DNA or Catalyst subscription, or a Cisco Switching subscription. We include the right combination in the proposal.",
+          "Yes. Every switch comes with a perpetual Network Essentials or Network Advantage license, plus a Cisco DNA or Catalyst subscription, or a Cisco Switching subscription. We include the right combination in the proposal.",
       },
       {
         question: "Can the Catalyst 9200 be managed from the cloud?",

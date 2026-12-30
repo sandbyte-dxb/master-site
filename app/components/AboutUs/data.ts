@@ -6,7 +6,7 @@ export const aboutIntroData = {
   highlightLast: 2,
   subhead:
     "From designing your infrastructure to securing it and keeping it running, GS IT handles every technology need UAE businesses have with the right expertise, a single point of contact and long-term support.",
- 
+
   buttons: [
     {
       text: "Meet Our Team",
@@ -83,7 +83,7 @@ export const teamData = {
     { src: "/assets/images/about/team-1.webp", alt: "GS IT team at Dubai Marina at night" },
     { src: "/assets/images/about/team-2.jpeg", alt: "GS IT colleagues standing together at a team buffet" },
     { src: "/assets/images/about/team-3.jpeg", alt: "GS IT colleagues taking a group selfie at an evening get-together" },
-    { src: "/assets/images/about/team-4.jpeg", alt: "GS IT team group photo outside an office building" }, 
+    { src: "/assets/images/about/team-4.jpeg", alt: "GS IT team group photo outside an office building" },
   ],
   stats: [
     { value: "150+", desc: "Experts across all domains, including 100+ certified engineers" },
@@ -118,7 +118,7 @@ export const companiesData = {
     {
       logo: { src: "/assets/images/about/gs-security.svg", alt: "GS IT Security", width: 227, height: 32 },
       color: "#9ACA3C",
-      title: "ELV & Physical Security Systems",
+      title: "ELV & Physical Security",
       href: "/cctv-solutions",
       description: "Security and business communication systems, with SIRA-approved installation in Dubai.",
     },
