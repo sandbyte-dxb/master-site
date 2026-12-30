@@ -269,7 +269,7 @@ export const page: MicrosoftPageData = {
           {
             icon: "<path d=\"M4 12a8 8 0 1 0 2.3-5.6L4 8.7\"></path><path d=\"M4 4v4.7h4.7\"></path><path d=\"M12 8v4l3 2\"></path>",
             title: "Files that cannot move",
-            description: "Some items are skipped or cannot be exported, such as shortcut files in cloud migrations and Dropbox Paper files. Our scan lists them before the move and we agree how to handle each one."
+            description: "Some items are skipped or cannot be exported, such as shortcut files in cloud migrations and Dropbox Paper files. Our scan lists them before the move, and we agree with you on how to handle each one."
           }
         ]
       }
@@ -321,7 +321,7 @@ export const page: MicrosoftPageData = {
     faqData: [
       {
         question: "Should files go to SharePoint or OneDrive?",
-        answer: "Shared company and team files go to SharePoint sites or Teams. Personal working files, such as home drives, go to each user's OneDrive. We agree the split with you during design."
+        answer: "Shared company and team files go to SharePoint sites or Teams. Personal working files, such as home drives, go to each user's OneDrive. We agree on the split with you during design."
       },
       {
         question: "Will folder permissions be kept?",

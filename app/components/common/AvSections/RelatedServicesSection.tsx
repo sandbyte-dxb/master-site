@@ -20,19 +20,21 @@ interface RelatedServicesProps {
   data: RelatedServicesData;
   variant?: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
   subtitleClass?: string;
+  columns?: 3 | 4; // cards per row on large screens (default 4); 3 for a section with three cards
 }
 
 export default function RelatedServicesSection({
   data,
   variant = "defaultBorder",
   subtitleClass,
+  columns = 4,
 }: RelatedServicesProps) {
   return (
     <section className="bg-white py-82 rounded-2xl">
       <div className="container">
         <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
 
-        <div className="mt-52 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 lg:gap-6 3xl:gap-7.5">
+        <div className={`mt-52 grid grid-cols-1 sm:grid-cols-2 ${columns === 3 ? "lg:grid-cols-3" : "xl:grid-cols-4"} gap-4 lg:gap-6 3xl:gap-7.5`}>
           {data.data.map((item, i) => (
             <Link
               key={i}

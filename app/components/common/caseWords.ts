@@ -34,7 +34,7 @@ export const CASE_WORDS: string[] = [
 
   // Networking and connectivity
   "IP", "IPsec", "ANSI", "TIA", "EIA", "MDF", "LC", "ICT", "Wi-Fi", "PoE", "UPOE", "GbE", "LAN", "WAN", "WLAN", "VLAN", "VXLAN", "EVPN", "VRF", "SD-WAN",
-  "SD-RED", "SD-Access", "MPLS", "BGP", "OSPF", "EIGRP", "RIP", "IS-IS", "LACP", "LLDP-MED", "IGMP", "DHCP", "DNS",
+  "SD-RED", "SD-Access", "MPLS", "DIA", "EdgeConnect", "BACnet", "BGP", "OSPF", "EIGRP", "RIP", "IS-IS", "LACP", "LLDP-MED", "IGMP", "DHCP", "DNS",
   "NAT", "ARP", "TCP", "UDP", "QUIC", "HTTPS", "SNMP", "SNTP", "STUN", "RTSP", "DSCP", "QoS", "ToS", "ACL", "MAC", "ISE",
   "MACsec", "RadSec", "RADIUS", "SSID", "BSSID", "PPSK", "MIMO", "MU-MIMO", "OFDMA", "DFS", "WPA3", "LTE", "RF", "VSAT", "MEO",
   "NFC", "RFID", "BLE", "GPS", "LoRaWAN", "IoT", "SFP", "SFP+", "QSFP+", "QSFP-DD", "RJ-45", "UTP", "SDI", "DVI", "CWDM", "OTDR",
@@ -44,7 +44,7 @@ export const CASE_WORDS: string[] = [
 
   // Unified communications
   "VoIP", "PBX", "SIP", "SRTP", "PSTN", "ISDN", "EuroISDN", "BRI", "PRI", "FXO", "FXS", "DECT", "IVR", "ACD", "SMS", "SBC",
-  "UC", "MTRoW", "BroadWorks", "BroadSoft", "GoToMeeting", "GoToRoom", "BlueJeans", "RingCentral", "CXone",
+  "UC", "MTRoW", "BroadWorks", "BroadSoft", "GoToMeeting", "GoToRoom", "BlueJeans", "RingCentral", "CXone", "AudioCodes",
   "DingTalk", "WeLink", "VooV", "WhatsApp", "iLBC", "RDP", "PCMU", "PCMA", "AMR-WB", "AMR-NB", "DND", "DSS", "KEM",
   "VVX", "RoomMate",
 
@@ -59,7 +59,7 @@ export const CASE_WORDS: string[] = [
   "NAS", "SAN", "DAS", "QNAP", "NetApp", "RAID", "SSD", "HDD", "NVMe", "PCIe", "SATA", "iSCSI", "NFS", "eMMC", "ECC", "RAM", "DRAM", "CPU", "vCPU", "GPU",
   "NPU", "IOPS", "NTFS", "OS", "VM", "VMware", "VDI", "AVD", "SCVMM", "vSphere", "ESXi", "Hyper-V", "XenServer", "AHV", "AWS", "vWAN",
   "ExpressRoute", "SQL", "MySQL", "MariaDB", "SAP", "HANA", "RHEL", "CentOS", "SDK", "API", "UI", "URL", "XML",
-  "PDF", "cPanel", "IMAP", "PST", "SoC", "IBM", "AMD", "HP", "LG", "USB", "USB-A", "USB-B", "USB-C", "Type-A", "Type-B",
+  "PDF", "cPanel", "IMAP", "PST", "SoC", "IBM", "AMD", "HP", "HPE", "WMS", "PCI", "LG", "USB", "USB-A", "USB-B", "USB-C", "Type-A", "Type-B",
   "Type-C", "PnP", "GB", "TB", "MB", "SIM", "TOPS", "ARM", "VPS",
 
   // Units (letters only; numbers stay with them: "5 GHz", "48 dB")
@@ -116,6 +116,7 @@ export const NAME_WORDS: string[] = [
   "Honeywell", "Genetec", "Avigilon", "Kramer", "Epson", "Dell", "Dell Technologies", "Hewlett Packard Enterprise", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom", "Chromebook",
   "Hubware", "Mali", "Etisalat", "Facebook", "Instagram", "Canva", "Bluetooth", "Cortex", "Dante",
   "Dropbox", "Zimbra", "Zoho", "Zoho Mail", "Plesk", "Gmail", "Google Workspace", "Exchange Online", "Sony", "Polywall", "Panoptec",
+  "Ribbon", "Oracle", // SBC brands; "ribbon" as an ordinary word is lowercase, so the exact match leaves it alone
 
   // Product names made of everyday words, kept as whole phrases only ("Plan Teams calling", "Get a Cyber Protect
   // Cloud proposal"); the single words stay ordinary

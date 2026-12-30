@@ -4,8 +4,12 @@ import type { EnvPageContent } from "../types";
 // Generated from the CCTV handoff page commercial-building-cctv-surveillance-system.html
 export const data: EnvPageContent = {
   slug: "/commercial-building-cctv-surveillance-system",
+
   bannerOverlayHideFrom: 1700, // no fade over the banner photo from 1700px up
   contentWidth3xl: "57",
+  // bannerOverlayHideFrom: 1700,
+  bannerMobileImageHeight: 340,
+  bannerMobileImagePosition: "70% 30%", // keeps the ceiling camera in view
   banner: {
     crumbs: [
       {
@@ -721,6 +725,7 @@ export const data: EnvPageContent = {
     text: "Our SIRA-approved engineers can assist. We’ll review your building and recommend a system for every floor and car park.",
     image:
       "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-hero-new.jpg",
+    hideMobileImage: true,
     steps: [
       {
         title: "Tell us about your building",

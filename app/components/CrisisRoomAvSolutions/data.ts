@@ -88,7 +88,8 @@ const overviewData: ITArchitectureData = {
   tag: "Overview",
   heading: "Connect. Monitor. \n Respond.",
   highlightLast: 1,
-  subhead: "A crisis room is where scattered information becomes one shared picture, and that picture becomes a decision.",
+  subhead:
+    "A crisis room is where scattered information becomes one shared picture, and that picture becomes a decision. GS IT designs crisis room management solutions for organizations in Dubai and the UAE that need to see an incident, agree a response and act quickly.",
   // Photo, four cards, photo (common GridwithImageCard)
   items: [
     {
@@ -256,7 +257,7 @@ const partnersData: PartnerGroupsData = {
   heading: "Proven Platforms. \n Certified Hands.",
   highlightLast: 2,
   subhead:
-    "We specify from brands built for always-on rooms, chosen for your incidents and your existing systems, and installed by engineers trained on them.",
+    "We specify from brands built for always-on rooms, chosen for your incidents and your existing systems, and installed by our certified AV engineers.",
   groups: [
     {
       title: "Video Walls & Wall Control",
@@ -402,7 +403,7 @@ const whyData: WhyDataType = {
     { title: "Programming Kept In House", description: "Our engineers write and test your control code." },
     { title: "Drilled Before Sign-Off", description: "Your team runs a live scenario before we close." },
     { title: "Built to Expand", description: "Spare capacity to add screens and sources later." },
-    { title: "AVIXA-Certified AV Engineers", description: "CTS and ANP certified specialists on our AV team." },
+    { title: "AVIXA-Certified AV Engineers", description: "CTS and ANP certified specialists on our AV team.", links: [{ text: "AV team", href: "/audio-video-solutions" }] },
   ],
 };
 
@@ -561,6 +562,10 @@ const faqData: FaqGroupsData = {
           question: "What systems are included in a crisis room?",
           answer:
             "Typically a video wall and processor, operator displays, cameras, microphones and speakers, video conferencing, a touch panel control system, and links to your existing monitoring and communication systems.",
+          links: [
+            { text: "video wall", href: "/video-wall-solutions" },
+            { text: "touch panel control system", href: "/av-control-room-automation" },
+          ],
         },
         {
           question: "How does a crisis room improve decision-making?",

@@ -18,7 +18,7 @@ import type { CyberSolutionPage } from "../types";
 const Index = ({ page }: { page: CyberSolutionPage }) => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
-    <Hero page={page} />
+    <Hero page={page} mobileImageHeight={340} mobileImagePosition="center 40%" />
     <TypeTabsSection s={section(page, 0, "typeTabs")} /> {/* #types */}
     <SideCardsSection s={section(page, 1, "sideCards")} /> {/* #included */}
     <FactorRowsSection s={section(page, 2, "factorRows")} /> {/* #buyer-checklist */}

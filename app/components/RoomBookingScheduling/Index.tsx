@@ -8,6 +8,7 @@ import Rollout from "@/app/components/common/Numbox/NumberBox";
 import WhyChooseUs from "@/app/components/common/WhyChooseUsSection";
 import Testimonials from "@/app/components/common/Testimonials";
 import TechPartners from "@/app/components/common/PartnersSlider";
+import RelatedServicesSection from "@/app/components/common/AvSections/RelatedServicesSection";
 import FooterCta from "@/app/components/common/Banner/FooterCta";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 
@@ -22,6 +23,7 @@ import {
   whyChooseUsData,
   partnersHeaderData,
   partnerslogoData,
+  relatedServicesData,
   recomData,
   faqHeaderData,
 } from "./data";
@@ -34,6 +36,8 @@ const Index = () => {
         padding=""
         descstyle="max-w-[58ch]"
         classpointdes="lg:w-[185px] 3xl:w-[201px]"
+        mobileImageHeight={340}
+        mobileImagePosition="right 15%"
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={overviewData} variant={"defaultBorder"} subtitleClass="" cardType="two" />
@@ -50,8 +54,10 @@ const Index = () => {
       <WhyChooseUs data={whyChooseUsData} variant={"subtitle"} subtitleClass="max-w-full" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={partnersHeaderData} variant={"default"} logo={partnerslogoData} />
-      <FooterCta data={recomData} descclass="max-w-[65ch]" />
+      <RelatedServicesSection data={relatedServicesData} variant={"defaultBorder"} subtitleClass="lg:max-w-[38ch] xl:max-w-[54ch]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} />
+      <FooterCta data={recomData} descclass="max-w-[65ch]" mobileImageHeight={340} mobileImagePosition="center 10%" />
+      
     </>
   );
 };

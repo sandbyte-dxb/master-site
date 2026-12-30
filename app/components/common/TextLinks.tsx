@@ -55,3 +55,9 @@ export function Linked({ value, className = linkCls, boldClassName = boldCls }: 
   out.push(<Fragment key="end">{rest}</Fragment>);
   return <>{out}</>;
 }
+
+// A section intro with linked phrases, for SectionHeader's subheadNode. Without links it returns undefined, so the
+// intro renders exactly as before.
+export function linkedSubhead(subhead: string | undefined, links: TextWithLinks["links"]): ReactNode {
+  return subhead && links?.length ? <Linked value={{ text: subhead, links }} /> : undefined;
+}

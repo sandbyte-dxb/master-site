@@ -137,7 +137,7 @@ export const page: MicrosoftPageData = {
             points: [
               "Home page with news, events and quick links",
               "Department and policy sites",
-              "Available in the Teams app through Viva Connections",
+              "Available inside Microsoft Teams through the SharePoint app",
               "Branded to your company"
             ],
             licence: {
@@ -163,7 +163,7 @@ export const page: MicrosoftPageData = {
             ],
             licence: {
               label: "Licensing",
-              text: "Advanced labeling may need Microsoft 365 E5 or an add-on."
+              text: "Retention and sensitivity labels need Business Premium or Microsoft 365 E3. Automatic labeling needs E5 or an add-on."
             },
             enquire: {
               text: "Ask about it",

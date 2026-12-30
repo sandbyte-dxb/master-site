@@ -1,11 +1,11 @@
 {
   "bannerData": {
-    "tag": "Home Cinemas AV · Dubai",
+    "tag": "Home Cinema AV · Dubai",
     "heading": "Home Cinema Solutions in Dubai \n Powered by Expert AV Design",
     "highlightLast": 5,
-    "description": "Custom AV design, Dolby Atmos audio and 4K/8K visuals installed and calibrated by GS IT's in-house engineers, backed by {years}+ years of experience.",
+    "description": "Custom home theater design, Dolby Atmos audio and 4K/8K visuals, installed and calibrated by GS IT's in-house engineers, backed by {years}+ years of experience.",
     "backgroundImage": "/assets/images/home-cinema-solutions/home-cinema-solution-banner.jpeg",
-    "backgroundImageAlt": "Living room home cinema with a wall-mounted TV and in-ceiling speakers",
+    "backgroundImageAlt": "Living room home cinema with a large wall-mounted TV on a media unit, sofas and cove ceiling lighting",
     "mobbanner": "/assets/images/home-cinema-solutions/mob-banner1.jpeg",
     "buttons": [
       {
@@ -37,9 +37,9 @@
     "tag": "What We Install",
     "heading": "Complete \n Home Cinema Solutions",
     "highlightLast": 3,
-    "subhead": "Create the right visual experience with displays, projectors, and screens chosen to suit your room, viewing distance, lighting, and preferences.",
+    "subhead": "GS IT designs and installs complete home theater systems for villas and apartments in Dubai and across the UAE, covering visuals, audio, AV processing, streaming, control and cabling.",
     "image": "/assets/images/home-cinema-solutions/what-we-install.jpeg",
-    "imageAlt": "Dedicated home cinema room with a projection screen, leather recliner seating and ambient lighting",
+    "imageAlt": "Dedicated home cinema room with a wide projection screen, deep fabric sofas, curtains and warm lighting",
     "items": [
       {
         "icon": "Projector",
@@ -103,7 +103,7 @@
       {
         "icon": "AudioWaveform",
         "title": "Active Acoustic Room Correction",
-        "description": "Get clearer, more balanced sound with smart calibration that adjusts the audio to suit your room and helps reduce echoes and reflections.",
+        "description": "Get clearer, more balanced sound with calibration that tunes the audio to your room, working alongside acoustic treatment that reduces echoes and reflections.",
         "featured": false,
         "href": ""
       },
@@ -129,7 +129,7 @@
     "highlightLast": 4,
     "subhead": "Enjoy better sound, clearer visuals, effortless control, and greater comfort with a professionally designed and installed home cinema.",
     "image": "/assets/images/home-cinema-solutions/benefits.jpeg",
-    "imageAlt": "Home cinema with tiered recliner seating facing a large projection screen",
+    "imageAlt": "Screening room with rows of armchairs facing a large projection screen",
     "leftItems": [
       {
         "title": "Immersive\nCinematic Experience",
@@ -140,8 +140,8 @@
         "description": "A well-planned setup makes it easier to adopt newer formats and equipment later."
       },
       {
-        "title": "Fewer\nUnexpected Interruptions",
-        "description": "Smart monitoring helps identify potential issues early, keeping your entertainment sessions running smoothly."
+        "title": "Reliable\nEveryday Performance",
+        "description": "Proper cabling, ventilation and calibration help your system run consistently from one movie night to the next."
       }
     ],
     "rightItems": [
@@ -180,7 +180,7 @@
       },
       {
         "title": "Precision AV Calibration",
-        "description": "Our specialists fine tune your audio and visual systems to achieve clear sound, accurate picture quality, and consistent performance."
+        "description": "Our specialists fine-tune your audio and visual systems to achieve clear sound, accurate picture quality, and consistent performance."
       },
       {
         "title": "Premium AV Solutions",
@@ -233,7 +233,7 @@
     "highlightLast": 6,
     "description": "Talk to our experts about your ideal home cinema setup.",
     "cta": "Book a consultation",
-    "ctaHref": "mailto:hello@gs-it.ae"
+    "ctaHref": "/contact-it-services-dubai"
   },
   "faqHeaderData": {
     "tag": "FAQs",
@@ -242,7 +242,8 @@
     "faqData": [
       {
         "question": "What is a home cinema solution?",
-        "answer": "A home cinema combines high-quality displays, immersive audio, AV equipment, smart controls, and acoustic treatment. GS IT designs complete home cinema solutions for an engaging entertainment experience at home."
+        "answer": "A home cinema combines high-quality displays, immersive audio, AV equipment, smart controls, and acoustic treatment. GS IT designs complete home cinema solutions for an engaging entertainment experience at home.",
+        "links": [{ "text": "AV equipment", "href": "/audio-video-solutions" }]
       },
       {
         "question": "What equipment is needed for a home cinema?",
@@ -262,11 +263,13 @@
       },
       {
         "question": "Can a home cinema be connected to a smart home system?",
-        "answer": "Yes, GS IT can integrate your home cinema with smart lighting, temperature controls, and other devices. A single interface, mobile application, or voice assistant can simplify everyday system management."
+        "answer": "Yes, GS IT can integrate your home cinema with smart lighting, temperature controls, and other devices. A single interface, mobile application, or voice assistant can simplify everyday system management.",
+        "links": [{ "text": "smart lighting", "href": "/av-control-room-automation" }]
       },
       {
         "question": "How can I improve the acoustics of my home cinema?",
-        "answer": "GS IT uses acoustic panels and soundproofing solutions to reduce echoes and external noise. Our specialists assess the room and recommend treatments that improve clarity, balance, and overall sound quality."
+        "answer": "GS IT uses acoustic panels and soundproofing solutions to reduce echoes and external noise. Our specialists assess the room and recommend treatments that improve clarity, balance, and overall sound quality.",
+        "links": [{ "text": "acoustic panels", "href": "/room-acoustics-sound-masking-solutions" }]
       },
       {
         "question": "Can I stream movies and other content through my home cinema?",

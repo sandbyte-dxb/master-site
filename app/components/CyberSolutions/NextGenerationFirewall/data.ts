@@ -412,7 +412,7 @@ export const data: CyberSolutionContent = {
             { title: "VPN Solutions", text: "Secure remote access for staff", href: "/secure-remote-access-dubai" },
             { title: "Endpoint Security", text: "Protection on every PC and laptop", href: "/endpoint-security" },
             { title: "SOC as a Service", text: "Monitoring and threat detection", href: "/soc-as-a-service" },
-            { title: "Switching & Routing", text: "The network behind the firewall", href: "/switching-routing" },
+            { title: "Switching & Routing", text: "The network behind the firewall", href: "/switching-and-routing-solutions" },
             { title: "Network Solutions", text: "Design and build of business networks", href: "/network-solutions" },
           ],
         },
@@ -444,7 +444,7 @@ export const data: CyberSolutionContent = {
           dim: "",
           text: ["GS IT also has specialists in switching and routing, structured cabling and Wi-Fi, which helps the firewall fit your network."],
           links: [
-            { text: "switching and routing", href: "/switching-routing" },
+            { text: "switching and routing", href: "/switching-and-routing-solutions" },
             { text: "structured cabling", href: "/structured-cabling-company" },
             { text: "Wi-Fi", href: "/wifi-solutions" },
           ],

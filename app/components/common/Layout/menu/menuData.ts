@@ -192,7 +192,7 @@ export const solutionsMenu = {
         {
           label: "Surveillance",
           items: [
-            { label: "CCTV Installation", href: "/cctv-installation-and-maintenance" },
+            { label: "CCTV Installation", href: "/cctv-solutions" },
             { label: "SIRA CCTV Solutions", href: "/sira-approved-cctv-company-dubai" },
             { label: "AI Video Analytics & ANPR", href: "/ai-video-analytics-anpr" },
             { label: "CCTV AMC", href: "/cctv-amc-services-dubai" },
@@ -220,8 +220,8 @@ export const solutionsMenu = {
           label: "Network & Connectivity",
           items: [
             { label: "Structured Cabling", href: "/structured-cabling-company" },
-            { label: "Switching & Routing", href: "/switching-routing" },
-            { label: "Business & Managed Wi-Fi", href: "/managed-wi-fi-solutions" },
+            { label: "Switching & Routing", href: "/switching-and-routing-solutions" },
+            { label: "Business & Managed Wi-Fi", href: "/managed-wifi-solutions-dubai" },
             { label: "SD-WAN & Branch Connectivity", href: "/sd-wan-branch-connectivity-dubai" },
             { label: "IoT Solutions" },
           ],
@@ -264,7 +264,7 @@ export const solutionsMenu = {
             { label: "On-Call IT Support", href: "/oncall-it-support-dubai" },
             { label: "24/7 IT Monitoring (NOC)" },
             { label: "IT Outsourcing" },
-            { label: "Resident & On-Site Engineers", href: "/resident-onsite-engineers-dubai" },
+            { label: "Resident & On-Site Engineers", href: "/resident-it-engineer-amc" },
           ],
         },
         {
@@ -363,7 +363,7 @@ export const productsMenu = {
         types: [
           {
             label: "Network Switches",
-            href: "/switching-routing",
+            href: "/switching-and-routing-solutions",
             description: "Enable uninterrupted communication between devices by efficiently directing data traffic within a network.",
             brands: [
               { label: "Cisco", href: "/cisco-network-switches" },
@@ -387,7 +387,7 @@ export const productsMenu = {
           },
           {
             label: "Network Routers",
-            href: "/switching-routing",
+            href: "/switching-and-routing-solutions",
             description: "Direct internet traffic between networks while prioritizing security and performance of connected devices.",
             brands: [
               { label: "Cisco", href: "/cisco-network-routers" },
@@ -523,7 +523,7 @@ export const productsMenu = {
         types: [
           {
             label: "CCTV Cameras",
-            href: "/cctv-installation-and-maintenance",
+            href: "/cctv-solutions",
             description: "IP cameras and recorders for offices, sites and buildings.",
             brands: [],
           },
@@ -625,7 +625,7 @@ export const partnersMenu = {
         label: "Meeting rooms & displays",
         items: [
           { label: "Yealink", href: "/yealink-partner-dubai" },
-          { label: "Logitech", href: "/logitech-meeting-room-devices" },
+          { label: "Logitech", href: "/logitech-partner-dubai" },
           { label: "HP Poly", href: "/poly-partner-dubai" },
           { label: "Barco", href: "/barco-partner-dubai" },
           { label: "Crestron", href: "/crestron-partner-dubai" },

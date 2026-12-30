@@ -86,6 +86,7 @@ export const crowdstrikePartnerDubai: SecurityPartnerContent = {
           {
             title: "Falcon Enterprise",
             text: "Unified endpoint security with real-time detection and response and threat hunting.",
+            links: [{ text: "endpoint security", href: "/endpoint-security" }],
           },
           { title: "Falcon Flex", text: "Access to the wider Falcon portfolio, with modules you can swap annually." },
         ],

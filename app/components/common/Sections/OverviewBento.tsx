@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import CustomButton from "@/app/components/common/CustomButton";
 import HashButton from "@/app/components/common/HashButton";
-import { Linked } from "@/app/components/common/TextLinks";
+import { Linked, linkedSubhead, type TextWithLinks } from "@/app/components/common/TextLinks";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import LucideIcon from "@/app/components/common/LucideIcon";
 
@@ -31,7 +31,7 @@ export interface BentoTile {
   textAfterList?: boolean; // the text follows the ticked list, e.g. "If you answered yes…" under a quick check
   href?: string; // the whole tile links here (its title is the link), e.g. "Your Industry" → the enquiry form
   hideUrl?: boolean; // optional, same-page href ("#…"): a button instead of a link, so no address shows on hover
-  link?: { text: string; href: string }; // text link with an arrow under the list, e.g. "Compare SD-WAN platforms"
+  link?: { text: string; href: string; hideUrl?: boolean; shortText?: string }; // text link with an arrow under the list, e.g. "Compare SD-WAN platforms"; on a dark tile it shows as a white button; shortText (optional, dark tile): shorter label shown only when the full one would wrap; hideUrl (optional): same-page "#…" target as a button, no address on hover
   risk?: boolean; // optional (light tiles): red "Risk 01" tag and red outlined icon, like the risk cards (device encryption)
 }
 
@@ -40,6 +40,7 @@ export interface BentoData {
   heading: string;
   highlightLast: number;
   subhead: string;
+  subheadLinks?: TextWithLinks["links"]; // optional: phrases in the intro that link to another page
   data: BentoTile[];
   // "four": four tiles, the first spanning two rows and the last two columns (e.g. Synology partner page)
   // "five": five tiles, the first spanning two rows beside a 2×2 grid (e.g. AV consulting page)
@@ -63,7 +64,7 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
   return (
     <section className="bg-white py-82 rounded-2xl">
       <div className="container">
-        <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
+        <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} subheadNode={linkedSubhead(data.subhead, data.subheadLinks)} />
 
         <div
           className={`mt-52 grid gap-3 ${
@@ -209,15 +210,36 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
                       ))}
                     </ul>
                   )}
-                  {tile.link && (
-                    <Link
+                  {tile.link && isDark && (
+                    <CustomButton
+                      text={tile.link.text}
+                      shortText={tile.link.shortText}
                       href={tile.link.href}
-                      className={`group/more inline-flex items-center gap-1.5 self-start pt-1.5 text-[15px] font-medium hover:underline ${isDark ? "text-white" : "text-primary"}`}
-                    >
-                      {tile.link.text}
-                      <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
-                    </Link>
+                      hideUrl={tile.link.hideUrl}
+                      icon="/assets/images/icons/fullarrow.svg"
+                      bgButton="bg-white"
+                      dark={false}
+                      className="mt-4 self-start"
+                    />
                   )}
+                  {tile.link && !isDark && (() => {
+                    const linkCls = "group/more inline-flex items-center gap-1.5 self-start pt-1.5 text-[15px] font-medium hover:underline text-primary";
+                    const linkContent = (
+                      <>
+                        {tile.link.text}
+                        <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
+                      </>
+                    );
+                    return tile.link.hideUrl && tile.link.href.startsWith("#") ? (
+                      <HashButton href={tile.link.href} className={linkCls}>
+                        {linkContent}
+                      </HashButton>
+                    ) : (
+                      <Link href={tile.link.href} className={linkCls}>
+                        {linkContent}
+                      </Link>
+                    );
+                  })()}
                   {tile.textAfterList && paragraphs}
                   {tile.chips && (
                     <div className="flex flex-wrap gap-1.5">

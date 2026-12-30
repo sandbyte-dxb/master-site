@@ -1,11 +1,13 @@
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import SvgIcon from "@/app/components/common/Sections/SvgIcon";
+import { linkedSubhead, type TextWithLinks } from "@/app/components/common/TextLinks";
 
 export interface SeriesCompareData {
   tag: string;
   heading: string;
   highlightLast: number;
   subhead: string;
+  subheadLinks?: TextWithLinks["links"]; // optional: phrases in the intro that link to another page
   columns: string[]; // header labels; the first column holds the series names
   rows: string[][];
   notes: { icon: string; title: string; text: string }[]; // buying notes under the table
@@ -18,7 +20,7 @@ export default function SeriesCompare({ data }: { data: SeriesCompareData }) {
   return (
     <section className="rounded-2xl bg-white py-82">
       <div className="container">
-        <SectionHeader data={data} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
+        <SectionHeader data={data} variant="defaultBorder" subtitleClass="max-w-[52ch]" subheadNode={linkedSubhead(data.subhead, data.subheadLinks)} />
 
         {/* The table scrolls sideways on narrow screens instead of squashing the columns */}
         <div className="mt-52 overflow-x-auto rounded-2xl border border-[#e3e8f0]">

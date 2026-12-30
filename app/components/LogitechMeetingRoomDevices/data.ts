@@ -34,6 +34,7 @@ export const overviewData = {
   highlightLast: 2,
   subhead:
     "Logitech makes video bars, conference cameras, touch controllers and scheduling panels for meeting rooms of different sizes.",
+  subheadLinks: [{ text: "meeting rooms", href: "/meeting-room-solutions" }],
   data: [
     {
       variant: "photo",

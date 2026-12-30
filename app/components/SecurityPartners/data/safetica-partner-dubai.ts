@@ -42,6 +42,7 @@ export const safeticaPartnerDubai: SecurityPartnerContent = {
         text: [
           "Safetica has focused on data loss prevention and insider risk since 2007. It is designed for organizations without a large security department.",
         ],
+        links: [{ text: "data loss prevention", href: "/dlp-solutions" }],
       },
       {
         variant: "light",

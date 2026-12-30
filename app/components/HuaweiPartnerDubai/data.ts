@@ -38,6 +38,7 @@ export const whyHuaweiData: BentoData = {
   heading: "Network, data and meeting room,\n from one portfolio",
   highlightLast: 3,
   subhead: "Every extra vendor adds a gap between products and another number to call when something breaks. Huawei covers your network, your data and your meeting rooms from one range, at enterprise and small-office scale.",
+  subheadLinks: [{ text: "network", href: "/network-solutions" }],
   data: [
     {
       variant: "light",

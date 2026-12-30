@@ -1087,7 +1087,7 @@ export const faqHeaderData = {
       question: "How long does a video conferencing installation take?",
       answer:
         "Most single-room installations complete within one business day. Multi-room projects are phased to avoid operational disruption. GS IT schedules cabling and installation work around your business hours where needed, including evening slots for sensitive environments.",
-      links: [{ text: "cabling and installation work", href: "/av-installation-integration" }],
+      links: [{ text: "cabling and installation work", href: "/av-installation-and-integration" }],
     },
     {
       question:
@@ -1106,7 +1106,7 @@ export const faqHeaderData = {
         "Can GS IT set up video conferencing in a room that another company originally installed?",
       answer:
         "Yes. GS IT conducts a technical audit of the existing installation, documents all audio video conferencing systems and configuration and identifies what is reusable versus what requires replacement. Remediation costs and scope are presented before GS IT assumes ongoing responsibility for the system.",
-      links: [{ text: "technical audit of the existing installation", href: "/av-consulting-design" }],
+      links: [{ text: "technical audit of the existing installation", href: "/av-design-and-consulting" }],
     },
     {
       question:

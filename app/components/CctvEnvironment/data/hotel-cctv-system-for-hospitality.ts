@@ -5,6 +5,8 @@ import type { EnvPageContent } from "../types";
 export const data: EnvPageContent = {
   slug: "/hotel-cctv-system-for-hospitality",
   bannerOverlayHideFrom: 1450, // no fade over the banner photo from 1400px up
+  bannerMobileImageHeight: 340,
+  bannerMobileImagePosition: "70% 18%", // keeps the wall camera in view
   banner: {
     crumbs: [
       {
@@ -28,7 +30,7 @@ export const data: EnvPageContent = {
     backgroundImage:
       "/assets/images/cctv-hotel/hotel-cctv-system-dubai-hero.webp",
     mobbanner:
-      "/assets/images/cctv-hotel/mob-hotel-cctv-system-dubai-hero.webp",
+      "/assets/images/cctv-hotel/mob-hotel-cctv-reception-banner.jpg",
     backgroundImageAlt:
       "Hotel reception desk in a bright lobby with a dome security camera on the wall",
     buttons: [
@@ -684,6 +686,9 @@ export const data: EnvPageContent = {
     highlightLast: 3,
     text: "Talk to our hospitality CCTV team. We’ll review your property and recommend a SIRA-ready system that protects guests without intruding.",
     image: "/assets/images/cctv-hotel/hotel-cctv-system-dubai-cta-banner.webp",
+    mobileImage: "/assets/images/cctv-hotel/mob-hotel-cctv-cta-banner.jpg",
+    mobileImageHeight: 340,
+    mobileImagePosition: "right top", // keeps the wall camera in view
     steps: [
       {
         title: "Tell us about your hotel",

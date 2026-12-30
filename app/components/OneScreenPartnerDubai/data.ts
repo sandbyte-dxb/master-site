@@ -213,6 +213,7 @@ export const faqHeaderData = {
       question: "Is GS IT a OneScreen partner in Dubai?",
       answer:
         "Yes. GS IT is a OneScreen partner in Dubai and supplies OneScreen touchscreens and LED video walls to clients across the UAE. Our team also installs and configures them.",
+      links: [{ text: "touchscreens", href: "/interactive-display-solutions" }, { text: "LED video walls", href: "/video-wall-solutions" }],
     },
     {
       question: "Can OneScreen LED walls be bought on subscription?",

@@ -31,6 +31,7 @@ export const overviewData = {
   highlightLast: 5,
   subhead:
     "Biamp is a professional audio brand. Its processors, microphones, loudspeakers and paging run on one platform, so every room in your building sounds the same and is managed the same way.",
+  subheadLinks: [{ text: "professional audio", href: "/professional-audio-pa-systems" }],
   data: [
     {
       variant: "photo",

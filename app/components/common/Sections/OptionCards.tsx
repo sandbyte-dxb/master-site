@@ -7,7 +7,8 @@ import PlanCompareTable, { PlanCompareRows } from "@/app/components/common/Secti
 import Cta from "@/app/components/common/Cta";
 
 // hideUrl: optional, same-page href ("#…") as a button, so no address shows on hover (see CustomButton)
-type Button = { text: string; icon: string; bgButton: string; dark: boolean; href: string; hideUrl?: boolean };
+// shortText, className: optional, for the first button of a compare table (in the note box): shorter label for narrow screens, extra classes
+type Button = { text: string; shortText?: string; icon: string; bgButton: string; dark: boolean; href: string; hideUrl?: boolean; className?: string };
 
 export interface OptionCard {
   kicker: string;
@@ -202,7 +203,8 @@ export default function OptionCards({ data, variant, subtitleClass, id }: Props)
                 <Cta
                   items={{ description: table.note, button: buttons?.[0]?.text ?? "", href: buttons?.[0]?.href, background: "bg-[#F5F9FC]" }}
                   classcta="mt-6 md:mt-8"
-                  buttonClass="!w-fit shrink-0 whitespace-nowrap"
+                  buttonClass={`!w-fit shrink-0 whitespace-nowrap ${buttons?.[0]?.className ?? ""}`}
+                  shortText={buttons?.[0]?.shortText}
                   hideUrl={buttons?.[0]?.hideUrl}
                 />
               )}

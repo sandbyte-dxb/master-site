@@ -243,7 +243,7 @@ export const page: MicrosoftPageData = {
         heading: "Pre-staged,\nthen switched in one window",
         highlightLast: 5,
         subhead:
-          "The bulk of the data moves before the switch. The cutover window covers the domain move and a final sync. Smaller tenants can move in a single event; larger ones move in phases.",
+          "Mailboxes are copied before the switch, and OneDrive moves are scheduled around your working day. The cutover window covers the domain move and a final mail sync. Smaller tenants can move in a single event; larger ones move in phases.",
         data: [
           {
             title: "Discover",
@@ -255,7 +255,7 @@ export const page: MicrosoftPageData = {
           },
           {
             title: "Pre-stage",
-            text: "Mailboxes and files copied in the background.",
+            text: "Mailboxes copied in the background, and file moves scheduled by user or team.",
           },
           {
             title: "Cut over",
@@ -389,12 +389,12 @@ export const page: MicrosoftPageData = {
       {
         question: "How does the domain move work?",
         answer:
-          "An email domain can only belong to one tenant at a time. It is removed from the source tenant and added to the target during a planned cutover window, outside working hours. Mail sent during the switch can be delayed, so we plan the window outside working hours and check mail flow as soon as the domain is live in the target tenant.",
+          "An email domain can only belong to one tenant at a time. It is removed from the source tenant and added to the target during a planned cutover window, outside working hours. Mail sent during the switch can be delayed, so we check mail flow as soon as the domain is live in the target tenant.",
       },
       {
         question: "How long does a tenant-to-tenant migration take?",
         answer:
-          "Planning takes most of the time. Data pre-stages in the background over days or weeks, depending on volume. The cutover itself usually fits into one evening or weekend.",
+          "Planning takes most of the time. Mailboxes copy in the background over days or weeks, depending on volume, and file moves are scheduled around your teams. The cutover itself usually fits into one evening or weekend.",
       },
       {
         question: "Will users need to set up their devices again?",
@@ -405,7 +405,7 @@ export const page: MicrosoftPageData = {
         question:
           "Can our users keep working during a tenant-to-tenant migration?",
         answer:
-          "Yes. Mailboxes and files are copied in the background while people keep working in the source tenant. Users are only affected during the planned cutover window, which runs outside working hours, and we guide them through signing in to their new accounts afterwards.",
+          "Yes, with short planned interruptions. Mailboxes are copied in the background while people keep working. Each user's OneDrive is read-only for a short time while it moves, so we schedule this outside working hours where possible. The final switch also runs outside working hours, and we guide users through signing in to their new accounts afterwards.",
       },
     ],
   },

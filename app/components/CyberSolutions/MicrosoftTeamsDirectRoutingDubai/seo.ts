@@ -16,7 +16,10 @@ const URL = canonicalUrl(PATH);
 const TITLE = "Microsoft Teams Direct Routing & SBC in Dubai | GS IT";
 const DESCRIPTION =
   "Turn Microsoft Teams into your business phone system with Direct Routing over e& and du. Certified SBC deployment by GS IT in Dubai. Talk to our team.";
-const OG_DESCRIPTION = "Direct Routing over e& and du through Microsoft-certified SBCs, deployed and supported by GS IT in Dubai.";
+// OG and Twitter have their own title and description (SEO sheet, Updates row 4911)
+const OG_TITLE = "Teams Direct Routing in Dubai: Call on e& and du from Teams";
+const OG_DESCRIPTION =
+  "Make and take business calls in Microsoft Teams over e& or du lines. See how GS IT deploys certified SBCs and supports Direct Routing in Dubai.";
 // The page keeps its own share image (same photo as the banner, cut to 1200 x 630); its size and type are read from the file
 const OG_IMAGE = "/assets/images/teams-direct-routing/teams-direct-routing-og.jpg";
 
@@ -31,15 +34,16 @@ export async function teamsDirectRoutingMetadata(): Promise<Metadata> {
     openGraph: {
       type: "website",
       siteName: "GS IT",
-      locale: "en_AE",
+      locale: "en_US",
       url: URL,
-      title: TITLE,
+      title: OG_TITLE,
       description: OG_DESCRIPTION,
       images: image ? [image] : undefined,
     },
     twitter: {
       card: "summary_large_image",
-      title: TITLE,
+      site: "@gsituae",
+      title: OG_TITLE,
       description: OG_DESCRIPTION,
       images: image ? [{ url: image.url, alt: image.alt }] : undefined,
     },

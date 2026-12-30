@@ -172,7 +172,7 @@ export const page: MicrosoftPageContent = {
             title: "Windows 365 Reserve",
             lead: "A standby Cloud PC for when a laptop fails, is stolen or is hit by ransomware.",
             points: [
-              "Pre-configured Cloud PC ready when needed",
+              "Pre-configured Cloud PC for emergencies, with licenses assigned at least seven days ahead",
               "Up to 10 days of use per user per year",
               "Works from any device, including a borrowed one",
               "Provisioning policies set up in advance"
@@ -244,7 +244,7 @@ export const page: MicrosoftPageContent = {
             {
               cells: [
                 "Region choice",
-                "Set by your billing address",
+                "Based on your billing address, not guaranteed",
                 "You choose, including UAE North"
               ]
             },
@@ -406,7 +406,7 @@ export const page: MicrosoftPageContent = {
         question: "What is the difference between Windows 365 and Azure Virtual Desktop?",
         answer: "Windows 365 gives each user a personal Cloud PC at a fixed monthly price, with Microsoft running the infrastructure. Azure Virtual Desktop shares session hosts between users and is billed by usage, which suits larger or shift-based teams. We size both against your users before you decide.",
         links: [
-          { text: "Azure Virtual Desktop", href: "/azure-cloud-solutions" }
+          { text: "Azure Virtual Desktop", href: "/desktop-as-a-service" }
         ]
       },
       {
@@ -420,7 +420,7 @@ export const page: MicrosoftPageContent = {
       },
       {
         question: "Can our Cloud PCs be hosted in the UAE?",
-        answer: "Yes, with Windows 365 Enterprise and Flex. UAE North is a supported Cloud PC region, and the provisioning policy decides where Cloud PCs are created. With Windows 365 Business, the location follows your billing address.",
+        answer: "Yes, with Windows 365 Enterprise and Flex. UAE North is a supported Cloud PC region, and the provisioning policy decides where Cloud PCs are created. With Windows 365 Business, Microsoft aims for a location near your billing address but doesn't guarantee it, so choose Enterprise or Flex if your data must stay in the UAE.",
         links: [
           { text: "UAE North", href: "/azure-cloud-solutions" }
         ]
