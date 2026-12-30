@@ -1,9 +1,17 @@
 import Index from "@/app/components/CyberSolutions/RetractableMonitor/Index";
-import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { retractableMonitor } from "@/app/components/CyberSolutions/RetractableMonitor/data";
+import {
+  retractableMonitorJsonLd,
+  retractableMonitorMetadata,
+} from "@/app/components/CyberSolutions/RetractableMonitor/seo";
 
-export const metadata = solutionMetadata(retractableMonitor);
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts)
+export const generateMetadata = retractableMonitorMetadata;
 
-const page = () => <Index />;
+const page = () => (
+  <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: retractableMonitorJsonLd() }} />
+    <Index />
+  </>
+);
 
 export default page;
