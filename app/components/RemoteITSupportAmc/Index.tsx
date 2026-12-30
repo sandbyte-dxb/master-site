@@ -39,7 +39,7 @@ import {
 // /remote-it-support-dubai: sections in the order of the handoff, built from the IT AMC page's sections and shared ones
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData} descstyle="max-w-[56ch]" sideFadeVariant="light"  hideOverlayFrom={1380}/>
+    <BannerMain bannerData={bannerData} descstyle="max-w-[56ch] md:max-w-[34ch] lg:max-w-[40ch] xl:max-w-[48ch]" darkMode darkModeDesktopOnly darkTone="#231f1e" desktopOverlay mobileImageHeight={340} mobileImagePosition="center 20%" />
     <TrustedBy TrustedbyData={trustedByData} />
     <InfoTileGrid data={overviewData} id="overview" />
 
