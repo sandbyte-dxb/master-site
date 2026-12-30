@@ -208,7 +208,7 @@
       {
         "icon": "<path d=\"M3 20V10M8 20V4M13 20v-7M18 20V8\"/>",
         "title": "Advanced Radio Management",
-        "description": "Radio behaviour can be handled by Advanced Radio Management."
+        "description": "Radio behavior can be handled by Advanced Radio Management."
       },
       {
         "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
@@ -628,8 +628,8 @@
         "answer": "The U6 Pro offers WiFi 6 with the same six spatial streams and 140 m² coverage, plus a 4.8 Gbps peak on 5 GHz."
       },
       {
-        "question": "Does GS IT handle licence and warranty renewals?",
-        "answer": "Tracking of warranty and licence dates is included in GS IT’s standard service, with reminders sent and renewals handled."
+        "question": "Does GS IT handle license and warranty renewals?",
+        "answer": "Tracking of warranty and license dates is included in GS IT’s standard service, with reminders sent and renewals handled."
       }
     ]
   },

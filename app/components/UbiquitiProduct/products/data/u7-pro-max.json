@@ -6,12 +6,12 @@
   "model": "U7 Pro Max",
   "seo": {
     "title": "Ubiquiti U7 Pro Max WiFi 7 Access Point in Dubai | GS IT",
-    "description": "With a dedicated spectral scanning engine on board, the U7 Pro Max can analyse the spectrum in real time. Supplied and configured in Dubai by GS IT.",
+    "description": "The Ubiquiti U7 Pro Max WiFi 7 access point in Dubai has a dedicated engine for real-time spectrum analysis. Supplied and configured by GS IT.",
     "imageAlt": "Ubiquiti U7 Pro Max pictured straight on"
   },
   "hero": {
     "tag": "Flagship WiFi 7 Access Point",
-    "description": "With a dedicated spectral scanning engine on board, the U7 Pro Max can analyse the spectrum in real time.",
+    "description": "With a dedicated spectral scanning engine on board, the U7 Pro Max can analyze the spectrum in real time.",
     "gallery": [
       {
         "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max-pictured-straight-on.webp",
@@ -59,7 +59,7 @@
     "about": [
       {
         "label": "Paintable Cover Option",
-        "text": "The U7 Paintable Cover can be added to colour-match the unit to its surroundings."
+        "text": "The U7 Paintable Cover can be added to color-match the unit to its surroundings."
       },
       {
         "label": "Operation Up to 50 °C",
@@ -188,7 +188,7 @@
         "text": "Polycarbonate and aluminum make up the housing."
       },
       {
-        "text": "LED colours for the system indicator are white and blue."
+        "text": "LED colors for the system indicator are white and blue."
       },
       {
         "text": "Weight comes to 680 g (1.5 lb)."
@@ -706,8 +706,8 @@
         "answer": "Version 8.2.93 or later is required."
       },
       {
-        "question": "Does GS IT track warranty and licence dates?",
-        "answer": "Under GS IT’s standard service, expiry dates for licences and warranties are monitored. You receive reminders, and GS IT completes the renewal."
+        "question": "Does GS IT track warranty and license dates?",
+        "answer": "Under GS IT’s standard service, expiry dates for licenses and warranties are monitored. You receive reminders, and GS IT completes the renewal."
       }
     ]
   },

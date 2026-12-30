@@ -71,7 +71,7 @@
     "subhead": "Five Gigabit RJ45 ports make up the front of this small, outdoor-ready switch.",
     "image": {
       "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-flex-labelled-ports-and-poe-supply-callout.webp",
-      "alt": "Flex labelled ports and PoE supply callout",
+      "alt": "Flex labeled ports and PoE supply callout",
       "width": 1400,
       "height": 572
     },
@@ -438,7 +438,7 @@
         "answer": "Weighing just 230 g, the Flex draws at most 5 W, or 51 W including PoE output."
       },
       {
-        "question": "Are licence renewals part of GS IT's service?",
+        "question": "Are license renewals part of GS IT's service?",
         "answer": "Tracking, reminders and renewals are included in our standard service. Warranty claims also go to Ubiquiti through GS IT."
       }
     ]

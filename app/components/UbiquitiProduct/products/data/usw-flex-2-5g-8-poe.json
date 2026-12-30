@@ -71,7 +71,7 @@
     "subhead": "Multi-gig PoE ports, a 10 GbE port and an SFP+ port are on the front panel.",
     "image": {
       "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-2-5g-8-poe-flex-2-5g-poe-labelled-ports-led-power-input-and-reset-button.webp",
-      "alt": "Flex 2.5G PoE labelled ports, LED, power input and reset button",
+      "alt": "Flex 2.5G PoE labeled ports, LED, power input and reset button",
       "width": 1400,
       "height": 812
     },
@@ -89,7 +89,7 @@
       {
         "icon": "<circle cx=\"5\" cy=\"12\" r=\"2\"/><circle cx=\"19\" cy=\"6\" r=\"2\"/><circle cx=\"19\" cy=\"18\" r=\"2\"/><path d=\"M7 12h4l6-6M11 12l6 6\"/>",
         "title": "10G SFP+",
-        "text": "An SFP+ port provides a 10G or 1G fibre link to the rest of the network."
+        "text": "An SFP+ port provides a 10G or 1G fiber link to the rest of the network."
       },
       {
         "icon": "<path d=\"M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0z\"/><path d=\"M12 16v5\"/>",
@@ -454,7 +454,7 @@
         "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-2-5g-8-poe-unifi-junction-utility-steel-enclosure.webp",
         "alt": "UniFi Junction Utility steel enclosure",
         "title": "Junction Utility",
-        "text": "Galvanised steel with an IP55 rating protects switches indoors or out.",
+        "text": "Galvanized steel with an IP55 rating protects switches indoors or out.",
         "enquire": true
       }
     ]

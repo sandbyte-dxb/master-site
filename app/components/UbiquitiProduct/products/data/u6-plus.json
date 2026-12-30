@@ -188,7 +188,7 @@
       {
         "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
         "title": "Site Awareness",
-        "description": "802.11k helps a device learn where neighbouring access points are."
+        "description": "802.11k helps a device learn where neighboring access points are."
       },
       {
         "icon": "<path d=\"M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0\"/><circle cx=\"16\" cy=\"6\" r=\"2\"/><circle cx=\"10\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"18\" r=\"2\"/>",
@@ -661,7 +661,7 @@
         "answer": "Release 7.3.76 or newer is required to adopt it."
       },
       {
-        "question": "Can the housing colour be changed?",
+        "question": "Can the housing color be changed?",
         "answer": "Changing the look is possible with the optional U6+ Cover."
       },
       {

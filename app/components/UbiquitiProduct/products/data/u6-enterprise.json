@@ -191,7 +191,7 @@
         "text": "Weight is 960 g (2.1 lb), or 1.1 kg (2.4 lb) with the mount."
       },
       {
-        "text": "System LED colours are white and blue."
+        "text": "System LED colors are white and blue."
       }
     ]
   },
@@ -256,7 +256,7 @@
         "items": [
           "Guest network isolation separates visitor devices from the internal LAN.",
           "PPSK allows a distinct key per user or group.",
-          "Client device isolation keeps neighbouring clients from reaching one another.",
+          "Client device isolation keeps neighboring clients from reaching one another.",
           "RADIUS over TLS (RadSec) protects authentication traffic.",
           "VLANs can be assigned dynamically by RADIUS.",
           "Throughput caps and WiFi schedules can be applied network by network.",
@@ -689,7 +689,7 @@
       },
       {
         "question": "Does GS IT remind us about warranty expiry?",
-        "answer": "Reminders before warranty and licence dates lapse are part of GS IT’s standard service, along with handling the renewals."
+        "answer": "Reminders before warranty and license dates lapse are part of GS IT’s standard service, along with handling the renewals."
       }
     ]
   },
