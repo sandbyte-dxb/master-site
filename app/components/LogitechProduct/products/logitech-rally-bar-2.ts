@@ -6,7 +6,7 @@ export const rallyBar2: LogitechProductData = {
   slug: "logitech-rally-bar-2",
   seo: {
     title: "Logitech Rally Bar 2 Dubai | Next-Generation Video Bar | GS IT",
-    description: "An all-in-one video bar for medium and large rooms with a 1-inch sensor camera, six microphones and four speakers.",
+    description: "Logitech Rally Bar 2 in Dubai from GS IT. A video bar for medium and large rooms with a 1-inch sensor camera, six microphones and four speakers.",
   },
   name: "Logitech Rally Bar 2",
   sku: "Graphite 960-001794, Off-White 960-001814",

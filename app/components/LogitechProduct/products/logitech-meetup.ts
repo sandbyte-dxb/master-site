@@ -6,7 +6,7 @@ export const meetup: LogitechProductData = {
   slug: "logitech-meetup",
   seo: {
     title: "Logitech MeetUp Dubai | All-in-One ConferenceCam | GS IT",
-    description: "A conference camera and speakerphone system in one unit for hassle-free and productive meetings in huddle and small rooms.",
+    description: "Logitech MeetUp in Dubai from GS IT. A conference camera and speakerphone in one USB unit for huddle and small meeting rooms.",
   },
   name: "Logitech MeetUp",
   sku: "960-001101",
@@ -16,23 +16,23 @@ export const meetup: LogitechProductData = {
     gallery: [
       {
         src: "/assets/images/logitech/products/logitech-meetup/gallery-1.webp",
-        alt: "Logitech MeetUp front view",
+        alt: "Logitech MeetUp from the front",
       },
       {
         src: "/assets/images/logitech/products/logitech-meetup/gallery-2.webp",
-        alt: "Logitech MeetUp front view",
+        alt: "Logitech MeetUp from the side, on its stand",
       },
       {
         src: "/assets/images/logitech/products/logitech-meetup/gallery-3.webp",
-        alt: "Logitech MeetUp front view",
+        alt: "Logitech MeetUp angled view with the camera turned",
       },
       {
         src: "/assets/images/logitech/products/logitech-meetup/gallery-4.webp",
-        alt: "Logitech MeetUp front view",
+        alt: "Back of the Logitech MeetUp with its mounting bracket",
       },
       {
         src: "/assets/images/logitech/products/logitech-meetup/gallery-5.webp",
-        alt: "Logitech MeetUp front view",
+        alt: "Logitech MeetUp front view on a table stand",
       },
     ],
     tag: "All-in-One ConferenceCam",
