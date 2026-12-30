@@ -5,7 +5,7 @@ import { MX_IMG as IMG, MX_STORE, MX_DATASHEETS as DS, mxCrumbs, mxHeroButtons, 
 export const ucBm35: LogitechProductData = {
   slug: "uc-bm35",
   seo: {
-    title: "MAXHUB UC BM35 | GS IT",
+    title: "MAXHUB UC BM35 | Bluetooth Speakerphone in Dubai | GS IT",
     description: "MAXHUB UC BM35 from GS IT in Dubai. A portable Bluetooth speakerphone with an 8-mic array, tweeter and woofer speaker, NFC pairing and up to 15 hours of talk time.",
   },
   name: "MAXHUB UC BM35",
@@ -14,7 +14,7 @@ export const ucBm35: LogitechProductData = {
     crumbs: mxCrumbs("UC BM35"),
     gallery: [
       { src: `${IMG}/maxhub-uc-bm35-top-view.webp`, alt: "Top view of the MAXHUB UC BM35 speakerphone with its metal speaker grille and touch controls" },
-      { src: `${IMG}/maxhub-uc-bm35-angled-view.png`, alt: "MAXHUB UC BM35 seen at an angle, showing its square body and side edges" },
+      { src: `${IMG}/maxhub-uc-bm35-angled-view.webp`, alt: "MAXHUB UC BM35 seen at an angle, showing its square body and side edges" },
     ],
     tag: "Bluetooth Speakerphone",
     heading: "MAXHUB\n UC BM35",

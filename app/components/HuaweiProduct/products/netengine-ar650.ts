@@ -52,7 +52,7 @@ export const netengineAr650: LogitechProductData = {
       { icon: rtIcons.wave, title: "All in one", description: "Routing, switching, security, LTE and Wi-Fi." },
       { icon: rtIcons.lock, title: "Fan-free", description: "Silent in the office." },
       { icon: rtIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: rtIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: rtIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -118,7 +118,7 @@ export const netengineAr650: LogitechProductData = {
       { question: "Who is the NetEngine AR650 series for?", answer: "Small enterprises and busy SOHO sites. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the NetEngine AR650 series a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing routers?", answer: "Yes, from Huawei or another brand. We map your routing, NAT and VPN settings to the new router and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the NetEngine AR650 series, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the NetEngine AR650 series, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

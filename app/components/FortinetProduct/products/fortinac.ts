@@ -187,7 +187,7 @@ export const fortinac: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We build the device inventory, design the segments, deploy FortiNAC in monitor mode first, then enforce and support it. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We build the device inventory, design the segments, deploy FortiNAC in monitor mode first, then enforce and support it. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
       },
     ],
   },

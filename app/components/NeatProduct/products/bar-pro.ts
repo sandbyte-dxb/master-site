@@ -211,7 +211,7 @@ export const neatBarPro: NeatProductData = {
       },
       {
         question: "Which platforms does the Neat Bar Pro run?",
-        answer: "Zoom Rooms and Microsoft Teams Rooms on Android run natively with a Neat Pad, and Neat also lists Google Meet. A BYOD mode lets a laptop use the bar over USB. Platform licences are bought separately.",
+        answer: "Zoom Rooms and Microsoft Teams Rooms on Android run natively with a Neat Pad, and Neat also lists Google Meet. A BYOD mode lets a laptop use the bar over USB. Platform licenses are bought separately.",
       },
       {
         question: "Can GS IT add a Neat Center later?",

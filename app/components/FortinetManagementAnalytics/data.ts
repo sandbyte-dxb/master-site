@@ -258,7 +258,7 @@ export const faqHeaderData = {
     },
     {
       question: "Do you set it up and run it?",
-      answer: "Yes. GS IT is a Fortinet Authorized Partner. We deploy FortiManager and FortiAnalyzer, onboard your devices, build policy packages and reports, and can monitor them for you. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+      answer: "Yes. GS IT is a Fortinet Authorized Partner. We deploy FortiManager and FortiAnalyzer, onboard your devices, build policy packages and reports, and can monitor them for you. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
     },
   ],
 };

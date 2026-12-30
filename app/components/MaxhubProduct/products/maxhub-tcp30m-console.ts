@@ -5,8 +5,8 @@ import { MX_IMG as IMG, MX_STORE, MX_DATASHEETS as DS, mxCrumbs, mxHeroButtons, 
 export const tcp30mConsole: LogitechProductData = {
   slug: "tcp30m-console",
   seo: {
-    title: "MAXHUB TCP30M Console | GS IT",
-    description: "MAXHUB TCP30M Console from GS IT in Dubai. An 11.6-inch touch console for the MAXHUB XBoard V7 Series with one-tap meeting join, device control and 65W USB-C charging.",
+    title: "MAXHUB TCP30M | Touch Console in Dubai | GS IT",
+    description: "MAXHUB TCP30M Console from GS IT in Dubai. An 11.6-inch touch console for the XBoard V7 Series with one-tap join and 65W USB-C charging.",
   },
   name: "MAXHUB TCP30M Console",
   image: `${IMG}/maxhub-tcp30m-console-angled-view.webp`,

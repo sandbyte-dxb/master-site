@@ -5,7 +5,7 @@ import { DCS_IMG as IMG, MX_DATASHEETS as DS, dcsCrumbs, mxHeroButtons, mxEnquir
 export const uwSeries: LogitechProductData = {
   slug: "uw-series-uw105na",
   seo: {
-    title: "MAXHUB UW Series (UW105NA) | GS IT",
+    title: "MAXHUB UW105NA | 105-inch 5K Display in Dubai | GS IT",
     description: "MAXHUB UW Series UW105NA from GS IT. A 105″ 21:9 commercial display with 5K resolution, an Android 13 internal player, an OPS slot and MAXHUB Share.",
   },
   name: "MAXHUB UW Series (UW105NA)",
@@ -129,7 +129,7 @@ export const uwSeries: LogitechProductData = {
           rows: [
             { label: "Screen size", value: "105″ (266.7cm)" },
             { label: "Panel type", value: "VA" },
-            { label: "NTSC colour gamut", value: "90%" },
+            { label: "NTSC color gamut", value: "90%" },
             { label: "Haze", value: "25% (anti-glare)" },
             { label: "Aspect ratio", value: "21:9" },
             { label: "Native resolution", value: "5120 × 2160" },

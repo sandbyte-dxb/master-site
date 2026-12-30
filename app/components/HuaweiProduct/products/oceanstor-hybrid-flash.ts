@@ -75,7 +75,7 @@ export const oceanstorHybridFlash: LogitechProductData = {
       { icon: stIcons.segments, title: "SAN and NAS active-active", description: "Gateway-free, with non-disruptive failover between sites." },
       { icon: stIcons.chart, title: "Takes over old arrays", description: "Built-in virtualization pools storage from other vendors." },
       { icon: stIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -148,7 +148,7 @@ export const oceanstorHybridFlash: LogitechProductData = {
       { question: "Who is the OceanStor hybrid flash storage for?", answer: "Businesses with large general-purpose data, and OceanStor V5 users planning an upgrade. We confirm the model after reviewing your capacity, workloads and growth." },
       { question: "Is the OceanStor hybrid flash storage a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing storage?", answer: "Yes, from Huawei or another brand. We plan the migration around your applications, move the data and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor hybrid flash storage, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor hybrid flash storage, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
       { question: "We run OceanStor V5. What should we move to?", answer: "The current OceanStor hybrid flash models replace V5. We review your capacity and performance and recommend the model, or all-flash Dorado if your workloads need it." },
     ],
   },

@@ -5,7 +5,7 @@ import { IFP_IMG as IMG, MX_DATASHEETS as DS, ifpCrumbs, mxHeroButtons, mxEnquir
 export const b5Series: LogitechProductData = {
   slug: "b5-series",
   seo: {
-    title: "MAXHUB B5 Series Smart Blackboard | GS IT",
+    title: "MAXHUB B5 Series | Smart Blackboard in Dubai | GS IT",
     description: "MAXHUB B5 Series Smart Blackboard (B8650) from GS IT in Dubai. An 86 inch 4K touch screen between writing sideboards, with Windows 11 Pro, in black or white.",
   },
   name: "MAXHUB B5 Series Smart Blackboard",
@@ -48,7 +48,7 @@ export const b5Series: LogitechProductData = {
     tag: "Features",
     heading: "One Wall for Chalk,\n Pens & Digital Lessons",
     highlightLast: 4,
-    subhead: "The B5 Series places a 4K touch screen between writing sideboards, giving teachers analogue and digital space side by side.",
+    subhead: "The B5 Series places a 4K touch screen between writing sideboards, giving teachers analog and digital space side by side.",
     data: [
       {
         icon: "<path d=\"M4 20l4-1 11-11-3-3L5 16z\"/><path d=\"M14 6l3 3\"/>",
@@ -118,7 +118,7 @@ export const b5Series: LogitechProductData = {
       {
         icon: "<path d=\"M12 3a9 9 0 1 0 0 18c1.2 0 1.5-1 1-2-.6-1.2.2-2.5 1.5-2.5H17a4 4 0 0 0 4-4c0-5-4-9.5-9-9.5z\"/><circle cx=\"7.5\" cy=\"11\" r=\"1\"/><circle cx=\"10\" cy=\"7\" r=\"1\"/><circle cx=\"15\" cy=\"7\" r=\"1\"/>",
         title: "Black or White Finish",
-        description: "Choose the sideboard colour that suits the classroom.",
+        description: "Choose the sideboard color that suits the classroom.",
       },
       {
         icon: "<path d=\"M3 5h18M3 19h18\"/><rect x=\"6\" y=\"8\" width=\"12\" height=\"7\" rx=\"1\"/><path d=\"M9 8V5M15 8V5\"/>",
@@ -154,11 +154,11 @@ export const b5Series: LogitechProductData = {
                 { label: "Aspect ratio", value: "16:9" },
                 { label: "Screen level", value: "A-Level" },
                 { label: "Brightness", value: "400 nits typical, 450 nits maximum" },
-                { label: "Side-viewing brightness", value: "At least 1/3 of centre brightness at ±60°" },
+                { label: "Side-viewing brightness", value: "At least 1/3 of center brightness at ±60°" },
                 { label: "Contrast ratio", value: "1,200:1 typical, 50,000:1 dynamic" },
-                { label: "Colour depth", value: "1.07 billion (10-bit)" },
-                { label: "Colour gamut", value: "98% sRGB (typical)" },
-                { label: "Colour accuracy", value: "Delta E ≤ 1" },
+                { label: "Color depth", value: "1.07 billion (10-bit)" },
+                { label: "Color gamut", value: "98% sRGB (typical)" },
+                { label: "Color accuracy", value: "Delta E ≤ 1" },
                 { label: "Glass", value: "Zero parallax, 3mm, 9H tempered" },
                 { label: "Surface", value: "Non-glare, 25% haze, Etched-AG; supports ordinary chalk, dustless chalk and liquid pens" },
                 { label: "Sensor", value: "Ambient light sensor" },
@@ -178,7 +178,7 @@ export const b5Series: LogitechProductData = {
                 { label: "Accuracy", value: "±1.5mm" },
                 { label: "Response time", value: "≤ 5ms" },
                 { label: "Writing height", value: "≤ 2mm" },
-                { label: "MAXHUB Think&Ink", value: "Sideboard writing synchronization, direct annotation, multi-level object recognition, single pen dual colour" },
+                { label: "MAXHUB Think&Ink", value: "Sideboard writing synchronization, direct annotation, multi-level object recognition, single pen dual color" },
                 { label: "Touch return", value: "Windows, Android, Linux, Mac OS, Chrome" },
               ],
             },
@@ -305,11 +305,11 @@ export const b5Series: LogitechProductData = {
                 { label: "Aspect ratio", value: "16:9" },
                 { label: "Screen level", value: "A-Level" },
                 { label: "Brightness", value: "400 nits typical, 450 nits maximum" },
-                { label: "Side-viewing brightness", value: "At least 1/3 of centre brightness at ±60°" },
+                { label: "Side-viewing brightness", value: "At least 1/3 of center brightness at ±60°" },
                 { label: "Contrast ratio", value: "1,200:1 typical, 50,000:1 dynamic" },
-                { label: "Colour depth", value: "1.07 billion (10-bit)" },
-                { label: "Colour gamut", value: "98% sRGB (typical)" },
-                { label: "Colour accuracy", value: "Delta E ≤ 1" },
+                { label: "Color depth", value: "1.07 billion (10-bit)" },
+                { label: "Color gamut", value: "98% sRGB (typical)" },
+                { label: "Color accuracy", value: "Delta E ≤ 1" },
                 { label: "Glass", value: "Zero parallax, 3mm, 9H tempered" },
                 { label: "Surface", value: "Non-glare, 25% haze, Etched-AG; supports ordinary chalk, dustless chalk and liquid pens" },
                 { label: "Sensor", value: "Ambient light sensor" },
@@ -329,7 +329,7 @@ export const b5Series: LogitechProductData = {
                 { label: "Accuracy", value: "±1.5mm" },
                 { label: "Response time", value: "≤ 5ms" },
                 { label: "Writing height", value: "≤ 2mm" },
-                { label: "MAXHUB Think&Ink", value: "Sideboard writing synchronization, direct annotation, multi-level object recognition, single pen dual colour" },
+                { label: "MAXHUB Think&Ink", value: "Sideboard writing synchronization, direct annotation, multi-level object recognition, single pen dual color" },
                 { label: "Touch return", value: "Windows, Android, Linux, Mac OS, Chrome" },
               ],
             },
@@ -445,7 +445,7 @@ export const b5Series: LogitechProductData = {
     faqData: [
       {
         question: "What is the difference between the black and white versions?",
-        answer: "Both versions share the same specifications. The only difference is the colour of the sideboards.",
+        answer: "Both versions share the same specifications. The only difference is the color of the sideboards.",
       },
       {
         question: "What can teachers write with?",

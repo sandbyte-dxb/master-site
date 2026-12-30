@@ -54,7 +54,7 @@ export const ideahubEs3: LogitechProductData = {
       { icon: ihIcons.pen, title: "Room-filling audio", description: "24 mics pick up voices 15 m away, and AI filters out over 300 noise types." },
       { icon: ihIcons.segments, title: "Up to 9 shared screens", description: "Content from phones, laptops and tablets side by side." },
       { icon: ihIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: ihIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: ihIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -134,7 +134,7 @@ export const ideahubEs3: LogitechProductData = {
       { question: "Who is the IdeaHub ES3 for?", answer: "Boardrooms and large meeting rooms that need on-premises video conferencing alongside cloud meetings. We confirm the model after reviewing your rooms, seating and meeting platforms." },
       { question: "Is the IdeaHub ES3 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing meeting room screens?", answer: "Yes, from Huawei or another brand. We survey the room, remove the old screens and equipment, and install and configure the IdeaHub with minimal disruption." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the IdeaHub ES3, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the IdeaHub ES3, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

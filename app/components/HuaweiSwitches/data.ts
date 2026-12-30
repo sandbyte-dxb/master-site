@@ -307,7 +307,7 @@ export const faqHeaderData = {
     { question: "Do I need a modular core switch?", answer: "Not usually for one office. Fixed switches such as the S6730-H-V2 or S6750-H handle the core of small and mid-size campuses. Modular S12700E, S12700H or S16700 chassis suit large campuses that need high port counts and room to grow." },
     { question: "Why don't I see older Huawei switches here?", answer: "This page lists current series only, so you don't buy into a range being phased out. If you run older Huawei switches, we can still support them and plan the move to their current replacements." },
     { question: "Can you replace our existing switches?", answer: "Yes, from Huawei or another brand. We survey your current network, map every port and VLAN to the new switches, then cut over outside working hours." },
-    { question: "Do you install and support Huawei switches?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure your switches, including optics and cabling, then support them after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+    { question: "Do you install and support Huawei switches?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure your switches, including optics and cabling, then support them after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
   ],
 };
 

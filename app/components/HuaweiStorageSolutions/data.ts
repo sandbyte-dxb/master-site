@@ -287,7 +287,7 @@ export const faqHeaderData = {
     { question: "Can one system serve both SAN and NAS?", answer: "Yes. Current Dorado models run block and file storage on the same system, so databases, VMs and file shares share one array." },
     { question: "Can you migrate data from our current storage?", answer: "Yes, from Huawei or another brand. We plan the migration, move the data and cut over outside working hours, so users keep working." },
     { question: "Why don't I see older Huawei storage here?", answer: "We list current series only, so you don't buy into a range being phased out. If you run Dorado V6 or OceanStor V5, we can still support it and plan the upgrade." },
-    { question: "Do you install and support Huawei storage?", answer: "Yes. GS IT is a Huawei partner in Dubai. We size, install and configure your storage and backup, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+    { question: "Do you install and support Huawei storage?", answer: "Yes. GS IT is a Huawei partner in Dubai. We size, install and configure your storage and backup, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
   ],
 };
 

@@ -5,7 +5,7 @@ import { VC_IMG as IMG, MX_DATASHEETS as DS, vcCrumbs, mxHeroButtons, mxEnquiry 
 export const xbarV70Kit: LogitechProductData = {
   slug: "xbar-v70-kit",
   seo: {
-    title: "MAXHUB XBar V70 Kit | GS IT",
+    title: "MAXHUB XBar V70 Kit | Teams Video Bar in Dubai | GS IT",
     description: "MAXHUB XBar V70 Kit from GS IT. An Android video bar for Microsoft Teams Rooms with four 50MP cameras, a 16-mic array and Panel AP30, for medium to large rooms.",
   },
   name: "MAXHUB XBar V70 Kit",

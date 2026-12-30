@@ -5,8 +5,8 @@ import { DCS_IMG as IMG, MX_DATASHEETS as DS, dcsCrumbs, mxHeroButtons, mxEnquir
 export const captureSystemV3: LogitechProductData = {
   slug: "capture-system-v3-4k",
   seo: {
-    title: "MAXHUB Capture System V3 (4K) | GS IT",
-    description: "MAXHUB Capture System V3 (4K) from GS IT. A classroom capture system with a touch-screen capture host, 4K PTZ camera, dual-lens student camera and ceiling and wireless microphones.",
+    title: "MAXHUB Capture System V3 (4K) in Dubai | GS IT",
+    description: "MAXHUB Capture System V3 (4K) from GS IT in Dubai. Record and stream lessons with a touch-screen host, 4K PTZ camera and ceiling microphones.",
   },
   name: "MAXHUB Capture System V3 (4K)",
   image: `${IMG}/maxhub-capture-system-v3-capture-host.webp`,
@@ -40,7 +40,7 @@ export const captureSystemV3: LogitechProductData = {
       {
         icon: "<rect x=\"3\" y=\"7\" width=\"18\" height=\"11\" rx=\"2\"/><circle cx=\"8\" cy=\"12.5\" r=\"2\"/><circle cx=\"16\" cy=\"12.5\" r=\"2\"/><path d=\"M11 12.5h2\"/>",
         title: "AI Tracking PTZ Camera",
-        description: "The EP30 shoots in 4K and follows the presenter by recognising clothing, body shape, hairstyle and face.",
+        description: "The EP30 shoots in 4K and follows the presenter by recognizing clothing, body shape, hairstyle and face.",
         highlight: true,
       },
       {
@@ -74,7 +74,7 @@ export const captureSystemV3: LogitechProductData = {
     tag: "Overview",
     heading: "Touch Control\n for Recording & Live Video",
     highlightLast: 5,
-    paragraphs: ["The CSP30 host shows the recording on its 15.6″ touch screen as it happens. It recognises connected cameras and microphones without manual matching."],
+    paragraphs: ["The CSP30 host shows the recording on its 15.6″ touch screen as it happens. It recognizes connected cameras and microphones without manual matching."],
     checks: [
       "Recordings are saved as MP4 files at 60, 30 or 25fps.",
       "A 1TB drive inside the host stores recorded sessions.",
@@ -154,7 +154,7 @@ export const captureSystemV3: LogitechProductData = {
                 { label: "Resolution", value: "1920 × 1080" },
                 { label: "Brightness", value: "250 nits" },
                 { label: "Backlight", value: "ELED" },
-                { label: "Colour gamut", value: "72% NTSC" },
+                { label: "Color gamut", value: "72% NTSC" },
                 { label: "Viewing angle", value: "More than 170°" },
                 { label: "Refresh rate", value: "60Hz" },
                 { label: "Glass", value: "7H tempered" },
@@ -268,7 +268,7 @@ export const captureSystemV3: LogitechProductData = {
                 { label: "Zoom", value: "12x optical, 40x hybrid" },
                 { label: "Minimum illumination", value: "0.5 lux (F1.8, AGC on)" },
                 { label: "Electronic shutter", value: "1/30s to 1/10000s" },
-                { label: "White balance", value: "Auto, indoor, outdoor, one-touch, manual, set colour temperature" },
+                { label: "White balance", value: "Auto, indoor, outdoor, one-touch, manual, set color temperature" },
                 { label: "Noise reduction", value: "2D and 3D" },
                 { label: "Signal-to-noise ratio", value: "55dB or more" },
                 { label: "Horizontal field of view", value: "72.5° to 6.9°" },
@@ -388,7 +388,7 @@ export const captureSystemV3: LogitechProductData = {
                 { label: "Scanning", value: "Progressive" },
                 { label: "Minimum illumination", value: "0.5 lux (F2.2, AGC on)" },
                 { label: "Electronic shutter", value: "1/30s to 1/10000s" },
-                { label: "White balance", value: "Auto, indoor, outdoor, one-touch, manual, set colour temperature" },
+                { label: "White balance", value: "Auto, indoor, outdoor, one-touch, manual, set color temperature" },
                 { label: "Noise reduction", value: "2D and 3D" },
                 { label: "Signal-to-noise ratio", value: "55dB or more" },
                 { label: "Image flip", value: "Horizontal and vertical" },
@@ -399,7 +399,7 @@ export const captureSystemV3: LogitechProductData = {
               title: "USB",
               rows: [
                 { label: "Operating systems", value: "Windows 7 (1080p and below), Windows 8.1, Windows 10 and later; macOS 10.10 or later; Chrome OS; Linux with UVC support" },
-                { label: "Colour space", value: "YUY2, MJPEG, H.264" },
+                { label: "Color space", value: "YUY2, MJPEG, H.264" },
                 { label: "Video format", value: "Several frame rates and resolutions, up to 4K" },
                 { label: "USB audio", value: "Supported, UAC 1.0, up to 48kHz" },
                 { label: "UVC PTZ control", value: "Supported" },

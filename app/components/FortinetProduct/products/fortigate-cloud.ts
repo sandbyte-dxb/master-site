@@ -184,7 +184,7 @@ export const fortigateCloud: LogitechProductData = {
       },
       {
         question: "Do you set it up and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We register your FortiGates, set up reports and alerts, and support FortiGate Cloud as part of your FortiGate service. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We register your FortiGates, set up reports and alerts, and support FortiGate Cloud as part of your FortiGate service. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
       },
     ],
   },

@@ -5,7 +5,7 @@ import { VC_IMG as IMG, MX_DATASHEETS as DS, vcCrumbs, mxHeroButtons, mxEnquiry 
 export const xt20VbKit: LogitechProductData = {
   slug: "xt20-vb-kit",
   seo: {
-    title: "MAXHUB XT20-VB Kit | GS IT",
+    title: "MAXHUB XT20-VB Kit | Teams Rooms Kit in Dubai | GS IT",
     description: "MAXHUB XT20-VB Kit from GS IT. A Microsoft Teams certified kit with the XBar U50 video bar, XC25T mini-PC and TCP30T touch console for small to medium rooms.",
   },
   name: "MAXHUB XT20-VB Kit",

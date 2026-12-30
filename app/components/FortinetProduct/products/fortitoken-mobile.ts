@@ -206,7 +206,7 @@ export const fortitokenMobile: LogitechProductData = {
       },
       {
         question: "Do you set it up for us?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure MFA on your FortiGate or FortiAuthenticator, send activations to users and guide them through enrollment. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We configure MFA on your FortiGate or FortiAuthenticator, send activations to users and guide them through enrollment. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
       },
     ],
   },

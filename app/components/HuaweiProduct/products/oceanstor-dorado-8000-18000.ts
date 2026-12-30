@@ -73,7 +73,7 @@ export const oceanstorDorado800018000: LogitechProductData = {
       { icon: stIcons.segments, title: "FlashLink 3.0", description: "50% higher performance than the previous generation, per Huawei." },
       { icon: stIcons.chart, title: "Fast front end", description: "Up to 64G FC and 100GE." },
       { icon: stIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -137,7 +137,7 @@ export const oceanstorDorado800018000: LogitechProductData = {
       { question: "Who is the OceanStor Dorado 8000 and 18000 for?", answer: "Large enterprises, banks, telecom operators and government bodies running mission-critical systems. We confirm the model after reviewing your capacity, workloads and growth." },
       { question: "Is the OceanStor Dorado 8000 and 18000 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing storage?", answer: "Yes, from Huawei or another brand. We plan the migration around your applications, move the data and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor Dorado 8000 and 18000, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor Dorado 8000 and 18000, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
       { question: "Do you migrate data from our current storage?", answer: "Yes, from Huawei or another brand. We plan the migration around your applications, move the data and cut over outside working hours." },
     ],
   },

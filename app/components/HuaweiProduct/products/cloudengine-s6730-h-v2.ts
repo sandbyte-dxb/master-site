@@ -53,7 +53,7 @@ export const cloudengineS6730HV2: LogitechProductData = {
       { icon: swIcons.lock, title: "VXLAN", description: "One physical network carrying several services." },
       { icon: swIcons.chart, title: "Versions", description: "10GE, 25GE and PEN central models." },
       { icon: swIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: swIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: swIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -133,7 +133,7 @@ export const cloudengineS6730HV2: LogitechProductData = {
       { question: "Who is the CloudEngine S6730-H-V2 for?", answer: "Campus aggregation layers, and the core of small and mid-size sites. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the CloudEngine S6730-H-V2 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing switches?", answer: "Yes, from Huawei or another brand. We map every port and VLAN to the new switches and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the CloudEngine S6730-H-V2, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the CloudEngine S6730-H-V2, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

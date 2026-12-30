@@ -5,15 +5,15 @@ import { MX_IMG as IMG, MX_STORE, MX_DATASHEETS as DS, mxCrumbs, mxHeroButtons, 
 export const voiceLiftSystem: LogitechProductData = {
   slug: "voice-lift-system",
   seo: {
-    title: "MAXHUB Voice Lift System | GS IT",
-    description: "MAXHUB Voice Lift System from GS IT in Dubai. The AC33 kit, AC33M array microphone and AC33S ceiling speaker give hands-free sound reinforcement for classrooms, lecture halls and training rooms.",
+    title: "MAXHUB Voice Lift System in Dubai | GS IT",
+    description: "MAXHUB Voice Lift System from GS IT in Dubai. Hands-free sound reinforcement for classrooms and lecture halls, with array microphone and ceiling speaker.",
   },
   name: "MAXHUB Voice Lift System",
   image: `${IMG}/maxhub-voice-lift-system-ac33-audio-host.webp`,
   heroData: {
     crumbs: mxCrumbs("Voice Lift System"),
     gallery: [
-      { src: `${IMG}/maxhub-voice-lift-system-ac33-audio-host.webp`, alt: "The dark grey MAXHUB AC33 audio host from the Voice Lift System" },
+      { src: `${IMG}/maxhub-voice-lift-system-ac33-audio-host.webp`, alt: "The dark gray MAXHUB AC33 audio host from the Voice Lift System" },
       { src: `${IMG}/maxhub-voice-lift-system-ac33m-array-microphone.webp`, alt: "The white MAXHUB AC33M array microphone bar" },
       { src: `${IMG}/maxhub-voice-lift-system-ac33s-ceiling-speaker.webp`, alt: "The MAXHUB AC33S ceiling speaker with a white round grille" },
     ],

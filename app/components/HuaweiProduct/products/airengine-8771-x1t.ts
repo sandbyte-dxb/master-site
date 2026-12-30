@@ -53,7 +53,7 @@ export const airengine8771X1t: LogitechProductData = {
       { icon: wlIcons.link, title: "320 MHz channels", description: "On the 6 GHz band." },
       { icon: wlIcons.segments, title: "10GE uplinks", description: "2 x 10GE electrical and 1 x 10GE SFP+." },
       { icon: wlIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: wlIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: wlIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -112,7 +112,7 @@ export const airengine8771X1t: LogitechProductData = {
       { question: "Who is the AirEngine 8771-X1T for?", answer: "Auditoriums, trading floors and other very high-density spaces. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the AirEngine 8771-X1T a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing Wi-Fi?", answer: "Yes, from Huawei or another brand. We survey the site, plan coverage for the new access points and swap them over with minimal downtime." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the AirEngine 8771-X1T, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the AirEngine 8771-X1T, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

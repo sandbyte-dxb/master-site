@@ -266,7 +266,7 @@ export const faqHeaderData = {
     {
       question: "Do you install and support Cisco phones?",
       answer:
-        "Yes. GS IT is a Cisco partner. We configure, deploy and support Cisco phones across the UAE. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+        "Yes. GS IT is a Cisco partner. We configure, deploy and support Cisco phones across the UAE. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
     },
   ],
 };

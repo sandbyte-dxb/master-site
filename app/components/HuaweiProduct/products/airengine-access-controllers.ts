@@ -75,7 +75,7 @@ export const airengineAccessControllers: LogitechProductData = {
       { icon: wlIcons.link, title: "Alternatives", description: "Core switches and routers can also control APs." },
       { icon: wlIcons.segments, title: "Fits AirEngine", description: "Controls Huawei Wi-Fi 7 access points." },
       { icon: wlIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: wlIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: wlIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -141,7 +141,7 @@ export const airengineAccessControllers: LogitechProductData = {
       { question: "Who is the AirEngine access controllers for?", answer: "Large buildings and campuses with many access points. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the AirEngine access controllers a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing Wi-Fi?", answer: "Yes, from Huawei or another brand. We survey the site, plan coverage for the new access points and swap them over with minimal downtime." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the AirEngine access controllers, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the AirEngine access controllers, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

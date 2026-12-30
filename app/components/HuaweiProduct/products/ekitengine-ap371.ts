@@ -52,7 +52,7 @@ export const ekitengineAp371: LogitechProductData = {
       { icon: ekIcons.link, title: "Small spaces", description: "18 m optimal coverage for rooms and small offices." },
       { icon: ekIcons.segments, title: "App setup", description: "Added and managed from the HUAWEI eKit app." },
       { icon: ekIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: ekIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: ekIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -110,7 +110,7 @@ export const ekitengineAp371: LogitechProductData = {
       { question: "Who is the eKitEngine AP371 for?", answer: "Small offices, shops, clinics and hotel rooms that need dependable Wi-Fi 7. We confirm the model after reviewing your site, users and current equipment." },
       { question: "Is the eKitEngine AP371 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing network equipment?", answer: "Yes, from Huawei or another brand. We survey the site, plan the replacement and swap the equipment over with minimal downtime." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the eKitEngine AP371, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the eKitEngine AP371, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
       { question: "Can I manage it from my phone?", answer: "Yes. eKit devices are added and managed through the HUAWEI eKit app, with health checks and alerts. The eKit SNC cloud platform gives the same view in a browser." },
     ],
   },
