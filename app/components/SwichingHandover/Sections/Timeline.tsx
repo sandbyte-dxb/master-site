@@ -20,6 +20,8 @@ export interface TimelineData {
     description: string;
     button: string;
     background: string;
+    href?: string; // optional: where the button goes
+    hideUrl?: boolean; // optional, same-page href ("#…"): a button instead of a link, so no address shows on hover (default off)
   };
 }
 export interface StepsData {
@@ -82,7 +84,7 @@ variant: "default" | "defaultBorder" | "subtitle" | "subtitleBorder";
           </ol>
 
           {/* CTA bar */} 
-          {data.cta?.title && (  <Cta items={data.cta} classcta="mt-52"/>  )}
+          {data.cta?.title && (  <Cta items={data.cta} classcta="mt-52" hideUrl={data.cta.hideUrl} />  )}
        </div>
       </div>
     </section>

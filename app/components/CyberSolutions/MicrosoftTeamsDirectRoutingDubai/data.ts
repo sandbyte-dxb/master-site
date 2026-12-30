@@ -1,36 +1,18 @@
 // Generated word for word from the design handoff (gsit-teams-direct-routing-handoff/pages/microsoft-teams-direct-routing-dubai.html).
-import type { CyberSolutionPage } from "../types";
-import { SITE } from "@/app/components/common/site";
+// Visible page content only: meta, OG/Twitter and schema are in ./seo.ts.
+import type { CyberSolutionContent } from "../types";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { enquiryHref } from "@/app/components/common/Sections/enquiry";
-import { CONTACTS, ROBOTS, ROUTES } from "../shared/it-infrastructure-shared";
+import { CONTACTS, ROUTES } from "../shared/it-infrastructure-shared";
 
 const PROJECT = ["new", "pbx", "numbers"]; // form tabs that ask about users, sites and the current system
 const IMG = "/assets/images/teams-direct-routing";
 const SLUG = "microsoft-teams-direct-routing-dubai";
 const MICROSOFT_PARTNER = "/microsoft-partner-dubai"; // live /certified-microsoft-gold-partner redirects here
-const TITLE = "Microsoft Teams Direct Routing & SBC in Dubai | GS IT";
-const DESCRIPTION =
-  "Turn Microsoft Teams into your business phone system with Direct Routing over e& and du. Certified SBC deployment by GS IT in Dubai. Talk to our team.";
-const OG_DESCRIPTION = "Direct Routing over e& and du through Microsoft-certified SBCs, deployed and supported by GS IT in Dubai.";
 
-export const microsoftTeamsDirectRouting: CyberSolutionPage = {
+export const microsoftTeamsDirectRouting: CyberSolutionContent = {
   slug: SLUG,
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    robots: ROBOTS,
-    ogSiteName: "GS IT",
-    ogLocale: "en_AE",
-    ogTitle: TITLE,
-    ogDescription: OG_DESCRIPTION,
-    image: `${IMG}/teams-direct-routing-og.jpg`,
-    imageWidth: 1200,
-    imageHeight: 630,
-    imageAlt: "Professional taking a business call on her mobile while working on a laptop outdoors",
-    twitterTitle: TITLE,
-    twitterDescription: OG_DESCRIPTION,
-  },
+  pageName: "Microsoft Teams Direct Routing", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
     
     tag: "Unified Communications · Dubai & UAE",
@@ -39,8 +21,8 @@ export const microsoftTeamsDirectRouting: CyberSolutionPage = {
     description:
       "GS IT unifies business communication with Microsoft Teams and managed SBC services, so your team makes and takes external calls over e& and du without leaving Teams.",
     buttons: [
-      { text: "Connect for SBC expertise", href: enquiryHref("new", { src: "Hero: Connect for SBC expertise" }), outline: false },
-      { text: "Teams vs traditional PBX", href: "#compare", outline: true },
+      { text: "Connect for SBC expertise", href: enquiryHref("new", { src: "Hero: Connect for SBC expertise" }), outline: false, hideUrl: true },
+      { text: "Teams vs traditional PBX", href: "#compare", outline: true, hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "working in the UAE" },
@@ -207,7 +189,7 @@ export const microsoftTeamsDirectRouting: CyberSolutionPage = {
         tag: "Why GS IT",
         heading: "Why Choose GS IT for\nTeams Direct Routing",
         highlightLast: 3,
-        subhead: "Six reasons UAE organizations trust GS IT to connect Microsoft Teams to e& and du, from first design through to ongoing support.",
+        subhead: "Why UAE organizations trust GS IT to connect Microsoft Teams to e& and du, from first design through to ongoing support.",
       },
       groups: [
         {
@@ -225,7 +207,7 @@ export const microsoftTeamsDirectRouting: CyberSolutionPage = {
     {
       id: "faqs",
       type: "faq",
-      head: { tag: "FAQs", heading: "Frequently Asked Questions", highlightLast: 1, subhead: "" },
+      head: { tag: "FAQs", heading: "Frequently Asked Questions\non Teams Direct Routing", highlightLast: 4, subhead: "" },
       items: [
         { question: "Why is Direct Routing for Microsoft Teams needed in UAE?", answer: "Microsoft Teams does not natively connect to UAE telecom networks. Direct Routing for Microsoft Teams UAE bridges this gap through licensed providers like e& or du. Without it, external calling will not function consistently, and businesses cannot use Teams as a complete Microsoft Teams phone system in Dubai." },
         { question: "Can I keep my existing business numbers when moving to Teams?", answer: "In most cases, yes. Numbers on an e& or du line can be moved to a SIP trunk that connects to Teams through the SBC, so customers keep dialing the numbers they know. We confirm eligibility with your operator first and plan the cutover so calls are not missed." },
@@ -300,20 +282,4 @@ export const microsoftTeamsDirectRouting: CyberSolutionPage = {
     engineer: "voice engineer",
     submit: "Request a consultation",
   },
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        { "@type": "ListItem", position: 2, name: "IT Infrastructure", item: `${SITE}${ROUTES.networkSolutions}` },
-        { "@type": "ListItem", position: 3, name: "Microsoft Teams Direct Routing", item: `${SITE}/${SLUG}` },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: [], // rebuilt from the visible FAQ by solutionJsonLd
-    },
-  ],
 };

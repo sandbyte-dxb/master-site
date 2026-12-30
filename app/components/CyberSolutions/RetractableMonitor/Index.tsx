@@ -1,4 +1,3 @@
-import { solutionJsonLd } from "../seo";
 import { section } from "../sections/pick";
 import Hero from "../sections/Hero";
 import ChoicesSection from "../sections/ChoicesSection";
@@ -10,10 +9,10 @@ import Enquiry from "../sections/Enquiry";
 import PlanningFactors from "./PlanningFactors";
 import { retractableMonitor as page, planningFactors } from "./data";
 
-// Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
+// Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type.
+// Head tags and JSON-LD are in ./seo.ts, printed by the route's page.tsx.
 const Index = () => (
   <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
     <Hero page={page} />
     <ChoicesSection s={section(page, 0, "choices")} /> {/* #monitor-types */}
     <GridSection s={section(page, 1, "grid")} /> {/* #applications */}

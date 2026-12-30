@@ -1,18 +1,20 @@
 {
   "bannerData": {
     "tag": "Home Cinemas AV · Dubai",
-    "heading": "Engaging Home Cinemas \n Powered by Expert AV Design",
+    "heading": "Home Cinema Solutions in Dubai \n Powered by Expert AV Design",
     "highlightLast": 5,
     "description": "Custom AV design, Dolby Atmos audio and 4K/8K visuals installed and calibrated by GS IT's in-house engineers, backed by {years}+ years of experience.",
     "backgroundImage": "/assets/images/home-cinema-solutions/home-cinema-solution-banner.jpeg",
-    "mobbanner": "/assets/images/home-cinema-solutions/mob-banner1.jpeg", 
+    "backgroundImageAlt": "Living room home cinema with a wall-mounted TV and in-ceiling speakers",
+    "mobbanner": "/assets/images/home-cinema-solutions/mob-banner1.jpeg",
     "buttons": [
       {
         "text": "Explore the solutions",
         "icon": "ArrowRight",
         "bgButton": "bg-primary",
         "dark": true,
-        "href": "#solutions"
+        "href": "#solutions",
+        "hideUrl": true
       },
       {
         "text": "Talk to an expert",
@@ -20,7 +22,8 @@
         "hoverScroll": true,
         "bgButton": "bg-white",
         "dark": false,
-        "href": "#contact"
+        "href": "#contact",
+        "hideUrl": true
       }
     ],
     "bullets": [
@@ -144,7 +147,8 @@
     "rightItems": [
       {
         "title": "Effortless\nEntertainment Switching",
-        "description": "Move between movies, music, and gaming without constantly adjusting different system settings."
+        "description": "Move between movies, music, and gaming without constantly adjusting different system settings.",
+        "links": [{ "text": "gaming", "href": "/gaming-zone-solutions" }]
       },
       {
         "title": "Entertainment\nAcross Every Room",
@@ -190,7 +194,7 @@
   },
   "reviewsHeader": {
     "tag": "Client Reviews",
-    "heading": "Trusted by \n {clients_formatted}+ Dubai Businesses",
+    "heading": "Trusted by \n {clients_formatted}+ UAE Businesses",
     "highlightLast": 3
   },
   "partnersHeader": {
@@ -222,6 +226,7 @@
   ],
   "ctaData": {
     "backgroundImage": "/assets/images/home-cinema-solutions/cta-banner.jpeg",
+    "backgroundImageAlt": "Private home cinema room with a projector screen and sofa",
     "mobbanner": "/assets/images/home-cinema-solutions/mob-cta.jpeg",
     "tag": "",
     "heading": "Transform Spaces \n into Dream Home Cinemas",
@@ -232,8 +237,8 @@
   },
   "faqHeaderData": {
     "tag": "FAQs",
-    "heading": "Frequently Asked Questions",
-    "highlightLast": 3,
+    "heading": "Frequently Asked Questions \n on Home Cinema Solutions",
+    "highlightLast": 4,
     "faqData": [
       {
         "question": "What is a home cinema solution?",

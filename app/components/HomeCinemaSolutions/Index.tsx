@@ -25,12 +25,12 @@ const Index = () => (
     <IconCardGrid data={data.featuresData as IconGridData} gridcount={3} variant={"defaultBorder"} subtitleClass="max-w-[56ch]" />
     <SixFeaturesGrid data={data.benefitsData as SixFeaturesData} variant={"defaultBorder"} subtitleClass="lg:max-w-[38ch] xl:max-w-[54ch]" />
     <WhyChooseUsSection data={data.whyData as WhyData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
-    <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
     <TechPartners headerData={data.partnersHeader} variant={"subtitle"} logo={data.partnersLogos} />
+    <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
+    <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">
       <ContactCta data={data.ctaData as CtaData} descclass="max-w-[65ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]" />
     </div>
-    <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
   </>
 );
 

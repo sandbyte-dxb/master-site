@@ -2,10 +2,11 @@ import { portfolioData } from "../common/data";
 
 export const bannerData = {
   tag: "GAMING ZONE AV & IT · DUBAI, UAE",
-  heading: "Level Up Every Gaming Session.\n Bring the Action. Own the Game. ",
-  highlightLast: 6,
+  heading: "Gaming Zone Solutions in Dubai\n for Arenas, Lounges & Venues",
+  highlightLast: 5,
   description: "GS IT designs and installs the display, audio, lighting, and network systems that keep high-density gaming venues stable under real player load, not just on launch day.",
   backgroundImage: "/assets/images/gaming-zone/banner.jpeg",
+  backgroundImageAlt: "Gamers with headsets celebrating in a gaming zone",
   mobbanner: "/assets/images/gaming-zone/mob-banner.jpeg",
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "IT Experience" },
@@ -19,14 +20,15 @@ export const bannerData = {
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "/",
+      href: "#solutions",
+      hideUrl: true,
     },
     {
       text: "Talk to an expert",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary md:bg-transparent border md:border-white", // phones: light banner, so a solid blue button
       dark: true,
-      href: "/",
+      href: "/contact-it-services-dubai",
     },
   ],
 };
@@ -41,7 +43,7 @@ export const overviewData = {
 
 };
 export const servicesData = {
-  tag: "WHATS IS INSIDE THE SYSTEM ",
+  tag: "What Is Inside the System",
   heading: "Everything You Need for a \n Complete Gaming Experience",
   highlightLast: 4,
   subhead: "From immersive displays and powerful audio to reliable networking and dynamic lighting, every component works together to create an engaging, high-performance gaming environment.",
@@ -115,6 +117,7 @@ export const partnerslogoData = [
 
 export const recomData = {
   backgroundImage: "/assets/images/gaming-zone/ctabanner.jpeg",
+  backgroundImageAlt: "Three friends playing a console game",
   mobbanner: "/assets/images/gaming-zone/ctabanner.jpeg",
   tag: "",
   heading: "Discuss your gaming zone \n requirements with GS IT ",
@@ -122,6 +125,7 @@ export const recomData = {
   description: "Free consultation, no obligation. Walk us through your space.",
 
   cta: "Get a consultation ",
+  ctaHref: "/contact-it-services-dubai",
 };
 
 export const featuresData = {
@@ -163,8 +167,8 @@ items:[
  
 export const faqHeaderData = {
   tag: "FAQs",
-  heading: "Frequently Asked Questions",
-  highlightLast: 3,
+  heading: "Frequently Asked Questions\n on Gaming Zone Solutions",
+  highlightLast: 4,
   faqData: [
   {
     question: "What are Gaming Zone Solutions?",
@@ -220,14 +224,14 @@ export const ITArchitectureData = {
   {
     type: "card",
     icon: "Rocket",
-    title: "Zero Lag Performance",
-    description: "Provide instantaneous system response for critical applications, reducing latency, and enhancing operational efficiency.",
+    title: "Low-Latency Performance",
+    description: "Wired connections and a network sized for the number of stations keep the delay between player and screen low.",
   },
   {
     type: "card",
     icon: "Cast",
-    title: "Flawless Streaming",
-    description: "Enable uninterrupted high-definition content delivery for seamless presentations, demonstrations, and media operations.",
+    title: "Smooth Streaming",
+    description: "Live matches and streams get their own share of the network, so they stay clear while every station is busy.",
   },
   {
     type: "card",
