@@ -23,7 +23,8 @@ export const passwordlessAuthenticationVsMfaInBusinessSecurity: BlogPostContent 
   "listing": {
     "src": "/assets/images/blog/passwordless-authentication-vs-mfa-in-business-security/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Person typing on a laptop that shows a security presentation slide"
   },
   "dek": "How passkeys work as phishing-resistant multifactor authentication (MFA) in Microsoft Entra ID, and how to roll them out without locking people out.",
   "date": "2026-12-29",

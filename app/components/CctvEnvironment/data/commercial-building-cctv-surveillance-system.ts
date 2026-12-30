@@ -29,6 +29,8 @@ export const data: EnvPageContent = {
       "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-hero-new.jpg",
     mobbanner:
       "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-mob-banner-new.jpg",
+    backgroundImageAlt:
+      "Shopping mall corridor with a ceiling dome CCTV camera above the storefronts",
     buttons: [
       {
         text: "Coverage zones",

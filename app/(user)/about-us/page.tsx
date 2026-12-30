@@ -1,13 +1,15 @@
-import type { Metadata } from "next";
 import Index from "../../components/AboutUs/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import { aboutUsJsonLd, aboutUsMetadata } from "../../components/AboutUs/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/about-us") },
-};
+export const generateMetadata = aboutUsMetadata;
 
 const page = async () => {
-    return <Index />;
+    return (
+        <>
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: aboutUsJsonLd() }} />
+            <Index />
+        </>
+    );
 };
 
 export default page;

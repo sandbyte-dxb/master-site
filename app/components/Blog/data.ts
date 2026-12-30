@@ -1,7 +1,7 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
 
-// Blog listing content. There is no Blog model in the database yet: the articles come from the static posts
+// Blog listing content. The SEO is in ./seo.ts. There is no Blog model in the database yet: the articles come from the static posts
 // in ../BlogDetail (see ./articles.ts). The page only needs the BlogArticle shape.
 
 export type BlogCategory =
@@ -16,7 +16,9 @@ export interface BlogArticle {
   title: string;
   excerpt?: string;
   image: string;
+  imageAlt: string;
   featuredImage?: string; // larger photo for the featured card; defaults to image
+  featuredImageAlt?: string; // its alt text; defaults to imageAlt
   category: BlogCategory;
   type?: string; // badge above the title; defaults to "Blog"
   date: string; // ISO date, e.g. "2026-01-26"
@@ -26,19 +28,11 @@ export interface BlogArticle {
 
 const IMG = "/assets/images/blog";
 
-export const seo = {
-  title: "Technology Insights for UAE Businesses | GS IT Blog",
-  description:
-    "Clear analysis of IT infrastructure, cyber security, cloud, audio-visual and ELV decisions for UAE businesses, written by the GS IT team.",
-  url: "https://www.gs-it.ae/blogs",
-  image: `${IMG}/featured-voip-lan.webp`,
-};
-
 export const headerData: SectionHeaderData = {
   tag: "GS IT Insights",
   heading: "Technology Perspectives \n for UAE Business Leaders",
   highlightLast: 6, // all six words in the brand blue, as in the design
-  subhead: `Clear analysis of the technology decisions in front of your business, across IT infrastructure, cyber security, audio-visual and ELV systems. Written by GS IT, with ${portfolioData.years}+ years of delivery and ${portfolioFormatted.clients}+ clients across the UAE.`,
+  subhead: `Clear analysis of the technology decisions in front of your business, across IT infrastructure, cybersecurity, audio-visual and ELV systems. Written by GS IT, with ${portfolioData.years}+ years of delivery and ${portfolioFormatted.clients}+ clients across the UAE.`,
 };
 
 // Static text on the featured card. The article itself comes from `articles` below.
@@ -80,5 +74,5 @@ export const ctaData = {
   cta: "Talk to an expert",
   ctaHref: "/contact-it-services-dubai",
   image: `${IMG}/cta-expert.webp`,
-  imageAlt: "GS IT specialist on a call with a client",
+  imageAlt: "Smiling man in a pinstripe suit talking on a mobile phone",
 };

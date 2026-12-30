@@ -13,6 +13,7 @@ export interface buttons {
     bgButton: string;
     dark: boolean;
     href: string;
+    hideUrl?: boolean; // same-page target ("#…"): show no address on hover
 }
 export interface FeatureItem {
   tag: string;
@@ -80,6 +81,7 @@ export default function Banner({ data }: BannerProps ) {
                   bgButton={btn.bgButton}
                   dark={btn.dark}
                   href={btn.href}
+                  hideUrl={btn.hideUrl}
                 />
               ))}
             </div>

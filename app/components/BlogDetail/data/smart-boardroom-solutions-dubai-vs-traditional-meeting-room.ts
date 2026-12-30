@@ -24,7 +24,8 @@ export const smartBoardroomSolutionsDubaiVsTraditionalMeetingRoom: BlogPostConte
   "listing": {
     "src": "/assets/images/blog/smart-boardroom-solutions-dubai-vs-traditional-meeting-room/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Traditional meeting room with a projector beside a smart boardroom with a video wall"
   },
   "dek": "The failures that justify an upgrade, what the room needs to support it and how to judge the cost over the room's full life.",
   "date": "2026-12-11",

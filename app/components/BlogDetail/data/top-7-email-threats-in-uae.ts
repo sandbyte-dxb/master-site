@@ -23,7 +23,8 @@ export const top7EmailThreatsInUae: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/top-7-email-threats-in-uae/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Laptop showing an Outlook inbox with a phishing warning on a suspicious invoice email"
   },
   "dek": "Each common email threat paired with the controls that address it, how staff should report it and who responds.",
   "date": "2026-12-11",

@@ -23,7 +23,8 @@ export const voipSecurityWhyOfficeCallsAreCyberTargets: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/voip-security-why-office-calls-are-cyber-targets/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Person working on a laptop showing a shield icon protecting a call between two users"
   },
   "dek": "The controls that protect IP phone systems from toll fraud, eavesdropping and disruption, and what to do if fraud happens.",
   "date": "2026-12-11",

@@ -24,7 +24,8 @@ export const ransomwareInUaePrepareForAiPoweredCyberattacks: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/ransomware-in-uae-prepare-for-ai-powered-cyberattacks/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Laptop screen showing a ransomware warning at 50 percent while a person types"
   },
   "dek": "Who does what before an incident, how to prove recovery will work and the decisions leadership must make in the first hours.",
   "date": "2026-12-11",

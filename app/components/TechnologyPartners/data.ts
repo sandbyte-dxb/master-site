@@ -1,4 +1,4 @@
-// Technology partners page: copy, partner directory and SEO, from the handoff (gsit-technology-partners-pages-handoff)
+// Technology partners page: copy and partner directory, from the handoff (gsit-technology-partners-pages-handoff). The SEO is in ./seo.ts
 
 export interface Partner {
   name: string;
@@ -59,7 +59,7 @@ export const partners: Partner[] = [
   {
     name: "Biamp",
     description: "Networked audio processing and conferencing.",
-    status: "Authorised Dealer",
+    status: "Authorized Dealer",
     categories: [4],
     logo: "/assets/images/technology-partners/logos/biamp.webp",
     href: "/biamp-partner-dubai",
@@ -243,6 +243,7 @@ export const partners: Partner[] = [
     description: "TeamConnect ceiling and wireless microphones.",
     categories: [4],
     logo: "/assets/images/technology-partners/logos/sennheiser.webp",
+    href: "/sennheiser-partner-dubai",
     keywords: "audio",
   },
   {
@@ -257,6 +258,7 @@ export const partners: Partner[] = [
     description: "Ceiling array and wireless microphones.",
     categories: [4],
     logo: "/assets/images/technology-partners/logos/shure.webp",
+    href: "/shure-partner-dubai",
     keywords: "audio",
   },
   {
@@ -320,13 +322,6 @@ const IMG = "/assets/images/technology-partners";
 
 export const technologyPartnersPage = {
   slug: "technology-partners",
-  seo: {
-    title: "Technology Partners in Dubai: IT, Security and AV | GS IT",
-    description:
-      "Explore GS IT’s technology partners in Dubai. Find brands for cybersecurity, cloud, infrastructure and AV, and discuss your project with our engineers.",
-    image: `${IMG}/og-technology-partners.jpg`,
-    imageAlt: "GS IT technology partners in Dubai for cybersecurity, cloud, IT infrastructure and AV",
-  },
   hero: {
 
     tag: "Technology partners · Dubai",
@@ -336,9 +331,9 @@ export const technologyPartnersPage = {
       "Our engineers help you choose technology that fits your existing systems, then install and support it across your Dubai offices.",
     image: `${IMG}/cover.webp`,
     mobileImage: `${IMG}/cover-900.webp`,
-    imageAlt: "Technology partner logos for IT, security and AV",
+    imageAlt: "Stacked blue and clear glass cubes on a light blue background",
     buttons: [
-      { text: "Explore partners", href: "#directory" },
+      { text: "Explore partners", href: "#directory", hideUrl: true },
       { text: "Talk to an expert", href: "contact-us", outline: true },
     ],
   },
@@ -361,11 +356,12 @@ export const technologyPartnersPage = {
         question: "Can I combine products from different brands?",
         answer:
           "Yes. For a meeting room, for example, we check how the camera, microphones and displays work with your conferencing platform and network before recommending a setup.",
+        links: [{ text: "For a meeting room, for example", href: "/meeting-room-solutions" }],
       },
       {
-        question: "Is GS IT an authorised partner for every brand?",
+        question: "Is GS IT an authorized partner for every brand?",
         answer:
-          "Partner status varies by manufacturer. Open a brand in the directory to see listed credentials. If your tender requires a specific authorisation, ask us for current documentation before you order.",
+          "Partner status varies by manufacturer. Open a brand in the directory to see listed credentials. If your tender requires a specific authorization, ask us for current documentation before you order.",
       },
       {
         question: "What should I compare beyond the purchase price?",

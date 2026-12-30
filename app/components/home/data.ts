@@ -7,7 +7,7 @@ export const bannerData = {
     "From enterprise AV and SIRA-approved ELV to cybersecurity and managed IT, our specialist companies work together to deliver complex, multi-system projects at scale.",
   backgroundImage: "/assets/images/home/banner1.jpeg",
   backgroundImageAlt:
-    "IT professional working on technology solutions for a business",
+    "IT consultant working on a laptop at a white office desk",
   mobbanner: "/assets/images/home/home-mobile-banner.jpg",
   buttons: [
 
@@ -25,6 +25,7 @@ export const bannerData = {
       bgButton: "bg-white",
       dark: false,
       href: "#whatwedo",
+      hideUrl: true,
     },
   ],
 };
@@ -72,7 +73,7 @@ export const whatGsitData = {
   heading: "IT Solutions for Every \n Part of Your Business",
   highlightLast: 4,
   subhead:
-    "Each service is delivered by a dedicated team of specialists who understand how it fits into your wider IT environment.",
+    "GS IT is an IT solutions company based in Dubai Silicon Oasis, serving businesses across the UAE. Each service is delivered by a dedicated team of specialists who understand how it fits into your wider IT environment.",
   items: [
     {
       icon: "Projector",
@@ -134,7 +135,7 @@ export const logosData = [
   { src: "/assets/images/home/org/org6.svg", alt: "Dubai Health Authority" },
   { src: "/assets/images/home/org/org7.svg", alt: "ASGC" },
   { src: "/assets/images/home/org/org8.svg", alt: "Al Ghurair" },
-  { src: "/assets/images/home/org/org9.svg", alt: "Bahara" },
+  { src: "/assets/images/home/org/org9.svg", alt: "Bayara" },
   { src: "/assets/images/home/org/org10.svg", alt: "Doha Bank" },
   { src: "/assets/images/home/org/org11.svg", alt: "Mercedes-Benz" },
   { src: "/assets/images/home/org/org12.svg", alt: "Rolls-Royce" },
@@ -399,7 +400,7 @@ export const whyOnePartnerData = {
   heading: "Fewer vendors to manage.\nOne partner accountable.",
   highlightLast: 3,
   subhead:
-    "Choosing an IT solution provider in Dubai often means approving separate firms for the network, cameras and meeting rooms. With GS IT, one company designs those systems to work together and answers for all of them.",
+    "Choosing an IT solutions provider in Dubai often means approving separate firms for the network, cameras and meeting rooms. With GS IT, one company designs those systems to work together and answers for all of them.",
   cards: [
     {
       icon: "ShieldCheck",
@@ -468,6 +469,9 @@ export const faqHeaderData = {
       question: "Can one company really specialize in IT, AV and physical security?",
       answer:
         "Yes. Each service has its own department, staffed by experienced, certified engineers. Our AV team holds AVIXA certifications, including CTS and ANP, and our CCTV installation is SIRA-approved. Cybersecurity, network infrastructure, cloud and managed IT services each have dedicated engineering teams. GS IT manages the overall scope, giving you one point of contact from assessment to ongoing support.",
+      links: [
+        { text: "our CCTV installation is SIRA-approved", href: "/sira-approved-cctv-company-dubai" },
+      ],
     },
     {
       category: "Expertise and capabilities",
@@ -480,24 +484,41 @@ export const faqHeaderData = {
       question: "Can we engage GS IT for a single service?",
       answer:
         "Yes. Each department delivers projects independently. You can engage us for a firewall upgrade, meeting room installation, structured cabling or Microsoft 365 migration without changing your existing IT provider or support arrangements.",
+      links: [
+        { text: "You can engage us for a firewall upgrade", href: "/next-generation-firewall" },
+        { text: "meeting room installation", href: "/meeting-room-solutions" },
+        { text: "structured cabling", href: "/structured-cabling-company" },
+        { text: "Microsoft 365 migration", href: "/microsoft-365-migration-service" },
+      ],
     },
     {
       category: "Expertise and capabilities",
       question: "How do you manage projects involving multiple technologies?",
       answer:
         "Each department takes responsibility for its area of expertise. For a new office, for example, our network engineers plan connectivity, our AV engineers design the meeting rooms, and our physical security team handles CCTV and access control. GS IT coordinates the design, installation, testing and handover across all systems.",
+      links: [
+        { text: "our physical security team handles CCTV and access control", href: "/access-control-systems" },
+      ],
     },
     {
       category: "Expertise and capabilities",
       question: "Which technology brands do you work with?",
       answer:
         "We work with technology providers including Microsoft, Cisco, Fortinet, Sophos, Dell and Huawei. Our recommendations take into account your existing infrastructure, technical requirements, budget and long-term support needs. Where several options are suitable, we explain the differences in performance, cost and maintenance.",
+      links: [
+        { text: "We work with technology providers", href: "/technology-partners" },
+      ],
     },
     {
       category: "Expertise and capabilities",
       question: "Which cloud platforms do you work with?",
       answer:
         "Our cloud department specializes exclusively in Microsoft technologies. We license, migrate, secure and manage Microsoft 365 and Azure environments, and help businesses deploy Microsoft Copilot. We don’t undertake AWS, Google Cloud or Oracle Cloud projects.",
+      links: [
+        { text: "We license, migrate, secure and manage Microsoft 365", href: "/microsoft-365" },
+        { text: "Azure environments", href: "/azure-cloud-solutions" },
+        { text: "help businesses deploy Microsoft Copilot", href: "/microsoft-copilot" },
+      ],
     },
     // Support and accountability
     {
@@ -511,6 +532,10 @@ export const faqHeaderData = {
       question: "What happens if a critical system fails outside office hours?",
       answer:
         "Remote IT support is available up to 24/7, depending on your plan. Clients on a GS IT AMC receive a 0–10 minute remote response on all priorities during their agreed support hours. Eligible managed service plans include 24/7 security monitoring. On-site attendance and response commitments depend on the terms of your service level agreement (SLA).",
+      links: [
+        { text: "Remote IT support is available up to 24/7", href: "/remote-it-support-dubai" },
+        { text: "Clients on a GS IT AMC", href: "/it-amc-dubai" },
+      ],
     },
     // Working with your existing IT environment
     {
@@ -518,6 +543,9 @@ export const faqHeaderData = {
       question: "Can you work alongside our internal IT team or existing service providers?",
       answer:
         "Yes. We can provide specialist expertise for a particular project, manage selected systems or take responsibility for day-to-day IT operations. We agree on responsibilities, access permissions and escalation procedures with your team before work begins.",
+      links: [
+        { text: "take responsibility for day-to-day IT operations", href: "/it-outsourcing-dubai" },
+      ],
     },
     {
       category: "Working with your existing IT environment",
@@ -543,6 +571,9 @@ export const faqHeaderData = {
       question: "How is pricing structured?",
       answer:
         "Project pricing depends on the scope of work and site requirements. Following an assessment, we provide a proposal covering the solution design, bill of materials, implementation timeline and costs. Ongoing support is priced through an annual maintenance contract (AMC) or a managed service plan, based on the systems covered and the agreed service levels.",
+      links: [
+        { text: "a managed service plan", href: "/managed-it-services-dubai" },
+      ],
     },
     {
       category: "Pricing, contracts and compliance",

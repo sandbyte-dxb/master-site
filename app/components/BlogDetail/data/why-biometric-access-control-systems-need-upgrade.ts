@@ -23,7 +23,8 @@ export const whyBiometricAccessControlSystemsNeedUpgrade: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/why-biometric-access-control-systems-need-upgrade/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Hand placing a finger on a wall-mounted fingerprint access control reader"
   },
   "dek": "The signs a biometric system needs replacing, the credential options to compare and how to handle fallback and biometric data.",
   "date": "2026-12-29",

@@ -27,7 +27,7 @@ const Index = ({ careers }: { careers: PublicCareer[] }) => (
           </div>
           <p className="mt-4 2xl:mt-6 text-18 text-paragraph max-w-[60ch]">{heroData.description}</p>
           <div className="pt-6 md:pt-10">
-            <CustomButton text={heroData.cta} href={heroData.ctaHref} dark hoverScroll icon={ARROW} />
+            <CustomButton text={heroData.cta} href={heroData.ctaHref} dark hoverScroll hideUrl icon={ARROW} />
           </div>
         </div>
       </div>

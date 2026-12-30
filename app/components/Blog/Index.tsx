@@ -37,7 +37,7 @@ const Index = () => (
               {featuredArticle.type ?? "Blog"}
             </span>
             <p className="mt-4 2xl:mt-6.5 text-16 !leading-[1.375] uppercase tracking-[6%] text-primary">
-              {featuredArticle.category} . <time dateTime={featuredArticle.date}>{formatArticleDate(featuredArticle.date)}</time>
+              {featuredArticle.category} · <time dateTime={featuredArticle.date}>{formatArticleDate(featuredArticle.date)}</time>
             </p>
             <h2 className="mt-4 2xl:mt-6 text-32 font-medium tracking-[-3%] text-primary lg:max-w-[32ch]">{toTitleCase(featuredArticle.title)}</h2>
             <p className="mt-4 2xl:mt-6 text-18 text-paragraph lg:max-w-[52ch]">{featuredArticle.excerpt}</p>
@@ -48,7 +48,7 @@ const Index = () => (
           <div className="order-1 aspect-[5/3.3078] overflow-hidden rounded-xl lg:order-2">
             <Image
               src={featuredArticle.featuredImage ?? featuredArticle.image}
-              alt={featuredArticle.title}
+              alt={featuredArticle.featuredImageAlt ?? featuredArticle.imageAlt}
               width={1525}
               height={914}
               fetchPriority="high"

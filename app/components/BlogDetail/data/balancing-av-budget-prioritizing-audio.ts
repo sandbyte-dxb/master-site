@@ -23,7 +23,8 @@ export const balancingAvBudgetPrioritizingAudio: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/balancing-av-budget-prioritizing-audio/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Boardroom with an oval table, table microphones and a wall display showing four video call participants"
   },
   "dek": "Why audio decides whether a meeting room works, how to weigh spend by room type and what to test before sign-off.",
   "date": "2026-12-11",
