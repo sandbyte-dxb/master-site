@@ -13,7 +13,7 @@ export interface AboutIntroData {
   heading: string;
   highlightLast: number;
   subhead: string; 
-  button: {
+  buttons: {
     text: string;
     icon: string;
     bgButton: string;
@@ -21,7 +21,7 @@ export interface AboutIntroData {
     href: string;
     hoverScroll?: boolean;
     hideUrl?: boolean;
-  };
+  }[];
   team: string[];
 }
 
@@ -108,8 +108,10 @@ export default function AboutIntro({ data }: AboutIntroProps) {
                </div>
              
 
-            <div className="mt-52 flex flex-col sm:flex-row">
-              <CustomButton {...data.button} />
+            <div className="mt-52 flex flex-col gap-4 sm:flex-row sm:flex-wrap">
+              {data.buttons.map((button) => (
+                <CustomButton key={button.href} {...button} />
+              ))}
             </div>
           </div>
 
