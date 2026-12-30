@@ -3,16 +3,6 @@ import { portfolioData } from "@/app/components/common/data";
 const IMG = "/assets/images/absen-partner";
 const START = "#start"; // enquiry form at the bottom of the page
 
-export const seo = {
-  title: "Absen LED Partner in Dubai | Absen LED Display Supplier | GS IT",
-  description:
-    "GS IT is an Absen partner in Dubai, supplying and installing Absen LED video walls, all-in-one meeting room displays, control room and outdoor LED across the UAE.",
-  ogTitle: "Absen LED Partner in Dubai | GS IT",
-  ogDescription:
-    "Absen LED video walls, meeting room, control room and outdoor displays from GS IT, with survey, on-site demo, installation and support across the UAE.",
-  image: `${IMG}/banner.webp`,
-};
-
 export const bannerData = {
   badge: { label: "Absen partner in Dubai", logo: `${IMG}/badge.png`, alt: "Absen" },
   tag: "Absen Partner in Dubai",
@@ -21,10 +11,11 @@ export const bannerData = {
   description:
     "GS IT supplies, installs and supports Absen LED displays across the UAE, from all-in-one meeting room screens to lobby video walls, control rooms and outdoor signage. We match the pixel pitch to your viewing distance, engineer the structure and power, and stay accountable once the wall is live.",
   backgroundImage: `${IMG}/hero-banner.webp`,
+  backgroundImageAlt: "LED display on the wall of a meeting room, supplied by Absen partner GS IT in Dubai",
   mobbanner: `${IMG}/mob-banner-v4.jpg`, // photo part of the hero (no empty wall), shown 340px tall on phones
   buttons: [
-    { text: "Explore displays", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: START },
+    { text: "Explore displays", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: START, hideUrl: true },
   ],
   points: [
     { value: `${portfolioData.years}+ years`, desc: "delivering IT in the UAE" },
@@ -114,7 +105,7 @@ export const rangeData = {
       alt: "Absen CL V3 fine-pitch LED cabinet, front and rear",
       tag: "Corporate and retail",
       title: "Fine-pitch video walls",
-      lead: "Seamless LED walls for lobbies, experience centres and retail, built to whatever size the wall allows.",
+      lead: "Seamless LED walls for lobbies, experience centers and retail, built to whatever size the wall allows.",
       categories: [
         {
           title: "CL V3 Series",
@@ -123,7 +114,7 @@ export const rangeData = {
         { title: "NX Series", text: "Thin 16:9 panels that build to 4K and 8K walls, for wall-mounted, hung or stacked installation." },
         { title: "ALT Series", text: "Compact, close-view panels designed to blend into interiors, for hotels, exhibitions and hospitality spaces." },
       ],
-      bestFor: ["Lobbies", "Experience centres", "Retail"],
+      bestFor: ["Lobbies", "Experience centers", "Retail"],
       buttons: rangeButtons,
     },
     {
@@ -140,7 +131,7 @@ export const rangeData = {
           text: "Absen pairs the KLCOB V2 with Datapath Aetria. We integrate the wall with your controller and sources so operators manage every feed from one place.",
         },
       ],
-      bestFor: ["Operations centres", "NOC and SOC", "Crisis rooms"],
+      bestFor: ["Operations centers", "NOC and SOC", "Crisis rooms"],
       buttons: rangeButtons,
     },
     {
@@ -179,7 +170,7 @@ export const rangeData = {
       title: "Replacing an LCD video wall or projector?",
       lead: "Bezel lines, faded projection and failing panels are the usual reasons clients move to LED. We assess what you have, then plan a replacement that reuses whatever still works.",
       categories: [
-        { title: "LCD video walls", text: "No bezel lines through text and faces, and no colour drift between panels as they age." },
+        { title: "LCD video walls", text: "No bezel lines through text and faces, and no color drift between panels as they age." },
         { title: "Projection", text: "Readable with the room lights on, with no lamps or filters to replace." },
         { title: "Older LED walls", text: "Finer pitch at the same wall size, on a current series with spares support." },
         {
@@ -212,22 +203,22 @@ export const choosingData = {
   heading: "Pixel pitch decides\n what your audience sees",
   highlightLast: 4,
   subhead:
-    "Pitch is the distance between pixels. Too coarse and text breaks up; too fine and you pay for detail nobody can see. As a rule of thumb, the closest comfortable viewing distance in metres roughly equals the pitch in millimetres.",
+    "Pitch is the distance between pixels. Too coarse and text breaks up; too fine and you pay for detail nobody can see. As a rule of thumb, the closest comfortable viewing distance in meters roughly equals the pitch in millimeters.",
   data: [
     {
       icon: "Monitor",
       title: "Under 1.2 mm",
-      description: "Boardrooms and control rooms, viewed from about one metre. Small text and dense data stay sharp.",
+      description: "Boardrooms and control rooms, viewed from about one meter. Small text and dense data stay sharp.",
     },
     {
       icon: "LayoutGrid",
       title: "1.2 to 2 mm",
-      description: "Meeting rooms, lobbies and experience centres, viewed from about 1.5 to 2 metres and beyond.",
+      description: "Meeting rooms, lobbies and experience centers, viewed from about 1.5 to 2 meters and beyond.",
     },
     {
       icon: "Landmark",
       title: "2.5 to 4 mm",
-      description: "Auditoriums, stages and large atriums, where the audience sits three metres away or more.",
+      description: "Auditoriums, stages and large atriums, where the audience sits three meters away or more.",
     },
     {
       icon: "Sun",
@@ -281,7 +272,7 @@ export const servicesData = {
       icon: "Headphones",
       title: "Content and support",
       description:
-        "Content from GS IT's Digital team, plus maintenance and spares. Clients on a GS IT AMC contract get a 10-minute response on critical issues.",
+        "Content from GS IT's Digital team, plus maintenance and spares. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
     },
   ],
 };
@@ -296,7 +287,7 @@ export const procedureData = {
     { title: "Design and proposal", text: "Absen series, pitch, size, structure, bill of materials and timeline in one document." },
     { title: "On-site demo", text: "You review image quality in your own space. Procurement starts only after you agree." },
     { title: "Supply and install", text: "Structure, cabinets, power, data and processing, planned around your working hours." },
-    { title: "Calibrate and hand over", text: "Colour calibration, team training, documentation and ongoing support." },
+    { title: "Calibrate and hand over", text: "Color calibration, team training, documentation and ongoing support." },
   ],
 };
 
@@ -308,7 +299,7 @@ export const whyData = {
     "Your LED wall connects to your network, meeting rooms, control systems and content. We support all of it, so a fault has one owner instead of a chain of vendors.",
   data: [
     { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
-    { value: "10 min", title: "Critical response on AMC", text: "Response time on critical issues for clients on a GS IT AMC contract." },
+    { value: "0–10 min", title: "Remote response on all priorities", text: "Response time for clients on a GS IT AMC contract." },
     { value: `${portfolioData.employees}+`, title: "Specialists in-house", text: "AV, network, cloud and security teams under one roof." },
   ],
 };
@@ -331,12 +322,12 @@ export const faqHeaderData = {
     {
       question: "What pixel pitch do we need?",
       answer:
-        "It depends on how close your audience sits. As a rule of thumb, the closest comfortable viewing distance in metres roughly equals the pitch in millimetres. We confirm it at site survey against your room, content and budget.",
+        "It depends on how close your audience sits. As a rule of thumb, the closest comfortable viewing distance in meters roughly equals the pitch in millimeters. We confirm it at site survey against your room, content and budget.",
     },
     {
       question: "Should we choose LED or an LCD video wall?",
       answer:
-        "LED has no bezel lines, scales to almost any size and keeps colour consistent across the wall. For small walls viewed very close, LCD can still be a sensible choice. We will tell you plainly which suits your room.",
+        "LED has no bezel lines, scales to almost any size and keeps color consistent across the wall. For small walls viewed very close, LCD can still be a sensible choice. We will tell you plainly which suits your room.",
     },
     {
       question: "Can we see the display before we buy?",

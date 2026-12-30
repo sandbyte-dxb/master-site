@@ -3,9 +3,11 @@
 import SectionHeader from "@/app/components/common/Heading/SectionHeader"; 
 import ComparisonTable from "@/app/components/common/Difference/ComparisonTable";   
 import Cta from "@/app/components/common/Cta";
+import type { TextWithLinks } from "@/app/components/common/TextLinks";
  
   export interface tabledata {
   scenario: string; without: string; with: string;
+  withLinks?: TextWithLinks["links"]; // optional: phrases in the "with" text that link somewhere (see TextLinks); left off, the text shows as before
 }
 
 export interface FeatureItem {

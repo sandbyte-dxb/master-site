@@ -1,23 +1,14 @@
 import { portfolioData } from "@/app/components/common/data";
-import type { AvPartnerData } from "../types";
+import type { AvPartnerContent } from "../types";
 import { ctaPhone, ctaEmail } from "../shared";
 
 const IMG = "/assets/images/aver";
 const HERO_ALT = "Meeting room with an AVer video bar under a wall display showing the AVer logo";
 
 // Generated from the Jabra / Extron / AVer partner pages handoff: pages/aver-partner-dubai.html
-export const averPartner: AvPartnerData = {
+// Visible content only: head tags and schema are in ../seo/aver-partner-dubai.seo.ts
+export const averPartner: AvPartnerContent = {
   slug: "aver-partner-dubai",
-  seo: {
-    title: "AVer Partner Dubai | PTZ Cameras and Video Bars | GS IT",
-    description: "GS IT is an AVer partner in Dubai. We supply, install and support AVer PTZ cameras, video bars and ceiling speakerphones in the UAE. Talk to an engineer.",
-    // Share image: the phone banner (JPEG), its real size and type, and the banner alt
-    image: `${IMG}/aver-hero-mobile.jpg`,
-    imageAlt: HERO_ALT,
-    imageWidth: 1000,
-    imageHeight: 952,
-    imageType: "image/jpeg",
-  },
   bannerOverlay: true,
   bannerLight: true, // light hero: dark text on a white fade over the bright meeting room photo
   bannerMobileImageHeight: 340, // phones: banner photo 340px tall
@@ -30,14 +21,14 @@ export const averPartner: AvPartnerData = {
     backgroundImageAlt: HERO_ALT,
     mobbanner: `${IMG}/aver-hero-mobile.jpg`, // 1000×952, cut around the display and the table
     buttons: [
-      { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-      { text: "Talk to an AV engineer", icon: "", bgButton: "bg-white", dark: false, href: "#start" },
+      { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+      { text: "Talk to an AV engineer", icon: "", bgButton: "bg-white", dark: false, href: "#start", hideUrl: true },
     ],
     points: [
       { value: "PTZ", desc: "Pan, tilt and optical zoom" },
       { value: "AI", desc: "Auto tracking and framing" },
       { value: "USB + IP", desc: "Works with any meeting app" },
-      { value: "10 min", desc: "AMC critical response, remote" },
+      { value: "0–10 min", desc: "Remote response on all priorities" },
     ],
   },
   whyData: {

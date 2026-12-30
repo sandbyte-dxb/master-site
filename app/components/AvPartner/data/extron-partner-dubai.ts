@@ -1,21 +1,13 @@
 import { portfolioData } from "@/app/components/common/data";
-import type { AvPartnerData } from "../types";
+import type { AvPartnerContent } from "../types";
 import { ctaPhone, ctaEmail } from "../shared";
 
 const IMG = "/assets/images/extron";
 
 // Generated from the Jabra / Extron / AVer partner pages handoff: pages/extron-partner-dubai.html
-export const extronPartner: AvPartnerData = {
+// Visible content only: head tags and schema are in ../seo/extron-partner-dubai.seo.ts
+export const extronPartner: AvPartnerContent = {
   slug: "extron-partner-dubai",
-  seo: {
-    title: "Extron Partner Dubai | AV Switching and Control | GS IT",
-    description: "GS IT is an Extron partner in Dubai. We design, install, program and support Extron switching, control, audio and AV over IP. Talk to an AV engineer.",
-    image: `${IMG}/extron-partner-dubai-mob-banner.jpeg`, // share image = mobile banner (JPEG copy of mob-extron-hero.webp)
-    imageAlt: "Extron room booking touchpanel showing Available on the wall outside a meeting room",
-    imageWidth: 920,
-    imageHeight: 765,
-    imageType: "image/jpeg",
-  },
   bannerOverlay: true, // dark fade behind the white copy: the hero is a full bright room photo
   bannerData: {
     tag: "Extron partner in Dubai",
@@ -23,16 +15,17 @@ export const extronPartner: AvPartnerData = {
     highlightLast: 5,
     description: "GS IT is an Extron partner in Dubai. We design, supply, install and program Extron switching, control, audio and AV over IP, so your meeting rooms, classrooms and boardrooms across the UAE behave the same way every time someone walks in.",
     backgroundImage: `${IMG}/extron-hero.webp`,
-    mobbanner: `${IMG}/mob-extron-hero.webp`,
+    backgroundImageAlt: "Extron room booking touch panel on the wall outside a meeting room",
+    mobbanner: `${IMG}/extron-partner-dubai-mob-banner.jpeg`, // JPEG copy of mob-extron-hero.webp (same picture, 920×765); also the share image
     buttons: [
-      { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-      { text: "Talk to an AV engineer", icon: "", bgButton: "bg-white", dark: false, href: "#start" },
+      { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+      { text: "Talk to an AV engineer", icon: "", bgButton: "bg-white", dark: false, href: "#start", hideUrl: true },
     ],
     points: [
       { value: "4K", desc: "Signal switching and distribution" },
       { value: "NAV Pro", desc: "AV over IP on your network" },
       { value: "1 panel", desc: "To run the whole room" },
-      { value: "10 min", desc: "AMC critical response, remote" },
+      { value: "0–10 min", desc: "Remote response on all priorities" },
     ],
   },
   whyData: {
@@ -64,7 +57,7 @@ export const extronPartner: AvPartnerData = {
         title: "AV over IP for IT teams",
         dim: "",
         text: [
-          "NAV Pro sends 4K video over standard network switches, with management your IT team recognises.",
+          "NAV Pro sends 4K video over standard network switches, with management your IT team recognizes.",
         ],
       },
       {
@@ -104,7 +97,7 @@ export const extronPartner: AvPartnerData = {
             text: "Presentation and matrix switchers that combine sources and send them to displays.",
           },
           { title: "DTP3 extension", text: "Sends video, audio and control up to 100 m over shielded CAT 6A cable." },
-          { title: "XTP Systems", text: "Fibre and twisted-pair signal distribution for larger and longer runs." },
+          { title: "XTP Systems", text: "Fiber and twisted-pair signal distribution for larger and longer runs." },
         ],
       },
       {
