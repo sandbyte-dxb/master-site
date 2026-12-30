@@ -2,7 +2,7 @@ import { portfolioData } from "@/app/components/common/data";
 
 const CTABANNER = "/assets/images/cisco/cisco-firewall-solutions/cta-banner.webp";
 const BANNER = "/assets/images/cisco/cisco-firewall-solutions/banner.webp"; 
-const CONTACT_URL = "/contact-it-services-dubai";
+export const CONTACT_URL = "/contact-it-services-dubai";
 
 export const ciscoBadge = {
   logo: `/assets/images/cisco/cisco-firewall-solutions/cisco-partner.webp`,
@@ -18,9 +18,10 @@ export const bannerData = {
   description:
     "Cisco Secure Firewall appliances for offices and branches, with intrusion prevention, application control and VPN in one device. GS IT sizes, installs and supports them, so the firewall you buy matches the traffic you run.",
   backgroundImage: `${BANNER}`,
+  backgroundImageAlt: "Stack of Cisco Secure Firewall appliances on a desk",
   mobbanner: "/assets/images/cisco/cisco-firewall-solutions/mob-banner.jpeg",
   buttons: [
-    { text: "Explore firewalls", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore firewalls", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [

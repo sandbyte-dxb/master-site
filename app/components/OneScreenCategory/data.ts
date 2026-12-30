@@ -9,27 +9,19 @@ import { onescreenEnquiry } from "@/app/components/OneScreenProduct/enquiry";
 
 const LED = "/store/led-video-walls/onescreen";
 
-export const seo = {
-  url: "/onescreen-interactive-display-products",
-  title: "OneScreen Touchscreens & LED Video Walls in Dubai | GS IT",
-  description:
-    "Browse OneScreen interactive touchscreens and LED video walls in Dubai with GS IT. Core, TL7, Wandr, All-in-One, Poster, Foldable and Modular models.",
-  // No mobile banner, so the share image is the desktop banner (1850 × 850)
-  image: `${IMG}/presenter-showing-a-onescreen-display-in-a-meeting-room.jpg`,
-  imageWidth: 1850,
-  imageHeight: 850,
-  imageType: "image/jpeg",
-  imageAlt: "Presenter showing a OneScreen display in a meeting room",
-};
+// Visible content only: head tags and schema are in ./seo.ts
+// No mobile banner, so the desktop banner is used on phones and as the share image
+const HERO = `${IMG}/presenter-showing-a-onescreen-display-in-a-meeting-room.jpg`;
 
 export const bannerData: BannerData = { 
   tag: "For Business & Education",
-  heading: "Touchscreens & LED Walls\n From the OneScreen Range",
-  highlightLast: 4,
+  heading: "OneScreen Touchscreens & LED Walls\n in Dubai & the UAE",
+  highlightLast: 5,
   description:
     "The range stretches between a 32″ touchscreen on wheels and LED walls large enough for an auditorium. GS IT brings each model to schools and businesses across the UAE, with genuine products and installation by our own team.",
-  backgroundImage: seo.image,
-  mobbanner: seo.image, // no separate mobile banner in the handoff
+  backgroundImage: HERO,
+  backgroundImageAlt: "Presenter showing a OneScreen display in a meeting room",
+  mobbanner: HERO, // no separate mobile banner in the handoff
   buttons: [
     { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: "#enquiry", hideUrl: true },

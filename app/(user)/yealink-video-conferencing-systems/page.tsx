@@ -1,36 +1,16 @@
-import type { Metadata } from "next";
-import Index from "../../components/YealinkVideoConferencing/Index";
+import Index from "@/app/components/YealinkVideoConferencing/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/YealinkVideoConferencing/data";
+import { yealinkVideoConferencingMetadata, yealinkVideoConferencingJsonLd } from "@/app/components/YealinkVideoConferencing/seo";
 
-export const metadata: Metadata = {
-  alternates: {
-    canonical: canonicalUrl("/yealink-video-conferencing-systems"),
-  },
-  title: "Yealink Video Conferencing Solutions in Dubai | GS IT",
-  description:
-    "Yealink video conferencing in Dubai: MeetingBars, Teams Rooms and Zoom Rooms kits, USB cameras and displays. Supplied, installed and supported by GS IT, a Yealink Gold partner.",
-};
+// Head tags and JSON-LD live in the page's SEO file (YealinkVideoConferencing/seo.ts).
+export const metadata = yealinkVideoConferencingMetadata;
 
-const page = async () => {
-  return (
+const page = () => (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd(
-            "/yealink-video-conferencing-systems",
-            faqHeaderData.faqData,
-          ),
-        }}
-      />
-      <PageSchema path="/yealink-video-conferencing-systems" />
-      <Index />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: yealinkVideoConferencingJsonLd() }} />
+        <PageSchema path="/yealink-video-conferencing-systems" />
+        <Index />
     </>
-  );
-};
+);
 
 export default page;

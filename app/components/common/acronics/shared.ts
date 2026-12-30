@@ -26,7 +26,7 @@ export const acronisCrumbs = (product?: string): CrumbItem[] =>
 export const acronisPoints: PointsItem[] = [
   { value: `${portfolioData.years}+`, desc: "Years in UAE IT" },
   { value: `${CLIENTS}+`, desc: "UAE clients" },
-  { value: "10 min", desc: "Critical response, managed plans" },
+  { value: "0–10 min", desc: "Remote response on all priorities" },
   { value: `${portfolioData.google_score}/5`, desc: "Google rating" },
 ];
 
@@ -74,7 +74,7 @@ export const acronisEnquiry = (opts: {
   ticks: [
     "Acronis Gold Service Provider",
     "20+ Acronis-certified engineers",
-    "10-minute remote critical response on managed plans",
+    "0–10 minute remote response on all priorities on managed plans",
     "Quarterly recovery testing on managed plans",
   ],
   ticksAfterSteps: true,

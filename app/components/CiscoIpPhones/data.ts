@@ -9,14 +9,7 @@ const MOB_BANNER = `${IP_PHONE_IMG}/cisco-ip-phones-mob-banner.jpeg`;
 const CTA_BANNER = `${IP_PHONE_IMG}/cisco-ip-phones-cta-banner.webp`;
 export const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  title: "Cisco IP Phones in Dubai | Desk, Wireless and DECT | GS IT",
-  description: "Buy Cisco IP phones in Dubai: Desk Phone 9800, IP Phone 8800, Wireless Phone 9821 and IP DECT 6800.",
-  ogTitle: "Cisco IP Phones in Dubai | GS IT",
-  ogDescription:
-    "Cisco desk, wireless and DECT phones for Webex Calling and CUCM, supplied, configured and supported by GS IT across the UAE.",
-  image: MOB_BANNER, // Share image: the page's mobile banner
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: {
@@ -30,9 +23,10 @@ export const bannerData = {
   description:
     "Cisco desk, wireless and DECT phones for Webex Calling and Cisco Unified Communications Manager. GS IT supplies, configures and supports them, so every desk, ward and shop floor is ready to call.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Cisco IP desk phone with a color screen on an office desk",
   mobbanner: MOB_BANNER,
   buttons: [
-    { text: "Explore phones", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore phones", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [

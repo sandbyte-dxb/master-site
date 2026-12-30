@@ -15,26 +15,21 @@ const img = (file: string) => `${FS_IMG}/${file}`;
 const primary = (text: string, href: string) => ({ text, icon: "ArrowRight", bgButton: "bg-primary", dark: true, href });
 const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg-white", dark: false, href });
 
-export const seo = {
-  title: "FortiSwitch Secure Switches in Dubai | Fortinet Partner | GS IT",
-  description: "FortiSwitch access, campus and data center switches, with PoE up to 90 W per port and FortiGate management, from GS IT in Dubai.",
-  ogTitle: "FortiSwitch Secure Switches | GS IT",
-  ogDescription: "Secure access, campus and data center switches, managed from your FortiGate. Sized, installed and supported by GS IT.",
-  image: MOB_BANNER, // Share image: the page's mobile banner
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: { logo: "/assets/images/fortinet/fortinet-authorized-partner.jpg", alt: "Fortinet Authorized Partner", wide: true },
   crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Switches" }, { label: "Fortinet" }, { label: "FortiSwitch" }],
   tag: "Fortinet Authorized Partner",
-  heading: "FortiSwitch\n secure switching",
+  heading: "FortiSwitch Secure Switches\n in Dubai",
   highlightLast: 2,
   description: "Access, campus and data center switches that you manage from your FortiGate, so the network and its security run from one console. GS IT designs, installs and supports them.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "FortiGate desktop firewall on top of a rack-mount Fortinet appliance",
   mobbanner: MOB_BANNER,
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-    outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })),
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { ...outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })), hideUrl: true },
   ],
   points: [
     { value: "100GE", desc: "top port speed, from 1GE access up" },

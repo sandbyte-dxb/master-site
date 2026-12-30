@@ -1,59 +1,13 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/CiscoNetworkSwitches/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { seo, faqHeaderData } from "@/app/components/CiscoNetworkSwitches/data";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { ciscoNetworkSwitchesMetadata, ciscoNetworkSwitchesJsonLd } from "@/app/components/CiscoNetworkSwitches/seo";
 
-const URL = `${SITE}/cisco-network-switches`;
-
-export const metadata: Metadata = {
-    title: seo.title,
-    description: seo.description,
-    alternates: { canonical: canonicalUrl(URL) },
-    openGraph: {
-        type: "website",
-        siteName: "GS IT",
-        url: URL,
-        title: seo.ogTitle,
-        description: seo.ogDescription,
-        images: [
-            {
-                url: `${SITE}${seo.image}`,
-                secureUrl: `${SITE}${seo.image}`,
-                type: "image/jpeg",
-                width: 920,
-                height: 765,
-                alt: "Stack of four Cisco Catalyst network switches",
-            },
-        ],
-    },
-};
-
-// Breadcrumb and FAQ structured data
-const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-            { "@type": "ListItem", position: 1, name: "GS IT Store", item: `${SITE}/` },
-            { "@type": "ListItem", position: 2, name: "Cisco Network Switches", item: URL },
-        ],
-    },
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: faqHeaderData.faqData.map((f) => ({
-            "@type": "Question",
-            name: f.question,
-            acceptedAnswer: { "@type": "Answer", text: f.answer },
-        })),
-    },
-];
+// Head tags and JSON-LD live in the page's SEO file (CiscoNetworkSwitches/seo.ts).
+export const generateMetadata = ciscoNetworkSwitchesMetadata;
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ciscoNetworkSwitchesJsonLd() }} />
         <PageSchema path="/cisco-network-switches" />
         <Index />
     </>

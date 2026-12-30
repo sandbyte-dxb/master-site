@@ -16,9 +16,10 @@ export const bannerData = {
   description:
     "The new Yealink T8 and T7 series desk phones, the Wi-Fi SIP-T31W and ruggedized DECT, for executives, everyday desks and busy sites. GS IT supplies and configures them on your phone system, with ongoing support after go-live.",
   backgroundImage: "/assets/images/yealink-partner-dubai/banner.webp",
+  backgroundImageAlt: "Meeting room with a Yealink display, camera and touch console",
   mobbanner: "/assets/images/yealink-partner-dubai/banner.webp",
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -93,19 +94,20 @@ export const catalogueData = {
   data: phones,
 };
 
-// Established range: linked where a product page is planned, otherwise "Ask for availability"
+// Established range: models with no product page yet link to the Yealink quote page, the others show "Ask for availability"
+const QUOTE_URL = "/get-a-quote-yealink";
 const R = `${IMG}/range`;
 export const rangeData = {
   tag: "Current range",
   heading: "More Yealink IP Phones\n Supplied by GS IT",
   highlightLast: 4,
   subhead: "Earlier T5, T4, T3 and T2 series models and the VP59 video phone, for matching existing deployments. Availability varies by model.",
-  linkLabel: "View product",
+  linkLabel: "Get a Quote",
   askLabel: "Ask for availability",
   data: [
-    { title: "Yealink VP59", text: "Flagship smart video phone", image: `${R}/t58a.png`, href: `${STORE}/vp59` },
-    { title: "Yealink SIP-T58W (Pro) with Camera", text: "Elite video desk phone", image: `${R}/t58w-pro-camera.png`, href: `${STORE}/sip-t58w-with-camera` },
-    { title: "Yealink SIP-T58W (Pro)", text: "Elite desk phone", image: `${R}/t58w-pro.png`, href: `${STORE}/t58w-pro` },
+    { title: "Yealink VP59", text: "Flagship smart video phone", image: `${R}/t58a.png`, href: QUOTE_URL },
+    { title: "Yealink SIP-T58W (Pro) with Camera", text: "Elite video desk phone", image: `${R}/t58w-pro-camera.png`, href: QUOTE_URL },
+    { title: "Yealink SIP-T58W (Pro)", text: "Elite desk phone", image: `${R}/t58w-pro.png`, href: QUOTE_URL },
     { title: "Yealink SIP-T58A with Camera", text: "Smart video phone", image: `${R}/t58a-camera.png` },
     { title: "Yealink SIP-T58A", text: "Smart business phone", image: `${R}/t58a.png` },
     { title: "Yealink SIP-T57W", text: "Prime business phone", image: `${R}/t57w.png` },
@@ -114,16 +116,16 @@ export const rangeData = {
     { title: "Yealink SIP-T53", text: "Prime business phone", image: `${R}/t53.png` },
     { title: "Yealink SIP-T48U", text: "Advanced SIP office phone", image: `${R}/t48u.png` },
     { title: "Yealink SIP-T46U", text: "SIP office phone", image: `${R}/t46u.png` },
-    { title: "Yealink SIP-T43U", text: "Feature-rich SIP office phone", image: `${R}/t43u.png`, href: `${STORE}/sip-t43u` },
+    { title: "Yealink SIP-T43U", text: "Feature-rich SIP office phone", image: `${R}/t43u.png`, href: QUOTE_URL },
     { title: "Yealink SIP-T42U", text: "SIP office phone", image: `${R}/t42u.png` },
-    { title: "Yealink SIP-T48S", text: "Touch screen SIP phone", image: `${R}/t48s.png`, href: `${STORE}/sip-t48s` },
-    { title: "Yealink SIP-T46S", text: "Color screen SIP phone", image: `${R}/t46s.png`, href: `${STORE}/sip-t46s` },
+    { title: "Yealink SIP-T48S", text: "Touch screen SIP phone", image: `${R}/t48s.png`, href: QUOTE_URL },
+    { title: "Yealink SIP-T46S", text: "Color screen SIP phone", image: `${R}/t46s.png`, href: QUOTE_URL },
     { title: "Yealink SIP-T42S", text: "SIP office phone", image: `${R}/t42s.png` },
     { title: "Yealink SIP-T41S", text: "SIP office phone", image: `${R}/t41s.png` },
-    { title: "Yealink SIP-T33G", text: "Color screen entry phone", image: `${R}/t33g.png`, href: `${STORE}/sip-t33g` },
+    { title: "Yealink SIP-T33G", text: "Color screen entry phone", image: `${R}/t33g.png`, href: QUOTE_URL },
     { title: "Yealink SIP-T33P", text: "Color screen entry phone", image: `${R}/t33p.png` },
-    { title: "Yealink SIP-T31G", text: "Dual-line entry phone", image: `${R}/t31g.png`, href: `${STORE}/sip-t31g` },
-    { title: "Yealink SIP-T31P", text: "Dual-line entry phone", image: `${R}/t31p.png`, href: `${STORE}/sip-t31p` },
+    { title: "Yealink SIP-T31G", text: "Dual-line entry phone", image: `${R}/t31g.png`, href: QUOTE_URL },
+    { title: "Yealink SIP-T31P", text: "Dual-line entry phone", image: `${R}/t31p.png`, href: QUOTE_URL },
     { title: "Yealink SIP-T31", text: "Dual-line entry phone", image: `${R}/t31.png` },
     { title: "Yealink SIP-T30P", text: "Single-line entry phone", image: `${R}/t30p.png` },
     { title: "Yealink SIP-T30", text: "Single-line entry phone", image: `${R}/t30.png` },

@@ -12,25 +12,21 @@ const BANNER = "/assets/images/huawei/storage-hero.webp";
 const store = (slug: string) => `${ST_STORE}/${slug}`;
 const img = (slug: string) => `${ST_IMG}/${slug}.webp`;
 
-export const seo = {
-  title: "Huawei Data Storage in Dubai | OceanStor | GS IT",
-  description: "Huawei OceanStor all-flash, AI, scale-out and hybrid storage plus OceanProtect backup, from GS IT in Dubai with sizing, installation and support.",
-  image: "/assets/images/huawei/og/og-huawei-data-storage-solutions.jpg", // 1200 x 630 social card
-  imageAlt: "Huawei OceanStor storage and OceanProtect backup, GS IT",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   
   crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Data storage" }, { label: "Huawei" }],
   tag: "Huawei data storage",
-  heading: "Huawei OceanStor storage\n and OceanProtect backup",
+  heading: "Huawei Data Storage in Dubai\n OceanStor & OceanProtect",
   highlightLast: 3,
   description: "Current Huawei all-flash, AI, scale-out and hybrid storage, plus backup appliances that protect it. GS IT sizes the system to your workloads, installs it, migrates your data and supports it after go-live.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Huawei OceanStor storage systems in a server rack",
   mobbanner: "/assets/images/huawei/mob-storage-hero.webp",
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }) },
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }), hideUrl: true },
   ],
   points: [
     { value: "0.03 ms", desc: "all-flash latency" },

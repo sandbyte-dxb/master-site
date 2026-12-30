@@ -23,9 +23,10 @@ export const bannerData = {
   description:
     "Video bars, Teams Rooms and Zoom Rooms kits, USB cameras and collaboration displays for every room size. GS IT supplies and installs the full Yealink video range across the UAE, with ongoing support after go-live.",
   backgroundImage: `/assets/images/yealink-video-conferencing/banner-wide.webp`,
+  backgroundImageAlt: "Meeting room with a Yealink video conferencing display and laptop",
   mobbanner: `/assets/images/yealink-video-conferencing/mob-banner.webp`,
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -38,8 +39,8 @@ export const bannerData = {
 
 export const waysData = {
   tag: "How Yealink rooms work",
-  heading: "Three Ways to Run\n a Yealink Meeting Room",
-  highlightLast: 4,
+  heading: "Ways to Run a Yealink Meeting Room",
+  highlightLast: 3,
   subhead:
     "The right setup depends on how the room meets: one platform every day, a large room that needs separate cameras and microphones, or guests who bring their own meetings.",
   data: [

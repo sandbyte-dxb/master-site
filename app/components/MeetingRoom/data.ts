@@ -622,7 +622,10 @@ export const faqHeaderData = {
     question: "Should I go with an interactive display or a standard screen?",
     answer:
       "An interactive display suits rooms used for whiteboarding, training or multi-presenter sessions. For video calls and content viewing, a standard commercial display is usually the more economical choice. After reviewing how your team uses the room, our engineers can recommend a standard screen or interactive conference room display solutions.",
-    links: [{ text: "interactive conference room display solutions", href: "/interactive-display-solutions" }],
+    links: [
+      { text: "standard commercial display", href: "/store/commercial-tvs" },
+      { text: "interactive conference room display solutions", href: "/interactive-display-solutions" },
+    ],
   },
   {
     question: "Can GS IT take responsibility for rooms that a different company originally installed?",

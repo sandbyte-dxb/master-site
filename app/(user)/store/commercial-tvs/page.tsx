@@ -1,49 +1,13 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/CommercialTvs/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { seo, faqHeaderData, PAGE_PATH } from "@/app/components/CommercialTvs/data";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { commercialTvsMetadata, commercialTvsJsonLd } from "@/app/components/CommercialTvs/seo";
 
-const URL = `${SITE}${PAGE_PATH}`;
-const IMAGE = `${SITE}${seo.image}`;
-
-export const metadata: Metadata = {
-    title: seo.title,
-    description: seo.description,
-    alternates: { canonical: canonicalUrl(URL) },
-    openGraph: {
-        type: "website",
-        siteName: "GS IT",
-        locale: "en_AE",
-        url: URL,
-        title: seo.ogTitle,
-        description: seo.ogDescription,
-        images: [{ url: IMAGE, type: "image/jpeg", width: 920, height: 765, alt: seo.imageAlt }],
-    },
-    twitter: {
-        card: "summary_large_image",
-        title: seo.ogTitle,
-        description: seo.ogDescription,
-        images: [{ url: IMAGE, type: "image/jpeg", width: 920, height: 765, alt: seo.imageAlt }],
-    },
-};
-
-// FAQ structured data
-const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: faqHeaderData.faqData.map((f) => ({
-            "@type": "Question",
-            name: f.question,
-            acceptedAnswer: { "@type": "Answer", text: f.answer },
-        })),
-    },
-];
+// Head tags and JSON-LD live in the page's SEO file (CommercialTvs/seo.ts).
+export const generateMetadata = commercialTvsMetadata;
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: commercialTvsJsonLd() }} />
         <PageSchema path="/store/commercial-tvs" />
         <Index />
     </>

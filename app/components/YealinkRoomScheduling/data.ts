@@ -16,9 +16,10 @@ export const bannerData = {
   description:
     "Booking panels outside every meeting room, and sensors inside that release rooms nobody is using. GS IT supplies, installs and supports Yealink room scheduling across the UAE.",
   backgroundImage: "/assets/images/yealink-partner-dubai/banner.webp",
+  backgroundImageAlt: "Meeting room with a Yealink display, camera and touch console",
   mobbanner: "/assets/images/yealink-partner-dubai/banner.webp",
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [

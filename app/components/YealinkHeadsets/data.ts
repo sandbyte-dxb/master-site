@@ -19,9 +19,10 @@ export const bannerData = {
   description:
     "Wireless and wired headsets for every desk, and speakerphones for small meetings. GS IT supplies and sets them up across the UAE, with ongoing support after go-live.",
   backgroundImage: "/assets/images/yealink-partner-dubai/banner.webp",
+  backgroundImageAlt: "Meeting room with a Yealink display, camera and touch console",
   mobbanner: "/assets/images/yealink-partner-dubai/banner.webp",
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -47,7 +48,7 @@ export const waysData = {
     },
     {
       dark: true,
-      kicker: "Fixed desks and contact centres",
+      kicker: "Fixed desks and contact centers",
       title: "Wired & DECT Headsets",
       text: "UH42, UH44 and UH46 plug into the PC and the YHS36 E2 into a Yealink phone; the WH64 and WH68 add DECT wireless with a touch-screen workstation.",
       points: ["No charging on wired models", "UH44 certified for Teams and Zoom", "DECT up to 185 m (WH64, WH68)"],
