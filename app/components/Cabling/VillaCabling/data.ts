@@ -12,7 +12,7 @@ const assetRoot = "/assets/images/cabling/villa-cabling";
 
 export const villaAssets = {
   heroDesktop: `${assetRoot}/villa-cabling-hero.webp`,
-  heroMobile: `${assetRoot}/villa-cabling-hero-mobile.jpg`,
+  heroMobile: `${assetRoot}/hero-mobile.jpg`, // full photo without the white fade on its left
   overview: `${assetRoot}/overview.jpg`,
   standards: `${assetRoot}/villa-cabling-patch-panel.webp`,
   contact: `${assetRoot}/villa-contact-desktop.webp`,

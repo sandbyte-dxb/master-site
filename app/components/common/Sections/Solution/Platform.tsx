@@ -13,18 +13,21 @@ interface Props {
   checks: string[];
   button?: LinkItem & { shortText?: string; hideUrl?: boolean }; // optional action under the text; shortText: shown instead when the text would wrap; hideUrl: optional, same-page "#…" target with no address on hover (default off)
   imagePosition?: string; // optional focal point of the photo, e.g. "66% 50%" (default: centre)
+  imageClass?: string; // optional, extra classes on the photo, e.g. to centre its subject below 1024px (default none)
+  figureClass?: string; // optional, extra classes on the photo box, e.g. a taller box on tablets (default none)
+  imageSizes?: string; // optional, "sizes" of the photo, when imageClass shows it larger than its box
   subtitleClass?: string; // width of the section description (default max-w-[52ch])
 }
 
 // Photo beside a panel: a short title and text (and an optional button) over a checklist
-export default function Platform({ id, head, image, title, text, checks, button, imagePosition, subtitleClass = "max-w-[52ch]" }: Props) {
+export default function Platform({ id, head, image, title, text, checks, button, imagePosition, imageClass, figureClass, imageSizes = "(min-width:1024px) 45vw, 100vw", subtitleClass = "max-w-[52ch]" }: Props) {
   return (
     <section id={id} className="scroll-mt-8 rounded-2xl bg-white py-82">
       <div className="container">
         <SectionHeader data={head} variant="defaultBorder" subtitleClass={subtitleClass} />
         <div className="mt-52 grid gap-3 lg:grid-cols-[1fr_1.25fr] lg:gap-6">
-          <figure className="relative min-h-[280px] overflow-hidden rounded-2xl">
-            <Image src={image.src} alt={image.alt} fill sizes="(min-width:1024px) 45vw, 100vw" className="object-cover" style={imagePosition ? { objectPosition: imagePosition } : undefined} />
+          <figure className={`relative min-h-[280px] overflow-hidden rounded-2xl${figureClass ? ` ${figureClass}` : ""}`}>
+            <Image src={image.src} alt={image.alt} fill sizes={imageSizes} className={`object-cover${imageClass ? ` ${imageClass}` : ""}`} style={imagePosition ? { objectPosition: imagePosition } : undefined} />
           </figure>
           <div className="flex flex-col justify-center gap-8 rounded-2xl border border-[#e9e9e9] bg-[linear-gradient(90deg,rgba(255,255,255,.85),rgba(248,250,255,.6))] p-6 md:p-8 xl:p-10">
             <div>

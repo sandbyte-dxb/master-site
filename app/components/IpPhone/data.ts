@@ -241,10 +241,6 @@ export const whygsData = {
 };  
  
 
-// Client reviews shown on this page, by name. The Raha International School review is left out (an audiovisual project).
-// Add a phone-system client's name here once their quote is approved.
-export const reviewNames = ["Likhitha Sudarsanan", "Sreejesh Sasikumar"];
-
 export const recomData = {
     backgroundImage: "/assets/images/ip-phone/cta.jpeg", 
   mobbanner: "/assets/images/ip-phone/mobcta.jpg", 

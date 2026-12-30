@@ -19,7 +19,7 @@ import type { CyberSolutionPage } from "../types";
 const Index = ({ page }: { page: CyberSolutionPage }) => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
-    <Hero page={page} />
+    <Hero page={page} mobileImageHeight={340} mobileImagePosition="center 20%" />
     <DeliverSection s={section(page, 0, "deliver")} /> {/* #wwd */}
     <BentoSection s={section(page, 1, "bento")} /> {/* #problem */}
     <AudienceSection s={section(page, 2, "audience")} /> {/* #types */}

@@ -51,7 +51,7 @@ const certifications = Object.values(certs); // every certification in common/lo
 
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData as BannerData}    sideFadeVariant="medium" />
+    <BannerMain bannerData={data.bannerData as BannerData} sideFadeVariant="medium" mobileImageHeight={340} mobileImagePosition="center 80%" />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <Overview data={data.overviewData as ITArchitectureData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
     <div id="sizing" className="scroll-mt-8">
@@ -69,7 +69,7 @@ const Index = () => (
     <RelatedServicesSection data={data.relatedServicesData as RelatedServicesData}   variant={'defaultBorder'} subtitleClass=" lg:max-w-[40ch] 3xl:max-w-[53ch]"/>
   <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">
-      <ContactCta data={data.ctaData as CtaData} descclass="max-w-[65ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]" />
+      <ContactCta data={data.ctaData as CtaData} mobileImageRatio="2242/1422" descclass="max-w-[65ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]" />
     </div>
 
 

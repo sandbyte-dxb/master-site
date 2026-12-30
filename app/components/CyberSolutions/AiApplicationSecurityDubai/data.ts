@@ -760,17 +760,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
         },
       ],
     },
-    {
-      id: "client-reviews",
-      type: "reviews",
-      only: ["Likhitha Sudarsanan", "Sreejesh Sasikumar"],
-      head: {
-        tag: "Client reviews",
-        heading: "Trusted by\n1,500+ UAE Businesses",
-        highlightLast: 3,
-        subhead: "",
-      },
-    },
+    
     {
       id: "why-gs-it",
       type: "overview",

@@ -51,7 +51,7 @@ export default function AudioVideoCabling() {
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={cablingPartnersHeader} variant={"subtitle"} logo={logoData} />
       <FaqSection {...data.faq} />
-      <ContactSection data={data.contact} mobileImageHeight={340} />
+      <ContactSection data={data.contact} desktopImageOnly />
     </>
   );
 }

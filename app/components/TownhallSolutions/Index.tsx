@@ -66,7 +66,7 @@ const partnerBrandsData: PartnerBrandsData = {
 
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData} sideFadeVariant="light" descstyle="max-w-[62ch]" desktopOverlay />
+    <BannerMain bannerData={bannerData} sideFadeVariant="light" descstyle="max-w-[62ch]" desktopOverlay mobileImageHeight={340} mobileImagePosition="center 40%" />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <Overview data={overviewData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
     <div id="walkthrough" className="scroll-mt-8">

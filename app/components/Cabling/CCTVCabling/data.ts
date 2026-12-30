@@ -9,7 +9,7 @@ const assetRoot = "/assets/images/cabling/cctv";
 
 export const cctvCablingAssets = {
   heroDesktop: `${assetRoot}/cctv-cabling-hero.webp`,
-  heroMobile: `${assetRoot}/cctv-cabling-hero-mobile.jpg`,
+  heroMobile: `${assetRoot}/hero-mobile.jpg`, // full photo without the white fade on its left
   explainer: `${assetRoot}/cctv-cabling-intro.webp`,
   explainerMobile: `${assetRoot}/cctv-cabling-explained-mobile.jpg`,
   services: {

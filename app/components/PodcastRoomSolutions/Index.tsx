@@ -18,7 +18,7 @@ import { bannerData, recomData, OurSolutionData, partnersHeaderData,partnerslogo
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} classpointdes="lg:w-[177px]  3xl:w-[195px]" descstyle="max-w-[59ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[115px]  3xl:py-[115px]'} mobileImageHeight={340} mobileImageFullWidth />
+      <BannerMain bannerData={bannerData} classpointdes="lg:w-[177px]  3xl:w-[195px]" descstyle="max-w-[59ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[115px]  3xl:py-[115px]'} mobileImageRatio="1824/1530" mobileImageMaxHeight={340} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <OurSolutions data={OurSolutionData} variant={'subtitle'} id="solutions" />
       <PodcastRoomSolutions data={sixFeaturesGridData} variant={'defaultBorder'} subtitleClass="lg:max-w-[38ch] xl:max-w-[67ch]"/>
@@ -30,7 +30,7 @@ const Index = () => {
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} />
        <RelatedServicesSection data={relatedServicesData} variant={'defaultBorder'} />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
-      <FooterCta data={recomData} descclass="max-w-[68ch]" sectionspace="pt-[calc((100vw-32px)*0.815+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />
+      <FooterCta data={recomData} mobileImageRatio="1846/1422" descclass="max-w-[68ch]" sectionspace="pt-[calc((100vw-32px)*0.815+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />
      
     </>
   );

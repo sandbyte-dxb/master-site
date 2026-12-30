@@ -25,7 +25,7 @@ const OG_TITLE =
   "Large Home Wi-Fi Solutions for Multi-Floor Houses and Estates | GS IT";
 const OG_DESCRIPTION =
   "Survey-led Wi-Fi design, cabling and access point setup for large homes across the UAE.";
-// This page has no mobile banner, so the share image is the desktop banner (hero.image). One alt for every
+// The share image is the mobile banner (hero.mobileImage), a crop of the desktop banner (hero.image). One alt for every
 // screen: the hero's own alt, which describes the photo (same as the handoff's schema caption).
 const BANNER = {
   mobbanner: page.hero.mobileImage,

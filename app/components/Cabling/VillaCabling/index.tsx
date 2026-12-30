@@ -30,7 +30,10 @@ export default function VillaCabling() {
         contentWidth3xl="60"
         contentClass="md:w-[65%]"
         desktopOverlay
-        mobileImageHeight={340}
+        // phones: close to the photo's own shape, so almost nothing is cropped; from 440px tall it is cropped at the bottom
+        mobileImageRatio="1/1"
+        mobileImageMaxHeight={440}
+        mobileImagePosition="center top"
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
 

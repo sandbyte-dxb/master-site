@@ -17,7 +17,7 @@ import { hospitalityWifiSolutions as page } from "./data";
 // The head tags and JSON-LD are in ./seo.ts, printed by the route's page.tsx.
 const Index = () => (
   <>
-    <Hero page={page} />
+    <Hero page={page} mobileImageHeight={340} mobileImagePosition="86% 54%" />
     <PartnersSection s={section(page, 0, "partners")} /> {/* #clients */}
     <TilesSection s={section(page, 1, "tiles")} /> {/* #overview */}
     <PlacementSection s={section(page, 2, "placement")} /> {/* #placement */}

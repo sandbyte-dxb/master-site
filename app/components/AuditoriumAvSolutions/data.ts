@@ -777,7 +777,7 @@ const data = {
   },
   ctaData: {
     backgroundImage: "/assets/images/auditorium-solutions/ctabanner.jpeg",
-    mobbanner: "/assets/images/auditorium-solutions/mob-cta.jpeg",
+    mobbanner: "/assets/images/auditorium-solutions/mob-cta-full.webp",
     tag: "Get in Touch",
     heading: "Setting Up AV for Your \n Auditorium in the UAE?",
     highlightLast: 9,

@@ -722,7 +722,7 @@ export const faqHeaderData = {
 
 export const ctaData: CtaData & { form: CallbackFormData } = {
   backgroundImage: "/assets/images/immersive-room/ctabanner.jpeg",
-  mobbanner: "/assets/images/immersive-room/mob-cta.jpeg",
+  mobbanner: "/assets/images/immersive-room/mob-cta-full.jpg",
   imageAlt: "Visitor and host in an immersive room lit by flowing aurora-style projections",
   altOnDesktop: true,
   tag: "Start Your Project",

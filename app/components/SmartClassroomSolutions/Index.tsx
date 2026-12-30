@@ -19,7 +19,7 @@ import { data } from "./data";
 
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData} imageQuality={90} descstyle="max-w-[58ch]" sideFadeVariant="medium" />
+    <BannerMain bannerData={data.bannerData} imageQuality={90} descstyle="max-w-[58ch]" sideFadeVariant="medium" mobileImageHeight={340} mobileImagePosition="center 55%" />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <Overview data={data.overviewData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
     <EnvironmentTabs data={data.environmentsData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
@@ -41,7 +41,7 @@ const Index = () => (
  
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">
-      <ContactCta data={data.ctaData} descclass="max-w-[54ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]" />
+      <ContactCta data={data.ctaData} mobileImageHeight={340} mobileImagePosition="center 8%" descclass="max-w-[54ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]" />
     </div>
    </>
 );

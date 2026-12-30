@@ -224,6 +224,8 @@ const data = fillPortfolio<CyberPageData>({
           width: 1400,
           height: 1150,
         },
+        // below 1024px the photo sits above the text: a lower height that keeps the face and phone in view
+        imageClass: "max-lg:h-[220px] max-lg:min-h-0 max-lg:flex-none max-lg:object-[center_30%] sm:max-lg:h-[300px] md:max-lg:h-[340px]",
         heading: {
           text: "Is Your VPN Setup\nReady for the Next Update?",
           highlightLast: 5,
