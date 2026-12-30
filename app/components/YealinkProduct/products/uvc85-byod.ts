@@ -8,7 +8,7 @@ export const uvc85Byod: YealinkProductData = {
   slug: "uvc85-byod",
   seo: {
     title: "Yealink UVC85-BYOD Meeting Kit Dubai | 4K PTZ Camera | GS IT",
-    description: "A 4K PTZ camera with 36× HD zoom and a CP50 speakerphone, for laptop-led meetings on any platform in medium and large rooms.",
+    description: "Yealink UVC85-BYOD kit in Dubai from GS IT. A 4K PTZ camera with 36× HD zoom and CP50 speakerphone for medium and large meeting rooms.",
   },
   name: "Yealink UVC85-BYOD",
   image: `${IMG}/gallery-1.png`,

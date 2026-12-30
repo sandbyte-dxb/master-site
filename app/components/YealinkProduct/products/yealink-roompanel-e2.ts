@@ -8,8 +8,8 @@ const DATASHEET = "https://support.yealink.com/document-detail/695d160c6a944f3aa
 export const roompanelE2: YealinkProductData = {
   slug: "yealink-roompanel-e2",
   seo: {
-    title: "Yealink RoomPanel E2 Room Booking Panel Dubai | 8-inch Scheduling Display | GS IT",
-    description: "An 8-inch Android 13 panel for outside the meeting room door. Book, check in and release rooms on the touch screen, with full RGB LED bars that show room stat",
+    title: "Yealink RoomPanel E2 | Room Booking Panel in Dubai | GS IT",
+    description: "Yealink RoomPanel E2 in Dubai from GS IT. An 8-inch Android 13 panel to book, check in and release meeting rooms, with RGB LED status bars.",
   },
   name: "Yealink RoomPanel E2",
   image: `${IMG}/gallery-1.webp`,
@@ -164,7 +164,7 @@ export const roompanelE2: YealinkProductData = {
       },
       {
         question: "Can the RoomPanel E2 release rooms automatically?",
-        answer: "Yes, with a Yealink RoomSensor. The panel connects to the sensor over Bluetooth 5.0 without an extra gateway, and the booking app can check in or release the room. Exact behaviour depends on the app.",
+        answer: "Yes, with a Yealink RoomSensor. The panel connects to the sensor over Bluetooth 5.0 without an extra gateway, and the booking app can check in or release the room. Exact behavior depends on the app.",
       },
       {
         question: "How is it mounted?",

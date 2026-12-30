@@ -6,7 +6,7 @@ export const wh68Workstation: YealinkProductData = {
   slug: "wh68-workstation",
   seo: {
     title: "Yealink WH68 Workstation ANC DECT Headset Dubai | GS IT",
-    description: "A dual-mode DECT and Bluetooth stereo headset with hybrid active noise cancellation, six microphones and a 4-inch touch-screen workstation that acts as a USB ",
+    description: "Yealink WH68 Workstation in Dubai from GS IT. A DECT and Bluetooth stereo headset with active noise cancellation and a 4-inch touch-screen base.",
   },
   name: "Yealink WH68 Workstation",
   image: "/assets/images/yealink/headsets/wh68-workstation/gallery-1.webp",

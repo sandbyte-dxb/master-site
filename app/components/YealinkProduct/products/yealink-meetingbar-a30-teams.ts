@@ -6,7 +6,7 @@ export const meetingbarA30Teams: YealinkProductData = {
   slug: "yealink-meetingbar-a30-teams",
   seo: {
     title: "Buy Yealink MeetingBar A30 for Teams in Dubai | GS IT",
-    description: "An all-in-one Android video bar with a dual-camera system for medium rooms, supplied with the CTP18 touch console and WPP30 sharing pod.",
+    description: "Yealink MeetingBar A30 for Microsoft Teams in Dubai from GS IT. A dual-camera video bar for medium rooms with CTP18 console and WPP30 pod.",
   },
   name: "Yealink MeetingBar A30",
   sku: "A30-025",

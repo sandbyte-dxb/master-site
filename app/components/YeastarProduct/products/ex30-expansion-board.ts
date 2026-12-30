@@ -7,7 +7,7 @@ const IMG = "/assets/images/yeastar/products/ex30-expansion-board";
 export const ex30ExpansionBoard: YeastarProductData = {
   slug: "ex30-expansion-board",
   seo: {
-    title: "Yeastar EX30 Expansion Board | GS IT",
+    title: "Yeastar EX30 Expansion Board | E1/T1/J1 in Dubai | GS IT",
     description:
       "Yeastar EX30 Expansion Board with one E1/T1/J1 port for PRI, MFC/R2, SS7 and E&M trunks on the Yeastar P560 and P570. Supplied and installed by GS IT.",
   },
@@ -15,7 +15,7 @@ export const ex30ExpansionBoard: YeastarProductData = {
   image: `${IMG}/front.webp`,
   heroData: {
     crumbs: [...storeCrumbs, { label: "EX30 Expansion Board" }],
-    gallery: [{ src: `${IMG}/front.webp`, alt: "Yeastar EX30 Expansion Board with a grey front plate and one port" }],
+    gallery: [{ src: `${IMG}/front.webp`, alt: "Yeastar EX30 Expansion Board with a gray front plate and one port" }],
     tag: "Expansion board",
     heading: "Yeastar EX30 Expansion Board",
     highlightLast: 3,

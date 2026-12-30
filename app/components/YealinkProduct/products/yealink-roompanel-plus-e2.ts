@@ -8,8 +8,8 @@ const DATASHEET = "https://support.yealink.com/document-detail/51e856f79d05413ba
 export const roompanelPlusE2: YealinkProductData = {
   slug: "yealink-roompanel-plus-e2",
   seo: {
-    title: "Yealink RoomPanel Plus E2 Room Booking Panel Dubai | 10.1-inch | GS IT",
-    description: "A 10.1-inch Android 13 booking panel with full RGB LED bars, NFC/RFID and a built-in gateway for room sensors. For larger rooms, busy corridors and glass wall",
+    title: "Yealink RoomPanel Plus E2 | Booking Panel in Dubai | GS IT",
+    description: "Yealink RoomPanel Plus E2 in Dubai from GS IT. A 10.1-inch room booking panel with RGB LED bars, NFC/RFID and a gateway for room sensors.",
   },
   name: "Yealink RoomPanel Plus E2",
   image: `${IMG}/gallery-1.webp`,

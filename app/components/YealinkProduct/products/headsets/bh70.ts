@@ -6,7 +6,7 @@ export const bh70: YealinkProductData = {
   slug: "bh70",
   seo: {
     title: "Yealink BH70 Bluetooth Headset Mono and Dual Dubai | GS IT",
-    description: "A light Bluetooth 5.3 headset in mono or dual, with three AI-powered microphones, up to 35 hours of talk time and a busylight, for everyday office and home ca",
+    description: "Yealink BH70 Bluetooth headset in Dubai from GS IT. Mono or dual, with three AI microphones, up to 35 hours of talk time and a busylight.",
   },
   name: "Yealink BH70",
   image: "/assets/images/yealink/headsets/bh70/gallery-1.webp",

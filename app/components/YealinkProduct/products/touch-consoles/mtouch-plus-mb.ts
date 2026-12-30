@@ -5,8 +5,8 @@ import { consoleCrumbs, heroButtons } from "../../shared";
 export const mtouchPlusMb: YealinkProductData = {
   slug: "yealink-mtouch-plus-mb",
   seo: {
-    title: "Yealink MTouch Plus-MB Touch Console Dubai | MeetingBoard MTRoW | GS IT",
-    description: "An 11.6-inch 1080p touch console for MeetingBoard and MeetingBoard Pro running Microsoft Teams Rooms on Windows, with AirPlay & Miracast sharing and PC char",
+    title: "Yealink MTouch Plus-MB | Touch Console in Dubai | GS IT",
+    description: "Yealink MTouch Plus-MB in Dubai from GS IT. An 11.6-inch touch console for MeetingBoard with AirPlay and Miracast sharing and PC charging.",
   },
   name: "Yealink MTouch Plus-MB",
   sku: "1306072",

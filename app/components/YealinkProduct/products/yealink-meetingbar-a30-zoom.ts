@@ -6,7 +6,7 @@ export const meetingbarA30Zoom: YealinkProductData = {
   slug: "yealink-meetingbar-a30-zoom",
   seo: {
     title: "Buy Yealink MeetingBar A30 for Zoom Rooms in Dubai | GS IT",
-    description: "An all-in-one Android video bar with a dual-camera system for medium rooms, running Zoom Rooms natively, supplied with the CTP18 touch console and WPP30 shari",
+    description: "Yealink MeetingBar A30 for Zoom Rooms in Dubai from GS IT. A dual-camera video bar for medium rooms with CTP18 console and WPP30 pod.",
   },
   name: "Yealink MeetingBar A30",
   sku: "A30-025",

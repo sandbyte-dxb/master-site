@@ -6,7 +6,7 @@ export const mtouchPlusExt: YealinkProductData = {
   slug: "yealink-mtouch-plus-ext",
   seo: {
     title: "Yealink MTouch Plus-EXT Extension Touch Screen Dubai | GS IT",
-    description: "An 11.6-inch extension touch screen for the MTouch Plus. Add up to four in one room so people at different seats can control the camera and layouts at the sam",
+    description: "Yealink MTouch Plus-EXT in Dubai from GS IT. An 11.6-inch extension touch screen for the MTouch Plus. Add up to four in one room.",
   },
   name: "Yealink MTouch Plus-EXT",
   image: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-1.webp",

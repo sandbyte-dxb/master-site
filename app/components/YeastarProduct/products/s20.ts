@@ -7,7 +7,7 @@ const IMG = "/assets/images/yeastar/products/s20";
 export const s20: YeastarProductData = {
   slug: "s20",
   seo: {
-    title: "Yeastar S20 | GS IT",
+    title: "Yeastar S20 IP PBX in Dubai | 20 Users | GS IT",
     description:
       "Yeastar S20 IP PBX for 20 users and 10 concurrent calls, with two module slots for analog, BRI and cellular lines. Supplied and installed by GS IT.",
   },
@@ -40,7 +40,7 @@ export const s20: YeastarProductData = {
     heading: "Complete calling\n for small office teams",
     highlightLast: 4,
     subhead:
-      "The S20 runs a full set of PBX features with no extra licence fees. Two module slots add analog or mobile lines when needed.",
+      "The S20 runs a full set of PBX features with no extra license fees. Two module slots add analog or mobile lines when needed.",
     data: [
       {
         icon: "LayoutGrid",
@@ -65,7 +65,7 @@ export const s20: YeastarProductData = {
       {
         icon: "Headset",
         title: "Built-in Recording",
-        description: "Calls can be recorded to a TF card without buying an extra licence.",
+        description: "Calls can be recorded to a TF card without buying an extra license.",
       },
       {
         icon: "ShieldCheck",
@@ -82,7 +82,7 @@ export const s20: YeastarProductData = {
     checks: [
       "Two 10/100 Mbps ports run in Single, Bridge or Dual mode.",
       "A TF card slot on the rear stores call recordings.",
-      "Front LEDs change colour to show the type and state of each RJ11 port.",
+      "Front LEDs change color to show the type and state of each RJ11 port.",
       "The box includes a 12V power adapter and two telephony line cables.",
       "Hot Standby and T.38 fax are both supported.",
     ],
@@ -99,7 +99,7 @@ export const s20: YeastarProductData = {
       {
         title: "Front panel",
         image: `${IMG}/front-panel.webp`,
-        alt: "Labelled diagram of the Yeastar S20 front panel",
+        alt: "Labeled diagram of the Yeastar S20 front panel",
         width: 560,
         height: 188,
         plain: true,
@@ -107,13 +107,13 @@ export const s20: YeastarProductData = {
           { label: "Power indicator", text: "On when the unit has power" },
           { label: "System status", text: "Blinks while running normally" },
           { label: "WAN & LAN status", text: "Lit when linked, blinks on traffic" },
-          { label: "RJ11 port status", text: "Colour shows the port type" },
+          { label: "RJ11 port status", text: "Color shows the port type" },
         ],
       },
       {
         title: "Rear panel",
         image: `${IMG}/rear-panel.webp`,
-        alt: "Labelled diagram of the Yeastar S20 rear panel",
+        alt: "Labeled diagram of the Yeastar S20 rear panel",
         width: 660,
         height: 198,
         plain: true,
@@ -130,9 +130,9 @@ export const s20: YeastarProductData = {
   },
   plansData: {
     tag: "App Center",
-    heading: "No licence fees for\n everyday PBX features",
+    heading: "No license fees for\n everyday PBX features",
     highlightLast: 3,
-    subhead: "Call handling features come built in. The App Center adds integrations, and a few apps need a paid licence.",
+    subhead: "Call handling features come built in. The App Center adds integrations, and a few apps need a paid license.",
     plans: [
       {
         tag: "Included",
@@ -155,7 +155,7 @@ export const s20: YeastarProductData = {
         ],
       },
       {
-        tag: "Extra licence",
+        tag: "Extra license",
         title: "Licensed Apps",
         sub: "Bought separately:",
         items: ["Billing App", "Hotel App", "Linkus Cloud Service"],
@@ -274,7 +274,7 @@ export const s20: YeastarProductData = {
         answer: "Recordings save to a TF card inserted in the rear slot.",
       },
       {
-        question: "Is there a licence fee for core features?",
+        question: "Is there a license fee for core features?",
         answer: "No. IVR, call routing, conferencing and recording work without extra licensing.",
       },
       {

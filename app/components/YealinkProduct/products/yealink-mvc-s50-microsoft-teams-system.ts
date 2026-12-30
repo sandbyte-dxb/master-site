@@ -6,7 +6,7 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
   slug: "yealink-mvc-s50-microsoft-teams-system",
   seo: {
     title: "Yealink MVC S50 Microsoft Teams Rooms System Dubai | GS IT",
-    description: "Built on the MeetingBar A50, with its triple 50 MP camera and 16-mic array, this Teams Rooms system covers medium to large rooms.",
+    description: "Yealink MVC S50 Microsoft Teams Rooms system in Dubai from GS IT, built on the MeetingBar A50 for medium to large rooms.",
   },
   name: "Yealink MVC S50",
   sku: "MVC S50-C5U",

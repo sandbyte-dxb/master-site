@@ -9,7 +9,7 @@ export const cp900: YealinkProductData = {
   slug: "cp900",
   seo: {
     title: "Yealink CP900 Portable Speakerphone Dubai | GS IT",
-    description: "A portable USB and Bluetooth speakerphone with a six-microphone beamforming array, full-duplex audio, 360° pickup and 12 hours of talk time.",
+    description: "Yealink CP900 portable speakerphone in Dubai from GS IT. USB and Bluetooth, six microphones, 360° pickup and 12 hours of talk time.",
   },
   name: "Yealink CP900",
   image: `${IMG}/gallery-1.webp`,

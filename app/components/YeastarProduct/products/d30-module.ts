@@ -7,7 +7,7 @@ const IMG = "/assets/images/yeastar/products/d30-module";
 export const d30Module: YeastarProductData = {
   slug: "d30-module",
   seo: {
-    title: "Yeastar D30 Module | GS IT",
+    title: "Yeastar D30 Module | PBX Expansion in Dubai | GS IT",
     description:
       "Yeastar D30 Module, a DSP board that adds 100 users and 30 concurrent calls to the Yeastar P560 or P570. Supplied and installed by GS IT.",
   },

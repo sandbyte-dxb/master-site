@@ -6,7 +6,7 @@ export const ct200: YealinkProductData = {
   slug: "yealink-ct200",
   seo: {
     title: "Yealink CT200 Room Device Navigator Dubai | AV Control | GS IT",
-    description: "A room controller for AV-over-IP rooms: routes AV signals, switches displays and manages Yealink and third-party devices from one interface, with dual network",
+    description: "Yealink CT200 room controller in Dubai from GS IT. Routes AV signals, switches displays and manages Yealink and third-party devices.",
   },
   name: "Yealink CT200",
   sku: "1303168",

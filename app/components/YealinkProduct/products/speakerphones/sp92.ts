@@ -9,7 +9,7 @@ export const sp92: YealinkProductData = {
   slug: "sp92",
   seo: {
     title: "Yealink SP92 Bluetooth Speakerphone Dubai | GS IT",
-    description: "A compact Bluetooth 5.3 speakerphone with AI noise cancellation, a 50 mm speaker and up to 20 hours of talk time. Plug it in by USB-C, use the dongle, or pair",
+    description: "Yealink SP92 Bluetooth speakerphone in Dubai from GS IT, with AI noise cancellation, a 50 mm speaker and up to 20 hours of talk time.",
   },
   name: "Yealink SP92",
   image: `${IMG}/gallery-1.webp`,
@@ -144,7 +144,7 @@ export const sp92: YealinkProductData = {
     faqData: [
       {
         question: "Who is the SP92 for?",
-        answer: "One person or a small group taking calls from a laptop or phone, at the desk, in a huddle room or while travelling. Its pickup range is up to 4 m.",
+        answer: "One person or a small group taking calls from a laptop or phone, at the desk, in a huddle room or while traveling. Its pickup range is up to 4 m.",
       },
       {
         question: "What is the battery life of the SP92?",

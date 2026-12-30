@@ -9,7 +9,7 @@ export const roomsensor: YealinkProductData = {
   slug: "yealink-roomsensor",
   seo: {
     title: "Yealink RoomSensor Occupancy Sensor Dubai | GS IT",
-    description: "A battery-powered sensor that detects occupancy, temperature, humidity and light, and links to Yealink RoomPanel over Bluetooth for automatic check-in and rel",
+    description: "Yealink RoomSensor in Dubai from GS IT. A battery-powered occupancy sensor that links to RoomPanel for automatic check-in and release.",
   },
   name: "Yealink RoomSensor",
   image: `${IMG}/gallery-1.webp`,
@@ -156,7 +156,7 @@ export const roomsensor: YealinkProductData = {
       },
       {
         question: "What happens when a booked room is empty?",
-        answer: "The booking app can release it automatically. Exact behaviour depends on the app you use.",
+        answer: "The booking app can release it automatically. Exact behavior depends on the app you use.",
       },
       {
         question: "Can I see the RoomSensor before buying?",

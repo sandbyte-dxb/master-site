@@ -6,7 +6,7 @@ export const sipT77u: YealinkProductData = {
   slug: "sip-t77u",
   seo: {
     title: "Yealink SIP-T77U IP Phone Dubai | 7-inch Touch SIP Phone | GS IT",
-    description: "A 7-inch touch SIP phone with dual USB ports, Ultra-HD voice and AI noise cancellation, for executives and professionals. Wi-Fi and Bluetooth through USB dong",
+    description: "Yealink SIP-T77U IP phone in Dubai from GS IT. A 7-inch touch SIP phone with dual USB ports, Ultra-HD voice and AI noise cancellation.",
   },
   name: "Yealink SIP-T77U",
   image: "/assets/images/yealink/ip-phones/sip-t77u/gallery-1.webp",
@@ -223,7 +223,7 @@ export const sipT77u: YealinkProductData = {
         {
           title: "Other Physical Features",
           rows: [
-            { label: "Color", value: "Classic Grey" },
+            { label: "Color", value: "Classic Gray" },
             { value: "Wall mountable (optional)" },
             { value: "External Yealink AC adapter (optional): AC 100~240V input and DC 5V/2A output" },
             { label: "USB output current", value: "5V/500mA" },

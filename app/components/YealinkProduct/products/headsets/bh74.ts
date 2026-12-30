@@ -6,7 +6,7 @@ export const bh74: YealinkProductData = {
   slug: "bh74",
   seo: {
     title: "Yealink BH74 Bluetooth ANC Headset Dubai | GS IT",
-    description: "A stereo Bluetooth 5.3 headset with hybrid active noise cancellation, Acoustic Shield microphones and up to 32 hours of talk time, for the office, home and tr",
+    description: "Yealink BH74 stereo Bluetooth headset in Dubai from GS IT, with hybrid active noise cancellation and up to 32 hours of talk time.",
   },
   name: "Yealink BH74",
   image: "/assets/images/yealink/headsets/bh74/gallery-1.webp",
@@ -129,7 +129,7 @@ export const bh74: YealinkProductData = {
             { value: "Volume up and down" },
             { label: "Microphone mute", value: "move the boom arm up to mute, down to unmute" },
             { value: "Power on, off and pairing" },
-            { value: "Ambient sound, noise cancelling, off and engaging modes" },
+            { value: "Ambient sound, noise canceling, off and engaging modes" },
             { value: "Play and pause" },
             { value: "Dual busylights" },
           ],

@@ -6,7 +6,7 @@ export const meetingboardCByod: YealinkProductData = {
   slug: "yealink-meetingboard-c-byod",
   seo: {
     title: "Yealink MeetingBoard C BYOM Board Dubai | GS IT",
-    description: "A 4K interactive display with a built-in 50 MP camera, 8-mic array and stereo speakers. Run meeting apps from Google Play, or connect a laptop and bring your own meeting.",
+    description: "Yealink MeetingBoard C in Dubai from GS IT. A 4K interactive display with 50 MP camera and 8-mic array. Connect a laptop and bring your own meeting.",
   },
   name: "Yealink MeetingBoard C",
   image: "/assets/images/yealink/meetingboard-c-byod.png",
@@ -106,7 +106,7 @@ export const meetingboardCByod: YealinkProductData = {
             { value: "Anti-glare panel" },
             { label: "Resolution", value: "3840 × 2160" },
             { label: "Color Gamut", value: "72% NTSC / 99% sRGB" },
-            { label: "Color Depth", value: "1.07 billion colours (10 bit)" },
+            { label: "Color Depth", value: "1.07 billion colors (10 bit)" },
             { label: "Contrast Ratio", value: "1200:1" },
             { label: "Max Brightness", value: "350 cd/m²" },
             { label: "Refresh Rate", value: "60 Hz" },

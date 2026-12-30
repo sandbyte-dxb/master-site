@@ -4,6 +4,7 @@ import { useState, type KeyboardEvent } from "react";
 import Image from "next/image";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
+import { linkedSubhead, type TextWithLinks } from "@/app/components/common/TextLinks";
 
 export interface EnvironmentTab {
   label: string;
@@ -19,6 +20,7 @@ export interface EnvironmentTabsData {
   heading: string;
   highlightLast: number;
   subhead: string;
+  subheadLinks?: TextWithLinks["links"]; // optional: phrases in the intro that link to another page
   listLabel: string;
   tabs: EnvironmentTab[];
   cta: { title: string; description: string; button: string; href: string; hideUrl?: boolean };
@@ -45,7 +47,7 @@ export default function EnvironmentTabs({ data, variant, subtitleClass }: Props)
   return (
     <section id="environments" className="bg-white py-82 rounded-2xl scroll-mt-8">
       <div className="container">
-        <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
+        <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} subheadNode={linkedSubhead(data.subhead, data.subheadLinks)} />
 
         <div role="tablist" aria-label="Learning environments" className="mt-52 flex flex-wrap gap-2 lg:gap-3">
           {data.tabs.map((t, i) => {

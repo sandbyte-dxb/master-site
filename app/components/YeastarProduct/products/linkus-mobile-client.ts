@@ -8,7 +8,7 @@ const DATASHEET = { text: "Download datasheet (PDF)", href: "/assets/datasheets/
 export const linkusMobileClient: YeastarProductData = {
   slug: "linkus-mobile-client",
   seo: {
-    title: "Yeastar Linkus Mobile Client | GS IT",
+    title: "Yeastar Linkus Mobile Client | Softphone in Dubai | GS IT",
     description:
       "Yeastar Linkus Mobile Client for iOS and Android, with business calling, ad-hoc audio conferences, team chat and presence for Yeastar phone systems.",
   },
@@ -60,7 +60,7 @@ export const linkusMobileClient: YeastarProductData = {
       {
         icon: "CircleUser",
         title: "Live Presence",
-        description: "Coloured indicators show who is available, away, on a call or set to do not disturb.",
+        description: "Colored indicators show who is available, away, on a call or set to do not disturb.",
       },
       {
         icon: "Repeat",

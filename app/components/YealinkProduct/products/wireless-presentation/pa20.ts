@@ -6,7 +6,7 @@ export const pa20: YealinkProductData = {
   slug: "yealink-pa20",
   seo: {
     title: "Yealink PA20 4K IP BYOD Presentation Device Dubai | GS IT",
-    description: "A one-press 4K presentation assistant with IP-BYOD. Plug it into a laptop and share, or run the meeting from the laptop using the room camera and microphones,",
+    description: "Yealink PA20 in Dubai from GS IT. A one-press 4K presentation device that also lets a laptop use the room camera and microphones, with no driver.",
   },
   name: "Yealink PA20",
   image: "/assets/images/yealink/products/yealink-pa20/gallery-1.webp",

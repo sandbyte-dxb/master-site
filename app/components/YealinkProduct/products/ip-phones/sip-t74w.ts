@@ -6,7 +6,7 @@ export const sipT74w: YealinkProductData = {
   slug: "sip-t74w",
   seo: {
     title: "Yealink SIP-T74W IP Phone Dubai | Wi-Fi 6 Business Phone | GS IT",
-    description: "A multifunctional SIP phone with a 4.3-inch color screen, 10 LED line keys, built-in Wi-Fi 6 and Bluetooth 5.0, for managers and professionals.",
+    description: "Yealink SIP-T74W IP phone in Dubai from GS IT, with a 4.3-inch color screen, 10 LED line keys and built-in Wi-Fi 6 and Bluetooth 5.0.",
   },
   name: "Yealink SIP-T74W",
   image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp",

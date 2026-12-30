@@ -6,7 +6,7 @@ export const sipT74u: YealinkProductData = {
   slug: "sip-t74u",
   seo: {
     title: "Yealink SIP-T74U IP Phone Dubai | Color Screen SIP Phone | GS IT",
-    description: "A multifunctional SIP phone with a 4.3-inch color screen, 10 LED line keys and a USB port for a headset, recording, Wi-Fi or Bluetooth dongles.",
+    description: "Yealink SIP-T74U IP phone in Dubai from GS IT, with a 4.3-inch color screen, 10 LED line keys and a USB port for headsets and dongles.",
   },
   name: "Yealink SIP-T74U",
   image: "/assets/images/yealink/ip-phones/sip-t74u/gallery-1.webp",

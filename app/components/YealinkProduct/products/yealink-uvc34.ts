@@ -6,7 +6,7 @@ export const uvc34: YealinkProductData = {
   slug: "yealink-uvc34",
   seo: {
     title: "Yealink UVC34 USB Video Bar Dubai | GS IT",
-    description: "A compact USB video bar for small and huddle rooms, with a 4K 120° camera, an 8-mic array and an electric lens cap for privacy.",
+    description: "Yealink UVC34 in Dubai from GS IT. A compact USB video bar with a 4K 120° camera, 8-mic array and electric lens cap for huddle rooms.",
   },
   name: "Yealink UVC34",
   image: "/assets/images/yealink/uvc34.png",

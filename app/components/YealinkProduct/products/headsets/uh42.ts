@@ -6,7 +6,7 @@ export const uh42: YealinkProductData = {
   slug: "uh42",
   seo: {
     title: "Yealink UH42 USB Wired Headset Dubai | GS IT",
-    description: "A plug-and-play USB headset in mono or dual, with an AI noise-cancelling microphone, 35 mm speakers and an inline call control unit. A light, low-cost choice ",
+    description: "Yealink UH42 USB headset in Dubai from GS IT. Mono or dual, plug and play, with an AI noise-canceling microphone and inline call control.",
   },
   name: "Yealink UH42",
   image: "/assets/images/yealink/headsets/uh42/gallery-1.webp",

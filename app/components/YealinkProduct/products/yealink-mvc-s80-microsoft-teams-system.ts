@@ -6,7 +6,7 @@ export const mvcS80MicrosoftTeamsSystem: YealinkProductData = {
   slug: "yealink-mvc-s80-microsoft-teams-system",
   seo: {
     title: "Yealink MVC S80 Microsoft Teams Rooms System Dubai | GS IT",
-    description: "Large conference rooms get full Teams Rooms coverage from the quad-lens SmartVision 80, with 20× optical zoom and AI presenter tracking.",
+    description: "Yealink MVC S80 Microsoft Teams Rooms system in Dubai from GS IT, with the quad-lens SmartVision 80, 20× optical zoom and presenter tracking.",
   },
   name: "Yealink MVC S80",
   sku: "MVC S80-C5U",

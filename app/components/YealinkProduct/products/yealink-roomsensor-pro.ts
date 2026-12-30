@@ -9,7 +9,7 @@ export const roomsensorPro: YealinkProductData = {
   slug: "yealink-roomsensor-pro",
   seo: {
     title: "Yealink RoomSensor Pro People Counting Sensor Dubai | GS IT",
-    description: "A ceiling sensor that counts people with Yealink AI and measures temperature, humidity and light, for automatic reservation, release and room analytics.",
+    description: "Yealink RoomSensor Pro in Dubai from GS IT. A ceiling sensor that counts people and measures temperature, humidity and light for room analytics.",
   },
   name: "Yealink RoomSensor Pro",
   image: `${IMG}/gallery-1.webp`,

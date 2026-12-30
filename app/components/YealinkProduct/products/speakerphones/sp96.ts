@@ -9,7 +9,7 @@ export const sp96: YealinkProductData = {
   slug: "sp96",
   seo: {
     title: "Yealink SP96 Bluetooth Speakerphone Dubai | GS IT",
-    description: "A Bluetooth 5.3 speakerphone with six microphones, AI noise reduction, a 65 mm speaker and an LCD status display. Link two units wirelessly to cover a larger ",
+    description: "Yealink SP96 Bluetooth speakerphone in Dubai from GS IT, with six microphones, AI noise reduction and wireless pairing for larger tables.",
   },
   name: "Yealink SP96",
   image: `${IMG}/gallery-1.webp`,

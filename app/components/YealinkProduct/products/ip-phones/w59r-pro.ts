@@ -6,7 +6,7 @@ export const w59rPro: YealinkProductData = {
   slug: "w59r-pro",
   seo: {
     title: "Yealink W59R Pro Ruggedized DECT Handset Dubai | GS IT",
-    description: "An IP67 ruggedized DECT handset with Bluetooth 5.2, vibration and safety alarms, for the W70B base and W75, W80 and W90 multi-cell systems.",
+    description: "Yealink W59R Pro DECT handset in Dubai from GS IT. IP67 ruggedized, with safety alarms and Bluetooth 5.2, for W70B, W75, W80 and W90 systems.",
   },
   name: "Yealink W59R Pro",
   image: "/assets/images/yealink/ip-phones/w59r-pro/gallery-1.webp",

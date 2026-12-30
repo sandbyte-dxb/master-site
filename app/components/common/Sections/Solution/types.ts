@@ -1,4 +1,5 @@
 import type { CrumbItem } from "@/app/components/common/Banner/BannerMain";
+import type { TextWithLinks } from "@/app/components/common/TextLinks";
 import type { BentoTile, BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { ServiceItem } from "@/app/components/common/Sections/ServicesGrid";
 import type { ProblemRow } from "@/app/components/common/Sections/ProblemSolution";
@@ -428,7 +429,7 @@ export interface CyberSolutionPage {
     description: string;
     buttons: (LinkItem & { outline: boolean; icon?: string; shortText?: string; hideUrl?: boolean })[]; // hideUrl: same-page "#…" target as a button, no address on hover; icon: lucide name before the text, e.g. "Phone"; shortText: shown when the text would wrap
     keypoints?: string[]; // ticked lines under the description
-    points: { value: string; desc: string }[];
+    points: { value: string; desc: string; links?: TextWithLinks["links"] }[]; // links (optional): phrases in desc that link to another page
     image: Img;
     mobileImage?: string; // hero photo on phones (default: image)
     mobbanner?: string; // same as mobileImage (pages from main use this name)

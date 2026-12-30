@@ -6,7 +6,7 @@ export const wh64Workstation: YealinkProductData = {
   slug: "wh64-workstation",
   seo: {
     title: "Yealink WH64 Workstation DECT Bluetooth Headset Dubai | GS IT",
-    description: "A dual-mode DECT and Bluetooth headset, in mono or dual-ear, with a 4-inch touch-screen workstation that acts as a USB hub, speakerphone and call console for ",
+    description: "Yealink WH64 Workstation in Dubai from GS IT. A DECT and Bluetooth headset with a 4-inch touch-screen base for PC and desk phone calls.",
   },
   name: "Yealink WH64 Workstation",
   image: "/assets/images/yealink/headsets/wh64-workstation/gallery-1.webp",

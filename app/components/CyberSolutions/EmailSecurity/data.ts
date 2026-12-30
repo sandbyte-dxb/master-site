@@ -46,6 +46,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       {
         value: `${portfolioData.cybersecurity_engineers}+`,
         desc: "Certified Cybersecurity engineers",
+        links: [{ text: "Cybersecurity", href: "/cyber-security-solutions-dubai" }],
       },
       {
         value: "Multi-layer",
