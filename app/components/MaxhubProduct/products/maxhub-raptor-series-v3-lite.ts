@@ -5,7 +5,7 @@ import { DCS_IMG as IMG, MX_DATASHEETS as DS, dcsCrumbs, mxHeroButtons, mxEnquir
 export const raptorSeriesV3Lite: LogitechProductData = {
   slug: "raptor-series-v3-lite",
   seo: {
-    title: "MAXHUB Raptor Series V3 Lite | GS IT",
+    title: "MAXHUB Raptor V3 Lite | LED Display in Dubai | GS IT",
     description: "MAXHUB Raptor Series V3 Lite from GS IT. An all-in-one LED display in 135″ and 162″ sizes, with COB or SMD models, 3840Hz refresh and a 31mm slim design.",
   },
   name: "MAXHUB Raptor Series V3 Lite",
@@ -62,7 +62,7 @@ export const raptorSeriesV3Lite: LogitechProductData = {
       {
         icon: "<circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3.5\"/><path d=\"M12 4v4.5M20 12h-4.5\"/>",
         title: "3840Hz Refresh",
-        description: "The 3840Hz refresh rate and 13-bit grey scale give steady, detailed images.",
+        description: "The 3840Hz refresh rate and 13-bit gray scale give steady, detailed images.",
       },
       {
         icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M7 21h10\"/><path d=\"M8 9h4M8 12h6\"/>",
@@ -93,7 +93,7 @@ export const raptorSeriesV3Lite: LogitechProductData = {
     paragraphs: ["The display has an octa-core processor with 4GB of RAM and 64GB of storage running Android 13. It can be wall-mounted, ceiling-mounted or placed on an optional stand."],
     checks: [
       "Two HDMI inputs (HDMI 2.0 and HDMI 1.4) accept external sources.",
-      "Brightness and colour temperature can both be adjusted.",
+      "Brightness and color temperature can both be adjusted.",
       "Settings can be changed over Wi-Fi, a network cable or USB.",
       "Standby power stays at 0.5W or less.",
       "Built-in speakers emit sound through the gaps in the frame.",
@@ -147,7 +147,7 @@ export const raptorSeriesV3Lite: LogitechProductData = {
       { label: "Screen size", values: ["135″", "135″", "162″", "162″"] },
       { label: "Resolution", values: ["1920 × 1080", "1920 × 1080", "2304 × 1296", "1920 × 1080"] },
       { label: "Brightness", values: ["100–600 nits (adjustable)", "100–550 nits (adjustable)", "100–600 nits (adjustable)", "100–550 nits (adjustable)"] },
-      { label: "Grey scale", values: ["13 + 6 bit", "13 + 4 bit", "13 + 6 bit", "13 + 4 bit"] },
+      { label: "Gray scale", values: ["13 + 6 bit", "13 + 4 bit", "13 + 6 bit", "13 + 4 bit"] },
       { label: "Contrast", values: ["15000:1", "6500:1", "15000:1", "6500:1"] },
       { label: "Viewing angle (H / V)", values: ["170° / 170°", "160° / 160°", "170° / 170°", "160° / 160°"] },
       { label: "Overall size (L × H)", values: ["3012 × 1699.5mm", "3012 × 1699.5mm", "3612 × 2037mm", "3612 × 2037mm"] },
@@ -191,9 +191,9 @@ export const raptorSeriesV3Lite: LogitechProductData = {
               rows: [
                 { label: "Brightness", value: "100–600 nits (adjustable)" },
                 { label: "Refresh rate", value: "3840Hz" },
-                { label: "Grey scale", value: "13 + 6 bit" },
+                { label: "Gray scale", value: "13 + 6 bit" },
                 { label: "Contrast", value: "15000:1" },
-                { label: "Colour temperature", value: "2300–9300K (adjustable)" },
+                { label: "Color temperature", value: "2300–9300K (adjustable)" },
                 { label: "Viewing angle (H / V)", value: "170° / 170°" },
                 { label: "LED lifespan", value: "100,000 hours or more" },
               ],
@@ -301,9 +301,9 @@ export const raptorSeriesV3Lite: LogitechProductData = {
               rows: [
                 { label: "Brightness", value: "100–550 nits (adjustable)" },
                 { label: "Refresh rate", value: "3840Hz" },
-                { label: "Grey scale", value: "13 + 4 bit" },
+                { label: "Gray scale", value: "13 + 4 bit" },
                 { label: "Contrast", value: "6500:1" },
-                { label: "Colour temperature", value: "2300–9300K (adjustable)" },
+                { label: "Color temperature", value: "2300–9300K (adjustable)" },
                 { label: "Viewing angle (H / V)", value: "160° / 160°" },
                 { label: "LED lifespan", value: "100,000 hours or more" },
               ],
@@ -411,9 +411,9 @@ export const raptorSeriesV3Lite: LogitechProductData = {
               rows: [
                 { label: "Brightness", value: "100–600 nits (adjustable)" },
                 { label: "Refresh rate", value: "3840Hz" },
-                { label: "Grey scale", value: "13 + 6 bit" },
+                { label: "Gray scale", value: "13 + 6 bit" },
                 { label: "Contrast", value: "15000:1" },
-                { label: "Colour temperature", value: "2300–9300K (adjustable)" },
+                { label: "Color temperature", value: "2300–9300K (adjustable)" },
                 { label: "Viewing angle (H / V)", value: "170° / 170°" },
                 { label: "LED lifespan", value: "100,000 hours or more" },
               ],
@@ -521,9 +521,9 @@ export const raptorSeriesV3Lite: LogitechProductData = {
               rows: [
                 { label: "Brightness", value: "100–550 nits (adjustable)" },
                 { label: "Refresh rate", value: "3840Hz" },
-                { label: "Grey scale", value: "13 + 4 bit" },
+                { label: "Gray scale", value: "13 + 4 bit" },
                 { label: "Contrast", value: "6500:1" },
-                { label: "Colour temperature", value: "2300–9300K (adjustable)" },
+                { label: "Color temperature", value: "2300–9300K (adjustable)" },
                 { label: "Viewing angle (H / V)", value: "160° / 160°" },
                 { label: "LED lifespan", value: "100,000 hours or more" },
               ],

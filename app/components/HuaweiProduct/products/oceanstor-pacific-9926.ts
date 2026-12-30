@@ -49,7 +49,7 @@ export const oceanstorPacific9926: LogitechProductData = {
       { icon: stIcons.segments, title: "Fast rebuild", description: "1 TB rebuilt in 10 minutes." },
       { icon: stIcons.chart, title: "More with compression", description: "About 4 PB per node at 2:1, per Huawei." },
       { icon: stIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -105,7 +105,7 @@ export const oceanstorPacific9926: LogitechProductData = {
       { question: "Who is the OceanStor Pacific 9926 for?", answer: "Businesses with large data lakes, archives or backup copies that want flash density at low power. We confirm the model after reviewing your capacity, workloads and growth." },
       { question: "Is the OceanStor Pacific 9926 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing storage?", answer: "Yes, from Huawei or another brand. We plan the migration around your applications, move the data and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor Pacific 9926, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor Pacific 9926, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

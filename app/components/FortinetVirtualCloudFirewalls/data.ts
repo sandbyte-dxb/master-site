@@ -312,7 +312,7 @@ export const faqHeaderData = {
     {
       question: "Do you deploy and support it?",
       answer:
-        "Yes. GS IT is a Fortinet Authorized Partner. We size, deploy and migrate your rules, then support the firewall after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+        "Yes. GS IT is a Fortinet Authorized Partner. We size, deploy and migrate your rules, then support the firewall after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
     },
   ],
 };

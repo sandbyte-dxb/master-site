@@ -181,7 +181,7 @@ export const faqHeaderData = {
     },
     {
       question: "What if the firewall fails?",
-      answer: "For sites that can't afford downtime, we deploy two firewalls in high availability, so the second one takes over automatically. A Cisco support contract adds hardware replacement and software updates. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+      answer: "For sites that can't afford downtime, we deploy two firewalls in high availability, so the second one takes over automatically. A Cisco support contract adds hardware replacement and software updates. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
     },
     {
       question: "Do we need in-house IT staff to manage the firewall?",

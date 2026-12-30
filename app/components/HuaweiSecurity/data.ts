@@ -220,7 +220,7 @@ export const faqHeaderData = {
     { question: "Can you migrate rules from our existing firewall?", answer: "Yes, from Huawei or another brand. We map every rule, NAT and VPN to the new firewall, test them and cut over outside working hours." },
     { question: "Do Huawei firewalls support SD-WAN and VPN?", answer: "Yes. Current HiSecEngine firewalls support IPsec and SSL VPN, and F series models support secure SD-WAN." },
     { question: "Why don't I see older Huawei firewalls here?", answer: "We list current series only, so you don't buy into a range being phased out. If you run older USG firewalls, we can still support them and plan the move." },
-    { question: "Do you install and support Huawei firewalls?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure your firewalls, then support them after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+    { question: "Do you install and support Huawei firewalls?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure your firewalls, then support them after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
   ],
 };
 

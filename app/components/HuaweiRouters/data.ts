@@ -243,7 +243,7 @@ export const faqHeaderData = {
     { question: "Can a router use 5G as a backup?", answer: "Yes. LTE and 5G models, or a 5G uplink unit, take over automatically when the fixed line goes down." },
     { question: "Do I still need a firewall with a Huawei router?", answer: "Routers include VPN and basic security. For full threat protection at head office or larger branches, we add a HiSecEngine firewall." },
     { question: "Why don't I see older Huawei routers here?", answer: "We list current series only, so you don't buy into a range being phased out. If you run older AR routers, we can still support them and plan the move." },
-    { question: "Do you install and support Huawei routers?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure your WAN, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+    { question: "Do you install and support Huawei routers?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure your WAN, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
   ],
 };
 

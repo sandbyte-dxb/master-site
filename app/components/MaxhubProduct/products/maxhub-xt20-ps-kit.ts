@@ -5,8 +5,8 @@ import { VC_IMG as IMG, MX_DATASHEETS as DS, vcCrumbs, mxHeroButtons, mxEnquiry 
 export const xt20PsKit: LogitechProductData = {
   slug: "xt20-ps-kit",
   seo: {
-    title: "MAXHUB XT20-PS Kit | GS IT",
-    description: "MAXHUB XT20-PS Kit from GS IT. A Microsoft Teams certified kit with the UC P30 PTZ camera, UC BM45 speakerphone, TCP30T console and XC25T mini-PC for medium to large rooms.",
+    title: "MAXHUB XT20-PS Kit | Teams Rooms Kit in Dubai | GS IT",
+    description: "MAXHUB XT20-PS Kit from GS IT in Dubai. A Teams certified kit with PTZ camera, speakerphone, touch console and mini-PC for medium to large rooms.",
   },
   name: "MAXHUB XT20-PS Kit",
   image: `${IMG}/maxhub-xt20-ps-kit-full-kit.webp`,

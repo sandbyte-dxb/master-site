@@ -419,7 +419,7 @@ export const page: MicrosoftPageContent = {
           {
             icon: "<path d=\"M4 13a8 8 0 0 1 16 0\"></path><rect x=\"2\" y=\"13\" width=\"5\" height=\"7\" rx=\"1.5\"></rect><rect x=\"17\" y=\"13\" width=\"5\" height=\"7\" rx=\"1.5\"></rect>",
             title: "Support after go-live",
-            description: "User support, admin changes and license management. Clients on a GS IT AMC contract get a 10-minute remote response on all issues."
+            description: "User support, admin changes and license management. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities."
           }
         ]
       }
@@ -469,9 +469,9 @@ export const page: MicrosoftPageContent = {
             text: "Most clients stay with us after the first project."
           },
           {
-            value: "10 min",
-            title: "Critical response on AMC",
-            text: "Remote response time on all priorities for clients on a GS IT AMC contract."
+            value: "0–10 min",
+            title: "Remote response on all priorities",
+            text: "Remote response time for clients on a GS IT AMC contract."
           },
           {
             value: "150+",

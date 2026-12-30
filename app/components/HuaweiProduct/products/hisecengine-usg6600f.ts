@@ -78,7 +78,7 @@ export const hisecengineUsg6600f: LogitechProductData = {
       { icon: fwIcons.link, title: "Secure SD-WAN", description: "3,000 to 6,000 EVPN tunnels." },
       { icon: fwIcons.lock, title: "Application control", description: "6,000+ applications identified." },
       { icon: fwIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: fwIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: fwIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -144,7 +144,7 @@ export const hisecengineUsg6600f: LogitechProductData = {
       { question: "Who is the HiSecEngine USG6600F for?", answer: "Head offices and data center edges. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the HiSecEngine USG6600F a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing firewall?", answer: "Yes, from Huawei or another brand. We migrate every rule, NAT and VPN to the new firewall, test them and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the HiSecEngine USG6600F, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the HiSecEngine USG6600F, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

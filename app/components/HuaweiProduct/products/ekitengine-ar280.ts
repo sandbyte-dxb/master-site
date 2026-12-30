@@ -52,7 +52,7 @@ export const ekitengineAr280: LogitechProductData = {
       { icon: ekIcons.link, title: "Site-to-site VPN", description: "16 IPsec tunnels." },
       { icon: ekIcons.segments, title: "Wi-Fi control", description: "Manages up to 16 eKit access points." },
       { icon: ekIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: ekIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: ekIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -118,7 +118,7 @@ export const ekitengineAr280: LogitechProductData = {
       { question: "Who is the eKitEngine AR280 for?", answer: "Small offices and branches with up to around 150 devices and a handful of access points. We confirm the model after reviewing your site, users and current equipment." },
       { question: "Is the eKitEngine AR280 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing network equipment?", answer: "Yes, from Huawei or another brand. We survey the site, plan the replacement and swap the equipment over with minimal downtime." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the eKitEngine AR280, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the eKitEngine AR280, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
       { question: "Can I manage it from my phone?", answer: "Yes. eKit devices are added and managed through the HUAWEI eKit app, with health checks and alerts. The eKit SNC cloud platform gives the same view in a browser." },
     ],
   },

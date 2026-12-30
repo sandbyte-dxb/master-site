@@ -76,7 +76,7 @@ export const ekitengineUsg6000fS: LogitechProductData = {
       { icon: ekIcons.link, title: "Remote access", description: "100 SSL VPN users included." },
       { icon: ekIcons.segments, title: "Virtual firewalls", description: "Separate policies for different teams or tenants." },
       { icon: ekIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: ekIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: ekIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -138,7 +138,7 @@ export const ekitengineUsg6000fS: LogitechProductData = {
       { question: "Who is the eKitEngine USG6000F-S series for?", answer: "Small businesses and branches that need firewall, IPS, antivirus and VPN in one box. We confirm the model after reviewing your site, users and current equipment." },
       { question: "Is the eKitEngine USG6000F-S series a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing network equipment?", answer: "Yes, from Huawei or another brand. We survey the site, plan the replacement and swap the equipment over with minimal downtime." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the eKitEngine USG6000F-S series, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the eKitEngine USG6000F-S series, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
       { question: "How do I choose between the S125 and S200?", answer: "Size on full-protection throughput against your internet speed. The S125 suits links up to around 1 Gbps with protection on; the S200 suits faster links and more users." },
     ],
   },

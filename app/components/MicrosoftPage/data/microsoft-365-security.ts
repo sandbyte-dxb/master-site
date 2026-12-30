@@ -91,8 +91,8 @@ export const page: MicrosoftPageData = {
         desc: "Security",
       },
       {
-        value: "10 min",
-        desc: "critical response on GS IT AMC",
+        value: "0–10 min",
+        desc: "Remote response on all priorities",
       },
     ],
   },
@@ -567,7 +567,7 @@ export const page: MicrosoftPageData = {
       {
         question: "Can you monitor our Microsoft security alerts?",
         answer:
-          "Yes. We configure alerting in the Defender portal and respond to critical issues for clients on a GS IT AMC contract, with a 10-minute remote response time. Round-the-clock monitoring of your Microsoft security alerts is available on a GS IT managed service plan.",
+          "Yes. We configure alerting in the Defender portal, and clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities. Round-the-clock monitoring of your Microsoft security alerts is available on a GS IT managed service plan.",
         links: [
           { text: "GS IT AMC contract", href: "/it-amc-dubai" },
           {

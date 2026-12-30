@@ -5,7 +5,7 @@ import { VC_IMG as IMG, MX_DATASHEETS as DS, vcCrumbs, mxHeroButtons, mxEnquiry 
 export const xcoreKitPro: LogitechProductData = {
   slug: "xcore-kit-pro",
   seo: {
-    title: "MAXHUB XCore Kit Pro | GS IT",
+    title: "MAXHUB XCore Kit Pro | Teams Rooms Kit in Dubai | GS IT",
     description: "MAXHUB XCore Kit Pro from GS IT. A Microsoft Teams certified kit with the XC25T mini-PC and TCP30T touch console, dual display support and 4K content sharing.",
   },
   name: "MAXHUB XCore Kit Pro",

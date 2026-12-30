@@ -5,7 +5,7 @@ import { VC_IMG as IMG, MX_DATASHEETS as DS, vcCrumbs, mxHeroButtons, mxEnquiry 
 export const ucP30: LogitechProductData = {
   slug: "uc-p30",
   seo: {
-    title: "MAXHUB UC P30 | GS IT",
+    title: "MAXHUB UC P30 | 4K PTZ Camera in Dubai | GS IT",
     description: "MAXHUB UC P30 from GS IT. A 4K dual-lens PTZ camera with 12x optical zoom, a 120° panoramic camera and AI tracking for medium and large meeting rooms.",
   },
   name: "MAXHUB UC P30",
@@ -77,7 +77,7 @@ export const ucP30: LogitechProductData = {
     checks: [
       "Video reaches 4K at 30fps over USB 3.0 and IP.",
       "A security lock slot helps protect the camera in shared spaces.",
-      "The housing is made from high-strength aluminium alloy with an anodised finish.",
+      "The housing is made from high-strength aluminum alloy with an anodized finish.",
       "Image flip and mirror settings suit inverted mounting positions.",
       "Pro AV integration covers MAXHUB displays, Extron controls and Shure audio.",
     ],

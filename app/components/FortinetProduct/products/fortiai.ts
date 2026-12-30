@@ -177,7 +177,7 @@ export const fortiai: LogitechProductData = {
       },
       {
         question: "Do you set it up and train our team?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We license and enable FortiAI, set up users and show your team how to use it day to day. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We license and enable FortiAI, set up users and show your team how to use it day to day. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
       },
     ],
   },

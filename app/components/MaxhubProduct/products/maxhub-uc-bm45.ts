@@ -5,7 +5,7 @@ import { MX_IMG as IMG, MX_STORE, MX_DATASHEETS as DS, mxCrumbs, mxHeroButtons, 
 export const ucBm45: LogitechProductData = {
   slug: "uc-bm45",
   seo: {
-    title: "MAXHUB UC BM45 | GS IT",
+    title: "MAXHUB UC BM45 | Meeting Speakerphone in Dubai | GS IT",
     description: "MAXHUB UC BM45 from GS IT in Dubai. A Microsoft Teams Rooms certified speakerphone with an 8-mic array, PoE cascading for up to six units and USB-C plug-and-play.",
   },
   name: "MAXHUB UC BM45",
@@ -13,7 +13,7 @@ export const ucBm45: LogitechProductData = {
   heroData: {
     crumbs: mxCrumbs("UC BM45"),
     gallery: [
-      { src: `${IMG}/maxhub-uc-bm45-front-view.webp`, alt: "Front view of the MAXHUB UC BM45 speakerphone with its grey body and top speaker grille" },
+      { src: `${IMG}/maxhub-uc-bm45-front-view.webp`, alt: "Front view of the MAXHUB UC BM45 speakerphone with its gray body and top speaker grille" },
       { src: `${IMG}/maxhub-uc-bm45-angled-top-view.webp`, alt: "MAXHUB UC BM45 seen from above at an angle, showing the hot keys around the grille" },
     ],
     tag: "Meeting Room Speakerphone",
@@ -54,7 +54,7 @@ export const ucBm45: LogitechProductData = {
       },
       {
         icon: "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v4M12 18v4M2 12h4M18 12h4\"/>",
-        title: "Centred Loudspeaker",
+        title: "Centered Loudspeaker",
         description: "A full-range speaker in the middle of the unit gives each seat a similar sound level.",
       },
       {

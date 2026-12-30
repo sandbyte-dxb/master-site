@@ -5,7 +5,7 @@ import { VC_IMG as IMG, MX_DATASHEETS as DS, vcCrumbs, mxHeroButtons, mxEnquiry 
 export const xbarU50: LogitechProductData = {
   slug: "xbar-u50",
   seo: {
-    title: "MAXHUB XBar U50 | GS IT",
+    title: "MAXHUB XBar U50 | USB Video Bar in Dubai | GS IT",
     description: "MAXHUB XBar U50 from GS IT. A USB video bar with two 50MP cameras, a 12-mic array and dual 15W speakers that connects to a laptop with one cable.",
   },
   name: "MAXHUB XBar U50",

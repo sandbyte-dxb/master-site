@@ -5,8 +5,8 @@ import { VC_IMG as IMG, MX_DATASHEETS as DS, vcCrumbs, mxHeroButtons, mxEnquiry 
 export const tcp33tUniversalConsole: LogitechProductData = {
   slug: "tcp33t-universal-console",
   seo: {
-    title: "MAXHUB TCP33T Universal Console | GS IT",
-    description: "MAXHUB TCP33T Universal Console from GS IT. An 11.6 inch Microsoft Teams Rooms touch console for Surface Hub and MAXHUB XBoard V7 Teams Room, with USB-C sharing and PoE.",
+    title: "MAXHUB TCP33T | Teams Rooms Console in Dubai | GS IT",
+    description: "MAXHUB TCP33T Universal Console from GS IT in Dubai. An 11.6-inch Teams Rooms touch console with USB-C sharing and PoE.",
   },
   name: "MAXHUB TCP33T Universal Console",
   image: `${IMG}/maxhub-tcp33t-universal-console-console.webp`,

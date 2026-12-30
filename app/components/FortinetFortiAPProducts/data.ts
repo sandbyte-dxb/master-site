@@ -438,7 +438,7 @@ export const faqHeaderData = {
     },
     {
       question: "Do you survey, install and support the Wi-Fi?",
-      answer: "Yes. GS IT is a Fortinet Authorized Partner. We survey the site, plan access point placement, install and configure the network, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+      answer: "Yes. GS IT is a Fortinet Authorized Partner. We survey the site, plan access point placement, install and configure the network, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
     },
   ],
 };

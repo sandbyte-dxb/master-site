@@ -5,7 +5,7 @@ import { DCS_IMG as IMG, MX_DATASHEETS as DS, dcsCrumbs, mxHeroButtons, mxEnquir
 export const smartLectern: LogitechProductData = {
   slug: "smart-lectern-sl22mc",
   seo: {
-    title: "MAXHUB Smart Lectern (SL22MC) | GS IT",
+    title: "MAXHUB Smart Lectern (SL22MC) in Dubai | GS IT",
     description: "MAXHUB Smart Lectern SL22MC from GS IT. A mobile lectern with a 21.5″ touch screen, built-in PC, two gooseneck microphones and electric height adjustment.",
   },
   name: "MAXHUB Smart Lectern (SL22MC)",
@@ -134,8 +134,8 @@ export const smartLectern: LogitechProductData = {
             { label: "Pixel pitch", value: "0.24795 × 0.24795mm" },
             { label: "Refresh rate", value: "60Hz" },
             { label: "Response time", value: "14ms" },
-            { label: "Display colour", value: "16.7M (8-bit)" },
-            { label: "NTSC colour gamut", value: "72%" },
+            { label: "Display color", value: "16.7M (8-bit)" },
+            { label: "NTSC color gamut", value: "72%" },
             { label: "Contrast ratio", value: "1000:1" },
             { label: "Viewing angle", value: "178° (H / V)" },
             { label: "Backlight", value: "ELED" },

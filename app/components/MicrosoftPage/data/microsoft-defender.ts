@@ -84,8 +84,8 @@ export const page: MicrosoftPageData = {
         desc: "Threat intelligence"
       },
       {
-        value: "10 min",
-        desc: "critical response on GS IT AMC"
+        value: "0–10 min",
+        desc: "Remote response on all priorities"
       }
     ]
   },
@@ -450,7 +450,7 @@ export const page: MicrosoftPageData = {
       },
       {
         question: "Can GS IT monitor our Defender alerts?",
-        answer: "Yes. We configure alerting and respond to critical issues for clients on a GS IT AMC contract, with a 10-minute remote response. Round-the-clock monitoring of your Microsoft security alerts is available on a GS IT managed service plan.",
+        answer: "Yes. We configure alerting, and clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities. Round-the-clock monitoring of your Microsoft security alerts is available on a GS IT managed service plan.",
         links: [
           { text: "GS IT AMC contract", href: "/it-amc-dubai" },
           { text: "Round-the-clock monitoring of your Microsoft security alerts", href: "/soc-as-a-service" }

@@ -194,7 +194,7 @@ export const neatBoard50: NeatProductData = {
       },
       {
         question: "Which platforms does the Neat Board 50 support?",
-        answer: "Zoom Rooms, Microsoft Teams and Google Meet, plus apps such as Miro through Neat Open. Platform licences are bought separately.",
+        answer: "Zoom Rooms, Microsoft Teams and Google Meet, plus apps such as Miro through Neat Open. Platform licenses are bought separately.",
       },
     ],
   },

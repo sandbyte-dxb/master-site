@@ -49,7 +49,7 @@ export const oceanstorDorado2100: LogitechProductData = {
       { icon: stIcons.segments, title: "Active-active NAS", description: "Both controllers serve files at once." },
       { icon: stIcons.chart, title: "Room to grow", description: "Up to 8 controllers and 400 SSDs." },
       { icon: stIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -113,7 +113,7 @@ export const oceanstorDorado2100: LogitechProductData = {
       { question: "Who is the OceanStor Dorado 2100 for?", answer: "SMEs, branches and remote offices that need fast file sharing or a flash backup target. We confirm the model after reviewing your capacity, workloads and growth." },
       { question: "Is the OceanStor Dorado 2100 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing storage?", answer: "Yes, from Huawei or another brand. We plan the migration around your applications, move the data and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor Dorado 2100, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanStor Dorado 2100, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
       { question: "Do you migrate data from our current storage?", answer: "Yes, from Huawei or another brand. We plan the migration around your applications, move the data and cut over outside working hours." },
     ],
   },

@@ -84,8 +84,8 @@ export const page: MicrosoftPageData = {
         desc: "Entra ID plans in Microsoft 365"
       },
       {
-        value: "10 min",
-        desc: "critical response on GS IT AMC"
+        value: "0–10 min",
+        desc: "Remote response on all priorities"
       }
     ]
   },

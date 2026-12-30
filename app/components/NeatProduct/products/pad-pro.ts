@@ -168,7 +168,7 @@ export const neatPadPro: NeatProductData = {
           rows: [
             { label: "Main unit (W x H x D)", value: "243 x 49 x 158 mm, 0.86 kg" },
             { label: "Wall mount", value: "243 x 164 x 51 mm, 0.9 kg" },
-            { label: "Casing", value: "Die-cast recycled aluminium" },
+            { label: "Casing", value: "Die-cast recycled aluminum" },
           ],
         },
       ],

@@ -239,7 +239,7 @@ export const rs3618xs: SynologyProductData = {
       { question: "What is the maximum drive count?", answer: "Two RX1217 or RX1217RP units bring the system to 36 drives." },
       { question: "Is there an SSD cache option?", answer: "SATA SSDs in the bays can act as read/write cache. NVMe SSDs can also serve as cache when installed in an M2D20 or E10M20-T1 card." },
       { question: "What does the warranty include?", answer: "Synology’s hardware warranty runs for five years. While it lasts, our team raises claims with Synology and organises any replacement." },
-      { question: "What help is available after setup?", answer: "We follow licence and warranty expiry for you, send renewal reminders and take care of renewals. With the optional AMC, firmware is kept updated, user requests are answered, faults are fixed and critical issues get a 10-minute remote response." },
+      { question: "What help is available after setup?", answer: "We follow licence and warranty expiry for you, send renewal reminders and take care of renewals. With the optional AMC, firmware is kept updated, user requests are answered, faults are fixed and you get a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {
