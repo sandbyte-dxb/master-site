@@ -26,3 +26,6 @@ export interface SecurityPartnerData {
   enquiryData: EnquiryTabsData;
   footNote: string;
 }
+
+// A page's visible content only: its head tags and schema live in its own SEO file (SecurityPartners/seo/<slug>.seo.ts)
+export type SecurityPartnerContent = Omit<SecurityPartnerData, "seo">;
