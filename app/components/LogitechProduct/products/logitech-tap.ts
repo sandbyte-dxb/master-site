@@ -143,23 +143,23 @@ export const tap: LogitechProductData = {
       },
       {
         icon: "<rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"2\"/><path d=\"M7 12h4M15 12h2\"/>",
-        text: "Logitech Tap Receiver Cat5e Kit",
+        text: "Logitech Tap Receiver (Cat5e Kit)",
       },
       {
         icon: "<rect x=\"7\" y=\"8\" width=\"10\" height=\"13\" rx=\"2\"/><path d=\"M9.5 8V4h5v4\"/>",
-        text: "Dongle Transceiver Cat5e Kit",
+        text: "Dongle Transceiver (Cat5e Kit)",
       },
       {
         icon: "<path d=\"M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0z\"/><path d=\"M12 17v4\"/>",
-        text: "100-240 V power supply with international adapter set Cat5e Kit",
+        text: "100-240 V power supply with international adapter set (Cat5e Kit)",
       },
       {
         icon: "<path d=\"M4 20c0-6 4-6 8-8s8-2 8-8\"/><rect x=\"2\" y=\"18\" width=\"4\" height=\"4\" rx=\"1\"/><rect x=\"18\" y=\"2\" width=\"4\" height=\"4\" rx=\"1\"/>",
-        text: "2.97 m Cat5e cable Cat5e Kit",
+        text: "2.97 m Cat5e cable (Cat5e Kit)",
       },
       {
         icon: "<path d=\"M4 20c0-6 4-6 8-8s8-2 8-8\"/><rect x=\"2\" y=\"18\" width=\"4\" height=\"4\" rx=\"1\"/><rect x=\"18\" y=\"2\" width=\"4\" height=\"4\" rx=\"1\"/>",
-        text: "7.0 m Cat5e cable Cat5e Kit",
+        text: "7.0 m Cat5e cable (Cat5e Kit)",
       },
       {
         icon: "<path d=\"M4 20c0-6 4-6 8-8s8-2 8-8\"/><rect x=\"2\" y=\"18\" width=\"4\" height=\"4\" rx=\"1\"/><rect x=\"18\" y=\"2\" width=\"4\" height=\"4\" rx=\"1\"/>",

@@ -6,7 +6,7 @@ export const tapScheduler2: LogitechProductData = {
   slug: "logitech-tap-scheduler-2",
   seo: {
     title: "Logitech Tap Scheduler 2 Dubai | Room Scheduling Panel | GS IT",
-    description: "A purpose-built scheduling panel that shows room availability outside meeting rooms and lets users book the space.",
+    description: "Logitech Tap Scheduler 2 in Dubai from GS IT. A PoE scheduling panel that shows room availability at the door and lets users book the space.",
   },
   name: "Logitech Tap Scheduler 2",
   sku: "Graphite 952-000295, Off-White 952-000298",

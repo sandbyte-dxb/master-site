@@ -6,7 +6,7 @@ export const tapIp2: LogitechProductData = {
   slug: "logitech-tap-ip-2",
   seo: {
     title: "Logitech Tap IP 2 Dubai | Network Touch Controller | GS IT",
-    description: "A 10.1-inch network-connected touch controller that starts and manages meetings in Microsoft Teams, Zoom and Google Meet rooms.",
+    description: "Logitech Tap IP 2 in Dubai from GS IT. A 10.1-inch PoE touch controller for Microsoft Teams, Zoom and Google Meet rooms.",
   },
   name: "Logitech Tap IP2",
   sku: "Graphite 952-000289, Off-White 952-000292",
