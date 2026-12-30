@@ -30,10 +30,11 @@ export const bannerData: FeatureItem = {
   description:
     "A backup gets your data back. Acronis Advanced Disaster Recovery gets your business running again, restarting critical servers in the Acronis Cloud when your own go down. GS IT builds the plan and tests it every quarter.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Acronis disaster recovery failover between two rows of servers, with the Dubai skyline behind",
   mobbanner: mobileBanner(BANNER),
   buttons: [
-    primaryButton("Get a disaster recovery plan", acronisEnq.managed("Acronis Disaster Recovery", PRODUCT)),
-    outlineButton("Request an Acronis licence quote", acronisEnq.licence("Acronis licensing / co-managed")),
+    { ...primaryButton("Get a disaster recovery plan", acronisEnq.managed("Acronis Disaster Recovery", PRODUCT)), hideUrl: true },
+    { ...outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")), hideUrl: true },
   ],
   points: acronisPoints,
 };
@@ -81,13 +82,13 @@ export const capabilitiesData: ServicesDataType = {
 export const capabilitiesCta: CtaBandData = {
   title: "Not sure you need Disaster Recovery?",
   text: "Tell us what you run today. We check whether this pack fits, or whether another Acronis pack covers the gap better.",
-  button: { text: "Book a backup review", href: acronisEnq.review("Backup health review") },
+  buttons: [{ text: "Book a backup review", href: acronisEnq.review("Backup health review"), hideUrl: true }],
 };
 
 
 export const modelsData: TechMediumTableData = {
   tag: "Engagement models",
-  heading: "Licence It, \nor Have Us Run It",
+  heading: "License It, \nor Have Us Run It",
   highlightLast: 5,
   subhead:
     "Same Acronis Disaster Recovery either way. The difference is who watches it every day and who acts when something goes wrong.",
@@ -102,10 +103,10 @@ export const modelsData: TechMediumTableData = {
     { feature: "Test failover", co: "On request", managed: "Quarterly, documented" },
     { feature: "Failover during an incident", co: "Your IT team, with escalation", managed: "GS IT, within SLA" },
     { feature: "24/7 monitoring", co: "Not included", managed: "Available as an option" },
-    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 10-minute critical response" },
-    { feature: "Billing", co: "Licence subscription", managed: "One predictable monthly fee" },
+    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 0–10 minute remote response on all priorities" },
+    { feature: "Billing", co: "License subscription", managed: "One predictable monthly fee" },
   ],
-  cta: { button: "Compare both options for my setup", href: acronisEnq.managed("Fully managed Acronis"), background: "!p-0" },
+  cta: { button: "Compare both options for my setup", href: acronisEnq.managed("Fully managed Acronis"), background: "!p-0", hideUrl: true },
 };
 
 export const relatedData: RelatedCardsData = {
@@ -116,7 +117,7 @@ export const relatedData: RelatedCardsData = {
     "Disaster Recovery runs on the same agent and console as the rest of Acronis Cyber Protect Cloud. Add packs as your needs grow.",
   linkLabel: "Learn more",
   items: [
-    { title: "Acronis partner hub", text: "Managed or licence-only Acronis from GS IT", href: "/acronis-partner-dubai" },
+    { title: "Acronis partner hub", text: "Managed or license-only Acronis from GS IT", href: "/acronis-partner-dubai" },
     { title: "Cyber Protect Cloud", text: "The base platform: backup and security in one agent", href: "/acronis-cyber-protect-cloud" },
     { title: "Advanced Backup", text: "Continuous protection and database backup", href: "/acronis-advanced-backup" },
     { title: "Advanced Security + EDR", text: "Detect, investigate and roll back attacks", href: "/acronis-security-edr" },
@@ -133,7 +134,7 @@ export const faqHeaderData = {
   faqData: [
     { question: "What is the difference between backup and disaster recovery?", answer: "Backup keeps copies of your data. Disaster recovery keeps your systems running: if your servers go down, they start again in the Acronis Cloud and your team keeps working while the original hardware is fixed." },
     { question: "How fast can systems be recovered?", answer: "Acronis targets recovery within 15 minutes for systems failed over to its cloud. Actual time depends on the number and size of machines, so we measure it during your quarterly test failovers." },
-    { question: "Can recovered systems run in the UAE?", answer: "Acronis operates a cloud data centre in Dubai. We confirm the right recovery location for your compliance requirements during discovery." },
+    { question: "Can recovered systems run in the UAE?", answer: "Acronis operates a cloud data center in Dubai. We confirm the right recovery location for your compliance requirements during discovery." },
     { question: "How do you test the plan?", answer: "We run a test failover every quarter in an isolated network, so production is not affected, and send you a written report of what was tested and how long it took." },
   ],
 };
@@ -147,6 +148,6 @@ export const enquiryData = acronisEnquiry({
   steps: [
     { title: "Discovery call", text: "Tell us what you run, what you need to protect, and where your data must live." },
     { title: "Health review", text: "We check your current backup and security setup and show you the gaps." },
-    { title: "Your proposal", text: "Managed or licence-only, scoped to your environment, with the SLA in writing." },
+    { title: "Your proposal", text: "Managed or license-only, scoped to your environment, with the SLA in writing." },
   ],
 });

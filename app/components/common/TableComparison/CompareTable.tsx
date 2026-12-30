@@ -10,8 +10,10 @@ export interface ctatype {
   title?: string;
   description?: string;
   button: string;
+  shortText?: string; // optional shorter button label, shown only when the full one would wrap (see CustomButton)
   href?: string; // where the button goes
   background?: string; 
+  hideUrl?: boolean; // optional, same-page href ("#…"): a button instead of a link, so no address shows on hover (see CustomButton)
 }
 export interface roomreadingtype {
   title?: string;
@@ -68,7 +70,7 @@ export default function TechMediumSection({
           </div>
         )}
 
-        {data.cta && <Cta items={data.cta} classtitle={classtitle} classdesc={classdesc} classcta="mt-52" />}
+        {data.cta && <Cta items={data.cta} classtitle={classtitle} classdesc={classdesc} classcta="mt-52" shortText={data.cta.shortText} hideUrl={data.cta.hideUrl} />}
       </div>
     </section>
   );

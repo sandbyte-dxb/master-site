@@ -30,10 +30,11 @@ export const bannerData: FeatureItem = {
   description:
     "Antivirus tells you something was blocked. Acronis Advanced Security + EDR shows how the attacker got in and what they touched, then lets you contain and roll it back. GS IT monitors it and responds for you.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Acronis EDR monitoring desk with connected laptops and screens, Dubai",
   mobbanner: mobileBanner(BANNER),
   buttons: [
-    primaryButton("Get an EDR proposal", acronisEnq.managed("Acronis Advanced Security + EDR", PRODUCT)),
-    outlineButton("Request an Acronis licence quote", acronisEnq.licence("Acronis licensing / co-managed")),
+    { ...primaryButton("Get an EDR proposal", acronisEnq.managed("Acronis Advanced Security + EDR", PRODUCT)), hideUrl: true },
+    { ...outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")), hideUrl: true },
   ],
   points: acronisPoints,
 };
@@ -69,7 +70,7 @@ export const capabilitiesData: ServicesDataType = {
   subhead:
     "Advanced Security + EDR is an add-on pack for Acronis Cyber Protect Cloud. Protection, investigation and recovery run from one agent and one console.",
   data: [
-    { icon: "Radar", title: "Behaviour-based detection", description: "Machine learning spots fileless attacks, zero-days and suspicious activity, with exploit prevention and URL filtering.", cost: { label: "", text: "Threats that signatures miss are caught." } },
+    { icon: "Radar", title: "Behavior-based detection", description: "Machine learning spots fileless attacks, zero-days and suspicious activity, with exploit prevention and URL filtering.", cost: { label: "", text: "Threats that signatures miss are caught." } },
     { icon: "Search", title: "Investigation and threat hunting", description: "Forensic data, event correlation, MITRE ATT&CK attack-chain views and search for indicators of compromise.", cost: { label: "", text: "You know what happened and where." } },
     { icon: "SquareX", title: "One-click response", description: "Isolate, quarantine or remediate endpoints from the console, including full reimaging when needed.", cost: { label: "", text: "An infected machine is cut off in seconds." } },
     { icon: "History", title: "Attack-specific rollback", description: "Reverse the exact changes an attack made, with backup on the same agent for full recovery.", cost: { label: "", text: "Machines come back clean without a rebuild." } },
@@ -81,13 +82,13 @@ export const capabilitiesData: ServicesDataType = {
 export const capabilitiesCta: CtaBandData = {
   title: "Not sure you need Advanced Security + EDR?",
   text: "Tell us what you run today. We check whether this pack fits, or whether another Acronis pack covers the gap better.",
-  button: { text: "Book a backup review", href: acronisEnq.review("Backup health review") },
+  buttons: [{ text: "Book a backup review", href: acronisEnq.review("Backup health review"), hideUrl: true }],
 };
 
 
 export const modelsData: TechMediumTableData = {
   tag: "Engagement models",
-  heading: "Licence It, \nor Have Us Run It",
+  heading: "License It, \nor Have Us Run It",
   highlightLast: 5,
   subhead:
     "Same Acronis Advanced Security + EDR either way. The difference is who watches it every day and who acts when something goes wrong.",
@@ -102,10 +103,10 @@ export const modelsData: TechMediumTableData = {
     { feature: "24/7 monitoring", co: "Not included", managed: "Available as an option" },
     { feature: "Incident containment and rollback", co: "Your IT team, with escalation", managed: "GS IT, within SLA" },
     { feature: "Monthly plain-language report", co: "Console access", managed: "Included" },
-    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 10-minute critical response" },
-    { feature: "Billing", co: "Licence subscription", managed: "One predictable monthly fee" },
+    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 0–10 minute remote response on all priorities" },
+    { feature: "Billing", co: "License subscription", managed: "One predictable monthly fee" },
   ],
-  cta: { button: "Compare both options for my setup", href: acronisEnq.managed("Fully managed Acronis"), background: "!p-0" },
+  cta: { button: "Compare both options for my setup", href: acronisEnq.managed("Fully managed Acronis"), background: "!p-0", hideUrl: true },
 };
 
 export const relatedData: RelatedCardsData = {
@@ -116,7 +117,7 @@ export const relatedData: RelatedCardsData = {
     "Advanced Security + EDR runs on the same agent and console as the rest of Acronis Cyber Protect Cloud. Add packs as your needs grow.",
   linkLabel: "Learn more",
   items: [
-    { title: "Acronis partner hub", text: "Managed or licence-only Acronis from GS IT", href: "/acronis-partner-dubai" },
+    { title: "Acronis partner hub", text: "Managed or license-only Acronis from GS IT", href: "/acronis-partner-dubai" },
     { title: "Cyber Protect Cloud", text: "The base platform: backup and security in one agent", href: "/acronis-cyber-protect-cloud" },
     { title: "Advanced Backup", text: "Continuous protection and database backup", href: "/acronis-advanced-backup" },
     { title: "Disaster Recovery", text: "Fail over to the cloud and keep working", href: "/acronis-disaster-recovery" },
@@ -131,7 +132,7 @@ export const faqHeaderData = {
   highlightLast: 7,
   subhead: "",
   faqData: [
-    { question: "What is the difference between antivirus and EDR?", answer: "Antivirus blocks known threats. EDR watches behaviour across your endpoints, records what happened during an attack, and gives you tools to investigate, contain and roll back the damage." },
+    { question: "What is the difference between antivirus and EDR?", answer: "Antivirus blocks known threats. EDR watches behavior across your endpoints, records what happened during an attack, and gives you tools to investigate, contain and roll back the damage." },
     { question: "Do we need someone watching the console?", answer: "EDR is most useful when someone acts on its alerts. On the fully managed plan, GS IT reviews alerts every working day and responds within the SLA. 24/7 monitoring is available as an option." },
     { question: "What is the difference between EDR, XDR and MDR?", answer: "EDR covers endpoints. XDR extends detection to other sources such as email and Microsoft 365. MDR adds a team of analysts who monitor and respond around the clock." },
     { question: "Does EDR replace our backup?", answer: "No. They work together on the same Acronis agent: EDR stops and rolls back the attack, and backup restores anything rollback cannot." },
@@ -147,6 +148,6 @@ export const enquiryData = acronisEnquiry({
   steps: [
     { title: "Discovery call", text: "Tell us what you run, what you need to protect, and where your data must live." },
     { title: "Health review", text: "We check your current backup and security setup and show you the gaps." },
-    { title: "Your proposal", text: "Managed or licence-only, scoped to your environment, with the SLA in writing." },
+    { title: "Your proposal", text: "Managed or license-only, scoped to your environment, with the SLA in writing." },
   ],
 });
