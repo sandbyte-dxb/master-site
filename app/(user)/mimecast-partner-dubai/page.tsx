@@ -1,4 +1,5 @@
 import Index from "@/app/components/SecurityPartners/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { securityMetadata, securityJsonLd } from "@/app/components/SecurityPartners/metadata";
 import { mimecastPartnerDubai as data } from "@/app/components/SecurityPartners/data/mimecast-partner-dubai";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
@@ -10,6 +11,7 @@ const jsonLd = securityJsonLd(data);
 const page = () => (
     <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <PageSchema path="/mimecast-partner-dubai" />
         <Index data={data} />
     </>
 );

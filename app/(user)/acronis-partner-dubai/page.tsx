@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/AcronisPartnerDubai/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { seo, faqHeaderData } from "@/app/components/AcronisPartnerDubai/data";
 import { acronisJsonLd } from "@/app/components/common/acronics/shared";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
 const page = () => (
     <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: acronisJsonLd(faqHeaderData.faqData) }} />
+        <PageSchema path="/acronis-partner-dubai" />
         <Index />
     </>
 );

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/CiscoNetworkRouters/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { seo, faqHeaderData } from "@/app/components/CiscoNetworkRouters/data";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
@@ -53,6 +54,7 @@ const jsonLd = [
 const page = () => (
     <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <PageSchema path="/cisco-network-routers" />
         <Index />
     </>
 );

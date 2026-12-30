@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "../../components/YealinkVideoConferencing/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { canonicalUrl } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import { faqHeaderData } from "@/app/components/YealinkVideoConferencing/data";
@@ -26,6 +27,7 @@ const page = async () => {
           ),
         }}
       />
+      <PageSchema path="/yealink-video-conferencing-systems" />
       <Index />
     </>
   );

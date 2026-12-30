@@ -1,0 +1,837 @@
+{
+  "/store/email-security/sophos/email": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Email",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Email security software",
+      "description": "Sophos Email in Dubai: stops phishing, business email compromise, spam and malware. Set up and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/email-security/sophos/email",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-email.webp",
+        "https://www.gs-it.ae/assets/images/sophos/cards/sophos-email-plus-card.webp"
+      ]
+    }
+  ],
+  "/store/email-security/sophos/email-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Email Plus",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Email security software",
+      "description": "Sophos Email Plus in Dubai: Sophos Email plus DMARC Manager, Message Replay and extended history. Set up by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/email-security/sophos/email-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-email-plus.webp"
+      ]
+    }
+  ],
+  "/store/endpoint-security/sophos/edr": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Endpoint Detection & Response (EDR)",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Endpoint security software",
+      "description": "Sophos EDR in Dubai: Sophos Endpoint plus AI-prioritized detections and threat hunting. Licensed and deployed by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/endpoint-security/sophos/edr",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-edr.webp"
+      ]
+    }
+  ],
+  "/store/endpoint-security/sophos/endpoint": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Endpoint",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Endpoint security software",
+      "description": "Sophos Endpoint in Dubai: prevention-first protection for laptops, desktops and servers. Licensed, deployed and managed by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/endpoint-security/sophos/endpoint",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-endpoint.webp",
+        "https://www.gs-it.ae/assets/images/sophos/sophos-endpoint-for-legacy-platforms.webp"
+      ]
+    }
+  ],
+  "/store/endpoint-security/sophos/mdr": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Managed Detection & Response (MDR)",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Endpoint security software",
+      "description": "Sophos MDR in Dubai: 24/7 managed detection and response by Sophos analysts. Licensed and onboarded by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/endpoint-security/sophos/mdr",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-mdr.jpg"
+      ]
+    }
+  ],
+  "/store/endpoint-security/sophos/mobile": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Mobile",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Endpoint security software",
+      "description": "Sophos Mobile in Dubai: manage and secure company and personal phones and tablets. Licensed, set up and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/endpoint-security/sophos/mobile",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-mobile.webp"
+      ]
+    }
+  ],
+  "/store/endpoint-security/sophos/workload-protection": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Workload Protection",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Endpoint security software",
+      "description": "Sophos Workload Protection in Dubai: security for Windows and Linux servers, containers and cloud workloads. Deployed by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/endpoint-security/sophos/workload-protection",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-workload-protection.jpg"
+      ]
+    }
+  ],
+  "/store/endpoint-security/sophos/workspace-protection": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Workspace Protection",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Endpoint security software",
+      "description": "Sophos Workspace Protection in Dubai: Protected Browser, ZTNA and DNS protection for hybrid teams. Deployed by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/endpoint-security/sophos/workspace-protection",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-workspace-protection.webp"
+      ]
+    }
+  ],
+  "/store/endpoint-security/sophos/xdr": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Extended Detection & Response (XDR)",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Endpoint security software",
+      "description": "Sophos XDR in Dubai: one view across endpoint, firewall, email and cloud signals. Licensed, deployed and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/endpoint-security/sophos/xdr",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xdr.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/sophos/cs101-8": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Switch CS101-8",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Managed network switch",
+      "description": "Sophos CS101-8 in Dubai: 8 x 1 GE ports, 20 Gbps switching. Supplied, installed and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/network-switches/sophos/cs101-8",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-cs101-8.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/sophos/cs101-8fp": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Switch CS101-8FP",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Managed network switch",
+      "description": "Sophos CS101-8FP in Dubai: 8 x 1 GE ports, 20 Gbps switching, 110 W PoE. Supplied and installed by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/network-switches/sophos/cs101-8fp",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-cs101-8fp.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/sophos/cs1010-8fp": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Switch CS1010-8FP",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Managed network switch",
+      "description": "Sophos CS1010-8FP in Dubai: 8 x 10 GE ports, 120 Gbps switching, 410 W PoE. Supplied and installed by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/network-switches/sophos/cs1010-8fp",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-cs1010-8fp-front-view.jpg"
+      ]
+    }
+  ],
+  "/store/network-switches/sophos/cs110-24": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Switch CS110-24",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Managed network switch",
+      "description": "Sophos CS110-24 in Dubai: 24 x 1 GE ports, 128 Gbps switching. Supplied, installed and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-24",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-cs110-24.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/sophos/cs110-24fp": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Switch CS110-24FP",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Managed network switch",
+      "description": "Sophos CS110-24FP in Dubai: 24 x 1 GE ports, 128 Gbps switching, 410 W PoE. Supplied and installed by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-24fp",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-cs110-24fp.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/sophos/cs110-48": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Switch CS110-48",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Managed network switch",
+      "description": "Sophos CS110-48 in Dubai: 48 x 1 GE ports, 176 Gbps switching. Supplied, installed and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-48",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-cs110-48.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/sophos/cs110-48fp": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Switch CS110-48FP",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Managed network switch",
+      "description": "Sophos CS110-48FP in Dubai: 48 x 1 GE ports, 176 Gbps switching, 740 W PoE. Supplied and installed by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-48fp",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-cs110-48fp.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/sophos/cs110-48p": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Switch CS110-48P",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Managed network switch",
+      "description": "Sophos CS110-48P in Dubai: 48 x 1 GE ports, 176 Gbps switching, 410 W PoE. Supplied and installed by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-48p",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-cs110-48p.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/sophos/cs210-24fp": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Switch CS210-24FP",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Managed network switch",
+      "description": "Sophos CS210-24FP in Dubai: 16 x 1 GE + 8 x 2.5 GE ports, 152 Gbps switching, 410 W PoE. Supplied by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/network-switches/sophos/cs210-24fp",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-cs210-24fp.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/sophos/cs210-48fp": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Switch CS210-48FP",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Managed network switch",
+      "description": "Sophos CS210-48FP in Dubai: 32 x 1 GE + 16 x 2.5 GE ports, 224 Gbps switching, 740 W PoE. Supplied by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/network-switches/sophos/cs210-48fp",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-cs210-48fp.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/sophos/cs210-8fp": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Switch CS210-8FP",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Managed network switch",
+      "description": "Sophos CS210-8FP in Dubai: 8 x 2.5 GE ports, 120 Gbps switching, 240 W PoE. Supplied and installed by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/network-switches/sophos/cs210-8fp",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-cs210-8fp-front-view.jpg"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-ndr": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos Network Detection & Response (NDR)",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Network detection and response",
+      "description": "Sophos NDR in Dubai: virtual or NDR 5500 sensors with behavioral analytics and inline blocking. Designed and deployed by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-ndr",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-ndr.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-108": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 108",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 108 in Dubai: 2.5 Gbps threat protection, 6 x 2.5 GE copper, 1 x SFP. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-108",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-108.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-108w": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 108w",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 108w in Dubai: 2.5 Gbps threat protection, 6 x 2.5 GE copper, 1 x SFP. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-108w",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-108w-front-view.jpg"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-118": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 118",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 118 in Dubai: 3.25 Gbps threat protection, 9 x 2.5 GE copper, 1 x SFP. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-118",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-118.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-118w": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 118w",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 118w in Dubai: 3.25 Gbps threat protection, 9 x 2.5 GE copper, 1 x SFP. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-118w",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-118w-front-view.jpg"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-128": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 128",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 128 in Dubai: 4 Gbps threat protection, 9 x 2.5 GE copper, 1 x SFP. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-128",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-128.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-128w": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 128w",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 128w in Dubai: 4 Gbps threat protection, 9 x 2.5 GE copper, 1 x SFP. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-128w",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-128w-front-view.jpg"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-138": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 138",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 138 in Dubai: 5.4 Gbps threat protection, 4 x GE, 2 x 2.5 GE PoE, 2 x SFP+. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-138",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-138.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-2100": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 2100",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 2100 in Dubai: 5.6 Gbps threat protection, 8 x GE, 2 x SFP. Supplied, installed and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-2100",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-2100.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-2300": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 2300",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 2300 in Dubai: 5.9 Gbps threat protection, 8 x GE, 2 x SFP. Supplied, installed and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-2300",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-2100.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-2380": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 2380",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 2380 in Dubai: 23.3 Gbps threat protection, 8 x 2.5 GE, 2 x SFP, 2 x SFP+. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-2380",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-2380.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-3100": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 3100",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 3100 in Dubai: 8.3 Gbps threat protection, 8 x GE, 2 x SFP, 2 x SFP+. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-3100",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-3100.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-3300": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 3300",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 3300 in Dubai: 12 Gbps threat protection, 8 x GE, 2 x SFP, 2 x SFP+. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-3300",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-3100.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-3380": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 3380",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 3380 in Dubai: 32 Gbps threat protection, 8 x 2.5 GE, 2 x SFP+, 2 x SFP28. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-3380",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-3380.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-4300": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 4300",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 4300 in Dubai: 28 Gbps threat protection, 4 x GE, 4 x 2.5 GE, 4 x SFP+. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-4300",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-4300.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-4500": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 4500",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 4500 in Dubai: 34.75 Gbps threat protection, 4 x GE, 4 x 2.5 GE, 4 x SFP+. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-4500",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-4500.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-4580": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 4580",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 4580 in Dubai: 45 Gbps threat protection, 8 x 2.5 GE, 4 x SFP28. Supplied, installed and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-4580",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-4580.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-5500": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 5500",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 5500 in Dubai: 52 Gbps threat protection, 8 x GE, 8 x SFP+. Supplied, installed and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-5500",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-5500.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-5580": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 5580",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 5580 in Dubai: 58 Gbps threat protection, 8 x 2.5 GE, 4 x SFP28. Supplied, installed and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-5580",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-5580.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-6500": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 6500",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 6500 in Dubai: 60 Gbps threat protection, 8 x GE, 12 x SFP+. Supplied, installed and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-6500",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-6500.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-7500": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 7500",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 7500 in Dubai: 70 Gbps threat protection, 8 x GE, 12 x SFP+, 2 x QSFP28. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-7500",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-7500.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-8500": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 8500",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 8500 in Dubai: 92.5 Gbps threat protection, 8 x GE, 12 x SFP+, 2 x QSFP28. Supplied and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-8500",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-8500.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-88": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 88",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 88 in Dubai: 2 Gbps threat protection, 4 x 2.5 GE copper. Supplied, installed and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-88",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-88.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/sophos/sophos-xgs-88w": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos XGS 88w",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Next-generation firewall",
+      "description": "Sophos XGS 88w in Dubai: 2 Gbps threat protection, 4 x 2.5 GE copper. Supplied, installed and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-88w",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-xgs-88w-front-view.jpg"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/sophos/ap6-420": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos AP6 420",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Wireless access point",
+      "description": "Sophos AP6 420 in Dubai: Wi-Fi 6, 2 x 2:2, up to 256 clients. Planned, mounted and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-420",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-ap6-420.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/sophos/ap6-420e": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos AP6 420E",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Wireless access point",
+      "description": "Sophos AP6 420E in Dubai: Wi-Fi 6/6E, 2 x 2:2, up to 384 clients. Planned, mounted and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-420e",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-ap6-420.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/sophos/ap6-420x": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos AP6 420X",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Wireless access point",
+      "description": "Sophos AP6 420X in Dubai: Wi-Fi 6, 2 x 2:2, up to 256 clients. Planned, mounted and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-420x",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-ap6-420x.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/sophos/ap6-840": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos AP6 840",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Wireless access point",
+      "description": "Sophos AP6 840 in Dubai: Wi-Fi 6, 4 x 4:4, up to 1024 clients. Planned, mounted and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-840",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-ap6-840.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/sophos/ap6-840e": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Sophos AP6 840E",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "category": "Wireless access point",
+      "description": "Sophos AP6 840E in Dubai: Wi-Fi 6/6E, 4 x 4:4, up to 1280 clients. Planned, mounted and supported by GS IT, a Sophos Gold Partner.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-840e",
+      "image": [
+        "https://www.gs-it.ae/assets/images/sophos/products/sophos-ap6-420.webp"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "/store/meeting-room-devices/logitech/logitech-meetup": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Logitech MeetUp",
+      "brand": {
+        "@type": "Brand",
+        "name": "Logitech"
+      },
+      "category": "All-in-One ConferenceCam",
+      "model": "MeetUp",
+      "mpn": "960-001101",
+      "description": "Logitech MeetUp in Dubai from GS IT. A conference camera and speakerphone in one USB unit for huddle and small meeting rooms.",
+      "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-meetup",
+      "image": [
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-meetup/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-meetup/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-meetup/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/meeting-room-devices/logitech/logitech-meetup-2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Logitech MeetUp 2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Logitech"
+      },
+      "category": "All-in-One Compact Video Bar",
+      "model": "MeetUp 2",
+      "mpn": "960-001681",
+      "description": "Logitech MeetUp 2 in Dubai from GS IT. A USB video bar for huddle and small rooms with a 4K camera, six beamforming microphones and AI audio.",
+      "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-meetup-2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-meetup-2/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-meetup-2/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-meetup-2/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/meeting-room-devices/logitech/logitech-rally-bar": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Logitech Rally Bar",
+      "brand": {
+        "@type": "Brand",
+        "name": "Logitech"
+      },
+      "category": "All-in-One Video Bar",
+      "model": "Rally Bar",
+      "description": "Logitech Rally Bar in Dubai from GS IT. An all-in-one video bar for medium and large rooms with a 4K PTZ camera and six beamforming microphones.",
+      "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-rally-bar",
+      "image": [
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-bar/gallery-1.jpg",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-bar/gallery-2.jpg",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-bar/gallery-3.jpg"
+      ]
+    }
+  ],
+  "/store/meeting-room-devices/logitech/logitech-rally-bar-2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Logitech Rally Bar 2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Logitech"
+      },
+      "category": "Next-Generation Video Bar",
+      "model": "Rally Bar 2",
+      "description": "Logitech Rally Bar 2 in Dubai from GS IT. A video bar for medium and large rooms with a 1-inch sensor camera, six microphones and four speakers.",
+      "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-rally-bar-2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-bar-2/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-bar-2/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-bar-2/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/meeting-room-devices/logitech/logitech-rally-bar-huddle": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Logitech Rally Bar Huddle",
+      "brand": {
+        "@type": "Brand",
+        "name": "Logitech"
+      },
+      "category": "All-in-One Video Bar",
+      "model": "Rally Bar Huddle",
+      "description": "Logitech Rally Bar Huddle in Dubai from GS IT. A video bar for huddle and small rooms with a 4K camera and motorized privacy shutter.",
+      "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-rally-bar-huddle",
+      "image": [
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-bar-huddle/gallery-1.jpg",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-bar-huddle/gallery-2.jpg",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-bar-huddle/gallery-3.jpg"
+      ]
+    }
+  ],
+  "/store/meeting-room-devices/logitech/logitech-rally-bar-mini": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Logitech Rally Bar Mini",
+      "brand": {
+        "@type": "Brand",
+        "name": "Logitech"
+      },
+      "category": "All-in-One Video Bar",
+      "model": "Rally Bar Mini",
+      "description": "Logitech Rally Bar Mini in Dubai from GS IT. A video bar for small and medium rooms with a 4K PTZ camera and six beamforming microphones.",
+      "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-rally-bar-mini",
+      "image": [
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-bar-mini/gallery-1.jpg",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-bar-mini/gallery-2.jpg",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-bar-mini/gallery-3.jpg"
+      ]
+    }
+  ],
+  "/store/meeting-room-devices/logitech/logitech-rally-camera": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Logitech Rally Camera",
+      "brand": {
+        "@type": "Brand",
+        "name": "Logitech"
+      },
+      "category": "PTZ Conference Camera",
+      "model": "Rally Camera",
+      "mpn": "960-001226",
+      "description": "Logitech Rally Camera in Dubai from GS IT. A 4K Ultra-HD PTZ conference camera with automatic camera control and plug-and-play USB.",
+      "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-rally-camera",
+      "image": [
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-camera/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-camera/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-camera/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/meeting-room-devices/logitech/logitech-rally-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Logitech Rally Plus",
+      "brand": {
+        "@type": "Brand",
+        "name": "Logitech"
+      },
+      "category": "Modular Conference Camera System",
+      "model": "Rally Plus",
+      "description": "Logitech Rally Plus in Dubai from GS IT. A modular video conferencing system for large rooms with a 4K PTZ camera, two speakers and two mic pods.",
+      "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-rally-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-plus/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-plus/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-rally-plus/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/meeting-room-devices/logitech/logitech-tap": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Logitech Tap",
+      "brand": {
+        "@type": "Brand",
+        "name": "Logitech"
+      },
+      "category": "Meeting Room Touch Controller",
+      "model": "Tap",
+      "description": "Logitech Tap in Dubai from GS IT. A 10.1-inch USB touch controller for Microsoft Teams, Zoom and Google Meet meeting rooms.",
+      "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-tap",
+      "image": [
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/meeting-room-devices/logitech/logitech-tap-ip": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Logitech Tap IP",
+      "brand": {
+        "@type": "Brand",
+        "name": "Logitech"
+      },
+      "category": "Meeting Room Touch Controller",
+      "model": "Tap IP",
+      "description": "Logitech Tap IP in Dubai from GS IT. A network-connected touch controller with PoE for starting and managing meetings in Logitech rooms.",
+      "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-tap-ip",
+      "image": [
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap-ip/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap-ip/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap-ip/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/meeting-room-devices/logitech/logitech-tap-ip-2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Logitech Tap IP 2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Logitech"
+      },
+      "category": "Network Touch Controller",
+      "model": "Tap IP 2",
+      "description": "Logitech Tap IP 2 in Dubai from GS IT. A 10.1-inch PoE touch controller for Microsoft Teams, Zoom and Google Meet rooms.",
+      "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-tap-ip-2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap-ip-2/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap-ip-2/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap-ip-2/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/meeting-room-devices/logitech/logitech-tap-scheduler": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Logitech Tap Scheduler",
+      "brand": {
+        "@type": "Brand",
+        "name": "Logitech"
+      },
+      "category": "Room Scheduling Panel",
+      "description": "Logitech Tap Scheduler in Dubai from GS IT. A 10.1-inch room booking panel with availability lights and mounts for glass, mullion and wall.",
+      "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-tap-scheduler",
+      "image": [
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap-scheduler/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap-scheduler/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap-scheduler/gallery-3.webp"
+      ]
+    }
+  ],
+  "/store/meeting-room-devices/logitech/logitech-tap-scheduler-2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Logitech Tap Scheduler 2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Logitech"
+      },
+      "category": "Room Scheduling Panel",
+      "model": "Tap Scheduler 2",
+      "description": "Logitech Tap Scheduler 2 in Dubai from GS IT. A PoE scheduling panel that shows room availability at the door and lets users book the space.",
+      "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-tap-scheduler-2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap-scheduler-2/gallery-1.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap-scheduler-2/gallery-2.webp",
+        "https://www.gs-it.ae/assets/images/logitech/products/logitech-tap-scheduler-2/gallery-3.webp"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/OneScreenPartnerDubai/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { seo, faqHeaderData } from "@/app/components/OneScreenPartnerDubai/data";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 
@@ -51,6 +52,7 @@ const jsonLd = [
 const page = () => (
     <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+        <PageSchema path="/onescreen-partner-dubai" />
         <Index />
     </>
 );

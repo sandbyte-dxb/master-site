@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "../../../../components/BarcoProduct/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { c5Data } from "../../../../components/BarcoProduct/products/c5";
 import { canonicalUrl, SITE } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
@@ -48,6 +49,7 @@ const page = async () => {
           ),
         }}
       />
+      <PageSchema path="/barco/wireless-presentation/clickshare-c-5" />
       <Index data={c5Data} />
     </>
   );

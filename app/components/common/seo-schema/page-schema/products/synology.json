@@ -1,0 +1,629 @@
+{
+  "/store/nas/synology/ds124": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology DS124",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "1-Bay Desktop NAS",
+      "description": "Synology DS124 single-bay desktop NAS with a quad-core Realtek RTD1619B, 1 GB memory, a 1GbE port and two USB 3.2 Gen 1 ports. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/ds124",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-ds124.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-ds124-seen-from-the-front-right.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-ds124-seen-from-the-front-left.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/ds1525-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology DS1525+ / DS1525neo+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "5-Bay Desktop NAS",
+      "description": "Synology DS1525+ / DS1525neo+ 5-bay desktop NAS with AMD Ryzen V1500B, two M.2 NVMe slots and expansion to 15 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/ds1525-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-ds1525-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-ds1525-plus-seen-from-the-front-right.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-ds1525-plus-seen-from-the-front-left.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/ds1823xs-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology DS1823xs+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "8-Bay Desktop NAS",
+      "description": "Synology DS1823xs+ 8-bay desktop NAS with AMD Ryzen V1780B, ECC memory, built-in 10GbE and expansion to 18 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/ds1823xs-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-ds1823xs-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-ds1823xs-plus-seen-from-the-front-right.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-ds1823xs-plus-seen-from-the-front-left.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/ds1825-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology DS1825+ / DS1825neo+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "8-Bay Desktop NAS",
+      "description": "Synology DS1825+ / DS1825neo+ 8-bay desktop NAS with AMD Ryzen V1500B, two M.2 NVMe slots and expansion to 18 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/ds1825-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-ds1825-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-ds1825-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-ds1825-plus-with-fans-and-ports.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/ds223": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology DS223",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "2-Bay Desktop NAS",
+      "description": "Synology DS223 2-bay desktop NAS with a quad-core Realtek RTD1619B, 2 GB memory, a 1GbE port and three USB 3.2 Gen 1 ports. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/ds223",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-ds223.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-ds223-seen-from-the-front-right.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-ds223-seen-from-the-front-left.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/ds223j": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology DS223j",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "2-Bay Desktop NAS",
+      "description": "Synology DS223j 2-bay desktop NAS with a quad-core Realtek RTD1619B, 1 GB memory and SHR, RAID 0 and RAID 1 support. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/ds223j",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-ds223j.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-ds223j-seen-from-the-front-right.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-ds223j-seen-from-the-front-left.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/ds225-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology DS225+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "2-Bay Desktop NAS",
+      "description": "Synology DS225+ 2-bay desktop NAS with Intel Celeron J4125, 2.5GbE networking and up to 6 GB memory. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/ds225-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-ds225-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-ds225-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-ds225-plus-with-fan-and-ports.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/ds2422-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology DS2422+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "12-Bay Desktop NAS",
+      "description": "Synology DS2422+ 12-bay desktop NAS with AMD Ryzen V1500B, ECC memory up to 32 GB, PCIe expansion and up to 24 drives with a DX1222. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/ds2422-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-diskstation-ds2422-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-diskstation-ds2422-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-diskstation-ds2422-plus-from-the-left.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/ds3622xs-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology DS3622xs+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "12-Bay Tower NAS",
+      "description": "Synology DS3622xs+ 12-bay tower NAS with a six-core Intel Xeon D-1531, 16 GB ECC memory, two 10GbE ports and expansion to 36 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/ds3622xs-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-ds3622xs-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-ds3622xs-plus-seen-from-the-front-right.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-ds3622xs-plus-seen-from-the-front-left.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/ds423": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology DS423",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "4-Bay Desktop NAS",
+      "description": "Synology DS423 4-bay desktop NAS with a quad-core Realtek RTD1619B and two 1GbE ports for shared files, photos and surveillance. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/ds423",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-ds423.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-ds423-seen-from-the-front-right.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-ds423-seen-from-the-front-left.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/ds425-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology DS425+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "4-Bay Desktop NAS",
+      "description": "Synology DS425+ 4-bay desktop NAS with Intel Celeron J4125, two M.2 NVMe slots and 2.5GbE networking. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/ds425-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-ds425-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-ds425-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-ds425-plus-with-two-fans-and-ports.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/ds725-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology DS725+ / DS725neo+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "2-Bay Desktop NAS",
+      "description": "Synology DS725+ / DS725neo+ 2-bay desktop NAS with AMD Ryzen R1600, two M.2 NVMe slots and 2.5GbE, expandable to 7 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/ds725-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-ds725-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-ds725-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-ds725-plus-with-fan-and-ports.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/ds925-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology DS925+ / DS925neo+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "4-Bay Desktop NAS",
+      "description": "Synology DS925+ / DS925neo+ 4-bay desktop NAS with AMD Ryzen V1500B, two M.2 NVMe slots and dual 2.5GbE, expandable to 9 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/ds925-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-ds925-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-ds925-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-ds925-plus.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/fs200t": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology FS200T",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "6-Bay All-Flash Desktop NAS",
+      "description": "Synology FS200T 6-bay all-flash desktop NAS with Intel Celeron J4125, 2.5GbE and a 21.3 dB(A) noise level. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/fs200t",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-fs200t-with-six-ssd-trays.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-fs200t-desktop-nas.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-fs200t-with-fan-lan-and-usb-ports.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/fs2500": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology FS2500",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "12-Bay All-Flash Rackmount NAS",
+      "description": "Synology FS2500 1U 12-bay all-flash NAS with AMD Ryzen V1780B, ECC memory up to 32 GB and dual 10GbE. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/fs2500",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-fs2500-with-12-ssd-trays.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-fs2500.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-fs2500-with-two-power-supplies-and-four-lan.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/fs3410": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology FS3410",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "24-Bay All-Flash Rackmount NAS",
+      "description": "Synology FS3410 2U 24-bay all-flash NAS with an 8-core Intel Xeon D-1541, ECC memory up to 128 GB and dual 10GbE. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/fs3410",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-fs3410-with-24-ssd-trays.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-fs3410.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-fs3410-with-twin-power-supplies-lan-ports-a.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/fs3420": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology FS3420",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "24-Bay All-Flash Rackmount NAS",
+      "description": "Synology FS3420 2U 24-bay all-flash NAS with an 8-core Intel Xeon D-1739, ECC memory up to 192 GB and two PCIe 4.0 slots. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/fs3420",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-fs3420-with-its-front-cover.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-fs3420.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-fs3420-with-dual-power-supplies-and-ports.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/fs3600": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology FS3600",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "24-Bay All-Flash Rackmount NAS",
+      "description": "Synology FS3600 2U 24-bay all-flash NAS with a 12-core Intel Xeon D-1567, dual 10GbE and expansion to 72 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/fs3600",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-fs3600-with-24-drive-trays.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-fs3600.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-fs3600-with-dual-power-supplies-and-ports.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/fs6400": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology FS6400",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "24-Bay All-Flash Rackmount NAS",
+      "description": "Synology FS6400 2U 24-bay all-flash NAS with dual Intel Xeon Silver 4110, ECC memory up to 512 GB and expansion to 72 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/fs6400",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-fs6400-with-24-drive-trays.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-fs6400.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-fs6400-with-dual-power-supplies-and-ports.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/fs6420": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology FS6420",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "24-Bay All-Flash Rackmount NAS",
+      "description": "Synology FS6420 2U 24-bay all-flash NAS with AMD EPYC 7303, ECC memory up to 1,024 GB and two PCIe 4.0 slots. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/fs6420",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-fs6420-with-its-front-cover.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-fs6420.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-fs6420-with-dual-power-supplies-and-ports.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/rs11626xs-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology RS11626xs+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "20-Bay Rackmount NAS",
+      "description": "Synology RS11626xs+ 3U rackmount NAS with a 16-core AMD EPYC 7303, 64 GB ECC memory, 20 bays and expansion to 116 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/rs11626xs-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-rs11626xs-plus-front-view-with-its-cover-fitted.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rs11626xs-plus-seen-from-the-front-right.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rs11626xs-plus-front-view-showing-the-drive-trays.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/rs1221-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology RS1221+ / RS1221RP+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "8-Bay Rackmount NAS",
+      "description": "Synology RS1221+ / RS1221RP+ short-depth 2U 8-bay rackmount NAS with AMD Ryzen V1500B and expansion to 12 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/rs1221-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-rs1221-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-rs1221-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-rs1221-plus-with-fans-and-ports.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/rs1226-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology RS1226+ / RS1226RP+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "8-Bay Rackmount NAS",
+      "description": "Synology RS1226+ / RS1226RP+ 2U 8-bay rackmount NAS with AMD Ryzen V1500B, two M.2 NVMe slots and dual 2.5GbE. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/rs1226-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-rs1226-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-rs1226-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-rs1226-plus-with-fans-and-ports.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/rs1626xs-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology RS1626xs+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "4-Bay Rackmount NAS",
+      "description": "Synology RS1626xs+ 1U 4-bay rackmount NAS with a 6-core Intel Xeon D-1726, two M.2 NVMe slots and expansion to 16 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/rs1626xs-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-rs1626xs-plus-front-view-with-its-cover-fitted.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rs1626xs-plus-seen-from-the-front-right.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rs1626xs-plus-front-view-showing-the-drive-trays.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/rs2423-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology RS2423+ / RS2423RP+II",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "12-Bay Rackmount NAS",
+      "description": "Synology RS2423+ / RS2423RP+II 2U 12-bay rackmount NAS with AMD Ryzen V1780B, built-in 10GbE and expansion to 24 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/rs2423-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-rs2423-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-rs2423-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-rs2423-plus-with-a-single-power-supply.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/rs2825rp-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology RS2825RP+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "16-Bay Rackmount NAS",
+      "description": "Synology RS2825RP+ 3U 16-bay rackmount NAS with AMD Ryzen V1780B, built-in 10GbE, redundant power and expansion to 28 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/rs2825rp-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-rs2825rp-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-rs2825rp-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-rs2825rp-plus-with-dual-power-supplies-and.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/rs3618xs": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology RS3618xs",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "12-Bay Rackmount NAS",
+      "description": "Synology RS3618xs 2U rackmount NAS with a quad-core Intel Xeon D-1521, 8 GB ECC memory, 12 bays and expansion to 36 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/rs3618xs",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-rs3618xs.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rs3618xs-seen-from-the-front-right.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rs3618xs-seen-from-the-front-left.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/rs3621rpxs": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology RS3621RPxs",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "12-Bay Rackmount NAS",
+      "description": "Synology RS3621RPxs 2U 12-bay rackmount NAS with a 6-core Intel Xeon D-1531, redundant power and expansion to 36 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/rs3621rpxs",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-rs3621rpxs.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rs3621rpxs-seen-from-the-front-right.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rs3621rpxs-seen-from-the-front-left.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/rs3626xs": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology RS3626xs",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "12-Bay Rackmount NAS",
+      "description": "Synology RS3626xs 2U rackmount NAS with a 6-core Intel Xeon D-1726, 8 GB ECC memory, 12 bays and expansion to 36 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/rs3626xs",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-rs3626xs-front-view-with-its-cover-fitted.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rs3626xs-seen-from-the-front-right.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rs3626xs-front-view-showing-the-drive-trays.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/rs422-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology RS422+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "4-Bay Rackmount NAS",
+      "description": "Synology RS422+ 1U 4-bay rackmount NAS with AMD Ryzen R1600, two 1GbE ports and a 10GbE upgrade slot. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/rs422-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-rs422-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-rs422-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-rs422-plus-with-fans-and-ports.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/rs4826xs-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology RS4826xs+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "12-Bay Rackmount NAS",
+      "description": "Synology RS4826xs+ 2U rackmount NAS with an 8-core Intel Xeon D-1739, 16 GB ECC memory, 12 bays and expansion to 48 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/rs4826xs-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-rs4826xs-plus-front-view-with-its-cover-fitted.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rs4826xs-plus-seen-from-the-front-right.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rs4826xs-plus-front-view-showing-the-drive-trays.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/rs6426xs-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology RS6426xs+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "16-Bay Rackmount NAS",
+      "description": "Synology RS6426xs+ 3U rackmount NAS with an 8-core Intel Xeon D-1739, 16 GB ECC memory, 16 bays and expansion to 64 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/rs6426xs-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-rs6426xs-plus-front-view-with-its-cover-fitted.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rs6426xs-plus-seen-from-the-front-right.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rs6426xs-plus-front-view-showing-the-drive-trays.webp"
+      ]
+    }
+  ],
+  "/store/nas/synology/rs826-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Synology RS826+ / RS826RP+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "category": "4-Bay Rackmount NAS",
+      "description": "Synology RS826+ / RS826RP+ 1U 4-bay rackmount NAS with AMD Ryzen V1500B, four 1GbE ports and expansion to 8 drives. Supplied in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/nas/synology/rs826-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/synology/synology-front-view-of-the-synology-rs826-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-angled-view-of-the-synology-rs826-plus.webp",
+        "https://www.gs-it.ae/assets/images/synology/synology-rear-panel-of-the-synology-rs826-plus-with-a-single-power-inlet.webp"
+      ]
+    }
+  ]
+}

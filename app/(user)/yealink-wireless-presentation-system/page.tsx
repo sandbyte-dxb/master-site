@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "../../components/YealinkWirelessPresentation/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { canonicalUrl } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import { faqHeaderData } from "@/app/components/YealinkWirelessPresentation/data";
@@ -27,6 +28,7 @@ const page = async () => {
           ),
         }}
       />
+      <PageSchema path="/yealink-wireless-presentation-system" />
       <Index />
     </>
   );

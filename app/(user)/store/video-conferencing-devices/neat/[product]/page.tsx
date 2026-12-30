@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Index from "@/app/components/NeatProduct/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { neatProducts } from "@/app/components/NeatProduct/products";
 import { NEAT_STORE } from "@/app/components/NeatProduct/shared";
@@ -48,6 +49,7 @@ const page = async ({ params }: PageProps) => {
     return (
         <>
             <ProductJsonLd data={data} />
+            <PageSchema path={`/store/video-conferencing-devices/neat/${product}`} />
             <Index data={data} />
         </>
     );

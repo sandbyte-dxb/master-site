@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "../../components/LogitechMeetingRoomDevices/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { canonicalUrl } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import { faqHeaderData } from "@/app/components/LogitechMeetingRoomDevices/data";
@@ -24,6 +25,7 @@ const page = async () => {
           ),
         }}
       />
+      <PageSchema path="/logitech-partner-dubai" />
       <Index />
     </>
   );

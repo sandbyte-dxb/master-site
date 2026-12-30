@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "../../components/BarcoPartnerDubai/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { canonicalUrl, SITE } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import { faqHeaderData } from "@/app/components/BarcoPartnerDubai/data";
@@ -35,6 +36,7 @@ const page = async () => {
           __html: faqPageJsonLd("/barco-partner-dubai", faqHeaderData.faqData),
         }}
       />
+      <PageSchema path="/barco-partner-dubai" />
       <Index />
     </>
   );

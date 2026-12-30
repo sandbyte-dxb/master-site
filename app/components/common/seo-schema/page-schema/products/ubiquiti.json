@@ -1,0 +1,1026 @@
+{
+  "/store/network-switches/ubiquiti/usw-24-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Standard 24 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Value Series · USW-24-PoE",
+      "description": "Ubiquiti Standard 24 PoE (USW-24-PoE) switch in Dubai: 24 Gigabit ports, PoE+ on 16 of them and two SFP uplinks. Supplied and configured by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-24-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-24-poe-standard-24-poe-front-two-rows-of-gigabit-jacks-plus-two-sfp-slots.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-24-poe-standard-24-poe-short-side.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-24-poe-standard-24-poe-rear-panel-and-ac-inlet.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-48-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Standard 48 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Value Series · USW-48-PoE",
+      "description": "The Standard 48 PoE is a Gigabit rack switch with PoE+ on 32 of its 48 RJ45 ports. Supplied and configured in Dubai and across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-48-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-48-poe-standard-48-poe-front-with-48-gigabit-ports-and-four-sfp-slots.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-48-poe-standard-48-poe-side-outline.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-48-poe-standard-48-poe-rear-with-ac-power.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-aggregation": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Aggregation",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Value Series · USW-Aggregation",
+      "description": "The Ubiquiti Aggregation switch joins up to eight 10G fiber links in a shallow 1U unit. Supplied and configured in Dubai and across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-aggregation",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-aggregation-aggregation-switch-front-with-eight-sfp-plus-ports-and-a-small-display.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-aggregation-aggregation-in-a-narrow-side-profile.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-aggregation-aggregation-rear-ac-inlet.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-enterprise-24-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Enterprise 24 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Enterprise Series · USW-Enterprise-24-PoE",
+      "description": "Ubiquiti Enterprise 24 PoE switch in Dubai: 1U Layer 3 with PoE+ on 24 ports, half of them 2.5 GbE. Supplied and configured by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-enterprise-24-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-enterprise-24-poe-front-panel-with-24-rj45-ports-and-two-sfp.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-enterprise-24-poe-side-view-of-the-ubiquiti-enterprise-24-poe-rack-chassis.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-enterprise-24-poe-rear-panel-of-the-ubiquiti-enterprise-24-poe.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-enterprise-48-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Enterprise 48 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Enterprise Series · USW-Enterprise-48-PoE",
+      "description": "Forty-eight PoE+ ports at 2.5 GbE, plus four 10G SFP+ uplinks, make the Enterprise 48 PoE a dense Layer 3 access switch. Available in Dubai from GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-enterprise-48-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-enterprise-48-poe-front-with-48-rj45-ports-and-four-sfp-plus.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-enterprise-48-poe-chassis-seen-from-the-side.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-enterprise-48-poe-rear-with-power-connections.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-enterprise-8-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Enterprise 8 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Enterprise Series · USW-Enterprise-8-PoE",
+      "description": "The Enterprise 8 PoE is a compact desktop switch with eight 2.5 GbE PoE+ ports and two 10G SFP+ uplinks. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-enterprise-8-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-enterprise-8-poe-front-of-the-ubiquiti-enterprise-8-poe-with-eight-rj45-ports-two-sfp-p.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-enterprise-8-poe-back-of-the-ubiquiti-enterprise-8-poe-desktop-switch.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-enterprise-8-poe-viewed-at-an-angle-from-the-left.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-flex": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Flex",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Compact Series · USW-Flex",
+      "description": "The Flex is a five-port Gigabit switch powered by PoE++ that can pass PoE+ to four devices. Supplied and configured in Dubai and across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-flex",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-flex-front-with-five-gigabit-ports.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-flex-from-the-side.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-flex-rear-surface.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-flex-2-5g-8": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Flex 2.5G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Compact Series · USW-Flex-2.5G-8",
+      "description": "The Flex 2.5G brings eight 2.5 GbE ports to desks, walls or DIN rails in a small switch. Supplied and configured in Dubai and across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-flex-2-5g-8",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-2-5g-8-flex-2-5g-front-panel-showing-its-2-5-gbe-jacks-plus-copper-and-fibre.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-2-5g-8-flex-2-5g-rear-surface.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-2-5g-8-flex-2-5g-placed-at-an-angle.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-flex-2-5g-8-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Flex 2.5G PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Compact Series · USW-Flex-2.5G-8-PoE",
+      "description": "The Flex 2.5G PoE delivers PoE++ on eight 2.5 GbE ports from a compact desktop switch. Supplied and configured in Dubai and across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-flex-2-5g-8-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-2-5g-8-poe-flex-2-5g-poe-front-with-eight-multi-gig-ports-a-10-gbe-port-and-an-sf.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-2-5g-8-poe-flex-2-5g-poe-rear-surface.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-2-5g-8-poe-flex-2-5g-poe-angled-on-a-work-surface.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-flex-mini": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Flex Mini",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Compact Series · USW-Flex-Mini",
+      "description": "The Flex Mini is a palm-sized five-port Gigabit switch that runs on USB-C or PoE. Supplied and configured in Dubai and across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-flex-mini",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-mini-flex-mini-front-with-five-rj45-ports.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-mini-flex-mini-narrow-side.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-mini-flex-mini-rear-with-usb-c-port.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-flex-xg": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Flex 10 GbE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Compact Series · USW-Flex-XG",
+      "description": "Four 10 GbE ports make the Flex 10 GbE a small switch for multi-gig links away from the rack. Supplied and configured in Dubai and across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-flex-xg",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-xg-flex-10-gbe-front-with-four-10-gbe-ports-and-one-gigabit-port.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-xg-flex-10-gbe-back-with-usb-c-power-input.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-flex-xg-flex-10-gbe-angled-from-the-left.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-lite-16-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Lite 16 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Compact Series · USW-Lite-16-PoE",
+      "description": "The Lite 16 PoE is a compact Gigabit switch that powers up to eight devices over PoE+. Supplied and configured in Dubai and across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-lite-16-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-lite-16-poe-lite-16-poe-front-with-two-rows-of-gigabit-ports.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-lite-16-poe-lite-16-poe-rear-with-its-ac-power-inlet.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-lite-16-poe-lite-16-poe-on-a-desk-seen-at-an-angle.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-lite-8-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Lite 8 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Compact Series · USW-Lite-8-PoE",
+      "description": "Ubiquiti Lite 8 PoE (USW-Lite-8-PoE) switch in Dubai: eight Gigabit ports with PoE+ for four devices. Supplied and configured by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-lite-8-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-lite-8-poe-lite-8-poe-front-with-eight-rj45-ports.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-lite-8-poe-lite-8-poe-from-its-narrow-side.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-lite-8-poe-lite-8-poe-back-panel-with-dc-power-jack.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-pro-24-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Pro 24 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Professional Series · USW-Pro-24-PoE",
+      "description": "Ubiquiti Pro 24 PoE (USW-Pro-24-PoE) switch in Dubai: 24 Gigabit ports with PoE+ or PoE++ and two 10G SFP+ uplinks. Supplied by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-24-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-24-poe-pro-24-poe-front-24-gigabit-poe-jacks-with-two-sfp-plus-ports-at-the-r.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-24-poe-pro-24-poe-chassis-edge.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-24-poe-pro-24-poe-back-with-its-power-inputs.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-pro-48-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Pro 48 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Professional Series · USW-Pro-48-PoE",
+      "description": "Up to 48 Gigabit devices can draw from a 600 W PoE budget on the Pro 48 PoE. Supplied and configured in Dubai and across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-48-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-48-poe-pro-48-poe-front-panel-gigabit-poe-ports-filling-most-of-its-width.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-48-poe-pro-48-poe-seen-from-one-side.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-48-poe-pro-48-poe-rear-power-panel.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-pro-aggregation": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Hi-Capacity Aggregation",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Professional Series · USW-Pro-Aggregation",
+      "description": "The Hi-Capacity Aggregation links access switches and the gateway into a single high-capacity core for a UniFi network. Available in Dubai from GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-aggregation",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-hi-capacity-aggregation-front-panel-with-sfp-plus-and-sfp28-p.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-aggregation-side-profile-of-the-ubiquiti-hi-capacity-aggregation-1u-chassis.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-aggregation-rear-of-the-ubiquiti-hi-capacity-aggregation-with-fans-and-power-input.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-pro-hd-24-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Pro HD 24 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Professional Series · USW-Pro-HD-24-PoE",
+      "description": "The Ubiquiti Pro HD 24 PoE gives every copper port PoE++ and adds four SFP+ ports for fiber uplinks. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-hd-24-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-hd-24-poe-pro-hd-24-poe-front-24-copper-poe-plus-plus-ports-beside-four-sfp-plus.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-hd-24-poe-pro-hd-24-poe-from-the-side-showing-the-1u-height.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-pro-hd-24-poe-rear-with-ac-and-dc-inputs.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-pro-max-24": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Pro Max 24",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Professional Series · USW-Pro-Max-24",
+      "description": "The Pro Max 24 combines sixteen Gigabit ports, eight 2.5 GbE ports and Etherlighting in one Layer 3 rack switch. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-max-24",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-24-pro-max-24-front-face-two-dozen-rj45-jacks-and-twin-sfp-plus-slots.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-24-pro-max-24-viewed-along-its-side.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-24-pro-max-24-back-panel-connectors.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-pro-max-24-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Pro Max 24 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Professional Series · USW-Pro-Max-24-PoE",
+      "description": "Ubiquiti Pro Max 24 PoE switch in Dubai: 24-port Layer 3 with PoE on every copper port, eight of them 2.5 GbE. Supplied by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-max-24-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-24-poe-pro-max-24-poe-seen-from-the-front-etherlighting-visible-on-its-ports.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-24-poe-pro-max-24-poe-in-profile.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-24-poe-rear-face-of-the-pro-max-24-poe.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-pro-max-48": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Pro Max 48",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Professional Series · USW-Pro-Max-48",
+      "description": "The Pro Max 48 is a 1U Layer 3 switch with 48 copper ports, 16 of them at 2.5 GbE, and Etherlighting. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-max-48",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-48-pro-max-48-front-etherlighting-glowing-across-its-copper-ports-beside.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-48-pro-max-48-from-a-side-angle.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-48-pro-max-48-rear-connectors.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-pro-max-48-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Pro Max 48 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Professional Series · USW-Pro-Max-48-PoE",
+      "description": "The Pro Max 48 PoE mixes Gigabit and 2.5 GbE PoE ports under a shared 720 W budget. Supplied and configured in Dubai and across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-max-48-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-48-poe-pro-max-48-poe-front-48-copper-ports-with-coloured-etherlighting-and-f.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-48-poe-pro-max-48-poe-photographed-side-on.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-48-poe-pro-max-48-poe-back-with-ac-and-dc-power-connectors.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-pro-xg-10-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Pro XG 10 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Professional Series · USW-Pro-XG-10-PoE",
+      "description": "Ten 10 GbE ports with PoE+++ make the Pro XG 10 PoE a compact rack switch for high-power, high-speed devices. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-xg-10-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-10-poe-pro-xg-10-poe-front-with-ten-10-gbe-poe-plus-plus-plus-jacks-and-a-pai.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-pro-xg-10-poe-side-elevation.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-10-poe-back-of-the-ubiquiti-pro-xg-10-poe-with-power-inputs.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-pro-xg-24": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Pro XG 24",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Professional Series · USW-Pro-XG-24",
+      "description": "The Ubiquiti Pro XG 24 brings 10 GbE copper and 25G fiber uplinks together in a 1U Layer 3 switch. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-xg-24",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-24-pro-xg-24-seen-head-on-with-24-copper-ports-and-twin-sfp28-ports.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-pro-xg-24-shown-from-its-side.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-24-rear-connections-of-the-ubiquiti-pro-xg-24.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-pro-xg-24-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Pro XG 24 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Professional Series · USW-Pro-XG-24-PoE",
+      "description": "Ubiquiti Pro XG 24 PoE switch in Dubai: 24 ports that power PoE+++ devices at up to 10 GbE over copper. Supplied and configured by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-xg-24-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-24-poe-pro-xg-24-poe-front-sixteen-10-gbe-and-eight-2-5-gbe-poe-plus-plus-plu.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-pro-xg-24-poe-seen-edge-on-from-the-side.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-pro-xg-24-poe-rear-power-panel.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-pro-xg-48-poe": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Pro XG 48 PoE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Professional Series · USW-Pro-XG-48-PoE",
+      "description": "The Pro XG 48 PoE supplies PoE+++ on all 48 copper ports, and 32 of them reach 10 GbE. Supplied and configured in Dubai and across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-xg-48-poe",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-48-poe-pro-xg-48-poe-head-on-48-copper-poe-plus-plus-plus-ports-and-four-sfp2.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-pro-xg-48-poe-in-side-elevation.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-pro-xg-48-poe-back-panel.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/ubiquiti/usw-pro-xg-aggregation": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Pro XG Aggregation",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Professional Series · USW-Pro-XG-Aggregation",
+      "description": "With 32 SFP28 ports at up to 25G, the Pro XG Aggregation forms a high-bandwidth core for large UniFi networks. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-xg-aggregation",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-pro-xg-aggregation-front-with-32-sfp28-ports-and-a-touchscree.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-aggregation-pro-xg-aggregation-edge-view-showing-its-slim-1u-height.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/switches/ubiquiti-pro-xg-aggregation-rear-with-power-inputs.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/ac-long-range": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti AC Long-Range",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Flagship WiFi 5 Access Point",
+      "description": "Because a PoE adapter ships in the box, the AC Long-Range can go into buildings with switches that lack PoE. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/ac-long-range",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ac-long-range-shown-face-on.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ac-long-range-from-a-slanted-viewpoint.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ac-long-range-seen-side-on.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/ac-mesh": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti AC Mesh",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Indoor/Outdoor WiFi 5 Access Point",
+      "description": "Walkways, gardens and building edges are typical spots for the AC Mesh, where its slim body fits neatly on a wall or pole. Available in Dubai from GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/ac-mesh",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-facing-forward-with-both-antennas-raised.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-ac-mesh-turned-slightly-to-show-its-narrow-body.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-ac-mesh-seen-in-profile.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/ac-mesh-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti AC Mesh Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Outdoor WiFi 5 Access Point",
+      "description": "With an upper operating limit of 70 °C (158 °F), the AC Mesh Pro suits exposed rooftops, yards and campus grounds. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/ac-mesh-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-pro-front-of-the-ubiquiti-ac-mesh-pro-outdoor-unit.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-pro-photographed-at-an-angle.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ac-mesh-pro-narrow-edge-of-the-ubiquiti-ac-mesh-pro.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/ac-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti AC Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Flagship WiFi 5 Access Point",
+      "description": "A PoE adapter is included in the box, letting the AC Pro run from a mains socket when the switch offers no PoE. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/ac-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ac-pro-disc-from-the-front.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ac-pro-rotated-to-show-its-curve.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ac-pro-edge-on.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/e7": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti E7",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Enterprise WiFi 7 Access Point",
+      "description": "Ubiquiti E7 WiFi 7 access point in Dubai from GS IT. An indoor unit managed in UniFi Network, with the Pro Mount included.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/e7",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-e7-front-view-of-the-ubiquiti-e7-access-point.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-e7-angled-view-of-the-ubiquiti-e7-access-point.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-e7-side-profile-of-the-ubiquiti-e7-access-point.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/e7-audience": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti E7 Audience",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Enterprise WiFi 7 Access Point",
+      "description": "Designed for high-density spaces, the E7 Audience serves clients on 5 GHz and 6 GHz only, with no 2.4 GHz band. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/e7-audience",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-indoor-viewed-straight-on.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-indoor-turned-to-show-its-depth-and-edge-light.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-e7-audience-indoor-in-a-narrow-side-view.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/e7-campus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti E7 Campus",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Enterprise WiFi 7 Access Point",
+      "description": "Ubiquiti E7 Campus WiFi 7 access point in Dubai from GS IT, with wall and pole mounts included and optional VESA mounting.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/e7-campus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-e7-campus-front-face-of-the-ubiquiti-e7-campus-indoor-access-point.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-e7-campus-indoor-seen-from-a-three-quarter-angle.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-e7-campus-indoor-seen-edge-on-with-its-mount-attached.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/in-wall-hd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti In-Wall HD",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "WiFi 5 Wall Access Point",
+      "description": "Intended for single-room coverage in hospitality settings, the In-Wall HD combines WiFi 5 with a 4-port switch. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/in-wall-hd",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-in-wall-hd-front-with-a-short-blue-light-near-the-top.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-in-wall-hd-in-wall-hd-seen-from-the-left-at-an-angle.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-in-wall-hd-narrow-side-of-the-in-wall-hd-with-its-mounting-block.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/swiss-army-knife-ultra": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti Swiss Army Knife Ultra",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Compact Indoor/Outdoor WiFi 5 Access Point",
+      "description": "Ubiquiti Swiss Army Knife Ultra (UK-Ultra) access point in Dubai from GS IT. A compact unit for corridors, balconies and poles.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/swiss-army-knife-ultra",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-swiss-army-knife-ultra-viewed-head-on.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-swiss-army-knife-ultra-swiss-army-knife-ultra-turned-to-one-side.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-swiss-army-knife-ultra-narrow-edge-of-the-swiss-army-knife-ultra.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u6-enterprise": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U6 Enterprise",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Flagship WiFi 6E Access Point",
+      "description": "For 6 GHz operation in the UAE, the U6 Enterprise needs UniFi Network 8.2.93 or later. Supplied and configured in Dubai and across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u6-enterprise",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-enterprise-shown-head-on.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-enterprise-angled-away-from-the-viewer.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-enterprise-from-the-edge.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u6-extender": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U6 Extender",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "WiFi 6 Coverage Extender",
+      "description": "Needing no network cable, the U6 Extender adds WiFi 6 coverage to a UniFi network over a wireless uplink. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u6-extender",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-extender-rounded-white-front-of-the-ubiquiti-u6-extender.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-extender-u6-extender-viewed-from-the-side-front-showing-the-blue-light-along-it.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-extender-the-u6-extender-installed-on-a-pale-wall.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u6-in-wall": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U6 In-Wall",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "WiFi 6 Wall Access Point",
+      "description": "Made for single-room coverage in hotels and similar spaces, the U6 In-Wall adds a 4-port switch for in-room devices. Available in Dubai from GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u6-in-wall",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-in-wall-u6-in-wall-turned-to-the-right-to-show-its-rounded-edge.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-in-wall-u6-in-wall-profile-with-the-rear-mounting-block.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-in-wall-back-of-the-u6-in-wall-with-the-data-in-port-in-a-raised-housing.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u6-long-range": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U6 Long-Range",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Flagship WiFi 6 Access Point",
+      "description": "Ubiquiti U6 Long-Range (U6-LR) access point in Dubai. IP54 rated for warehouses, halls and other large indoor areas. Supplied and configured by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u6-long-range",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-long-range-at-an-oblique-angle.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-long-range-side-edge-of-the-ubiquiti-u6-long-range-disc.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u6-mesh": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U6 Mesh",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Indoor/Outdoor WiFi 6 Access Point",
+      "description": "The U6 Mesh suits terraces, courtyards and open-plan spaces where a ceiling access point is hard to place. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u6-mesh",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-mesh-shown-upright-from-the-front.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-mesh-u6-mesh-tilted-to-show-the-led-ring-on-its-top.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-mesh-u6-mesh-cylinder-seen-from-one-side.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u6-plus": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U6+",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Flagship WiFi 6 Access Point",
+      "description": "Measuring ⌀160 × 33 mm, the U6+ brings WiFi 6 to smaller spaces such as offices, classrooms and shops. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u6-plus",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-plus-access-point-facing-the-camera.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-plus-seen-from-a-three-quarter-view.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-plus-in-side-profile.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u6-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U6 Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Flagship WiFi 6 Access Point",
+      "description": "Ubiquiti U6 Pro WiFi 6 access point in Dubai with an IP54-rated housing. Supplied and configured across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u6-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-pro-the-ubiquiti-u6-pro-in-a-straight-front-view.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-pro-turned-partly-sideways.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u6-pro-profile-of-the-ubiquiti-u6-pro-housing.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u7-in-wall": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U7 In-Wall",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "WiFi 7 Wall Access Point",
+      "description": "Ubiquiti U7 In-Wall WiFi 7 access point for hotel rooms in Dubai, with a built-in 2.5 GbE switch and PoE output. Supplied and configured by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-in-wall",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-in-wall-faceplate-in-plain-white.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-in-wall-angled-to-show-its-shallow-depth.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-in-wall-side-view-of-the-ubiquiti-u7-in-wall-with-its-rear-mounting-block.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u7-lite": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U7 Lite",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Flagship WiFi 7 Access Point",
+      "description": "Ubiquiti U7 Lite WiFi 7 access point in Dubai. A low-profile 313 g unit, 33 mm deep. Supplied and configured across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-lite",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-lite-front-of-the-white-ubiquiti-u7-lite-disc.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-lite-seen-from-a-slight-angle.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-lite-slim-edge-of-the-ubiquiti-u7-lite.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u7-long-range": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U7 Long-Range",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Flagship WiFi 7 Access Point",
+      "description": "Ubiquiti U7 Long-Range (U7-LR) WiFi 7 access point in Dubai, built for extended range on 5 GHz and 2.4 GHz. Supplied and configured by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-long-range",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-long-range-facing-forward-white-finish.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-long-range-tilted-to-one-side.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-long-range-thin-side-profile-of-the-ubiquiti-u7-long-range.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u7-outdoor": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U7 Outdoor",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Outdoor WiFi 7 Access Point",
+      "description": "Ubiquiti U7 Outdoor WiFi 7 access point in Dubai, with wall and pole mounts in the box. Supplied and configured across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-outdoor",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-outdoor-front-view-of-the-ubiquiti-u7-outdoor-access-point.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-outdoor-angled-view-of-the-ubiquiti-u7-outdoor-access-point.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-outdoor-side-profile-of-the-ubiquiti-u7-outdoor-access-point.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u7-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U7 Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Flagship WiFi 7 Access Point",
+      "description": "Ubiquiti U7 Pro WiFi 7 access point in Dubai, with 320 MHz channels and up to 5.8 Gbps on 6 GHz. Supplied and configured by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-the-ubiquiti-u7-pro-rotated-slightly.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-narrow-side-edge-of-the-ubiquiti-u7-pro.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u7-pro-max": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U7 Pro Max",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Flagship WiFi 7 Access Point",
+      "description": "The Ubiquiti U7 Pro Max WiFi 7 access point in Dubai has a dedicated engine for real-time spectrum analysis. Supplied and configured by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-pro-max",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max-pictured-straight-on.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max-shown-from-an-oblique-angle.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-max-profile-view-of-the-ubiquiti-u7-pro-max.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u7-pro-outdoor": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U7 Pro Outdoor",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Outdoor WiFi 7 Access Point",
+      "description": "Ubiquiti U7 Pro Outdoor WiFi 7 access point in Dubai, with a tilting bracket for walls and poles. Supplied and configured by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-pro-outdoor",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-outdoor-front-view-of-the-ubiquiti-u7-pro-outdoor-access-point.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-outdoor-angled-view-of-the-ubiquiti-u7-pro-outdoor-access-point.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-outdoor-side-profile-of-the-ubiquiti-u7-pro-outdoor-with-its-bracket.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u7-pro-wall": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U7 Pro Wall",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "WiFi 7 Wall Access Point",
+      "description": "Aimed at home builders, the U7 Pro Wall brings tri-band WiFi 7, including 6 GHz, to a wall position. Supplied and configured in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-pro-wall",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-wall-seen-from-the-front-with-its-light-bar-at-the-top.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-wall-angled-view-of-the-u7-pro-wall-housing-edge.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-wall-u7-pro-wall-side-panel-with-vent-slots.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u7-pro-xg": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U7 Pro XG",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Flagship WiFi 7 Access Point",
+      "description": "Ubiquiti U7 Pro XG WiFi 7 access point in Dubai, with a 10 GbE uplink that also runs at 5, 2.5 or 1 GbE. Supplied and configured by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-pro-xg",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xg-front-face-of-the-white-ubiquiti-u7-pro-xg.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xg-at-a-three-quarter-angle.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xg-viewed-from-the-side.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/u7-pro-xgs": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti U7 Pro XGS",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Flagship WiFi 7 Access Point",
+      "description": "Ubiquiti U7 Pro XGS WiFi 7 access point in Dubai from GS IT, with a dedicated radio for real-time spectral analysis.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-pro-xgs",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xgs-seen-face-on-in-white.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xgs-turned-to-show-its-thin-edge.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-u7-pro-xgs-edge-on-profile-of-the-ubiquiti-u7-pro-xgs.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/ubb": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti UBB",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "60 GHz Building-to-Building Bridge",
+      "description": "Sold as a paired 2-pack or as a single spare, the UBB links two buildings over a 60 GHz bridge. Supplied and configured in Dubai and across the UAE by GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/ubb",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ubb-bridge-seen-from-the-front.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ubb-turned-to-one-side.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-ubb-side-profile.webp"
+      ]
+    }
+  ],
+  "/store/wifi-access-points/ubiquiti/wifi-basestation-xg": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Ubiquiti WiFi BaseStation XG",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "category": "Mega Capacity WiFi 5 Access Point",
+      "description": "Aimed at large, crowded venues, the WiFi BaseStation XG combines three 5 GHz radios with a selectable beamforming antenna. Available in Dubai from GS IT.",
+      "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/wifi-basestation-xg",
+      "image": [
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-wifi-basestation-xg-front-panel-of-the-ubiquiti-wifi-basestation-xg.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-wifi-basestation-xg-turned-at-an-angle.webp",
+        "https://www.gs-it.ae/assets/images/ubiquiti/wifi/ubiquiti-wifi-basestation-xg-narrow-side-of-the-ubiquiti-wifi-basestation-xg.webp"
+      ]
+    }
+  ]
+}

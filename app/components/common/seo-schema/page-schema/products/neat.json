@@ -1,0 +1,158 @@
+{
+  "/store/video-conferencing-devices/neat/bar-gen-2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Neat Bar Gen 2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Neat"
+      },
+      "category": "Video bar for small and medium rooms",
+      "description": "Neat Bar Gen 2 in Dubai: a 50 MP video bar for rooms of 2 to 10 people, on Teams, Zoom or Google Meet. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/bar-gen-2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/neat/neat-bar-gen-2-buy-1.webp",
+        "https://www.gs-it.ae/assets/images/neat/neat-bar-gen-2-front.webp",
+        "https://www.gs-it.ae/assets/images/neat/neat-bar-gen-2-buy-2.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/neat/bar-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Neat Bar Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Neat"
+      },
+      "category": "Video bar for medium and large rooms",
+      "model": "Neat Bar Pro",
+      "description": "Neat Bar Pro in Dubai: dual 50 MP cameras, 16x hybrid zoom and 10 m pickup for large rooms. Supplied, installed and supported by GS IT.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/bar-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/neat/neat-bar-pro-buy-1.webp",
+        "https://www.gs-it.ae/assets/images/neat/neat-bar-pro-front.webp",
+        "https://www.gs-it.ae/assets/images/neat/neat-bar-pro-buy-2.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/neat/board-32": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Neat Board 32",
+      "brand": {
+        "@type": "Brand",
+        "name": "Neat"
+      },
+      "category": "All-in-one device for focus rooms and desks",
+      "model": "Neat Board 32",
+      "description": "Neat Board 32 in Dubai: a 32-inch 4K touchscreen with camera, mics and speakers for focus rooms and desks. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/board-32",
+      "image": [
+        "https://www.gs-it.ae/assets/images/neat/neat-board-32-buy-1.webp",
+        "https://www.gs-it.ae/assets/images/neat/neat-board-32-front.webp",
+        "https://www.gs-it.ae/assets/images/neat/neat-board-32-buy-2.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/neat/board-50": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Neat Board 50",
+      "brand": {
+        "@type": "Brand",
+        "name": "Neat"
+      },
+      "category": "All-in-one board for small and medium rooms",
+      "model": "Neat Board 50",
+      "description": "Neat Board 50 in Dubai: a 50-inch 4K touchscreen with 50 MP camera, mics and marker for rooms of up to 10. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/board-50",
+      "image": [
+        "https://www.gs-it.ae/assets/images/neat/neat-board-50-front.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/neat/board-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Neat Board Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Neat"
+      },
+      "category": "All-in-one board for medium and large rooms",
+      "model": "Neat Board Pro",
+      "description": "Neat Board Pro in Dubai: a 65-inch 4K board with dual 50 MP cameras, 16x zoom and 10 m reach for larger rooms. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/board-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/neat/neat-board-pro-front.webp",
+        "https://www.gs-it.ae/assets/images/neat/neat-board-pro-buy.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/neat/center": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Neat Center",
+      "brand": {
+        "@type": "Brand",
+        "name": "Neat"
+      },
+      "category": "360° companion for Neat rooms",
+      "model": "Neat Center",
+      "description": "Neat Center in Dubai: a 360° camera and 16-mic companion that frames faces from the middle of the table. Pairs with Neat Bars and Boards. Installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/center",
+      "image": [
+        "https://www.gs-it.ae/assets/images/neat/neat-center-front.webp",
+        "https://www.gs-it.ae/assets/images/neat/neat-center-room.webp",
+        "https://www.gs-it.ae/assets/images/neat/neat-center-training.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/neat/pad-gen-2": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Neat Pad Gen 2",
+      "brand": {
+        "@type": "Brand",
+        "name": "Neat"
+      },
+      "category": "Meeting controller and scheduling display",
+      "model": "Neat Pad Gen 2",
+      "description": "Neat Pad Gen 2 in Dubai: an 8-inch PoE touch panel that runs your Neat room or shows room booking at the door. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/pad-gen-2",
+      "image": [
+        "https://www.gs-it.ae/assets/images/neat/neat-pad-gen-2-table.webp",
+        "https://www.gs-it.ae/assets/images/neat/neat-pad-gen-2-wall.webp",
+        "https://www.gs-it.ae/assets/images/neat/neat-pad-gen-2-room.webp"
+      ]
+    }
+  ],
+  "/store/video-conferencing-devices/neat/pad-pro": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Neat Pad Pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "Neat"
+      },
+      "category": "10-inch meeting controller and scheduling display",
+      "model": "Neat Pad Pro",
+      "description": "Neat Pad Pro in Dubai: a 10-inch PoE touch panel with dual mics to run meetings or book rooms at the door. Supplied, mounted and set up by GS IT.",
+      "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/pad-pro",
+      "image": [
+        "https://www.gs-it.ae/assets/images/neat/neat-pad-pro-buy.webp",
+        "https://www.gs-it.ae/assets/images/neat/neat-pad-pro-front.webp",
+        "https://www.gs-it.ae/assets/images/neat/neat-pad-pro-glass.webp"
+      ]
+    }
+  ]
+}

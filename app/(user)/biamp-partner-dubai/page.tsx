@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "../../components/BiampPartnerDubai/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { canonicalUrl, SITE } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import { faqHeaderData } from "@/app/components/BiampPartnerDubai/data";
@@ -42,6 +43,7 @@ const page = async () => {
           __html: faqPageJsonLd("/biamp-partner-dubai", faqHeaderData.faqData),
         }}
       />
+      <PageSchema path="/biamp-partner-dubai" />
       <Index />
     </>
   );

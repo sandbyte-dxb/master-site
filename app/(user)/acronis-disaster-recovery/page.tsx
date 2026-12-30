@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/AcronisDisasterRecovery/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { bannerData, faqHeaderData } from "@/app/components/AcronisDisasterRecovery/data";
 import { acronisJsonLd } from "@/app/components/common/acronics/shared";
 import { canonicalUrl } from "@/app/components/common/site";
@@ -14,6 +15,7 @@ const jsonLd = acronisJsonLd(faqHeaderData.faqData, { name: bannerData.crumbs!.a
 const page = () => (
     <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
+        <PageSchema path="/acronis-disaster-recovery" />
         <Index />
     </>
 );

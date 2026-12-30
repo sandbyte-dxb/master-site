@@ -1,0 +1,3268 @@
+{
+  "/absen-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Absen Supply, Installation and Support in Dubai",
+      "serviceType": "LED Display Supply and Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/absen-partner-dubai",
+      "description": "GS IT is an Absen partner in Dubai, supplying and installing Absen LED video walls, all-in-one meeting room displays, control room and outdoor LED across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Absen"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses that need LED walls for meeting rooms, lobbies, control rooms and outdoor signage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Absen Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Survey and design",
+              "description": "We measure the wall, viewing distances and ambient light, then specify pitch, size, brightness and structure."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Demo before you commit",
+              "description": "You see the shortlisted display in your own space. Nothing is ordered until you approve it."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Supply and installation",
+              "description": "Genuine Absen hardware with manufacturer warranty. Structure, power, data, processing and control installed and calibrated."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Content and support",
+              "description": "Content from GS IT's Digital team, plus maintenance and spares. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/acronis-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Acronis Licensing, Deployment and Support in Dubai",
+      "serviceType": "Acronis Backup and Cyber Protection",
+      "category": "IT Infrastructure Services",
+      "url": "https://www.gs-it.ae/acronis-partner-dubai",
+      "description": "GS IT is an Acronis partner and MSP in Dubai for backup, cyber protection and disaster recovery. We license it, set it up or run it for you across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Acronis"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Acronis Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Licensing & co-managed (for in-house IT teams)",
+              "description": "Acronis Cyber Protect Cloud licensing with architecture design and initial deployment. Your IT team manages the console, with escalation to a GS IT engineer."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "GS IT fully managed (Acronis MSP model)",
+              "description": "GS IT engineers manage the console, review backup jobs every working day, fix failed jobs, handle patches and test recovery every quarter."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Acronis Products",
+      "url": "https://www.gs-it.ae/acronis-partner-dubai",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acronis Cyber Protect Cloud",
+          "url": "https://www.gs-it.ae/acronis-cyber-protect-cloud"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Acronis Advanced DLP",
+          "url": "https://www.gs-it.ae/acronis-dlp"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Acronis Advanced Backup",
+          "url": "https://www.gs-it.ae/acronis-advanced-backup"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Acronis Disaster Recovery",
+          "url": "https://www.gs-it.ae/acronis-disaster-recovery"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Acronis Advanced Security + EDR",
+          "url": "https://www.gs-it.ae/acronis-security-edr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Acronis Advanced Email Security",
+          "url": "https://www.gs-it.ae/acronis-advanced-email-security"
+        }
+      ]
+    }
+  ],
+  "/aver-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "AVer Supply, Installation and Support in Dubai",
+      "serviceType": "Conference Camera and Video Bar Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/aver-partner-dubai",
+      "description": "GS IT is an AVer partner in Dubai. We supply, install and support AVer PTZ cameras, video bars and ceiling speakerphones in the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "AVer"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses with meeting rooms, boardrooms and training rooms"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "AVer Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Room survey",
+              "description": "We check room size, seating, lighting and presenter areas before choosing cameras and audio."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Supply and design",
+              "description": "We supply current AVer models sized to each room, with 2D and 3D drawings on request."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Installation and tuning",
+              "description": "AV installers mount cameras and speakerphones. Engineers set presets, tracking zones and voice tracking."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "Firmware updates, user handover and a 0–10 minute remote response on all priorities for clients on our AV maintenance contract."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/barco-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Barco Supply, Installation and Support in Dubai",
+      "serviceType": "Barco ClickShare Supply and Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/barco-partner-dubai",
+      "description": "GS IT supplies, installs and supports Barco ClickShare meeting room systems in Dubai and across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Barco"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses with meeting rooms"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Barco Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Genuine Barco Supply",
+              "description": "Units come through Barco's official channel with full warranty."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Room AV Integration",
+              "description": "We connect ClickShare to most room displays, cameras and audio."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Network & Security Setup",
+              "description": "Our IT team sets up network access, security and guest sharing."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Customized Support Plans",
+              "description": "AMC plans with firmware updates and a 0–10 minute remote response on all priorities."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/biamp-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Biamp Supply, Installation and Support in Dubai",
+      "serviceType": "Meeting Room Audio Design and Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/biamp-partner-dubai",
+      "description": "GS IT is an authorized Biamp dealer in the UAE. We design, install and support Biamp Tesira, Parlé and Devio audio systems in Dubai.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Biamp"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses with meeting rooms, from a single room to a full building"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Biamp Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Room assessment and on-site demo",
+              "description": "We survey each room's size, ceiling, acoustics and network, then run a working Biamp demo in your own space."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Audio system design",
+              "description": "We specify the processor, microphone count and speaker layout per room, so coverage is right without over-specifying."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Installation and programming",
+              "description": "Dedicated AV installers mount and cable the room. Specialist programmers configure and tune the Biamp system and connect it to Teams or Zoom."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "Firmware updates, remote monitoring, user handover and a 0–10 minute remote response on all priorities for clients on a support agreement."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/bose-professional-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Bose Professional Supply, Installation and Support in Dubai",
+      "serviceType": "Professional Audio Design and Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/bose-professional-partner-dubai",
+      "description": "GS IT is an authorized Bose Professional reseller in Dubai. We design, install and support loudspeakers, amplifiers, ControlSpace and videobars.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Bose Professional"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Offices, hotels, restaurants, retail and venues"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Bose Professional Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Site survey and on-site demo",
+              "description": "We assess each space's size, ceiling, acoustics and network, then let you hear Bose Professional in your own space."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Audio system design",
+              "description": "We model loudspeaker coverage and specify amplifiers and processing per zone, so sound is even without over-specifying."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Installation and programming",
+              "description": "Dedicated AV installers mount and cable the system. Specialist programmers configure ControlSpace, tune each zone and connect conferencing to Teams or Zoom."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "Firmware updates, remote monitoring, user handover and a 0–10 minute remote response on all priorities for clients on a support agreement."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/cisco-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Cisco Supply, Installation and Support in Dubai",
+      "serviceType": "Cisco Network Supply and Deployment",
+      "category": "IT Infrastructure Services",
+      "url": "https://www.gs-it.ae/cisco-partner-dubai",
+      "description": "GS IT is a Cisco partner in Dubai, supplying and supporting Cisco switches, wireless, security and collaboration for businesses across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cisco"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Cisco Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Assessment and design",
+              "description": "We audit your current network, survey Wi-Fi coverage and design a Cisco architecture sized to your users, sites and growth."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Genuine supply and licensing",
+              "description": "Authorized Cisco hardware with manufacturer warranty, plus the right subscriptions and licenses, so nothing lapses unnoticed."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deployment and configuration",
+              "description": "Our network engineers install and configure switching, wireless, SD-WAN, firewall policy, IP telephony and meeting rooms."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "24/7 monitoring, firmware updates and team training. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/clevertouch-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Clevertouch Supply, Installation and Support in Dubai",
+      "serviceType": "Interactive Display Supply and Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/clevertouch-partner-dubai",
+      "description": "GS IT is an Authorized Clevertouch Partner in Dubai, supplying, installing and configuring Clevertouch interactive displays for schools and businesses.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Clevertouch"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Schools and businesses"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Clevertouch Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Display Supply",
+              "description": "New units are supplied for each approved room."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Mounting & Programming",
+              "description": "AV engineers install the displays and set up the apps."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Network Preparation",
+              "description": "IT engineers prepare the wired and wireless connections."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "License & Warranty Tracking",
+              "description": "Reminders go out before licenses or warranties expire."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/crestron-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Crestron Supply, Installation and Support in Dubai",
+      "serviceType": "Meeting Room Control and AV Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/crestron-partner-dubai",
+      "description": "GS IT is a Crestron Certified Integrated Partner in Dubai. We design, install and support Crestron meeting rooms, AirMedia, control and room scheduling.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Crestron"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses with meeting rooms, boardrooms and training rooms"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Crestron Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Site survey and on-site demo",
+              "description": "We review each room's use, equipment and network, then show you Crestron working in your own space."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "System design",
+              "description": "We specify control, displays, audio and network per room, and standardize the design so every room works the same way."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Installation and programming",
+              "description": "Dedicated AV installers mount and cable the system. Specialist programmers build the touch-screen interface and room logic."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "Firmware updates, XiO Cloud monitoring, user handover and a 0–10 minute remote response on all priorities for clients on a support agreement."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/crowdstrike-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "CrowdStrike Licensing, Deployment and Support in Dubai",
+      "serviceType": "CrowdStrike Falcon Licensing and Deployment",
+      "category": "Cybersecurity Services",
+      "url": "https://www.gs-it.ae/crowdstrike-partner-dubai",
+      "description": "GS IT is a CrowdStrike partner in Dubai, supplying and managing CrowdStrike Falcon endpoint, identity and cloud security across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "CrowdStrike"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "CrowdStrike Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Assessment and sizing",
+              "description": "We review your environment, users and risks, then recommend the CrowdStrike products and license level that fit, nothing more."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Licensing and supply",
+              "description": "Genuine CrowdStrike licenses registered to your organization, with every renewal date tracked."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deployment and migration",
+              "description": "Our security engineers deploy and configure CrowdStrike, migrate from your current product and tune policies. We replace your existing antivirus without leaving devices unprotected during the switch."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Managed support",
+              "description": "Monitoring, updates, policy reviews and renewals after go-live. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/eset-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "ESET Licensing, Deployment and Support in Dubai",
+      "serviceType": "ESET PROTECT Licensing and Deployment",
+      "category": "Cybersecurity Services",
+      "url": "https://www.gs-it.ae/eset-partner-dubai",
+      "description": "GS IT is an ESET partner in Dubai, supplying ESET PROTECT endpoint, XDR and MDR licenses, with deployment, renewals and managed support across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "ESET"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "ESET Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Assessment and sizing",
+              "description": "We review your environment, users and risks, then recommend the ESET products and license level that fit, nothing more."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Licensing and supply",
+              "description": "Genuine ESET licenses registered to your organization, with every renewal date tracked."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deployment and migration",
+              "description": "Our security engineers deploy and configure ESET, migrate from your current product and tune policies. We remove your old antivirus and deploy ESET device by device, with no unprotected gap."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Managed support",
+              "description": "Monitoring, updates, policy reviews and renewals after go-live. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/extron-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Extron Supply, Installation and Support in Dubai",
+      "serviceType": "AV Switching and Control Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/extron-partner-dubai",
+      "description": "GS IT is an Extron partner in Dubai. We design, install, program and support Extron switching, control, audio and AV over IP.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Extron"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses and schools with meeting rooms, classrooms and boardrooms"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Extron Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Survey and design",
+              "description": "We map sources, displays, cable routes and network for each room, with 2D and 3D drawings on request."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Supply and installation",
+              "description": "We supply current Extron products. AV installers rack, mount and cable the system."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Control programming",
+              "description": "Dedicated AV programmers build the touchpanel interface and control logic, then test every function with you."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "Firmware updates, user handover and a 0–10 minute remote response on all priorities for clients on our AV maintenance contract."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/fortinet-partner-in-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Fortinet Supply, Deployment and Support in Dubai",
+      "serviceType": "Fortinet Firewall and Network Security Deployment",
+      "category": "Cybersecurity Services",
+      "url": "https://www.gs-it.ae/fortinet-partner-in-dubai",
+      "description": "GS IT is a Fortinet partner in Dubai for FortiGate, FortiSwitch, FortiAP and security subscriptions, with design, deployment and support.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Fortinet Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Assessment and sizing",
+              "description": "We review your network, traffic and security gaps, then size the FortiGate to your real throughput with inspection switched on."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Genuine supply and licensing",
+              "description": "Genuine Fortinet hardware with manufacturer warranty, plus the right FortiGuard and FortiCare subscriptions, registered to your account."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deployment and migration",
+              "description": "Our security engineers configure firewall policy, SD-WAN, VPN, switching and Wi-Fi, and migrate rules from your existing firewall."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "Monitoring, firmware updates, policy reviews and renewals. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/huawei-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Huawei Supply, Installation and Support in Dubai",
+      "serviceType": "Huawei Network, Storage and IdeaHub Deployment",
+      "category": "IT Infrastructure Services",
+      "url": "https://www.gs-it.ae/huawei-partner-dubai",
+      "description": "GS IT is a Huawei partner in Dubai for campus networking, Wi-Fi 7, OceanStor storage, IdeaHub boards and eKit, with design, deployment and support.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Huawei"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Huawei Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Survey and design",
+              "description": "We review your sites, users, data volumes and meeting rooms, then design the network, storage and room setup to match."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Genuine supply",
+              "description": "Genuine Huawei products with manufacturer warranty, supplied through authorized channels in the UAE."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deployment and migration",
+              "description": "Our engineers install and configure switching, Wi-Fi and storage, migrate your data and set up IdeaHub boards in your rooms."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Training and support",
+              "description": "User training for IdeaHub, then monitoring, updates and on-site help. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/jabra-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Jabra Supply, Installation and Support in Dubai",
+      "serviceType": "Video Bar Supply and Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/jabra-partner-dubai",
+      "description": "GS IT is a Jabra partner in Dubai. We supply, install and support Jabra PanaCast video bars for huddle rooms to boardrooms.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Jabra"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses with meeting rooms, from huddle spaces to boardrooms"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Jabra Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Room survey",
+              "description": "We check room size, seating, glass walls, display position and network before choosing a bar."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Supply and design",
+              "description": "We supply current Jabra PanaCast models sized to each room, with 2D and 3D drawings on request."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Installation and setup",
+              "description": "AV installers mount the bar and display. Our engineers provision Teams or Zoom and set up framing."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "Firmware updates, user handover and a 0–10 minute remote response on all priorities for clients on our AV maintenance contract."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/jbl-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "JBL Professional Supply, Installation and Support in Dubai",
+      "serviceType": "Sound System Design and Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/jbl-partner-dubai",
+      "description": "GS IT is a JBL partner in Dubai. We design, install and support JBL Professional sound systems for hotels, offices, retail and venues across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "JBL Professional"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Hotels, offices, retail, schools, halls and sports venues"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "JBL Professional Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Site survey and modeling",
+              "description": "We measure each area, check ceiling height, finishes and cable routes, and model coverage before any speaker is chosen."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "System design",
+              "description": "We plan speaker positions, coverage and amplification for each zone. 2D and 3D drawings are available on request."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Installation and tuning",
+              "description": "Dedicated AV installers fit the system. Specialist engineers program processors, set levels and test each zone."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "Firmware updates, warranty claims and a 0–10 minute remote response on all priorities for clients on our AV maintenance contract."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/logitech-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Logitech Supply, Installation and Support in Dubai",
+      "serviceType": "Meeting Room Device Supply and Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/logitech-partner-dubai",
+      "description": "GS IT is a Logitech Partner in Dubai. We supply, install and configure Logitech meeting room devices for businesses across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Logitech"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses with meeting rooms, from huddle rooms to boardrooms"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Logitech Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Genuine Logitech Hardware",
+              "description": "Devices are supplied new with the standard Logitech warranty, plus extended cover where you need it."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Platform Setup",
+              "description": "We configure each room for Microsoft Teams, Zoom or Google Meet, in appliance or PC mode."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Network & Sync Onboarding",
+              "description": "Our team prepares the network and enrolls every device in Logitech Sync for remote monitoring."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Support",
+              "description": "AMC plans cover firmware updates, queries and fault handling, with a 0–10 minute remote response on all priorities."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Logitech Products",
+      "url": "https://www.gs-it.ae/logitech-partner-dubai",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Logitech Rally Bar 2",
+          "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-rally-bar-2"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Logitech Rally Bar",
+          "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-rally-bar"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Logitech Rally Bar Mini",
+          "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-rally-bar-mini"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Logitech Rally Bar Huddle",
+          "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-rally-bar-huddle"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Logitech MeetUp 2",
+          "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-meetup-2"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Logitech MeetUp",
+          "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-meetup"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Logitech Rally Camera",
+          "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-rally-camera"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Logitech Rally Plus",
+          "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-rally-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Logitech Tap IP 2",
+          "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-tap-ip-2"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Logitech Tap IP",
+          "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-tap-ip"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "Logitech Tap",
+          "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-tap"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Logitech Tap Scheduler 2",
+          "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-tap-scheduler-2"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "Logitech Tap Scheduler",
+          "url": "https://www.gs-it.ae/store/meeting-room-devices/logitech/logitech-tap-scheduler"
+        }
+      ]
+    }
+  ],
+  "/maxhub-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "MAXHUB Supply, Installation and Support in Dubai",
+      "serviceType": "Interactive Display and Meeting Room Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/maxhub-partner-dubai",
+      "description": "GS IT is an Authorized MAXHUB Partner in Dubai. We supply, install and configure MAXHUB displays, video bars and Teams Rooms kits for offices and classrooms.",
+      "brand": {
+        "@type": "Brand",
+        "name": "MAXHUB"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Offices and classrooms"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "MAXHUB Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Space Assessment",
+              "description": "We review size, seating, sightlines and cabling on site."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Mounting & Installation",
+              "description": "Our AV team fits displays, LED walls, cameras and audio."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Platform Setup",
+              "description": "Engineers configure calling, sharing and teaching software."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Network Setup",
+              "description": "The IT team prepares network ports, PoE and Wi-Fi access."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "MAXHUB Products",
+      "url": "https://www.gs-it.ae/maxhub-partner-dubai",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "MAXHUB XBoard V7 MTR (for Teams Rooms)",
+          "url": "https://www.gs-it.ae/store/interactive-displays/maxhub/xboard-v7-mtr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "MAXHUB XBoard V7 Series",
+          "url": "https://www.gs-it.ae/store/interactive-displays/maxhub/xboard-v7-series"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MAXHUB F5 Series",
+          "url": "https://www.gs-it.ae/store/interactive-displays/maxhub/f5-series"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "MAXHUB B5 Series",
+          "url": "https://www.gs-it.ae/store/interactive-displays/maxhub/b5-series"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "MAXHUB U4 Series",
+          "url": "https://www.gs-it.ae/store/interactive-displays/maxhub/u4-series"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "MAXHUB XBar W70 Kit",
+          "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/xbar-w70-kit"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "MAXHUB XBar V70 Kit",
+          "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/xbar-v70-kit"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "MAXHUB XBar V50 Kit",
+          "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/xbar-v50-kit"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "MAXHUB XBar U50",
+          "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/xbar-u50"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "MAXHUB XCore Kit Pro",
+          "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/xcore-kit-pro"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "MAXHUB XT20-VB Kit",
+          "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/xt20-vb-kit"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "MAXHUB XT20-PS Kit",
+          "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/xt20-ps-kit"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "MAXHUB UC P30",
+          "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/uc-p30"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "MAXHUB TCP33T Universal Console",
+          "url": "https://www.gs-it.ae/store/video-conferencing-devices/maxhub/tcp33t-universal-console"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "MAXHUB UC BM35",
+          "url": "https://www.gs-it.ae/store/audio-room-control/maxhub/uc-bm35"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "MAXHUB UC BM45",
+          "url": "https://www.gs-it.ae/store/audio-room-control/maxhub/uc-bm45"
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "MAXHUB DM30 Mic Pod",
+          "url": "https://www.gs-it.ae/store/audio-room-control/maxhub/dm30-mic-pod"
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "MAXHUB Voice Lift System",
+          "url": "https://www.gs-it.ae/store/audio-room-control/maxhub/voice-lift-system"
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "MAXHUB TCP30M Console",
+          "url": "https://www.gs-it.ae/store/audio-room-control/maxhub/tcp30m-console"
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "MAXHUB Panel SP10",
+          "url": "https://www.gs-it.ae/store/audio-room-control/maxhub/panel-sp10"
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "MAXHUB CMB Series",
+          "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/cmb-series"
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "name": "MAXHUB UW Series (UW105NA)",
+          "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/uw-series-uw105na"
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "name": "MAXHUB Raptor Series V3",
+          "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/raptor-series-v3"
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "name": "MAXHUB Raptor Series V3 Lite",
+          "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/raptor-series-v3-lite"
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "name": "MAXHUB Smart Lectern (SL22MC)",
+          "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/smart-lectern-sl22mc"
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
+          "name": "MAXHUB Capture System V3 (4K)",
+          "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/capture-system-v3-4k"
+        },
+        {
+          "@type": "ListItem",
+          "position": 27,
+          "name": "MAXHUB Portable Capture System",
+          "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/portable-capture-system"
+        },
+        {
+          "@type": "ListItem",
+          "position": 28,
+          "name": "MAXHUB WT15 Dongle",
+          "url": "https://www.gs-it.ae/store/displays-capture-sharing/maxhub/wt15-dongle-wt15m-wt15s"
+        }
+      ]
+    }
+  ],
+  "/mimecast-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Mimecast Licensing, Deployment and Support in Dubai",
+      "serviceType": "Email Security Licensing and Deployment",
+      "category": "Cybersecurity Services",
+      "url": "https://www.gs-it.ae/mimecast-partner-dubai",
+      "description": "GS IT is a Mimecast partner in Dubai, supplying and managing Mimecast email security, archiving and awareness training for UAE businesses.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Mimecast"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses using Microsoft 365 or Google Workspace"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Mimecast Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Assessment and sizing",
+              "description": "We review your environment, users and risks, then recommend the Mimecast products and license level that fit, nothing more."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Licensing and supply",
+              "description": "Genuine Mimecast licenses registered to your organization, with every renewal date tracked."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deployment and migration",
+              "description": "Our security engineers deploy and configure Mimecast, migrate from your current product and tune policies. Mail-flow changes are planned and tested so no legitimate email is lost during cutover."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Managed support",
+              "description": "Monitoring, updates, policy reviews and renewals after go-live. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/neat-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Neat Supply, Installation and Support in Dubai",
+      "serviceType": "Video Room Supply and Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/neat-partner-dubai",
+      "description": "GS IT is a Neat partner in Dubai, supplying and installing Neat Bar, Board, Pad and Center for Teams, Zoom and Google Meet rooms across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Neat"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses using Teams, Zoom or Google Meet rooms"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Neat Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Room survey and sizing",
+              "description": "We check each room's size, screens, acoustics, network and PoE, then match it to the right Neat device."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Genuine Neat supply",
+              "description": "Neat devices sourced through the official channel, with manufacturer warranty intact."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Installation and setup",
+              "description": "Our AV installers mount and cable the room. Our engineers set up the Teams, Zoom or Google Meet room account, Pads and Neat Pulse."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "Updates through Neat Pulse, user handover, and a 0–10 minute remote response on all priorities for clients on an AV support agreement."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/onescreen-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "OneScreen Supply, Installation and Support in Dubai",
+      "serviceType": "Interactive Display and LED Wall Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/onescreen-partner-dubai",
+      "description": "GS IT is a OneScreen partner in Dubai, supplying and installing OneScreen touchscreens and LED video walls for schools and businesses in the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "OneScreen"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Schools and businesses"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "OneScreen Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Site Assessment & Demo",
+              "description": "We review the space, and a live demo can be arranged before you commit."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Product Supply",
+              "description": "Approved OneScreen models are ordered and delivered to your site."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Mounting & Programming",
+              "description": "Our team fixes walls, stands or carts in place and configures each display."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Network Connection",
+              "description": "We connect the screens to your wired and wireless network."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "License Reminders",
+              "description": "You hear from us before app subscriptions or warranties lapse."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Warranty Claims",
+              "description": "GS IT handles claims and replacements with OneScreen while units remain under warranty."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/palo-alto-networks-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Palo Alto Networks Supply, Deployment and Support in Dubai",
+      "serviceType": "Firewall and SASE Supply and Deployment",
+      "category": "Cybersecurity Services",
+      "url": "https://www.gs-it.ae/palo-alto-networks-partner-dubai",
+      "description": "GS IT is a Palo Alto Networks partner in Dubai, supplying PA-Series firewalls, Prisma SASE and Cortex, with design, deployment and support across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Palo Alto Networks"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Palo Alto Networks Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Assessment and sizing",
+              "description": "We review your environment, users and risks, then recommend the Palo Alto Networks products and license level that fit, nothing more."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Licensing and supply",
+              "description": "Genuine Palo Alto Networks licenses registered to your organization, with every renewal date tracked."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deployment and migration",
+              "description": "Our security engineers deploy and configure Palo Alto, migrate from your current product and tune policies. Rule migration from your existing firewall is tested before cutover, planned around your working hours."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Managed support",
+              "description": "Monitoring, updates, policy reviews and renewals after go-live. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/poly-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "HP Poly Supply, Installation and Support in Dubai",
+      "serviceType": "Video Conferencing and Phone Supply and Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/poly-partner-dubai",
+      "description": "HP Poly partner in Dubai for Studio video bars, G7500 rooms, Trio and CCX phones. Supplied, installed and supported by GS IT, 14+ years in the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "HP Poly"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses with meeting rooms and desk phone users"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "HP Poly Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Room survey and on-site demo",
+              "description": "We survey each room's size, displays, acoustics and network, then demo the proposed HP Poly system in your own space."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Genuine HP Poly supply",
+              "description": "Genuine HP Poly products with the manufacturer warranty, for single rooms or whole floors."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Installation and configuration",
+              "description": "Our AV installers mount and cable the room. Our engineers set up room accounts, phones, network and device management."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "Firmware updates, user handover and an AV maintenance contract, with a 0–10 minute remote response on all priorities for AMC clients."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/qnap-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "QNAP Supply, Installation and Support in Dubai",
+      "serviceType": "NAS Storage Supply and Installation",
+      "category": "IT Infrastructure Services",
+      "url": "https://www.gs-it.ae/qnap-partner-dubai",
+      "description": "QNAP partner in Dubai for NAS and cloud storage. GS IT supplies, installs and supports QNAP for 1,500+ UAE clients.",
+      "brand": {
+        "@type": "Brand",
+        "name": "QNAP"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "QNAP Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Supply",
+              "description": "Genuine QNAP NAS, expansion units and compatible drives, delivered in the UAE."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Sizing and design",
+              "description": "Capacity, RAID level and growth planned around your data, users and backup window."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Installation and setup",
+              "description": "Rack or desk mounting, network, user permissions and Active Directory integration."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Backup and recovery",
+              "description": "Snapshots, Hybrid Backup Sync and offsite or cloud copies, tested before handover as part of your disaster recovery plan."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Migration",
+              "description": "Data moved from your old NAS or file server with permissions kept in place."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AMC and support",
+              "description": "Health monitoring, firmware updates and fault response under an IT AMC with GS IT."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/qsc-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "QSC Supply, Installation and Support in Dubai",
+      "serviceType": "Q-SYS and Loudspeaker Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/qsc-partner-dubai",
+      "description": "GS IT is a QSC partner in Dubai. We design, install and support Q-SYS meeting room AV and QSC loudspeakers across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "QSC"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Offices, halls, venues and event spaces"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "QSC Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Site survey",
+              "description": "We assess each space's size, ceiling, acoustics, network and how each room or zone is used."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "System design",
+              "description": "We size the Core, cameras, microphones and speaker coverage per space. 2D and 3D drawings are available on request."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Installation and programming",
+              "description": "Dedicated AV installers mount and cable the system. Specialist programmers build the Q-SYS design, user controls and room tuning."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "Firmware updates, user handover and a 0–10 minute remote response on all priorities for clients on our AV maintenance contract."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/safetica-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Safetica Licensing, Deployment and Support in Dubai",
+      "serviceType": "Data Loss Prevention Licensing and Deployment",
+      "category": "Cybersecurity Services",
+      "url": "https://www.gs-it.ae/safetica-partner-dubai",
+      "description": "GS IT is a Safetica partner in Dubai, supplying and managing Safetica DLP and insider risk protection for 1,500+ UAE clients.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Safetica"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Safetica Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Assessment and sizing",
+              "description": "We review your environment, users and risks, then recommend the Safetica products and license level that fit, nothing more."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Licensing and supply",
+              "description": "Genuine Safetica licenses registered to your organization, with every renewal date tracked."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deployment and migration",
+              "description": "Our security engineers deploy and configure Safetica, migrate from your current product and tune policies. Policies are tuned in stages so staff are warned before they are blocked."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Managed support",
+              "description": "Monitoring, updates, policy reviews and renewals after go-live. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/sennheiser-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Sennheiser Supply, Installation and Support in Dubai",
+      "serviceType": "Conference Microphone Supply and Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/sennheiser-partner-dubai",
+      "description": "GS IT is a Sennheiser partner in Dubai. We supply, install and support TeamConnect ceiling mics, video bars and wireless mics across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sennheiser"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Organizations with meeting rooms, lecture halls and presentation spaces"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Sennheiser Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Room survey",
+              "description": "We assess each room's size, ceiling, acoustics, seating and network before choosing a microphone or bar."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Supply and design",
+              "description": "We size ceiling mics, bars and wireless systems per space and supply current Sennheiser models. 2D and 3D drawings are available on request."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Installation and tuning",
+              "description": "Dedicated AV installers mount and cable the system. Specialist engineers set beam zones, voice lift and wireless frequencies."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "Firmware updates, user handover and a 0–10 minute remote response on all priorities for clients on our AV maintenance contract."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/sentinelone-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "SentinelOne Licensing, Deployment and Support in Dubai",
+      "serviceType": "SentinelOne Singularity Licensing and Deployment",
+      "category": "Cybersecurity Services",
+      "url": "https://www.gs-it.ae/sentinelone-partner-dubai",
+      "description": "GS IT is a SentinelOne partner in Dubai, supplying and managing Singularity endpoint, cloud and identity security for UAE businesses.",
+      "brand": {
+        "@type": "Brand",
+        "name": "SentinelOne"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "SentinelOne Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Assessment and sizing",
+              "description": "We review your environment, users and risks, then recommend the SentinelOne products and license level that fit, nothing more."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Licensing and supply",
+              "description": "Genuine SentinelOne licenses registered to your organization, with every renewal date tracked."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deployment and migration",
+              "description": "Our security engineers deploy and configure SentinelOne, migrate from your current product and tune policies. We switch you from your current antivirus device by device, with no unprotected gap."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Managed support",
+              "description": "Monitoring, updates, policy reviews and renewals after go-live. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/shure-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Shure Supply, Installation and Support in Dubai",
+      "serviceType": "Conferencing Audio Supply and Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/shure-partner-dubai",
+      "description": "GS IT is a Shure partner in Dubai. We supply, install and support Shure ceiling arrays, room kits and wireless mics across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Shure"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Organizations with meeting rooms, boardrooms, training rooms and council chambers"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Shure Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Room survey",
+              "description": "We assess each room's size, ceiling, acoustics, seating and network before choosing a microphone."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Supply and design",
+              "description": "We size arrays, processing and loudspeakers per room and supply current Shure models. 2D and 3D drawings are available on request."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Installation and tuning",
+              "description": "Dedicated AV installers mount and cable the system. Specialist engineers set coverage zones, echo cancellation and camera tracking."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "Firmware updates, user handover and a 0–10 minute remote response on all priorities for clients on our AV maintenance contract."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/sophos-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Sophos Supply, Deployment and Support in Dubai",
+      "serviceType": "Sophos Security Supply and Deployment",
+      "category": "Cybersecurity Services",
+      "url": "https://www.gs-it.ae/sophos-partner-dubai",
+      "description": "GS IT is a Sophos Gold Partner in Dubai. We supply, license, deploy and support Sophos firewalls, endpoint, email, Wi-Fi and switches across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Sophos"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Sophos Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Supply & Licensing",
+              "description": "Genuine hardware and subscriptions, quoted to your user count and growth plans."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Design & Sizing",
+              "description": "We match models and licenses to your links, users and sites before you order."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deployment & Migration",
+              "description": "Our engineers install, configure and move policies from your current firewall or antivirus."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support & Renewals",
+              "description": "Ongoing support and renewals tracked before they lapse. AMC clients get a 0–10 minute remote response on all priorities."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/synology-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Synology Supply, Installation and Support in Dubai",
+      "serviceType": "NAS Storage Supply and Installation",
+      "category": "IT Infrastructure Services",
+      "url": "https://www.gs-it.ae/synology-partner-dubai",
+      "description": "GS IT is an Authorized Synology Partner in Dubai. We supply and support Synology DiskStation, RackStation and FlashStation storage across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Synology"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Synology Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Capacity Planning",
+              "description": "We plan capacity, RAID levels and compatible drives."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Installation",
+              "description": "Units are mounted, configured and connected on site."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Protection",
+              "description": "Backup, snapshot and sync tasks are set up and tested."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Network Integration",
+              "description": "Switching, firewall and remote access are configured."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Synology Products",
+      "url": "https://www.gs-it.ae/synology-partner-dubai",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Synology DS2422+",
+          "url": "https://www.gs-it.ae/store/nas/synology/ds2422-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Synology DS1825+ / DS1825neo+",
+          "url": "https://www.gs-it.ae/store/nas/synology/ds1825-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Synology DS1525+ / DS1525neo+",
+          "url": "https://www.gs-it.ae/store/nas/synology/ds1525-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Synology DS925+ / DS925neo+",
+          "url": "https://www.gs-it.ae/store/nas/synology/ds925-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Synology DS725+ / DS725neo+",
+          "url": "https://www.gs-it.ae/store/nas/synology/ds725-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Synology DS425+",
+          "url": "https://www.gs-it.ae/store/nas/synology/ds425-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Synology DS225+",
+          "url": "https://www.gs-it.ae/store/nas/synology/ds225-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Synology DS3622xs+",
+          "url": "https://www.gs-it.ae/store/nas/synology/ds3622xs-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Synology DS1823xs+",
+          "url": "https://www.gs-it.ae/store/nas/synology/ds1823xs-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Synology DS423",
+          "url": "https://www.gs-it.ae/store/nas/synology/ds423"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "Synology DS223",
+          "url": "https://www.gs-it.ae/store/nas/synology/ds223"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Synology DS124",
+          "url": "https://www.gs-it.ae/store/nas/synology/ds124"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "Synology DS223j",
+          "url": "https://www.gs-it.ae/store/nas/synology/ds223j"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "Synology RS11626xs+",
+          "url": "https://www.gs-it.ae/store/nas/synology/rs11626xs-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "Synology RS6426xs+",
+          "url": "https://www.gs-it.ae/store/nas/synology/rs6426xs-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "Synology RS4826xs+",
+          "url": "https://www.gs-it.ae/store/nas/synology/rs4826xs-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "Synology RS3626xs",
+          "url": "https://www.gs-it.ae/store/nas/synology/rs3626xs"
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "Synology RS3621RPxs",
+          "url": "https://www.gs-it.ae/store/nas/synology/rs3621rpxs"
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "Synology RS3618xs",
+          "url": "https://www.gs-it.ae/store/nas/synology/rs3618xs"
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "Synology RS1626xs+",
+          "url": "https://www.gs-it.ae/store/nas/synology/rs1626xs-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "Synology RS2825RP+",
+          "url": "https://www.gs-it.ae/store/nas/synology/rs2825rp-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "name": "Synology RS2423+ / RS2423RP+II",
+          "url": "https://www.gs-it.ae/store/nas/synology/rs2423-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "name": "Synology RS1226+ / RS1226RP+",
+          "url": "https://www.gs-it.ae/store/nas/synology/rs1226-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "name": "Synology RS1221+ / RS1221RP+",
+          "url": "https://www.gs-it.ae/store/nas/synology/rs1221-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "name": "Synology RS826+ / RS826RP+",
+          "url": "https://www.gs-it.ae/store/nas/synology/rs826-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
+          "name": "Synology RS422+",
+          "url": "https://www.gs-it.ae/store/nas/synology/rs422-plus"
+        },
+        {
+          "@type": "ListItem",
+          "position": 27,
+          "name": "Synology FS6420",
+          "url": "https://www.gs-it.ae/store/nas/synology/fs6420"
+        },
+        {
+          "@type": "ListItem",
+          "position": 28,
+          "name": "Synology FS6400",
+          "url": "https://www.gs-it.ae/store/nas/synology/fs6400"
+        },
+        {
+          "@type": "ListItem",
+          "position": 29,
+          "name": "Synology FS3600",
+          "url": "https://www.gs-it.ae/store/nas/synology/fs3600"
+        },
+        {
+          "@type": "ListItem",
+          "position": 30,
+          "name": "Synology FS3420",
+          "url": "https://www.gs-it.ae/store/nas/synology/fs3420"
+        },
+        {
+          "@type": "ListItem",
+          "position": 31,
+          "name": "Synology FS3410",
+          "url": "https://www.gs-it.ae/store/nas/synology/fs3410"
+        },
+        {
+          "@type": "ListItem",
+          "position": 32,
+          "name": "Synology FS2500",
+          "url": "https://www.gs-it.ae/store/nas/synology/fs2500"
+        },
+        {
+          "@type": "ListItem",
+          "position": 33,
+          "name": "Synology FS200T",
+          "url": "https://www.gs-it.ae/store/nas/synology/fs200t"
+        }
+      ]
+    }
+  ],
+  "/ubiquiti-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Ubiquiti Supply, Installation and Support in Dubai",
+      "serviceType": "UniFi Network Installation",
+      "category": "IT Infrastructure Services",
+      "url": "https://www.gs-it.ae/ubiquiti-partner-dubai",
+      "description": "GS IT is an Authorized Ubiquiti Partner in Dubai, supplying and installing UniFi Wi-Fi, switches, gateways, cameras, door access and VoIP across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Ubiquiti"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Ubiquiti Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Wi-Fi Planning",
+              "description": "We place access points by room size, walls and user count."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Network Setup",
+              "description": "Our IT engineers configure VLANs, firewall rules and VPNs."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cameras & Doors",
+              "description": "Security engineers install Protect cameras and Access readers."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Phones & SIP",
+              "description": "UniFi Talk phones are linked to the SIP provider you choose."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/veeam-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Veeam Licensing, Deployment and Support in Dubai",
+      "serviceType": "Backup Licensing and Deployment",
+      "category": "IT Infrastructure Services",
+      "url": "https://www.gs-it.ae/veeam-partner-dubai",
+      "description": "GS IT is a Veeam partner in Dubai, supplying Veeam Data Platform and Microsoft 365 backup, with design, restore testing and managed support across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Veeam"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Veeam Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Assessment and sizing",
+              "description": "We review your environment, users and risks, then recommend the Veeam products and license level that fit, nothing more."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Licensing and supply",
+              "description": "Genuine Veeam licenses registered to your organization, with every renewal date tracked."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deployment and migration",
+              "description": "Our security engineers deploy and configure Veeam, migrate from your current product and tune policies. Restore tests run on a schedule, with a short report you can show auditors."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Managed support",
+              "description": "Monitoring, updates, policy reviews and renewals after go-live. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/yamaha-audio-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Yamaha Supply, Installation and Support in Dubai",
+      "serviceType": "Professional Audio Supply and Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/yamaha-audio-partner-dubai",
+      "description": "GS IT is a Yamaha audio partner in Dubai. We supply, install and support Yamaha mixers, processors, amplifiers and speakers across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yamaha"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Auditoriums, hotels, offices, schools, places of worship and event venues"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Yamaha Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Site survey",
+              "description": "We assess each space's size, acoustics, ceilings, cable routes and network before choosing equipment."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Supply and design",
+              "description": "We size consoles, processing, amplifiers and speakers per space and supply current Yamaha models. 2D and 3D drawings are available on request."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Installation and programming",
+              "description": "Dedicated AV installers mount and cable the system. Specialist engineers program processing, zones and Dante routing."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Support after go-live",
+              "description": "User training, firmware updates and a 0–10 minute remote response on all priorities for clients on our AV maintenance contract."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/yealink-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Yealink Supply, Installation and Support in Dubai",
+      "serviceType": "Video Conferencing and IP Phone Installation",
+      "category": "Audio Visual Services",
+      "url": "https://www.gs-it.ae/yealink-partner-dubai",
+      "description": "GS IT is a Yealink Gold Video Conferencing Partner. We supply and install Yealink video systems, headsets and IP phones across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yealink"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses with meeting rooms and desk phone users"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Yealink Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Teams & Zoom Room Setup",
+              "description": "Every room joins calls from its own Teams or Zoom Rooms account."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Room Booking & Calendars",
+              "description": "Panels pull live bookings from Microsoft 365, Exchange or Google."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Phone System Integration",
+              "description": "Desk phones register to Teams or to the IP PBX you already run."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Device Management Setup",
+              "description": "Monitoring is configured so IT can spot offline devices before users do."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "/yeastar-partner-dubai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Yeastar Supply, Installation and Support in Dubai",
+      "serviceType": "Business Phone System Installation",
+      "category": "IP Telephony Services",
+      "url": "https://www.gs-it.ae/yeastar-partner-dubai",
+      "description": "GS IT is an Authorized Yeastar Partner in Dubai. We supply Yeastar phone systems, VoIP gateways and Linkus apps, and our engineers set them up across the UAE.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Yeastar"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in Dubai and the UAE"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Yeastar Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Call Flow Design",
+              "description": "IVR menus and queues are planned around your hours."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Trunk & Line Setup",
+              "description": "SIP trunks and existing lines are connected and tested."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Phones & Apps",
+              "description": "Desk phones and Linkus apps are set up for each user."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Advanced Networking",
+              "description": "Complex network tasks need no vendor handover."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Yeastar Products",
+      "url": "https://www.gs-it.ae/yeastar-partner-dubai",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Yeastar P550",
+          "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/p550"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Yeastar P560",
+          "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/p560"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Yeastar P570",
+          "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/p570"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Yeastar S20",
+          "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/s20"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Yeastar S50",
+          "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/s50"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Yeastar S412",
+          "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/s412"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Yeastar O2 Module",
+          "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/o2-module"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Yeastar S2 Module",
+          "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/s2-module"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Yeastar SO Module",
+          "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/so-module"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Yeastar B2 Module",
+          "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/b2-module"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "Yeastar 4G LTE Module",
+          "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/4g-lte-module"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Yeastar EX08 Expansion Board",
+          "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/ex08-expansion-board"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "Yeastar EX30 Expansion Board",
+          "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/ex30-expansion-board"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "Yeastar D30 Module",
+          "url": "https://www.gs-it.ae/store/ip-pbx/yeastar/d30-module"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "Yeastar TA FXS Gateways",
+          "url": "https://www.gs-it.ae/store/voip-gateways/yeastar/ta-fxs-gateways"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "Yeastar TA FXO Gateways",
+          "url": "https://www.gs-it.ae/store/voip-gateways/yeastar/ta-fxo-gateways"
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "Yeastar TG 4G Gateways",
+          "url": "https://www.gs-it.ae/store/voip-gateways/yeastar/tg-4g-gateways"
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "Yeastar TE Series",
+          "url": "https://www.gs-it.ae/store/voip-gateways/yeastar/te-e1-t1-pri-gateways"
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "Yeastar TB Series",
+          "url": "https://www.gs-it.ae/store/voip-gateways/yeastar/tb-bri-gateways"
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "Yeastar Linkus Mobile Client",
+          "url": "https://www.gs-it.ae/store/uc-clients/yeastar/linkus-mobile-client"
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "Yeastar Linkus Desktop Client",
+          "url": "https://www.gs-it.ae/store/uc-clients/yeastar/linkus-desktop-client"
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "name": "Yeastar Linkus Web Client",
+          "url": "https://www.gs-it.ae/store/uc-clients/yeastar/linkus-web-client"
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "name": "Yeastar Linkus for Google",
+          "url": "https://www.gs-it.ae/store/uc-clients/yeastar/linkus-for-google"
+        }
+      ]
+    }
+  ]
+}

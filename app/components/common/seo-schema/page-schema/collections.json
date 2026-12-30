@@ -1,0 +1,3711 @@
+{
+  "/hp-poly-phones": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "HP Poly Phones Dubai | Edge V, CCX, Trio and Sync | GS IT",
+      "description": "HP Poly phones in Dubai: Edge V and Edge E desk phones, CCX Teams phones, Trio C60 and Sync speakerphones. Supplied and configured by GS IT.",
+      "url": "https://www.gs-it.ae/hp-poly-phones",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/hp-poly/hp-poly-phones-og.jpg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "HP Poly Edge V800 / V850"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "HP Poly Edge V650"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "HP Poly Edge V400 / V450"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "HP Poly Edge V250 / V250 Plus"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "HP Poly Edge V200"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "HP Poly Edge V Expansion Module"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "HP Poly Edge E400 Series"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "HP Poly Edge E300 Series"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "HP Poly Edge E100 / E220"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "HP Poly CCX 700"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "HP Poly CCX 600"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "HP Poly CCX 500 / 505"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "HP Poly CCX 400"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "HP Poly CCX 350"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "name": "HP Poly Trio C60"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "name": "HP Poly Trio 8300"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "name": "HP Poly Sync 60"
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "name": "HP Poly Sync 40"
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "name": "HP Poly Sync 20"
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "name": "HP Poly Sync 10"
+          },
+          {
+            "@type": "ListItem",
+            "position": 21,
+            "name": "HP Poly Rove 20, 30 and 40"
+          },
+          {
+            "@type": "ListItem",
+            "position": 22,
+            "name": "HP Poly Rove bases and repeater"
+          }
+        ]
+      }
+    }
+  ],
+  "/hp-poly-video-conferencing": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "HP Poly Video Conferencing Dubai | Studio X & V | GS IT",
+      "description": "HP Poly video conferencing in Dubai: Studio X and V video bars, G7500, Room Compute, cameras and mics. Supplied, installed and supported by GS IT.",
+      "url": "https://www.gs-it.ae/hp-poly-video-conferencing",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/hp-poly/hp-poly-video-conferencing-og.jpg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "HP Poly Studio X32"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "HP Poly Studio X52"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "HP Poly Studio X72"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "HP Poly Studio V12"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "HP Poly Studio V52"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "HP Poly Studio V72"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "HP Poly Studio"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "HP Poly Studio R30"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "HP Poly Studio 5 Room Compute"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "HP Poly Studio 7 Room Compute"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "HP Poly Studio G62"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "HP Poly G7500"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "HP Poly Studio E70"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "HP Poly Studio E60"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "name": "HP Poly Studio A2 Table Microphone"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "name": "HP Poly Studio A2 Audio Bridge"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "name": "HP Poly Ceiling Microphone Array"
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "name": "HP Poly TC10"
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "name": "HP Poly TC8"
+          }
+        ]
+      }
+    }
+  ],
+  "/safetica-dlp-solutions": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Safetica DLP",
+      "brand": {
+        "@type": "Brand",
+        "name": "Safetica"
+      },
+      "category": "Data loss prevention software",
+      "description": "Safetica DLP from GS IT in Dubai: find sensitive data, stop it leaving by device, cloud or AI tool, and keep audit trails. Licensing, setup and support.",
+      "url": "https://www.gs-it.ae/safetica-dlp-solutions",
+      "image": [
+        "https://www.gs-it.ae/assets/images/security-partners/safetica/safetica-dlp-hero.webp"
+      ]
+    }
+  ],
+  "/store/commercial-tvs": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Commercial TVs in Dubai: Samsung, LG, Sony & More | GS IT",
+      "description": "Commercial and hotel TVs in Dubai from Samsung, LG, Sony and Panasonic, supplied, mounted and configured by GS IT. 14+ years in the UAE.",
+      "url": "https://www.gs-it.ae/store/commercial-tvs",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/commercial-tvs/commercial-tvs-mob-banner.jpeg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Samsung HU8000F Hotel TV"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Samsung HQ60A QLED Hotel TV"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "LG UK762H NanoCell Hotel TV"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "LG UK767H Hotel TV"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "LG UK660H Hotel TV"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "LG UM662H Hotel TV"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "LG UM767H Hotel TV"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Sony BRAVIA Pro BZ40P"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Sony BRAVIA Pro BZ35P"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Sony BRAVIA Pro BZ30P"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Panasonic SQ3 Professional Display"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Panasonic EQ3 Professional Display"
+          }
+        ]
+      }
+    }
+  ],
+  "/barco-clickshare-hub": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Barco ClickShare Hub in Dubai | Teams Room System | GS IT",
+      "description": "Barco ClickShare Hub: modular Microsoft Teams Rooms system with wireless 4K sharing. Compare Hub Core and Hub Pro.",
+      "url": "https://www.gs-it.ae/barco-clickshare-hub",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/clickshare-hub-images/room1.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Barco ClickShare Hub Core",
+            "url": "https://www.gs-it.ae/barco/room-systems/clickshare-hub-core"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Barco ClickShare Hub Pro",
+            "url": "https://www.gs-it.ae/barco/room-systems/clickshare-hub-pro"
+          }
+        ]
+      }
+    }
+  ],
+  "/barco-clickshare-wireless-conferencing-systems": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Barco ClickShare wireless conferencing system in Dubai - GS IT",
+      "description": "Barco ClickShare Conference: run hybrid meetings from your laptop on the room camera and audio. Compare CX-20, CX-30 and CX-50.",
+      "url": "https://www.gs-it.ae/barco-clickshare-wireless-conferencing-systems",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/barco/mob-banner.jpeg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Barco ClickShare CX-20",
+            "url": "https://www.gs-it.ae/barco/wireless-conferencing/clickshare-cx-20"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Barco ClickShare CX-30",
+            "url": "https://www.gs-it.ae/barco/wireless-conferencing/clickshare-cx-30"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Barco ClickShare CX-50 Gen 2",
+            "url": "https://www.gs-it.ae/barco/wireless-conferencing/clickshare-cx-50"
+          }
+        ]
+      }
+    }
+  ],
+  "/barco-clickshare-wireless-presentation-system": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Barco ClickShare Wireless Presentation System Dubai - GS IT",
+      "description": "Barco ClickShare Present: one-click wireless presentation for meeting rooms. Compare ClickShare C-5 and C-10.",
+      "url": "https://www.gs-it.ae/barco-clickshare-wireless-presentation-system",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/barco/wps-mob-banner.jpeg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Barco ClickShare C-5",
+            "url": "https://www.gs-it.ae/barco/wireless-presentation/clickshare-c-5"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Barco ClickShare C-10",
+            "url": "https://www.gs-it.ae/barco/wireless-presentation/clickshare-c-10"
+          }
+        ]
+      }
+    }
+  ],
+  "/cisco-firewall-products": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Cisco Firewall Solutions in Dubai | GS IT",
+      "description": "Cisco Secure Firewall appliances in Dubai with intrusion prevention, application control and VPN in one device. Sized, installed and supported by GS IT.",
+      "url": "https://www.gs-it.ae/cisco-firewall-products",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/cisco/cisco-firewall-solutions/mob-banner.jpeg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Cisco Secure Firewall 200 Series",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/cisco/cisco-secure-firewall-200"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cisco Firepower 1000 Series",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/cisco/cisco-firepower-1000"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Cisco Secure Firewall 1200 Series",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/cisco/cisco-secure-firewall-1200"
+          }
+        ]
+      }
+    }
+  ],
+  "/cisco-ip-phones": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Cisco IP Phones in Dubai | Desk, Wireless and DECT | GS IT",
+      "description": "Cisco IP phones in Dubai: Desk Phone 9800, IP Phone 8800, Wireless Phone 9821 and IP DECT 6800.",
+      "url": "https://www.gs-it.ae/cisco-ip-phones",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/cisco/ip-phones/cisco-ip-phones-mob-banner.jpeg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Cisco Desk Phone 9841",
+            "url": "https://www.gs-it.ae/store/ip-phones/cisco/desk-phone-9841"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cisco Desk Phone 9851",
+            "url": "https://www.gs-it.ae/store/ip-phones/cisco/desk-phone-9851"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Cisco Desk Phone 9861",
+            "url": "https://www.gs-it.ae/store/ip-phones/cisco/desk-phone-9861"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cisco Desk Phone 9871",
+            "url": "https://www.gs-it.ae/store/ip-phones/cisco/desk-phone-9871"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Cisco IP Phone 8800 Series",
+            "url": "https://www.gs-it.ae/store/ip-phones/cisco/ip-phone-8800-series"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Cisco Wireless Phone 9821",
+            "url": "https://www.gs-it.ae/store/ip-phones/cisco/wireless-phone-9821"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Cisco IP DECT 6800 Series",
+            "url": "https://www.gs-it.ae/store/ip-phones/cisco/ip-dect-6800-series"
+          }
+        ]
+      }
+    }
+  ],
+  "/cisco-network-routers": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Cisco Routers in Dubai | Catalyst & Meraki Routers | GS IT",
+      "description": "Cisco Catalyst ISR and Meraki MX routers in Dubai, with SD-WAN, built-in security and LTE or 5G backup for branch offices.",
+      "url": "https://www.gs-it.ae/cisco-network-routers",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/cisco/network-routers/cisco-network-routers-mob-banner.jpeg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Cisco ISR 112x Routers",
+            "url": "https://www.gs-it.ae/store/network-routers/cisco/cisco-catalyst-112x-isrs"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cisco Meraki MX67",
+            "url": "https://www.gs-it.ae/store/network-routers/cisco/cisco-meraki-mx67"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Cisco Meraki MX75",
+            "url": "https://www.gs-it.ae/store/network-routers/cisco/cisco-meraki-mx75"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cisco Meraki MX85",
+            "url": "https://www.gs-it.ae/store/network-routers/cisco/cisco-meraki-mx85"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Cisco Meraki MX95",
+            "url": "https://www.gs-it.ae/store/network-routers/cisco/cisco-meraki-mx95"
+          }
+        ]
+      }
+    }
+  ],
+  "/cisco-network-switches": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Cisco Network Switches in Dubai | GS IT",
+      "description": "Cisco Catalyst and Meraki network switches in Dubai, from small business to campus core, with PoE, stacking and cloud management.",
+      "url": "https://www.gs-it.ae/cisco-network-switches",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/cisco/network-switches/cisco-network-switches-mob-banner.jpeg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Cisco Catalyst 1200 Series Switches",
+            "url": "https://www.gs-it.ae/store/network-switches/cisco/cisco-catalyst-1200-series"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cisco Catalyst 1300 Series Switches",
+            "url": "https://www.gs-it.ae/store/network-switches/cisco/cisco-catalyst-1300-series"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Cisco Catalyst 9200 Series Switches",
+            "url": "https://www.gs-it.ae/store/network-switches/cisco/cisco-catalyst-9200-series"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cisco Catalyst 9300 Series Switches",
+            "url": "https://www.gs-it.ae/store/network-switches/cisco/cisco-catalyst-9300-series"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Cisco Catalyst 9500 Series Switches",
+            "url": "https://www.gs-it.ae/store/network-switches/cisco/cisco-catalyst-9500-series"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Cisco Meraki MS130 Series Switches",
+            "url": "https://www.gs-it.ae/store/network-switches/cisco/cisco-meraki-ms130-series"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Cisco Meraki MS150 Series Switches",
+            "url": "https://www.gs-it.ae/store/network-switches/cisco/cisco-meraki-ms150-series"
+          }
+        ]
+      }
+    }
+  ],
+  "/cisco-video-conferencing": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Cisco Video Conferencing in Dubai | Rooms, Boards, Desk | GS IT",
+      "description": "Cisco video conferencing in Dubai: Room Bar, Room Bar Pro, Room Kit EQ, EQX, Room Kit Pro G2, Board Pro G3 and Desk Pro G2.",
+      "url": "https://www.gs-it.ae/cisco-video-conferencing",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/cisco/video-conferencing/training-room-with-cisco-video-conferencing-dual-displays-and-ceiling-.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Cisco Room Bar",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/cisco/room-bar"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cisco Room Bar Pro",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/cisco/room-bar-pro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Cisco Room Kit EQ",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/cisco/room-kit-eq"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cisco Room Kit EQX",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/cisco/room-kit-eqx"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Cisco Room Kit Pro G2",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/cisco/room-kit-pro-g2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Cisco Board Pro G3",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/cisco/board-pro-g3"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Cisco Desk Pro G2",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/cisco/desk-pro-g2"
+          }
+        ]
+      }
+    }
+  ],
+  "/cisco-wireless-access-points": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Cisco Wireless Access Points in Dubai | GS IT",
+      "description": "Cisco Catalyst and Meraki wireless access points in Dubai, from Wi-Fi 6 to Wi-Fi 7, indoor and outdoor, with site surveys and support.",
+      "url": "https://www.gs-it.ae/cisco-wireless-access-points",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/cisco/wireless-access-points/cisco-wireless-access-points-mob-banner.jpeg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Cisco Wireless 9172 Series",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/cisco/cisco-catalyst-9172-series"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cisco Wireless 9174 Series",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/cisco/cisco-wireless-9174-series"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Cisco Wireless 9176 Series",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/cisco/cisco-wireless-9176-series"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cisco Catalyst 9136 Series",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/cisco/cisco-catalyst-9136-series"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Cisco Meraki MR76",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/cisco/cisco-meraki-mr76-series"
+          }
+        ]
+      }
+    }
+  ],
+  "/clevertouch-interactive-display-products": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Clevertouch Interactive Displays in Dubai & UAE | GS IT",
+      "description": "Clevertouch interactive displays in Dubai from GS IT, an Authorized Clevertouch Partner. Compare CORE, Pro Series 3, IMPACT Lux 2, Edge and more models.",
+      "url": "https://www.gs-it.ae/clevertouch-interactive-display-products",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/clevertouch/presenter-writing-on-a-clevertouch-interactive-display-with.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "CORE by Clevertouch",
+            "url": "https://www.gs-it.ae/store/interactive-displays/clevertouch/core"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Clevertouch Pro Series 3",
+            "url": "https://www.gs-it.ae/store/interactive-displays/clevertouch/pro-series-3"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Clevertouch SECURE",
+            "url": "https://www.gs-it.ae/store/interactive-displays/clevertouch/secure"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Clevertouch IMPACT Lux 2",
+            "url": "https://www.gs-it.ae/store/interactive-displays/clevertouch/impact-lux-2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Clevertouch IMPACT Lux",
+            "url": "https://www.gs-it.ae/store/interactive-displays/clevertouch/impact-lux"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Clevertouch LUX for Enterprise 2",
+            "url": "https://www.gs-it.ae/store/interactive-displays/clevertouch/lux-for-enterprise-2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Clevertouch Edge",
+            "url": "https://www.gs-it.ae/store/interactive-displays/clevertouch/edge"
+          }
+        ]
+      }
+    }
+  ],
+  "/fortinet-endpoint-sase": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Fortinet Endpoint Security, DLP and SASE in Dubai | GS IT",
+      "description": "FortiClient, FortiEDR, FortiDLP and FortiSASE from GS IT, a Fortinet Authorized Partner in Dubai. Protect devices, data and remote users wherever they work.",
+      "url": "https://www.gs-it.ae/fortinet-endpoint-sase",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/fortinet/endpoint-sase/fortinet-endpoint-sase-hero.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Fortinet FortiClient",
+            "url": "https://www.gs-it.ae/store/network-security/fortinet/forticlient"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fortinet FortiEDR",
+            "url": "https://www.gs-it.ae/store/network-security/fortinet/fortiedr"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Fortinet FortiDLP",
+            "url": "https://www.gs-it.ae/store/network-security/fortinet/fortidlp"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fortinet FortiSASE",
+            "url": "https://www.gs-it.ae/store/network-security/fortinet/fortisase"
+          }
+        ]
+      }
+    }
+  ],
+  "/fortinet-firewall-products": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Fortinet FortiGate Next-Gen Firewalls in Dubai | GS IT",
+      "description": "Compare current FortiGate next-generation firewalls for branch, campus and data center, with sizing, installation and support from GS IT in Dubai.",
+      "url": "https://www.gs-it.ae/fortinet-firewall-products",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortinet-firewall-products-mob-banner.jpeg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Fortinet FortiGate 30G",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-30g"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fortinet FortiGate 40F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-40f"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Fortinet FortiGate 50G",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-50g"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fortinet FortiGate 70G",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-70g"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Fortinet FortiGate 90G",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-90g"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Fortinet FortiGate 120G",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-120g"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Fortinet FortiGate 200G",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-200g"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Fortinet FortiGate 400G",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-400g"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Fortinet FortiGate 900G",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-900g"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Fortinet FortiGate 1800F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-1800f"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Fortinet FortiGate 2600F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-2600f"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Fortinet FortiGate 3000F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-3000f"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Fortinet FortiGate 3200F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-3200f"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "Fortinet FortiGate 3500F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-3500f"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "name": "Fortinet FortiGate 3700F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-3700f"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "name": "Fortinet FortiGate 4200F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-4200f"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "name": "Fortinet FortiGate 4400F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-4400f"
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "name": "Fortinet FortiGate 4800F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-4800f"
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "name": "Fortinet FortiGate 7081F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-7081f"
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "name": "Fortinet FortiGate 7121F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-7121f"
+          }
+        ]
+      }
+    }
+  ],
+  "/fortinet-fortiap-products": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "FortiAP Wireless Access Points in Dubai | GS IT",
+      "description": "FortiAP Wi-Fi 7, Wi-Fi 6E and Wi-Fi 6 access points from GS IT in Dubai, managed from your FortiGate, FortiEdge Cloud or FortiSASE.",
+      "url": "https://www.gs-it.ae/fortinet-fortiap-products",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-hero.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Fortinet FortiAP 221K",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-221K"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fortinet FortiAP 231K",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-231K"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Fortinet FortiAP 241K",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-241K"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fortinet FortiAP 243K",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-243K"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Fortinet FortiAP 441K",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-441K"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Fortinet FortiAP 443K",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-443K"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Fortinet FortiAP 23JK",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-23JK"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Fortinet FortiAP 244K",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-244K"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Fortinet FortiAP 222KL",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-222KL"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Fortinet FortiAP 234G",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-234G"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Fortinet FortiAP 432G",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-432G"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Fortinet FortiAP 23JF",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-23JF"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Fortinet FortiAP 432FR",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-432FR"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "Fortinet FortiAP 831F",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-831F"
+          }
+        ]
+      }
+    }
+  ],
+  "/fortinet-fortiswitch-products": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "FortiSwitch Secure Switches in Dubai | Fortinet Partner | GS IT",
+      "description": "FortiSwitch access, campus and data center switches, with PoE up to 90 W per port and FortiGate management, from GS IT in Dubai.",
+      "url": "https://www.gs-it.ae/fortinet-fortiswitch-products",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortinet-fortiswitch-products-mob-banner.jpeg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Fortinet FortiSwitch 108F",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-108F"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fortinet FortiSwitch 110G",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-110G"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Fortinet FortiSwitch 124F",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-124F"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fortinet FortiSwitch 124G",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-124G"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Fortinet FortiSwitch 148F",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-148F"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Fortinet FortiSwitch 224E",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-224E"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Fortinet FortiSwitch 248E",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-248E"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Fortinet FortiSwitch 324G",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-324G"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Fortinet FortiSwitch 348G",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-348G"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Fortinet FortiSwitch 624F",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-624F"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Fortinet FortiSwitch 648F",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-648F"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Fortinet FortiSwitch 1024E",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-1024E"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Fortinet FortiSwitch T1024E",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-T1024E"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "Fortinet FortiSwitch 1048G",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-1048G"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "name": "Fortinet FortiSwitch 2048F",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-2048F"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "name": "Fortinet FortiSwitch 3032G",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-3032G"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "name": "Fortinet FortiSwitch Rugged",
+            "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-rugged"
+          }
+        ]
+      }
+    }
+  ],
+  "/fortinet-management-analytics": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Fortinet Management and Analytics in Dubai | GS IT",
+      "description": "FortiManager, FortiAnalyzer, FortiGate Cloud and FortiAI from GS IT in Dubai. Configure, log and report on every Fortinet device in one place.",
+      "url": "https://www.gs-it.ae/fortinet-management-analytics",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/fortinet/management-analytics/fortinet-management-analytics-hero.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Fortinet FortiManager",
+            "url": "https://www.gs-it.ae/store/network-security/fortinet/fortimanager"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fortinet FortiAnalyzer",
+            "url": "https://www.gs-it.ae/store/network-security/fortinet/fortianalyzer"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Fortinet FortiGate Cloud",
+            "url": "https://www.gs-it.ae/store/network-security/fortinet/fortigate-cloud"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fortinet FortiAI",
+            "url": "https://www.gs-it.ae/store/network-security/fortinet/fortiai"
+          }
+        ]
+      }
+    }
+  ],
+  "/fortinet-virtual-cloud-firewalls": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "FortiGate VM Virtual and Cloud Firewalls in Dubai | GS IT",
+      "description": "FortiGate VM firewalls from 1 to 32 vCPU for Azure, AWS, Google Cloud, VMware and Hyper-V, plus FortiFlex, from GS IT in Dubai.",
+      "url": "https://www.gs-it.ae/fortinet-virtual-cloud-firewalls",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/fortinet/virtual-cloud-firewalls/fortigate-vm-hero.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Fortinet FortiGate VM"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fortinet FortiGate CNF"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Fortinet FortiFlex"
+          }
+        ]
+      }
+    }
+  ],
+  "/fortinet-zero-trust-access": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Fortinet Zero Trust Access in Dubai | GS IT",
+      "description": "FortiNAC, FortiAuthenticator, FortiToken Mobile and FortiPAM from GS IT in Dubai. Control every device, sign-in and admin session on your network.",
+      "url": "https://www.gs-it.ae/fortinet-zero-trust-access",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/fortinet/zero-trust-access/fortinet-zero-trust-hero.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Fortinet FortiNAC",
+            "url": "https://www.gs-it.ae/store/network-security/fortinet/fortinac"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fortinet FortiAuthenticator",
+            "url": "https://www.gs-it.ae/store/network-security/fortinet/fortiauthenticator"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Fortinet FortiToken Mobile",
+            "url": "https://www.gs-it.ae/store/network-security/fortinet/fortitoken-mobile"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fortinet FortiPAM",
+            "url": "https://www.gs-it.ae/store/network-security/fortinet/fortipam"
+          }
+        ]
+      }
+    }
+  ],
+  "/huawei-data-storage-solutions": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Huawei Data Storage in Dubai | OceanStor | GS IT",
+      "description": "Huawei OceanStor all-flash, AI, scale-out and hybrid storage plus OceanProtect backup, from GS IT in Dubai with sizing, installation and support.",
+      "url": "https://www.gs-it.ae/huawei-data-storage-solutions",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/huawei/og/og-huawei-data-storage-solutions.jpg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Huawei OceanStor Dorado 2100",
+            "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-dorado-2100"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Huawei OceanStor Dorado 3000",
+            "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-dorado-3000"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Huawei OceanStor Dorado 5000 and 6000",
+            "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-dorado-5000-6000"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Huawei OceanStor Dorado 8000 and 18000",
+            "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-dorado-8000-18000"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Huawei OceanStor A600",
+            "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-a600"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Huawei OceanStor A800",
+            "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-a800"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Huawei OceanStor Pacific 9928",
+            "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-pacific-9928"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Huawei OceanStor Pacific 9926",
+            "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-pacific-9926"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Huawei OceanStor Pacific 9540",
+            "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-pacific-9540"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Huawei OceanStor hybrid flash storage",
+            "url": "https://www.gs-it.ae/store/storage/huawei/oceanstor-hybrid-flash"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Huawei OceanProtect X series",
+            "url": "https://www.gs-it.ae/store/storage/huawei/oceanprotect-x-series"
+          }
+        ]
+      }
+    }
+  ],
+  "/huawei-ekit": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Huawei eKit for SMEs in Dubai | Wi-Fi 7, Switches | GS IT",
+      "description": "Huawei eKit Wi-Fi 7 access points, 2.5GE switches, routers and firewalls for SMEs, from GS IT in Dubai with design, installation and support.",
+      "url": "https://www.gs-it.ae/huawei-ekit",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/huawei/og/og-huawei-ekit.jpg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Huawei eKitEngine AP371",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/ekitengine-ap371"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Huawei eKitEngine AP572",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/ekitengine-ap572"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Huawei eKitEngine AP673",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/ekitengine-ap673"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Huawei eKitEngine AP771",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/ekitengine-ap771"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Huawei eKitEngine AP772 and AP772E",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/ekitengine-ap772"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Huawei eKitEngine S310S series",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/ekitengine-s310s"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Huawei eKitEngine S310 series",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/ekitengine-s310"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Huawei eKitEngine S620 series",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/ekitengine-s620"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Huawei eKitEngine AR180 series",
+            "url": "https://www.gs-it.ae/store/network-routers/huawei/ekitengine-ar180"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Huawei eKitEngine AR280",
+            "url": "https://www.gs-it.ae/store/network-routers/huawei/ekitengine-ar280"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Huawei eKitEngine USG6000F-S series",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/huawei/ekitengine-usg6000f-s"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Huawei IdeaHub B3",
+            "url": "https://www.gs-it.ae/store/interactive-display/huawei/ideahub-b3"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Huawei IdeaHub Board 3 Pro",
+            "url": "https://www.gs-it.ae/store/interactive-display/huawei/ideahub-board-3-pro"
+          }
+        ]
+      }
+    }
+  ],
+  "/huawei-enterprise-networking": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Huawei Enterprise Networking in Dubai | GS IT",
+      "description": "Huawei CloudEngine switches, AirEngine Wi-Fi 7, NetEngine routers and HiSecEngine firewalls from GS IT in Dubai, with design, installation and support.",
+      "url": "https://www.gs-it.ae/huawei-enterprise-networking",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/huawei/og/og-huawei-enterprise-networking.jpg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Huawei CloudEngine switches",
+            "url": "https://www.gs-it.ae/huawei-network-switches"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Huawei AirEngine Wi-Fi 7",
+            "url": "https://www.gs-it.ae/huawei-wlan-solutions"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Huawei NetEngine routers",
+            "url": "https://www.gs-it.ae/huawei-network-routers"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Huawei HiSecEngine firewalls",
+            "url": "https://www.gs-it.ae/huawei-network-security-products"
+          }
+        ]
+      }
+    }
+  ],
+  "/huawei-ideahub-interactive-display-products": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Huawei IdeaHub Interactive Displays in Dubai | GS IT",
+      "description": "Huawei IdeaHub meeting boards, interactive whiteboards and classroom displays from GS IT in Dubai, with room design, installation and support.",
+      "url": "https://www.gs-it.ae/huawei-ideahub-interactive-display-products",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/huawei/og/og-huawei-ideahub-interactive-display-products.jpg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Huawei IdeaHub ES3",
+            "url": "https://www.gs-it.ae/store/interactive-display/huawei/ideahub-es3"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Huawei IdeaHub S3",
+            "url": "https://www.gs-it.ae/store/interactive-display/huawei/ideahub-s3"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Huawei IdeaHub B3",
+            "url": "https://www.gs-it.ae/store/interactive-display/huawei/ideahub-b3"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Huawei IdeaHub Board 3 Pro",
+            "url": "https://www.gs-it.ae/store/interactive-display/huawei/ideahub-board-3-pro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Huawei IdeaHub K3",
+            "url": "https://www.gs-it.ae/store/interactive-display/huawei/ideahub-k3"
+          }
+        ]
+      }
+    }
+  ],
+  "/huawei-network-routers": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Huawei NetEngine AR Routers in Dubai | GS IT",
+      "description": "Huawei NetEngine AR routers from GS IT in Dubai: branch gateways, SD-WAN, 5G and head office routers, with installation and support across the UAE.",
+      "url": "https://www.gs-it.ae/huawei-network-routers",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/huawei/og/og-huawei-network-routers.jpg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Huawei NetEngine AR610 series",
+            "url": "https://www.gs-it.ae/store/network-routers/huawei/netengine-ar610"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Huawei NetEngine AR650 series",
+            "url": "https://www.gs-it.ae/store/network-routers/huawei/netengine-ar650"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Huawei NetEngine AR5710-S",
+            "url": "https://www.gs-it.ae/store/network-routers/huawei/netengine-ar5710-s"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Huawei NetEngine AR5710-H",
+            "url": "https://www.gs-it.ae/store/network-routers/huawei/netengine-ar5710-h"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Huawei NetEngine AR6100",
+            "url": "https://www.gs-it.ae/store/network-routers/huawei/netengine-ar6100"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Huawei NetEngine AR6700",
+            "url": "https://www.gs-it.ae/store/network-routers/huawei/netengine-ar6700"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Huawei NetEngine AR8000",
+            "url": "https://www.gs-it.ae/store/network-routers/huawei/netengine-ar8000"
+          }
+        ]
+      }
+    }
+  ],
+  "/huawei-network-security-products": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Huawei Firewalls in Dubai | HiSecEngine AI Firewalls | GS IT",
+      "description": "Huawei HiSecEngine AI firewalls from GS IT in Dubai, from branch desktop models to data center firewalls, with policy design, installation and support.",
+      "url": "https://www.gs-it.ae/huawei-network-security-products",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/huawei/og/og-huawei-network-security-products.jpg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Huawei HiSecEngine USG6500G",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/huawei/hisecengine-usg6500g"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Huawei HiSecEngine USG6500F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/huawei/hisecengine-usg6500f"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Huawei HiSecEngine USG6600F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/huawei/hisecengine-usg6600f"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Huawei HiSecEngine USG6700F",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/huawei/hisecengine-usg6700f"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Huawei HiSecEngine USG6800G",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/huawei/hisecengine-usg6800g"
+          }
+        ]
+      }
+    }
+  ],
+  "/huawei-network-switches": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Huawei CloudEngine Switches in Dubai | GS IT",
+      "description": "Huawei CloudEngine access, multi-GE, aggregation, core, industrial and data center switches from GS IT in Dubai, with design, installation and support.",
+      "url": "https://www.gs-it.ae/huawei-network-switches",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/huawei/og/og-huawei-network-switches.jpg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Huawei CloudEngine S3710-H",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s3710-h"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Huawei CloudEngine S5735-L-V2",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s5735-l-v2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Huawei CloudEngine S5735-S-V2",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s5735-s-v2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Huawei CloudEngine S5732-H-V2",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s5732-h-v2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Huawei CloudEngine S5755-H",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s5755-h"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Huawei CloudEngine S6730-H-V2",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s6730-h-v2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Huawei CloudEngine S6750-H",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s6750-h"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Huawei CloudEngine S6780-H",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s6780-h"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Huawei CloudEngine S12700E",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s12700e"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Huawei CloudEngine S12700H",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s12700h"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Huawei CloudEngine S16700",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s16700"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Huawei CloudEngine S5735I-H-V2",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-s5735i-h-v2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Huawei CloudEngine 8800",
+            "url": "https://www.gs-it.ae/store/network-switches/huawei/cloudengine-8800"
+          }
+        ]
+      }
+    }
+  ],
+  "/huawei-wlan-solutions": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Huawei AirEngine Wi-Fi 7 Access Points in Dubai | GS IT",
+      "description": "Current Huawei AirEngine Wi-Fi 7 access points and WLAN controllers from GS IT in Dubai, with Wi-Fi survey, installation and support across the UAE.",
+      "url": "https://www.gs-it.ae/huawei-wlan-solutions",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/huawei/og/og-huawei-wlan-solutions.jpg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Huawei AirEngine 5773-21",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/airengine-5773-21"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Huawei AirEngine 5773-21HW",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/airengine-5773-21hw"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Huawei AirEngine 5776-26",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/airengine-5776-26"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Huawei AirEngine 6776-57T",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/airengine-6776-57t"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Huawei AirEngine 8771-X1T",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/airengine-8771-x1t"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Huawei AirEngine 5776I outdoor series",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/airengine-5776i-outdoor"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Huawei AirEngine access controllers",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/huawei/airengine-access-controllers"
+          }
+        ]
+      }
+    }
+  ],
+  "/neat-video-conferencing": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Neat Video Conferencing Dubai | Bars, Boards, Pads | GS IT",
+      "description": "Neat video conferencing in Dubai: Neat Bar, Board, Pad and Center for every room size, on Teams, Zoom or Google Meet. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/neat-video-conferencing",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/neat/neat-video-conferencing-mob-banner.jpeg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Neat Bar Gen 2",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/bar-gen-2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Neat Bar Pro",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/bar-pro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Neat Board 32",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/board-32"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Neat Board 50",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/board-50"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Neat Board Pro",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/board-pro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Neat Pad Gen 2",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/pad-gen-2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Neat Pad Pro",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/pad-pro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Neat Center",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/neat/center"
+          }
+        ]
+      }
+    }
+  ],
+  "/onescreen-interactive-display-products": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "OneScreen Touchscreens & LED Video Walls in Dubai | GS IT",
+      "description": "OneScreen interactive touchscreens and LED video walls in Dubai with GS IT. Core, TL7, Wandr, All-in-One, Poster, Foldable and Modular models.",
+      "url": "https://www.gs-it.ae/onescreen-interactive-display-products",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/onescreen/presenter-showing-a-onescreen-display-in-a-meeting-room.jpg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "OneScreen Touchscreen Core",
+            "url": "https://www.gs-it.ae/store/interactive-displays/onescreen/touchscreen-core"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "OneScreen Touchscreen TL7",
+            "url": "https://www.gs-it.ae/store/interactive-displays/onescreen/touchscreen-tl7"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "OneScreen Wandr",
+            "url": "https://www.gs-it.ae/store/interactive-displays/onescreen/wandr"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "OneScreen LED All-in-One",
+            "url": "https://www.gs-it.ae/store/led-video-walls/onescreen/led-all-in-one"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "OneScreen LED Digital Poster",
+            "url": "https://www.gs-it.ae/store/led-video-walls/onescreen/led-digital-poster"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "OneScreen LED Foldable",
+            "url": "https://www.gs-it.ae/store/led-video-walls/onescreen/led-foldable"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "OneScreen LED Modular",
+            "url": "https://www.gs-it.ae/store/led-video-walls/onescreen/led-modular"
+          }
+        ]
+      }
+    }
+  ],
+  "/sophos-access-points": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Sophos Access Points in Dubai & UAE | AP6 Series | GS IT",
+      "description": "Sophos AP6 Wi-Fi 6 and 6E access points in Dubai and the UAE, indoor and IP67 outdoor. Cloud-managed in Sophos Fusion, supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/sophos-access-points",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/sophos/sophos-access-points-hero.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Sophos AP6 420",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-420"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sophos AP6 420E",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-420e"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sophos AP6 840",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-840"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sophos AP6 840E",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-840e"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Sophos AP6 420X",
+            "url": "https://www.gs-it.ae/store/wireless-access-points/sophos/ap6-420x"
+          }
+        ]
+      }
+    }
+  ],
+  "/sophos-email-security": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Sophos Email Security in Dubai & UAE | Email Plus | GS IT",
+      "description": "Sophos Email, Email Plus and Phish Threat in Dubai and the UAE. AI defense against phishing and BEC for Microsoft 365 and Google Workspace via GS IT.",
+      "url": "https://www.gs-it.ae/sophos-email-security",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/sophos/sophos-email-hero.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Sophos Email",
+            "url": "https://www.gs-it.ae/store/email-security/sophos/email"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sophos Email Plus",
+            "url": "https://www.gs-it.ae/store/email-security/sophos/email-plus"
+          }
+        ]
+      }
+    }
+  ],
+  "/sophos-endpoint-security": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Sophos Endpoint Security in Dubai & UAE | EDR, MDR | GS IT",
+      "description": "Sophos Endpoint, EDR, XDR, MDR and workload protection in Dubai and the UAE. A 2026 Gartner Leader for endpoint, supplied and set up by GS IT.",
+      "url": "https://www.gs-it.ae/sophos-endpoint-security",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/sophos/sophos-endpoint-banner-mobile-v2.jpg"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Sophos Endpoint",
+            "url": "https://www.gs-it.ae/store/endpoint-security/sophos/endpoint"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sophos Endpoint Detection & Response (EDR)",
+            "url": "https://www.gs-it.ae/store/endpoint-security/sophos/edr"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sophos Extended Detection & Response (XDR)",
+            "url": "https://www.gs-it.ae/store/endpoint-security/sophos/xdr"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sophos Managed Detection & Response (MDR)",
+            "url": "https://www.gs-it.ae/store/endpoint-security/sophos/mdr"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Sophos Workload Protection",
+            "url": "https://www.gs-it.ae/store/endpoint-security/sophos/workload-protection"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Sophos Mobile",
+            "url": "https://www.gs-it.ae/store/endpoint-security/sophos/mobile"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Sophos Workspace Protection",
+            "url": "https://www.gs-it.ae/store/endpoint-security/sophos/workspace-protection"
+          }
+        ]
+      }
+    }
+  ],
+  "/sophos-firewall-products": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Sophos Firewalls in Dubai & UAE | XGS Series | GS IT",
+      "description": "Sophos XGS firewalls in Dubai and the UAE, desktop to 2U, plus Sophos NDR. GS IT sizes, installs and supports each appliance.",
+      "url": "https://www.gs-it.ae/sophos-firewall-products",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/sophos/sophos-firewall-hero.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Sophos XGS 88",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-88"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sophos XGS 88w",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-88w"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sophos XGS 108",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-108"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sophos XGS 108w",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-108w"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Sophos XGS 118",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-118"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Sophos XGS 118w",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-118w"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Sophos XGS 128",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-128"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Sophos XGS 128w",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-128w"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Sophos XGS 138",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-138"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Sophos XGS 2100",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-2100"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Sophos XGS 2300",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-2300"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Sophos XGS 3100",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-3100"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Sophos XGS 3300",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-3300"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "Sophos XGS 4300",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-4300"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "name": "Sophos XGS 4500",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-4500"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "name": "Sophos XGS 2380",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-2380"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "name": "Sophos XGS 3380",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-3380"
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "name": "Sophos XGS 4580",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-4580"
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "name": "Sophos XGS 5580",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-5580"
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "name": "Sophos XGS 5500",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-5500"
+          },
+          {
+            "@type": "ListItem",
+            "position": 21,
+            "name": "Sophos XGS 6500",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-6500"
+          },
+          {
+            "@type": "ListItem",
+            "position": 22,
+            "name": "Sophos XGS 7500",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-7500"
+          },
+          {
+            "@type": "ListItem",
+            "position": 23,
+            "name": "Sophos XGS 8500",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-xgs-8500"
+          },
+          {
+            "@type": "ListItem",
+            "position": 24,
+            "name": "Sophos Network Detection & Response (NDR)",
+            "url": "https://www.gs-it.ae/store/next-generation-firewall-products/sophos/sophos-ndr"
+          }
+        ]
+      }
+    }
+  ],
+  "/sophos-switch": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Sophos Switches in Dubai & UAE | CS Series | GS IT",
+      "description": "Sophos CS100, CS200 and CS1000 switches in Dubai and the UAE with PoE and multi-gig ports. Cloud managed in Sophos Fusion and installed by GS IT.",
+      "url": "https://www.gs-it.ae/sophos-switch",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/sophos/sophos-switch-hero.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Sophos Switch CS101-8",
+            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs101-8"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sophos Switch CS101-8FP",
+            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs101-8fp"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sophos Switch CS210-8FP",
+            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs210-8fp"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sophos Switch CS1010-8FP",
+            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs1010-8fp"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Sophos Switch CS110-24",
+            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-24"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Sophos Switch CS110-24FP",
+            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-24fp"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Sophos Switch CS210-24FP",
+            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs210-24fp"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Sophos Switch CS110-48",
+            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-48"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Sophos Switch CS110-48P",
+            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-48p"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Sophos Switch CS110-48FP",
+            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs110-48fp"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Sophos Switch CS210-48FP",
+            "url": "https://www.gs-it.ae/store/network-switches/sophos/cs210-48fp"
+          }
+        ]
+      }
+    }
+  ],
+  "/ubiquiti-scalable-wi-fi": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Ubiquiti Access Points in Dubai, UniFi WiFi Range | GS IT",
+      "description": "Ubiquiti access points in Dubai from GS IT, an Authorized Ubiquiti Partner. Compare UniFi WiFi 7 ceiling, wall, outdoor and bridge models for your site.",
+      "url": "https://www.gs-it.ae/ubiquiti-scalable-wi-fi",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/ubiquiti/ubiquiti-wifi-hero.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ubiquiti E7",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/e7"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Ubiquiti E7 Campus",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/e7-campus"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Ubiquiti E7 Audience",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/e7-audience"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ubiquiti U7 Pro XGS",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-pro-xgs"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Ubiquiti U7 Pro XG",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-pro-xg"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Ubiquiti U7 Pro Max",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-pro-max"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Ubiquiti U7 Pro",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-pro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Ubiquiti U7 Long-Range",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-long-range"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Ubiquiti U7 Lite",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-lite"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Ubiquiti U6 Enterprise",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u6-enterprise"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Ubiquiti U6 Pro",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u6-pro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Ubiquiti U6 Long-Range",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u6-long-range"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Ubiquiti U6+",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u6-plus"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "Ubiquiti AC Pro",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/ac-pro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "name": "Ubiquiti AC Long-Range",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/ac-long-range"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "name": "Ubiquiti U7 Pro Wall",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-pro-wall"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "name": "Ubiquiti U7 In-Wall",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-in-wall"
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "name": "Ubiquiti U6 In-Wall",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u6-in-wall"
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "name": "Ubiquiti U6 Extender",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u6-extender"
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "name": "Ubiquiti In-Wall HD",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/in-wall-hd"
+          },
+          {
+            "@type": "ListItem",
+            "position": 21,
+            "name": "Ubiquiti U7 Pro Outdoor",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-pro-outdoor"
+          },
+          {
+            "@type": "ListItem",
+            "position": 22,
+            "name": "Ubiquiti U7 Outdoor",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u7-outdoor"
+          },
+          {
+            "@type": "ListItem",
+            "position": 23,
+            "name": "Ubiquiti U6 Mesh",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/u6-mesh"
+          },
+          {
+            "@type": "ListItem",
+            "position": 24,
+            "name": "Ubiquiti AC Mesh Pro",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/ac-mesh-pro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 25,
+            "name": "Ubiquiti AC Mesh",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/ac-mesh"
+          },
+          {
+            "@type": "ListItem",
+            "position": 26,
+            "name": "Ubiquiti Swiss Army Knife Ultra",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/swiss-army-knife-ultra"
+          },
+          {
+            "@type": "ListItem",
+            "position": 27,
+            "name": "Ubiquiti WiFi BaseStation XG",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/wifi-basestation-xg"
+          },
+          {
+            "@type": "ListItem",
+            "position": 28,
+            "name": "Ubiquiti UBB",
+            "url": "https://www.gs-it.ae/store/wifi-access-points/ubiquiti/ubb"
+          }
+        ]
+      }
+    }
+  ],
+  "/ubiquiti-switches": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Ubiquiti Switches in Dubai, UniFi PoE & Aggregation | GS IT",
+      "description": "Ubiquiti switches in Dubai from GS IT, an Authorized Ubiquiti Partner. Compare UniFi Pro, Enterprise, Standard and Flex PoE switches for your network.",
+      "url": "https://www.gs-it.ae/ubiquiti-switches",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/ubiquiti/ubiquiti-switches-hero.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ubiquiti Enterprise 8 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-enterprise-8-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Ubiquiti Enterprise 24 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-enterprise-24-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Ubiquiti Enterprise 48 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-enterprise-48-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ubiquiti Pro XG Aggregation",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-xg-aggregation"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Ubiquiti Pro XG 48 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-xg-48-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Ubiquiti Pro XG 24 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-xg-24-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Ubiquiti Pro XG 24",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-xg-24"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Ubiquiti Pro XG 10 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-xg-10-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Ubiquiti Pro HD 24 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-hd-24-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Ubiquiti Pro Max 48 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-max-48-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Ubiquiti Pro Max 24 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-max-24-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Ubiquiti Pro Max 48",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-max-48"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Ubiquiti Pro Max 24",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-max-24"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "Ubiquiti Pro 48 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-48-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "name": "Ubiquiti Pro 24 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-24-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "name": "Ubiquiti Hi-Capacity Aggregation",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-pro-aggregation"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "name": "Ubiquiti Aggregation",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-aggregation"
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "name": "Ubiquiti Standard 48 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-48-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "name": "Ubiquiti Standard 24 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-24-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "name": "Ubiquiti Lite 16 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-lite-16-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 21,
+            "name": "Ubiquiti Lite 8 PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-lite-8-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 22,
+            "name": "Ubiquiti Flex 2.5G PoE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-flex-2-5g-8-poe"
+          },
+          {
+            "@type": "ListItem",
+            "position": 23,
+            "name": "Ubiquiti Flex 2.5G",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-flex-2-5g-8"
+          },
+          {
+            "@type": "ListItem",
+            "position": 24,
+            "name": "Ubiquiti Flex 10 GbE",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-flex-xg"
+          },
+          {
+            "@type": "ListItem",
+            "position": 25,
+            "name": "Ubiquiti Flex",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-flex"
+          },
+          {
+            "@type": "ListItem",
+            "position": 26,
+            "name": "Ubiquiti Flex Mini",
+            "url": "https://www.gs-it.ae/store/network-switches/ubiquiti/usw-flex-mini"
+          }
+        ]
+      }
+    }
+  ],
+  "/yealink-accessories": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Yealink Accessories in Dubai | Mics, Modules & Dongles | GS IT",
+      "description": "Yealink accessories in Dubai from GS IT: VCM35 and VCM36-W microphones, EXP50 and EXP43 expansion modules, BT41 and WF50 dongles and DECT repeaters.",
+      "url": "https://www.gs-it.ae/yealink-accessories",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/yealink-partner-dubai/banner.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Yealink VCM36-W"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Yealink VCM35"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Yealink VCH51 Pro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Yealink MVC-BYOD-Extender"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Yealink MShare E2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Yealink USB2CAT5E-EXT"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Yealink EXP50"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Yealink EXP43"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Yealink BT41"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Yealink WF50"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Yealink EHS40"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Yealink YLPOE30"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Yealink RT30"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "Yealink DD10K"
+          }
+        ]
+      }
+    }
+  ],
+  "/yealink-headsets-and-speakerphones": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Yealink Headsets & Speakerphones in Dubai | GS IT",
+      "description": "Yealink headsets and speakerphones in Dubai: Bluetooth, DECT and USB headsets, plus SP96, SP92, CP900 and CP700 speakerphones, supplied by GS IT.",
+      "url": "https://www.gs-it.ae/yealink-headsets-and-speakerphones",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/yealink-partner-dubai/banner.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Yealink BH78",
+            "url": "https://www.gs-it.ae/store/yealink/headset/bh78"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Yealink UH44",
+            "url": "https://www.gs-it.ae/store/yealink/headset/uh44"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Yealink SP96",
+            "url": "https://www.gs-it.ae/store/yealink/speakerphone/sp96"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Yealink BH74",
+            "url": "https://www.gs-it.ae/store/yealink/headset/bh74"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Yealink BH70",
+            "url": "https://www.gs-it.ae/store/yealink/headset/bh70"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Yealink ZenOffice32",
+            "url": "https://www.gs-it.ae/store/yealink/headset/zenoffice32"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Yealink BH71",
+            "url": "https://www.gs-it.ae/store/yealink/headset/bh71"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Yealink WH64 Workstation",
+            "url": "https://www.gs-it.ae/store/yealink/headset/wh64-workstation"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Yealink WH68 Workstation",
+            "url": "https://www.gs-it.ae/store/yealink/headset/wh68-workstation"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Yealink UH46",
+            "url": "https://www.gs-it.ae/store/yealink/headset/uh46"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Yealink UH42",
+            "url": "https://www.gs-it.ae/store/yealink/headset/uh42"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Yealink YHS36 E2",
+            "url": "https://www.gs-it.ae/store/yealink/headset/yhs36-e2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Yealink SP92",
+            "url": "https://www.gs-it.ae/store/yealink/speakerphone/sp92"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "Yealink CP900",
+            "url": "https://www.gs-it.ae/store/yealink/speakerphone/cp900"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "name": "Yealink CP700",
+            "url": "https://www.gs-it.ae/store/yealink/speakerphone/cp700"
+          }
+        ]
+      }
+    }
+  ],
+  "/yealink-ip-phones": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Yealink IP Phones Dubai | T8, T7 Series and DECT Phones | GS IT",
+      "description": "Yealink IP phones in Dubai: SIP-T88V Pro, T88W Pro, T87W, T85W, T7 series, T31W, W79P Pro and W59R Pro DECT. Supplied, configured and supported by GS IT.",
+      "url": "https://www.gs-it.ae/yealink-ip-phones",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/yealink-partner-dubai/banner.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Yealink SIP-T88V Pro",
+            "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t88v-pro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Yealink SIP-T74W",
+            "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t74w"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Yealink W79P Pro",
+            "url": "https://www.gs-it.ae/store/yealink/ip-phone/w79p-pro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Yealink SIP-T88W Pro",
+            "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t88w-pro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Yealink SIP-T88W",
+            "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t88w"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Yealink SIP-T87W",
+            "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t87w"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Yealink SIP-T85W",
+            "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t85w"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Yealink SIP-T77U",
+            "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t77u"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Yealink SIP-T74U",
+            "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t74u"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Yealink SIP-T73W",
+            "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t73w"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Yealink SIP-T73U",
+            "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t73u"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Yealink SIP-T31W",
+            "url": "https://www.gs-it.ae/store/yealink/ip-phone/sip-t31w"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Yealink W59R Pro",
+            "url": "https://www.gs-it.ae/store/yealink/ip-phone/w59r-pro"
+          }
+        ]
+      }
+    }
+  ],
+  "/yealink-room-scheduling": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Yealink Room Scheduling Dubai | RoomPanel E2, RoomSensor | GS IT",
+      "description": "Yealink room booking panels and sensors in Dubai: RoomPanel E2, RoomPanel Plus E2, RoomSensor and RoomSensor Pro, supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/yealink-room-scheduling",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/yealink-partner-dubai/banner.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Yealink RoomPanel E2",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-roompanel-e2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Yealink RoomPanel Plus E2",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-roompanel-plus-e2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Yealink RoomSensor",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-roomsensor"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Yealink RoomSensor Pro",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-roomsensor-pro"
+          }
+        ]
+      }
+    }
+  ],
+  "/yealink-touch-consoles": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Yealink Touch Consoles & Room Control in Dubai | GS IT",
+      "description": "Yealink touch consoles and room controllers in Dubai: CTP25, MTouch Plus, CT200 and CT300. Supplied, installed and programmed by GS IT.",
+      "url": "https://www.gs-it.ae/yealink-touch-consoles",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/yealink-touch-consoles/banner.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Yealink CTP25",
+            "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-ctp25"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Yealink MTouch Plus",
+            "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-mtouch-plus"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Yealink CT300",
+            "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-ct300"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Yealink MTouch Plus-EXT",
+            "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-mtouch-plus-ext"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Yealink MTouch Plus-MB",
+            "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-mtouch-plus-mb"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Yealink CT200",
+            "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-ct200"
+          }
+        ]
+      }
+    }
+  ],
+  "/yealink-video-conferencing-systems": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Yealink Video Conferencing Solutions in Dubai | GS IT",
+      "description": "Yealink video conferencing in Dubai: MeetingBars, Teams Rooms and Zoom Rooms kits, cameras and displays from GS IT, a Yealink Gold partner.",
+      "url": "https://www.gs-it.ae/yealink-video-conferencing-systems",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/yealink-video-conferencing/mob-banner.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Yealink MeetingBar A10",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a10-2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Yealink MeetingBar A10 for Microsoft Teams",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a10-teams"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Yealink MeetingBar A10 for Zoom Rooms",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a10-zoom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Yealink MeetingBar A10 BYOD",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a10"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Yealink MeetingBar A25",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a25"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Yealink MeetingBar A25 for Zoom Rooms",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-zoom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Yealink MeetingBar A25-BYOM",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-byom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Yealink MeetingBar A30 for Microsoft Teams",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a30-teams"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Yealink MeetingBar A30 for Zoom Rooms",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a30-zoom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Yealink MeetingBar A30 BYOD",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a30"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Yealink MeetingBar A40",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a40"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Yealink MeetingBar A40 for Zoom Rooms",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a40-zoom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Yealink MeetingBar A50",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a50"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "Yealink MeetingBar A50 for Zoom Rooms",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingbar-a50-zoom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "name": "Yealink MVC S40",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-mvcs40"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "name": "Yealink MVC S50",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-mvc-s50-microsoft-teams-system"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "name": "Yealink MVC S60",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-mvcs60"
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "name": "Yealink MVC S80",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-mvc-s80-microsoft-teams-system"
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "name": "Yealink MVC S90",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-mvcs90"
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "name": "Yealink UVC34",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-uvc34"
+          },
+          {
+            "@type": "ListItem",
+            "position": 21,
+            "name": "Yealink UVC40 E2",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-uvc40-e2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 22,
+            "name": "Yealink SmartVision 40",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-smartvision-40"
+          },
+          {
+            "@type": "ListItem",
+            "position": 23,
+            "name": "Yealink SmartVision 60",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-smartvision-60"
+          },
+          {
+            "@type": "ListItem",
+            "position": 24,
+            "name": "Yealink SmartVision 80",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-smartvision-80"
+          },
+          {
+            "@type": "ListItem",
+            "position": 25,
+            "name": "Yealink UVC85-BYOD",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/uvc85-byod"
+          },
+          {
+            "@type": "ListItem",
+            "position": 26,
+            "name": "Yealink UVC86",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-uvc86"
+          },
+          {
+            "@type": "ListItem",
+            "position": 27,
+            "name": "Yealink MeetingBoard Pro",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingboard-pro"
+          },
+          {
+            "@type": "ListItem",
+            "position": 28,
+            "name": "Yealink MeetingBoard Pro for Zoom Rooms",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingboard-pro-zoom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 29,
+            "name": "Yealink MeetingBoard C",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-meetingboard-c-byod"
+          },
+          {
+            "@type": "ListItem",
+            "position": 30,
+            "name": "Yealink DeskVision A24",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-deskvision-a24"
+          },
+          {
+            "@type": "ListItem",
+            "position": 31,
+            "name": "Yealink DeskVision A24 for Zoom Rooms",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-deskvision-a24-zoom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 32,
+            "name": "Yealink CT200",
+            "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-ct200"
+          },
+          {
+            "@type": "ListItem",
+            "position": 33,
+            "name": "Yealink CT300",
+            "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-ct300"
+          },
+          {
+            "@type": "ListItem",
+            "position": 34,
+            "name": "Yealink CTP25",
+            "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-ctp25"
+          },
+          {
+            "@type": "ListItem",
+            "position": 35,
+            "name": "Yealink MTouch Plus",
+            "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-mtouch-plus"
+          },
+          {
+            "@type": "ListItem",
+            "position": 36,
+            "name": "Yealink MTouch Plus-EXT",
+            "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-mtouch-plus-ext"
+          },
+          {
+            "@type": "ListItem",
+            "position": 37,
+            "name": "Yealink MTouch Plus-MB",
+            "url": "https://www.gs-it.ae/store/yealink-touch-consoles/yealink-mtouch-plus-mb"
+          },
+          {
+            "@type": "ListItem",
+            "position": 38,
+            "name": "Yealink MB-Remote",
+            "url": "https://www.gs-it.ae/store/yealink-wireless-presentation-system/yealink-mb-remote"
+          },
+          {
+            "@type": "ListItem",
+            "position": 39,
+            "name": "Yealink PA20",
+            "url": "https://www.gs-it.ae/store/yealink-wireless-presentation-system/yealink-pa20"
+          },
+          {
+            "@type": "ListItem",
+            "position": 40,
+            "name": "Yealink RoomCast E2",
+            "url": "https://www.gs-it.ae/store/yealink-wireless-presentation-system/yealink-roomcast-e2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 41,
+            "name": "Yealink WPP30",
+            "url": "https://www.gs-it.ae/store/yealink-wireless-presentation-system/yealink-wpp30"
+          },
+          {
+            "@type": "ListItem",
+            "position": 42,
+            "name": "Yealink RoomPanel E2",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-roompanel-e2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 43,
+            "name": "Yealink RoomPanel Plus E2",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-roompanel-plus-e2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 44,
+            "name": "Yealink RoomSensor",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-roomsensor"
+          },
+          {
+            "@type": "ListItem",
+            "position": 45,
+            "name": "Yealink RoomSensor Pro",
+            "url": "https://www.gs-it.ae/store/video-conferencing-devices/yealink/yealink-roomsensor-pro"
+          }
+        ]
+      }
+    }
+  ],
+  "/yealink-wireless-presentation-system": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Yealink Wireless Presentation System in Dubai | GS IT",
+      "description": "Yealink wireless presentation in Dubai: RoomCast E2, WPP30 and PA20. Share up to four screens in 4K. Supplied and installed by GS IT.",
+      "url": "https://www.gs-it.ae/yealink-wireless-presentation-system",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "GS IT",
+        "url": "https://www.gs-it.ae/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.gs-it.ae/assets/images/yealink-partner-dubai/banner.webp"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Yealink RoomCast E2",
+            "url": "https://www.gs-it.ae/store/yealink-wireless-presentation-system/yealink-roomcast-e2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Yealink WPP30",
+            "url": "https://www.gs-it.ae/store/yealink-wireless-presentation-system/yealink-wpp30"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Yealink MB-Remote",
+            "url": "https://www.gs-it.ae/store/yealink-wireless-presentation-system/yealink-mb-remote"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Yealink PA20",
+            "url": "https://www.gs-it.ae/store/yealink-wireless-presentation-system/yealink-pa20"
+          }
+        ]
+      }
+    }
+  ]
+}

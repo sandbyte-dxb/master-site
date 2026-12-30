@@ -1,0 +1,104 @@
+{
+  "/acronis-advanced-backup": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Acronis Advanced Backup",
+      "brand": {
+        "@type": "Brand",
+        "name": "Acronis"
+      },
+      "category": "Backup and cyber protection software",
+      "description": "Acronis Advanced Backup in Dubai adds continuous data protection and database backup, so a server failure costs minutes of work. Set up and checked by GS IT.",
+      "url": "https://www.gs-it.ae/acronis-advanced-backup",
+      "image": [
+        "https://www.gs-it.ae/assets/images/acronis/acronis-advanced-backup-banner-mobile.webp"
+      ]
+    }
+  ],
+  "/acronis-advanced-email-security": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Acronis Advanced Email Security",
+      "brand": {
+        "@type": "Brand",
+        "name": "Acronis"
+      },
+      "category": "Backup and cyber protection software",
+      "description": "Acronis Email Security in Dubai checks every message, link and attachment before it reaches your team. Set up and managed by GS IT.",
+      "url": "https://www.gs-it.ae/acronis-advanced-email-security",
+      "image": [
+        "https://www.gs-it.ae/assets/images/acronis/acronis-advanced-email-security-banner-mobile.webp"
+      ]
+    }
+  ],
+  "/acronis-cyber-protect-cloud": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Acronis Cyber Protect Cloud",
+      "brand": {
+        "@type": "Brand",
+        "name": "Acronis"
+      },
+      "category": "Backup and cyber protection software",
+      "description": "Acronis Cyber Protect Cloud puts backup, anti-ransomware and recovery in one agent and console. Deployed, licensed or fully managed in Dubai by GS IT.",
+      "url": "https://www.gs-it.ae/acronis-cyber-protect-cloud",
+      "image": [
+        "https://www.gs-it.ae/assets/images/acronis/acronis-cyber-protect-cloud-banner-mobile.webp"
+      ]
+    }
+  ],
+  "/acronis-disaster-recovery": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Acronis Disaster Recovery",
+      "brand": {
+        "@type": "Brand",
+        "name": "Acronis"
+      },
+      "category": "Backup and cyber protection software",
+      "description": "Acronis Disaster Recovery in Dubai restarts critical servers in the Acronis Cloud when your own go down. GS IT builds the plan and tests it every quarter.",
+      "url": "https://www.gs-it.ae/acronis-disaster-recovery",
+      "image": [
+        "https://www.gs-it.ae/assets/images/acronis/acronis-disaster-recovery-banner-mobile.webp"
+      ]
+    }
+  ],
+  "/acronis-dlp": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Acronis Advanced DLP",
+      "brand": {
+        "@type": "Brand",
+        "name": "Acronis"
+      },
+      "category": "Backup and cyber protection software",
+      "description": "Acronis Advanced DLP in Dubai blocks data transfers that should not happen, from email to USB drives. GS IT builds the policies around how your team works.",
+      "url": "https://www.gs-it.ae/acronis-dlp",
+      "image": [
+        "https://www.gs-it.ae/assets/images/acronis/acronis-advanced-dlp-banner-mobile.webp"
+      ]
+    }
+  ],
+  "/acronis-security-edr": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Acronis Advanced Security + EDR",
+      "brand": {
+        "@type": "Brand",
+        "name": "Acronis"
+      },
+      "category": "Backup and cyber protection software",
+      "description": "Acronis Advanced Security + EDR in Dubai shows how an attacker got in, then lets you contain the threat and roll back. Monitored by GS IT.",
+      "url": "https://www.gs-it.ae/acronis-security-edr",
+      "image": [
+        "https://www.gs-it.ae/assets/images/acronis/acronis-advanced-security-edr-banner-mobile.webp"
+      ]
+    }
+  ]
+}
