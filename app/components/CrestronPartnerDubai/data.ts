@@ -3,13 +3,6 @@ import { portfolioData } from "@/app/components/common/data";
 const IMG = "/assets/images/crestron-partner-dubai";
 const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  title: "Crestron Partner Dubai | Certified Integrated Partner | GS IT",
-  description:
-    "GS IT is a Crestron Certified Integrated Partner in Dubai. We design, install and support Crestron meeting rooms: video conferencing, AirMedia wireless presentation, 4-Series control, DM NVX and room scheduling.",
-  image: `${IMG}/banner.webp`,
-};
-
 export const bannerData = {
   badge: { logo: `${IMG}/badge.webp`, alt: "Crestron Certified Integrated Partner", wide: true },
   tag: "Crestron Certified Integrated Partner",
@@ -18,9 +11,10 @@ export const bannerData = {
   description:
     "GS IT is a Crestron Certified Integrated Partner in Dubai. We design, install, program and support Crestron video conferencing, wireless presentation, room control and AV-over-IP for meeting rooms, boardrooms and training rooms. One touch starts the meeting. One partner owns the result.",
   backgroundImage: `${IMG}/banner.webp`,
+  backgroundImageAlt: "Meeting around a table with a Crestron touch panel",
   mobbanner: `${IMG}/mobile-banner.webp`, // 716x350, cropped around the touch panel
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -235,7 +229,7 @@ export const whyData = {
     "A Crestron room depends on the network, the meeting platform, the AV and the people using it. We support all four, so a fault has one owner.",
   data: [
     { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
-    { value: "10 min", title: "Critical remote response", text: "Remote response time on critical issues under our support agreements." },
+    { value: "0–10 min", title: "Remote response on all priorities", text: "Remote response time under our support agreements." },
     { value: `${portfolioData.employees}+`, title: "Specialists in-house", text: "Separate teams for AV installation, programming and network." },
   ],
 };
@@ -263,7 +257,7 @@ export const faqHeaderData = {
     {
       question: "Can you work with our existing Crestron system?",
       answer:
-        "Yes. We audit existing Crestron installations, update firmware, reprogramme interfaces, replace end-of-life processors with 4-Series and extend the system to new rooms.",
+        "Yes. We audit existing Crestron installations, update firmware, reprogram interfaces, replace end-of-life processors with 4-Series and extend the system to new rooms.",
     },
     {
       question: "Which Crestron products do you supply most?",
