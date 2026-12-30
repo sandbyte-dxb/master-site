@@ -12,7 +12,7 @@ import { bannerData, deliverData, faqData } from "./data";
 const PATH = "/synchronized-data-storage";
 // Page URL and @ids on the live domain, same as the canonical
 const URL = canonicalUrl(PATH);
-const TITLE = "Synchronized Data Storage in Dubai | File Sync | GS IT";
+const TITLE = "Synchronized Data & File Storage Solutions in Dubai | GS IT";
 const DESCRIPTION =
   "Synchronized data storage for UAE businesses: one current version of every file across offices, devices and Microsoft 365, delivered by GS IT in Dubai.";
 // Open Graph and Twitter keep their own shorter texts
@@ -31,6 +31,7 @@ export async function synchronizedDataStorageMetadata(): Promise<Metadata> {
     openGraph: {
       type: "website",
       siteName: "GS IT",
+      locale: "en_US",
       url: URL,
       title: OG_TITLE,
       description: OG_DESCRIPTION,
@@ -38,6 +39,7 @@ export async function synchronizedDataStorageMetadata(): Promise<Metadata> {
     },
     twitter: {
       card: "summary_large_image",
+      site: "@gsituae",
       title: OG_TITLE,
       description: OG_DESCRIPTION,
       images: image ? [image] : undefined,

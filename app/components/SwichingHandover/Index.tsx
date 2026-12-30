@@ -26,7 +26,7 @@ const Index = () => {
       <WhyStay data={whyStayData} variant={'default'} subtitleClass="lg:max-w-[32ch] xl:max-w-[67ch]" containertopline={true} />
       <ClientSuccessSlider data={clientSuccessData} rounded={true} />
       <TechPartners headerData={partnersData} variant={'defaultBorder'} subtitleClass="max-w-[44ch]" parnerpoints={parnerpoints} logo={logoData} imgheight=' 3xl:mt-[10px] 3xl:mb-6 h-[38px] lg:h-[50px] 2xl:h-[112px]' />
-      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} containertopline={true} />
+      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} containertopline={true} questionHeading />
       <SwitchingHero data={freeAssessmentData} id="free-assessment" />
     </>
   );

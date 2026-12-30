@@ -16,6 +16,9 @@ const TITLE = "How to Switch IT AMC Providers in Dubai | GS IT";
 const OG_TITLE = "Switch IT AMC Providers in Dubai | Seamless Handover | GS IT";
 const DESCRIPTION =
   "Unhappy with your current IT support? Switch your IT AMC provider in Dubai with a planned handover, verified records and one onboarding engineer from GS IT.";
+// Open Graph and Twitter description: its own text (SEO sheet, "Updates" tab, row 4872); the meta description stays
+const OG_DESCRIPTION =
+  "Move your IT AMC to GS IT in Dubai with a free environment assessment, verified records, a transition planned around your notice period and one engineer.";
 
 // Share image: the mobile banner (structured-handover/mobile-banner.jpg), with its real size and type and the banner alt.
 export async function switchingAmcMetadata(): Promise<Metadata> {
@@ -27,15 +30,18 @@ export async function switchingAmcMetadata(): Promise<Metadata> {
     robots: siteRobots({ index: true, follow: true }),
     openGraph: {
       type: "website",
+      siteName: "GS IT",
+      locale: "en_AE",
       url: URL,
       title: OG_TITLE,
-      description: DESCRIPTION,
+      description: OG_DESCRIPTION,
       images: image ? [image] : undefined,
     },
     twitter: {
       card: "summary_large_image",
+      site: "@gsituae",
       title: OG_TITLE,
-      description: DESCRIPTION,
+      description: OG_DESCRIPTION,
       images: image ? [image] : undefined,
     },
   };
