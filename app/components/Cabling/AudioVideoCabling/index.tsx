@@ -23,7 +23,7 @@ export default function AudioVideoCabling() {
       <BannerMain
         bannerData={data.hero}
         contentWidthLg="60"
-        contentWidth3xl="60"
+        contentWidth3xl="55"
         contentClass="md:w-[65%]"
         subtitleClassName="!font-medium"
         descriptionClassName="!font-normal !text-[18px] !leading-[1.444]"
@@ -31,10 +31,11 @@ export default function AudioVideoCabling() {
         // clear over the wall, light white from where the photo starts (about 900px from the banner's right edge,
         // as the photo is right-aligned at full height) to the end of the copy (about 60% of the banner), then clear again.
         // From 1800px the copy sits on the grey wall, so no fade there. Tablets keep their own fade for the copy.
-        customFade="linear-gradient(90deg, rgb(255 255 255 / 0) 0%, rgb(255 255 255 / 0) calc(100% - 1000px), rgb(255 255 255 / 0.85) calc(100% - 880px), rgb(255 255 255 / 0.85) 60%, rgb(255 255 255 / 0) calc(60% + 160px))"
-        hideOverlayFrom={1800}
-        tabletOneLine
-        tabletOverlay
+        // customFade="linear-gradient(90deg, rgb(255 255 255 / 0) 0%, rgb(255 255 255 / 0) calc(100% - 1000px), rgb(255 255 255 / 0.85) calc(100% - 880px), rgb(255 255 255 / 0.85) 60%, rgb(255 255 255 / 0) calc(60% + 160px))"
+        hideOverlayFrom={1520}
+        // tabletOneLine
+        // tabletOverlay
+        sideFadeVariant="medium"
         mobileImageHeight={340}
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
