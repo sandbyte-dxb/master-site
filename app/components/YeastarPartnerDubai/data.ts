@@ -5,24 +5,20 @@ const IMG = "/assets/images/yeastar-partner-dubai";
 const CARD = "/assets/images/yeastar"; // product card images shared with the product pages
 const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  title: "Authorized Yeastar Partner in Dubai | GS IT",
-  description:
-    "GS IT is an Authorized Yeastar Partner in Dubai. We supply Yeastar phone systems, VoIP gateways and Linkus apps, and our engineers set them up across the UAE.",
-  image: `${IMG}/banner.webp`,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: { label: "Authorized Partner", alt: "Authorized Yeastar Partner", mark: { text: "YEASTAR", accent: "" } },
   tag: "Authorized Yeastar Partner",
-  heading: "Yeastar Phone Systems\n for Calls, Chat & Meetings",
-  highlightLast: 4,
+  heading: "Yeastar Partner in Dubai\n Phone Systems for Calls, Chat & Meetings",
+  highlightLast: 7,
   description:
-    "GS IT is an Authorized Yeastar Partner in Dubai. We plan, supply and set up Yeastar phone systems for UAE organisations, along with the Linkus apps that staff use on their computers and phones.",
+    "GS IT is an Authorized Yeastar Partner in Dubai. We plan, supply and set up Yeastar phone systems for UAE organizations, along with the Linkus apps that staff use on their computers and phones.",
   backgroundImage: `${IMG}/banner-wide-v2.webp`,
+  backgroundImageAlt: "Businessman on a phone call, Yeastar phone systems in Dubai",
   mobbanner: `${IMG}/mob-banner.webp`,
   buttons: [
-    { text: "Browse the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
+    { text: "Browse the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -320,7 +316,7 @@ export const integrationsData = {
   heading: "Connects to\n Your Business Tools",
   highlightLast: 3,
   subhead:
-    "Most organisations already have phones, a SIP provider and business apps in place. Yeastar can work with many of them, depending on the model and plan.",
+    "Most organizations already have phones, a SIP provider and business apps in place. Yeastar can work with many of them, depending on the model and plan.",
   data: [
     { icon: "MonitorSmartphone", title: "Microsoft Teams", description: "P-Series adds Linkus calling inside Microsoft Teams." },
     { icon: "Contact", title: "CRM & Helpdesk", description: "Linkus links with HubSpot, Salesforce, Zoho and others." },
@@ -368,7 +364,7 @@ export const servicesData = {
   heading: "How GS IT Handles\n Your Yeastar Deployment",
   highlightLast: 3,
   subhead:
-    "After the hardware and licences are supplied, our ELV engineers install and program the phone system and IP phones. Our IT engineers can also take over if any advanced network setup is needed on the site.",
+    "After the hardware and licenses are supplied, our ELV engineers install and program the phone system and IP phones. Our IT engineers can also take over if any advanced network setup is needed on the site.",
   data: [
     { icon: "Workflow", title: "Call Flow Design", description: "IVR menus and queues are planned around your hours." },
     { icon: "ArrowLeftRight", title: "Trunk & Line Setup", description: "SIP trunks and existing lines are connected and tested." },
@@ -379,14 +375,14 @@ export const servicesData = {
 
 export const procedureData = {
   tag: "Project steps",
-  heading: "Five Steps\n to Go Live",
-  highlightLast: 3,
+  heading: "How Your Yeastar System Goes Live",
+  highlightLast: 2,
   subhead: "Projects follow a set order, so you always know what comes next and who is responsible for it.",
   data: [
     { title: "Discovery", text: "We review your current phone setup and the sites to be connected." },
     { title: "Site Visit", text: "Engineers inspect the comms rack, cabling and network points." },
     { title: "Product Demo", text: "We demonstrate the Yeastar systems and apps you are considering." },
-    { title: "Proposal", text: "A written proposal sets out the equipment, licences and work involved." },
+    { title: "Proposal", text: "A written proposal sets out the equipment, licenses and work involved." },
     { title: "Supply & Go-Live", text: "Once you approve, we supply, install, configure and test the system." },
   ],
 };
@@ -413,17 +409,17 @@ export const whyData = {
     {
       icon: "Clock",
       title: "Expiry Dates on Record",
-      text: "Licence and warranty dates are tracked for you, with reminders and renewals handled by our team.",
+      text: "License and warranty dates are tracked for you, with reminders and renewals handled by our team.",
     },
     {
       icon: "RefreshCw",
       title: "Faulty Unit Replacements",
-      text: "If a unit fails while it is still under Yeastar's warranty, we raise the claim and organise the replacement.",
+      text: "If a unit fails while it is still under Yeastar's warranty, we raise the claim and organize the replacement.",
     },
   ],
   stats: [
     { value: "98%", text: "of clients retained" },
-    { value: "10 min", text: "remote response to critical faults for AMC clients" },
+    { value: "0–10 min", text: "Remote response on all priorities" },
     { value: `${portfolioData.employees}+`, text: "in-house specialists" },
   ],
 };
@@ -461,7 +457,7 @@ export const faqHeaderData = {
     {
       question: "Is GS IT an Authorized Yeastar Partner?",
       answer:
-        "Yes. GS IT holds Authorized Yeastar Partner status in Dubai, and Yeastar phone systems, gateways and licences form part of the range we offer in the UAE.",
+        "Yes. GS IT holds Authorized Yeastar Partner status in Dubai, and Yeastar phone systems, gateways and licenses form part of the range we offer in the UAE.",
     },
     {
       question: "What happens if a Yeastar unit fails under warranty?",
@@ -471,7 +467,7 @@ export const faqHeaderData = {
     {
       question: "Is an Annual Maintenance Contract required?",
       answer:
-        "An AMC is optional. Clients who choose one get firmware updates, help with user questions, fault resolution and a 0–10 minute remote response on all priorities. Without an AMC, we still track your licence and warranty dates, remind you before they expire and handle renewals.",
+        "An AMC is optional. Clients who choose one get firmware updates, help with user questions, fault resolution and a 0–10 minute remote response on all priorities. Without an AMC, we still track your license and warranty dates, remind you before they expire and handle renewals.",
     },
   ],
 };

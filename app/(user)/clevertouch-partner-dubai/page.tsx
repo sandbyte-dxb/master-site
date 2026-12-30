@@ -1,51 +1,12 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/ClevertouchPartnerDubai/Index";
-import { seo, faqHeaderData } from "@/app/components/ClevertouchPartnerDubai/data";
-import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
+import { clevertouchPartnerMetadata, clevertouchPartnerJsonLd } from "@/app/components/ClevertouchPartnerDubai/seo";
 
-const URL = `${SITE}/clevertouch-partner-dubai`;
-
-export const metadata: Metadata = {
-    title: seo.title,
-    description: seo.description,
-    alternates: { canonical: canonicalUrl(URL) },
-    robots: siteRobots({ index: true, follow: true }),
-    openGraph: {
-        type: "website",
-        siteName: "GS IT",
-        url: URL,
-        title: seo.title,
-        description: seo.description,
-        images: [
-            {
-                url: `${SITE}${seo.ogImage}`,
-                secureUrl: `${SITE}${seo.ogImage}`,
-                type: "image/jpeg",
-                width: 920,
-                height: 765,
-                alt: "Team meeting in front of a wall-mounted Clevertouch interactive display",
-            },
-        ],
-    },
-    twitter: { card: "summary_large_image" },
-};
-
-// FAQ structured data
-const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: faqHeaderData.faqData.map((f) => ({
-            "@type": "Question",
-            name: f.question,
-            acceptedAnswer: { "@type": "Answer", text: f.answer },
-        })),
-    },
-];
+// Head tags and JSON-LD live in the page's SEO file (ClevertouchPartnerDubai/seo.ts).
+export const generateMetadata = clevertouchPartnerMetadata;
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: clevertouchPartnerJsonLd() }} />
         <Index />
     </>
 );

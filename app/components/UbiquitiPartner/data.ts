@@ -15,30 +15,26 @@ const IMG = "/assets/images/ubiquiti";
 export const PAGE_PATH = "/ubiquiti-partner-dubai";
 export const HERO = `${IMG}/ubiquiti-partner-hero.webp`;
 
-export const seo = {
-  title: "Authorized Ubiquiti Partner in Dubai | GS IT",
-  description:
-    "GS IT is an Authorized Ubiquiti Partner in Dubai, supplying and installing UniFi Wi-Fi, switches, gateways, cameras, door access and VoIP across the UAE.",
-  imageAlt: "Ubiquiti UniFi access point, switch, Cloud Gateway, cameras and door readers",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 const clients = portfolioData.clients;
 
 export const bannerData = { 
   badge: { label: "Authorized Partner", alt: "Authorized Ubiquiti Partner", mark: { text: "UBIQUITI", accent: "" } },
   tag: "Authorized Ubiquiti Partner",
-  heading: "Ubiquiti UniFi, Planned\n & Installed Across the UAE",
+  heading: "Ubiquiti Partner in Dubai\n UniFi Planned & Installed",
   highlightLast: 4,
-  description: "GS IT is an Authorized Ubiquiti Partner in Dubai, working with organisations across the UAE on networks of all sizes.",
+  description: "GS IT is an Authorized Ubiquiti Partner in Dubai, working with organizations across the UAE on networks of all sizes.",
   backgroundImage: `${IMG}/ubiquiti-partner-hero-wide-v2.webp`,
+  backgroundImageAlt: "Ubiquiti UniFi access point, cameras, gateway and switch",
   mobbanner: `${IMG}/mob-ubiquiti-partner-hero.webp`,
   buttons: [
-    { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range" },
-    { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: enq("expert", { src: "Hero: Book a consultation" }) },
+    { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: enq("expert", { src: "Hero: Book a consultation" }), hideUrl: true },
   ],
   points: [
     { value: `${portfolioData.years}+`, desc: "years serving UAE clients" },
-    { value: `${clients}+`, desc: "organisations served" },
+    { value: `${clients}+`, desc: "organizations served" },
     { value: `${portfolioData.employees}+`, desc: "specialists on our team" },
     { value: `${portfolioData.google_score}/5`, desc: "average Google rating" },
   ],
@@ -142,8 +138,8 @@ export const rangeData: RangeGroupsData = {
         family(
           "Camera Security",
           "UniFi Protect cameras and recorders",
-          "Protect cameras record to a local console or NVR, and AI detection runs on your own network with no licence fees.",
-          ["Local storage", "No licence fees", "ONVIF cameras"],
+          "Protect cameras record to a local console or NVR, and AI detection runs on your own network with no license fees.",
+          ["Local storage", "No license fees", "ONVIF cameras"],
           "ubiquiti-unifi-protect-g6-turret-cameras.webp",
           "Ubiquiti UniFi Protect G6 Turret cameras",
           "Camera security (UniFi Protect)",
@@ -250,13 +246,13 @@ export const whyData: WhyDataType = {
   tag: "Why GS IT",
   heading: "A Single Partner\n Before & After Go-Live",
   highlightLast: 4,
-  subhead: `More than ${clients} organisations have worked with GS IT over ${portfolioData.years} years in the UAE.`,
+  subhead: `More than ${clients} organizations have worked with GS IT over ${portfolioData.years} years in the UAE.`,
   data: [
     { title: "Five Disciplines In-House", text: "IT, AV, ELV, cyber security and physical security engineers all work within GS IT." },
     { title: "UAE-Wide Site Coverage", text: "One partner across the Emirates means fewer handovers and consistent work at each of your sites." },
-    { title: "Post-Installation Support", text: "We track licence and warranty dates, handle claims and offer maintenance contracts if needed." },
+    { title: "Post-Installation Support", text: "We track license and warranty dates, handle claims and offer maintenance contracts if needed." },
     { value: "98%", title: "client retention rate" },
-    { value: "10 min", title: "remote critical response under an AMC" },
+    { value: "0–10 min", title: "Remote response on all priorities" },
     { value: `${portfolioData.employees}+`, title: "specialists employed in-house" },
   ],
 };
@@ -268,7 +264,7 @@ export const faqHeaderData = {
   faqData: [
     {
       question: "Is GS IT an Authorized Ubiquiti Partner?",
-      answer: "Yes. GS IT is an Authorized Ubiquiti Partner in Dubai, supplying and setting up UniFi products for organisations across the UAE.",
+      answer: "Yes. GS IT is an Authorized Ubiquiti Partner in Dubai, supplying and setting up UniFi products for organizations across the UAE.",
     },
     {
       question: "Which UniFi console does our site need?",
@@ -276,7 +272,7 @@ export const faqHeaderData = {
         "That depends on the applications you plan to use and the size of the site. Cloud Gateways combine routing with UniFi applications, while CloudKeys and NVRs host applications on a dedicated device. Our recommendation follows a review of your device and user numbers.",
     },
     {
-      question: "Do UniFi cameras need a licence?",
+      question: "Do UniFi cameras need a license?",
       answer:
         "UniFi Protect has no licensing fees. Recordings stay on the local console or NVR, so the drives installed decide how much footage you can keep.",
     },

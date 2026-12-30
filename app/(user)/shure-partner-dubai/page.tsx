@@ -1,15 +1,14 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/ShurePartnerDubai/Index";
-import { seo, pageData } from "@/app/components/ShurePartnerDubai/data";
-import { brandPartnerMetadata, brandPartnerJsonLd } from "@/app/components/common/BrandPartner/seo";
+import { shurePartnerMetadata, shurePartnerJsonLd } from "@/app/components/ShurePartnerDubai/seo";
 
-export const metadata: Metadata = brandPartnerMetadata(seo);
+// Head tags and JSON-LD live in the page's SEO file (ShurePartnerDubai/seo.ts).
+export const generateMetadata = shurePartnerMetadata;
 
 const page = () => (
-  <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: brandPartnerJsonLd(seo, pageData.faqHeaderData.faqData) }} />
-    <Index />
-  </>
+    <>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: shurePartnerJsonLd() }} />
+        <Index />
+    </>
 );
 
 export default page;

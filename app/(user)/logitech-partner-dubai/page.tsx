@@ -1,32 +1,14 @@
-import type { Metadata } from "next";
-import Index from "../../components/LogitechMeetingRoomDevices/Index";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/LogitechMeetingRoomDevices/data";
+import Index from "@/app/components/LogitechMeetingRoomDevices/Index";
+import { logitechPartnerMetadata, logitechPartnerJsonLd } from "@/app/components/LogitechMeetingRoomDevices/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/logitech-partner-dubai") },
-  title: "Logitech Partner Dubai | Logitech Meeting Room Devices | GS IT",
-  description:
-    "GS IT is a Logitech Partner in Dubai. We supply, install and configure Logitech meeting room devices for businesses across the UAE.",
-};
+// Head tags and JSON-LD live in the page's SEO file (LogitechMeetingRoomDevices/seo.ts).
+export const generateMetadata = logitechPartnerMetadata;
 
-const page = async () => {
-  return (
+const page = () => (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd(
-            "/logitech-partner-dubai",
-            faqHeaderData.faqData,
-          ),
-        }}
-      />
-      <Index />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: logitechPartnerJsonLd() }} />
+        <Index />
     </>
-  );
-};
+);
 
 export default page;

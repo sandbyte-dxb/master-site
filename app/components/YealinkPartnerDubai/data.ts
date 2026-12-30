@@ -5,6 +5,8 @@ const IMG = "/assets/images/yealink-partner-dubai";
 const DEMO_URL = "/yealink-product-demo";
 const CONTACT_URL = "/contact-it-services-dubai";
 
+// Visible content only: head tags and schema are in ./seo.ts
+
 export const bannerData = {
   badge: yealinkBadge,
   tag: "Authorized Yealink reseller in Dubai",
@@ -12,10 +14,13 @@ export const bannerData = {
   highlightLast: 3,
   description:
     "One partner. Every Yealink space. GS IT is a Yealink Gold Video Conferencing Partner bringing video rooms and desk calling together for organizations across the UAE, with one team that owns the result long after go-live.",
+  // The two banners are different photos, so each has its own alt; the share image uses the mobile one
   backgroundImage: `${IMG}/banner.jpeg`,
+  backgroundImageAlt: "Yealink video desk phone on an office desk",
   mobbanner: `${IMG}/banner.webp`,
+  mobbannerAlt: "Meeting room with a Yealink display, camera and touch console",
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -62,7 +67,7 @@ export const overviewData = {
 
 export const rangeData = {
   tag: "The Yealink range we supply",
-  heading: "Four Yealink Families,\nMatched to Each Space",
+  heading: "Yealink Products Matched to Each Space",
   highlightLast: 4,
   subhead: "Most offices use all four: video in the rooms, control and sharing around them, and headsets and phones at the desks.",
   data: [
@@ -201,7 +206,7 @@ export const whyData = {
   ],
   stats: [
     { value: "98%", text: "of clients return after their first project" },
-    { value: "10 min", text: "remote response on critical issues under an AMC" },
+    { value: "0–10 min", text: "Remote response on all priorities" },
     { value: `${portfolioData.employees}+`, text: "in-house specialists in IT, AV, ELV and security" },
   ],
 };

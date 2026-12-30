@@ -13,22 +13,19 @@ import { MX_STORE, DCS_STORE, IFP_STORE, VC_STORE } from "@/app/components/Maxhu
 const IMG = "/assets/images/maxhub/partner";
 const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  title: "Authorized MAXHUB Partner in Dubai | GS IT",
-  description: "",
-  image: `${IMG}/maxhub-partner-hero.webp`,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData: FeatureItem = {
   badge: { label: "Authorized Partner", alt: "Authorized MAXHUB Partner", mark: { text: "MAX", accent: "HUB" } },
   tag: "Authorized MAXHUB Partner",
-  heading: "MAXHUB Collaboration Tech\n for Workplaces & Classrooms",
+  heading: "MAXHUB Partner in Dubai\n for Workplaces & Classrooms",
   highlightLast: 4,
   description: "GS IT is an Authorized MAXHUB Partner in Dubai delivering end-to-end supply, site installation, and system configuration across corporate and academic environments throughout the UAE.",
-  backgroundImage: `${IMG}/maxhub-partner-hero-wide.webp`, // photo on the right of a wide canvas, so large screens are not zoomed in
+  backgroundImage: `${IMG}/maxhub-partner-hero-wide.webp`,
+  backgroundImageAlt: "Teacher and students using a MAXHUB interactive display in a classroom", // photo on the right of a wide canvas, so large screens are not zoomed in
   mobbanner: `${IMG}/mob-maxhub-partner-hero.webp`,
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#products" },
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#products", hideUrl: true },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -97,7 +94,7 @@ export const rangeData: ProductRangeData = {
         { name: "XCore Kit Pro", image: `${IMG}/maxhub-xcore-kit-pro-card.webp`, alt: "MAXHUB XCore Kit Pro mini PC and touch console", text: "Brings a Windows mini PC and touch console to Teams Rooms with two screens.", room: "Medium & large rooms", caps: ["Core i5", "Dual display"], href: `${VC_STORE}/xcore-kit-pro` },
         { name: "XT20-VB Kit", image: `${IMG}/maxhub-xt20-vb-kit-card.webp`, alt: "MAXHUB XT20-VB kit with video bar, mini PC and console", text: "Pairs a Windows mini PC and touch console with the XBar U50.", room: "Small & medium rooms", caps: ["100 MP", "12 mics"], href: `${VC_STORE}/xt20-vb-kit` },
         { name: "XT20-PS Kit", image: `${IMG}/maxhub-xt20-ps-kit-card.webp`, alt: "MAXHUB XT20-PS kit with PTZ camera, mini PC and console", text: "Adds the UC P30 PTZ camera to a Windows Teams Rooms kit.", room: "Medium & large rooms", caps: ["4K PTZ", "12x zoom"], href: `${VC_STORE}/xt20-ps-kit` },
-        { name: "UC P30", image: `${IMG}/maxhub-uc-p30-card.webp`, alt: "MAXHUB UC P30 PTZ camera", text: "A 4K PTZ camera with motorised pan and tilt and 12x optical zoom, powered over PoE+.", room: "", caps: ["4K", "12x optical zoom", "PoE+"], href: `${VC_STORE}/uc-p30` },
+        { name: "UC P30", image: `${IMG}/maxhub-uc-p30-card.webp`, alt: "MAXHUB UC P30 PTZ camera", text: "A 4K PTZ camera with motorized pan and tilt and 12x optical zoom, powered over PoE+.", room: "", caps: ["4K", "12x optical zoom", "PoE+"], href: `${VC_STORE}/uc-p30` },
         { name: "TCP33T Console", image: `${IMG}/maxhub-tcp33t-universal-console-card.webp`, alt: "MAXHUB Universal Console TCP33T", text: "Controls Teams Rooms meetings on Surface Hub 3 and XBoard.", room: "Meeting rooms", caps: ["11.6-inch", "PoE", "USB-C"], href: `${VC_STORE}/tcp33t-universal-console` },
       ],
     },
@@ -204,8 +201,8 @@ export const servicesData: FeatureGridData = {
 
 export const procedureData: ProcedureDataType = {
   tag: "Project steps",
-  heading: "Five Steps\n to a Ready Room",
-  highlightLast: 4,
+  heading: "From First Call to a Ready Room",
+  highlightLast: 3,
   subhead: "We manage the entire rollout in a clear sequence, so your rooms are configured, tested, and ready to use on schedule.",
   data: [
     { title: "Site Survey", text: "We measure each space and note power, network and mounting points." },
@@ -240,7 +237,7 @@ export const whyData: KpiTrustData = {
   ],
   trust: [
     { value: "98%", label: "client retention rate" },
-    { value: "10 min", label: "critical remote response time on AMC plans" },
+    { value: "0–10 min", label: "Remote response on all priorities" },
     { value: "150+", label: "specialists across IT, AV and security" },
   ],
 };

@@ -11,15 +11,7 @@ import type { ChecklistData } from "./Sections/FeatureChecklist";
 const IMG = "/assets/images/qnap-partner-dubai";
 const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  // Handoff note: "Authorized QNAP Dealer" is an authorization claim. Keep it only if QNAP or its UAE distributor
-  // has authorized GS IT; otherwise use "QNAP Partner in Dubai | QNAP NAS Dealer | GS IT".
-  title: "QNAP Partner in Dubai | Authorized QNAP Dealer | GS IT",
-  description:
-    `QNAP partner in Dubai for NAS and cloud storage. GS IT supplies, installs and supports QNAP for ${portfolioFormatted.clients}+ UAE clients. Talk to a storage specialist today.`,
-  image: `${IMG}/qnap-nas-hero-banner.webp`,
-  imageAlt: "QNAP NAS units for business storage in Dubai",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData: FeatureItem = { 
   tag: "QNAP partner in Dubai",
@@ -28,9 +20,10 @@ export const bannerData: FeatureItem = {
   description:
     "GS IT is a QNAP partner in Dubai, supplying and installing QNAP NAS and cloud storage for businesses across the UAE. You get a model sized to your data, backup and snapshots set up from day one, and one team accountable after go-live.",
   backgroundImage: `${IMG}/qnap-nas-hero-wide.webp`,
+  backgroundImageAlt: "QNAP NAS storage units",
   mobbanner: `${IMG}/mob-qnap-nas-hero.webp`,
   buttons: [
-    { text: "Explore QNAP range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
+    { text: "Explore QNAP range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Talk to a storage specialist", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
 };
@@ -63,7 +56,7 @@ export const whyQnapData: WhyCardsData = {
     {
       icon: "Coins",
       title: "Value for money",
-      text: "Backup, sync, virtualisation and remote access apps come with the NAS at no extra licence cost.",
+      text: "Backup, sync, virtualization and remote access apps come with the NAS at no extra license cost.",
       outcome: "More storage per dirham spent.",
     },
   ],
@@ -85,7 +78,7 @@ export const rangeData: FamilyGroupsData = {
       image: `${IMG}/qnap-network-attached-storage.webp`,
       alt: "QNAP 2-bay and 4-bay network attached storage units",
       title: "QNAP Network Attached Storage",
-      lead: "Central file storage for your team, with RAID, snapshots and user permissions. Sized from small office to data centre.",
+      lead: "Central file storage for your team, with RAID, snapshots and user permissions. Sized from small office to data center.",
       categories: [
         { title: "Small office and creators", text: "Desktop 2 to 4-bay units for shared files and backup." },
         { title: "Business storage", text: "Tower and rackmount NAS on QTS or QuTS hero, with 2.5GbE and 10GbE options." },
@@ -126,7 +119,7 @@ export const servicesData: ServiceStepsData = {
     {
       title: "Backup and recovery",
       text: "Snapshots, Hybrid Backup Sync and offsite or cloud copies, tested before handover as part of your disaster recovery plan.",
-      links: [{ text: "disaster recovery plan", href: "/disaster-recovery-solutions" }],
+      links: [{ text: "disaster recovery plan", href: "/business-continuity-disaster-recovery-dubai" }],
     },
     { title: "Migration", text: "Data moved from your old NAS or file server with permissions kept in place." },
     {
@@ -164,7 +157,7 @@ export const whyGsitData: WhyDataType = {
     { value: `${portfolioData.employees}+`, title: "In-house specialists" },
     { value: "98%", title: "Client retention" },
     { value: `${portfolioData.google_score}/5`, title: "Google rating" },
-    { value: "10 minutes", title: "Remote critical response for AMC clients" },
+    { value: "0–10 min", title: "Remote response on all priorities" },
   ],
 };
 
@@ -201,7 +194,7 @@ export const faqHeaderData = {
     {
       question: "Do you offer maintenance for QNAP storage?",
       answer:
-        "Yes. Under a GS IT AMC we monitor NAS and drive health, apply firmware and app updates, check backup jobs and respond to faults. AMC clients get a 10-minute remote critical response. QNAP hardware also carries the manufacturer's warranty for its standard period.",
+        "Yes. Under a GS IT AMC we monitor NAS and drive health, apply firmware and app updates, check backup jobs and respond to faults. AMC clients get a 0–10 minute remote response on all priorities. QNAP hardware also carries the manufacturer's warranty for its standard period.",
     },
   ],
 };

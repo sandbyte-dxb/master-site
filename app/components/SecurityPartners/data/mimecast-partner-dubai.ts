@@ -1,19 +1,14 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { enquiryHref as enq } from "@/app/components/common/Sections/enquiry";
-import type { SecurityPartnerData } from "../types";
+import type { SecurityPartnerContent } from "../types";
 
 const img = (file: string) => `/assets/images/security-partners/${file}`;
 
 // Generated from the security partner pages handoff: pages/mimecast-partner-dubai.html
-export const mimecastPartnerDubai: SecurityPartnerData = {
+// Visible content only: head tags and schema are in ../seo/mimecast-partner-dubai.seo.ts
+export const mimecastPartnerDubai: SecurityPartnerContent = {
   slug: "mimecast-partner-dubai",
   heroStyle: "light",
-  seo: {
-    title: "Mimecast Partner in Dubai | Email Security | GS IT",
-    description: "GS IT is a Mimecast partner in Dubai, supplying and managing Mimecast email security, archiving and awareness training for UAE businesses. Get a quote.",
-    image: img("mimecast/mimecast-hero.webp"),
-    imageAlt: "Employee working securely at her desk in a Dubai office",
-  },
   bannerData: {
     crumbs: [
       { label: "Cyber Security", href: "/cyber-security-solutions-dubai" },
@@ -24,10 +19,11 @@ export const mimecastPartnerDubai: SecurityPartnerData = {
     highlightLast: 6,
     description: "GS IT is a Mimecast partner in Dubai, supplying Mimecast email and collaboration security across the UAE. We set it up alongside Microsoft 365 or Google Workspace, tune it to your mail flow and manage it day to day, so phishing and impersonation stop before they reach your people.",
     backgroundImage: img("mimecast/mimecast-hero.webp"),
+    backgroundImageAlt: "Employee checking email at a desk with the Dubai skyline behind",
     mobbanner: img("mimecast/mimecast-hero.webp"),
     buttons: [
-      { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-      { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }) },
+      { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+      { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }), hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "delivering IT in the UAE" },
@@ -175,7 +171,7 @@ export const mimecastPartnerDubai: SecurityPartnerData = {
       {
         icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/>",
         title: "Core email protection",
-        text: "Phishing, malware, URL and attachment protection and impersonation defence for every mailbox.",
+        text: "Phishing, malware, URL and attachment protection and impersonation defense for every mailbox.",
       },
       {
         icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/><path d=\"M9 12l2 2 4-4\"/>",
@@ -189,14 +185,14 @@ export const mimecastPartnerDubai: SecurityPartnerData = {
       },
     ],
     button: {
-      text: "Get a licence quote",
+      text: "Get a license quote",
       icon: "ArrowRight",
       bgButton: "bg-primary",
       dark: true,
       href: enq("new", { src: "Licensing: Get a licence quote" }),
     },
     secondaryButton: {
-      text: "Renew a licence",
+      text: "Renew a license",
       icon: "",
       bgButton: "bg-white",
       dark: false,
@@ -207,17 +203,17 @@ export const mimecastPartnerDubai: SecurityPartnerData = {
     tag: "What GS IT delivers",
     heading: "From first assessment\n to support after go-live",
     highlightLast: 4,
-    subhead: "Security tools only protect you when they are set up and looked after properly. We handle the licence, the setup and the day-to-day.",
+    subhead: "Security tools only protect you when they are set up and looked after properly. We handle the license, the setup and the day-to-day.",
     data: [
       {
         icon: "Search",
         title: "Assessment and sizing",
-        description: "We review your environment, users and risks, then recommend the Mimecast products and licence level that fit, nothing more.",
+        description: "We review your environment, users and risks, then recommend the Mimecast products and license level that fit, nothing more.",
       },
       {
         icon: "Package",
         title: "Licensing and supply",
-        description: "Genuine Mimecast licences registered to your organisation, with every renewal date tracked.",
+        description: "Genuine Mimecast licenses registered to your organization, with every renewal date tracked.",
       },
       {
         icon: "Wrench",
@@ -245,9 +241,9 @@ export const mimecastPartnerDubai: SecurityPartnerData = {
     data: [
       { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
       {
-        value: "10 min",
-        title: "Critical response on AMC",
-        text: "Remote response time on critical issues for clients on a GS IT AMC contract.",
+        value: "0–10 min",
+        title: "Remote response on all priorities",
+        text: "Remote response time for clients on a GS IT AMC contract.",
       },
       {
         value: `${portfolioData.employees}+`,
@@ -263,7 +259,7 @@ export const mimecastPartnerDubai: SecurityPartnerData = {
     faqData: [
       {
         question: "Is GS IT a Mimecast partner in Dubai?",
-        answer: "Yes. GS IT is a Mimecast partner in Dubai. We supply Mimecast licences, set up and tune the service around your mail flow, and manage it day to day for organisations across the UAE that use Microsoft 365, Google Workspace or Exchange.",
+        answer: "Yes. GS IT is a Mimecast partner in Dubai. We supply Mimecast licenses, set up and tune the service around your mail flow, and manage it day to day for organizations across the UAE that use Microsoft 365, Google Workspace or Exchange.",
       },
       {
         question: "Does Mimecast work with Microsoft 365?",
@@ -271,11 +267,11 @@ export const mimecastPartnerDubai: SecurityPartnerData = {
       },
       {
         question: "Cloud Gateway or Cloud Integrated: which should we choose?",
-        answer: "Cloud Gateway suits organisations that want full control of mail flow, continuity and archiving. Cloud Integrated suits Microsoft 365 users who want fast deployment without changing MX records. We recommend one after reviewing your current mail flow, compliance needs and goals.",
+        answer: "Cloud Gateway suits organizations that want full control of mail flow, continuity and archiving. Cloud Integrated suits Microsoft 365 users who want fast deployment without changing MX records. We recommend one after reviewing your current mail flow, compliance needs and goals.",
       },
       {
         question: "What is DMARC and do we need it?",
-        answer: "DMARC tells receiving mail servers how to treat email that claims to come from your domain but does not. It stops attackers spoofing your domain. Most organisations should have it, and DMARC Analyzer makes it safe to enforce without blocking legitimate mail.",
+        answer: "DMARC tells receiving mail servers how to treat email that claims to come from your domain but does not. It stops attackers spoofing your domain. Most organizations should have it, and DMARC Analyzer makes it safe to enforce without blocking legitimate mail.",
       },
       {
         question: "Can Mimecast archive our email for compliance?",
@@ -293,8 +289,8 @@ export const mimecastPartnerDubai: SecurityPartnerData = {
     highlightLast: 4,
     steps: [
       "Tell us your users, devices and what you need to protect.",
-      "We review your environment and recommend the right Mimecast products and licences.",
-      "You get a clear proposal with scope, licences, timeline and quote.",
+      "We review your environment and recommend the right Mimecast products and licenses.",
+      "You get a clear proposal with scope, licenses, timeline and quote.",
     ],
     glance: {
       strong: "Mimecast partner in Dubai",
@@ -304,17 +300,17 @@ export const mimecastPartnerDubai: SecurityPartnerData = {
     tabs: [
       {
         value: "new",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Mimecast quote",
-        pickName: "New licences",
+        pickName: "New licenses",
         doneName: "Mimecast quote",
       },
       {
         value: "renewal",
         label: "Renewal",
-        title: "Renew your Mimecast licence",
+        title: "Renew your Mimecast license",
         pickName: "Renewal",
-        doneName: "licence renewal",
+        doneName: "license renewal",
       },
       {
         value: "upgrade",
@@ -343,7 +339,7 @@ export const mimecastPartnerDubai: SecurityPartnerData = {
           "Collaboration and brand protection",
           "Awareness training",
           "Archiving and compliance",
-          "Licence renewal",
+          "License renewal",
         ],
       },
       {

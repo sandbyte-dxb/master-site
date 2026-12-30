@@ -13,11 +13,7 @@ const IMG = "/assets/images/hp-poly";
 export const PAGE_PATH = "/poly-partner-dubai";
 const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  title: "HP Poly Partner Dubai | Video Conferencing & Phones | GS IT",
-  description: `HP Poly partner in Dubai for Studio video bars, G7500 rooms, Trio and CCX phones. Supplied, installed and supported by GS IT, ${portfolioData.years}+ years in the UAE.`,
-  image: `${IMG}/hp-poly-meeting-room-og.jpg`,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   
@@ -27,9 +23,10 @@ export const bannerData = {
   description:
     "GS IT is an HP Poly partner in Dubai. We supply, install and support HP Poly video bars, modular room systems, conference phones and desk phones for businesses across the UAE. We size each room, demo the system in your own space, and order only once you agree.",
   backgroundImage: `${IMG}/hp-poly-meeting-room-hero.jpeg`,
+  backgroundImageAlt: "HP Poly meeting room with a team on a video call",
   mobbanner: `${IMG}/mob-hp-poly-meeting-room-hero.jpg`,
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -53,7 +50,7 @@ export const overviewData: BentoData = {
       alt: "HP Poly G7500 modular system with camera, microphone and touch controller",
       title: "One range for every room",
       dim: "Huddle space to boardroom",
-      text: ["Standardise each room size on one HP Poly system, so people start a meeting the same way wherever they sit."],
+      text: ["Standardize each room size on one HP Poly system, so people start a meeting the same way wherever they sit."],
     },
     {
       variant: "dark",

@@ -12,26 +12,20 @@ import type { CategoryCardsData } from "@/app/components/ClevertouchPartnerDubai
 const IMG = "/assets/images/onescreen";
 const CATEGORY = "/onescreen-interactive-display-products";
 
-export const seo = {
-  title: "OneScreen Partner in Dubai & the UAE | GS IT",
-  description:
-    "GS IT is a OneScreen partner in Dubai, supplying and installing OneScreen touchscreens and LED video walls for schools and businesses in the UAE.",
-  image: `${IMG}/teacher-solving-an-equation-on-a-onescreen-touchscreen-in-a-clas.jpg`,
-  // Share image: no mobile banner, so the desktop banner (1853 × 849)
-  ogImage: `${IMG}/teacher-solving-an-equation-on-a-onescreen-touchscreen-in-a-clas.jpg`,
-  ogAlt: "Teacher solving an equation on a OneScreen touchscreen in a classroom",
-};
+// Visible content only: head tags and schema are in ./seo.ts
+const HERO = `${IMG}/teacher-solving-an-equation-on-a-onescreen-touchscreen-in-a-clas.jpg`; // 1853 × 849, also the share image
+const HERO_ALT = "Teacher solving an equation on a OneScreen touchscreen in a classroom";
 
 export const bannerData: FeatureItem = {
   tag: "OneScreen partner in Dubai",
-  heading: "OneScreen in the UAE\n Supply, Setup & Support",
-  highlightLast: 3,
+  heading: "OneScreen Partner in Dubai & the UAE\n Supply, Setup & Support",
+  highlightLast: 4,
   description:
     "Lessons and meetings flow better when the display screen works the way people expect. As a OneScreen partner in Dubai, GS IT supplies and fits the OneScreen model that suits your rooms, anywhere in the UAE.",
-  backgroundImage: seo.image,
-  backgroundImageAlt: seo.ogAlt,
-  mobbanner: seo.image,
-  mobbannerAlt: seo.ogAlt,
+  backgroundImage: HERO,
+  backgroundImageAlt: HERO_ALT,
+  mobbanner: HERO,
+  mobbannerAlt: HERO_ALT,
   buttons: [
     { text: "Book a free consultation", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#enquiry", hideUrl: true },
     { text: "View the range", icon: "", bgButton: "bg-white", dark: false, href: "#range", hideUrl: true },

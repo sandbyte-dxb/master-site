@@ -15,13 +15,7 @@ const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg
 
 const BANNER = img("fortinet-hero-banner.webp");
 
-export const seo = {
-  title: "Fortinet Partner in Dubai | Authorized Fortinet Dealer | GS IT",
-  description: "GS IT is a Fortinet partner in Dubai for FortiGate, FortiSwitch, FortiAP and security subscriptions, with design, deployment and support.",
-  ogTitle: "Fortinet Partner in Dubai | GS IT",
-  ogDescription: "FortiGate firewalls, FortiSwitch, FortiAP and Fortinet security from GS IT, a Fortinet partner in Dubai, with design, deployment and support across the UAE.",
-  image: BANNER,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: { logo: "/assets/images/fortinet/fortinet-authorized-partner.jpg", alt: "Fortinet Authorized Partner", wide: true },
@@ -30,10 +24,11 @@ export const bannerData = {
   highlightLast: 7,
   description: "GS IT is a Fortinet Authorized Partner, supplying genuine FortiGate firewalls, FortiSwitch, FortiAP and Fortinet security subscriptions across the UAE. We size them to your traffic, configure them to your policies and keep the licenses current, so your protection never lapses quietly.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "White shield with the Fortinet logo, Fortinet partner in Dubai",
   mobbanner: img("mob-fortinet-hero-banner.webp"),
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-    outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })),
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { ...outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })), hideUrl: true },
   ],
   points: [
     { value: `${portfolioData.years}+ years`, desc: "delivering IT in the UAE" },
@@ -300,7 +295,7 @@ export const whyData = {
   subhead: "Your firewall protects your servers, cloud, cameras, meeting rooms and users. We support all of it, so a security issue has one owner instead of a chain of vendors.",
   data: [
     { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
-    { value: "10 min", title: "Critical remote response on AMC", text: "Remote response time on critical issues for clients on a GS IT AMC contract." },
+    { value: "0–10 min", title: "Remote response on all priorities", text: "Remote response time for clients on a GS IT AMC contract." },
     { value: `${portfolioData.employees}+`, title: "Specialists in-house", text: "Security, network, cloud and AV teams under one roof." },
   ],
 };
