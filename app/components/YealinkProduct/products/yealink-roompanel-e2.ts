@@ -8,7 +8,7 @@ const DATASHEET = "https://support.yealink.com/document-detail/695d160c6a944f3aa
 export const roompanelE2: YealinkProductData = {
   slug: "yealink-roompanel-e2",
   seo: {
-    title: "Yealink RoomPanel E2 Room Booking Panel Dubai | 8-inch Scheduling Display | GS IT",
+    title: "Yealink RoomPanel E2 | Room Booking Panel in Dubai | GS IT",
     description: "Yealink RoomPanel E2 in Dubai from GS IT. An 8-inch Android 13 panel to book, check in and release meeting rooms, with RGB LED status bars.",
   },
   name: "Yealink RoomPanel E2",

@@ -5,7 +5,7 @@ import { consoleCrumbs, heroButtons } from "../../shared";
 export const ctp25: YealinkProductData = {
   slug: "yealink-ctp25",
   seo: {
-    title: "Yealink CTP25 Touch Console Dubai | 10.1-inch MeetingBar Console | GS IT",
+    title: "Yealink CTP25 | MeetingBar Touch Console in Dubai | GS IT",
     description: "Yealink CTP25 in Dubai from GS IT. A 10.1-inch touch console for MeetingBar A25, A40 and A50 with one-touch join and 4K content sharing.",
   },
   name: "Yealink CTP25",

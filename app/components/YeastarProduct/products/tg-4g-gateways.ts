@@ -107,9 +107,9 @@ const specColumns = (m: Model): SpecGroup[][] => [
 export const tg4gGateways: YeastarProductData = {
   slug: "tg-4g-gateways",
   seo: {
-    title: "Yeastar TG 4G Gateways | GS IT",
+    title: "Yeastar TG 4G VoIP Gateways in Dubai | GS IT",
     description:
-      "Yeastar TG200, TG400, TG800 and TG1600 VoIP 4G gateways that link IP phone systems to 4G LTE networks for calls, SMS and landline backup. GS IT supplies, installs and supports the range.",
+      "Yeastar TG 4G gateways in Dubai link IP phone systems to 4G LTE for calls, SMS and landline backup. TG200 to TG1600, supplied by GS IT.",
   },
   name: "Yeastar TG 4G Gateways",
   image: `${IMG}/tg200.webp`,

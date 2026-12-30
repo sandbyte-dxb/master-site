@@ -144,7 +144,7 @@ export const sp92: YealinkProductData = {
     faqData: [
       {
         question: "Who is the SP92 for?",
-        answer: "One person or a small group taking calls from a laptop or phone, at the desk, in a huddle room or while travelling. Its pickup range is up to 4 m.",
+        answer: "One person or a small group taking calls from a laptop or phone, at the desk, in a huddle room or while traveling. Its pickup range is up to 4 m.",
       },
       {
         question: "What is the battery life of the SP92?",

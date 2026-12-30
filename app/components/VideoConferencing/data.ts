@@ -295,6 +295,7 @@ export const smarterEquipmentData = {
   highlightLast: 2,
   subhead:
     "GS IT supplies and installs the full range of hardware that makes a video conferencing system function as intended. Each category below is available individually or as part of a complete conference room audio video solution.",
+  subheadLinks: [{ text: "audio video solution", href: "/audio-video-solutions" }],
   items: [
     {
       image: "/assets/images/video-conf/tech-components/ptz-camers.jpeg",
@@ -1057,6 +1058,10 @@ export const faqHeaderData = {
         "What hardware does GS IT recommend for a small office video conferencing setup?",
       answer:
         "For rooms seating two to four people, an all-in-one video bar from Logitech or Yealink with an integrated camera, speaker and microphone is recommended. It connects directly to the room display and runs from a laptop over USB or as a standalone Teams or Zoom room device.",
+      links: [
+        { text: "Logitech", href: "/logitech-partner-dubai" },
+        { text: "Yealink", href: "/yealink-video-conferencing-systems" },
+      ],
     },
     {
       question:

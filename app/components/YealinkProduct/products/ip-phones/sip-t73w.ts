@@ -6,7 +6,7 @@ export const sipT73w: YealinkProductData = {
   slug: "sip-t73w",
   seo: {
     title: "Yealink SIP-T73W IP Phone Dubai | Wi-Fi Business Phone | GS IT",
-    description: "An all-in-one business phone with a 2.8-inch color screen, 8 LED line keys, 12 SIP accounts, and built-in Wi-Fi 6 and Bluetooth 5.0.",
+    description: "Yealink SIP-T73W IP phone in Dubai from GS IT, with a 2.8-inch color screen, 12 SIP accounts and built-in Wi-Fi 6 and Bluetooth 5.0.",
   },
   name: "Yealink SIP-T73W",
   image: "/assets/images/yealink/ip-phones/sip-t73w/gallery-1.webp",

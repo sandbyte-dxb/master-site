@@ -16,6 +16,7 @@ export const heroData = {
   cta: "See open roles",
   ctaHref: "#open-roles",
   image: `${IMG}/banner.webp`,
+  mobileImage: `${IMG}/mob-careers-banner.jpg`, // phones and tablets (below 1024px); also the share image (./seo.ts)
   imageAlt: "GS IT engineers at work in the Dubai office",
 };
 

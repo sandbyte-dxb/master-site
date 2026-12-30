@@ -8,9 +8,9 @@ const DATASHEET = { text: "Download datasheet (PDF)", href: "/assets/datasheets/
 export const linkusWebClient: YeastarProductData = {
   slug: "linkus-web-client",
   seo: {
-    title: "Yeastar Linkus Web Client | GS IT",
+    title: "Yeastar Linkus Web Client | Web Phone in Dubai | GS IT",
     description:
-      "Yeastar Linkus Web Client for Chrome, Edge and Opera, with browser calling, video conferencing, voicemail transcription and call center tools for P-Series phone systems.",
+      "Yeastar Linkus Web Client brings browser calling, video meetings and voicemail transcription to P-Series phone systems. Set up in Dubai by GS IT.",
   },
   name: "Yeastar Linkus Web Client",
   image: `${IMG}/front.webp`,

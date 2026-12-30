@@ -101,16 +101,16 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "2010 to 2019",
-        desc: "SharePoint Server versions"
+        value: "Seamless",
+        desc: "SharePoint migration"
       },
       {
-        value: "July 2026",
-        desc: "end of support for 2016 and 2019"
+        value: "Minimal Downtime",
+        desc: "Uninterrupted business"
       },
       {
-        value: "Permissions",
-        desc: "mapped and checked"
+        value: "Future-Ready",
+        desc: "Modern digital workplace"
       }
     ]
   },

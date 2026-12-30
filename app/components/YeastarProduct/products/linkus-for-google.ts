@@ -8,9 +8,9 @@ const DATASHEET = { text: "Download datasheet (PDF)", href: "/assets/datasheets/
 export const linkusForGoogle: YeastarProductData = {
   slug: "linkus-for-google",
   seo: {
-    title: "Yeastar Linkus for Google | GS IT",
+    title: "Yeastar Linkus for Google Chrome | GS IT Dubai",
     description:
-      "Yeastar Linkus for Google, a free Chrome extension with incoming call pop-ups, click-to-call, function keys and presence controls for Linkus Web and Desktop Client users.",
+      "Yeastar Linkus for Google is a free Chrome extension with call pop-ups, click-to-call and presence controls. Set up in Dubai by GS IT.",
   },
   name: "Yeastar Linkus for Google",
   image: `${IMG}/front.webp`,

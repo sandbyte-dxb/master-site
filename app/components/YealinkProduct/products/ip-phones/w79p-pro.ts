@@ -195,7 +195,7 @@ export const w79pPro: YealinkProductData = {
             },
             { label: "Three LED indicators on W70B", value: "1 x Registration LED; 1 x Network Status LED; 1 x Power Indicator LED" },
             { label: "External Yealink AC adapter", value: "AC 100-240 V Input and DC 5 V/600 mA Output" },
-            { label: "Color", value: "Handset: Black;- Base: Classic Grey" },
+            { label: "Color", value: "Handset: Black;- Base: Classic Gray" },
             { label: "Handset size", value: "160 mm x 55.3 mm x 22 mm" },
             { label: "Base station size", value: "130 mm x 100 mm x 25.1 mm" },
             { label: "Operating humidity", value: "10-95%" },

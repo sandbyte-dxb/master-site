@@ -6,7 +6,7 @@ export const meetingbarA50Zoom: YealinkProductData = {
   slug: "yealink-meetingbar-a50-zoom",
   seo: {
     title: "Yealink MeetingBar A50 for Zoom Rooms Dubai | GS IT",
-    description: "An all-in-one video bar with a triple 50 MP camera, 16-mic array and four stereo speakers, running Zoom Rooms natively in medium to large rooms.",
+    description: "Yealink MeetingBar A50 for Zoom Rooms in Dubai from GS IT. A triple 50 MP camera, 16-mic array and four speakers for medium to large rooms.",
   },
   name: "Yealink MeetingBar A50",
   image: "/assets/images/yealink/meetingbar-a50.png",

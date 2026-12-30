@@ -6,7 +6,7 @@ export const mvcs40: YealinkProductData = {
   slug: "yealink-mvcs40",
   seo: {
     title: "Buy Yealink MVC S40 Microsoft Teams Rooms System in Dubai | GS IT",
-    description: "This Microsoft Teams Rooms system centers on the SmartVision 40 camera bar, with dual 48 MP cameras and 6 m voice pickup.",
+    description: "Yealink MVC S40 Microsoft Teams Rooms system in Dubai from GS IT, with the SmartVision 40 camera bar for small to medium rooms.",
   },
   name: "Yealink MVC S40",
   sku: "MVC S40-C4-000",

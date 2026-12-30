@@ -223,7 +223,7 @@ export const sipT77u: YealinkProductData = {
         {
           title: "Other Physical Features",
           rows: [
-            { label: "Color", value: "Classic Grey" },
+            { label: "Color", value: "Classic Gray" },
             { value: "Wall mountable (optional)" },
             { value: "External Yealink AC adapter (optional): AC 100~240V input and DC 5V/2A output" },
             { label: "USB output current", value: "5V/500mA" },

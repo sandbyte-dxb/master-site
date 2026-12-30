@@ -6,7 +6,7 @@ export const uvc86: YealinkProductData = {
   slug: "yealink-uvc86",
   seo: {
     title: "Yealink UVC86 Dual-Eye 4K Camera Dubai | GS IT",
-    description: "A 4K PTZ camera with a second panoramic lens for AI tracking, 12× optical zoom and a 90° field of view, for medium and large rooms.",
+    description: "Yealink UVC86 in Dubai from GS IT. A dual-eye 4K PTZ camera with 12× optical zoom and AI tracking for medium and large meeting rooms.",
   },
   name: "Yealink UVC86",
   image: "/assets/images/yealink/uvc86.png",

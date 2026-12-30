@@ -7,7 +7,7 @@ const IMG = "/assets/images/yeastar/products/s50";
 export const s50: YeastarProductData = {
   slug: "s50",
   seo: {
-    title: "Yeastar S50 | GS IT",
+    title: "Yeastar S50 IP PBX in Dubai | 50 Users | GS IT",
     description:
       "Yeastar S50 IP PBX for 50 users and 25 concurrent calls, with four module slots and Gigabit Ethernet. Supplied and installed by GS IT.",
   },
@@ -98,7 +98,7 @@ export const s50: YeastarProductData = {
       {
         title: "Front panel",
         image: `${IMG}/front-panel.webp`,
-        alt: "Labelled diagram of the Yeastar S50 front panel",
+        alt: "Labeled diagram of the Yeastar S50 front panel",
         width: 711,
         height: 223,
         plain: true,
@@ -116,7 +116,7 @@ export const s50: YeastarProductData = {
       {
         title: "Rear panel",
         image: `${IMG}/rear-panel.webp`,
-        alt: "Labelled diagram of the Yeastar S50 rear panel",
+        alt: "Labeled diagram of the Yeastar S50 rear panel",
         width: 712,
         height: 175,
         plain: true,
@@ -131,14 +131,14 @@ export const s50: YeastarProductData = {
   },
   plansData: {
     tag: "App Center",
-    heading: "Standard features free,\n licences only for extras",
+    heading: "Standard features free,\n licenses only for extras",
     highlightLast: 4,
-    subhead: "Call routing, IVR and recording need no extra licence. Paid licences apply only to a few specialist apps.",
+    subhead: "Call routing, IVR and recording need no extra license. Paid licenses apply only to a few specialist apps.",
     plans: [
       {
         tag: "Included",
         title: "Built-in Features",
-        sub: "No licence needed on the S50.",
+        sub: "No license needed on the S50.",
         highlight: true,
         items: ["IVR & call routing", "Call recording", "Ring groups & queues", "Conferencing", "Voicemail & fax to email", "Paging & intercom"],
       },
@@ -156,9 +156,9 @@ export const s50: YeastarProductData = {
         ],
       },
       {
-        tag: "Extra licence",
+        tag: "Extra license",
         title: "Licensed Apps",
-        sub: "Each needs its own licence:",
+        sub: "Each needs its own license:",
         items: ["Billing App", "Hotel App", "Linkus Cloud Service"],
       },
     ],

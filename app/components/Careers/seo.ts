@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import shareImageFile from "@/public/assets/images/careers/banner.jpeg";
+import shareImageFile from "@/public/assets/images/careers/mob-careers-banner.jpg";
 import { canonicalUrl, SITE } from "@/app/components/common/site";
 import { heroData } from "./data";
 
@@ -7,14 +7,15 @@ import { heroData } from "./data";
 // careers address and the fallback share image from here; their own SEO comes from the admin.
 
 export const careersUrl = canonicalUrl("/careers");
-// The hero photo as a clean JPEG: banner.webp, shown in the hero, has a stray word on its left edge
+// Fallback share image of the job pages. The hero photo as a clean JPEG: banner.webp, shown in the hero, has a stray word on its left edge
 export const careersShareImage = "/assets/images/careers/banner.jpeg";
 
+// Share image of /careers: the mobile banner.
 // Not bannerShareImage: it opens the file in public/ with sharp, and this page is rendered on every request. On Vercel
 // the page's server function has no public/ folder, so that failed and the page didn't load. The import above reads the
-// real width and height at build time instead. Keep both paths on the same file.
+// real width and height at build time instead. Keep it on the same file as heroData.mobileImage.
 const shareImage = {
-  url: `${SITE}${careersShareImage}`,
+  url: `${SITE}${heroData.mobileImage}`,
   type: "image/jpeg",
   width: shareImageFile.width,
   height: shareImageFile.height,

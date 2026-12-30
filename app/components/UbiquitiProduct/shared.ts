@@ -52,7 +52,7 @@ export const related = (
 export const quals: QualItem[] = [
   { icon: "ShieldCheck", title: "Authorized Ubiquiti Partner" },
   { icon: "RefreshCw", title: "Warranty Claim Handling" },
-  { icon: "Clock", title: "Licence & Warranty Tracking" },
+  { icon: "Clock", title: "License & Warranty Tracking" },
   { icon: "Wrench", title: "Maintenance Contracts" },
 ];
 

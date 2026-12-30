@@ -63,11 +63,11 @@ const Index = () => (
     {/* The featured article is only shown in the card above, not again in the list */}
     <ArticleList data={listData} categories={categories} articles={articles.filter((a) => a !== featuredArticle)} />
 
-    {/* CTA: beige card, specialist photo on the right */}
+    {/* CTA: beige card, specialist photo on the right from 768px, under the text on phones */}
     <section className="pb-82">
       <div className="container">
-        <div className="relative flex flex-col overflow-hidden rounded-2xl bg-[#F9F5F2] lg:min-h-[420px] lg:flex-row lg:items-center">
-          <div className="relative z-[1] p-6 md:p-10 lg:w-[62%] lg:px-10.5 lg:py-[110px]">
+        <div className="relative flex flex-col overflow-hidden rounded-2xl bg-[#F9F5F2] md:flex-row md:items-center lg:min-h-[420px]">
+          <div className="relative z-[1] p-6 md:w-[62%] md:p-10 lg:px-10.5 lg:py-[110px]">
             <SectionTag text={ctaData.tag} />
             <h2 className="mt-4 md:mt-6.5 text-heading text-primary md:whitespace-pre-line">{toTitleCase(ctaData.heading)}</h2>
             <p className="mt-4 2xl:mt-6 text-18 text-paragraph ">{ctaData.description}</p>
@@ -75,16 +75,16 @@ const Index = () => (
               <CustomButton text={ctaData.cta} href={ctaData.ctaHref} dark icon={ARROW} />
             </div>
           </div>
-          <div className="relative aspect-[6/5] w-full lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-[42%]">
+          <div className="relative aspect-[6/5] max-h-[240px] w-full min-[480px]:max-h-[300px] sm:max-h-[340px] md:absolute md:inset-y-0 md:right-0 md:aspect-auto md:max-h-none md:w-[42%]">
             <Image
               src={ctaData.image}
               alt={ctaData.imageAlt}
               fill
-              sizes="(min-width: 1024px) 42vw, 100vw"
-              className="object-cover object-top lg:object-center"
+              sizes="(min-width: 768px) 42vw, 100vw"
+              className="object-cover object-[center_15%] md:object-center"
             />
-            {/* Blend the photo's left edge into the card colour on desktop */}
-            <div className="absolute inset-y-0 left-0 hidden w-1/4 bg-linear-to-r from-[#F9F5F2] to-transparent lg:block" />
+            {/* Blend the photo's left edge into the card colour from 768px */}
+            <div className="absolute inset-y-0 left-0 hidden w-1/4 bg-linear-to-r from-[#F9F5F2] to-transparent md:block" />
           </div>
         </div>
       </div>

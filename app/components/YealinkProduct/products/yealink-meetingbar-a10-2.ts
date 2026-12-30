@@ -6,7 +6,7 @@ export const meetingbarA102: YealinkProductData = {
   slug: "yealink-meetingbar-a10-2",
   seo: {
     title: "Yealink MeetingBar A10 Dubai | Small Room Video Bar | GS IT",
-    description: "Yealink MeetingBar A10: all-in-one video bar for small rooms with a 4K camera, 8-mic array and native Teams or Zoom. In stock in Dubai from GS IT, a Yealink Gold partner.",
+    description: "Yealink MeetingBar A10 in Dubai from GS IT, a Yealink Gold partner. A small room video bar with 4K camera, 8-mic array and native Teams or Zoom.",
   },
   name: "Yealink MeetingBar A10",
   image: "/assets/images/yealink/products/yealink-meetingbar-a10-2/gallery-1.png",

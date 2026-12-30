@@ -8,9 +8,9 @@ const DATASHEET = { text: "Download datasheet (PDF)", href: "/assets/datasheets/
 export const p570: YeastarProductData = {
   slug: "p570",
   seo: {
-    title: "Yeastar P570 | GS IT",
+    title: "Yeastar P570 IP PBX in Dubai | 300 to 500 Users | GS IT",
     description:
-      "Yeastar P570 IP PBX appliance for 300 users, expandable to 500 with two D30 modules, with two expansion slots for analog, BRI, 4G and E1/T1/J1 connections. Supplied and installed by GS IT.",
+      "Yeastar P570 IP PBX for 300 users, expandable to 500 with two D30 modules, plus two expansion slots. Supplied and installed in Dubai by GS IT.",
   },
   name: "Yeastar P570",
   image: `${IMG}/front.webp`,

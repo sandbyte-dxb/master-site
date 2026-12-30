@@ -14,7 +14,7 @@ import { testimonialsData, TrustedbyData } from "@/app/components/common/data";
 import { bannerData, faqHeaderData, CompetitorData, ctaEnquiryData, AvProfessionalSolutionsData, TechnologyAlliancesData, partnersHeaderData, certificationsData, workData, solutionstitleData, OverviewData } from "./data";
 const Index = () => (
   <>
-     <BannerMain bannerData={bannerData} useMobbannerAlt mobileImageHeight={340} classpointdes="lg:w-[200px] xl:w-[219px]"  descstyle="max-w-[56ch]" padding={'pt-[292px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[114px]'}/>
+     <BannerMain bannerData={bannerData} mobileImageHeight={340} mobileImagePosition="center 15%" classpointdes="lg:w-[200px] xl:w-[219px]"  descstyle="max-w-[56ch]" padding={'pt-[292px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[114px]'}/>
     <TrustedBy TrustedbyData={TrustedbyData} />
     <Understanding data={OverviewData} variant={'subtitle'} subtitleClass='max-w-[140ch]' />
     <AvProfessionalSolutions data={AvProfessionalSolutionsData} variant={'subtitle'} />

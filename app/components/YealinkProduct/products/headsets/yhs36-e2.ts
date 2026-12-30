@@ -103,7 +103,7 @@ export const yhs36E2: YealinkProductData = {
             { label: "Frequency response", value: "100 Hz to 14 kHz" },
             { label: "Bandwidth", value: "wideband" },
             { label: "Sensitivity", value: "-44.0 dB re 1 V/Pa" },
-            { value: "Noise-cancelling microphone" },
+            { value: "Noise-canceling microphone" },
           ],
         },
       ],

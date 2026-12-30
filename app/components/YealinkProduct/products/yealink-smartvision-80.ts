@@ -6,7 +6,7 @@ export const smartvision80: YealinkProductData = {
   slug: "yealink-smartvision-80",
   seo: {
     title: "Yealink SmartVision 80 Dubai | 4-Lens PTZ Camera | GS IT",
-    description: "A four-lens AI camera with PTZ tracking for large rooms, with 20× optical zoom, adaptive framing and automatic lens covers.",
+    description: "Yealink SmartVision 80 in Dubai from GS IT. A four-lens AI camera with PTZ tracking and 20× optical zoom for large meeting rooms.",
   },
   name: "Yealink SmartVision 80",
   image: "/assets/images/yealink/smartvision-80.png",

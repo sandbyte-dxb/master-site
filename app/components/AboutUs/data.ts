@@ -31,7 +31,7 @@ export const aboutIntroData = {
   // The first 12 keep the design's order; the rest follow, and the collage scrolls up through all of them.
   team: (() => {
     const first = [5, 6, 4, 7, 3, 8, 9, 2, 10, 1, 12, 11];
-    const rest = Array.from({ length: 114 }, (_, i) => i + 1).filter((n) => !first.includes(n));
+    const rest = Array.from({ length: 117 }, (_, i) => i + 1).filter((n) => !first.includes(n));
     return [...first, ...rest].map((n) => `/assets/images/about/employees/employee-${String(n).padStart(3, "0")}.png`);
   })(),
 };

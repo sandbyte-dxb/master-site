@@ -7,9 +7,10 @@ export const bannerData = {
   highlightLast: 3,
   description: "GS IT delivers advanced AV solutions in Dubai and the UAE designed for modern workspaces, meeting rooms, learning environments, and enterprise communication.",
  bannercta:"Total Ownership from Design to Delivery",
-  backgroundImage: "/assets/images/avsolution/banner1.jpeg", 
-  mobbanner: "/assets/images/avsolution/mobbanner4.jpeg", 
-  mobbannerAlt: "Video conference room with dual displays, ceiling camera, table microphones and touch control panels",
+  backgroundImage: "/assets/images/avsolution/audio-video-solutions-boardroom-banner.jpg",
+  mobbanner: "/assets/images/avsolution/mob-audio-video-solutions-boardroom-banner.jpg",
+  // One alt for every screen; also the share image alt
+  backgroundImageAlt: "Boardroom with a large wall display, conference cameras and a touch control panel on a long white table",
    points:[
    { value: `${portfolioData.years}+`, desc:"Years in UAE",icon:""},
    { value:`500+`, desc:"AV projects completed",icon:""},
