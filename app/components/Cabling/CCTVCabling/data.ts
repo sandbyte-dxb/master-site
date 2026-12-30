@@ -34,7 +34,7 @@ export const cctvCablingAssets = {
 const arrowIcon = "/assets/images/icons/fullarrow.svg";
 
 const links = {
-  cctvInstallation: "/cctv-installation-and-maintenance",
+  cctvInstallation: "/cctv-solutions",
   siraApproval: "/sira-approved-cctv-company-dubai",
   cctvAmc: "/cctv-amc-services-dubai",
   structuredCabling: "/structured-cabling-company",

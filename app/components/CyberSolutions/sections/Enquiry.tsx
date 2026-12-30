@@ -43,6 +43,7 @@ export const enquiry = (page: EnquiryPage): EnquiryTabsData => {
     ...(c.tallMessageOnPhones && { tallMessageOnPhones: true }),
     ...(c.companyLabel && { companyLabel: c.companyLabel }),
     ...(c.stepsTitle && { stepsTitle: c.stepsTitle }),
+    ...(c.stepChecks && { stepChecks: true }),
     ...(c.personalContact && { personalContact: true }),
     page: page.slug,
     formKey: "cyber_service_enquiry" as const,

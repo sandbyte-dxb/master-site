@@ -4,6 +4,8 @@ import type { EnvPageContent } from "../types";
 // Visible page content only. Head tags and JSON-LD live in ../seo/hospital-cctv-camera-system.seo.ts
 export const data: EnvPageContent = {
   "slug": "/hospital-cctv-camera-system",
+  "bannerMobileImageHeight": 340,
+  "bannerMobileImagePosition": "80% 9%", // keeps the ceiling camera in view
   "banner": {
     "crumbs": [
       {
@@ -24,8 +26,8 @@ export const data: EnvPageContent = {
     "description": "Healthcare facilities can’t tolerate safety failures or privacy breaches. GS IT delivers hospital and clinic CCTV built for compliance, operational control and patient comfort.",
     
     "backgroundImage": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-hero.webp",
-    "mobbanner": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-mob-banner.jpeg",
-    "backgroundImageAlt": "Doctor and nurse talking at a hospital reception with a ceiling CCTV camera and a patient in a wheelchair",
+    "mobbanner": "/assets/images/cctv-hospital/mob-hospital-cctv-reception-banner.jpg",
+    "backgroundImageAlt": "Doctor and nurse talking at a hospital reception with a ceiling CCTV camera",
     "buttons": [
       {
         "text": "View camera zones",
@@ -450,6 +452,7 @@ export const data: EnvPageContent = {
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
+            "shortText": "SIRA CCTV Services",
             "href": "/sira-approved-cctv-company-dubai"
           }
         },
@@ -469,6 +472,7 @@ export const data: EnvPageContent = {
           },
           "button": {
             "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
+            "shortText": "CCTV Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true
@@ -741,6 +745,9 @@ export const data: EnvPageContent = {
     "highlightLast": 2,
     "text": "Talk to our healthcare CCTV team. We’ll review your facility and recommend a SIRA-compliant system that protects patients and staff.",
     "image": "/assets/images/cctv-hospital/hospital-cctv-system-dubai-cta-banner.webp",
+    "mobileImage": "/assets/images/cctv-hospital/mob-hospital-cctv-lobby-cta-banner.jpg",
+    "mobileImageHeight": 340,
+    "mobileImagePosition": "right 8%", // keeps the ceiling camera in view
     "steps": [
       {
         "title": "Tell Us About Your Facility",

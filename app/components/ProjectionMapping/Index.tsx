@@ -19,9 +19,9 @@ import { bannerData, recomData, WifiServicesData, throwDistanceData, IndustriesH
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} darkMode={true} darkModeDesktopOnly classpointdes="lg:w-[170px]  2xl:w-[198.75px]" descstyle="max-w-[59ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136px]'} />
+      <BannerMain bannerData={bannerData} darkMode={true} darkModeDesktopOnly mobileImageHeight={340} mobileImagePosition="center 20%" classpointdes="lg:w-[170px]  2xl:w-[198.75px]" descstyle="max-w-[59ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
-      <Overview data={overviewData} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[50ch]" />
+      <Overview data={overviewData} compactImages variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[50ch]" />
       <OurSolutions data={WifiServicesData} variant={'subtitle'} id="solutions" />
       <ThrowDistanceGuide data={throwDistanceData} classdesc="max-w-[66ch]" variant={'subtitle'} subtitleClass="" freezeFirstColumn />
       <DeploymentWorkflow approachData={postdevelopmentData} variant={'subtitle'} subtitleClass="max-w-[240ch]" gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3   2xl:!gap-x-7.5   " />
@@ -32,7 +32,7 @@ const Index = () => {
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
       {/* The hero's "Book a consultation" button scrolls here (#contact) */}
       <div id="contact" className="scroll-mt-8">
-        <FooterCtaWithForm data={recomData} form={recomData.form} mobileImageHeight={340} formKey="it_amc_footer_callback" floatingErrors tabletOverlay whiterForm descclass="max-w-[70ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[182.5px]" />
+        <FooterCtaWithForm data={recomData} form={recomData.form} mobileImageHeight={340} mobileImageEdge mobileImagePosition="center 40%" formKey="it_amc_footer_callback" floatingErrors tabletOverlay whiterForm descclass="max-w-[70ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[182.5px]" />
       </div>
     </>
   );

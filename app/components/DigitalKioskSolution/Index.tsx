@@ -35,8 +35,7 @@ const Index = () => {
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />
       <Testimonials data={testimonialsData.review.filter((r) => !hiddenReviewNames.includes(r.name))} header={testimonialsData.Header} />
       {/* every logo in the same box, scaled to fit, so wide (Sony) and square (JBL) logos look the same size (Bose and Shure: see partnerslogoData) */}
-      <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} imgheight="h-[32px] w-[110px] max-w-full lg:h-[44px] lg:w-[150px] 2xl:h-[52px] 2xl:w-[170px] object-contain mx-auto" />
-      
+       
       <RelatedServicesSection data={relatedServicesData} variant={'defaultBorder'} />
       {/* showAllOnMobile: all 10 FAQs on tablet and mobile too, no "See All" button */}
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} showAllOnMobile />

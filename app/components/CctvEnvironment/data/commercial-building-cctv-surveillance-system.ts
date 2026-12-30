@@ -5,6 +5,8 @@ import type { EnvPageContent } from "../types";
 export const data: EnvPageContent = {
   slug: "/commercial-building-cctv-surveillance-system",
   // bannerOverlayHideFrom: 1700,
+  bannerMobileImageHeight: 340,
+  bannerMobileImagePosition: "70% 30%", // keeps the ceiling camera in view
   banner: {
     crumbs: [
       {
@@ -720,6 +722,7 @@ export const data: EnvPageContent = {
     text: "Our SIRA-approved engineers can assist. We’ll review your building and recommend a system for every floor and car park.",
     image:
       "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-hero-new.jpg",
+    hideMobileImage: true,
     steps: [
       {
         title: "Tell us about your building",

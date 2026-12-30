@@ -398,7 +398,7 @@ export default function EnquiryTabs({
             <ol className="mt-2 grid list-none gap-2.5 p-0 ">
               {data.steps.map((step, i) => (
                 <li key={i} className="grid grid-cols-[28px_1fr] items-start gap-3 text-[15.5px] leading-[1.45] text-[#d3dcf0]">
-                  <b className="grid size-7 place-items-center rounded-lg bg-primary text-[13px] font-medium text-white">{i + 1}</b>
+                  <b className="grid size-7 place-items-center rounded-lg bg-primary text-[13px] font-medium text-white">{data.stepChecks ? <Check aria-hidden="true" strokeWidth={2.6} className="size-3.5" /> : i + 1}</b>
                   <span>{stepText(step)}</span>
                 </li>
               ))}

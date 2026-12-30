@@ -4,15 +4,17 @@ import type { EnvPageContent } from "../types";
 // Visible page content only. Head tags and JSON-LD live in ../seo/warehouse-cctv-surveillance-system.seo.ts
 export const data: EnvPageContent = {
   "slug": "/warehouse-cctv-surveillance-system",
+  "bannerMobileImageHeight": 340,
+  "bannerMobileImagePosition": "50% 15%", // keeps the wall camera in view
   "banner": {
     
     "tag": "CCTV Solutions · Warehouses",
     "heading": "Warehouse CCTV Systems\n in Dubai",
     "highlightLast": 2,
     "description": "We survey, design, install and hand over CCTV surveillance for warehouses, from the gate and yard to loading bays and racking aisles.",
-    "backgroundImage": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-hero.webp",
-    "backgroundImageAlt": "Warehouse racking aisles stacked with boxed stock, with a forklift at the far end under a high steel roof",
-    "mobbanner": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-mob-banner.jpeg",
+    "backgroundImage": "/assets/images/cctv-warehouse/warehouse-cctv-dock-camera-hero.webp",
+    "backgroundImageAlt": "Bullet CCTV camera beside an open warehouse loading door, with racking stacked with boxed stock inside",
+    "mobbanner": "/assets/images/cctv-warehouse/mob-warehouse-cctv-dock-camera-banner.jpg",
     "buttons": [
       {
         "text": "View camera plan",
@@ -361,6 +363,7 @@ export const data: EnvPageContent = {
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
+            "shortText": "SIRA CCTV Services",
             "href": "/sira-approved-cctv-company-dubai"
           }
         },
@@ -377,6 +380,7 @@ export const data: EnvPageContent = {
           },
           "button": {
             "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
+            "shortText": "CCTV Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true
@@ -724,7 +728,10 @@ export const data: EnvPageContent = {
     "tag": "Get a quote",
     "heading": "Plan Your\n Warehouse CCTV",
     "highlightLast": 2,
-    "image": "/assets/images/cctv-warehouse/warehouse-cctv-systems-dubai-cta-banner.webp",
+    "image": "/assets/images/cctv-warehouse/warehouse-cctv-aisle-camera-cta-banner.webp",
+    "mobileImage": "/assets/images/cctv-warehouse/mob-warehouse-cctv-aisle-camera-cta-banner.webp",
+    "mobileImageHeight": 340,
+    "mobileImagePosition": "right 15%", // keeps the wall camera in view
     "steps": [
       {
         "title": "Send Your Layout",

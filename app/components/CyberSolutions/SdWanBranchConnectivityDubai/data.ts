@@ -1,7 +1,7 @@
 // Generated word for word from the design handoff (pages/sd-wan-branch-connectivity-dubai.html).
 // Visible content only: the head tags and JSON-LD are in ./seo.ts (AGENTS.md "SEO files: one per page").
 import type { CyberSolutionContent } from "../types";
-import { contactData, portfolioData, portfolioFormatted } from "@/app/components/common/data";
+import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { CLIENT_LOGOS, CONTACTS, ROUTES, partnerLogo } from "../shared/it-infrastructure-shared";
 
 const QUOTE = "#sdwan-quote";
@@ -12,20 +12,20 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
   slug: "sd-wan-branch-connectivity-dubai",
   pageName: "SD-WAN & Branch Connectivity", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
-    tag: "SD-WAN Dubai",
+    tag: "SD-WAN · Dubai & UAE",
     heading: "SD-WAN Solutions &\nBranch Connectivity in Dubai",
     highlightLast: 4,
     description:
-      "Connect your branches, data centers and cloud services over multiple WAN links, so every office, store and warehouse keeps working when a line fails. GS IT handles SD-WAN solution design, appliance rollout, migration, policy configuration, testing and managed support for multi-site businesses in Dubai.",
+      "Give your branches reliable access to business applications, with a backup link if the main line fails. GS IT provides SD-WAN design, rollout and managed support for companies in Dubai and across the UAE.",
     buttons: [
-      { text: "Request an SD-WAN Assessment", shortText: "Request assessment", href: QUOTE, outline: false, hideUrl: true },
-      { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
+      { text: "Compare WAN options", shortText: "Compare WAN", href: "#sd-wan-vs-mpls", outline: false, hideUrl: true },
+      { text: "Book a consultation", href: QUOTE, outline: true, hideUrl: true },
     ],
     points: [
-      { value: `${portfolioData.years}+`, desc: "Years Experience" },
-      { value: "Multi-Site", desc: "Branch connectivity" },
-      { value: "Dual-Link", desc: "Automatic failover" },
-      { value: "End-to-End", desc: "Design to managed support" },
+      { value: `${portfolioData.years}+`, desc: "Years of experience" },
+      { value: "Multi-site", desc: "Branch connectivity" },
+      { value: "Dual-link", desc: "Automatic failover" },
+      { value: "End-to-end", desc: "Design to managed support" },
     ],
     image: {
       src: "/assets/images/network-solutions/sd-wan-branch-connectivity-dubai-hero.jpg",
@@ -43,47 +43,47 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
       id: "why-sd-wan",
       type: "problems",
       head: {
-        tag: "Why businesses move to SD-WAN",
-        heading: "Why Companies Move From\nMPLS to SD-WAN",
+        tag: "Branch Network Challenges",
+        heading: "Why Companies Move from\nMPLS to SD-WAN",
         highlightLast: 3,
-        subhead: "Branch networks were built for a head-office data center. Most traffic now goes to the cloud, and every site needs to stay online.",
+        subhead: "Traditional branch networks often send internet traffic through head office over private MPLS circuits. As companies add sites and use more cloud applications, this setup can bring higher costs, slower access and longer waits for new connections.",
       },
       problemLabel: "The problem",
       solutionLabel: "With SD-WAN",
       rows: [
         {
           problem: { title: "Your apps moved to the cloud", text: "Microsoft 365, SaaS and cloud ERP now matter more than the head-office server room." },
-          solution: { text: "SD-WAN sends trusted cloud traffic straight to the internet from each branch instead of through HQ." },
+          solution: { text: "Branches reach trusted cloud services directly, which reduces delays caused by routing traffic through head office." },
         },
         {
-          problem: { title: "Downtime now stops sales", text: "When a branch line fails, card payments, bookings and orders stop." },
-          solution: { text: "SD-WAN moves traffic to a second link automatically, so the site keeps working." },
+          problem: { title: "Downtime now stops sales", text: "When a branch line fails, card payments, bookings and orders can stop." },
+          solution: { text: "With a second link in place, SD-WAN moves traffic automatically to help the site stay online." },
         },
         {
           problem: { title: "Private-circuit costs grow with every site", text: "MPLS bandwidth is priced per circuit and usually on multi-year terms." },
-          solution: { text: "SD-WAN lets you add internet capacity where it fits and keep MPLS only where it earns its place." },
+          solution: { text: "SD-WAN lets you add internet capacity where it fits and keep MPLS for sites that still need it." },
         },
         {
           problem: { title: "New sites need to open faster", text: "Waiting for a fixed circuit can delay an opening." },
-          solution: { text: "A new site can start on 4G/5G with a pre-built SD-WAN template and move to fiber when it arrives." },
+          solution: { text: "New locations can open on 4G/5G using a prepared setup and move to fiber once it is installed." },
         },
         {
           problem: { title: "IT can't see or change sites quickly", text: "Configuring routers site by site is slow and error-prone." },
-          solution: { text: "SD-WAN shows every link and application in one console and applies a change to all sites at once." },
+          solution: { text: "One console shows the status of each site and applies changes to all of them at once." },
         },
         {
           problem: { title: "Security differs from branch to branch", text: "Local internet access needs the same protection everywhere." },
-          solution: { text: "SD-WAN applies one set of firewall and segmentation rules across every branch." },
+          solution: { text: "Shared security rules protect branches consistently, including those with direct internet access." },
         },
       ],
       after: [
         {
           kind: "path",
-          title: "Most businesses move in stages, not overnight:",
+          title: "A Typical Move to SD-WAN Happens in Stages:",
           items: [
             { kicker: "Today", title: "MPLS or single-line VPN", text: "Central internet gateway, one link per site" },
             { kicker: "Hybrid", title: "MPLS + internet under SD-WAN", text: "Critical traffic on the best path, cloud traffic local" },
-            { kicker: "Internet-first", title: "Broadband, DIA and 5G under SD-WAN", text: "MPLS kept only where it is still needed" },
+            { kicker: "Internet-first", title: "Broadband, dedicated internet (DIA) and 5G under SD-WAN", text: "MPLS kept only where it is still needed" },
           ],
         },
       ],
@@ -92,10 +92,10 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
       id: "sd-wan-services",
       type: "overview",
       head: {
-        tag: "SD-WAN implementation & managed SD-WAN",
+        tag: "What GS IT Delivers",
         heading: "Our SD-WAN &\nBranch Connectivity Services",
         highlightLast: 3,
-        subhead: "One team assesses your sites, builds the network and keeps it running, so connectivity and security are planned together.",
+        subhead: "GS IT assesses your sites, builds the network and supports it through one point of contact, with connectivity and security planned together.",
       },
       layout: "side",
       tiles: [
@@ -104,54 +104,54 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
           icon: "ScanSearch",
           title: "SD-WAN Assessment & Design",
           dim: "",
-          text: ["We map your sites, current links and key applications, then design how each site connects."],
+          text: ["A clear plan for each site, based on your links and key applications."],
           list: ["Site and link audit", "Application priorities", "Topology and failover design"],
-          link: { text: "Compare SD-WAN platforms", href: "#sd-wan-platforms" },
+          link: { text: "Compare SD-WAN platforms", href: "#sd-wan-platforms", hideUrl: true },
         },
         {
           variant: "light",
           icon: "Router",
           title: "SD-WAN Implementation & Rollout",
           dim: "",
-          text: ["We roll out and configure the appliance at each site, migrate from your existing WAN and test every site before it goes live."],
+          text: ["Branch-by-branch installation and testing limit disruption to daily business."],
           list: ["Appliance rollout at each site", "Migration in planned phases, pilot first", "Failover and application testing"],
-          link: { text: "Hardware, cloud or hybrid deployment", href: "#sd-wan-deployment" },
+          link: { text: "Compare management options", href: "#sd-wan-platforms", hideUrl: true },
         },
         {
           variant: "light",
           icon: "Link",
           title: "Connectivity Integration",
           dim: "",
-          text: ["We combine broadband, dedicated internet, MPLS and 4G/5G into one network."],
+          text: ["Broadband, MPLS and 4G/5G work as one network, with backup links."],
           list: ["Primary and backup link plan per site", "Coordination with your internet providers", "Backup link setup"],
-          link: { text: "Compare SD-WAN, MPLS & VPN", href: "#sd-wan-vs-mpls" },
+          link: { text: "Compare SD-WAN, MPLS & VPN", href: "#sd-wan-vs-mpls", hideUrl: true },
         },
         {
           variant: "light",
           icon: "ShieldCheck",
-          title: "Security Integration",
+          title: "Secure SD-WAN & Segmentation",
           dim: "",
-          text: ["We build encryption, segmentation and branch firewall rules into the design."],
+          text: ["Security planned with the network gives branches consistent protection."],
           list: ["Firewall rules at every branch", "Separate staff, POS and guest traffic", "Secure local internet breakout"],
-          link: { text: "See how SD-WAN security works", href: "#sd-wan-security" },
+          link: { text: "Explore next-generation firewalls", href: ROUTES.ngfw },
         },
         {
           variant: "light",
           icon: "Monitor",
           title: "Centralized Management",
           dim: "",
-          text: ["We configure central policy for all sites in one console, with templates and clear change control."],
-          list: ["Central policy configuration", "One dashboard for every site", "Change records"],
-          link: { text: "See how SD-WAN works", href: "#how-sd-wan-works" },
+          text: ["Your team can update all locations without setting up each site by hand."],
+          list: ["Central policy configuration", "One dashboard for every site", "Role-based access and change records"],
+          link: { text: "See how SD-WAN works", href: "#how-sd-wan-works", hideUrl: true },
         },
         {
           variant: "light",
           icon: "Activity",
-          title: "Monitoring, Maintenance & Support",
+          title: "Managed SD-WAN & Support",
           dim: "",
-          text: ["We monitor link and application performance and keep appliances, licenses and firmware up to date."],
-          list: ["Branch performance monitoring", "Firmware and license renewals", "Fault handling with providers"],
-          link: { text: "Compare support models", href: "#managed-sd-wan" },
+          text: ["Early fault detection and updates help branches stay connected."],
+          list: ["Monitoring and fault handling", "Firmware updates and license renewals", "Fully managed, co-managed or handover"],
+          link: { text: "Discuss support options", href: QUOTE, hideUrl: true },
         },
       ],
     },
@@ -162,31 +162,29 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
         tag: "What is SD-WAN?",
         heading: "How SD-WAN\nKeeps Branches Connected",
         highlightLast: 3,
-        subhead: "SD-WAN watches every link at every site and sends each application down the path that is working best right now.",
+        subhead: "SD-WAN monitors the links at each site and routes applications over the most suitable path. GS IT configures the routing rules with your team, based on the applications your business depends on.",
       },
       lead: {
         strong: true,
         text: "SD-WAN (software-defined wide area network) is a software layer that connects your offices over several internet and private links at once and chooses the best path for each application.",
       },
-      paragraphs: [
-        "It connects branches, data centers and cloud services over multiple WAN links, improving resilience, application performance and central policy control. GS IT designs, deploys and supports SD-WAN for multi-site businesses in Dubai.",
-      ],
+      paragraphs: [],
       feats: [
         {
           icon: "Lock",
-          title: "Encrypted overlays between sites",
-          text: "Branch appliances build encrypted overlays between your offices, data centers and cloud over any internet or private link.",
+          title: "Encrypted Overlays Between Sites",
+          text: "Data moving between your offices, data centers and cloud stays private over any type of connection.",
         },
-        { icon: "LayoutGrid", title: "Recognizes your applications", text: "Each edge device identifies traffic such as Microsoft 365, ERP, POS or voice, not just IP addresses." },
+        { icon: "LayoutGrid", title: "Recognizes Your Applications", text: "Microsoft 365, ERP, payment and voice traffic is identified, giving important work the priority it needs." },
         {
           icon: "Activity",
-          title: "Checks every link, all the time",
-          text: "It measures availability, latency, jitter and packet loss on each path and steers an application across internet, MPLS or 4G/5G links when its path falls below target.",
+          title: "Checks Every Link, All the Time",
+          text: "If a connection slows down or drops data, the affected applications move to a healthier link.",
         },
         {
           icon: "Monitor",
-          title: "Managed from one console",
-          text: "Policies, templates and firmware for all sites are set centrally. On supported platforms, new sites can be set up from a template.",
+          title: "Managed from One Console",
+          text: "IT teams update all locations centrally and can open new branches faster with ready-made templates.",
         },
       ],
       panel: {
@@ -231,7 +229,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
           items: [
             { text: "Teams calls & video", tag: { text: "Moved to Link B", tone: "green" } },
             { text: "POS & card payments", tag: { text: "Link B, Link C ready", tone: "green" } },
-            { text: "Microsoft 365 & web", tag: { text: "Shared A + B", tone: "blue" } },
+            { text: "Microsoft 365 & web", tag: { text: "Moved to Link B", tone: "green" } },
             { text: "Guest Wi-Fi", tag: { text: "Link A only", tone: "blue" } },
           ],
         },
@@ -245,7 +243,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
         tag: "SD-WAN vs MPLS",
         heading: "SD-WAN, MPLS or\nInternet VPN?",
         highlightLast: 2,
-        subhead: "How the three common ways of connecting branches compare. Real results depend on the links and contracts behind each one.",
+        subhead: "The right way to connect your branches depends on your budget, performance needs and the contracts already in place.",
       },
       after: [
         {
@@ -299,14 +297,14 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
               {
                 label: "Adding a new site",
                 values: [
-                  { text: "Configure each device by hand" },
+                  { text: "Often configured device by device" },
                   { text: "Order a new access circuit; lead times vary by location" },
                   { text: "Template-based setup on supported platforms; can start on 4G/5G" },
                 ],
               },
               {
                 label: "Visibility & control",
-                values: [{ text: "Device by device" }, { text: "Mostly with the carrier" }, { text: "One console with per-site and per-application visibility" }],
+                values: [{ text: "Often limited to each device, unless centrally managed" }, { text: "Mostly with the carrier" }, { text: "One console with per-site and per-application visibility" }],
               },
               {
                 label: "Main cost drivers",
@@ -322,7 +320,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
         {
           kind: "note",
           icon: "Info",
-          title: "It is not either/or.",
+          title: "SD-WAN & MPLS Can Work Together",
           text: {
             text: "SD-WAN can run over an existing MPLS circuit, and MPLS still suits some latency-sensitive sites. SD-WAN is not automatically cheaper either: the total depends on the links, licenses and support you choose, which is why we price each design site by site.",
           },
@@ -336,7 +334,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
         tag: "Branch connectivity solutions",
         heading: "Is SD-WAN\nRight for Your Business?",
         highlightLast: 4,
-        subhead: "SD-WAN pays off when several sites depend on shared systems. For a single office, a simpler setup is often enough.",
+        subhead: "Companies that run shared systems across several sites gain the most from SD-WAN, while a single office can often use a simpler firewall and internet setup.",
       },
       after: [
         {
@@ -364,7 +362,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
                 "Short outages are acceptable and one stable line meets your needs",
               ],
               text: {
-                text: "For a single site, see business firewalls and switching & routing. We'll tell you if a simpler setup will do.",
+                text: "For a single site, see business firewalls and switching & routing. We recommend a simpler setup where it meets your needs.",
                 links: [
                   { text: "business firewalls", href: ROUTES.ngfw },
                   { text: "switching & routing", href: ROUTES.switching },
@@ -376,50 +374,44 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
         },
         {
           kind: "choices",
-          title: "Common multi-site businesses we design for",
+          title: "Multi-Site Businesses We Support",
           columns: 3,
           items: [
             {
               icon: "Store",
               title: "Retail Chains",
               titleAs: "h4", // H4 under the group title (SEO handoff)
-              text: { text: "Keep POS, payments and stock systems online in every store." },
-              checks: [{ text: "Backup link for card payments" }, { text: "Guest Wi-Fi kept separate", links: [{ text: "Wi-Fi", href: ROUTES.managedWifi }] }],
+              text: { text: "Keep POS and stock systems online and payments separate from guest Wi-Fi." },
             },
             {
               icon: "Warehouse",
               title: "Warehouses & Logistics",
               titleAs: "h4", // H4 under the group title (SEO handoff)
               text: { text: "Connect warehouse systems, scanners and cameras across yards and depots." },
-              checks: [{ text: "Stable links for WMS and ERP" }, { text: "4G/5G for yards and remote sites" }],
             },
             {
               icon: "Hotel",
               title: "Hotels & Hospitality",
               titleAs: "h4", // H4 under the group title (SEO handoff)
               text: { text: "Link property systems, bookings and back office to head office and the cloud." },
-              checks: [{ text: "Guest internet separate from operations" }, { text: "Priority for PMS and booking traffic" }],
             },
             {
               icon: "BriefcaseMedical",
               title: "Healthcare Groups",
               titleAs: "h4", // H4 under the group title (SEO handoff)
               text: { text: "Connect clinics and pharmacies to shared patient and booking systems." },
-              checks: [{ text: "Segmented networks for medical devices" }, { text: "Failover for clinical applications" }],
             },
             {
               icon: "Building2",
               title: "Head Office & Branch Offices",
               titleAs: "h4", // H4 under the group title (SEO handoff)
               text: { text: "Give every office the same access to ERP, files, Microsoft 365 and voice." },
-              checks: [{ text: "One policy for all offices" }, { text: "Direct, secure cloud access" }],
             },
             {
               icon: "Signal",
               title: "Temporary & Remote Sites",
               titleAs: "h4", // H4 under the group title (SEO handoff)
               text: { text: "Bring construction sites, pop-up stores and new branches online quickly." },
-              checks: [{ text: "Start on 4G/5G while fixed lines arrive" }, { text: "Same security as permanent sites" }],
             },
           ],
         },
@@ -440,99 +432,91 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
       rows: [
         {
           label: "Microsoft 365 & SaaS",
-          cells: ["Slow Outlook, SharePoint and OneDrive at branches", "Identifies Microsoft 365 traffic and sends it out locally instead of through head office"],
+          cells: ["Slow Outlook, SharePoint and OneDrive at branches", "Connects each branch directly to Microsoft 365, avoiding the detour through head office"],
         },
         {
           label: "Teams & VoIP",
           cells: [
             "Choppy audio, frozen video and dropped calls",
-            "Gives voice and video top priority and keeps them on the path with the lowest delay, jitter and loss. Some platforms add error correction for lossy links",
+            "Gives calls and meetings priority on the clearest link. Some platforms can also correct minor data loss",
           ],
         },
         {
           label: "ERP & business systems",
-          cells: ["Timeouts and slow screens in SAP, Oracle or Dynamics", "Puts ERP ahead of bulk traffic and uses the best path to your data center or cloud region"],
+          cells: ["Timeouts and slow screens in SAP, Oracle or Dynamics", "Puts ERP ahead of less urgent traffic and uses the best route to your data center or cloud"],
         },
         {
           label: "POS & payments",
-          cells: ["Card terminals that stop when the line fails", "Keeps payment traffic on the healthiest link and fails over to the backup automatically"],
+          cells: ["Card terminals that stop when the line fails", "Moves payments to a working backup link automatically when the main line fails"],
         },
         {
           label: "Azure, AWS & private cloud",
-          cells: ["Branch traffic to cloud servers routed the long way", "On supported platforms, a virtual SD-WAN edge in the cloud joins the same encrypted network"],
+          cells: ["Branch traffic to cloud servers taking an indirect route", "Links your cloud servers to the same secure network as your branches, on supported platforms"],
         },
         {
           label: "Backups & updates",
-          cells: ["Large transfers slowing everyone else down", "Limits bandwidth for bulk transfers or moves them to a lower-priority link"],
+          cells: ["Large transfers slowing other applications", "Limits the bandwidth used by large transfers or moves them to a less busy link"],
         },
       ],
     },
     {
-      id: "sd-wan-security",
-      type: "blocks",
+      id: "why-gs-it",
+      type: "overview",
       head: {
-        tag: "Secure SD-WAN",
-        heading: "SD-WAN Security &\nNetwork Segmentation",
-        highlightLast: 2,
-        subhead: "Encryption protects traffic between sites. Segmentation and inspection decide what that traffic is allowed to reach.",
+        tag: "Why GS IT",
+        heading: "SD-WAN Expertise,\nOne Point of Contact",
+        highlightLast: 4,
+        subhead:
+          "An SD-WAN rollout involves several sites, internet providers and security requirements. GS IT coordinates all of this for your team and can also manage the network once your branches are connected.",
       },
-      after: [
+      layout: "side",
+      tiles: [
         {
-          kind: "panels",
-          items: [
-            {
-              tone: "white",
-              title: "Encrypted Connectivity",
-              sub: "How traffic is protected between sites",
-              feats: [
-                { icon: "Lock", title: "Encrypted tunnels", text: "IPsec tunnels carry traffic between branches, data center and cloud, over any link." },
-                { icon: "Router", title: "Trusted devices only", text: "Edge devices authenticate, typically with certificates, before they join the network." },
-                { icon: "Cloud", title: "Secure cloud access", text: "Local internet breakout is filtered at the branch or sent through a cloud security service." },
-                { icon: "Monitor", title: "Controlled admin access", text: "Role-based logins, multi-factor sign-in where supported, and a record of every change." },
-              ],
-            },
-            {
-              tone: "dark",
-              title: "Segmentation & Threat Protection",
-              sub: "What each type of traffic can reach",
-              feats: [
-                { icon: "Grid2x2", title: "Separate networks", text: "POS, staff, guest and CCTV traffic stay apart across the whole WAN, not just at one site." },
-                { icon: "ShieldCheck", title: "Branch firewall", text: "Firewall, intrusion prevention and web filtering at each site, where the platform includes them." },
-                { icon: "Activity", title: "Central logging", text: "Security events from every branch in one place for review and alerts." },
-                { icon: "Link", title: "Ready for SASE", text: "Many platforms connect to cloud security services as your needs grow." },
-              ],
-            },
-          ],
+          variant: "light",
+          title: `${portfolioData.years}+ Years`,
+          dim: "in the UAE",
+          dimSpaced: true,
+          text: ["Experience with local sites helps us plan around access rules and provider lead times."],
         },
         {
-          kind: "example",
-          table: {
-            title: "Sample Segmentation Policy",
-            label: "Illustrative example",
-            caption: "Example of which network zones can reach which systems",
-            columns: ["Zone", "Can reach", "Blocked from"],
-            blockLast: true,
-            rows: [
-              { label: "POS & payments", cells: ["Payment gateway, ERP", "Staff, guest and CCTV networks"] },
-              { label: "Staff", cells: ["ERP, Microsoft 365, file servers", "POS systems, CCTV recorders"] },
-              { label: "Guest Wi-Fi", cells: ["Internet only", "All internal networks"] },
-              { label: "CCTV & IoT", cells: ["Recorder at head office", "Internet and other zones"] },
-            ],
-          },
-          title: "Plan segmentation end to end",
-          paragraphs: [
-            {
-              text: "Zones only work if they continue inside each site. We map them onto the branch switches and Wi-Fi networks, and onto the firewall rules at head office.",
-              links: [
-                { text: "switches", href: ROUTES.switching },
-                { text: "Wi-Fi networks", href: ROUTES.managedWifi },
-                { text: "firewall rules", href: ROUTES.ngfw },
-              ],
-            },
+          variant: "light",
+          title: "Network & Security",
+          dim: "Specialists",
+          dimSpaced: true,
+          text: ["Network engineers design your connections while security engineers help protect them."],
+        },
+        {
+          variant: "dark",
+          tall: true,
+          title: "Need support running",
+          dim: "your SD-WAN?",
+          dimSpaced: true,
+          text: [
+            "Managed SD-WAN suits companies with many sites or no in-house network engineer. GS IT runs the network day to day, leaving your IT team to approve changes and focus on other priorities.",
           ],
-          rule: "For card payments, segmentation can help reduce the part of the network in scope for PCI DSS. Your assessor decides the final scope.",
+          list: ["Provider issues handled on your behalf", "Flexible support as your team grows"],
+          link: { text: "Request managed support", shortText: "Request support", href: QUOTE, hideUrl: true },
+        },
+        {
+          variant: "light",
+          title: "98%",
+          dim: "Client Retention",
+          dimSpaced: true,
+          text: ["Businesses across all service areas continue to work with GS IT as their needs grow."],
+        },
+        {
+          variant: "light",
+          title: "Clear",
+          dim: "Project Records",
+          dimSpaced: true,
+          text: ["Diagrams and test results give your team a reliable reference for audits and changes."],
         },
       ],
+    },
+    {
+      id: "client-reviews",
+      type: "reviews",
+      head: { tag: "Client reviews", heading: `Trusted by\n${portfolioFormatted.clients}+ UAE Businesses`, highlightLast: 3, subhead: "" },
     },
     {
       id: "sd-wan-platforms",
@@ -541,7 +525,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
         tag: "SD-WAN technology partners",
         heading: "Comparing\nSD-WAN Platforms",
         highlightLast: 2,
-        subhead: "We evaluate four SD-WAN vendor options against your sites, applications and team, then recommend one.",
+        subhead: "GS IT compares SD-WAN platforms against your sites, applications and team before recommending one.",
       },
       columns: 4,
       groups: [
@@ -550,16 +534,16 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
             {
               logo: partnerLogo("cisco-logo.svg", "Cisco logo"),
               title: "Cisco Catalyst SD-WAN / Meraki MX",
-              text: { text: "Centralized SD-WAN, security and application-aware path selection." },
+              text: { text: "Central control and smart traffic routing for large or cloud-managed branch networks." },
               rows: [
                 { label: "Management", text: "Catalyst SD-WAN Manager, on-premises or cloud-hosted, or the cloud-only Meraki Dashboard" },
-                { label: "Consider it when", text: "You run Cisco or Meraki branch estates", blue: true },
+                { label: "Consider it when", text: "You already use Cisco or Meraki at your branches", blue: true },
               ],
             },
             {
               logo: partnerLogo("fortinet-logo.svg", "Fortinet logo"),
               title: "Fortinet FortiGate Secure SD-WAN",
-              text: { text: "SD-WAN and next-generation firewall functions in one platform." },
+              text: { text: "Next-generation firewall and SD-WAN in one device, reducing the equipment at each branch." },
               rows: [
                 { label: "Management", text: "FortiManager or FortiGate Cloud" },
                 { label: "Consider it when", text: "Your branches need integrated security and WAN control", blue: true },
@@ -567,16 +551,19 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
             },
             {
               logo: partnerLogo("hpe-aruba-networking-logo.png", "HPE Aruba Networking (Hewlett Packard Enterprise) logo"),
-              title: "HPE Aruba Networking EdgeConnect SD-WAN",
-              text: { text: "Application-driven WAN optimization and orchestration." },
-              rows: [{ label: "Consider it when", text: "You run larger multi-site environments and hybrid WANs", blue: true }],
+              title: "HPE Networking EdgeConnect SD-WAN",
+              text: { text: "Consistent application performance for businesses that use several types of link." },
+              rows: [
+                { label: "Management", text: "EdgeConnect SD-WAN Orchestrator, cloud-hosted or on-premises" },
+                { label: "Consider it when", text: "You run larger multi-site environments and hybrid WANs", blue: true },
+              ],
             },
             {
               logo: partnerLogo("sophos-logo.svg", "Sophos logo"),
               title: "Sophos Firewall (XGS) with SD-WAN",
-              text: { text: "Integrated SD-WAN and next-generation firewall with application-aware routing." },
+              text: { text: "Branch security and SD-WAN managed together, with traffic routed by application." },
               rows: [
-                { label: "Management", text: "Sophos Central" },
+                { label: "Management", text: "Sophos Fusion (formerly Sophos Central)" },
                 { label: "Consider it when", text: "You want a security-led branch deployment or already use Sophos", blue: true },
               ],
             },
@@ -587,128 +574,18 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
         {
           kind: "band",
           title: "Not sure which platform fits?",
-          text: "We confirm the vendor and product after a site survey and a review of WAN availability, security policy and support-SLA requirements.",
+          text: "We confirm the platform after a review of your sites, internet options, security needs and support requirements.",
           buttons: [{ text: "Request an Assessment", shortText: "Request now", href: QUOTE, hideUrl: true }],
           fitButtons: true, // phones: the label swaps to its shortText instead of wrapping
         },
       ],
     },
     {
-      id: "sd-wan-deployment",
-      type: "choices",
-      head: {
-        tag: "SD-WAN deployment models",
-        heading: "Hardware, Cloud-Managed\nor Hybrid SD-WAN?",
-        highlightLast: 3,
-        subhead: "Where your SD-WAN is managed from affects control, rollout speed and what your team looks after.",
-      },
-      columns: 3,
-      groups: [
-        {
-          items: [
-            {
-              icon: "HardDrive",
-              title: "Hardware-Based",
-              text: { text: "Physical edge appliances at each site, managed from software you host." },
-              rows: [
-                { label: "Managed from", text: "Your data center, for example FortiManager or Catalyst SD-WAN Manager on-premises" },
-                { label: "Best for", text: "Organizations that want management and logs on their own servers", blue: true },
-                { label: "Keep in mind", text: "You host, update and back up the management platform" },
-              ],
-            },
-            {
-              icon: "Cloud",
-              title: "Cloud-Managed",
-              text: { text: "Edge appliances at each site, managed from the vendor's cloud console." },
-              rows: [
-                { label: "Managed from", text: "A vendor cloud dashboard, for example Meraki Dashboard, FortiGate Cloud or Sophos Central" },
-                { label: "Best for", text: "Fast rollouts, many small sites and lean IT teams", blue: true },
-                { label: "Keep in mind", text: "Check where logs and settings are stored, and how sites behave if the console is unreachable" },
-              ],
-            },
-            {
-              icon: "Link",
-              title: "Hybrid",
-              text: { text: "Physical edges at branches plus virtual edges in Azure, AWS or your data center." },
-              rows: [
-                { label: "Managed from", text: "One console, hosted on-premises or in the cloud" },
-                { label: "Best for", text: "Businesses with applications split between the data center and public cloud", blue: true },
-                { label: "Keep in mind", text: "More components to design and license; plan the cloud side from the start" },
-              ],
-            },
-          ],
-        },
-      ],
-    },
-    {
-      id: "managed-sd-wan",
-      type: "choices",
-      head: {
-        tag: "Managed SD-WAN services",
-        heading: "Who Runs\nYour SD-WAN?",
-        highlightLast: 2,
-        subhead: "Choose how much of the day-to-day work stays with your team. You can change the model later.",
-      },
-      columns: 3,
-      groups: [
-        {
-          items: [
-            {
-              icon: "Activity",
-              dark: true,
-              title: "Managed by GS IT",
-              text: { text: "We run the network day to day." },
-              rows: [
-                { label: "GS IT handles", text: "Monitoring, changes, firmware and faults with providers" },
-                { label: "Your team", text: "Approves changes and reports issues" },
-                { label: "Choose this when", text: "You have no in-house network engineer or many sites" },
-              ],
-            },
-            {
-              icon: "Link",
-              title: "Co-managed",
-              text: { text: "Your IT team and GS IT share the work." },
-              rows: [
-                { label: "GS IT handles", text: "Monitoring, escalations and upgrades" },
-                { label: "Your team", text: "Day-to-day policy changes in the console" },
-                { label: "Choose this when", text: "You have IT staff but want backup and specialist help" },
-              ],
-            },
-            {
-              icon: "FileText",
-              title: "Handover to your team",
-              text: { text: "We design and build it, then hand it over." },
-              rows: [
-                { label: "GS IT handles", text: "Design, rollout, documentation and training" },
-                { label: "Your team", text: "Running the network after handover" },
-                { label: "Choose this when", text: "You have an experienced network team" },
-              ],
-            },
-          ],
-        },
-      ],
-      after: [
-        {
-          kind: "note",
-          icon: "RefreshCw",
-          text: {
-            text: "Already running a network you want us to look after? See our IT AMC services.",
-            links: [{ text: "IT AMC services", href: ROUTES.itAmc }],
-          },
-        },
-      ],
-    },
-    {
-      id: "client-reviews",
-      type: "reviews",
-      head: { tag: "Client reviews", heading: `Trusted by\n${portfolioFormatted.clients}+ Dubai Businesses`, highlightLast: 3, subhead: "" },
-    },
-    {
       id: "related-services",
       type: "blocks",
       head: {
         tag: "Related services",
-        heading: "The Rest of\nYour Branch Network",
+        heading: "The Rest of Your Branch Network",
         highlightLast: 3,
         subhead: "SD-WAN connects your sites. These services cover the network inside each one.",
       },
@@ -724,7 +601,7 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
             },
             {
               title: "IT AMC Services",
-              text: "Need ongoing support for your IT network? Our IT annual maintenance contracts cover network devices, servers and users, alongside structured cabling for new sites.",
+              text: "Need ongoing support for your IT network? Our IT annual maintenance contracts cover network devices, servers and users.",
               href: ROUTES.itAmc,
             },
             { title: "Switching & Routing", text: "Core and access switches, VLANs and routing inside each site", href: ROUTES.switching },
@@ -749,33 +626,28 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
         {
           question: "What is SD-WAN and how does it work?",
           answer:
-            "SD-WAN (software-defined wide area network) connects branches, data centers and cloud services over multiple WAN links, such as fiber broadband, dedicated internet, MPLS and 4G/5G. Appliances at each site build encrypted overlays, measure each link's availability, latency, jitter and packet loss, and steer each application over the best path, using policies set from one central console.",
+            "SD-WAN (software-defined wide area network) connects branches, data centers and cloud services over multiple WAN links, such as fiber broadband, dedicated internet, MPLS and 4G/5G. Equipment at each site encrypts traffic, checks the quality of the available links and sends applications over the most suitable one. Your IT team can control the rules from one central console, or we can manage them for you.",
         },
         {
           question: "How much does SD-WAN cost in Dubai?",
           answer:
-            "Cost depends on the number of sites, the edge device each site needs, license terms, the internet links you choose and whether you want managed support. Licenses are often sold as subscriptions. After a short review of your sites, GS IT sends an itemized proposal covering hardware, licenses, installation and support.",
+            "Cost depends on the number of sites, the edge device each site needs, license terms, the internet links you choose and whether you want managed support. Licenses are often sold as subscriptions. After a review of your sites, GS IT sends an itemized proposal covering hardware, licenses, installation and support.",
         },
         {
           question: "How long does an SD-WAN implementation take?",
           answer:
-            "It depends on the number of sites and how quickly new internet links can be installed. We start with an assessment and one pilot branch to prove the design, then roll out the remaining sites in planned phases, often outside business hours. Your proposal includes a timeline for each phase.",
+            "The timeline is shaped by your site count and how quickly new internet links can be installed. We start with an assessment and one pilot branch to prove the design, then roll out the remaining sites in planned phases, often outside business hours. Your proposal includes a timeline for each phase.",
         },
         {
           question: "Do you offer managed SD-WAN services in Dubai?",
           answer:
-            "Yes. After rollout, GS IT can monitor link health and branch performance, apply policy and firmware changes, and handle faults with your internet providers. You can hand us the day-to-day running, share it with your IT team, or run the network yourself after a documented handover.",
-          links: [{ text: "monitor link health and branch performance", href: "/24-7-it-monitoring-noc-dubai" }],
-        },
-        {
-          question: "What is the difference between SD-WAN and MPLS?",
-          answer:
-            "MPLS is a private network service from a carrier, with performance set by contract. It separates traffic from the internet but does not encrypt it by default. SD-WAN is a software layer that runs over any mix of links, including MPLS, encrypts traffic between sites and picks the best path for each application in real time.",
+            "Yes. GS IT can run the network day to day, including monitoring, changes, firmware and faults with your internet providers. In a co-managed setup, your IT team makes daily policy changes while GS IT handles monitoring, escalations and upgrades. Companies with an experienced network team can take over after rollout, with documentation and training from GS IT. You can change the model later.",
+          links: [{ text: "monitoring", href: "/24-7-it-monitoring-noc-dubai" }],
         },
         {
           question: "Can SD-WAN work with our existing MPLS and internet lines?",
           answer:
-            "Yes. SD-WAN treats an existing MPLS circuit as one more path, so you do not have to cancel it on day one. Many businesses keep MPLS at critical sites, add internet links under SD-WAN, and decide on each circuit at renewal time, based on how traffic actually uses it.",
+            "Yes. SD-WAN can use your current MPLS circuit alongside internet links. Many businesses keep MPLS at critical sites and decide on each circuit at renewal, based on how much traffic still uses it.",
         },
         {
           question: "What internet connections does each branch need for SD-WAN?",
@@ -785,12 +657,17 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
         {
           question: "Is SD-WAN secure?",
           answer:
-            "SD-WAN encrypts traffic between sites, and many platforms include firewall, intrusion prevention and web filtering at the branch. Security still depends on the design: separating guest, POS and staff traffic, protecting local internet breakout, limiting admin access and keeping firmware current. GS IT plans these rules as part of the SD-WAN design.",
+            "Yes, with the right design. Secure SD-WAN encrypts traffic between sites and accepts only verified branch equipment. Network segmentation keeps payment, staff, guest and CCTV traffic apart, and GS IT applies the same separation to your branch switches, Wi-Fi networks and head-office firewall rules. Admin logins are limited by role, with multi-factor sign-in where supported, and security events can be reviewed in one place.",
+          links: [
+            { text: "switches", href: ROUTES.switching },
+            { text: "Wi-Fi networks", href: ROUTES.managedWifi },
+            { text: "firewall rules", href: ROUTES.ngfw },
+          ],
         },
         {
           question: "Do we still need a firewall if we have SD-WAN?",
           answer:
-            "Usually, yes. Encryption protects traffic between sites, but it does not inspect it for threats. Some SD-WAN platforms, such as Fortinet FortiGate Secure SD-WAN and Sophos Firewall (XGS), combine SD-WAN and next-generation firewall functions, so one device does both jobs. Others pair the SD-WAN edge with a separate firewall or a cloud security service.",
+            "Usually, yes. SD-WAN encryption keeps data private in transit, but it does not check that data for threats. Some SD-WAN platforms, such as Fortinet FortiGate Secure SD-WAN and Sophos Firewall (XGS), combine SD-WAN and next-generation firewall functions, so one device does both jobs. Others pair the SD-WAN edge with a separate firewall or a cloud security service.",
           links: [{ text: "next-generation firewall", href: ROUTES.ngfw }],
         },
         {
@@ -801,16 +678,26 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
         {
           question: "Which is better for SD-WAN, Fortinet or Cisco?",
           answer:
-            "Neither is best for every network. Fortinet FortiGate Secure SD-WAN suits branches that need integrated security and WAN control, while Cisco Catalyst SD-WAN and Meraki MX suit Cisco or Meraki branch estates. We also evaluate HPE Aruba Networking EdgeConnect for larger multi-site and hybrid WANs, and Sophos Firewall (XGS) for security-led, Sophos-standardized branches. We recommend a platform after a site survey and a review of your applications.",
+            "Neither is best for every network. Fortinet FortiGate Secure SD-WAN often suits businesses that want the firewall and SD-WAN in one device, while Cisco suits teams already using Catalyst or Meraki. We compare both with HPE and Sophos options before recommending a platform that suits your applications and budget.",
           links: [
             { text: "Fortinet FortiGate Secure SD-WAN", href: "/fortinet-firewall-products" },
-            { text: "Sophos Firewall (XGS)", href: "/sophos-firewall-products" },
+            { text: "Sophos", href: "/sophos-firewall-products" },
           ],
         },
         {
           question: "Will SD-WAN make our internet faster?",
           answer:
             "SD-WAN does not add bandwidth to a link. It makes better use of the links you already have: it sends priority applications over the healthiest path, uses backup links instead of leaving them idle, and moves traffic off a link that starts dropping packets. That usually means fewer dropped calls during link problems.",
+        },
+        {
+          question: "Should SD-WAN be cloud-managed or self-hosted?",
+          answer:
+            "Cloud-managed SD-WAN suits fast rollouts, many small sites and companies with limited IT staff. Self-hosted SD-WAN is a better fit if you must keep logs and settings on your own servers, but the management platform then needs regular updates and backups by your IT team. Both options can also connect Azure, AWS and data centers, where the platform supports it.",
+        },
+        {
+          question: "Can SD-WAN help with PCI DSS for card payments?",
+          answer:
+            "It can help by separating payment systems from staff, guest and CCTV networks, which can reduce the part of your network in scope for PCI DSS. Your assessor decides the final scope.",
         },
       ],
       related: {
@@ -826,13 +713,13 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
   ],
   contact: {
     tag: "SD-WAN service provider in Dubai",
-    heading: "Connecting Several Sites?\nLet’s Plan It.",
-    highlightLast: 3,
+    heading: "Plan Your SD-WAN\nProject with GS IT",
+    highlightLast: 4,
     text: "Tell us how many sites you have, the links at each and the applications that matter most.",
     steps: [
       { title: "We review your sites", text: "A GS IT engineer looks at your locations, links and applications." },
       { title: "We suggest a design", text: "You receive a recommended platform, link mix and pilot site." },
-      { title: "You get an itemized proposal", text: "Hardware, licenses, links, installation and support, listed separately." },
+      { title: "You get an itemized proposal", text: "Hardware, licenses, installation and support listed separately, with the recommended internet links for each site." },
     ],
     // image: "/assets/images/network-solutions/sd-wan-branch-connectivity-cta.webp",
     contacts: CONTACTS,
@@ -855,6 +742,6 @@ export const sdWanBranchConnectivityDubai: CyberSolutionContent = {
     engineer: "network engineer",
     messageLabel: "Tell us about your sites",
     messagePlaceholder: "Head office in Business Bay and 8 stores. Each store has one fiber line and card payments drop when it fails.",
-    submit: "Request an SD-WAN Assessment",
+    submit: "Submit request",
   },
 };

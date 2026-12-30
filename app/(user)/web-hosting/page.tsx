@@ -11,7 +11,7 @@ import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 const page: CyberSolutionPage = { ...content, ...pageSeo };
 
 // The banner images and alt, for the share image (og:image, twitter:image).
-// No mobile banner on this page, so the desktop banner is the share image.
+// The share image is the mobile banner.
 const heroBanner = { mobbanner: page.hero.mobbanner, backgroundImage: page.hero.image.src, backgroundImageAlt: page.hero.image.alt };
 
 // Share image: follows the banner by itself (its real size and type, the banner alt)

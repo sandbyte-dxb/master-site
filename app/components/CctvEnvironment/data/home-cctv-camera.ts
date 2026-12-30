@@ -625,6 +625,9 @@ export const data: EnvPageContent = {
     "highlightLast": 3,
     "text": "Discover villa and home CCTV tailored to your needs. We’ll review your home and recommend cameras, storage and setup that fit your family.",
     "image": "/assets/images/cctv-home/villa-home-cctv-camera-dubai-cta-banner.webp",
+    "mobileImage": "/assets/images/cctv-home/mob-villa-home-cctv-camera-cta-banner.webp",
+    "mobileImageHeight": 340,
+    "mobileImagePosition": "right 12%", // keeps the wall camera in view
     "steps": [
       {
         "title": "Tell us about your home",

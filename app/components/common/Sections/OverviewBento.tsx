@@ -31,7 +31,7 @@ export interface BentoTile {
   textAfterList?: boolean; // the text follows the ticked list, e.g. "If you answered yes…" under a quick check
   href?: string; // the whole tile links here (its title is the link), e.g. "Your Industry" → the enquiry form
   hideUrl?: boolean; // optional, same-page href ("#…"): a button instead of a link, so no address shows on hover
-  link?: { text: string; href: string }; // text link with an arrow under the list, e.g. "Compare SD-WAN platforms"
+  link?: { text: string; href: string; hideUrl?: boolean; shortText?: string }; // text link with an arrow under the list, e.g. "Compare SD-WAN platforms"; on a dark tile it shows as a white button; shortText (optional, dark tile): shorter label shown only when the full one would wrap; hideUrl (optional): same-page "#…" target as a button, no address on hover
   risk?: boolean; // optional (light tiles): red "Risk 01" tag and red outlined icon, like the risk cards (device encryption)
 }
 
@@ -210,15 +210,36 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
                       ))}
                     </ul>
                   )}
-                  {tile.link && (
-                    <Link
+                  {tile.link && isDark && (
+                    <CustomButton
+                      text={tile.link.text}
+                      shortText={tile.link.shortText}
                       href={tile.link.href}
-                      className={`group/more inline-flex items-center gap-1.5 self-start pt-1.5 text-[15px] font-medium hover:underline ${isDark ? "text-white" : "text-primary"}`}
-                    >
-                      {tile.link.text}
-                      <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
-                    </Link>
+                      hideUrl={tile.link.hideUrl}
+                      icon="/assets/images/icons/fullarrow.svg"
+                      bgButton="bg-white"
+                      dark={false}
+                      className="mt-4 self-start"
+                    />
                   )}
+                  {tile.link && !isDark && (() => {
+                    const linkCls = "group/more inline-flex items-center gap-1.5 self-start pt-1.5 text-[15px] font-medium hover:underline text-primary";
+                    const linkContent = (
+                      <>
+                        {tile.link.text}
+                        <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4 transition-transform duration-300 group-hover/more:translate-x-1" />
+                      </>
+                    );
+                    return tile.link.hideUrl && tile.link.href.startsWith("#") ? (
+                      <HashButton href={tile.link.href} className={linkCls}>
+                        {linkContent}
+                      </HashButton>
+                    ) : (
+                      <Link href={tile.link.href} className={linkCls}>
+                        {linkContent}
+                      </Link>
+                    );
+                  })()}
                   {tile.textAfterList && paragraphs}
                   {tile.chips && (
                     <div className="flex flex-wrap gap-1.5">

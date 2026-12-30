@@ -23,15 +23,11 @@ const OG_TITLE = "Warehouse CCTV for Gates, Yards & Loading Bays | GS IT";
 const OG_DESCRIPTION =
   "GS IT plans and installs warehouse CCTV in Dubai, providing tailored camera coverage for loading bays, racking aisles, gates and outdoor areas.";
 const CRUMB = "Warehouse CCTV"; // breadcrumb label of this page
-// Share image alt: the handoff's share alt, which differs from the banner's own alt text (backgroundImageAlt in the data file)
-const SHARE_ALT =
-  "Racking aisles stacked with boxed stock in a large warehouse";
 
-// Share image: follows the banner by itself (mobile banner, its real size and type, via bannerShareImage), with the
-// share alt above. Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
+// Share image: follows the banner by itself (mobile banner, its real size and type, and the banner alt, via
+// bannerShareImage). Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
 export async function warehouseCctvMetadata(): Promise<Metadata> {
-  const banner = await bannerShareImage(data.banner);
-  const shareImage = banner && { ...banner, alt: SHARE_ALT };
+  const shareImage = await bannerShareImage(data.banner);
   return {
     title: TITLE,
     description: DESCRIPTION,

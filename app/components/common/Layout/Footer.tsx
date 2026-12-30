@@ -12,12 +12,13 @@ export default function Footer() {
         {/* Main footer */}
       <div className="container pt-8 pb-[52px] md:pb-4 lg:py-10.5 ">
         {/* Large screens: the details column on the left, link columns on the right (1920 design: 514px | 1106px) */}
-        <div className="grid grid-cols-1 gap-6 lg:gap-6 2xl:gap-10 2xl:grid-cols-[1fr_900px] 2xl:gap-0 3xl:grid-cols-[1fr_1106px]">
+        <div className="grid grid-cols-1 gap-6 lg:gap-6 2xl:gap-10 2xl:grid-cols-[1fr_900px] 2xl:gap-0 2xl:max-3xl:grid-rows-[auto_1fr_auto] 3xl:grid-cols-[1fr_1106px]">
 
           {/* Left: logo, address, social, contact, working hours.
-              Tablet to xl: logo and address on the left, social and contact on the right, hours below */}
-          <div className="grid grid-cols-1 md:grid-cols-[1fr_auto] md:gap-x-8 2xl:grid-cols-1 2xl:content-start">
-            <div className="flex flex-col md:gap-8">
+              Tablet to xl: logo and address on the left, social and contact on the right, hours below.
+              2xl to 3xl: "contents" puts these blocks straight in the main grid, so the hours can span its full width */}
+          <div className="grid grid-cols-1 md:grid-cols-[1fr_auto] md:gap-x-8 2xl:grid-cols-1 2xl:content-start 2xl:max-3xl:contents">
+            <div className="flex flex-col md:gap-8 2xl:max-3xl:col-start-1 2xl:max-3xl:row-start-1">
               <Link href="/" className="w-fit">
                 <Image
                   src={footerData.logo}
@@ -35,7 +36,7 @@ export default function Footer() {
               </div>
             </div>
 
-            <div className="flex flex-col md:gap-8 lg:gap-[22.59px] md:items-end 2xl:items-start 2xl:mt-9">
+            <div className="flex flex-col md:gap-8 lg:gap-[22.59px] md:items-end 2xl:items-start 2xl:mt-9 2xl:max-3xl:col-start-1 2xl:max-3xl:row-start-2">
               {/* Social */}
               <div className="flex items-center gap-[11.29px]">
                 {footerData.social.map((s, i) => (
@@ -72,12 +73,12 @@ export default function Footer() {
               </div>
             </div>
 
-            {/* Working hours */}
-            <div className="mt-8 md:col-start-1 2xl:mt-11">
+            {/* Working hours. md to 3xl: one full-width row, the title on the left and the hours beside it */}
+            <div className="mt-8 md:col-start-1 2xl:mt-11 md:max-3xl:col-span-full md:max-3xl:flex md:max-3xl:flex-wrap md:max-3xl:items-center md:max-3xl:justify-between md:max-3xl:gap-x-8 md:max-3xl:gap-y-2 md:max-3xl:border-y md:max-3xl:border-[#E6E6E6] md:max-3xl:py-4 2xl:max-3xl:row-start-3">
               <p className="text-primary text-[20px] lg:text-[24px] leading-[1.3] tracking-[-0.03em]">Working Hours</p>
-              <ul className="mt-2 lg:mt-[5px] lg:flex gap-4">
+              <ul className="mt-2 lg:mt-[5px] lg:flex flex-col gap-1 md:max-3xl:mt-0 md:max-3xl:flex md:max-3xl:flex-row md:max-3xl:flex-wrap md:max-3xl:gap-x-8">
                 {footerData.workingHours.map((h) => (
-                  <li key={h.label} className="text-paragraph text-[16px] md:text-[18px] leading-[30px] md:leading-[35px]">
+                  <li key={h.label} className="text-paragraph text-[16px] md:text-[18px] leading-[30px] !md:leading-[35px]">
                     <span className="font-medium tracking-[-0.03em]">{h.label}</span> : {h.value}
                   </li>
                 ))}
@@ -90,7 +91,7 @@ export default function Footer() {
               smaller screens list it last */}
           <nav
             aria-label="Footer"
-            className="grid grid-cols-2 gap-x-4 gap-y-8 md:grid-cols-3 md:gap-x-6 lg:grid-cols-4 lg:gap-y-10.5 2xl:grid-cols-[235px_240px_220px_1fr] 2xl:gap-x-0 3xl:grid-cols-[290px_290px_290px_1fr]"
+            className="grid grid-cols-2 gap-x-4 gap-y-8 2xl:max-3xl:col-start-2 2xl:max-3xl:row-start-1 2xl:max-3xl:row-span-2 md:grid-cols-3 md:gap-x-6 lg:grid-cols-4 lg:gap-y-10.5 2xl:grid-cols-[235px_240px_220px_1fr] 2xl:gap-x-0 3xl:grid-cols-[290px_290px_290px_1fr]"
           >
             {[...footerData.navColumns.filter((c) => !c.side), ...footerData.navColumns.filter((c) => c.side)].map((col) => (
               <div

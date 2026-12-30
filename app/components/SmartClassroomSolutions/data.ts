@@ -516,7 +516,7 @@ const relatedData: IconGridData = {
       title: "Managed Wi-Fi",
       description: "Wireless coverage for student devices.",
       featured: false,
-      href: "/managed-wi-fi-solutions",
+      href: "/managed-wifi-solutions-dubai",
     },
     {
       icon: "Cctv",

@@ -16,7 +16,7 @@ import { sdWanBranchConnectivityDubai as page } from "./data";
 // The head tags and JSON-LD are in ./seo.ts, printed by the route's page.tsx.
 const Index = () => (
   <>
-    <Hero page={page} sideFadeVariant="light" />
+    <Hero page={page} sideFadeVariant="light" mobileImageRatio="941/890" mobileImageMaxHeight={600} mobileImagePosition="center bottom" />
     <LogosSection s={section(page, 0, "logos")} />
     <ProblemsSection s={section(page, 1, "problems")} /> {/* #why-sd-wan */}
     <OverviewSection s={section(page, 2, "overview")} /> {/* #sd-wan-services */}
@@ -24,13 +24,11 @@ const Index = () => (
     <BlocksSection s={section(page, 4, "blocks")} /> {/* #sd-wan-vs-mpls */}
     <BlocksSection s={section(page, 5, "blocks")} /> {/* #is-sd-wan-right */}
     <TableSection s={section(page, 6, "table")} /> {/* #sd-wan-applications */}
-    <BlocksSection s={section(page, 7, "blocks")} /> {/* #sd-wan-security */}
-    <ChoicesSection s={section(page, 8, "choices")} /> {/* #sd-wan-platforms */}
-    <ChoicesSection s={section(page, 9, "choices")} /> {/* #sd-wan-deployment */}
-    <ChoicesSection s={section(page, 10, "choices")} /> {/* #managed-sd-wan */}
-    <ReviewsSection s={section(page, 11, "reviews")} /> {/* #client-reviews */}
-    <BlocksSection s={section(page, 12, "blocks")} /> {/* #related-services */}
-    <FaqBlock s={section(page, 13, "faq")} /> {/* #sd-wan-faq */}
+    <OverviewSection s={section(page, 7, "overview")} /> {/* #why-gs-it */}
+    <ReviewsSection s={section(page, 8, "reviews")} /> {/* #client-reviews */}
+    <ChoicesSection s={section(page, 9, "choices")} /> {/* #sd-wan-platforms */}
+    <BlocksSection s={section(page, 10, "blocks")} /> {/* #related-services */}
+    <FaqBlock s={section(page, 11, "faq")} /> {/* #sd-wan-faq */}
     <Enquiry page={page} />
   </>
 );

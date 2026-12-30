@@ -19,6 +19,12 @@ export interface QuoteData {
   highlightLast: number;
   text: string;
   image: string;
+  /** Phones (below 640px): photo shown instead of `image` */
+  mobileImage?: string;
+  /** Below 1024px: photo height in px (default 220, 280 from 640px) */
+  mobileImageHeight?: number;
+  /** Phones: which part of `mobileImage` stays in view, e.g. "60% 10%" */
+  mobileImagePosition?: string;
   contacts: { icon: string; text: string; href: string }[];
   form: {
     title: string;
@@ -102,8 +108,25 @@ export default function QuoteForm({ data, id }: { data: QuoteData; id?: string }
       {data.image && (
         <>
           {/* Mobile & tablet: the photo is a banner on top of the section, fading into white */}
-          <div className="relative h-[220px] sm:h-[280px] lg:hidden">
-            <img src={data.image} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full object-cover object-right" />
+          <div
+            className="relative h-[220px] sm:h-[280px] lg:hidden"
+            style={data.mobileImageHeight ? { height: data.mobileImageHeight } : undefined}
+          >
+            {data.mobileImage && (
+              <img
+                src={data.mobileImage}
+                alt=""
+                aria-hidden="true"
+                className="absolute inset-0 h-full w-full object-cover sm:hidden"
+                style={{ objectPosition: data.mobileImagePosition }}
+              />
+            )}
+            <img
+              src={data.image}
+              alt=""
+              aria-hidden="true"
+              className={`absolute inset-0 h-full w-full object-cover object-right ${data.mobileImage ? "max-sm:hidden" : ""}`}
+            />
             <div className="absolute inset-x-0 top-0 -bottom-2 bg-[linear-gradient(180deg,rgba(255,255,255,0)_35%,rgba(255,255,255,0.5)_62%,rgba(255,255,255,0.88)_82%,#fff_94%)]" />
           </div>
           {/* Desktop: the photo is the section background, faded behind the copy */}

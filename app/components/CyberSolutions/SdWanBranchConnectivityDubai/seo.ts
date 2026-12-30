@@ -20,7 +20,7 @@ const PATH = `/${page.slug}`;
 const URL = canonicalUrl(PATH);
 const TITLE = "SD-WAN Solutions in Dubai | Branch Connectivity | GS IT";
 const DESCRIPTION =
-  "SD-WAN in Dubai for multi-branch businesses: WAN design, dual-link failover, MPLS and 4G/5G integration, Cisco, Fortinet, Aruba and Sophos, and managed support.";
+  "SD-WAN in Dubai for multi-branch businesses: WAN design, dual-link failover, MPLS and 4G/5G integration, Cisco, Fortinet, HPE and Sophos, and managed support.";
 const OG_TITLE = "SD-WAN & Branch Connectivity in Dubai | GS IT";
 const OG_DESCRIPTION =
   "GS IT designs, installs and supports SD-WAN for businesses with several offices, stores or sites in Dubai, with automatic failover and central management.";
