@@ -3,7 +3,7 @@ import Index from "@/app/components/ManagedWifiSolutions/Index";
 import { canonicalUrl } from "@/app/components/common/site";
 
 export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/managed-wi-fi-solutions") },
+  alternates: { canonical: canonicalUrl("/managed-wifi-solutions-dubai") },
 };
 
 const page = async () => {

@@ -334,7 +334,7 @@ export const technologyPartnersPage = {
     imageAlt: "Stacked blue and clear glass cubes on a light blue background",
     buttons: [
       { text: "Explore partners", href: "#directory", hideUrl: true },
-      { text: "Talk to an expert", href: "/contact-us", outline: true },
+      { text: "Talk to an expert", href: "/contact-it-services-dubai", outline: true },
     ],
   },
   directory: {

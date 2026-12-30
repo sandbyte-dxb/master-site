@@ -46,7 +46,7 @@ export const whatIsCablingData = {
       links: [
         { text: "switching and routing", href: "/switching-and-routing-solutions" },
         { text: "Wi-Fi", href: "/wifi-solutions" },
-        { text: "CCTV", href: "/cctv-installation-and-maintenance" },
+        { text: "CCTV", href: "/cctv-solutions" },
         { text: "access control", href: "/access-control-systems" },
       ],
     },

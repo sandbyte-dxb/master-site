@@ -24,7 +24,7 @@ export const page: MicrosoftPageContent = {
     heading: "Microsoft Perception in Dubai\nAI agents for security operations",
     highlightLast: 5,
     description:
-      "Microsoft Perception, first shown as Project Perception, puts teams of AI agents to work inside the Microsoft Defender portal. They look for weak points, investigate alerts and recommend fixes, and your team approves the critical actions. It needs Microsoft 365 E5 or E7. GS IT checks your licenses, sets it up and keeps the spend under control.",
+      "Microsoft Perception, first shown as Project Perception, puts teams of AI agents to work inside the Microsoft Defender portal. They look for weak points, investigate alerts and recommend fixes, and your team approves the critical actions. It needs Microsoft 365 E5 or E7. GS IT checks your licenses, sets it up and helps you track the spend.",
     backgroundImage: "/assets/images/microsoft/microsoft-perception-banner.jpeg",
     backgroundImageAlt: HERO_ALT,
     mobbanner: "/assets/images/microsoft/microsoft-perception-mob-banner.jpeg",
@@ -49,7 +49,7 @@ export const page: MicrosoftPageContent = {
     points: [
       { value: "3 teams", desc: "of AI agents: red, blue and green" },
       { value: "E5 or E7", desc: "license needed to use it" },
-      { value: "Pay as you go", desc: "billing, with a budget you set" },
+      { value: "Pay as you go", desc: "billing, with budget alerts" },
     ],
   },
   sections: [
@@ -117,7 +117,7 @@ export const page: MicrosoftPageContent = {
               "Detection authoring for new rules",
               "Threat Intelligence Agent for context on attackers",
             ],
-            licence: { label: "Status", text: "Generally available." },
+            licence: { label: "Status", text: "These four agents are generally available. New threat hunting and incident remediation agents are in preview." },
           },
           {
             id: "perception-red",
@@ -150,7 +150,7 @@ export const page: MicrosoftPageContent = {
             ],
             licence: {
               label: "Status",
-              text: "Posture Prioritization is generally available. The two risk reduction agents are in preview.",
+              text: "Posture Prioritization is generally available. The risk reduction agents are in preview, and the identity agent needs Microsoft 365 E7.",
             },
           },
           {
@@ -215,7 +215,7 @@ export const page: MicrosoftPageContent = {
           {
             kicker: "GS IT",
             title: "Budget set before go-live",
-            text: "We run the cost estimate with you, set the budget and check spend against results.",
+            text: "We run the cost estimate with you, set a budget alert and check spend against results. The alert warns you but doesn't stop usage, so we agree in advance what to do if you reach it.",
           },
         ],
         columns: 4,
@@ -304,7 +304,7 @@ export const page: MicrosoftPageContent = {
       {
         question: "Which license do we need for Microsoft Perception?",
         answer:
-          "Microsoft lists Microsoft 365 E5 or E7 as the requirement, and usage is billed on top. You also need a Security Administrator to complete setup and Defender role-based access active on at least one product. We check all three first.",
+          "Microsoft lists Microsoft 365 E5 or E7 as the requirement, and usage is billed on top. The Identity Risk Reduction Agent needs E7. You also need a Security Administrator to complete setup and Defender role-based access active on at least one product. We check all of this first.",
         links: [{ text: "Microsoft 365 E5 or E7", href: "/microsoft-365-pricing-plans" }],
       },
       {
