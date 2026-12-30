@@ -22,12 +22,16 @@ export const bannerData = {
   highlightLast: 3,
   description:
     "GS IT provides remote IT support to businesses in Dubai and across the UAE on an annual contract. Report an issue and an engineer starts working on it within 0–10 minutes. Everything is handled remotely, so there are no site visits to arrange.",
-  backgroundImage: `${IMG}/banner.jpg`,
-  mobbanner: `${IMG}/mob-banner.jpg`,
+  backgroundImage: `${IMG}/remote-support-banner.jpeg`,
+  mobbanner: `${IMG}/remote-support-mobile-banner.jpeg`,
+  // Tablets (768–1279px): the photo smaller and clear of the copy, its lower edge fading into the dark background
+  tabletImage: `${IMG}/remote-support-banner-tablet.jpeg`,
+  tabletImageFade: "linear-gradient(90deg, #231f1e 0%, #231f1e 50%, #231f1e00 66%)",
   backgroundImageAlt: "Remote IT support engineers with headsets working at a help desk",
   buttons: [
     { text: "Get a quote", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: QUOTE, hideUrl: true },
-    { text: "See what's covered", icon: "ArrowRight", bgButton: "bg-transparent", dark: false, href: "#scope", hoverScroll: true, hideUrl: true },
+    // outline button on the dark photo; phones have a light banner, so a solid blue button there
+    { text: "See what's covered", icon: "ArrowRight", bgButton: "bg-primary md:bg-transparent md:!border-white/55", hoverBg: "bg-white/10", dark: true, href: "#scope", hoverScroll: true, hideUrl: true },
   ],
   points: [
     { value: "0–10 min", desc: "Remote response" },

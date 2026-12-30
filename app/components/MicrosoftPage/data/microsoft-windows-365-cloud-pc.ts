@@ -16,7 +16,7 @@ export const page: MicrosoftPageContent = {
     heading: "Windows 365 Cloud PC in Dubai\nyour Windows desktop on any device",
     highlightLast: 6,
     description: "Windows 365 gives each user a personal Windows PC that runs in Microsoft's cloud and streams to a laptop, Mac, tablet or browser. Apps, files and settings stay in the Cloud PC, not on the device. GS IT helps UAE businesses choose the right edition, set up and secure Cloud PCs, and support the people using them.",
-    backgroundImage: "/assets/images/microsoft/microsoft-windows-365-cloud-pc-banner.jpeg",
+    backgroundImage: "/assets/images/microsoft/microsoft-windows-365-cloud-pc-wide-banner.jpeg",
     backgroundImageAlt: "Professional working on a laptop with the same desktop on a tablet",
     mobbanner: "/assets/images/microsoft/microsoft-windows-365-cloud-pc-mob-banner.jpeg",
     buttons: [
@@ -40,15 +40,15 @@ export const page: MicrosoftPageContent = {
     points: [
       {
         value: "Any device",
-        desc: "Windows, Mac, iOS, Android, browser"
+        desc: "Windows, Mac, iOS,\n Android, browser"
       },
       {
         value: "UAE North",
-        desc: "Azure region for Enterprise Cloud PCs"
+        desc: "Azure region for \nEnterprise Cloud PCs"
       },
       {
         value: "Fixed",
-        desc: "monthly cost per user"
+        desc: "monthly cost \nper user"
       }
     ]
   },

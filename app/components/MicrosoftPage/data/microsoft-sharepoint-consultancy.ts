@@ -36,6 +36,8 @@ export const page: MicrosoftPageData = {
     },
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
+  heroMobileImageHeight: 340, // phones: banner photo 340px tall
+  heroMobileImagePosition: "center 15%", // large phones: keeps the faces and the logo in view when the height is cropped
   heroOverlay: true, // white fade on the left, behind the copy
   hero: {
     tag: "Microsoft SharePoint Consultancy",

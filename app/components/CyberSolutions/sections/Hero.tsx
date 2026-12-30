@@ -16,6 +16,7 @@ const ARROW = "/assets/images/icons/fullarrow.svg";
 // pointsClass: optional, extra classes on each key figure under the buttons, e.g. to space them evenly (BCDR page)
 // buttonsOneLine: optional (default off), with tabletFade: keeps each button label on one line below 1280px
 // mobileImageHeight: optional, phones: the banner photo at this height in px (e.g. 340), cropped to fit; left off: the photo at its own shape
+// mobileImagePosition: optional, with mobileImageHeight: the part of the photo kept on phones (CSS object-position, e.g. "center 20%"; default: center)
 export default function Hero({
   page,
   art,
@@ -28,6 +29,7 @@ export default function Hero({
   pointsClass,
   buttonsOneLine = false,
   mobileImageHeight,
+  mobileImagePosition,
 }: {
   page: CyberSolutionContent; // a full CyberSolutionPage fits too
   art?: ReactNode;
@@ -40,6 +42,7 @@ export default function Hero({
   pointsClass?: string;
   buttonsOneLine?: boolean;
   mobileImageHeight?: number;
+  mobileImagePosition?: string;
 }) {
   const h = page.hero;
   return (
@@ -80,6 +83,7 @@ export default function Hero({
       darkTone={darkTone}
       contentWidthLg="60"
       mobileImageHeight={mobileImageHeight}
+      mobileImagePosition={mobileImagePosition}
       art={art}
     />
   );
