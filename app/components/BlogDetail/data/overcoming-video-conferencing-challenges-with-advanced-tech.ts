@@ -51,11 +51,11 @@ export const overcomingVideoConferencingChallengesWithAdvancedTech: BlogPostCont
     "items": [
       {
         "question": "Why do remote participants hear an echo?",
-        "answer": "Echo usually means the room's echo cancellation is off, misconfigured or overwhelmed by a reflective room. Although remote participants are the ones who hear it, the echo starts in the meeting room, where their voice comes out of the speakers and is picked up again by the microphones. Checking that room's audio setup is the best place to start."
+        "answer": "Echo usually means the room's echo cancellation is off, misconfigured or overwhelmed by a <a href=\"/room-acoustics-sound-masking-solutions\">reflective room</a>. Although remote participants are the ones who hear it, the echo starts in the meeting room, where their voice comes out of the speakers and is picked up again by the microphones. Checking that room's audio setup is the best place to start."
       },
       {
         "question": "Why does video freeze in one room only?",
-        "answer": "The network is the most common cause, especially when the room system runs on Wi-Fi. Check the wired connection, switch port errors and bandwidth."
+        "answer": "The network is the most common cause, especially when the room system runs on Wi-Fi. Check the <a href=\"/network-solutions\">wired connection</a>, switch port errors and bandwidth."
       },
       {
         "question": "How often should meeting rooms be tested?",

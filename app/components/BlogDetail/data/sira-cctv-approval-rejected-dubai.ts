@@ -110,7 +110,7 @@ export const siraCctvApprovalRejectedDubai: BlogPostContent = {
   },
   "cta": {
     "heading": "Rejected by SIRA?\nGet a clear correction plan.",
-    "text": "Send us the rejection notes and your drawings. We will map each point to the manual and tell you what needs to change.",
+    "text": "Tell us what the rejection notes say. We will map each point to the manual and tell you what needs to change.",
     "buttons": [
       {
         "text": "Review my rejection",

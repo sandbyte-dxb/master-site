@@ -52,7 +52,7 @@ export const ransomwareInUaePrepareForAiPoweredCyberattacks: BlogPostContent = {
     "items": [
       {
         "question": "What is the single most important ransomware control?",
-        "answer": "Isolated backups with tested restores are the most important control. Prevention reduces the chance of an attack, but recovery decides whether the business keeps running."
+        "answer": "<a href=\"/backup-as-a-service\">Isolated backups with tested restores</a> are the most important control. Prevention reduces the chance of an attack, but recovery decides whether the business keeps running."
       },
       {
         "question": "How often should we test restores?",
@@ -64,7 +64,7 @@ export const ransomwareInUaePrepareForAiPoweredCyberattacks: BlogPostContent = {
       },
       {
         "question": "Does antivirus stop ransomware?",
-        "answer": "Traditional antivirus alone is not enough. Endpoint detection and response, patching, multifactor authentication (MFA), segmentation and isolated backups work together."
+        "answer": "Traditional antivirus alone is not enough. Endpoint detection and response, patching, <a href=\"/identity-and-access-management-solutions\">multifactor authentication (MFA)</a>, segmentation and isolated backups work together."
       }
     ]
   },
