@@ -1,19 +1,14 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { enquiryHref as enq } from "@/app/components/common/Sections/enquiry";
-import type { SecurityPartnerData } from "../types";
+import type { SecurityPartnerContent } from "../types";
 
 const img = (file: string) => `/assets/images/security-partners/${file}`;
 
 // Generated from the security partner pages handoff: pages/eset-partner-dubai.html
-export const esetPartnerDubai: SecurityPartnerData = {
+// Visible content only: head tags and schema are in ../seo/eset-partner-dubai.seo.ts
+export const esetPartnerDubai: SecurityPartnerContent = {
   slug: "eset-partner-dubai",
   heroStyle: "light",
-  seo: {
-    title: "ESET Partner in Dubai | ESET PROTECT Licences | GS IT",
-    description: "GS IT is an ESET partner in Dubai, supplying ESET PROTECT endpoint, XDR and MDR licences, with deployment, renewals and managed support across the UAE.",
-    image: img("eset/eset-hero.webp"),
-    imageAlt: "ESET endpoint protection on a laptop with the Dubai skyline",
-  },
   bannerData: {
     crumbs: [
       { label: "Cyber Security", href: "/cyber-security-solutions-dubai" },
@@ -22,12 +17,13 @@ export const esetPartnerDubai: SecurityPartnerData = {
     tag: "ESET Partner in Dubai",
     heading: "ESET partner in Dubai\n for endpoint protection, XDR and MDR",
     highlightLast: 6,
-    description: "GS IT is an ESET partner in Dubai, supplying ESET PROTECT licences across the UAE. We choose the right tier, deploy it to every device from one console and keep it updated and renewed, so protection stays strong without slowing your people down.",
+    description: "GS IT is an ESET partner in Dubai, supplying ESET PROTECT licenses across the UAE. We choose the right tier, deploy it to every device from one console and keep it updated and renewed, so protection stays strong without slowing your people down.",
     backgroundImage: img("eset/eset-hero.webp"),
+    backgroundImageAlt: "ESET endpoint security shield on a laptop with the Dubai skyline behind",
     mobbanner: img("eset/eset-hero.webp"),
     buttons: [
-      { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-      { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }) },
+      { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+      { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }), hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "delivering IT in the UAE" },
@@ -48,7 +44,7 @@ export const esetPartnerDubai: SecurityPartnerData = {
         title: "Years in cybersecurity",
         dim: "European-based",
         text: [
-          "ESET has built security software for more than three decades, with research and development centres across the world.",
+          "ESET has built security software for more than three decades, with research and development centers across the world.",
         ],
       },
       {
@@ -56,7 +52,7 @@ export const esetPartnerDubai: SecurityPartnerData = {
         title: "One console",
         dim: "Cloud or on-premises",
         text: [
-          "Manage every endpoint, server and mobile device from ESET PROTECT in the cloud, or ESET PROTECT On-Prem in your own data centre.",
+          "Manage every endpoint, server and mobile device from ESET PROTECT in the cloud, or ESET PROTECT On-Prem in your own data center.",
         ],
       },
       {
@@ -89,7 +85,7 @@ export const esetPartnerDubai: SecurityPartnerData = {
           { title: "ESET PROTECT Entry", text: "Modern endpoint protection and server security, managed from one console." },
           {
             title: "ESET PROTECT Advanced",
-            text: "Adds full disk encryption, cloud sandboxing against zero-day threats and mobile threat defence.",
+            text: "Adds full disk encryption, cloud sandboxing against zero-day threats and mobile threat defense.",
           },
           {
             title: "ESET PROTECT Complete",
@@ -171,18 +167,18 @@ export const esetPartnerDubai: SecurityPartnerData = {
       {
         icon: "<rect x=\"4\" y=\"5\" width=\"16\" height=\"15\" rx=\"2\"/><path d=\"M4 10h16M9 3v4M15 3v4\"/>",
         title: "Renewals tracked",
-        text: "We track every subscription and renew on time, including licences bought elsewhere.",
+        text: "We track every subscription and renew on time, including licenses bought elsewhere.",
       },
     ],
     button: {
-      text: "Get a licence quote",
+      text: "Get a license quote",
       icon: "ArrowRight",
       bgButton: "bg-primary",
       dark: true,
       href: enq("new", { src: "Licensing: Get a licence quote" }),
     },
     secondaryButton: {
-      text: "Renew a licence",
+      text: "Renew a license",
       icon: "",
       bgButton: "bg-white",
       dark: false,
@@ -193,17 +189,17 @@ export const esetPartnerDubai: SecurityPartnerData = {
     tag: "What GS IT delivers",
     heading: "From first assessment\n to support after go-live",
     highlightLast: 4,
-    subhead: "Security tools only protect you when they are set up and looked after properly. We handle the licence, the setup and the day-to-day.",
+    subhead: "Security tools only protect you when they are set up and looked after properly. We handle the license, the setup and the day-to-day.",
     data: [
       {
         icon: "Search",
         title: "Assessment and sizing",
-        description: "We review your environment, users and risks, then recommend the ESET products and licence level that fit, nothing more.",
+        description: "We review your environment, users and risks, then recommend the ESET products and license level that fit, nothing more.",
       },
       {
         icon: "Package",
         title: "Licensing and supply",
-        description: "Genuine ESET licences registered to your organisation, with every renewal date tracked.",
+        description: "Genuine ESET licenses registered to your organization, with every renewal date tracked.",
       },
       {
         icon: "Wrench",
@@ -231,9 +227,9 @@ export const esetPartnerDubai: SecurityPartnerData = {
     data: [
       { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
       {
-        value: "10 min",
-        title: "Critical response on AMC",
-        text: "Remote response time on critical issues for clients on a GS IT AMC contract.",
+        value: "0–10 min",
+        title: "Remote response on all priorities",
+        text: "Remote response time for clients on a GS IT AMC contract.",
       },
       {
         value: `${portfolioData.employees}+`,
@@ -249,7 +245,7 @@ export const esetPartnerDubai: SecurityPartnerData = {
     faqData: [
       {
         question: "Is GS IT an ESET partner in Dubai?",
-        answer: "Yes. GS IT is an ESET partner in Dubai. We supply ESET PROTECT licences, deploy and configure them on every device, and manage and renew them for organisations across the UAE, so protection stays current without your team chasing it.",
+        answer: "Yes. GS IT is an ESET partner in Dubai. We supply ESET PROTECT licenses, deploy and configure them on every device, and manage and renew them for organizations across the UAE, so protection stays current without your team chasing it.",
       },
       {
         question: "Which ESET PROTECT tier do we need?",
@@ -257,14 +253,14 @@ export const esetPartnerDubai: SecurityPartnerData = {
       },
       {
         question: "Cloud console or on-premises?",
-        answer: "ESET PROTECT in the cloud needs no server and is updated for you. ESET PROTECT On-Prem runs in your own data centre for organisations that must keep management data in-house. Protection on devices is the same either way, and you can move between them later.",
+        answer: "ESET PROTECT in the cloud needs no server and is updated for you. ESET PROTECT On-Prem runs in your own data center for organizations that must keep management data in-house. Protection on devices is the same either way, and you can move between them later.",
       },
       {
-        question: "Does one licence cover mobile phones?",
-        answer: "Yes. ESET PROTECT tiers cover computers, laptops and smartphones under one subscription, so you do not buy separate licences for each operating system. Android and iOS devices are managed from the same console as your Windows and macOS machines, under one licence.",
+        question: "Does one license cover mobile phones?",
+        answer: "Yes. ESET PROTECT tiers cover computers, laptops and smartphones under one subscription, so you do not buy separate licenses for each operating system. Android and iOS devices are managed from the same console as your Windows and macOS machines, under one license.",
       },
       {
-        question: "Can you renew ESET licences bought from another reseller?",
+        question: "Can you renew ESET licenses bought from another reseller?",
         answer: "Yes. We renew existing ESET subscriptions bought from another reseller. At the same time we review your console, policies and device coverage, fix any gaps, and take the deployment into ongoing support, with every renewal date tracked so cover never lapses.",
       },
       {
@@ -279,8 +275,8 @@ export const esetPartnerDubai: SecurityPartnerData = {
     highlightLast: 4,
     steps: [
       "Tell us your users, devices and what you need to protect.",
-      "We review your environment and recommend the right ESET products and licences.",
-      "You get a clear proposal with scope, licences, timeline and quote.",
+      "We review your environment and recommend the right ESET products and licenses.",
+      "You get a clear proposal with scope, licenses, timeline and quote.",
     ],
     glance: {
       strong: "ESET partner in Dubai",
@@ -290,17 +286,17 @@ export const esetPartnerDubai: SecurityPartnerData = {
     tabs: [
       {
         value: "new",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a ESET quote",
-        pickName: "New licences",
+        pickName: "New licenses",
         doneName: "ESET quote",
       },
       {
         value: "renewal",
         label: "Renewal",
-        title: "Renew your ESET licence",
+        title: "Renew your ESET license",
         pickName: "Renewal",
-        doneName: "licence renewal",
+        doneName: "license renewal",
       },
       {
         value: "upgrade",
@@ -329,7 +325,7 @@ export const esetPartnerDubai: SecurityPartnerData = {
           "Encryption",
           "Email and cloud app security",
           "XDR or MDR",
-          "Licence renewal",
+          "License renewal",
         ],
       },
       {
