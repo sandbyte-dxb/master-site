@@ -1,50 +1,13 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/AbsenPartnerDubai/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { seo, faqHeaderData } from "@/app/components/AbsenPartnerDubai/data";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { absenPartnerMetadata, absenPartnerJsonLd } from "@/app/components/AbsenPartnerDubai/seo";
 
-const URL = `${SITE}/absen-partner-dubai`;
-
-export const metadata: Metadata = {
-    title: seo.title,
-    description: seo.description,
-    alternates: { canonical: canonicalUrl(URL) },
-    openGraph: {
-        type: "website",
-        siteName: "GS IT",
-        url: URL,
-        title: seo.ogTitle,
-        description: seo.ogDescription,
-        images: [`${SITE}${seo.image}`],
-    },
-};
-
-// Breadcrumb and FAQ structured data
-const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-            { "@type": "ListItem", position: 2, name: "Absen Partner Dubai", item: URL },
-        ],
-    },
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: faqHeaderData.faqData.map((f) => ({
-            "@type": "Question",
-            name: f.question,
-            acceptedAnswer: { "@type": "Answer", text: f.answer },
-        })),
-    },
-];
+// Head tags and JSON-LD live in the page's SEO file (AbsenPartnerDubai/seo.ts).
+export const generateMetadata = absenPartnerMetadata;
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: absenPartnerJsonLd() }} />
         <PageSchema path="/absen-partner-dubai" />
         <Index />
     </>

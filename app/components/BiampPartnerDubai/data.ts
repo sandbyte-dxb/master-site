@@ -11,9 +11,10 @@ export const bannerData = {
   description:
     "GS IT is an authorized Biamp dealer in the UAE. We design, install and support Biamp audio systems across the country, from a single meeting room to a full building. We size each space to the right Biamp system, show it working in your room, and stay accountable after go-live.",
   backgroundImage: `${IMG}/banner.webp`,
+  backgroundImageAlt: "Boardroom with a Biamp sound bar below the wall display",
   mobbanner: `${IMG}/mob-banner.jpeg`,
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -219,7 +220,7 @@ export const whyData = {
     "A Biamp room depends on the network, the display, the meeting platform and the room itself. We support all four, so a fault has one owner.",
   data: [
     { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
-    { value: "10 min", title: "Critical remote response", text: "Remote response time on critical issues under our support agreements." },
+    { value: "0–10 min", title: "Remote response on all priorities", text: "Remote response time under our support agreements." },
     { value: `${portfolioData.employees}+`, title: "Specialists in-house", text: "Separate teams for AV installation, programming and network." },
   ],
 };
@@ -247,7 +248,7 @@ export const faqHeaderData = {
     {
       question: "Can you work with our existing Biamp system?",
       answer:
-        "Yes. We audit existing Tesira, Devio and Parlé installations, update firmware, reprogramme and retune rooms, and extend the system to new spaces.",
+        "Yes. We audit existing Tesira, Devio and Parlé installations, update firmware, reprogram and retune rooms, and extend the system to new spaces.",
     },
     {
       question: "Can we hear Biamp before we commit?",

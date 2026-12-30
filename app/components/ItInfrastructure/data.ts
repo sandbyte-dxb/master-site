@@ -364,7 +364,8 @@ export const BridgingData = {
   {
     scenario: "Storage with no backup or mirroring plan",
     without: "A single failure can mean permanent data loss",
-    with: "Backup and synchronized storage planned together, with copies kept off-site"
+    with: "Backup and synchronized storage planned together, with copies kept off-site",
+    withLinks: [{ text: "synchronized storage", href: "/synchronized-data-storage" }],
   },
   {
     scenario: "Wi-Fi access points added only after complaints",

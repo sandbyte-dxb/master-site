@@ -12,24 +12,13 @@ import type { ResponsibilityData } from "./Sections/ResponsibilityTable";
 // Synchronized data storage page (/synchronized-data-storage).
 // TODO: hero photo. The handoff's synchronized-data-storage-hero.webp was not supplied,
 // so the NAS storage banner stands in until it is added.
-const BANNER = "/assets/images/synchronized-data-storage/banner.png";
+const BANNER = "/assets/images/synchronized-data-storage/banner.webp";
 const BANNER_MOB = "/assets/images/synchronized-data-storage/banner-mob2.jpg";
 
 const SYNOLOGY = { text: "Synology", href: "/synology-partner-dubai" };
 const QNAP = { text: "QNAP", href: "/qnap-partner-dubai" };
 const ACRONIS = { text: "Acronis", href: "/acronis-partner-dubai" };
 const VEEAM = { text: "Veeam", href: "/veeam-partner-dubai" };
-
-export const seo = {
-  title: "Synchronized Data Storage in Dubai | File Sync | GS IT",
-  description:
-    "Synchronized data storage for UAE businesses: one current version of every file across offices, devices and Microsoft 365, delivered by GS IT in Dubai.",
-  ogTitle: "Synchronized Data Storage in Dubai | GS IT",
-  ogDescription:
-    "One current version of every file across your offices, devices and cloud. Designed, deployed and supported by GS IT in Dubai.",
-  url: "https://www.gs-it.ae/synchronized-data-storage",
-  image: BANNER,
-};
 
 export const bannerData: FeatureItem = {
   // crumbs: [
@@ -38,8 +27,8 @@ export const bannerData: FeatureItem = {
   //   { label: "Synchronized Data Storage" },
   // ],
   tag: "Synchronized Storage Solutions · Dubai & UAE",
-  heading: "Same Files, Every Office\nSynchronized Data Storage",
-  highlightLast: 3,
+  heading: "Synchronized Data Storage in Dubai\nSame Files, Every Office",
+  highlightLast: 4,
   description:
     "Update a proposal in Dubai, and your Abu Dhabi team reviews the exact same version moments later. GS IT makes this cross-office work effortless via synchronized storage solutions built on Synology, QNAP, or Microsoft 365 across the UAE.",
   backgroundImage: BANNER,
@@ -300,8 +289,8 @@ export const whyData: WhyDataType = {
 
 export const faqData = {
   tag: "FAQ",
-  heading: "Common Questions About File Sync",
-  highlightLast: 3,
+  heading: "Frequently Asked Questions\non Synchronized Data Storage",
+  highlightLast: 4,
   faqData: [
     {
       question: "Is file sync the same as backup?",

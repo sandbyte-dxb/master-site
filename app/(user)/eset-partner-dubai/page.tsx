@@ -1,16 +1,14 @@
 import Index from "@/app/components/SecurityPartners/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { securityMetadata, securityJsonLd } from "@/app/components/SecurityPartners/metadata";
 import { esetPartnerDubai as data } from "@/app/components/SecurityPartners/data/eset-partner-dubai";
-import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { esetPartnerMetadata, esetPartnerJsonLd } from "@/app/components/SecurityPartners/seo/eset-partner-dubai.seo";
 
-export const metadata = securityMetadata(data);
-
-const jsonLd = securityJsonLd(data);
+// Head tags and JSON-LD live in the page's SEO file (SecurityPartners/seo/eset-partner-dubai.seo.ts).
+export const generateMetadata = esetPartnerMetadata;
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: esetPartnerJsonLd() }} />
         <PageSchema path="/eset-partner-dubai" />
         <Index data={data} />
     </>

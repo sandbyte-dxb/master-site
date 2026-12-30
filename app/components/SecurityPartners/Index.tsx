@@ -7,10 +7,10 @@ import BundleCards from "@/app/components/common/Sections/BundleCards";
 import ServicesGrid from "@/app/components/common/Sections/ServicesGrid";
 import WhyMetrics from "@/app/components/common/Sections/WhyMetrics";
 import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
-import type { SecurityPartnerData } from "./types";
+import type { SecurityPartnerContent } from "./types";
 
 // Shared layout for the security partner pages and the Safetica DLP page
-const Index = ({ data }: { data: SecurityPartnerData }) => (
+const Index = ({ data }: { data: SecurityPartnerContent }) => (
   <>
     <BannerMain
       bannerData={data.bannerData}

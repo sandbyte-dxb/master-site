@@ -27,3 +27,6 @@ export interface AvPartnerData {
   footerCta?: { data: FooterCtaData; mobileImageHeight?: number };
   footNote: string;
 }
+
+// A page's visible content only: its head tags and schema live in its own SEO file (AvPartner/seo/<slug>.seo.ts)
+export type AvPartnerContent = Omit<AvPartnerData, "seo">;

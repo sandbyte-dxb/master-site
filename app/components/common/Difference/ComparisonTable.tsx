@@ -4,12 +4,21 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import type { Swiper as SwiperType } from "swiper";
 import "swiper/css";
+import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
 
 export interface ComparisonRow {
   scenario: string;
   without: string;
   with: string;
+  // Optional: phrases in the "with" text that link somewhere (e.g. [{ text: "synchronized storage", href: "/synchronized-data-storage" }]).
+  // Left off, the text shows as before.
+  withLinks?: TextWithLinks["links"];
 }
+
+// Links in the "with" column: white text on the blue column, underlined
+const withLinkCls = "underline underline-offset-[3px] hover:no-underline";
+const withText = (row: ComparisonRow) =>
+  row.withLinks ? <Linked value={{ text: row.with, links: row.withLinks }} className={withLinkCls} /> : row.with;
 
 interface ComparisonTableProps {
   data: ComparisonRow[];
@@ -208,7 +217,7 @@ export default function ComparisonTable({
         <div className="divide-y divide-[#d3d3d3]">
           {data.map((row, i) => (
             <div key={i} className="p-2 md:p-4  rowheight" ref={setRowRef(i)}>
-              <p className="text-18 text-white   ">{row.with}</p>
+              <p className="text-18 text-white   ">{withText(row)}</p>
             </div>
           ))}
         </div>
@@ -312,7 +321,7 @@ export default function ComparisonTable({
                 ref={setRowRef(i)}
                 className="p-2 md:p-4 xl:py-6  rowheight flex items-center"
               >
-                <p className="text-18 text-white  ">{row.with}</p>
+                <p className="text-18 text-white  ">{withText(row)}</p>
               </div>
             ))}
           </div>
