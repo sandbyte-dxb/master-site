@@ -6,7 +6,7 @@ export const meetingboardPro: YealinkProductData = {
   slug: "yealink-meetingboard-pro",
   seo: {
     title: "Yealink MeetingBoard Pro Dubai | Teams Interactive Display | GS IT",
-    description: "A 4K touch display with a built-in triple 50 MP camera, 16-mic array and speakers. It runs Microsoft Teams Rooms or Zoom Rooms natively, with USB BYOD mode an",
+    description: "Yealink MeetingBoard Pro in Dubai from GS IT. A 4K touch display with triple 50 MP camera and 16-mic array for Teams Rooms or Zoom Rooms.",
   },
   name: "Yealink MeetingBoard Pro",
   image: "/assets/images/yealink/meetingboard-pro.png",

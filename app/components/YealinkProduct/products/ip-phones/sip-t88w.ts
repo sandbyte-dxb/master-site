@@ -6,7 +6,7 @@ export const sipT88w: YealinkProductData = {
   slug: "sip-t88w",
   seo: {
     title: "Yealink SIP-T88W IP Phone Dubai | Android Touch Phone | GS IT",
-    description: "An Android 13 business phone with a 7-inch adjustable touch screen, corded HD handset, Wi-Fi 6 and Bluetooth 5.0, with the BTH88 Bluetooth handset available a",
+    description: "Yealink SIP-T88W IP phone in Dubai from GS IT. An Android 13 desk phone with a 7-inch touch screen, corded handset and Wi-Fi 6.",
   },
   name: "Yealink SIP-T88W",
   image: "/assets/images/yealink/ip-phones/sip-t88w/gallery-1.webp",

@@ -9,7 +9,7 @@ export const cp700: YealinkProductData = {
   slug: "cp700",
   seo: {
     title: "Yealink CP700 Portable Speakerphone Dubai | GS IT",
-    description: "A 220 g USB and Bluetooth speakerphone with two omnidirectional microphones, 360° pickup, HD voice and 9 hours of talk time, for one person or a very small gr",
+    description: "Yealink CP700 portable speakerphone in Dubai from GS IT. USB and Bluetooth, 360° voice pickup and 9 hours of talk time in a 220 g body.",
   },
   name: "Yealink CP700",
   image: `${IMG}/gallery-1.webp`,

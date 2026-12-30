@@ -3,14 +3,14 @@ import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { yealinkAccessoriesMetadata, yealinkAccessoriesJsonLd } from "@/app/components/YealinkAccessories/seo";
 
 // Head tags and JSON-LD live in the page's SEO file (YealinkAccessories/seo.ts).
-export const metadata = yealinkAccessoriesMetadata;
+export const generateMetadata = yealinkAccessoriesMetadata;
 
 const page = () => (
-    <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: yealinkAccessoriesJsonLd() }} />
-        <PageSchema path="/yealink-accessories" />
-        <Index />
-    </>
+  <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: yealinkAccessoriesJsonLd() }} />
+    <PageSchema path="/yealink-accessories" />
+    <Index />
+  </>
 );
 
 export default page;

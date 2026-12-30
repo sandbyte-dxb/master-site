@@ -6,7 +6,7 @@ export const bh74: YealinkProductData = {
   slug: "bh74",
   seo: {
     title: "Yealink BH74 Bluetooth ANC Headset Dubai | GS IT",
-    description: "A stereo Bluetooth 5.3 headset with hybrid active noise cancellation, Acoustic Shield microphones and up to 32 hours of talk time, for the office, home and tr",
+    description: "Yealink BH74 stereo Bluetooth headset in Dubai from GS IT, with hybrid active noise cancellation and up to 32 hours of talk time.",
   },
   name: "Yealink BH74",
   image: "/assets/images/yealink/headsets/bh74/gallery-1.webp",

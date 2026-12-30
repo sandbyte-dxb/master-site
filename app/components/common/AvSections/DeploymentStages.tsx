@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type KeyboardEvent } from "react";
+import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
 import { ShieldCheck } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
@@ -40,17 +40,36 @@ const pad = (n: number) => String(n).padStart(2, "0");
 export default function DeploymentStages({ data, variant, subtitleClass }: Props) {
   const [cur, setCur] = useState(0);
   const { stages, labels, after, nav } = data;
-  const stage = stages[cur];
   const sectionRef = useRef<HTMLElement>(null);
   const scrollPending = useRef(false);
+  const focusNav = useRef<"prev" | "next" | null>(null);
   const { scrollTo } = useLenis();
+  // Every stage's panel is in the HTML; only the selected one shows (the others carry the hidden attribute).
+  // Unique ids link each stage button to its panel.
+  const uid = useId();
+  const tabId = (i: number) => `${uid}-tab-${i}`;
+  const panelId = (i: number) => `${uid}-panel-${i}`;
 
   // Previous / Next: switch stage first, then scroll once the new panel has rendered,
   // so the height change doesn't cut the smooth scroll short
-  const go = (to: number) => {
+  const go = (to: number, which: "prev" | "next") => {
     scrollPending.current = true;
+    focusNav.current = which;
     setCur(to);
   };
+
+  // Each panel has its own Previous / Next, so keep focus on the same button in the new panel
+  // (or the other one, if that end of the list is reached). preventScroll leaves the scroll to Lenis.
+  useEffect(() => {
+    const which = focusNav.current;
+    if (!which) return;
+    focusNav.current = null;
+    const panel = document.getElementById(`${uid}-panel-${cur}`);
+    const btn =
+      panel?.querySelector<HTMLButtonElement>(`[data-nav="${which}"]:not(:disabled)`) ??
+      panel?.querySelector<HTMLButtonElement>("[data-nav]:not(:disabled)");
+    btn?.focus({ preventScroll: true });
+  }, [cur, uid]);
 
   useEffect(() => {
     if (!scrollPending.current) return;
@@ -91,8 +110,10 @@ export default function DeploymentStages({ data, variant, subtitleClass }: Props
               return (
                 <button
                   key={s.title}
+                  id={tabId(i)}
                   role="tab"
                   aria-selected={selected}
+                  aria-controls={panelId(i)}
                   tabIndex={selected ? 0 : -1}
                   onClick={() => setCur(i)}
                   onKeyDown={(e) => onKey(e, i)}
@@ -132,11 +153,19 @@ export default function DeploymentStages({ data, variant, subtitleClass }: Props
             })}
           </div>
 
-          {/* Selected stage */}
-          <div role="tabpanel" aria-live="polite" className="flex min-w-0 flex-col rounded-2xl bg-[#F6F6F6] p-[22px] md:p-9">
+          {/* Stage panels: all in the HTML, only the selected one shows (hidden ones take no grid cell) */}
+          {stages.map((stage, i) => (
+          <div
+            key={stage.title}
+            id={panelId(i)}
+            role="tabpanel"
+            aria-labelledby={tabId(i)}
+            hidden={i !== cur}
+            className="flex min-w-0 flex-col rounded-2xl bg-[#F6F6F6] p-[22px] md:p-9"
+          >
             <div className="mb-[26px] border-b border-[#D3D3D3] pb-[22px]">
               <span className="text-[14px] uppercase tracking-[0.06em] text-paragraph">
-                Stage {pad(cur + 1)}{data.hideStageTotal ? "" : ` of ${pad(stages.length)}`}
+                Stage {pad(i + 1)}{data.hideStageTotal ? "" : ` of ${pad(stages.length)}`}
               </span>
               <h3 className="mt-1.5 text-[clamp(26px,2.4vw,34px)] font-normal leading-[1.2] tracking-[-0.01em] text-primary">{stage.title}</h3>
             </div>
@@ -174,15 +203,16 @@ export default function DeploymentStages({ data, variant, subtitleClass }: Props
               <div className="mt-[30px] flex justify-between border-t border-[#D3D3D3] pt-[22px]">
                 {(
                   [
-                    [nav.prev, cur - 1],
-                    [nav.next, cur + 1],
-                  ] as [string, number][]
-                ).map(([label, to]) => (
+                    [nav.prev, i - 1, "prev"],
+                    [nav.next, i + 1, "next"],
+                  ] as [string, number, "prev" | "next"][]
+                ).map(([label, to, which]) => (
                   <button
-                    key={label}
+                    key={which}
                     type="button"
+                    data-nav={which}
                     disabled={to < 0 || to >= stages.length}
-                    onClick={() => go(to)}
+                    onClick={() => go(to, which)}
                     className="rounded-full border border-[#D3D3D3] px-[22px] py-2.5 text-16 text-primary transition-colors duration-200 enabled:hover:border-primary enabled:hover:bg-primary enabled:hover:text-white disabled:cursor-default disabled:opacity-35"
                   >
                     {label}
@@ -191,6 +221,7 @@ export default function DeploymentStages({ data, variant, subtitleClass }: Props
               </div>
             )}
           </div>
+          ))}
         </div>
 
         {/* After handover */}

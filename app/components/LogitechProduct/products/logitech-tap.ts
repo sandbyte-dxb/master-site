@@ -231,7 +231,7 @@ export const tap: LogitechProductData = {
               value: "1.25 kg (2.75 lbs)",
             },
             {
-              label: "Colour",
+              label: "Color",
               value: "Graphite",
             },
           ],

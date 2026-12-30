@@ -44,7 +44,7 @@ export const CASE_WORDS: string[] = [
 
   // Unified communications
   "VoIP", "PBX", "SIP", "SRTP", "PSTN", "ISDN", "EuroISDN", "BRI", "PRI", "FXO", "FXS", "DECT", "IVR", "ACD", "SMS", "SBC",
-  "UC", "MTRoW", "BroadWorks", "BroadSoft", "GoToMeeting", "GoToRoom", "BlueJeans", "RingCentral", "CXone",
+  "UC", "MTRoW", "BroadWorks", "BroadSoft", "GoToMeeting", "GoToRoom", "BlueJeans", "RingCentral", "CXone", "AudioCodes",
   "DingTalk", "WeLink", "VooV", "WhatsApp", "iLBC", "RDP", "PCMU", "PCMA", "AMR-WB", "AMR-NB", "DND", "DSS", "KEM",
   "VVX", "RoomMate",
 
@@ -116,6 +116,7 @@ export const NAME_WORDS: string[] = [
   "Honeywell", "Genetec", "Avigilon", "Kramer", "Epson", "Dell", "Dell Technologies", "Hewlett Packard Enterprise", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom", "Chromebook",
   "Hubware", "Mali", "Etisalat", "Facebook", "Instagram", "Canva", "Bluetooth", "Cortex", "Dante",
   "Dropbox", "Zimbra", "Zoho", "Zoho Mail", "Plesk", "Gmail", "Google Workspace", "Exchange Online", "Sony", "Polywall", "Panoptec",
+  "Ribbon", "Oracle", // SBC brands; "ribbon" as an ordinary word is lowercase, so the exact match leaves it alone
 
   // Product names made of everyday words, kept as whole phrases only ("Plan Teams calling", "Get a Cyber Protect
   // Cloud proposal"); the single words stay ordinary

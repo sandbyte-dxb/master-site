@@ -31,6 +31,7 @@ export async function commandControlCenterMetadata(): Promise<Metadata> {
     openGraph: {
       type: "website",
       siteName: "GS IT",
+      locale: "en_US",
       url: URL,
       title: SHARE_TITLE,
       description: SHARE_DESCRIPTION,
@@ -38,6 +39,7 @@ export async function commandControlCenterMetadata(): Promise<Metadata> {
     },
     twitter: {
       card: "summary_large_image",
+      site: "@gsituae",
       title: SHARE_TITLE,
       description: SHARE_DESCRIPTION,
       images: image ? [image] : undefined,

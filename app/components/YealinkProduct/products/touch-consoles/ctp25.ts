@@ -6,7 +6,7 @@ export const ctp25: YealinkProductData = {
   slug: "yealink-ctp25",
   seo: {
     title: "Yealink CTP25 Touch Console Dubai | 10.1-inch MeetingBar Console | GS IT",
-    description: "A 10.1-inch Android 13 touch console for the MeetingBar A25, A40 and A50. One-touch join, meeting control, and 4K content sharing and laptop charging over one",
+    description: "Yealink CTP25 in Dubai from GS IT. A 10.1-inch touch console for MeetingBar A25, A40 and A50 with one-touch join and 4K content sharing.",
   },
   name: "Yealink CTP25",
   image: "/assets/images/yealink/products/yealink-ctp25/gallery-1.webp",

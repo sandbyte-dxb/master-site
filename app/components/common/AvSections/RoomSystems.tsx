@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type KeyboardEvent } from "react";
+import { useId, useState, type KeyboardEvent } from "react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import Link from "next/link";
 import CustomButton from "@/app/components/common/CustomButton";
@@ -45,8 +45,12 @@ const SPEC_KEYS = ["wall", "vc", "ctl", "int"] as const;
 
 export default function RoomSystems({ data, variant, subtitleClass, id = "rooms", label = "Crisis room types" }: Props) {
   const [cur, setCur] = useState(0);
-  const room = data.rooms[cur];
   const tabs = data.rooms.length > 1; // one room (e.g. the network solutions overview): its photo and panel alone, no tab row
+  // Every room's panel is in the HTML; only the selected one shows (the others carry the hidden attribute).
+  // Unique ids link each tab to its panel, so two of these sections on one page can't clash.
+  const uid = useId();
+  const tabId = (i: number) => `${uid}-tab-${i}`;
+  const panelId = (i: number) => `${uid}-panel-${i}`;
 
   // Left/right arrows cycle through room types
   const onKey = (e: KeyboardEvent<HTMLButtonElement>, i: number) => {
@@ -67,8 +71,10 @@ export default function RoomSystems({ data, variant, subtitleClass, id = "rooms"
           {data.rooms.map((r, i) => (
             <button
               key={r.tab}
+              id={tabId(i)}
               role="tab"
               aria-selected={i === cur}
+              aria-controls={panelId(i)}
               tabIndex={i === cur ? 0 : -1}
               onClick={() => setCur(i)}
               onKeyDown={(e) => onKey(e, i)}
@@ -84,8 +90,10 @@ export default function RoomSystems({ data, variant, subtitleClass, id = "rooms"
         </div>
         )}
 
+        {data.rooms.map((room, i) => (
         <div
-          {...(tabs ? { role: "tabpanel", "aria-live": "polite" as const } : {})}
+          key={room.tab}
+          {...(tabs ? { id: panelId(i), role: "tabpanel", "aria-labelledby": tabId(i), hidden: i !== cur } : {})}
           className={`${tabs ? "mt-8" : "mt-52"} grid items-stretch gap-[30px] lg:grid-cols-[1.1fr_1fr]`}
         >
           <div
@@ -118,6 +126,7 @@ export default function RoomSystems({ data, variant, subtitleClass, id = "rooms"
             />
           </div>
         </div>
+        ))}
 
         {data.note && (
           <p className="mt-7 text-[17px] text-paragraph">

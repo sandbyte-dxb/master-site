@@ -4,6 +4,7 @@ import IconBox from "@/app/components/common/IconBox";
 import LucideIcon from "@/app/components/common/LucideIcon";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
 
 export interface itemtype {
   type: string;
@@ -12,6 +13,7 @@ export interface itemtype {
   label?: string; // eyebrow text, e.g. "Small Offices Sharing Local Files"
   title: string;
   description?: string;
+  links?: TextWithLinks["links"]; // optional: phrases in the description that link to another page (not on a card that is itself a link)
   href?: string;
 }
 
@@ -67,7 +69,7 @@ export default function Grayboxtwo({ item ,bgColor="bg-[linear-gradient(256.69de
         </h3>
 
         {item.description && (
-          <p className="text-18 text-textgray mt-2 xl:mt-4">{item.description}</p>
+          <p className="text-18 text-textgray mt-2 xl:mt-4"><Linked value={{ text: item.description, links: isLink ? undefined : item.links }} /></p>
         )}
       </div>
     </>

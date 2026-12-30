@@ -6,7 +6,7 @@ export const roomcastE2: YealinkProductData = {
   slug: "yealink-roomcast-e2",
   seo: {
     title: "Yealink RoomCast E2 Dubai | Wireless Presentation System | GS IT",
-    description: "A compact receiver that puts up to four screens on the room display at 4K, from the Yealink pod, YeaCast, Miracast or AirPlay, powered by PoE and managed from",
+    description: "Yealink RoomCast E2 in Dubai from GS IT. Show up to four screens on the room display in 4K from a pod, YeaCast, Miracast or AirPlay.",
   },
   name: "Yealink RoomCast E2",
   image: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-1.webp",

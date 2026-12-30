@@ -81,6 +81,7 @@ export const sentinelonePartnerDubai: SecurityPartnerContent = {
           {
             title: "Singularity Complete",
             text: "Endpoint and cloud workload protection with real-time detection and response and an AI security assistant.",
+            links: [{ text: "Endpoint", href: "/endpoint-security" }],
           },
           {
             title: "Singularity Commercial",

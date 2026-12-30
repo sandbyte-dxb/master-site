@@ -130,7 +130,7 @@ export const SectionHeaderData = {
   {
     icon: "/assets/images/icons/notebookdot.svg",
     title: "Locked Records",
-    description: "Vital network details remain locked away without internal access for teams.",
+    description: "Your provider holds key network details that your own team cannot access.",
     href: "#",
     featured: false,
   },
@@ -163,7 +163,7 @@ export const handoverData = {
   tag: "The Handover",
   heading: "A Planned IT AMC Handover, Start to Finish",
   highlightLast: 3,
-  subhead: "Every switch follows the same plan. At each stage you know what happens, who owns it, and what you receive.",
+  subhead: "Switching IT AMC providers follows four steps: a free environment assessment, a documentation handover, a transition planned around your notice period, and support from one dedicated onboarding engineer. At each step you know what happens, who owns it and what you receive.",
 
   whatWeDoLabel: "What We Do",
   youReceiveLabel: "You Receive",
@@ -374,11 +374,11 @@ export const parnerpoints = [
   tag: "Why Businesses Stay",
   heading: "Switch Once &\nStay Protected for Years",
   highlightLast: 4, // "Stay Protected for Years"
-  subhead: "Eliminate multiple vendor gap issues through a single IT partner offering prompt ticket responses, structured handovers, proactive remote assistance, and dedicated on-site support.",
+  subhead: "Close the gaps between multiple vendors with one IT partner that offers prompt ticket responses, structured handovers, proactive remote assistance and dedicated on-site support.",
   stats: [
     { value: "360°", label: "Service Coverage" },
     { value: "24/7", label: "Remote help desk" },
-    { value: "0-10 mins", label: "Initial response time" },
+    { value: portfolioData.google_score, label: "Google rating" },
     { value: "1-4 Hours", label: "Critical Onsite Support" },
     { value: "98%", label: "Client retention" },
     { value: "0–10 min", label: "Remote response on all priorities" },
@@ -403,6 +403,7 @@ export const faqHeaderData = {
     question: "What if my current AMC provider will not hand over passwords or records?",
     answer:
       "In most cases, the switch can still move forward. Microsoft 365 and most domain registrars offer recovery routes that return control to the account owner. We follow those routes with your written authorization and rebuild missing records from the live systems.",
+    links: [{ text: "Microsoft 365", href: "/microsoft-365" }],
   },
   {
     question: "Will I pay a penalty for leaving my current provider early?",
@@ -428,16 +429,18 @@ export const faqHeaderData = {
     question: "Do you cover offices in more than one emirate?",
     answer:
       "Yes, we support multi-site businesses across all UAE emirates. Your branches share a central helpdesk and a single point of contact for routine support and escalations.",
+    links: [{ text: "central helpdesk", href: "/remote-it-support-dubai" }],
   },
   {
     question: "Can GS IT work alongside our in-house IT staff?",
     answer:
       "Yes, the AMC can be set up to support an internal IT person. We agree in writing which tasks each side handles. Your staff keep their role and gain backup for work outside their scope.",
+    links: [{ text: "AMC", href: "/it-amc-dubai" }],
   },
   {
     question: "Will the AMC fee change when the contract renews?",
     answer:
-      "Renewal fees are reviewed against your active user count and hardware at that time. Any changes made during the year are logged in, so you see the revised figures well before renewing.",
+      "Renewal fees are reviewed against your active user count and hardware at that time. Any changes made during the year are logged, so you see the revised figures well before renewal.",
   },
   {
     question: "What happens if we decide to leave GS IT later?",

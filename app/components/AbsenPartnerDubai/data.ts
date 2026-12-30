@@ -1,7 +1,10 @@
 import { portfolioData } from "@/app/components/common/data";
+import { enquiryHref } from "@/app/components/common/Sections/enquiry";
 
 const IMG = "/assets/images/absen-partner";
 const START = "#start"; // enquiry form at the bottom of the page
+// Same form, with "Book a demo" chosen in "What do you need?" (ExpertRecommendations linkTarget)
+const DEMO = enquiryHref("demo", { fields: { enquiry_type: "Book a demo" } });
 
 export const bannerData = {
   badge: { label: "Absen partner in Dubai", logo: `${IMG}/badge.png`, alt: "Absen" },
@@ -63,7 +66,7 @@ export const overviewData = {
 
 const rangeButtons = [
   { text: "Ask about it", href: START, dark: true },
-  { text: "Book a demo", href: START },
+  { text: "Book a demo", href: DEMO, hideUrl: true },
 ];
 
 export const rangeData = {
@@ -106,6 +109,7 @@ export const rangeData = {
       tag: "Corporate and retail",
       title: "Fine-pitch video walls",
       lead: "Seamless LED walls for lobbies, experience centers and retail, built to whatever size the wall allows.",
+      leadLinks: [{ text: "experience centers", href: "/experience-center-av" }],
       categories: [
         {
           title: "CL V3 Series",
@@ -241,7 +245,7 @@ export const choosingData = {
   ],
   buttons: [
     { text: "Get a pitch recommendation", href: START, dark: true },
-    { text: "Book a demo", href: START },
+    { text: "Book a demo", href: DEMO, hideUrl: true },
   ],
 };
 

@@ -41,6 +41,7 @@ export const overviewData: BentoData = {
   highlightLast: 3,
   subhead:
     "Neat makes one thing: devices for video meeting rooms. Bars, boards and touch panels share one design and one management platform, so every room looks and works the same way.",
+  subheadLinks: [{ text: "video meeting rooms", href: "/video-conferencing-solutions" }],
   data: [
     {
       variant: "photo",

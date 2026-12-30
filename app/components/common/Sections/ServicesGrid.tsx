@@ -12,7 +12,7 @@ export interface ServiceItem {
   description: string;
   highlight?: boolean; // tinted card, e.g. the lead trait
   links?: TextLink[]; // phrases in the description that link to another page (first match of each)
-  link?: TextLink & { hideUrl?: boolean }; // the card's own page: links the title and adds e.g. "Learn more" at the bottom; hideUrl: optional, same-page "#…" target as a button, no address on hover (default off)
+  link?: { href: string; text?: string; hideUrl?: boolean }; // the card's own page: links the title and adds the text (e.g. "Learn more") at the bottom; without text, only the title links (optional, e.g. a card that already ends with a cost line); hideUrl: optional, same-page "#…" target as a button, no address on hover (default off)
   moreLinks?: TextLink[]; // small arrow links at the bottom of the card, e.g. related pages
   cost?: { label: string; text: string }; // line under a rule at the bottom, e.g. "What it means day to day: ..."
   badge?: { text: string; tone?: "neutral" | "blue" | "green" }; // small status pill at the bottom, e.g. "Usually included"
@@ -114,7 +114,7 @@ export function ServiceCard({ item, tint }: { item: ServiceItem; tint?: boolean 
           <b className="font-medium text-[#111]">{item.cost.label}</b> {item.cost.text}
         </p>
       )}
-      {item.link &&
+      {item.link?.text &&
         (() => {
           const cls = `group/more mt-auto inline-flex items-center gap-1.5 self-start pt-1 text-18 font-medium hover:underline ${item.dark ? "text-white" : "text-primary"}`;
           const inner = (

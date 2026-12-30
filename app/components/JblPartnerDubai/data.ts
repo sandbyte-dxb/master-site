@@ -83,6 +83,7 @@ export const rangeData: CategoryGroupsData = {
       tag: "Installed sound",
       title: "Installed loudspeakers",
       lead: "Background music, paging and clear speech for offices, hospitality, retail, education and outdoor areas.",
+      leadLinks: [{ text: "Background music", href: "/bgm-solutions" }],
       categories: [
         { title: "Ceiling Speakers", text: "In-ceiling models suit classrooms and offices, and lay-in versions fit grid ceilings." },
         { title: "Column Speakers", text: "Slim columns cover auditoriums, worship spaces and sports venues evenly." },

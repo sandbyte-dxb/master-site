@@ -6,7 +6,7 @@ export const uh44: YealinkProductData = {
   slug: "uh44",
   seo: {
     title: "Yealink UH44 USB Wired Headset Teams and Zoom Dubai | GS IT",
-    description: "A USB wired headset in mono or dual, certified for Microsoft Teams and Zoom, with two AI noise-cancelling microphones, a 280° boom with lift-to-mute and a bus",
+    description: "Yealink UH44 USB headset in Dubai from GS IT. Certified for Teams and Zoom, with two AI noise-canceling microphones and a busylight.",
   },
   name: "Yealink UH44",
   image: "/assets/images/yealink/headsets/uh44/gallery-1.webp",

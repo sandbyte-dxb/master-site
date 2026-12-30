@@ -108,6 +108,7 @@ export const rangeData: CategoryGroupsData = {
       tag: "Building-wide audio",
       title: "Networked audio",
       lead: "Speech, paging and background music in every zone, over the same network.",
+      leadLinks: [{ text: "background music", href: "/bgm-solutions" }],
       categories: [
         { title: "Network Amplifiers", text: "CX-Q and SPA-Q amplifiers that power and monitor loudspeakers over the network." },
         { title: "Loudspeakers", text: "AcousticDesign ceiling and surface models, plus NL Series network loudspeakers." },
@@ -122,6 +123,7 @@ export const rangeData: CategoryGroupsData = {
       tag: "Halls and events",
       title: "Loudspeakers and line arrays",
       lead: "Clear, powerful sound for ballrooms, auditoriums, worship and events.",
+      leadLinks: [{ text: "ballrooms", href: "/ballroom-av-solutions" }],
       categories: [
         { title: "K Class", text: "K.2 Series powered speakers, the KC12 column and KS subwoofers." },
         { title: "C Class", text: "CP Series compact speakers, the battery-powered CB10 and CS subwoofers." },

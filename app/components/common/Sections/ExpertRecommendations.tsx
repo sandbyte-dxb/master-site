@@ -1,9 +1,10 @@
 "use client";
 import { contactData } from "@/app/components/common/data";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
 import { submitFormElement } from "@/app/lib/form-submissions";
 import SendingText from "@/app/components/common/forms/SendingText";
 import FormSelect from "@/app/components/common/forms/FormSelect";
@@ -84,6 +85,12 @@ interface ConsultationSectionProps {
   formKey?: "meeting_room_consultation" | "absen_enquiry"; // optional: how leads are filed (default: meeting room consultation; Absen: product enquiry)
   mobileImageHeight?: number; // phones, opt-in: image height in px (e.g. 340), cropped to fill the width; left off: the image at its own shape, as before
   mobileImagePosition?: string; // phones, opt-in, with mobileImageHeight: the part of the image the crop keeps (CSS object-position), e.g. "center 35%"
+  // Optional, default off: the id of the element the plain links to this form go to (e.g. "start" for href="#start").
+  // With it, links built with enquiryHref() (common/Sections/enquiry.ts) anywhere on the page scroll here and fill in the
+  // fields they name, e.g. enquiryHref("demo", { fields: { enquiry_type: "Book a demo" } }) picks "Book a demo" in the
+  // enquiry_type select (a value that is not one of its options is left out). A plain link to the form then clears
+  // what a link filled in, unless the visitor has changed it since.
+  linkTarget?: string;
 }
 
 const labelClass = "block text-paragraph text-[14px]  font-medium leading-[1.429] mb-2";
@@ -97,6 +104,7 @@ export default function ConsultationSection({
   formKey = "meeting_room_consultation",
   mobileImageHeight,
   mobileImagePosition,
+  linkTarget,
 }: ConsultationSectionProps) {
   const fields = data.form.fields ?? defaultFields(data.form);
   const [form, setForm] = useState<Record<string, string>>(() =>
@@ -117,6 +125,42 @@ export default function ConsultationSection({
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => changeValue(e.target.name, e.target.value);
+
+  // linkTarget (opt-in): enquiryHref() links on the page fill in fields and scroll here (see the prop)
+  const { scrollTo }: LenisContextType = useLenis();
+  const prefilled = useRef<Record<string, string>>({}); // the fields the last link filled in
+  useEffect(() => {
+    if (!linkTarget) return;
+    const onClick = (e: MouseEvent) => {
+      const el = (e.target as Element | null)?.closest?.('a[href^="#"], [data-href^="#"]');
+      if (!el) return;
+      const hash = (el.getAttribute("data-href") ?? el.getAttribute("href") ?? "").slice(1);
+      const fromLink = hash.startsWith("enq=");
+      if (!fromLink && hash !== linkTarget) return;
+      const p = new URLSearchParams(fromLink ? hash : "");
+      const next: Record<string, string> = {};
+      for (const f of fields) {
+        const v = p.get(`f_${f.name}`);
+        if (v && (f.type !== "select" || (f.options ?? []).some((o) => (typeof o === "string" ? o : o.value) === v))) next[f.name] = v;
+      }
+      const prev = prefilled.current;
+      prefilled.current = next;
+      if (Object.keys(prev).length || Object.keys(next).length)
+        setForm((cur) => {
+          const out = { ...cur };
+          for (const [k, v] of Object.entries(prev)) if (out[k] === v) out[k] = "";
+          return { ...out, ...next };
+        });
+      if (!fromLink) return; // a plain link to the form scrolls as before
+      e.preventDefault();
+      e.stopPropagation(); // keep next/link and the smooth-scroll button handler out of it
+      setSubmitStatus("idle");
+      const target = document.getElementById(linkTarget);
+      if (target) scrollTo(target);
+    };
+    document.addEventListener("click", onClick, true);
+    return () => document.removeEventListener("click", onClick, true);
+  }, [linkTarget, fields, scrollTo]);
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();

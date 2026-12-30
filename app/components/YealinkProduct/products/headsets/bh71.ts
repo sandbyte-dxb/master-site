@@ -6,7 +6,7 @@ export const bh71: YealinkProductData = {
   slug: "bh71",
   seo: {
     title: "Yealink BH71 Mono Bluetooth Headset and Workstation Dubai | GS IT",
-    description: "An 18 g single-ear Bluetooth 5.3 headset with 4-mic beamforming noise cancellation and 10 hours of talk time. Available as BH71, BH71 Lite, BH71 Pro with char",
+    description: "Yealink BH71 single-ear Bluetooth headset in Dubai from GS IT. 18 g, 4-mic noise cancellation, in Lite, Pro and Workstation versions.",
   },
   name: "Yealink BH71",
   image: "/assets/images/yealink/headsets/bh71/gallery-1.webp",

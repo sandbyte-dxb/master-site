@@ -1,4 +1,5 @@
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import { Linked, linkedSubhead, type TextWithLinks } from "@/app/components/common/TextLinks";
 
 import Image from "next/image";
 export interface WhyDataType {
@@ -6,8 +7,9 @@ export interface WhyDataType {
   heading: string;
   highlightLast: number;
   subhead: string;
+  subheadLinks?: TextWithLinks["links"]; // optional: phrases in the intro that link to another page
   feature: {ferimg?: string; ferimgAlt?: string /* optional alt for ferimg; falls back to the old fixed alt */; title: string; text: string; layers: { label: string; tag: string }[] };
-  items: { title: string; description: string }[];
+  items: { title: string; description: string; links?: TextWithLinks["links"] }[]; // links (optional): phrases in the description that link to another page
 }
 
 interface Props {
@@ -37,7 +39,7 @@ export default function WhyChooseUs({ data, variant, subtitleClass, compactMobil
   return (
     <section className="bg-white py-82 rounded-2xl">
       <div className="container">
-        <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
+        <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} subheadNode={linkedSubhead(data.subhead, data.subheadLinks)} />
 
         <div className="mt-52 grid overflow-hidden rounded-2xl gap-4 lg:gap-7.5  lg:grid-cols-[minmax(0,1fr)_minmax(0,2.05fr)]">
           {/* Featured card: the layers GS IT covers under one contract */}
@@ -70,7 +72,7 @@ export default function WhyChooseUs({ data, variant, subtitleClass, compactMobil
                 }`}
               >
                 <h3 className="text-24 font-medium leading-[1.5] tracking-[-0.03em] text-primary">{item.title}</h3>
-                <p className="mt-3 text-18 text-paragraph/60">{item.description}</p>
+                <p className="mt-3 text-18 text-paragraph/60"><Linked value={{ text: item.description, links: item.links }} /></p>
               </div>
             ))}
           </div>

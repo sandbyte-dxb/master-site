@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import CustomButton from "@/app/components/common/CustomButton";
 import HashButton from "@/app/components/common/HashButton";
-import { Linked } from "@/app/components/common/TextLinks";
+import { Linked, linkedSubhead, type TextWithLinks } from "@/app/components/common/TextLinks";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import LucideIcon from "@/app/components/common/LucideIcon";
 
@@ -40,6 +40,7 @@ export interface BentoData {
   heading: string;
   highlightLast: number;
   subhead: string;
+  subheadLinks?: TextWithLinks["links"]; // optional: phrases in the intro that link to another page
   data: BentoTile[];
   // "four": four tiles, the first spanning two rows and the last two columns (e.g. Synology partner page)
   // "five": five tiles, the first spanning two rows beside a 2×2 grid (e.g. AV consulting page)
@@ -63,7 +64,7 @@ export default function OverviewBento({ data, variant, subtitleClass, children }
   return (
     <section className="bg-white py-82 rounded-2xl">
       <div className="container">
-        <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} />
+        <SectionHeader data={data} variant={variant} subtitleClass={subtitleClass} subheadNode={linkedSubhead(data.subhead, data.subheadLinks)} />
 
         <div
           className={`mt-52 grid gap-3 ${

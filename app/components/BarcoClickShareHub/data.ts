@@ -14,7 +14,7 @@ export const bannerData = {
   backgroundImageAlt: "Team on a video call in a meeting room with a Barco ClickShare Hub",
   mobbanner: `/assets/images/clickshare-hub-images/room1.webp`,
   buttons: [
-    { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: '' },
+    { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "/barco-product-demo" },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
   ], 
    points: [
@@ -95,8 +95,8 @@ export const modelsData = {
 
 export const compareData = {
   columns: [
-    { label: "Hub Core", href: '' },
-    { label: "Hub Pro", href: '' },
+    { label: "Hub Core", href: "/barco/room-systems/clickshare-hub-core" },
+    { label: "Hub Pro", href: "/barco/room-systems/clickshare-hub-pro" },
   ],
   rows: [
     { label: "Meeting room type", values: ["Small meeting rooms", "Medium-sized meeting rooms"] },
@@ -224,7 +224,7 @@ export const ctaData = {
     "We bring a working unit and demo it on your laptops.",
     "You get a per-room proposal. Nothing is ordered until you agree.",
   ],
-  button: { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: '' },
+  button: { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "/barco-product-demo" },
 };
 
 export const footNote = "Barco and ClickShare are trademarks of Barco NV.";

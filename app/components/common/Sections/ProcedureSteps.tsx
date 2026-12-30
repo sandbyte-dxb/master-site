@@ -1,9 +1,11 @@
 import type { ReactNode } from "react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
 
 export interface StepItem {
   title: string;
   text: string;
+  links?: TextWithLinks["links"]; // optional: phrases in the text that link to another page
   highlight?: boolean;
   receive?: { label: string; text: string }; // deliverable line under a rule, e.g. "You receive: ..."
 }
@@ -42,7 +44,7 @@ export default function ProcedureSteps({ data, variant, subtitleClass, children,
                 {String(i + 1).padStart(2, "0")}
               </span>
               <h3 className="text-18 font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{step.title}</h3>
-              {step.text && <p className="text-18 text-paragraph">{step.text}</p>}
+              {step.text && <p className="text-18 text-paragraph"><Linked value={step} /></p>}
               {step.receive && (
                 <p className="mt-auto border-t border-[#e3e8f0] pt-3 text-[14px] text-paragraph">
                   <b className="font-medium text-[#111]">{step.receive.label}</b> {step.receive.text}

@@ -22,7 +22,7 @@ export interface SecurityPartnerData {
   deploymentData?: FamilyGroupsData; // Safetica DLP: deployment and beyond DLP
   servicesData: ServicesDataType; // what GS IT delivers
   whyGsitData: WhyDataType;
-  faqHeaderData: { tag: string; heading: string; highlightLast: number; faqData: { question: string; answer: string }[] };
+  faqHeaderData: { tag: string; heading: string; highlightLast: number; faqData: { question: string; answer: string; links?: { text: string; href?: string }[] }[] };
   enquiryData: EnquiryTabsData;
   footNote: string;
 }
