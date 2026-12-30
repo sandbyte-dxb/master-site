@@ -6,7 +6,7 @@
   "model": "U7 Pro XG",
   "seo": {
     "title": "Ubiquiti U7 Pro XG WiFi 7 Access Point in Dubai | GS IT",
-    "description": "Its RJ45 port links at 10, 5, 2.5 or 1 GbE, so it can join a switch running at any of those speeds. Supplied and configured in Dubai by GS IT.",
+    "description": "Ubiquiti U7 Pro XG WiFi 7 access point in Dubai, with a 10 GbE uplink that also runs at 5, 2.5 or 1 GbE. Supplied and configured by GS IT.",
     "imageAlt": "Front face of the white Ubiquiti U7 Pro XG"
   },
   "hero": {
@@ -188,7 +188,7 @@
         "text": "Enclosure materials are UV-stabilized polycarbonate and aluminum alloy."
       },
       {
-        "text": "White and blue are the two system LED colours."
+        "text": "White and blue are the two system LED colors."
       },
       {
         "text": "It operates in ambient temperatures of −30 to 40 °C (−22 to 104 °F)."
@@ -208,7 +208,7 @@
       },
       {
         "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
-        "title": "Neighbour Information",
+        "title": "Neighbor Information",
         "description": "802.11k Radio Resource Management gives clients details of nearby access points."
       },
       {
@@ -661,7 +661,7 @@
         "answer": "Both offer 6 spatial streams and 140 m² of coverage. The XG adds a 10 GbE uplink, and its body is 32.5 mm deep against 46 mm for the U7 Pro."
       },
       {
-        "question": "Which colours are available?",
+        "question": "Which colors are available?",
         "answer": "Two finishes are offered: white and black. Black units need UniFi Network 9.1.120 or later, while white units need 9.0.114 or later."
       },
       {

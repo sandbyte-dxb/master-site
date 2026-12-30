@@ -6,7 +6,7 @@ export const mvcs60: YealinkProductData = {
   slug: "yealink-mvcs60",
   seo: {
     title: "Buy Yealink MVC S60 Microsoft Teams Rooms System in Dubai | GS IT",
-    description: "The 10K 360° SmartVision 60 sits at the heart of this Teams Rooms system for small to medium rooms with seating on all sides.",
+    description: "Yealink MVC S60 Microsoft Teams Rooms system in Dubai from GS IT, with the 10K 360° SmartVision 60 for rooms with seating on all sides.",
   },
   name: "Yealink MVC S60",
   sku: "MVC S60-C5-000",

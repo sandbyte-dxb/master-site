@@ -6,7 +6,7 @@ export const meetingbarA10: YealinkProductData = {
   slug: "yealink-meetingbar-a10",
   seo: {
     title: "Yealink MeetingBar A10 BYOD Dubai | Small Room Video Bar | GS IT",
-    description: "A 4K 120° camera, 8-mic array and 5 W speaker in one bar for small rooms and home offices, compatible with any meeting platform through BYOD.",
+    description: "Yealink MeetingBar A10 BYOD in Dubai from GS IT. A 4K 120° camera, 8-mic array and speaker in one bar for small rooms, on any meeting platform.",
   },
   name: "Yealink MeetingBar A10 BYOD",
   image: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-1.png",

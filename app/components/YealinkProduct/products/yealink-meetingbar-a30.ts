@@ -6,7 +6,7 @@ export const meetingbarA30: YealinkProductData = {
   slug: "yealink-meetingbar-a30",
   seo: {
     title: "Yealink MeetingBar A30 BYOD Dubai | Dual-Camera Video Bar | GS IT",
-    description: "Wide and 10× telephoto cameras, an 8-mic array and dual HDMI outputs equip medium rooms for BYOD meetings on any platform.",
+    description: "Yealink MeetingBar A30 BYOD in Dubai from GS IT. Wide and 10× telephoto cameras, an 8-mic array and dual HDMI outputs for medium rooms.",
   },
   name: "Yealink MeetingBar A30 BYOD",
   image: "/assets/images/yealink/meetingbar-a30.png",

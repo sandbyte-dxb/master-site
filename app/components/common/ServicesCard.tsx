@@ -1,6 +1,7 @@
 "use client";
 
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";  
+import { linkedSubhead, type TextWithLinks } from "@/app/components/common/TextLinks";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -18,6 +19,7 @@ export interface WifiServicesData {
     heading: string;
     highlightLast: number;
     subhead: string;
+  subheadLinks?: TextWithLinks["links"]; // optional: phrases in the intro that link to another page
   items: ServiceRow[];
 }
 
@@ -36,7 +38,7 @@ export default function ServicesCard({ data, subtitleClass, variant, id }: WifiS
       <div className="container">
         {/* Header */}
         
-                 <SectionHeader data={data}  subtitleClass={subtitleClass}variant={variant} />
+                 <SectionHeader data={data}  subtitleClass={subtitleClass}variant={variant} subheadNode={linkedSubhead(data.subhead, data.subheadLinks)} />
 
         {/* Grid — each cell is a horizontal image + text pair */}
         <div className="grid grid-cols-1 lg:grid-cols-2 2xl:grid-cols-3 gap-6 3xl:gap-10.5   mt-52">

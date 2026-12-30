@@ -73,7 +73,7 @@ const specColumns = (ports: string, calls: string): SpecGroup[][] => [
       ],
     },
     {
-      title: "Signalling",
+      title: "Signaling",
       rows: [
         { label: "PRI Switch Types", value: "Euro ISDN, Q.SIG" },
         {
@@ -102,7 +102,7 @@ const specColumns = (ports: string, calls: string): SpecGroup[][] => [
 export const teE1T1PriGateways: YeastarProductData = {
   slug: "te-e1-t1-pri-gateways",
   seo: {
-    title: "Yeastar TE Series | GS IT",
+    title: "Yeastar TE E1/T1/PRI VoIP Gateways in Dubai | GS IT",
     description:
       "Yeastar TE100 and TE200 E1/T1/PRI VoIP gateways with one or two E1/T1/J1 ports and up to 30 or 60 concurrent calls. Supplied and installed by GS IT.",
   },
@@ -131,7 +131,7 @@ export const teE1T1PriGateways: YeastarProductData = {
       { label: "E1/T1/J1 ports", value: models[0].ports },
       { label: "Concurrent calls", value: models[0].calls },
       { label: "LAN/WAN Ethernet", value: "10/100/1000 Mbps" },
-      { label: "Signalling", value: "PRI, CAS & SS7" },
+      { label: "Signaling", value: "PRI, CAS & SS7" },
       { label: "Protocol", value: "SIP (RFC3261)" },
       { label: "Size (L × W × H)", value: "213 × 160 × 44mm" },
     ],
@@ -160,7 +160,7 @@ export const teE1T1PriGateways: YeastarProductData = {
       },
       {
         icon: "RadioTower",
-        title: "Signalling Options",
+        title: "Signaling Options",
         description: "Euro ISDN and Q.SIG switch types are available, with MFC R2 CAS and SS7 also supported.",
       },
       {
@@ -250,7 +250,7 @@ export const teE1T1PriGateways: YeastarProductData = {
     tag: "Specifications",
     heading: "Line interfaces,\n voice & network details",
     highlightLast: 3,
-    subhead: "Signalling, voice processing and power details are gathered here for planning.",
+    subhead: "Signaling, voice processing and power details are gathered here for planning.",
     panes: models.map((m) => ({
       label: m.model,
       model: m.model,
@@ -274,8 +274,8 @@ export const teE1T1PriGateways: YeastarProductData = {
         answer: "Yes. The E1/T1/J1 ports are software configurable, and the TE or NT mode is programmable.",
       },
       {
-        question: "Which signalling types are supported?",
-        answer: "Euro ISDN and Q.SIG are available as PRI switch types. MFC R2 CAS and SS7 signalling are also supported.",
+        question: "Which signaling types are supported?",
+        answer: "Euro ISDN and Q.SIG are available as PRI switch types. MFC R2 CAS and SS7 signaling are also supported.",
       },
       {
         question: "Can an IP PBX use it for ISDN trunks?",

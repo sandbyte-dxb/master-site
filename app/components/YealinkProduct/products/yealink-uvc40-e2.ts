@@ -6,7 +6,7 @@ export const uvc40E2: YealinkProductData = {
   slug: "yealink-uvc40-e2",
   seo: {
     title: "Yealink UVC40 E2 Dubai | All-in-One USB Video Bar | GS IT",
-    description: "Small and huddle rooms get a 4K 120° camera, 8-mic array and speaker from one USB bar, with AI framing and speaker tracking built in.",
+    description: "Yealink UVC40 E2 in Dubai from GS IT. A USB video bar with a 4K 120° camera, 8-mic array and AI speaker tracking for small rooms.",
   },
   name: "Yealink UVC40 E2",
   image: "/assets/images/yealink/uvc40-e2.png",

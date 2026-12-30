@@ -6,7 +6,7 @@ export const sipT31w: YealinkProductData = {
   slug: "sip-t31w",
   seo: {
     title: "Yealink SIP-T31W Wi-Fi IP Phone Dubai | Entry-Level SIP Phone | GS IT",
-    description: "An entry-level dual-line IP phone with built-in dual-band Wi-Fi, HD voice and PoE, for desks where running a network cable is not practical.",
+    description: "Yealink SIP-T31W IP phone in Dubai from GS IT. An entry-level dual-line desk phone with built-in dual-band Wi-Fi, HD voice and PoE.",
   },
   name: "Yealink SIP-T31W",
   image: "/assets/images/yealink/ip-phones/sip-t31w/gallery-1.webp",
@@ -167,7 +167,7 @@ export const sipT31w: YealinkProductData = {
         {
           title: "Other Physical Features",
           rows: [
-            { label: "Color", value: "Classic Grey" },
+            { label: "Color", value: "Classic Gray" },
             { value: "Wall mountable" },
             { label: "External Yealink AC adapter", value: "AC 100-240 V input and DC 5 V/0.6 A output" },
             { value: "Power consumption (PSU): 1.3-1.7 W" },

@@ -125,7 +125,7 @@ export const bh78: YealinkProductData = {
             { value: "Volume up and down" },
             { label: "Microphone mute", value: "move the boom arm up to mute, down to unmute" },
             { value: "Power on, off and pairing" },
-            { value: "Ambient sound, noise cancelling, off and adaptive ANC modes" },
+            { value: "Ambient sound, noise canceling, off and adaptive ANC modes" },
             { value: "Play and pause" },
             { value: "Dual busylights" },
           ],

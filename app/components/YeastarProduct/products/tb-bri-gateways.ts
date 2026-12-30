@@ -109,7 +109,7 @@ const specColumns = (ports: string): SpecGroup[][] => [
 export const tbBriGateways: YeastarProductData = {
   slug: "tb-bri-gateways",
   seo: {
-    title: "Yeastar TB Series | GS IT",
+    title: "Yeastar TB BRI VoIP Gateways in Dubai | GS IT",
     description:
       "Yeastar TB200 and TB400 BRI VoIP gateways with two or four BRI ports, NT or TE modes and SIP support. Supplied and installed by GS IT.",
   },

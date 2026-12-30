@@ -7,7 +7,7 @@ const IMG = "/assets/images/yeastar/products/s412";
 export const s412: YeastarProductData = {
   slug: "s412",
   seo: {
-    title: "Yeastar S412 | GS IT",
+    title: "Yeastar S412 Hybrid IP PBX in Dubai | GS IT",
     description:
       "Yeastar S412 hybrid IP PBX with 8 built-in FXS ports, up to 12 analog extensions and 20 users. Supplied and installed by GS IT.",
   },
@@ -99,7 +99,7 @@ export const s412: YeastarProductData = {
       {
         title: "Front panel",
         image: `${IMG}/front-panel.webp`,
-        alt: "Labelled diagram of the Yeastar S412 front panel",
+        alt: "Labeled diagram of the Yeastar S412 front panel",
         width: 711,
         height: 223,
         plain: true,
@@ -113,7 +113,7 @@ export const s412: YeastarProductData = {
       {
         title: "Rear panel",
         image: `${IMG}/rear-panel.webp`,
-        alt: "Labelled diagram of the Yeastar S412 rear panel",
+        alt: "Labeled diagram of the Yeastar S412 rear panel",
         width: 726,
         height: 250,
         plain: true,
@@ -134,7 +134,7 @@ export const s412: YeastarProductData = {
     heading: "Free core calling,\n paid apps when needed",
     highlightLast: 4,
     subhead:
-      "Everyday PBX functions carry no licence cost on the S412. Billing, hotel and cloud Linkus services are licensed separately.",
+      "Everyday PBX functions carry no license cost on the S412. Billing, hotel and cloud Linkus services are licensed separately.",
     plans: [
       {
         tag: "Included",
@@ -157,7 +157,7 @@ export const s412: YeastarProductData = {
         ],
       },
       {
-        tag: "Extra licence",
+        tag: "Extra license",
         title: "Licensed Apps",
         sub: "Licensed per app:",
         items: ["Billing App", "Hotel App", "Linkus Cloud Service"],

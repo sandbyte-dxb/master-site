@@ -5,7 +5,7 @@ import { consoleCrumbs, heroButtons } from "../../shared";
 export const mtouchPlus: YealinkProductData = {
   slug: "yealink-mtouch-plus",
   seo: {
-    title: "Yealink MTouch Plus Touch Panel Dubai | 11.6-inch Teams Rooms Panel | GS IT",
+    title: "Yealink MTouch Plus | Teams Rooms Panel in Dubai | GS IT",
     description: "Yealink MTouch Plus in Dubai from GS IT. An 11.6-inch touch panel for MVC Teams Rooms systems with wireless sharing and laptop charging.",
   },
   name: "Yealink MTouch Plus",

@@ -6,7 +6,7 @@ export const meetingbarA40Zoom: YealinkProductData = {
   slug: "yealink-meetingbar-a40-zoom",
   seo: {
     title: "Yealink MeetingBar A40 for Zoom Rooms Dubai | GS IT",
-    description: "An all-in-one Android video bar with dual 48 MP cameras, an 8-mic array and dual 10 W stereo speakers, running Zoom Rooms natively in small to medium rooms.",
+    description: "Yealink MeetingBar A40 for Zoom Rooms in Dubai from GS IT. Dual 48 MP cameras, an 8-mic array and stereo speakers for small to medium rooms.",
   },
   name: "Yealink MeetingBar A40",
   image: "/assets/images/yealink/meetingbar-a40.png",

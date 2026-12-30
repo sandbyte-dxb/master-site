@@ -6,7 +6,7 @@ export const meetingbarA25: YealinkProductData = {
   slug: "yealink-meetingbar-a25",
   seo: {
     title: "Yealink MeetingBar A25 Dubai | Small Room Video Bar | GS IT",
-    description: "A triple-lens 4K camera with a 151° view, an 8-mic array and a 10 W speaker, with AI auto-framing and speaker tracking for small and focus rooms.",
+    description: "Yealink MeetingBar A25 in Dubai from GS IT. A 151° triple-lens 4K camera, 8-mic array and AI speaker tracking for small and focus rooms.",
   },
   name: "Yealink MeetingBar A25",
   image: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg",

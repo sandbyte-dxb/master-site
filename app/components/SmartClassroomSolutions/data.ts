@@ -100,6 +100,7 @@ const environmentsData: EnvironmentTabsData = {
   heading: "Rooms We Equip Across \n Schools & Universities",
   highlightLast: 3,
   subhead: "Seminar room and lecture hall AV requirements are rarely identical, which is why GS IT plans AV solutions for universities and schools by room type and teaching format.",
+  subheadLinks: [{ text: "AV solutions", href: "/audio-video-solutions" }],
   listLabel: "What goes in",
   tabs: [
     {

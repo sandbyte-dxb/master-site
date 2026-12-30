@@ -6,7 +6,7 @@ export const meetingboardCByod: YealinkProductData = {
   slug: "yealink-meetingboard-c-byod",
   seo: {
     title: "Yealink MeetingBoard C BYOM Board Dubai | GS IT",
-    description: "A 4K interactive display with a built-in 50 MP camera, 8-mic array and stereo speakers. Run meeting apps from Google Play, or connect a laptop and bring your own meeting.",
+    description: "Yealink MeetingBoard C in Dubai from GS IT. A 4K interactive display with 50 MP camera and 8-mic array. Connect a laptop and bring your own meeting.",
   },
   name: "Yealink MeetingBoard C",
   image: "/assets/images/yealink/meetingboard-c-byod.png",

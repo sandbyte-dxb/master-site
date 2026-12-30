@@ -6,7 +6,7 @@ export const meetingbarA10Zoom: YealinkProductData = {
   slug: "yealink-meetingbar-a10-zoom",
   seo: {
     title: "Buy Yealink MeetingBar A10 for Zoom Rooms in Dubai | GS IT",
-    description: "Zoom Rooms runs directly on this Android video bar, with a 4K camera, 8-mic array and speaker sized for huddle and small rooms.",
+    description: "Yealink MeetingBar A10 for Zoom Rooms in Dubai from GS IT. An Android video bar with a 4K camera and 8-mic array for huddle and small rooms.",
   },
   name: "Yealink MeetingBar A10",
   image: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-1.png",

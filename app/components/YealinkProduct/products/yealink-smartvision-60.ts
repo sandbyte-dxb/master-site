@@ -6,7 +6,7 @@ export const smartvision60: YealinkProductData = {
   slug: "yealink-smartvision-60",
   seo: {
     title: "Yealink SmartVision 60 Dubai | 360° Conference Camera | GS IT",
-    description: "A 10K 360° camera with microphones and speaker, placed in the center of the table, for small to medium Microsoft Teams Rooms.",
+    description: "Yealink SmartVision 60 in Dubai from GS IT. A 10K 360° center-of-table camera with microphones and speaker for Microsoft Teams Rooms.",
   },
   name: "Yealink SmartVision 60",
   image: "/assets/images/yealink/smartvision-60.png",

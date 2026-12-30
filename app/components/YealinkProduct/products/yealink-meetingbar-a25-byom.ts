@@ -6,7 +6,7 @@ export const meetingbarA25Byom: YealinkProductData = {
   slug: "yealink-meetingbar-a25-byom",
   seo: {
     title: "Yealink MeetingBar A25-BYOM Dubai | Focus Room Video Bar | GS IT",
-    description: "An all-in-one video bar with a 151° triple-lens camera, 8-mic array and 10 W speaker. One USB-C cable to the laptop runs any meeting platform on the bar.",
+    description: "Yealink MeetingBar A25-BYOM in Dubai from GS IT. One USB-C cable runs any meeting platform on a 151° triple-lens video bar for focus rooms.",
   },
   name: "Yealink MeetingBar A25-BYOM",
   image: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg",

@@ -240,7 +240,7 @@ export const mvcs90: YealinkProductData = {
             { label: "G.W/CTN", value: "13.8 kg" },
             { label: "Carton Meas", value: "935mm x 413mm x 312mm" },
             {
-              value: "The Yealink MVC S90 system redefines how collaboration is done in larger environments. Its multi-camera setup and advanced speaker tracking guarantee everyone is seen and heard with absolute clarity. The Teams-certified hardware streamlines setup and management, letting you focus on the vital interactions within your meeting spaces. Upgrade your conferencing experience and empower teams in expansive rooms with the Yealink MVC S90.",
+              value: "The Yealink MVC S90 system redefines how collaboration is done in larger environments. Its multi-camera setup and speaker tracking help everyone in the room be seen and heard. The Teams-certified hardware streamlines setup and management, letting you focus on the vital interactions within your meeting spaces. Upgrade your conferencing experience and empower teams in expansive rooms with the Yealink MVC S90.",
             },
           ],
         },

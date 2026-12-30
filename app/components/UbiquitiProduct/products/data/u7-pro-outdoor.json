@@ -6,7 +6,7 @@
   "model": "U7 Pro Outdoor",
   "seo": {
     "title": "Ubiquiti U7 Pro Outdoor WiFi 7 Access Point in Dubai | GS IT",
-    "description": "An articulating bracket for walls and poles is included, so the unit can be tilted toward the area it serves. Supplied and configured in Dubai by GS IT.",
+    "description": "Ubiquiti U7 Pro Outdoor WiFi 7 access point in Dubai, with a tilting bracket for walls and poles. Supplied and configured by GS IT.",
     "imageAlt": "Front view of the Ubiquiti U7 Pro Outdoor access point"
   },
   "hero": {
@@ -196,7 +196,7 @@
       {
         "icon": "<circle cx=\"5\" cy=\"12\" r=\"2.5\"/><circle cx=\"19\" cy=\"6\" r=\"2.5\"/><circle cx=\"19\" cy=\"18\" r=\"2.5\"/><path d=\"m7.3 11 9.4-4M7.3 13l9.4 4\"/>",
         "title": "Wireless Meshing",
-        "description": "Where no cable reaches the mast, a WiFi link to neighbouring UniFi gear can carry the uplink."
+        "description": "Where no cable reaches the mast, a WiFi link to neighboring UniFi gear can carry the uplink."
       },
       {
         "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
@@ -676,7 +676,7 @@
       },
       {
         "question": "Can GS IT support the U7 Pro Outdoor after setup?",
-        "answer": "GS IT's AMC, an optional service, bundles firmware upgrades, answers to user questions, troubleshooting and a 10-minute remote reaction time on critical problems. While units are under manufacturer warranty, GS IT manages claims and replacements with Ubiquiti."
+        "answer": "GS IT's AMC, an optional service, bundles firmware upgrades, answers to user questions, troubleshooting and a 0–10 minute remote response on all priorities. While units are under manufacturer warranty, GS IT manages claims and replacements with Ubiquiti."
       }
     ]
   },

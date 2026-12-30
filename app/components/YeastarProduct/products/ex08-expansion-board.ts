@@ -7,7 +7,7 @@ const IMG = "/assets/images/yeastar/products/ex08-expansion-board";
 export const ex08ExpansionBoard: YeastarProductData = {
   slug: "ex08-expansion-board",
   seo: {
-    title: "Yeastar EX08 Expansion Board | GS IT",
+    title: "Yeastar EX08 Expansion Board in Dubai | GS IT",
     description:
       "Yeastar EX08 Expansion Board with four module slots and eight RJ11 ports for the Yeastar P560 and P570. Supplied and installed by GS IT.",
   },
@@ -15,7 +15,7 @@ export const ex08ExpansionBoard: YeastarProductData = {
   image: `${IMG}/front.webp`,
   heroData: {
     crumbs: [...storeCrumbs, { label: "EX08 Expansion Board" }],
-    gallery: [{ src: `${IMG}/front.webp`, alt: "Yeastar EX08 Expansion Board with a grey front plate and eight ports" }],
+    gallery: [{ src: `${IMG}/front.webp`, alt: "Yeastar EX08 Expansion Board with a gray front plate and eight ports" }],
     tag: "Expansion board",
     heading: "Yeastar EX08 Expansion Board",
     highlightLast: 3,

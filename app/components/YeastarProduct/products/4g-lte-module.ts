@@ -104,7 +104,7 @@ const sharedColumn: SpecGroup[] = [
 export const fourGLteModule: YeastarProductData = {
   slug: "4g-lte-module",
   seo: {
-    title: "Yeastar 4G LTE Module | GS IT",
+    title: "Yeastar 4G LTE Module for IP PBX in Dubai | GS IT",
     description:
       "Yeastar 4G LTE Module for 3G/4G voice trunks on supported Yeastar P-Series and S-Series phone systems, in E, A, AU and CE variants. Supplied and installed by GS IT.",
   },

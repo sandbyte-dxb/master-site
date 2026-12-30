@@ -6,7 +6,7 @@ export const smartvision40: YealinkProductData = {
   slug: "yealink-smartvision-40",
   seo: {
     title: "Yealink SmartVision 40 Dubai | AI Conference Camera | GS IT",
-    description: "A camera bar for small to medium Microsoft Teams Rooms, with dual 48 MP cameras, an 8-mic array and stereo speakers.",
+    description: "Yealink SmartVision 40 in Dubai from GS IT. A Teams Rooms camera bar with dual 48 MP cameras, 8-mic array and stereo speakers.",
   },
   name: "Yealink SmartVision 40",
   image: "/assets/images/yealink/smartvision-40.png",

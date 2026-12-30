@@ -7,7 +7,7 @@ const IMG = "/assets/images/yeastar/products/so-module";
 export const soModule: YeastarProductData = {
   slug: "so-module",
   seo: {
-    title: "Yeastar SO Module | GS IT",
+    title: "Yeastar SO Module | FXS & FXO Module in Dubai | GS IT",
     description:
       "Yeastar SO Module with one FXS port, one FXO port and PSTN fallback for supported Yeastar P-Series and S-Series phone systems. Supplied and installed by GS IT.",
   },

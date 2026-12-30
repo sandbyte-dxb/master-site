@@ -148,7 +148,7 @@ const specColumns = (m: Model): SpecGroup[][] => [
 export const taFxoGateways: YeastarProductData = {
   slug: "ta-fxo-gateways",
   seo: {
-    title: "Yeastar TA FXO Gateways | GS IT",
+    title: "Yeastar TA FXO Gateways in Dubai | TA410 to TA1610 | GS IT",
     description:
       "Yeastar TA410, TA810 and TA1610 FXO gateways for bringing PSTN lines or PBX extension ports onto a VoIP network, with setup and support from GS IT.",
   },
