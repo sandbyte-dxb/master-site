@@ -22,15 +22,7 @@ const BANNER = `${ACRONIS_IMG}/acronis-partner-dubai-banner-v2.webp`; // 3712×1
 // Phone banner: JPEG (it is also the share image), cut around the Acronis logo with room under the wordmark for the phone fade, 1000×895
 const MOBILE_BANNER = `${ACRONIS_IMG}/acronis-partner-dubai-banner-mobile-v2.jpg`;
 
-export const seo = {
-  title: "Acronis Partner in Dubai | Authorized Acronis Reseller | GS IT",
-  description:
-    "Get Acronis data protection and cybersecurity solutions from trusted partner in Dubai. Ensure security, accessibility, and recovery of data. Contact GS IT now!",
-  ogTitle: "Acronis Partner in Dubai",
-  ogDescription:
-    "Get Acronis cybersecurity solutions from GS IT to safeguard your business and gain unmatched protection against cyber threats.",
-  image: MOBILE_BANNER,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData: FeatureItem = {
   crumbs: acronisCrumbs(),
@@ -41,12 +33,15 @@ export const bannerData: FeatureItem = {
   description:
     "Most backups are only tested on the day something fails. We run Acronis Cyber Protect Cloud for you: every job checked, every failure fixed, recovery tested every quarter. Or license it direct and keep your team in the console.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Acronis logo on a blue background, Acronis partner in Dubai",
   mobbanner: MOBILE_BANNER,
   buttons: [
-    primaryButton("Get a managed backup proposal", acronisEnq.managed("Fully managed Acronis")),
-    outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")),
+    // Both open a tab of the quote form on this page
+    { ...primaryButton("Get a managed backup proposal", acronisEnq.managed("Fully managed Acronis")), hideUrl: true },
+    { ...outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")), hideUrl: true },
   ],
-  points: acronisPoints,
+  // The shared Acronis stats with this page's response time; the other Acronis pages keep the shared list
+  points: acronisPoints.map((p) => (p.value === "10 min" ? { value: "0–10 min", desc: "Remote response on all priorities" } : p)),
 };
 
 export const problemData: ProblemsDataType = {
@@ -79,7 +74,7 @@ export const problemData: ProblemsDataType = {
 
 export const capabilitiesData: ServicesDataType = {
   tag: "Capabilities & outcomes",
-  heading: "Five Pillars. \nOne Acronis Platform",
+  heading: "Backup, Security & Recovery on One Acronis Platform",
   highlightLast: 3,
   subhead:
     "Managed Acronis Cyber Protect in Dubai, built on one platform for backup, recovery, security and management. Capabilities are licensed as packs, so we scope only what your environment needs.",
@@ -166,7 +161,7 @@ export const modelsData: TechMediumTableData = {
     { feature: "Patch management", co: "Your IT team sets and runs policies", managed: "GS IT schedules, applies and reports" },
     { feature: "Disaster recovery testing", co: "On request", managed: "Quarterly, documented" },
     { feature: "Reporting", co: "Console access", managed: "Monthly plain-language report" },
-    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 10-minute critical response" },
+    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 0–10 minute remote response on all priorities" },
     { feature: "Billing", co: "License subscription", managed: "One predictable monthly fee" },
     { feature: "Best for", co: "Teams with in-house capacity who want official licensing and a clean setup", managed: "Businesses that want backup and security off their plate" },
   ],
@@ -238,7 +233,7 @@ export const whyData: WhyDataType = {
       title: "Specialists",
       text: "Specialists across backup, security, networking and cloud, including 20+ Acronis-certified engineers.",
     },
-    { value: "10 min", title: "Critical response", text: "A contractual response target for critical incidents, written into your SLA." },
+    { value: "0–10 min", title: "Remote response on all priorities", text: "A contractual response target, written into your SLA." },
     { value: "98%", title: "Client retention", text: "Clients stay because the service holds up when it is tested." },
   ],
   related: {
@@ -288,18 +283,23 @@ export const faqHeaderData = {
 };
 
 // Photo layout: the hands photo behind the section from 1024px up, the form on a frosted card
+const enquiryForm = acronisEnquiry({
+  page: "acronis-partner-dubai",
+  heading: "Would Your Backups \nSurvive Ransomware?",
+  highlightLast: 2,
+  intro: "Find out before you need to. Three steps, and you leave with a clear answer whichever model you choose.",
+  steps: [
+    { title: "Discovery call", text: "Tell us what you run, how much downtime you can absorb, and where your data must live." },
+    { title: "Backup health review", text: "We check your current jobs, retention and restore points, and show you the gaps." },
+    { title: "Your proposal", text: "Managed or license-only, scoped to your environment, with the SLA in writing." },
+  ],
+});
 export const enquiryData = {
-  ...acronisEnquiry({
-    page: "acronis-partner-dubai",
-    heading: "Would Your Backups \nSurvive Ransomware?",
-    highlightLast: 2,
-    intro: "Find out before you need to. Three steps, and you leave with a clear answer whichever model you choose.",
-    steps: [
-      { title: "Discovery call", text: "Tell us what you run, how much downtime you can absorb, and where your data must live." },
-      { title: "Backup health review", text: "We check your current jobs, retention and restore points, and show you the gaps." },
-      { title: "Your proposal", text: "Managed or license-only, scoped to your environment, with the SLA in writing." },
-    ],
-  }),
+  ...enquiryForm,
+  // This page's response time in the form ticks; the other Acronis pages keep the shared tick
+  ticks: enquiryForm.ticks?.map((t) =>
+    t === "10-minute remote critical response on managed plans" ? "0–10 minute remote response on all priorities on managed plans" : t,
+  ),
   image: `${ACRONIS_IMG}/acronis-partner-dubai-cta.webp`,
   imagePosition: "right center", // the section is taller than the photo: keep the hands on the right in view
 };

@@ -12,25 +12,19 @@ import type { DarkCtaData } from "@/app/components/common/Sections/DarkCta";
 const IMG = "/assets/images/jbl";
 const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  url: "/jbl-partner-dubai",
-  title: "JBL Partner Dubai | JBL Professional Sound Systems | GS IT",
-  description:
-    "GS IT is a JBL partner in Dubai. We design, install and support JBL Professional sound systems for hotels, offices, retail and venues across the UAE.",
-  image: `${IMG}/jbl-partner-banner.webp`,
-  imageAlt: "JBL Professional line array, loudspeaker, stage monitor, subwoofer and rack amplifiers in a dark studio",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData: FeatureItem = {
   tag: "JBL partner in Dubai",
   heading: "JBL Partner Dubai\n for commercial and public spaces",
   highlightLast: 5,
   description:
-    "GS IT is a JBL partner in Dubai for hotels, offices, retail, schools, halls and sports venues. Our AV engineers design, install, programme and support JBL Professional sound systems across the UAE, with clear speech and even coverage in every space, and one team stays accountable after go-live.",
-  backgroundImage: seo.image,
+    "GS IT is a JBL partner in Dubai for hotels, offices, retail, schools, halls and sports venues. Our AV engineers design, install, program and support JBL Professional sound systems across the UAE, with clear speech and even coverage in every space, and one team stays accountable after go-live.",
+  backgroundImage: `${IMG}/jbl-partner-banner.webp`,
+  backgroundImageAlt: "JBL Professional loudspeakers and line array for commercial venues",
   mobbanner: `${IMG}/mob-jbl-partner-banner.webp`,
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -137,7 +131,7 @@ export const servicesData: ServicesDataType = {
   data: [
     {
       icon: "Ruler",
-      title: "Site survey and modelling",
+      title: "Site survey and modeling",
       description: "We measure each area, check ceiling height, finishes and cable routes, and model coverage before any speaker is chosen.",
     },
     {
@@ -149,7 +143,7 @@ export const servicesData: ServicesDataType = {
       icon: "SlidersHorizontal",
       title: "Installation and tuning",
       description:
-        "Dedicated AV installers fit the system. Specialist engineers programme processors, set levels and test each zone. See our AV installation service.",
+        "Dedicated AV installers fit the system. Specialist engineers program processors, set levels and test each zone. See our AV installation service.",
       links: [{ text: "AV installation service", href: "/av-installation-and-integration" }],
     },
     {
@@ -236,7 +230,7 @@ export const faqHeaderData = {
     {
       question: "Is GS IT a JBL partner in Dubai?",
       answer:
-        "Yes. GS IT is a JBL partner in Dubai. We design, install, programme and support JBL Professional sound systems for hotels, offices, retail, schools, halls and venues across the UAE, and one team stays accountable after go-live.",
+        "Yes. GS IT is a JBL partner in Dubai. We design, install, program and support JBL Professional sound systems for hotels, offices, retail, schools, halls and venues across the UAE, and one team stays accountable after go-live.",
     },
     {
       question: "How do I choose a speaker category for my space?",
@@ -261,7 +255,7 @@ export const faqHeaderData = {
     {
       question: "Will my JBL speakers need separate amplifiers?",
       answer:
-        "It depends on the model. Powered speakers have built-in amplification, while passive speakers run from external amplifiers such as Crown, which is also a HARMAN Professional brand. We plan the amplification and programme the processing as part of the system design.",
+        "It depends on the model. Powered speakers have built-in amplification, while passive speakers run from external amplifiers such as Crown, which is also a HARMAN Professional brand. We plan the amplification and program the processing as part of the system design.",
     },
     {
       question: "Who handles warranty claims on JBL equipment?",

@@ -1,30 +1,26 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { enquiryHref as enq } from "@/app/components/common/Sections/enquiry";
-import type { SecurityPartnerData } from "../types";
+import type { SecurityPartnerContent } from "../types";
 
 const img = (file: string) => `/assets/images/security-partners/${file}`;
 
 // Generated from the security partner pages handoff: pages/veeam-partner-dubai.html
-export const veeamPartnerDubai: SecurityPartnerData = {
+// Visible content only: head tags and schema are in ../seo/veeam-partner-dubai.seo.ts
+export const veeamPartnerDubai: SecurityPartnerContent = {
   slug: "veeam-partner-dubai",
   heroStyle: "light",
-  seo: {
-    title: "Veeam Partner in Dubai | Backup and Recovery | GS IT",
-    description: "GS IT is a Veeam partner in Dubai, supplying Veeam Data Platform and Microsoft 365 backup, with design, restore testing and managed support across the UAE.",
-    image: img("veeam/veeam-hero.webp"),
-    imageAlt: "Veeam backup and recovery storage with cloud copy",
-  },
   bannerData: {
     
     tag: "Veeam Partner in Dubai",
     heading: "Veeam partner in Dubai\n for backup and recovery you can prove",
     highlightLast: 7,
-    description: "GS IT is a Veeam partner in Dubai, supplying Veeam licences and managing backup for organisations across the UAE. We design where every copy lives, lock backups against ransomware and test restores on a schedule, so recovery is a known process, not a hope.",
+    description: "GS IT is a Veeam partner in Dubai, supplying Veeam licenses and managing backup for organizations across the UAE. We design where every copy lives, lock backups against ransomware and test restores on a schedule, so recovery is a known process, not a hope.",
     backgroundImage: img("veeam/veeam-hero-wide-v2.webp"),
+    backgroundImageAlt: "Veeam cloud backup with layers of stored data",
     mobbanner: img("veeam/mob-veeam-hero.webp"),
     buttons: [
-      { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-      { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }) },
+      { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+      { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }), hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "delivering IT in the UAE" },
@@ -42,7 +38,7 @@ export const veeamPartnerDubai: SecurityPartnerData = {
       {
         variant: "light",
         big: "550,000+",
-        title: "Organisations protected",
+        title: "Organizations protected",
         dim: "Including 80% of the Fortune 500",
         text: [
           "Veeam is one of the most widely used backup platforms, so skills, integrations and support are easy to find.",
@@ -168,7 +164,7 @@ export const veeamPartnerDubai: SecurityPartnerData = {
     tag: "Licensing and renewals",
     heading: "The right Veeam edition,\n renewed before it lapses",
     highlightLast: 4,
-    subhead: "We size licences to your real workloads and retention needs, so you protect everything that matters without paying for what you do not use.",
+    subhead: "We size licenses to your real workloads and retention needs, so you protect everything that matters without paying for what you do not use.",
     data: [
       {
         icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/>",
@@ -177,8 +173,8 @@ export const veeamPartnerDubai: SecurityPartnerData = {
       },
       {
         icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/><path d=\"M9 12l2 2 4-4\"/>",
-        title: "Licences that move",
-        text: "Veeam licences are counted per workload, so you can protect virtual, physical or cloud workloads with the same licence pool.",
+        title: "Licenses that move",
+        text: "Veeam licenses are counted per workload, so you can protect virtual, physical or cloud workloads with the same license pool.",
       },
       {
         icon: "<rect x=\"4\" y=\"5\" width=\"16\" height=\"15\" rx=\"2\"/><path d=\"M4 10h16M9 3v4M15 3v4\"/>",
@@ -187,14 +183,14 @@ export const veeamPartnerDubai: SecurityPartnerData = {
       },
     ],
     button: {
-      text: "Get a licence quote",
+      text: "Get a license quote",
       icon: "ArrowRight",
       bgButton: "bg-primary",
       dark: true,
       href: enq("new", { src: "Licensing: Get a licence quote" }),
     },
     secondaryButton: {
-      text: "Renew a licence",
+      text: "Renew a license",
       icon: "",
       bgButton: "bg-white",
       dark: false,
@@ -205,17 +201,17 @@ export const veeamPartnerDubai: SecurityPartnerData = {
     tag: "What GS IT delivers",
     heading: "From first assessment\n to support after go-live",
     highlightLast: 4,
-    subhead: "Security tools only protect you when they are set up and looked after properly. We handle the licence, the setup and the day-to-day.",
+    subhead: "Security tools only protect you when they are set up and looked after properly. We handle the license, the setup and the day-to-day.",
     data: [
       {
         icon: "Search",
         title: "Assessment and sizing",
-        description: "We review your environment, users and risks, then recommend the Veeam products and licence level that fit, nothing more.",
+        description: "We review your environment, users and risks, then recommend the Veeam products and license level that fit, nothing more.",
       },
       {
         icon: "Package",
         title: "Licensing and supply",
-        description: "Genuine Veeam licences registered to your organisation, with every renewal date tracked.",
+        description: "Genuine Veeam licenses registered to your organization, with every renewal date tracked.",
       },
       {
         icon: "Wrench",
@@ -243,9 +239,9 @@ export const veeamPartnerDubai: SecurityPartnerData = {
     data: [
       { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
       {
-        value: "10 min",
-        title: "Critical response on AMC",
-        text: "Remote response time on critical issues for clients on a GS IT AMC contract.",
+        value: "0–10 min",
+        title: "Remote response on all priorities",
+        text: "Remote response time for clients on a GS IT AMC contract.",
       },
       {
         value: `${portfolioData.employees}+`,
@@ -261,11 +257,11 @@ export const veeamPartnerDubai: SecurityPartnerData = {
     faqData: [
       {
         question: "Is GS IT a Veeam partner in Dubai?",
-        answer: "Yes. GS IT is a Veeam partner in Dubai. We supply Veeam licences, design and deploy your backup, and then manage it and test restores on a schedule for organisations across the UAE, from single servers to large multi-site environments.",
+        answer: "Yes. GS IT is a Veeam partner in Dubai. We supply Veeam licenses, design and deploy your backup, and then manage it and test restores on a schedule for organizations across the UAE, from single servers to large multi-site environments.",
       },
       {
         question: "Which Veeam Data Platform edition do we need?",
-        answer: "Foundation covers backup and recovery for most organisations. Advanced adds monitoring, analytics and threat detection. Premium adds orchestrated disaster recovery and compliance reporting. We recommend an edition after reviewing your workloads and how quickly you need to recover after an outage.",
+        answer: "Foundation covers backup and recovery for most organizations. Advanced adds monitoring, analytics and threat detection. Premium adds orchestrated disaster recovery and compliance reporting. We recommend an edition after reviewing your workloads and how quickly you need to recover after an outage.",
       },
       {
         question: "Do we need to back up Microsoft 365?",
@@ -291,8 +287,8 @@ export const veeamPartnerDubai: SecurityPartnerData = {
     highlightLast: 4,
     steps: [
       "Tell us your users, devices and what you need to protect.",
-      "We review your environment and recommend the right Veeam products and licences.",
-      "You get a clear proposal with scope, licences, timeline and quote.",
+      "We review your environment and recommend the right Veeam products and licenses.",
+      "You get a clear proposal with scope, licenses, timeline and quote.",
     ],
     glance: {
       strong: "Veeam partner in Dubai",
@@ -302,17 +298,17 @@ export const veeamPartnerDubai: SecurityPartnerData = {
     tabs: [
       {
         value: "new",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Veeam quote",
-        pickName: "New licences",
+        pickName: "New licenses",
         doneName: "Veeam quote",
       },
       {
         value: "renewal",
         label: "Renewal",
-        title: "Renew your Veeam licence",
+        title: "Renew your Veeam license",
         pickName: "Renewal",
-        doneName: "licence renewal",
+        doneName: "license renewal",
       },
       {
         value: "upgrade",
@@ -341,7 +337,7 @@ export const veeamPartnerDubai: SecurityPartnerData = {
           "Microsoft 365 and cloud backup",
           "Secure storage",
           "Disaster recovery",
-          "Licence renewal",
+          "License renewal",
         ],
       },
       {

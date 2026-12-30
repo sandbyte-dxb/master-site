@@ -13,26 +13,23 @@ import type { SeriesCompareData } from "./Sections/SeriesCompare";
 // Generated from synology-partner-dubai/index.html
 const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  title: "Authorized Synology Partner in Dubai | GS IT",
-  description: "GS IT is an Authorized Synology Partner in Dubai, supplying and supporting Synology DiskStation, RackStation and FlashStation storage for organisations across the UAE.",
-  image: `${IMG}/synology-rackmount-storage-units.webp`,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData: FeatureItem = {
   
   tag: "Authorized Synology Partner",
-  heading: "Synology’s Trusted Technology\n Delivered with GS IT’s Expertise",
+  heading: "Synology Partner in Dubai\n for Business Storage & Backup",
   highlightLast: 5,
-  description: "As an Authorized Synology Partner in Dubai, GS IT designs, supplies and supports Synology storage and data protection systems for organisations across the UAE.",
+  description: "As an Authorized Synology Partner in Dubai, GS IT designs, supplies and supports Synology storage and data protection systems for organizations across the UAE.",
   backgroundImage: `${IMG}/synology-rackmount-storage-units.webp`,
+  backgroundImageAlt: "Two Synology RackStation storage units",
   mobbanner: `${IMG}/mob-synology-hero.webp`,
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#products" },
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#products", hideUrl: true },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
-    { value: `${portfolioData.years}+`, desc: "years serving UAE organisations" },
+    { value: `${portfolioData.years}+`, desc: "years serving UAE organizations" },
     { value: `${portfolioFormatted.clients}+`, desc: "clients served to date" },
     { value: `${portfolioData.employees}+`, desc: "in-house experts across disciplines" },
     { value: `${portfolioData.google_score}/5`, desc: "average rating on Google" },
@@ -43,7 +40,7 @@ export const whySynologyData: BentoData = {
   tag: "Why Synology",
   heading: "One Platform for\n Files, Backup & Recovery",
   highlightLast: 4,
-  subhead: "Founded in 2000, Synology develops its storage hardware and software in-house. Its systems now account for more than 13 million installations, serving homes and organisations of all sizes.",
+  subhead: "Founded in 2000, Synology develops its storage hardware and software in-house. Its systems now account for more than 13 million installations, serving homes and organizations of all sizes.",
   layout: "four",
   data: [
     {
@@ -57,10 +54,10 @@ export const whySynologyData: BentoData = {
     },
     {
       variant: "dark",
-      big: "Licence-free",
+      big: "License-free",
       title: "Active Backup Suite on Synology NAS",
       dim: "",
-      text: ["Backups of PCs, servers, virtual machines and cloud accounts carry no licence fees."],
+      text: ["Backups of PCs, servers, virtual machines and cloud accounts carry no license fees."],
     },
     {
       variant: "light",
@@ -82,9 +79,9 @@ export const whySynologyData: BentoData = {
 
 export const rangeData: ProductRangeData = {
   tag: "Product range",
-  heading: "The Synology Range\n for Offices & Data Centres",
+  heading: "The Synology Range\n for Offices & Data Centers",
   highlightLast: 5,
-  subhead: "GS IT supplies Synology desktop, rackmount and all-flash systems. Each card summarises the key specifications of a model.",
+  subhead: "GS IT supplies Synology desktop, rackmount and all-flash systems. Each card summarizes the key specifications of a model.",
   tabs: [
     {
       label: "DiskStation Plus",
@@ -182,7 +179,7 @@ export const softwareData: SoftwareGridData = {
     { tag: "Backup", title: "Active Backup Suite", text: "One console backs up PCs, servers, virtual machines, Microsoft 365 and Google Workspace." },
     { tag: "Backup", title: "Hyper Backup", text: "Copies go to another NAS, a USB drive or the cloud, and older versions are rotated automatically." },
     { tag: "Recovery", title: "Snapshot Replication", text: "Snapshots restore data quickly and can be replicated to a second Synology system." },
-    { tag: "Security", title: "Surveillance Station", text: "This NVR software records IP cameras on the NAS, and licence packs add more cameras." },
+    { tag: "Security", title: "Surveillance Station", text: "This NVR software records IP cameras on the NAS, and license packs add more cameras." },
     { tag: "Uptime", title: "High Availability", text: "Two supported units form a cluster. If one fails, services move to the other within minutes." },
   ],
 };
@@ -194,7 +191,7 @@ export const projectsData: OptionCardsData = {
   subhead: "Each project combines Synology hardware and software with installation by our engineers.",
   columns: 4,
   data: [
-    { kicker: "File storage", title: "Replacing an Ageing File Server", text: "Shared folders and user permissions are moved to a Synology NAS. Staff can then reach their files through mapped drives or Synology Drive.", fit: { label: "Typical setup:", text: "Plus Series DiskStation or RackStation" } },
+    { kicker: "File storage", title: "Replacing an Aging File Server", text: "Shared folders and user permissions are moved to a Synology NAS. Staff can then reach their files through mapped drives or Synology Drive.", fit: { label: "Typical setup:", text: "Plus Series DiskStation or RackStation" } },
     { kicker: "Data protection", title: "Protecting Servers & Cloud Accounts", text: "Active Backup Suite protects servers, PCs and cloud accounts. Hyper Backup can keep a further copy at another site or in the cloud.", fit: { label: "Typical setup:", text: "Active Backup Suite & Hyper Backup" } },
     { kicker: "Multiple sites", title: "Sharing Files Across Branches", text: "Branch offices keep their own Synology units, and ShareSync keeps selected folders aligned between them.", fit: { label: "Typical setup:", text: "Synology Drive with ShareSync" } },
     { kicker: "Older units", title: "Replacing Discontinued Models", text: "Many Synology models installed in recent years are no longer sold. We plan the replacement and migrate the data to a current model.", fit: { label: "Typical setup:", text: "Plus or XS+/XS models" } },
@@ -237,7 +234,7 @@ export const procedureData: ProcedureDataType = {
 
 export const trustData = [
   { value: "98%", label: "client retention rate" },
-  { value: "10 min", label: "remote critical response under an AMC" },
+  { value: "0–10 min", label: "Remote response on all priorities" },
   { value: "5", label: "disciplines covered by in-house teams" },
 ];
 
@@ -248,12 +245,12 @@ export const faqHeaderData = {
   faqData: [
     { question: "Which Synology series suits a small office?", answer: "Value and J Series models handle file storage and sharing for small teams. If your data is likely to grow, Plus Series models offer more bays and faster networking, and many accept expansion units. Our engineers recommend a model once they have reviewed your users and data volume." },
     { question: "How do neo+ models differ from + models?", answer: "The neo+ models ship with non-ECC memory, while the matching + models ship with ECC memory. ECC memory can detect and correct certain memory errors." },
-    { question: "Do Synology backup applications require licences?", answer: "Synology does not charge licence fees for Active Backup Suite or Synology Drive on its NAS systems. Surveillance Station uses device licences, and additional cameras are added through licence packs." },
+    { question: "Do Synology backup applications require licenses?", answer: "Synology does not charge license fees for Active Backup Suite or Synology Drive on its NAS systems. Surveillance Station uses device licenses, and additional cameras are added through license packs." },
     { question: "Can the Synology warranty be extended?", answer: "For eligible models in supported regions, the warranty can be extended by two years. EW201 and EW202 must be purchased with a new device and registered within 30 days, and Extended Warranty Plus must be activated within 90 days of purchase." },
     { question: "Can we use hard drives from other brands?", answer: "Drive support depends on the model, its release year and the DSM version installed. Our team confirms compatibility for your model before any drives are included in a proposal." },
-    { question: "Is GS IT an Authorized Synology Partner?", answer: "Yes. GS IT is an Authorized Synology Partner in Dubai, supplying, installing and supporting Synology systems for organisations throughout the UAE." },
+    { question: "Is GS IT an Authorized Synology Partner?", answer: "Yes. GS IT is an Authorized Synology Partner in Dubai, supplying, installing and supporting Synology systems for organizations throughout the UAE." },
     { question: "Who handles a warranty claim if a unit fails?", answer: "Contact our support team with the details of the fault. If the unit is within its Synology warranty period, GS IT files the claim with Synology and coordinates the replacement unit." },
-    { question: "Does GS IT provide support after installation?", answer: "Yes. Clients can choose an optional annual maintenance contract covering firmware updates, user assistance and fault resolution, with a 10-minute remote response to critical issues. Licence and warranty dates are tracked for all clients, with reminders and renewals handled by our team." },
+    { question: "Does GS IT provide support after installation?", answer: "Yes. Clients can choose an optional annual maintenance contract covering firmware updates, user assistance and fault resolution, with a 0–10 minute remote response on all priorities. License and warranty dates are tracked for all clients, with reminders and renewals handled by our team." },
   ],
 };
 

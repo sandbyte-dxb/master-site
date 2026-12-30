@@ -10,12 +10,7 @@ const IMG = "/assets/images/huawei/partner";
 const primary = (text: string, href: string) => ({ text, icon: "ArrowRight", bgButton: "bg-primary", dark: true, href });
 const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg-white", dark: false, href });
 
-export const seo = {
-  title: "Huawei Partner in Dubai | Huawei Authorized Dealer | GS IT",
-  description: "GS IT is a Huawei partner in Dubai for campus networking, Wi-Fi 7, OceanStor storage, IdeaHub boards and eKit, with design, deployment and support.",
-  image: "/assets/images/huawei/og/og-huawei-partner-dubai.jpg", // 1200 x 630 social card
-  imageAlt: "GS IT, Huawei partner in Dubai for networking, storage and IdeaHub",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: { label: "Huawei partner in Dubai", logo: "/assets/images/huawei/huawei-logo.svg", alt: "Huawei" },
@@ -24,10 +19,11 @@ export const bannerData = {
   highlightLast: 7,
   description: "GS IT supplies, deploys and supports Huawei enterprise technology across the UAE: campus switching and Wi-Fi 7, OceanStor data storage, IdeaHub collaboration boards and the eKit range for smaller offices. One team sizes it, installs it and stays accountable after go-live.",
   backgroundImage: "/assets/images/huawei/partner-hero-wide.webp",
+  backgroundImageAlt: "Huawei switches, access points, storage and IdeaHub display from a Huawei partner in Dubai",
   mobbanner: "/assets/images/huawei/mob-partner-hero.webp",
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-    outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })),
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { ...outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })), hideUrl: true },
   ],
   points: [
     { value: `${portfolioData.years}+ years`, desc: "delivering IT in the UAE" },
@@ -222,7 +218,7 @@ export const whyData = {
   subhead: "Your Huawei network connects your servers, cloud, cameras, meeting rooms and users. We support all of it, so an issue has one owner instead of a chain of vendors.",
   data: [
     { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
-    { value: "10 min", title: "Critical remote response on AMC", text: "Remote response time on critical issues for clients on a GS IT AMC contract." },
+    { value: "0–10 min", title: "Remote response on all priorities", text: "Remote response time for clients on a GS IT AMC contract." },
     { value: `${portfolioData.employees}+`, title: "Specialists in-house", text: "Network, storage, security and AV teams under one roof." },
   ],
 };

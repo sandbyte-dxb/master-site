@@ -1,17 +1,14 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/AvPartner/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { jabraPartner as data } from "@/app/components/AvPartner/data/jabra-partner-dubai";
-import { avPartnerMetadata, avPartnerJsonLd } from "@/app/components/AvPartner/metadata";
-import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { jabraPartnerMetadata, jabraPartnerJsonLd } from "@/app/components/AvPartner/seo/jabra-partner-dubai.seo";
 
-export const metadata: Metadata = avPartnerMetadata(data);
-
-const jsonLd = avPartnerJsonLd(data, "Jabra", "Jabra Partner Dubai");
+// Head tags and JSON-LD live in the page's SEO file (AvPartner/seo/jabra-partner-dubai.seo.ts).
+export const generateMetadata = jabraPartnerMetadata;
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jabraPartnerJsonLd() }} />
         <PageSchema path="/jabra-partner-dubai" />
         <Index data={data} />
     </>

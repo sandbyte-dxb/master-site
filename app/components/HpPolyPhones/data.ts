@@ -11,12 +11,7 @@ const IMG = "/assets/images/hp-poly";
 export const PAGE_PATH = "/hp-poly-phones";
 export const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  title: "HP Poly Phones Dubai | Edge V, CCX, Trio and Sync | GS IT",
-  description:
-    "HP Poly phones in Dubai: Edge V and Edge E desk phones, CCX Teams phones, Trio C60 and Sync speakerphones. Supplied and configured by GS IT.",
-  image: `${IMG}/hp-poly-phones-og.jpg`,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   crumbs: [{ label: "GS IT Store", href: "/" }, { label: "IP Phones" }, { label: "HP Poly" }],
@@ -26,9 +21,10 @@ export const bannerData = {
   description:
     "HP Poly phones for every desk and meeting room in Dubai and the UAE: Edge V, Edge E and CCX desk phones, Trio conference phones, Sync speakerphones and Rove DECT handsets. GS IT supplies them, checks them against your phone system, and provisions every phone before it reaches the desk.",
   backgroundImage: `${IMG}/hp-poly-phones-hero.webp`,
+  backgroundImageAlt: "HP Poly desk phone on a reception counter",
   mobbanner: `${IMG}/hp-poly-phones-mob-banner.jpeg`,
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -41,8 +37,8 @@ export const bannerData = {
 
 export const waysData = {
   tag: "Choosing HP Poly phones",
-  heading: "Four families,\n one for every way people call",
-  highlightLast: 6,
+  heading: "An HP Poly Phone for Every Way People Call",
+  highlightLast: 4,
   subhead:
     "Most offices mix them: desk phones at the desks, a conference phone in each room, speakerphones for laptops, and DECT for staff who never sit still.",
   data: [
@@ -176,13 +172,13 @@ export const replacedData: TechMediumTableData = {
     { key: "change", label: "What changes" },
   ],
   rows: [
-    { old: "Poly VVX 150 and VVX 250", now: "Edge E100 / E220 or Edge V250", change: "Colour display and Poly noise reduction" },
+    { old: "Poly VVX 150 and VVX 250", now: "Edge E100 / E220 or Edge V250", change: "Color display and Poly noise reduction" },
     {
       old: "Poly VVX 350 and VVX 450",
       now: "Edge E300, E400 or Edge V400 / V450",
-      change: "Larger colour screens, Wi-Fi and Bluetooth on selected models",
+      change: "Larger color screens, Wi-Fi and Bluetooth on selected models",
     },
-    { old: "Poly Edge B10 and B20", now: "Edge E100 / E220", change: "Entry-level colour desk phone" },
+    { old: "Poly Edge B10 and B20", now: "Edge E100 / E220", change: "Entry-level color desk phone" },
     { old: "Poly Trio 8800 and Trio 8500", now: "Trio C60", change: "Teams, Zoom and open SIP on one conference phone" },
     { old: "Polycom SoundStation IP series", now: "Trio C60 or Trio 8300", change: "Touch display and Bluetooth" },
   ],

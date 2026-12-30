@@ -1,45 +1,16 @@
-import type { Metadata } from "next";
-import Index from "../../components/BarcoPartnerDubai/Index";
+import Index from "@/app/components/BarcoPartnerDubai/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { canonicalUrl, SITE } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/BarcoPartnerDubai/data";
+import { barcoPartnerMetadata, barcoPartnerJsonLd } from "@/app/components/BarcoPartnerDubai/seo";
 
-// Share image: the page's mobile banner
-const OG_IMAGE = `${SITE}/assets/images/barco/barco-mob-banner.jpeg`;
+// Head tags and JSON-LD live in the page's SEO file (BarcoPartnerDubai/seo.ts).
+export const generateMetadata = barcoPartnerMetadata;
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/barco-partner-dubai") },
-  openGraph: {
-    type: "website",
-    url: canonicalUrl("/barco-partner-dubai"),
-    images: [
-      {
-        url: OG_IMAGE,
-        secureUrl: OG_IMAGE,
-        type: "image/jpeg",
-        width: 920,
-        height: 765,
-        alt: "Meeting room with a chart on the display and a Barco ClickShare button connected to a laptop",
-      },
-    ],
-  },
-};
-
-const page = async () => {
-  return (
+const page = () => (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd("/barco-partner-dubai", faqHeaderData.faqData),
-        }}
-      />
-      <PageSchema path="/barco-partner-dubai" />
-      <Index />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: barcoPartnerJsonLd() }} />
+        <PageSchema path="/barco-partner-dubai" />
+        <Index />
     </>
-  );
-};
+);
 
 export default page;

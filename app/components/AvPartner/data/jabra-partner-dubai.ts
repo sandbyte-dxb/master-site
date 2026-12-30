@@ -1,23 +1,14 @@
 import { portfolioData } from "@/app/components/common/data";
-import type { AvPartnerData } from "../types";
+import type { AvPartnerContent } from "../types";
 import { ctaPhone, ctaEmail } from "../shared";
 
 const IMG = "/assets/images/jabra";
 const HERO_ALT = "Jabra speakerphone on a tray beside a laptop showing a video call";
 
 // Generated from the Jabra / Extron / AVer partner pages handoff: pages/jabra-partner-dubai.html
-export const jabraPartner: AvPartnerData = {
+// Visible content only: head tags and schema are in ../seo/jabra-partner-dubai.seo.ts
+export const jabraPartner: AvPartnerContent = {
   slug: "jabra-partner-dubai",
-  seo: {
-    title: "Jabra Partner Dubai | PanaCast Video Bars UAE | GS IT",
-    description: "GS IT is a Jabra partner in Dubai. We supply, install and support Jabra PanaCast video bars for huddle rooms to boardrooms. Talk to an AV engineer today.",
-    // Share image: the phone banner (JPEG), its real size and type, and the banner alt
-    image: `${IMG}/jabra-hero-mobile.jpg`,
-    imageAlt: HERO_ALT,
-    imageWidth: 1000,
-    imageHeight: 950,
-    imageType: "image/jpeg",
-  },
   bannerOverlay: true,
   bannerLight: true, // light hero: dark text on a white fade over the bright photo
   bannerMobileImageHeight: 340, // phones: banner photo 340px tall
@@ -30,14 +21,14 @@ export const jabraPartner: AvPartnerData = {
     backgroundImageAlt: HERO_ALT,
     mobbanner: `${IMG}/jabra-hero-mobile.jpg`, // 1000×950, cut around the laptop call and the speakerphone
     buttons: [
-      { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-      { text: "Talk to an AV engineer", icon: "", bgButton: "bg-white", dark: false, href: "#start" },
+      { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+      { text: "Talk to an AV engineer", icon: "", bgButton: "bg-white", dark: false, href: "#start", hideUrl: true },
     ],
     points: [
       { value: "180°", desc: "Panoramic view on most PanaCast bars" },
       { value: "Teams + Zoom", desc: "Certified meeting platforms" },
       { value: "1 to 5", desc: "Cameras per room with Room Kits" },
-      { value: "10 min", desc: "AMC critical response, remote" },
+      { value: "0–10 min", desc: "Remote response on all priorities" },
     ],
   },
   whyData: {

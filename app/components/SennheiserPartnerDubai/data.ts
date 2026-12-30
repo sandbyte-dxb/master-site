@@ -1,6 +1,5 @@
 import { contactData, portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import type { BrandPartnerPageData } from "@/app/components/common/BrandPartner/BrandPartnerPage";
-import type { BrandPartnerSeo } from "@/app/components/common/BrandPartner/seo";
 
 // Sennheiser partner page (/sennheiser-partner-dubai), from the Shure and Sennheiser handoff
 // (ai47-gsit-shure-sennheiser-pages-handoff/pages/sennheiser-partner-dubai.html). Same layout as the QSC partner page.
@@ -8,15 +7,7 @@ import type { BrandPartnerSeo } from "@/app/components/common/BrandPartner/seo";
 const IMG = "/assets/images/sennheiser-partner-dubai";
 const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo: BrandPartnerSeo = {
-  url: "/sennheiser-partner-dubai",
-  title: "Sennheiser Partner Dubai | TeamConnect and Wireless | GS IT",
-  description:
-    "GS IT is a Sennheiser partner in Dubai. We supply, install and support TeamConnect ceiling mics, video bars and wireless mics across the UAE. Talk to us.",
-  image: `${IMG}/sennheiser-teamconnect-ceiling-hero.webp`,
-  imageAlt: "Team meeting in a room equipped with Sennheiser TeamConnect conferencing",
-  breadcrumb: "Sennheiser Partner Dubai",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const pageData: BrandPartnerPageData = {
   bannerData: {
@@ -25,10 +16,11 @@ export const pageData: BrandPartnerPageData = {
     highlightLast: 6,
     description:
       "GS IT is a Sennheiser partner in Dubai for meeting rooms, lecture halls and presentation spaces. We supply, design, install and support Sennheiser TeamConnect conferencing and wireless microphones across the UAE, and one team stays accountable after go-live.",
-    backgroundImage: seo.image,
+    backgroundImage: `${IMG}/sennheiser-teamconnect-ceiling-hero.webp`,
+    backgroundImageAlt: "Sennheiser TeamConnect ceiling microphone in a meeting room",
     mobbanner: `${IMG}/mob-sennheiser-teamconnect-ceiling-hero.webp`,
     buttons: [
-      { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
+      { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
       { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
     ],
     points: [
