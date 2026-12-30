@@ -260,6 +260,8 @@ export interface ConsultData {
   mobileImage?: string; // opt-in: phones (below 640px) show this crop instead of image
   tabletImage?: string; // opt-in: tablets (640px to 1023px) show this crop instead of image
   mobileImageHeight?: number; // opt-in: photo height on phones and tablets in px (default 220px, 280px from 640px)
+  mobileImagePosition?: string; // opt-in: part of the photo kept when cropped below 1024px, CSS object-position (default "right center")
+  hideMobileImage?: boolean; // opt-in: no photo on phones and tablets (below 1024px), text and form only (default: shown)
   steps: { title: string; text: string }[];
   help?: TextWithLinks; // note under the steps, e.g. "Useful to include: …"
   form: {
@@ -297,6 +299,7 @@ export interface EnvPageData {
   bannerDark?: boolean; // opt-in: white copy and navy phone background, for dark or saturated banner photos
   bannerAccentPrimary?: boolean; // with bannerDark: heading highlight and point values in the primary colour (768px+)
   bannerMobileImageHeight?: number; // opt-in: banner photo height on phones in px (e.g. 340)
+  bannerMobileImagePosition?: string; // opt-in, with bannerMobileImageHeight: part of the photo kept when cropped, CSS object-position (default "center")
   bannerOverlayHideFrom?: number; // opt-in: hide the fade over the banner photo from this screen width up, in px (e.g. 1400); smaller screens keep it
   clients?: boolean | string[]; // show the "Our clients" logo strip under the hero (all logos, or only these alts)
   sections: EnvSection[];

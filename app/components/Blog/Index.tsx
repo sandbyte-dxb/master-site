@@ -34,7 +34,7 @@ const Index = () => (
         <div className="grid grid-cols-1 gap-6 rounded-2xl bg-bgF5F9FC p-4 md:p-10.5 lg:grid-cols-2 lg:gap-10 3xl:gap-[103px]">
           <div className="order-2 flex flex-col lg:order-1 lg:py-2">
             <span className="w-fit rounded-sm bg-white px-1.5 py-1 text-[14px] leading-[1] font-medium uppercase text-primary">
-              {featuredArticle.type ?? "Blog"}
+              {featuredArticle.type ?? "Featured"}
             </span>
             <p className="mt-4 2xl:mt-6.5 text-16 !leading-[1.375] uppercase tracking-[6%] text-primary">
               {featuredArticle.category} · <time dateTime={featuredArticle.date}>{formatArticleDate(featuredArticle.date)}</time>

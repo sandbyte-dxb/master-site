@@ -6,7 +6,7 @@ export const bannerData = {
   highlightLast: 6,
   description: "GS IT delivers video wall solutions for indoor spaces and outdoor facades across the UAE, handling display sourcing, signal processing, and full installation under a single contract.",
   backgroundImage: "/assets/images/videowall-solutions/banner.jpeg", 
-  mobbanner: "/assets/images/videowall-solutions/mob-banner.jpeg", 
+  mobbanner: "/assets/images/videowall-solutions/mob-banner-lady-focus.jpg", 
   backgroundImageAlt: "Hotel guest checking a phone in front of a lobby video wall showing weather and wayfinding information",
   points:[
    { value: `${portfolioData.years}+ years`, desc:"Delivering AV and IT projects across the UAE"},

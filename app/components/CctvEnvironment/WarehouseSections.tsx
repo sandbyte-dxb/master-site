@@ -49,12 +49,13 @@ const Tick = ({ className }: { className: string }) => (
   </svg>
 );
 
+// shortText (optional): CustomButton swaps to it only when text would wrap
 // hideUrl (optional): a same-page target renders as a button, so no address shows on hover
-export const WhBtn = ({ text, href, hideUrl, outline = false, onDark = false }: { text: string; href: string; hideUrl?: boolean; outline?: boolean; onDark?: boolean }) =>
+export const WhBtn = ({ text, shortText, href, hideUrl, outline = false, onDark = false }: { text: string; shortText?: string; href: string; hideUrl?: boolean; outline?: boolean; onDark?: boolean }) =>
   outline ? (
-    <CustomButton text={text} href={href} hideUrl={hideUrl} icon="ArrowRight" bgButton="bg-white" dark={false} hoverBg="bg-[#fafafa]" className={onDark ? "!border-white" : ""} />
+    <CustomButton text={text} shortText={shortText} href={href} hideUrl={hideUrl} icon="ArrowRight" bgButton="bg-white" dark={false} hoverBg="bg-[#fafafa]" className={onDark ? "!border-white" : ""} />
   ) : (
-    <CustomButton text={text} href={href} hideUrl={hideUrl} icon="ArrowRight" bgButton="bg-primary" dark />
+    <CustomButton text={text} shortText={shortText} href={href} hideUrl={hideUrl} icon="ArrowRight" bgButton="bg-primary" dark />
   );
 
 const NoteView = ({ note }: { note: Note }) => (
@@ -237,7 +238,7 @@ export function SiraCards({ data }: { data: SiraCardsSection }) {
               <Linked value={c.text} className={c.dark ? "text-white underline underline-offset-[3px]" : undefined} />
             </p>
             <div className="mt-auto flex flex-wrap items-center gap-x-6 gap-y-4">
-              <WhBtn text={c.button.text} href={c.button.href} outline={c.dark} onDark={c.dark} />
+              <WhBtn text={c.button.text} shortText={c.button.shortText} href={c.button.href} outline={c.dark} onDark={c.dark} />
             </div>
           </article>
         ))}

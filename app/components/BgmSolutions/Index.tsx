@@ -20,7 +20,7 @@ import { bannerData, recomData, WifiServicesData,servicesData, throwDistanceData
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData}  classpointdes="lg:w-[170px]  2xl:w-[201.25px]" descstyle="max-w-[55ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
+      <BannerMain bannerData={bannerData} mobileImageHeight={340} mobileImagePosition="center 50%" classpointdes="lg:w-[170px]  2xl:w-[201.25px]" descstyle="max-w-[55ch]" padding={'pt-[332px] pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={overviewData} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[50ch]" />
       <OurSolutions id="solutions" data={servicesData} gridcount={3} variant={'subtitleBorder'} />

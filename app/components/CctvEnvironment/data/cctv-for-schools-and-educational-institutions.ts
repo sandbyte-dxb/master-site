@@ -4,6 +4,8 @@ import type { EnvPageContent } from "../types";
 // Visible page content only. Head tags and JSON-LD live in ../seo/cctv-for-schools-and-educational-institutions.seo.ts
 export const data: EnvPageContent = {
   "slug": "/cctv-for-schools-and-educational-institutions",
+  "bannerMobileImageHeight": 340,
+  "bannerMobileImagePosition": "center 35%", // keeps the ceiling camera in view
   "banner": {
      
     "tag": "CCTV Solutions · Schools & Campuses",
@@ -11,9 +13,9 @@ export const data: EnvPageContent = {
     "highlightLast": 2,
     "description": "Schools, nurseries, colleges and universities must protect students, staff and assets while meeting SIRA rules. GS IT designs and installs campus CCTV that covers entries, corridors, grounds and gates, and keeps privacy areas camera-free.",
      
-    "backgroundImage": "/assets/images/cctv-schools/school-cctv-system-dubai-hero.webp",
-    "mobbanner": "/assets/images/cctv-schools/school-cctv-system-dubai-hero.webp",
-    "backgroundImageAlt": "School campus buildings and courtyard surrounded by trees",
+    "backgroundImage": "/assets/images/cctv-schools/school-cctv-classroom-hero.webp",
+    "mobbanner": "/assets/images/cctv-schools/mob-school-cctv-classroom-banner.jpg",
+    "backgroundImageAlt": "Students at their desks in a school classroom with a dome CCTV camera in the ceiling corner",
     "buttons": [
       {
         "text": "View camera zones",
@@ -412,6 +414,7 @@ export const data: EnvPageContent = {
           },
           "button": {
             "text": "Explore <uppercase>SIRA CCTV</uppercase> Services",
+            "shortText": "SIRA CCTV Services",
             "href": "/sira-approved-cctv-company-dubai"
           }
         },
@@ -431,6 +434,7 @@ export const data: EnvPageContent = {
           },
           "button": {
             "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
+            "shortText": "CCTV Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true

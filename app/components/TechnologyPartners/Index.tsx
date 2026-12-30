@@ -34,9 +34,13 @@ export default function TechnologyPartners() {
         descstyle="max-w-[44ch]"
         desktopOverlay
         contentWidthLg="57"
+        // Phones: all the cubes in view, up to 340px high
+        mobileImageRatio="20/19"
+        mobileImageMaxHeight={340}
+        mobileImagePosition="80% 50%"
       />
       <PartnerDirectory />
-      <FaqSection faqHeaderData={page.faq.head} faqData={page.faq.items} variant="subtitle" numberOfListLeft={2} />
+      <FaqSection faqHeaderData={page.faq.head} faqData={page.faq.items} variant="subtitle" numberOfListLeft={4} />
       <div id="contact" className="scroll-mt-8">
         <FooterCta
           data={{
@@ -50,6 +54,10 @@ export default function TechnologyPartners() {
             ctaHref: c.button.href,
           }}
           descclass="max-w-[48ch]"
+          // Phones: the woman and laptop fill the photo, without the empty wall on the left
+          mobileImageRatio="5/4"
+          mobileImageMaxHeight={440}
+          mobileImagePosition="right"
         />
       </div>
     </>

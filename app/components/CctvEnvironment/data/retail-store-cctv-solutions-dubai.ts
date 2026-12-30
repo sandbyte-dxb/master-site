@@ -353,6 +353,7 @@ export const data: EnvPageContent = {
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
+            "shortText": "SIRA CCTV Services",
             "href": "/sira-approved-cctv-company-dubai"
           }
         },
@@ -371,7 +372,8 @@ export const data: EnvPageContent = {
             "text": "Our CCTV maintenance contract covers scheduled visits, recording and storage checks and repairs, with 24/7 remote support and on-demand site visits."
           },
           "button": {
-            "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
+            "text": "Explore CCTV Maintenance",
+            "shortText": "CCTV Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true

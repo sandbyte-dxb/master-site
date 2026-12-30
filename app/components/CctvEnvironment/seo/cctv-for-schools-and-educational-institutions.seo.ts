@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import {
-  SITE,
   CANONICAL_SITE,
   canonicalUrl,
   siteRobots,
 } from "@/app/components/common/site";
+import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 import { data } from "../data/cctv-for-schools-and-educational-institutions";
@@ -23,43 +23,40 @@ const OG_TITLE = "School CCTV for Safer Educational Campuses in Dubai | GS IT";
 const OG_DESCRIPTION =
   "Protect students, staff and school facilities with carefully planned CCTV coverage, secure footage access and ongoing technical support.";
 const CRUMB = "School CCTV"; // breadcrumb label of this page
-// Share and schema image: this page has no separate mobile banner (desktop and mobile both use the hero .webp), so the
-// handoff sets the same photo as a JPG directly (960 × 430, read from the file) instead of bannerShareImage.
-// The handoff's tag list has no og:image:secure_url, so none is set.
-const IMAGE = {
-  url: `${SITE}/assets/images/cctv-schools/school-cctv-system-dubai-hero.jpg`,
-  type: "image/jpeg",
-  width: 960,
-  height: 430,
-  alt: "School campus buildings and courtyard surrounded by trees",
-};
-
-export const schoolsCctvMetadata: Metadata = {
-  title: TITLE,
-  description: DESCRIPTION,
-  alternates: { canonical: URL },
-  robots: siteRobots({
-    index: true,
-    follow: true,
-    "max-image-preview": "large",
-  }),
-  openGraph: {
-    type: "website",
-    siteName: "GS IT",
-    locale: "en_AE",
-    url: URL,
-    title: OG_TITLE,
-    description: OG_DESCRIPTION,
-    images: [IMAGE],
-  },
-  twitter: {
-    card: "summary_large_image",
-    site: "@gsituae",
-    title: OG_TITLE,
-    description: OG_DESCRIPTION,
-    images: [{ url: IMAGE.url, alt: IMAGE.alt }],
-  },
-};
+// Share image: follows the banner by itself (mobile banner, its real size and type, and the banner alt, via
+// bannerShareImage). Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
+export async function schoolsCctvMetadata(): Promise<Metadata> {
+  const shareImage = await bannerShareImage(data.banner);
+  return {
+    title: TITLE,
+    description: DESCRIPTION,
+    alternates: { canonical: URL },
+    robots: siteRobots({
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+    }),
+    openGraph: {
+      type: "website",
+      siteName: "GS IT",
+      locale: "en_AE",
+      url: URL,
+      title: OG_TITLE,
+      description: OG_DESCRIPTION,
+      // The handoff's tag list has no og:image:secure_url, so none is set
+      images: shareImage ? [shareImage] : undefined,
+    },
+    twitter: {
+      card: "summary_large_image",
+      site: "@gsituae",
+      title: OG_TITLE,
+      description: OG_DESCRIPTION,
+      images: shareImage
+        ? [{ url: shareImage.url, alt: shareImage.alt }]
+        : undefined,
+    },
+  };
+}
 
 // The FAQPage questions follow the visible FAQ. BreadcrumbList is kept and hidden site-wide by schemaFilter.
 const blocks = withVisibleFaq(

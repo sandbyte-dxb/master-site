@@ -23,7 +23,7 @@ import {
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} classpointdes="lg:w-[185px] 3xl:w-[201px]" descstyle="max-w-[60ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136px]'} />
+      <BannerMain bannerData={bannerData} mobileImageHeight={340} mobileImagePosition="25% 34%" classpointdes="lg:w-[185px] 3xl:w-[201px]" descstyle="max-w-[60ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={overviewData} variant={'subtitleBorder'} />
       <WallTypes id="walls" label="Video wall types" data={wallTypesData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
@@ -43,7 +43,7 @@ const Index = () => {
       <RelatedCards data={relatedData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant="default" numberOfListLeft={5} />
       <div id="contact" className="scroll-mt-8">
-        <FooterCtaWithForm data={contactCtaData} form={contactCtaData.form} mobileImageHeight={340} formKey="it_amc_footer_callback" floatingErrors tabletOverlay whiterForm descclass="max-w-[56ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]" />
+        <FooterCtaWithForm data={contactCtaData} form={contactCtaData.form} mobileImageHeight={340} mobileImageEdge mobileImagePosition="center 35%" formKey="it_amc_footer_callback" floatingErrors tabletOverlay whiterForm descclass="max-w-[56ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]" />
       </div>
     </>
   );

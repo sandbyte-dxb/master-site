@@ -23,7 +23,7 @@ import {
 // CCTV AMC and maintenance page, laid out as in the "GS IT Service Pages" handoff
 const Index = () => (
   <>
-    <BannerMain bannerData={fillPortfolio(bannerData)} descstyle="max-w-[62ch]" desktopOverlay />
+    <BannerMain bannerData={fillPortfolio(bannerData)} descstyle="max-w-[62ch]" desktopOverlay mobileImageHeight={340} mobileImagePosition="60% 0%" />
     <TrustedBy TrustedbyData={clientLogos} label="Our clients" />
     <Maintenance data={maintenanceData} />
     <Inclusions data={inclusionsData} />

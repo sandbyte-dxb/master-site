@@ -87,6 +87,10 @@ interface ctaProps {
   floatingErrors?: boolean;
   /** Phones, opt-in: the photo at the top as a block of this height in px (e.g. 340), cropped to fill the width */
   mobileImageHeight?: number;
+  /** Phones, opt-in, with mobileImageHeight: the photo edge to edge at the top, with no white margin around it */
+  mobileImageEdge?: boolean;
+  /** Phones, opt-in, with mobileImageEdge: which part of the photo the crop keeps (CSS object-position, default "center") */
+  mobileImagePosition?: string;
 
   /** Opt-in: show the photo only from lg (1024px) up; phones and tablets get the copy and form on white */
   imageFromLg?: boolean;
@@ -161,6 +165,8 @@ export default function FooterCtaWithForm({
   plain = false,
   floatingErrors = false,
   mobileImageHeight,
+  mobileImageEdge = false,
+  mobileImagePosition = "center",
   mobileImageFade = false,
   imageFromLg = false,
   tabletOverlay = false,
@@ -482,8 +488,12 @@ export default function FooterCtaWithForm({
       {/* Phones: the photo as its own block at the top, fading into the white copy area below.
           It sits in the normal flow, so pages need no top padding to make room for it. */}
       {data.mobbanner && !imageFromLg && (
-        <div className="relative w-full px-3 pt-3 md:hidden">
-          {mobileImageHeight ? (
+        <div className={`relative w-full md:hidden ${mobileImageEdge ? "" : "px-3 pt-3"}`}>
+          {mobileImageEdge && mobileImageHeight ? (
+            <div className="relative w-full overflow-hidden rounded-t-2xl" style={{ height: `${mobileImageHeight}px` }}>
+              <Image src={data.mobbanner} alt={data.imageAlt ?? ""} fill sizes="(max-width: 767px) 100vw, 1px" className="object-cover" style={{ objectPosition: mobileImagePosition }} />
+            </div>
+          ) : mobileImageHeight ? (
             <div className="relative w-full overflow-hidden rounded-2xl" style={{ height: `${mobileImageHeight}px` }}>
               <Image src={data.mobbanner} alt={data.imageAlt ?? ""} fill sizes="(max-width: 767px) 100vw, 1px" className="object-cover" />
             </div>
@@ -499,7 +509,11 @@ export default function FooterCtaWithForm({
           )}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-x-3 top-3 bottom-[-1px] bg-[linear-gradient(0deg,#fff_0%,#fff_3%,rgba(255,255,255,0.85)_12%,rgba(255,255,255,0.45)_24%,rgba(255,255,255,0.12)_34%,rgba(255,255,255,0)_42%)]"
+            className={`pointer-events-none absolute bottom-[-1px] ${
+              mobileImageEdge
+                ? "inset-x-0 top-0 bg-[linear-gradient(0deg,#fff_0%,rgba(255,255,255,0.7)_8%,rgba(255,255,255,0.25)_17%,rgba(255,255,255,0)_26%)]"
+                : "inset-x-3 top-3 bg-[linear-gradient(0deg,#fff_0%,#fff_3%,rgba(255,255,255,0.85)_12%,rgba(255,255,255,0.45)_24%,rgba(255,255,255,0.12)_34%,rgba(255,255,255,0)_42%)]"
+            }`}
           />
         </div>
       )}
