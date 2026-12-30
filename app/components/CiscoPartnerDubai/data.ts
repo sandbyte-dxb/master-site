@@ -274,6 +274,7 @@ export const servicesData = {
       title: "Deployment and configuration",
       description:
         "Our network engineers install and configure switching, wireless, SD-WAN, firewall policy, IP telephony and meeting rooms.",
+      links: [{ text: "network engineers", href: "/network-solutions" }],
     },
     {
       icon: "Headphones",

@@ -254,6 +254,7 @@ export const faqHeaderData = {
     {
       question: "How is an interactive display different from a commercial display?",
       answer: "An interactive display such as the XBoard V7 or F5 Series has a touch screen for writing and annotation, and many models add cameras and microphones. A commercial display such as the CMB Series is a 4K screen for signage and shared content, rated for 24/7 use. Some interactive models need a slot-in PC module to run Windows.",
+      links: [{ text: "interactive display", href: "/interactive-display-solutions" }],
     },
     {
       question: "Which calling and teaching platforms does MAXHUB support?",

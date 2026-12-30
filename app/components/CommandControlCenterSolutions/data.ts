@@ -479,6 +479,7 @@ const whyData: WhyDataType = {
   highlightLast: 4,
   subhead:
     "GS IT has delivered more than 500 AV projects. Your wall, desks, network and cameras are handled by specialist teams under one contract.",
+  subheadLinks: [{ text: "AV projects", href: "/audio-video-solutions" }],
   feature: {
     title: "One partner. Every layer of the room.",
     text: "A command center project draws on AV and cabling work as well as network and security expertise. GS IT covers each area through dedicated specialist teams under one contract.",

@@ -280,6 +280,7 @@ export const mimecastPartnerDubai: SecurityPartnerContent = {
       {
         question: "Can you migrate us from another email security product?",
         answer: "Yes. We plan the move from your current email security product, run both in parallel where needed, and switch mail flow at a quiet time. Policies are recreated before cutover, so no legitimate email is lost and users notice no change.",
+        links: [{ text: "email security", href: "/email-security" }],
       },
     ],
   },

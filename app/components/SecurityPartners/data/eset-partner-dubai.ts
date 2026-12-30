@@ -63,6 +63,7 @@ export const esetPartnerDubai: SecurityPartnerContent = {
           "Start with endpoint protection, then add encryption, email and cloud app security, XDR and 24/7 MDR.",
           "Same agent, same console. You change the tier, not the deployment.",
         ],
+        links: [{ text: "endpoint protection", href: "/endpoint-security" }],
       },
     ],
   },

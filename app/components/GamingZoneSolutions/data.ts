@@ -238,6 +238,7 @@ export const ITArchitectureData = {
     icon: "ShieldCheck",
     title: "Pro-Level AV Experience",
     description: "Elevate audio-visual output to industry-leading standards, creating immersive and engaging environments.",
+    links: [{ text: "audio-visual output", href: "/audio-video-solutions" }],
   },
   {
     type: "card",

@@ -2,11 +2,13 @@
 import { Fragment, type ReactNode } from "react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import CustomButton from "@/app/components/common/CustomButton";
+import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
 
 export interface CategoryGroupButton {
   text: string;
   href: string;
   dark?: boolean; // filled primary button; otherwise outline
+  hideUrl?: boolean; // optional: same-page "#…" target as a button, no address on hover (default off)
 }
 
 export interface CategoryGroup {
@@ -16,7 +18,8 @@ export interface CategoryGroup {
   tag?: string; // small label above the title; omit for none
   title: string;
   lead: string;
-  categories: { title: string; text: string }[];
+  leadLinks?: TextWithLinks["links"]; // optional: phrases in the lead that link to another page
+  categories: { title: string; text: string; links?: TextWithLinks["links"] }[]; // links (optional): phrases in the text that link to another page
   bestFor?: string[]; // "Best for:" chips under the categories
   buttons?: CategoryGroupButton[];
   featured?: boolean; // tinted card, e.g. an upgrades / replacement card
@@ -127,7 +130,7 @@ export default function CategoryGroups({ data, variant, subtitleClass, children 
                   </span>
                 )}
                 <h3 className="text-[22px] font-medium leading-[1.3] tracking-[-0.03em] text-[#111]">{group.title}</h3>
-                <p className="text-16 text-paragraph">{group.lead}</p>
+                <p className="text-16 text-paragraph"><Linked value={{ text: group.lead, links: group.leadLinks }} /></p>
 
                 <ul className={`mt-2 grid gap-2.5 ${cards ? "xl:grid-cols-2" : banner ? "sm:grid-cols-2" : "sm:grid-cols-2 xl:grid-cols-3"}`}>
                   {group.categories.map((cat) => (
@@ -138,7 +141,7 @@ export default function CategoryGroups({ data, variant, subtitleClass, children 
                       }`}
                     >
                       <h4 className="text-[16px] font-medium tracking-[-0.02em] text-primary">{cat.title}</h4>
-                      <p className="text-[14px] leading-normal text-paragraph">{cat.text}</p>
+                      <p className="text-[14px] leading-normal text-paragraph"><Linked value={cat} /></p>
                     </li>
                   ))}
                 </ul>
@@ -161,6 +164,7 @@ export default function CategoryGroups({ data, variant, subtitleClass, children 
                         key={b.text}
                         text={b.text}
                         href={b.href}
+                        hideUrl={b.hideUrl}
                         dark={!!b.dark}
                         bgButton={b.dark ? "bg-primary" : "bg-white"}
                         icon={b.dark ? "/assets/images/icons/fullarrow.svg" : ""}

@@ -154,6 +154,7 @@ export const compareData: SeriesCompareData = {
   heading: "Compare the Series\n Before You Choose a Model",
   highlightLast: 5,
   subhead: "Synology groups its NAS models into series by performance and scale, and the table below shows how they differ.",
+  subheadLinks: [{ text: "NAS models", href: "/nas-solutions" }],
   columns: ["Series", "Form factor", "Drive bays", "Warranty", "Designed for"],
   rows: [
     ["J Series", "Desktop", "2", "2 years", "Consolidating files, with simple sharing and syncing"],
