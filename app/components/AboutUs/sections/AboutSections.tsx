@@ -14,7 +14,7 @@ export interface VisionItem {
 }
 
 export interface AboutSectionData<T> {
-  tag: string;
+  tag?: string; // leave out to show the heading without the small line above it
   heading: string;
   highlightLast: number;
   subhead?: string; // wrap the blue sentence in {{ }}

@@ -19,18 +19,28 @@ const Index = ({ data: raw }: { data: EnvPageContent }) => {
         descstyle="max-w-[65ch]"
         desktopOverlay
         sideFadeVariant="light"
+        contentWidth3xl={data.contentWidth3xl}
         customFade={data.bannerNoFade ? "none" : undefined}
         tabletOverlay={data.bannerNoFade && !data.bannerDark}
-        darkMode={data.bannerDark} darkModeDesktopOnly
+        darkMode={data.bannerDark}
+        darkModeDesktopOnly
         darkAccentPrimary={data.bannerAccentPrimary}
         hideOverlayFrom={data.bannerOverlayHideFrom}
         mobileImageHeight={data.bannerMobileImageHeight}
         mobileImagePosition={data.bannerMobileImagePosition}
       />
-      {data.clients && <TrustedBy TrustedbyData={logos} label="Our clients" fit />}
+      {data.clients && (
+        <TrustedBy TrustedbyData={logos} label="Our clients" fit />
+      )}
       {data.sections.map((s) => (
         // heading look: the section's own head.variant, else the page's headVariant
-        <EnvSectionView key={s.id} section={{ ...s, head: { ...s.head, variant: s.head.variant ?? data.headVariant } }} />
+        <EnvSectionView
+          key={s.id}
+          section={{
+            ...s,
+            head: { ...s.head, variant: s.head.variant ?? data.headVariant },
+          }}
+        />
       ))}
       <FaqSection
         faqHeaderData={data.faq}

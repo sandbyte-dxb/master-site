@@ -81,7 +81,7 @@ const Btn = ({ text, shortText, href, hideUrl, outline = false, onDark = false }
   );
 
 const RowView = ({ row }: { row: Row }) => (
-  <div className="mt-52 flex flex-col items-start gap-4 md:flex-row md:items-center md:gap-6">
+  <div className="mt-52 flex flex-col items-start gap-4 lg:flex-row lg:items-center md:gap-6">
     {row.button &&
       (row.button.shortText ? (
         // Its own wrapper, so shortText measures against the button's own space in the row, not the whole row.

@@ -426,7 +426,7 @@ export const tapScheduler2: LogitechProductData = {
         answer: "Tap Scheduler 2 runs on Logitech CollabOS and can be monitored and managed with Logitech Sync, Microsoft Teams Admin Center and Zoom Device Management. With auto provisioning, the panel connects to Logitech Sync and applies the settings that IT has specified.",
       },
       {
-        question: "Which colours and part numbers are available?",
+        question: "Which colors and part numbers are available?",
         answer: "Tap Scheduler 2 is available in Graphite (952-000295) and Off-White (952-000298) for the global market. Logitech uses separate part numbers for China and Japan.",
       },
     ],

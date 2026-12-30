@@ -42,6 +42,8 @@ function Panel({
   group: ModelGroup;
   onEnquire?: (modelName: string) => void;
 }) {
+  // Under a group title (h3) the card titles are h4; without one they come right after the section's h2, so they are h3
+  const CardTitle = group.title ? "h4" : "h3";
   return (
     <>
       {(group.title || group.description) && (
@@ -70,9 +72,9 @@ function Panel({
                 {m.tag}
               </span>
             )}
-            <h4 className="text-[18px] font-medium tracking-[-0.02em] text-primary">
+            <CardTitle className="text-[18px] font-medium tracking-[-0.02em] text-primary">
               {m.name}
-            </h4>
+            </CardTitle>
             <p className="text-[14.5px] text-paragraph">{m.desc}</p>
 
             <ul className="grid gap-[7px] border-t border-[#e5e5e5] pt-3 text-[14px] text-paragraph">

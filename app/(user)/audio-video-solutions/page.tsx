@@ -7,13 +7,9 @@ import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { withVisibleFaq } from "@/app/components/common/seo-schema/faqSchema";
 
-// Share image: the mobile banner, its real size and type, with the mobile banner's alt text
+// Share image: the mobile banner, its real size and type, with the banner's alt text
 export async function generateMetadata(): Promise<Metadata> {
-  const shareImage = await bannerShareImage({
-    mobbanner: bannerData.mobbanner,
-    backgroundImage: bannerData.backgroundImage,
-    backgroundImageAlt: bannerData.mobbannerAlt,
-  });
+  const shareImage = await bannerShareImage(bannerData);
   return {
     alternates: { canonical: canonicalUrl("/audio-video-solutions") },
     title: seo.title,
