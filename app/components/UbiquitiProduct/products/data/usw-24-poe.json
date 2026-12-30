@@ -6,7 +6,7 @@
   "model": "Standard 24 PoE",
   "seo": {
     "title": "Ubiquiti Standard 24 PoE (USW-24-PoE) in Dubai | GS IT",
-    "description": "This Gigabit rack switch for small networks has PoE+ on 16 of its 24 ports and two SFP uplinks. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "description": "Ubiquiti Standard 24 PoE (USW-24-PoE) switch in Dubai: 24 Gigabit ports, PoE+ on 16 of them and two SFP uplinks. Supplied and configured by GS IT.",
     "imageAlt": "Standard 24 PoE, front: two rows of Gigabit jacks plus two SFP slots"
   },
   "hero": {
@@ -66,7 +66,7 @@
   },
   "panels": {
     "tag": "Front & Rear Panels",
-    "heading": "Gigabit Copper\n & SFP Fibre Uplinks",
+    "heading": "Gigabit Copper\n & SFP Fiber Uplinks",
     "highlightLast": 4,
     "subhead": "Twenty-four RJ45 ports, two SFP slots and a touch display line the front.",
     "image": {
@@ -84,7 +84,7 @@
       {
         "icon": "<circle cx=\"5\" cy=\"12\" r=\"2\"/><circle cx=\"19\" cy=\"6\" r=\"2\"/><circle cx=\"19\" cy=\"18\" r=\"2\"/><path d=\"M7 12h4l6-6M11 12l6 6\"/>",
         "title": "2 × 1G SFP",
-        "text": "Both SFP slots carry 1G fibre uplinks."
+        "text": "Both SFP slots carry 1G fiber uplinks."
       },
       {
         "icon": "<rect x=\"6\" y=\"3\" width=\"12\" height=\"18\" rx=\"2.5\"/><path d=\"M10 17h4\"/>",
@@ -542,7 +542,7 @@
       },
       {
         "question": "What ongoing help can GS IT provide?",
-        "answer": "An optional AMC from GS IT covers firmware, user questions and fault resolution, and critical issues get a remote response within 10 minutes."
+        "answer": "An optional AMC from GS IT covers firmware, user questions and fault resolution, with a 0–10 minute remote response on all priorities."
       }
     ]
   },

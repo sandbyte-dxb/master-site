@@ -6,12 +6,12 @@
   "model": "Pro XG 24",
   "seo": {
     "title": "Ubiquiti Pro XG 24 (USW-Pro-XG-24) Switch in Dubai | GS IT",
-    "description": "The Pro XG 24 brings 10 GbE copper and 25G fibre uplinks together in a 1U Layer 3 switch. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "description": "The Ubiquiti Pro XG 24 brings 10 GbE copper and 25G fiber uplinks together in a 1U Layer 3 switch. Supplied and configured in Dubai by GS IT.",
     "imageAlt": "Pro XG 24 seen head-on, with 24 copper ports and twin SFP28 ports"
   },
   "hero": {
     "tag": "Professional Series",
-    "description": "The Pro XG 24 brings 10 GbE copper and 25G fibre uplinks together in a 1U Layer 3 switch.",
+    "description": "The Pro XG 24 brings 10 GbE copper and 25G fiber uplinks together in a 1U Layer 3 switch.",
     "gallery": [
       {
         "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-24-pro-xg-24-seen-head-on-with-24-copper-ports-and-twin-sfp28-ports.webp",
@@ -89,7 +89,7 @@
       {
         "icon": "<circle cx=\"5\" cy=\"12\" r=\"2\"/><circle cx=\"19\" cy=\"6\" r=\"2\"/><circle cx=\"19\" cy=\"18\" r=\"2\"/><path d=\"M7 12h4l6-6M11 12l6 6\"/>",
         "title": "2 × 25G SFP28",
-        "text": "Fibre links on both SFP28 ports run at 25G, 10G or 1G."
+        "text": "Fiber links on both SFP28 ports run at 25G, 10G or 1G."
       },
       {
         "icon": "<path d=\"M13 3 5 13h6l-1 8 8-10h-6z\"/>",
@@ -608,7 +608,7 @@
     "tag": "Related Products",
     "heading": "Multi-Gig Alternatives",
     "highlightLast": 1,
-    "subhead": "Some of these models add PoE, while others offer more fibre or a compact size.",
+    "subhead": "Some of these models add PoE, while others offer more fiber or a compact size.",
     "items": [
       {
         "slug": "usw-pro-xg-24-poe",

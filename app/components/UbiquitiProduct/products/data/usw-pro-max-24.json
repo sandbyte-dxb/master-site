@@ -89,7 +89,7 @@
       {
         "icon": "<path d=\"M12 19V5M6 11l6-6 6 6\"/>",
         "title": "2 × 10G SFP+",
-        "text": "Each SFP+ slot supports 10G or 1G uplinks over fibre."
+        "text": "Each SFP+ slot supports 10G or 1G uplinks over fiber."
       },
       {
         "icon": "<path d=\"M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0z\"/><path d=\"M12 16v5\"/>",
@@ -567,7 +567,7 @@
       },
       {
         "question": "What uplinks are included?",
-        "answer": "Two SFP+ slots provide the uplinks, each running at 10G or 1G for fibre connections."
+        "answer": "Two SFP+ slots provide the uplinks, each running at 10G or 1G for fiber connections."
       },
       {
         "question": "What VLAN capacity does it have?",

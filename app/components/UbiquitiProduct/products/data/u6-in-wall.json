@@ -194,7 +194,7 @@
       {
         "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
         "title": "Fast Roaming (802.11r)",
-        "description": "Reconnection time drops when a guest moves to a neighbouring access point."
+        "description": "Reconnection time drops when a guest moves to a neighboring access point."
       },
       {
         "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
@@ -233,7 +233,7 @@
         "kicker": "Captive hotspot portal",
         "title": "Guest Login Choices",
         "items": [
-          "The sign-in page can show the property’s logo and colours.",
+          "The sign-in page can show the property’s logo and colors.",
           "A voucher or password lets a guest get online.",
           "Paid WiFi is supported through payment-based authentication.",
           "Third-party portal servers can handle authentication.",
@@ -609,7 +609,7 @@
     "items": [
       {
         "image": "/assets/images/ubiquiti/wifi/ubiquiti-u6-in-wall-poe-adapter-15w-in-white-labelled-poe-on-its-face.webp",
-        "alt": "PoE Adapter (15W) in white, labelled PoE on its face",
+        "alt": "PoE Adapter (15W) in white, labeled PoE on its face",
         "sku": "U-PoE",
         "title": "PoE Adapter (15W)",
         "text": "Suits installs where the access point needs power and port 1 will stay unpowered."

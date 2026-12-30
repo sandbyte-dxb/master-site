@@ -6,7 +6,7 @@
   "model": "U6 Long-Range",
   "seo": {
     "title": "Ubiquiti U6 Long-Range (U6-LR) Access Point in Dubai | GS IT",
-    "description": "An IP54 rating seals the U6 Long-Range against dust and water spray, which suits large indoor areas such as warehouses and…",
+    "description": "Ubiquiti U6 Long-Range (U6-LR) access point in Dubai. IP54 rated for warehouses, halls and other large indoor areas. Supplied and configured by GS IT.",
     "imageAlt": "White Ubiquiti U6 Long-Range viewed from the front"
   },
   "hero": {
@@ -187,7 +187,7 @@
       },
       {
         "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
-        "title": "Neighbour Awareness",
+        "title": "Neighbor Awareness",
         "description": "Devices can request details of surrounding access points through 802.11k."
       },
       {
@@ -656,7 +656,7 @@
       },
       {
         "question": "Can GS IT keep the firmware up to date for us?",
-        "answer": "Firmware updates are part of the optional GS IT maintenance contract, together with user help, fault fixing and a 10-minute remote response to critical issues."
+        "answer": "Firmware updates are part of the optional GS IT maintenance contract, together with user help, fault fixing and a 0–10 minute remote response on all priorities."
       }
     ]
   },

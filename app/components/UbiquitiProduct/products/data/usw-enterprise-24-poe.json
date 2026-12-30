@@ -6,7 +6,7 @@
   "model": "Enterprise 24 PoE",
   "seo": {
     "title": "Ubiquiti Enterprise 24 PoE Switch in Dubai | GS IT",
-    "description": "This 1U Layer 3 switch delivers PoE+ on all 24 copper ports, half of which run at 2.5 GbE. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "description": "Ubiquiti Enterprise 24 PoE switch in Dubai: 1U Layer 3 with PoE+ on 24 ports, half of them 2.5 GbE. Supplied and configured by GS IT.",
     "imageAlt": "Ubiquiti Enterprise 24 PoE front panel with 24 RJ45 ports and two SFP+ ports"
   },
   "hero": {
@@ -66,9 +66,9 @@
   },
   "panels": {
     "tag": "Front & Rear Panels",
-    "heading": "Gigabit & 2.5 GbE\n Copper With Fibre Uplinks",
+    "heading": "Gigabit & 2.5 GbE\n Copper With Fiber Uplinks",
     "highlightLast": 4,
-    "subhead": "Copper access ports, two fibre uplinks and a touchscreen make up the front panel. Behind them, the AC inlet and a DC backup input occupy the rear.",
+    "subhead": "Copper access ports, two fiber uplinks and a touchscreen make up the front panel. Behind them, the AC inlet and a DC backup input occupy the rear.",
     "image": {
       "src": "/assets/images/ubiquiti/switches/ubiquiti-enterprise-24-poe-panel-diagram-with-callouts-for-each-port-g.webp",
       "alt": "Ubiquiti Enterprise 24 PoE panel diagram with callouts for each port group",
@@ -89,7 +89,7 @@
       {
         "icon": "<path d=\"M12 19V5M6 11l6-6 6 6\"/>",
         "title": "2 × 10G SFP+",
-        "text": "The two SFP+ ports accept 10G or 1G uplinks for fibre connections to the core."
+        "text": "The two SFP+ ports accept 10G or 1G uplinks for fiber connections to the core."
       },
       {
         "icon": "<path d=\"M13 3 5 13h6l-1 8 8-10h-6z\"/>",
@@ -166,7 +166,7 @@
       {
         "icon": "<path d=\"M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2\"/>",
         "title": "Pro AV Support",
-        "description": "Ready-made profiles cover Crestron, Shure, Dante, AES67, NDI, SDVoE, Q-SYS and Play. QoS with DSCP marking can prioritise time-sensitive traffic."
+        "description": "Ready-made profiles cover Crestron, Shure, Dante, AES67, NDI, SDVoE, Q-SYS and Play. QoS with DSCP marking can prioritize time-sensitive traffic."
       },
       {
         "icon": "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
@@ -594,7 +594,7 @@
         "answer": "It takes one rack unit and suits racks between 400 and 1200 mm deep, weighing 5.1 kg without its brackets."
       },
       {
-        "question": "Can GS IT keep track of licences and warranty dates?",
+        "question": "Can GS IT keep track of licenses and warranty dates?",
         "answer": "That is part of our standard service: we record the dates, send reminders before they expire and arrange the renewals for you."
       }
     ]

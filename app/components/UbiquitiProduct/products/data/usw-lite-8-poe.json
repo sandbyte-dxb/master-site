@@ -6,7 +6,7 @@
   "model": "Lite 8 PoE",
   "seo": {
     "title": "Ubiquiti Lite 8 PoE (USW-Lite-8-PoE) Switch in Dubai | GS IT",
-    "description": "This eight-port Gigabit switch supplies PoE+ to four devices from a small desktop chassis. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "description": "Ubiquiti Lite 8 PoE (USW-Lite-8-PoE) switch in Dubai: eight Gigabit ports with PoE+ for four devices. Supplied and configured by GS IT.",
     "imageAlt": "Lite 8 PoE front with eight RJ45 ports"
   },
   "hero": {
@@ -70,7 +70,7 @@
     "subhead": "All eight network ports are on the front, and DC power enters at the back.",
     "image": {
       "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-lite-8-poe-lite-8-poe-labelled-front-ports-and-rear-power-jack.webp",
-      "alt": "Lite 8 PoE labelled front ports and rear power jack",
+      "alt": "Lite 8 PoE labeled front ports and rear power jack",
       "width": 1400,
       "height": 1052
     },
@@ -516,7 +516,7 @@
       },
       {
         "question": "Do you send warranty expiry reminders?",
-        "answer": "Under our standard service, we record warranty and licence end dates and alert you in advance, so GS IT can arrange renewals."
+        "answer": "Under our standard service, we record warranty and license end dates and alert you in advance, so GS IT can arrange renewals."
       }
     ]
   },

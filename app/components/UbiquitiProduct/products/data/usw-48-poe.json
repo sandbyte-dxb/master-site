@@ -84,7 +84,7 @@
       {
         "icon": "<circle cx=\"5\" cy=\"12\" r=\"2\"/><circle cx=\"19\" cy=\"6\" r=\"2\"/><circle cx=\"19\" cy=\"18\" r=\"2\"/><path d=\"M7 12h4l6-6M11 12l6 6\"/>",
         "title": "4 × 1G SFP",
-        "text": "These four slots provide 1G fibre uplinks toward the network core."
+        "text": "These four slots provide 1G fiber uplinks toward the network core."
       },
       {
         "icon": "<rect x=\"6\" y=\"3\" width=\"12\" height=\"18\" rx=\"2.5\"/><path d=\"M10 17h4\"/>",
@@ -526,7 +526,7 @@
       },
       {
         "question": "Which uplink ports are fitted?",
-        "answer": "Four SFP ports provide 1G fibre uplinks, and switching capacity is 104 Gbps."
+        "answer": "Four SFP ports provide 1G fiber uplinks, and switching capacity is 104 Gbps."
       },
       {
         "question": "Which Layer 2 security features are included?",
