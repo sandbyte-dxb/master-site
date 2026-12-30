@@ -4,7 +4,7 @@ import type { EnvPageContent } from "../types";
 // Generated from the CCTV handoff page commercial-building-cctv-surveillance-system.html
 export const data: EnvPageContent = {
   slug: "/commercial-building-cctv-surveillance-system",
-  bannerOverlayHideFrom: 1550,
+  // bannerOverlayHideFrom: 1700,
   banner: {
     crumbs: [
       {
@@ -66,6 +66,7 @@ export const data: EnvPageContent = {
       },
     ],
   },
+
   clients: true,
   headVariant: "default",
   sections: [
