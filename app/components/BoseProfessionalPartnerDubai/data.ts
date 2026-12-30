@@ -75,6 +75,7 @@ export const rangeData = {
       tag: "Installed sound",
       title: "Loudspeakers",
       lead: "Background music and clear speech for offices, hospitality, retail and venues.",
+      leadLinks: [{ text: "Background music", href: "/bgm-solutions" }],
       categories: [
         { title: "Ceiling Loudspeakers", text: "EdgeMax, DesignMax and FreeSpace in-ceiling models for even coverage at any ceiling height." },
         { title: "Surface and Pendant", text: "DesignMax, FreeSpace and AMU models for open ceilings, walls and outdoor areas." },
@@ -102,7 +103,7 @@ export const rangeData = {
       title: "Signal processing and control",
       lead: "The system's brain, from fixed zone mixers to fully networked designs.",
       categories: [
-        { title: "Open-Architecture Processors", text: "ControlSpace EX-1280 and ESP-880A for custom, networked audio systems." },
+        { title: "Open-Architecture Processors", text: "ControlSpace EX-1280 and ESP-880A for custom, networked audio systems.", links: [{ text: "audio systems", href: "/professional-audio-pa-systems" }] },
         { title: "Fixed-Architecture Processors", text: "ControlSpace CSP-1248 and CSP-428 for multi-zone music and paging." },
         { title: "Conferencing Processors", text: "EX-1280C, EX-12AEC and EX-440C with echo cancellation for boardrooms and training rooms." },
         { title: "Endpoints", text: "EX-4ML, EX-8ML and EX-UH for microphone, line and USB connections around the room." },

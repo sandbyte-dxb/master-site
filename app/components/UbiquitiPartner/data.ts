@@ -106,16 +106,20 @@ export const rangeData: RangeGroupsData = {
       text: "",
       cols: 3,
       products: [
-        family(
-          "Wi-Fi & Access Points",
-          "Ceiling, wall and outdoor models",
-          "The lineup includes compact, long-range and high-capacity models, with Wi-Fi 7 on the newest generation.",
-          ["Wi-Fi 7", "Mesh", "6 GHz on select models"],
-          "ubiquiti-u7-pro-xgs-access-points-in-black-and-white.webp",
-          "Ubiquiti U7 Pro XGS access points in black and white",
-          "Wi-Fi & access points",
-          KINDS.wifi.category,
-        ),
+        {
+          ...family(
+            "Wi-Fi & Access Points",
+            "Ceiling, wall and outdoor models",
+            "The lineup includes compact, long-range and high-capacity models, with Wi-Fi 7 on the newest generation.",
+            ["Wi-Fi 7", "Mesh", "6 GHz on select models"],
+            "ubiquiti-u7-pro-xgs-access-points-in-black-and-white.webp",
+            "Ubiquiti U7 Pro XGS access points in black and white",
+            "Wi-Fi & access points",
+            KINDS.wifi.category,
+          ),
+          // Links only the words in the sentence, not the "Wi-Fi 7" chip beside it
+          links: [{ text: "Wi-Fi 7", href: "/wifi-solutions" }],
+        },
         family(
           "Switching",
           "Managed PoE and aggregation switches",

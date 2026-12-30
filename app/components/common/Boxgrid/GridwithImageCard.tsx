@@ -15,6 +15,7 @@ export interface itemtype {
   label?: string;
   title: string;
   description?: string;
+  links?: { text: string; href?: string }[]; // optional: phrases in the description that link to another page (see Grayboxtwo)
   href?: string;
 }
 

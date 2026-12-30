@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
 import { useLenis, type LenisContextType } from "@/app/components/common/Layout/LenisProvider";
 
 export interface RangeProduct {
@@ -12,6 +13,7 @@ export interface RangeProduct {
   href?: string; // product or category page; without one the card shows only "Ask about it"
   type: string; // blue line under the name, e.g. "24-port Layer 3 PoE+ switch"
   text: string;
+  links?: TextWithLinks["links"]; // optional: phrases in the text that link to another page (the chips stay plain)
   caps: string[]; // small chips, e.g. ["Layer 3", "120 W PoE"]
   image: string;
   alt: string;
@@ -144,7 +146,7 @@ export default function RangeGroups({ data, variant = "defaultBorder", subtitleC
                         )}
                       </h4>
                       <p className="mt-1 text-[13.5px] text-primary">{p.type}</p>
-                      <p className="mt-2 mb-3.5 text-14 font-light leading-[1.55] text-paragraph">{p.text}</p>
+                      <p className="mt-2 mb-3.5 text-14 font-light leading-[1.55] text-paragraph"><Linked value={p} /></p>
                       <div className="mt-auto flex flex-wrap gap-[5px]">
                         {p.caps.map((c) => (
                           <span

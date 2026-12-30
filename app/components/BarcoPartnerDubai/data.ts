@@ -41,6 +41,7 @@ export const overviewData = {
   highlightLast: 4,
   subhead:
     "Cable and adapter issues delay meetings and make switching presenters harder. Barco ClickShare replaces them with wireless sharing that works with the laptops, displays and meeting platforms you already use.",
+  subheadLinks: [{ text: "wireless sharing", href: "/wireless-presentation" }],
   data: [
     {
       variant: "photo",

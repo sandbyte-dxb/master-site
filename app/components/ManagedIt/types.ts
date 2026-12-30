@@ -48,7 +48,7 @@ export type Section =
   // Tagged cards (IT AMC coverage-model cards), then an optional info box and CTA bar
   | Sec<"tagCards", { head: Head; items: (Omit<CoverageModelItem, "id"> & { href?: string })[]; box?: InfoBox; cta?: CtaBar }>
   // Icon cards, four to a row; the last tile is a navy card that links on
-  | Sec<"iconGrid", { head: Head; items: { icon: string; title: string; text: string }[]; last: { title: string; text: string; href: string; hideUrl?: boolean } }>
+  | Sec<"iconGrid", { head: Head; items: { icon: string; title: string; text: string; links?: Link[] }[]; last: { title: string; text: string; href: string; hideUrl?: boolean } }>
   // Comparison table (IT AMC table): data as ComparisonTableSection takes it
   | Sec<"comparison", { data: import("react").ComponentProps<typeof import("@/app/components/ItAmcDubai/Sections/ComparisonTableSection").default>["data"]; footerHeading?: "h3" | "h4" }> // footerHeading: optional, level of the footer card titles (default h4)
   // Three option cards with a big figure (IT AMC SLA cards), then an optional info box and CTA bar

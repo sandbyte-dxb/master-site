@@ -42,6 +42,7 @@ export const whyClevertouchData: BentoData = {
   highlightLast: 4,
   subhead:
     "Clevertouch makes interactive touchscreens for classrooms and boardrooms in affordable, mid-range and premium tiers. Most current models run Android with built-in apps for whiteboarding, screen sharing and signage.",
+  subheadLinks: [{ text: "interactive touchscreens", href: "/interactive-display-solutions" }],
   data: [
     {
       variant: "photo",

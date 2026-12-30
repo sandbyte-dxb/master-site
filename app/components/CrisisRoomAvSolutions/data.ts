@@ -402,7 +402,7 @@ const whyData: WhyDataType = {
     { title: "Programming Kept In House", description: "Our engineers write and test your control code." },
     { title: "Drilled Before Sign-Off", description: "Your team runs a live scenario before we close." },
     { title: "Built to Expand", description: "Spare capacity to add screens and sources later." },
-    { title: "AVIXA-Certified AV Engineers", description: "CTS and ANP certified specialists on our AV team." },
+    { title: "AVIXA-Certified AV Engineers", description: "CTS and ANP certified specialists on our AV team.", links: [{ text: "AV team", href: "/audio-video-solutions" }] },
   ],
 };
 

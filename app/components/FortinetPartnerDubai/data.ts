@@ -43,6 +43,7 @@ export const whyFortinetData: BentoData = {
   heading: "Firewall, switching and Wi-Fi,\n on one security platform",
   highlightLast: 4,
   subhead: "Most security gaps sit between products that were never designed to work together. Fortinet runs your firewall, switches, access points and endpoints as one system, with one policy and one view.",
+  subheadLinks: [{ text: "firewall", href: "/next-generation-firewall" }],
   data: [
     {
       variant: "light",

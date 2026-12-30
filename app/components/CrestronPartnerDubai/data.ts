@@ -48,6 +48,7 @@ export const overviewData = {
       text: [
         "Crestron has built control systems for more than 50 years. Today its meeting room range covers video conferencing, wireless presentation, control and AV-over-IP.",
       ],
+      links: [{ text: "control systems", href: "/av-control-room-automation" }],
     },
     {
       variant: "dark",
@@ -216,7 +217,7 @@ export const procedureData = {
     { title: "Site survey", text: "Room use, existing equipment, network and integration points." },
     { title: "On-site demo", text: "A working Crestron setup in your own space.", highlight: true },
     { title: "Proposal", text: "Room-by-room design, scope and timeline, agreed with you first." },
-    { title: "Install and program", text: "Cabling, mounting, interface programming, network setup and testing." },
+    { title: "Install and program", text: "Cabling, mounting, interface programming, network setup and testing.", links: [{ text: "interface programming", href: "/av-programming" }] },
     { title: "Handover and support", text: "User walkthrough, documentation, XiO Cloud setup and ongoing support." },
   ],
 };

@@ -6,6 +6,7 @@ import SectionTag from "@/app/components/common/SectionTag";
 import CustomButton from "@/app/components/common/CustomButton";
 import HashButton from "@/app/components/common/HashButton";
 import LucideIcon from "@/app/components/common/LucideIcon";
+import { Linked } from "@/app/components/common/TextLinks";
 import OnePartnerSection from "@/app/components/ItAmcDubai/OnePartnerSection";
 import PhotoFrame from "./PhotoFrame";
 import type { CtaBar, Head, InfoBox, Rich, Section } from "./types";
@@ -181,7 +182,7 @@ export function IconGrid({ s }: { s: Of<"iconGrid"> }) {
             </span>
             <div>
               <h3 className="text-20 font-normal leading-[1.4] tracking-[-0.03em] text-primary lg:text-24">{it.title}</h3>
-              <p className="mt-2 text-[16px] leading-[1.6] text-paragraph">{it.text}</p>
+              <p className="mt-2 text-[16px] leading-[1.6] text-paragraph"><Linked value={it} /></p>
             </div>
           </li>
         ))}
