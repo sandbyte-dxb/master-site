@@ -24,15 +24,11 @@ const OG_TITLE =
 const OG_DESCRIPTION =
   "GS IT plans CCTV for hospitals and clinics around patient privacy, with controlled access to recorded footage and centralized monitoring.";
 const CRUMB = "Hospital CCTV"; // breadcrumb label of this page
-// Share image alt: the handoff's share alt (the same text as the banner's backgroundImageAlt)
-const SHARE_ALT =
-  "Doctor and nurse talking at a hospital reception with a ceiling CCTV camera and a patient in a wheelchair";
 
-// Share image: follows the banner by itself (mobile banner, its real size and type, via bannerShareImage), with the
-// share alt above. Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
+// Share image: follows the banner by itself (mobile banner, its real size and type, and the banner alt, via
+// bannerShareImage). Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
 export async function hospitalCctvMetadata(): Promise<Metadata> {
-  const banner = await bannerShareImage(data.banner);
-  const shareImage = banner && { ...banner, alt: SHARE_ALT };
+  const shareImage = await bannerShareImage(data.banner);
   return {
     title: TITLE,
     description: DESCRIPTION,

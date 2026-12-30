@@ -7,6 +7,7 @@ export const BANNER_ALT = "CCTV camera on a pole beside a blue site fence and ga
 export const data: EnvPageContent = {
   "slug": "/temporary-site-surveillance-cctv",
   "bannerMobileImageHeight": 340,
+  "bannerMobileImagePosition": "center 10%", // keeps the pole camera in view
   "banner": { 
     "tag": "Construction & Event Security · Dubai & UAE",
     "heading": "Temporary Site CCTV\n Solutions in Dubai",
@@ -14,7 +15,7 @@ export const data: EnvPageContent = {
     "description": "Short-term projects face theft, safety risks and blind spots from day one. GS IT deploys temporary CCTV for construction sites, events, exhibitions and remote worksites, with flexible power and remote viewing. ",
      
     "backgroundImage": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-hero-v2.webp",
-    "mobbanner": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-mob-banner-v3.jpg",
+    "mobbanner": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-mob-banner-camera.jpg",
     "backgroundImageAlt": BANNER_ALT,
     "buttons": [
       {
@@ -766,9 +767,10 @@ export const data: EnvPageContent = {
     "highlightLast": 2,
     "text": "Connect with our team to discuss temporary CCTV for your site. We’ll recommend cameras, power and connectivity that fit your dates and location.",
     "image": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-cta-banner-v2.webp",
-    "mobileImage": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-cta-mobile.jpg",
+    "mobileImage": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-cta-mobile-camera.webp",
     "tabletImage": "/assets/images/cctv-temporary-site/temporary-site-cctv-dubai-cta-tablet.webp",
     "mobileImageHeight": 340,
+    "mobileImagePosition": "center 30%", // keeps the wall camera in view, above the fade
     "steps": [
       {
         "title": "Tell us about your site",

@@ -25,6 +25,7 @@ const Index = ({ data: raw }: { data: EnvPageContent }) => {
         darkAccentPrimary={data.bannerAccentPrimary}
         hideOverlayFrom={data.bannerOverlayHideFrom}
         mobileImageHeight={data.bannerMobileImageHeight}
+        mobileImagePosition={data.bannerMobileImagePosition}
       />
       {data.clients && <TrustedBy TrustedbyData={logos} label="Our clients" fit />}
       {data.sections.map((s) => (

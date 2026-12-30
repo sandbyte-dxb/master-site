@@ -87,22 +87,25 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
       {data.image && (
         <>
           {/* Mobile & tablet: the photo is a banner on top of the section, fading into white */}
-          <div
-            className={`relative lg:hidden ${data.mobileImageHeight ? "" : "h-[220px] sm:h-[280px]"}`}
-            style={data.mobileImageHeight ? { height: data.mobileImageHeight } : undefined}
-          >
-            <picture>
-              {data.mobileImage && <source media="(max-width: 639px)" srcSet={data.mobileImage} />}
-              {data.tabletImage && <source media="(max-width: 1023px)" srcSet={data.tabletImage} />}
-              <img
-                src={data.image}
-                alt=""
-                loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover object-right"
-              />
-            </picture>
-            <div className="absolute inset-x-0 top-0 -bottom-2 bg-[linear-gradient(180deg,rgba(255,255,255,0)_35%,rgba(255,255,255,0.5)_62%,rgba(255,255,255,0.88)_82%,#fff_94%)]" />
-          </div>
+          {!data.hideMobileImage && (
+            <div
+              className={`relative lg:hidden ${data.mobileImageHeight ? "" : "h-[220px] sm:h-[280px]"}`}
+              style={data.mobileImageHeight ? { height: data.mobileImageHeight } : undefined}
+            >
+              <picture>
+                {data.mobileImage && <source media="(max-width: 639px)" srcSet={data.mobileImage} />}
+                {data.tabletImage && <source media="(max-width: 1023px)" srcSet={data.tabletImage} />}
+                <img
+                  src={data.image}
+                  alt=""
+                  loading="lazy"
+                  className="absolute inset-0 h-full w-full object-cover object-right"
+                  style={data.mobileImagePosition ? { objectPosition: data.mobileImagePosition } : undefined}
+                />
+              </picture>
+              <div className="absolute inset-x-0 top-0 -bottom-2 bg-[linear-gradient(180deg,rgba(255,255,255,0)_35%,rgba(255,255,255,0.5)_62%,rgba(255,255,255,0.88)_82%,#fff_94%)]" />
+            </div>
+          )}
           {/* Desktop: the photo is the section background, faded behind the copy */}
           <div className="absolute inset-0 hidden lg:block">
             <img
@@ -116,7 +119,7 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
         </>
       )}
       <div
-        className={`container relative z-[2] w-full ${data.image ? "pt-2 pb-82 lg:pt-82" : "py-82"}`}
+        className={`container relative z-[2] w-full ${data.image && !data.hideMobileImage ? "pt-2 pb-82 lg:pt-82" : "py-82"}`}
       >
         {/* grid-cols-1 + min-w-0: the 304px reCAPTCHA must not stretch the column past the screen. */}
         <div className="grid grid-cols-1 items-center gap-8 xl:grid-cols-[minmax(0,1fr)_480px] xl:gap-[72px]">

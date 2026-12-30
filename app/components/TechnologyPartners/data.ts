@@ -42,7 +42,7 @@ export const partners: Partner[] = [
   },
   {
     name: "AVer",
-    description: "PTZ cameras and video bars for larger rooms.",
+    description: "PTZ cameras, video bars and ceiling speakerphones.",
     categories: [4],
     logo: "/assets/images/technology-partners/logos/aver.webp",
     href: "/aver-partner-dubai",
@@ -92,7 +92,7 @@ export const partners: Partner[] = [
   },
   {
     name: "Crestron",
-    description: "Room control, AirMedia and DM NVX AV-over-IP.",
+    description: "Room control, wireless presentation and AV-over-IP.",
     status: "Certified Integrated Partner",
     categories: [4],
     logo: "/assets/images/technology-partners/logos/crestron.webp",
@@ -108,14 +108,14 @@ export const partners: Partner[] = [
   },
   {
     name: "ESET",
-    description: "Lightweight endpoint security for mixed device fleets.",
+    description: "Lightweight endpoint security across different devices.",
     categories: [1],
     logo: "/assets/images/technology-partners/logos/eset.webp",
     href: "/eset-partner-dubai",
   },
   {
     name: "Extron",
-    description: "Signal switching, distribution and control.",
+    description: "AV signal switching, distribution and control.",
     categories: [4],
     logo: "/assets/images/technology-partners/logos/extron.webp",
     href: "/extron-partner-dubai",
@@ -139,7 +139,7 @@ export const partners: Partner[] = [
   },
   {
     name: "Huawei",
-    description: "HiSecEngine firewalls, enterprise networking, storage, backup and IdeaHub meeting room displays.",
+    description: "Firewalls, enterprise networking, storage and meeting room displays.",
     status: "Authorized Enterprise Partner",
     categories: [3, 1, 4],
     logo: "/assets/images/technology-partners/logos/huawei.webp",
@@ -148,7 +148,7 @@ export const partners: Partner[] = [
   },
   {
     name: "Jabra",
-    description: "PanaCast meeting room video cameras.",
+    description: "PanaCast video bars for meeting rooms.",
     categories: [4],
     logo: "/assets/images/technology-partners/logos/jabra.webp",
     href: "/jabra-partner-dubai",
@@ -196,7 +196,7 @@ export const partners: Partner[] = [
   },
   {
     name: "Neat",
-    description: "All-in-one video devices for Teams and Zoom Rooms.",
+    description: "All-in-one video devices for Teams, Zoom and Google Meet.",
     categories: [4],
     logo: "/assets/images/technology-partners/logos/neat.webp",
     href: "/neat-partner-dubai",
@@ -204,7 +204,7 @@ export const partners: Partner[] = [
   },
   {
     name: "OneScreen",
-    description: "Interactive displays for collaboration.",
+    description: "Interactive displays and LED video walls.",
     categories: [4],
      href: "/onescreen-partner-dubai",
     logo: "/assets/images/technology-partners/logos/onescreen.webp",
@@ -293,7 +293,7 @@ export const partners: Partner[] = [
   },
   {
     name: "Yamaha",
-    description: "Pro audio mixing and conferencing audio.",
+    description: "Professional mixers, processors and conferencing audio.",
     categories: [4],
     logo: "/assets/images/technology-partners/logos/yamaha.webp",
     href: "/yamaha-audio-partner-dubai",
@@ -324,64 +324,82 @@ export const technologyPartnersPage = {
   slug: "technology-partners",
   hero: {
 
-    tag: "Technology partners · Dubai",
+    tag: "Brands GS IT Works With",
     heading: "Technology Partners in Dubai",
     highlightLast: 3,
     description:
-      "Our engineers help you choose technology that fits your existing systems, then install and support it across your Dubai offices.",
+      "GS IT helps you choose technology that fits your existing systems, with installation and support for businesses across the UAE.",
     image: `${IMG}/cover.webp`,
     mobileImage: `${IMG}/cover-900.webp`,
     imageAlt: "Stacked blue and clear glass cubes on a light blue background",
     buttons: [
       { text: "Explore partners", href: "#directory", hideUrl: true },
-      { text: "Talk to an expert", href: "contact-us", outline: true },
+      { text: "Talk to an expert", href: "/contact-us", outline: true },
     ],
   },
   directory: {
-    head: { tag: "Directory", heading: "Partner directory", highlightLast: 1 },
+    head: { tag: "Browse by Brand", heading: "Partner Directory", highlightLast: 1 },
     searchLabel: "Search by brand or product",
     noResults: "No matching partners. Try another brand or product.",
     initial: 8, // cards shown under "All partners" before "View all partners"
   },
   faq: {
     head: {
-      tag: "Choosing a brand",
-      heading: "Choosing the right brand",
+      tag: "FAQ",
+      heading: "Choosing the Right Brand",
       highlightLast: 2,
-      subhead:
-        "Tell us what you already use, where it falls short and what you want to spend. Our engineers can compare options and explain how each one fits your existing systems.",
     },
     items: [
       {
         question: "Can I combine products from different brands?",
         answer:
-          "Yes. For a meeting room, for example, we check how the camera, microphones and displays work with your conferencing platform and network before recommending a setup.",
-        links: [{ text: "For a meeting room, for example", href: "/meeting-room-solutions" }],
+          "Yes. For example, when planning a meeting room, we check that the camera, microphones and displays work with your conferencing platform and network before recommending a setup.",
+        links: [{ text: "a meeting room", href: "/meeting-room-solutions" }],
       },
       {
         question: "Is GS IT an authorized partner for every brand?",
         answer:
-          "Partner status varies by manufacturer. Open a brand in the directory to see listed credentials. If your tender requires a specific authorization, ask us for current documentation before you order.",
+          "Not for every brand, as partner status varies by manufacturer. Where we hold a formal status, it is listed on that brand’s page, and we can share current documentation if your tender requires a specific authorization.",
       },
       {
         question: "What should I compare beyond the purchase price?",
         answer:
-          "Include licensing renewals, installation, training, warranty terms and ongoing support. Ask for a breakdown over the period you expect to use the system.",
+          "Compare licensing renewals, installation, training, warranty terms and ongoing support over the full period you expect to use the system. A complete breakdown gives a clearer picture than the purchase price alone.",
       },
       {
         question: "Can GS IT support equipment I already own?",
         answer:
-          "Share your models, locations and warranty details so we can confirm coverage and response times for your equipment. Explore our IT maintenance contracts.",
+          "Yes, in most cases. Share your models, locations and warranty details, and we will confirm the coverage and response times available under our IT maintenance contracts.",
         links: [{ text: "IT maintenance contracts", href: "/it-amc-dubai" }],
+      },
+      {
+        question: "What if the brand I need is not in the directory?",
+        answer:
+          "Send us the product name and model, and we will check whether we can supply it. If a listed brand meets the same need, our engineers will explain how the two compare.",
+      },
+      {
+        question: "Do products supplied by GS IT include a warranty?",
+        answer:
+          "Equipment we supply carries the manufacturer’s warranty, and the coverage period varies by brand and model. The terms are written into your agreement, along with any warranty on our installation.",
+      },
+      {
+        question: "Can GS IT manage license and subscription renewals?",
+        answer:
+          "Yes. We handle renewals for software licenses and security subscriptions from many of the brands we supply. Before a term ends, we can also review your user numbers and features to confirm that the plan still suits your business.",
+      },
+      {
+        question: "Will I need to replace existing equipment to add a new brand?",
+        answer:
+          "Existing equipment can often stay in place. Our engineers check its compatibility, condition and remaining manufacturer support, and recommend a replacement only where it would limit the new system.",
       },
     ],
   },
   contact: {
     image: `${IMG}/contact.webp`,
-    tag: "Contact",
-    heading: "Talk to an engineer",
-    highlightLast: 2,
-    description: "Share your project requirements or a shortlist of brands. We’ll help you compare your options.",
+    tag: "Get in Touch",
+    heading: "Invest in Technology\n That Fits Your Business",
+    highlightLast: 4,
+    description: "Share your requirements or a shortlist of brands, and our engineers will recommend a suitable setup.",
     button: { text: "Request a consultation", href: "/contact-it-services-dubai" },
   },
 };

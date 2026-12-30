@@ -406,6 +406,8 @@ export const page: MicrosoftPageData = {
             dark: true,
             href: "#enq=review&src=Licence+table%3A+Request+a+security+review",
             hideUrl: true,
+            shortText: "Security review",
+            className: "max-md:!px-3", // phones: 12px left and right
           },
         ],
       },

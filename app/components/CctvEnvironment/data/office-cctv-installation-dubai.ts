@@ -687,6 +687,7 @@ export const data: EnvPageContent = {
     "highlightLast": 3,
     "text": "Contact GS IT for customized protection. We’ll review your office and recommend the right CCTV solution.",
     "image": "/assets/images/cctv-office/office-cctv-installation-dubai-hero.webp",
+    "hideMobileImage": true, // phones and tablets: no photo
     "steps": [
       {
         "title": "Tell us about your office",

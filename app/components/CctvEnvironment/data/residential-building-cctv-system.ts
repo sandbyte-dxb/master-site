@@ -389,6 +389,7 @@ export const data: EnvPageContent = {
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
+            "shortText": "SIRA CCTV Services",
             "href": "/sira-approved-cctv-company-dubai"
           }
         },
@@ -408,6 +409,7 @@ export const data: EnvPageContent = {
           },
           "button": {
             "text": "Explore <uppercase>CCTV</uppercase> Maintenance",
+            "shortText": "CCTV Maintenance",
             "href": "/cctv-amc-services-dubai"
           },
           "dark": true
