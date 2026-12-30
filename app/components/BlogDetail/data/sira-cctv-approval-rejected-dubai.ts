@@ -23,7 +23,8 @@ export const siraCctvApprovalRejectedDubai: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/sira-cctv-approval-rejected-dubai/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Two outdoor CCTV bullet cameras mounted on a pole"
   },
   "dek": "A correction and reinspection workflow for Dubai premises whose CCTV system failed SIRA approval, with the checks engineers can verify before resubmitting.",
   "date": "2026-12-11",

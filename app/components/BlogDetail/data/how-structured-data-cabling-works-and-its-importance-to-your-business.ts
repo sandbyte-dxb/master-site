@@ -23,7 +23,8 @@ export const howStructuredDataCablingWorksAndItsImportanceToYourBusiness: BlogPo
   "listing": {
     "src": "/assets/images/blog/how-structured-data-cabling-works-and-its-importance-to-your-business/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Technician in safety glasses testing network cables at a patch panel"
   },
   "dek": "What IT and fit-out teams should decide, check and receive at each stage of an office cabling project.",
   "date": "2026-12-11",

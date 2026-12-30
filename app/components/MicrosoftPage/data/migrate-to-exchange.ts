@@ -16,9 +16,9 @@ export const page: MicrosoftPageData = {
     ogDescription:
       "Cutover or hybrid migration from on-premises Exchange, with the final switch outside working hours and the old server retired safely by GS IT.",
     // Share image: app/(user)/migrate-to-exchange/page.tsx takes it from the banner (mobile banner, real size and type, banner alt)
-    image: "/assets/images/microsoft/migrate-to-exchange-mobile-banner.jpg",
-    imageWidth: 1786,
-    imageHeight: 1660,
+    image: "/assets/images/microsoft/migrate-to-exchange-mobile-banner-wide.jpg",
+    imageWidth: 1650,
+    imageHeight: 1568,
     imageType: "image/jpeg",
     imageAlt: "Laptop on a desk showing the Microsoft Exchange logo on screen",
   },
@@ -62,10 +62,9 @@ export const page: MicrosoftPageData = {
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   heroMobileImageHeight: 340, // phones: banner photo 340px tall
-  heroMobileImagePosition: "center 64%", // large phones: keeps the artwork in view when the height is cropped
+  heroMobileImagePosition: "center 33%", // large phones: keeps the artwork in view when the height is cropped
   heroOverlay: true, // white fade on the left, behind the copy
   heroOverlayHideFrom: 1715, // white fade on every screen below 3xl (1715px); from there the photo's plain wall sits behind the copy
-  heroTabletOverlay: true, // tablets: extra white fade, as the copy runs over the laptop there
   // Soft fade, in % of the banner width: white up to `solid`, clear from `end`; `from` = screen width in px
   heroOverlayFade: [
     { solid: 35, end: 90 },
@@ -77,10 +76,12 @@ export const page: MicrosoftPageData = {
     highlightLast: 4,
     description:
       "Exchange Server 2016 and 2019 reached end of support on 14 October 2025, so servers on those versions no longer receive security updates. GS IT moves your mailboxes to Exchange Online in Microsoft 365 (formerly Office 365) with the method that fits your size and setup, and retires the old server safely.",
-    backgroundImage: "/assets/images/microsoft/migrate-to-exchange-banner.jpeg",
+    backgroundImage: "/assets/images/microsoft/migrate-to-exchange-banner-wide.jpeg",
     backgroundImageAlt:
       "Laptop on a desk showing the Microsoft Exchange logo on screen",
-    mobbanner: "/assets/images/microsoft/migrate-to-exchange-mobile-banner.jpg",
+    mobbanner: "/assets/images/microsoft/migrate-to-exchange-mobile-banner-wide.jpg",
+    tabletImage: "/assets/images/microsoft/migrate-to-exchange-tablet-banner.jpg", // tablets: smaller laptop, clear of the copy
+    tabletImageFade: "linear-gradient(90deg, #fff 0%, #fff 50%, rgb(255 255 255 / 0) 66%)",
     buttons: [
       {
         text: "Compare methods",
@@ -100,11 +101,11 @@ export const page: MicrosoftPageData = {
     points: [
       {
         value: "4",
-        desc: "Migration methods covered",
+        desc: "Migration methods \ncovered",
       },
       {
         value: "100 GB",
-        desc: "mailboxes on Business plans",
+        desc: "mailboxes on \nBusiness plans",
       },
       {
         value: "Out of hours",

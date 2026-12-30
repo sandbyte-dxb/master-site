@@ -23,7 +23,8 @@ export const azureFirewallForWindowsVirtualDesktopProtection: BlogPostContent = 
   "listing": {
     "src": "/assets/images/blog/azure-firewall-for-windows-virtual-desktop-protection/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Hand pointing to an Azure cloud, firewall and Windows desktop icon chain above a laptop"
   },
   "dek": "A technical resource for IT leads: how to route, allow and inspect Azure Virtual Desktop traffic with Azure Firewall, following Microsoft's current guidance.",
   "date": "2026-12-11",

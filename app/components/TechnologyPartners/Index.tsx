@@ -28,6 +28,7 @@ export default function TechnologyPartners() {
             icon: ARROW,
             bgButton: b.outline ? "bg-white" : "bg-primary",
             dark: !b.outline,
+            hideUrl: b.hideUrl,
           })),
         }}
         descstyle="max-w-[44ch]"

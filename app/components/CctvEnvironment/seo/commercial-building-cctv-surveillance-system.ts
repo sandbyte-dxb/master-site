@@ -17,10 +17,10 @@ export const pageSeo: EnvPageSeo = {
     "ogTitle": "CCTV for Commercial Buildings in Dubai: Towers, Malls & Mixed-Use | GS IT",
     "ogDescription": "Survey, install and monitor CCTV across lobbies, lifts, car parks and loading docks, with SIRA-approved engineers and 24/7 support for your building.",
     // Share image: app/(user)/commercial-building-cctv-surveillance-system/page.tsx takes it from the banner (mobile banner, real size and type, banner alt)
-    "image": "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-hero.jpg",
-    "imageWidth": 920,
-    "imageHeight": 765,
-    "imageAlt": "Wall-mounted display on a media unit in a furnished room",
+    "image": "/assets/images/cctv-commercial-building/commercial-building-cctv-dubai-mob-banner-new.jpg",
+    "imageWidth": 598,
+    "imageHeight": 564,
+    "imageAlt": "Shopping mall corridor with a ceiling dome CCTV camera above the storefronts",
     "crumb": "Commercial Building CCTV"
   },
   // Schema from the SEO handoff, each block printed as its own script by the page.

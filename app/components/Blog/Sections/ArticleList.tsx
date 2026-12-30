@@ -126,7 +126,7 @@ export default function ArticleList({ data, categories, articles }: ArticleListP
                           <div className="aspect-[3/1.976] overflow-hidden rounded-xl">
                             <Image
                               src={a.image}
-                              alt={a.title}
+                              alt={a.imageAlt}
                               width={640}
                               height={427}
                               sizes="(min-width: 1280px) 25vw, (min-width: 768px) 40vw, 100vw"
@@ -142,7 +142,7 @@ export default function ArticleList({ data, categories, articles }: ArticleListP
                         </h3>
                         {/* mt-auto keeps the meta line level across a row when titles wrap differently */}
                         <p className="mt-auto pt-4 text-16 !leading-[1.375] font-light uppercase tracking-[6%] text-[#818181]">
-                          {a.category} . <time dateTime={a.date}>{formatArticleDate(a.date)}</time>
+                          {a.category} · <time dateTime={a.date}>{formatArticleDate(a.date)}</time>
                         </p>
                       </Link>
                     </motion.li>

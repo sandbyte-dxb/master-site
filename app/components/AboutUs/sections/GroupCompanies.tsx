@@ -1,10 +1,12 @@
 import Image from "next/image";
+import Link from "next/link";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 
 export interface CompanyItem {
   logo: { src: string; alt: string; width: number; height: number };
   color: string; // left border colour
   title: string;
+  href?: string; // optional: the division's page; the whole card then links to it
   description: string;
 }
 
@@ -34,7 +36,7 @@ export default function GroupCompanies({ data, variant = "subtitle" }: GroupComp
             {data.items.map((item) => (
               <div
                 key={item.title}
-                className="border-l-2 py-4 pl-5 lg:pl-8 pr-2"
+                className="group relative border-l-2 py-4 pl-5 lg:pl-8 pr-2"
                 style={{ borderColor: item.color }}
               >
                 <div className="h-8">
@@ -47,7 +49,16 @@ export default function GroupCompanies({ data, variant = "subtitle" }: GroupComp
                   />
                 </div>
                 <h3 className="text-24 tracking-[-3%] mt-6 lg:mt-[42px] max-w-[320px] font-medium !leading-8 text-primary">
-                  {item.title}
+                  {item.href ? (
+                    <Link
+                      href={item.href}
+                      className="underline-offset-4 after:absolute after:inset-0 group-hover:underline focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-primary"
+                    >
+                      {item.title}
+                    </Link>
+                  ) : (
+                    item.title
+                  )}
                 </h3>
                 <p className="text-18 mt-4 text-paragraph">{item.description}</p>
               </div>

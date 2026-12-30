@@ -23,7 +23,8 @@ export const overcomingVideoConferencingChallengesWithAdvancedTech: BlogPostCont
   "listing": {
     "src": "/assets/images/blog/overcoming-video-conferencing-challenges-with-advanced-tech/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Empty meeting room with a wall display, a video bar and a conference table"
   },
   "dek": "A symptom-by-symptom guide to the problems that keep coming back, the checks that find the cause and who should own the fix.",
   "date": "2026-12-11",

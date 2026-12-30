@@ -23,7 +23,8 @@ export const siraSecurityRequirementsWarehouseCompoundsDubai: BlogPostContent = 
   "listing": {
     "src": "/assets/images/blog/sira-security-requirements-warehouse-compounds-dubai/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Warehouse aisle with tall blue and orange racking loaded with pallets and a SIRA seal on the wall"
   },
   "dek": "What SIRA's 2025 Preventive Systems Manual asks of warehouse compounds, general warehouses and hazardous or valuable goods warehouses, and how to plan for it.",
   "date": "2026-12-11",

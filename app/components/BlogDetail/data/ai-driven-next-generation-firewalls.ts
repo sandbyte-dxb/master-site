@@ -23,7 +23,8 @@ export const aiDrivenNextGenerationFirewalls: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/ai-driven-next-generation-firewalls/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Close-up of network cables plugged into a rack-mounted switch"
   },
   "dek": "Size for real inspection performance, understand what the subscriptions cover and ask for evidence behind AI claims.",
   "date": "2026-12-11",

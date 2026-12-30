@@ -23,7 +23,8 @@ export const p5KeyQuestionsToAskAnItCompanyInDubai: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/5-key-questions-to-ask-an-it-company-in-dubai/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Two colleagues reviewing details on tablets in an office"
   },
   "dek": "A weighted scorecard and the questions that show how each provider will manage your IT.",
   "date": "2026-12-11",

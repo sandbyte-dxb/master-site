@@ -23,7 +23,8 @@ export const itAmcDubaiCutCostsPreventDowntime: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/it-amc-dubai-cut-costs-prevent-downtime/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Hands using a calculator over printed cost charts beside server equipment"
   },
   "dek": "An illustrative calculation, with every assumption visible, for comparing an annual maintenance contract (AMC) with what IT problems cost you today.",
   "date": "2026-12-29",

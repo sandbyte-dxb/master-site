@@ -64,6 +64,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       width: 1672,
       height: 941,
     },
+    mobbanner: "/assets/images/cybersecurity/endpoint-security/endpoint-mobile-banner.jpeg", // phones: the laptop and its device icons, centered
   },
   sections: [
     {
@@ -531,6 +532,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
     {
       type: "cta",
       id: "contact",
+      mobImage: "/assets/images/cybersecurity/endpoint-security/endpoint-cta-mobile.jpeg", // phones only: a wider photo with all three people
       tag: "Get Started",
       heading: "Ready to Unify Your Endpoint Defense\nUnder One Console?",
       highlightLast: 3,

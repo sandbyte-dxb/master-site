@@ -25,9 +25,9 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
     ogTitle: OG_TITLE,
     ogDescription: OG_DESCRIPTION,
     // Share image: page.tsx takes it from the banner (bannerShareImage: real size, type and the banner alt)
-    image: "/assets/images/cybersecurity/endpoint-security/endpoint-banner.webp",
-    imageWidth: 1672,
-    imageHeight: 941,
+    image: "/assets/images/cybersecurity/endpoint-security/endpoint-mobile-banner.jpeg",
+    imageWidth: 882,
+    imageHeight: 816,
     imageAlt: "Laptop protected by endpoint security with connected desktop, tablet, phone and server icons",
     twitterSite: "@gsituae",
     twitterTitle: OG_TITLE,
