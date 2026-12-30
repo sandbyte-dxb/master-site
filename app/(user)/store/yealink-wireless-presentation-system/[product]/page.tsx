@@ -4,7 +4,7 @@ import Index from "@/app/components/YealinkProduct/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { presentationProducts } from "@/app/components/YealinkProduct/products/wireless-presentation";
-import { canonicalUrl } from "@/app/components/common/site";
+import { productMetadata } from "@/app/components/common/shareTags";
 
 interface PageProps {
     params: Promise<{ product: string }>;
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const { product } = await params;
     const data = presentationProducts[product];
     if (!data) return {};
-    return { title: data.seo.title, description: data.seo.description, alternates: { canonical: canonicalUrl(`/store/yealink-wireless-presentation-system/${product}`) } };
+    return productMetadata(`/store/yealink-wireless-presentation-system/${product}`, data);
 }
 
 const page = async ({ params }: PageProps) => {

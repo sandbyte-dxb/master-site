@@ -6,7 +6,7 @@ export const sipT88vPro: YealinkProductData = {
   slug: "sip-t88v-pro",
   seo: {
     title: "Yealink SIP-T88V Pro Video IP Phone Dubai | GS IT",
-    description: "An Android 13 video phone with a 7-inch adjustable touch screen, 5 MP camera with privacy shutter, BTH88 Bluetooth handset and Wi-Fi 6, for executives who tak",
+    description: "Yealink SIP-T88V Pro video phone in Dubai from GS IT. Android 13, 7-inch touch screen, 5 MP camera and BTH88 Bluetooth handset.",
   },
   name: "Yealink SIP-T88V Pro",
   image: "/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-1.webp",

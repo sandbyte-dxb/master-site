@@ -103,7 +103,10 @@ export default function RangeGroups({ data, variant = "defaultBorder", subtitleC
         )}
 
         <div className={`grid gap-11 ${data.families.length > 1 ? "" : "mt-52"}`}>
-          {data.families.map((f) => (
+          {data.families.map((f) => {
+            // Under a family title (h3) the product names are h4; without one they come right after the section's h2, so they are h3
+            const ProductTitle = f.title ? "h4" : "h3";
+            return (
             <div
               key={f.id}
               id={`fam-${f.id}`}
@@ -134,7 +137,7 @@ export default function RangeGroups({ data, variant = "defaultBorder", subtitleC
                       />
                     </div>
                     <div className="flex flex-1 flex-col px-5 pb-[18px] pt-4">
-                      <h4 className="text-18 font-medium leading-[1.3] text-[#111]">
+                      <ProductTitle className="text-18 font-medium leading-[1.3] text-[#111]">
                         {p.href ? (
                           <Link href={p.href} className="transition-colors hover:text-primary">
                             {p.name}
@@ -142,7 +145,7 @@ export default function RangeGroups({ data, variant = "defaultBorder", subtitleC
                         ) : (
                           p.name
                         )}
-                      </h4>
+                      </ProductTitle>
                       <p className="mt-1 text-[13.5px] text-primary">{p.type}</p>
                       <p className="mt-2 mb-3.5 text-14 font-light leading-[1.55] text-paragraph">{p.text}</p>
                       <div className="mt-auto flex flex-wrap gap-[5px]">
@@ -178,7 +181,8 @@ export default function RangeGroups({ data, variant = "defaultBorder", subtitleC
                 ))}
               </div>
             </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>

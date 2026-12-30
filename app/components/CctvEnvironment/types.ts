@@ -295,6 +295,7 @@ export interface EnvPageData {
   banner: FeatureItem;
   bannerNoFade?: boolean; // opt-in: no fade over the desktop banner photo (1280px+); tablets keep a white fade from the left (not with bannerDark)
   bannerDark?: boolean; // opt-in: white copy and navy phone background, for dark or saturated banner photos
+  contentWidth3xl?: string; // opt-in: banner text width on very large screens, in % (BannerMain default "57")
   bannerAccentPrimary?: boolean; // with bannerDark: heading highlight and point values in the primary colour (768px+)
   bannerMobileImageHeight?: number; // opt-in: banner photo height on phones in px (e.g. 340)
   bannerOverlayHideFrom?: number; // opt-in: hide the fade over the banner photo from this screen width up, in px (e.g. 1400); smaller screens keep it
@@ -302,7 +303,18 @@ export interface EnvPageData {
   sections: EnvSection[];
   headVariant?: HeadVariant; // heading look for every section ("default" = site standard); a section's own head.variant wins
   // links: optional, phrases in an answer that link to another page (passed through to FaqSection)
-  faq: { tag: string; heading: string; highlightLast: number; subhead: string; contact?: boolean; faqData: { question: string; answer: string; links?: { text: string; href?: string }[] }[] };
+  faq: {
+    tag: string;
+    heading: string;
+    highlightLast: number;
+    subhead: string;
+    contact?: boolean;
+    faqData: {
+      question: string;
+      answer: string;
+      links?: { text: string; href?: string }[];
+    }[];
+  };
   consult: ConsultData;
 }
 

@@ -4,15 +4,22 @@ export const bannerData = {
   tag: "VIDEO WALL DISPLAYS · DUBAI & UAE ",
   heading: "Video Wall Solutions: \n Panels That Read as One Screen",
   highlightLast: 6,
-  description: "GS IT delivers video wall solutions for indoor spaces and outdoor facades across the UAE, handling display sourcing, signal processing, and full installation under a single contract.",
-  backgroundImage: "/assets/images/videowall-solutions/banner.jpeg", 
-  mobbanner: "/assets/images/videowall-solutions/mob-banner.jpeg", 
-  backgroundImageAlt: "Hotel guest checking a phone in front of a lobby video wall showing weather and wayfinding information",
-  points:[
-   { value: `${portfolioData.years}+ years`, desc:"Delivering AV and IT projects across the UAE"},
-   { value: `0.7 mm`, desc:"Fine-pitch LED options for close viewing"},
-   { value: `24/7`, desc:"Panels rated for continuous use"},
-   { value: `4K/8K`, desc:"Playback through the wall processor"}
+  description:
+    "GS IT delivers video wall solutions for indoor spaces and outdoor facades across the UAE, handling display sourcing, signal processing, and full installation under a single contract.",
+  backgroundImage:
+    "/assets/images/videowall-solutions/video-wall-solutions-hero.jpg",
+  mobbanner:
+    "/assets/images/videowall-solutions/video-wall-solutions-hero-mobile.jpg",
+  backgroundImageAlt:
+    "Hotel guest checking a phone in front of a lobby video wall showing weather and wayfinding information",
+  points: [
+    {
+      value: `${portfolioData.years}+ years`,
+      desc: "Delivering AV and IT projects across the UAE",
+    },
+    { value: `0.7 mm`, desc: "Fine-pitch LED options for close viewing" },
+    { value: `24/7`, desc: "Panels rated for continuous use" },
+    { value: `4K/8K`, desc: "Playback through the wall processor" },
   ],
   buttons: [
     {
@@ -22,7 +29,7 @@ export const bannerData = {
       dark: true,
       href: "#walls",
       hideUrl: true,
-    } ,
+    },
 
     {
       text: "Book a consultation ",
@@ -31,11 +38,11 @@ export const bannerData = {
       dark: false,
       href: "#contact",
       hideUrl: true,
-    } 
+    },
   ],
-};   
- 
-  
+};
+
+
  export const overviewData = {
   tag: "Overview",
   heading: "Advanced Video Walls \n Precision-Fitted to Your Venue ",
@@ -81,8 +88,8 @@ export const bannerData = {
   },
 ],
 };
- 
- 
+
+
 // "Video Wall Types": tabs for each wall technology, photo beside its spec cards
 export const wallTypesData = {
   tag: "Video Wall Types",

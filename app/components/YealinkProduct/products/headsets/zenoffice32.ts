@@ -6,7 +6,7 @@ export const zenoffice32: YealinkProductData = {
   slug: "zenoffice32",
   seo: {
     title: "Yealink ZenOffice32 Bluetooth Headset Dubai | GS IT",
-    description: "A Bluetooth 6.1 headset in mono or dual, with two AI noise-cancelling microphones, up to 35 hours of talk time and memory foam cushions. Built for cost-effici",
+    description: "Yealink ZenOffice32 Bluetooth 6.1 headset in Dubai from GS IT, with two AI noise-canceling microphones and up to 35 hours of talk time.",
   },
   name: "Yealink ZenOffice32",
   image: "/assets/images/yealink/headsets/zenoffice32/gallery-1.webp",

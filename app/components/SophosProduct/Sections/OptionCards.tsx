@@ -28,7 +28,7 @@ export default function OptionCards({ data }: { data: OptionCardsData }) {
         <div className="mt-52 grid gap-9">
           {data.groups.map((g, gi) => (
             <div key={gi}>
-              {g.title && <h4 className="mb-4 text-[18px] font-medium tracking-[-0.02em] text-[#111]">{g.title}</h4>}
+              {g.title && <h3 className="mb-4 text-[18px] font-medium tracking-[-0.02em] text-[#111]">{g.title}</h3>}
               <div className="grid gap-3 min-[621px]:grid-cols-2 min-[1101px]:grid-cols-3">
                 {g.cards.map((c) => (
                   <article key={c.title} className="group flex flex-col overflow-hidden rounded-2xl border border-[#e5e5e5] bg-white transition-colors duration-300 hover:border-[#a7caff]">

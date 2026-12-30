@@ -1,32 +1,16 @@
-import type { Metadata } from "next";
-import Index from "../../components/YealinkAccessories/Index";
+import Index from "@/app/components/YealinkAccessories/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/YealinkAccessories/data";
+import { yealinkAccessoriesMetadata, yealinkAccessoriesJsonLd } from "@/app/components/YealinkAccessories/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/yealink-accessories") },
-  title:
-    "Yealink Accessories Dubai | Microphones, Expansion Modules, Dongles | GS IT",
-  description:
-    "Popular Yealink accessories in Dubai: VCM35 and VCM36-W microphones, VCH51 Pro, EXP50 and EXP43 expansion modules, BT41 and WF50 dongles, RT30 DECT repeater and more. Supplied by GS IT.",
-};
+// Head tags and JSON-LD live in the page's SEO file (YealinkAccessories/seo.ts).
+export const generateMetadata = yealinkAccessoriesMetadata;
 
-const page = async () => {
-  return (
-    <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd("/yealink-accessories", faqHeaderData.faqData),
-        }}
-      />
-      <PageSchema path="/yealink-accessories" />
-      <Index />
-    </>
-  );
-};
+const page = () => (
+  <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: yealinkAccessoriesJsonLd() }} />
+    <PageSchema path="/yealink-accessories" />
+    <Index />
+  </>
+);
 
 export default page;

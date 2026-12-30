@@ -47,7 +47,7 @@ export const waysData = {
     },
     {
       dark: true,
-      kicker: "Fixed desks and contact centres",
+      kicker: "Fixed desks and contact centers",
       title: "Wired & DECT Headsets",
       text: "UH42, UH44 and UH46 plug into the PC and the YHS36 E2 into a Yealink phone; the WH64 and WH68 add DECT wireless with a touch-screen workstation.",
       points: ["No charging on wired models", "UH44 certified for Teams and Zoom", "DECT up to 185 m (WH64, WH68)"],

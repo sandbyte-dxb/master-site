@@ -1,34 +1,16 @@
-import type { Metadata } from "next";
-import Index from "../../components/YealinkRoomScheduling/Index";
+import Index from "@/app/components/YealinkRoomScheduling/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/YealinkRoomScheduling/data";
+import { yealinkRoomSchedulingMetadata, yealinkRoomSchedulingJsonLd } from "@/app/components/YealinkRoomScheduling/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/yealink-room-scheduling") },
-  title: "Yealink Room Scheduling Dubai | RoomPanel E2, RoomSensor | GS IT",
-  description:
-    "Yealink room booking panels and sensors in Dubai: RoomPanel E2, RoomPanel Plus E2, RoomSensor and RoomSensor Pro for Teams, Zoom and other booking platforms. Supplied and installed by GS IT.",
-};
+// Head tags and JSON-LD live in the page's SEO file (YealinkRoomScheduling/seo.ts).
+export const generateMetadata = yealinkRoomSchedulingMetadata;
 
-const page = async () => {
-  return (
-    <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd(
-            "/yealink-room-scheduling",
-            faqHeaderData.faqData,
-          ),
-        }}
-      />
-      <PageSchema path="/yealink-room-scheduling" />
-      <Index />
-    </>
-  );
-};
+const page = () => (
+  <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: yealinkRoomSchedulingJsonLd() }} />
+    <PageSchema path="/yealink-room-scheduling" />
+    <Index />
+  </>
+);
 
 export default page;

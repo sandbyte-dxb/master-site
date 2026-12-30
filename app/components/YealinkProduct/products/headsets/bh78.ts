@@ -6,7 +6,7 @@ export const bh78: YealinkProductData = {
   slug: "bh78",
   seo: {
     title: "Yealink BH78 Bluetooth ANC Headset Dubai | GS IT",
-    description: "A stereo Bluetooth 5.3 headset with adaptive active noise cancellation, AI uplink noise reduction, a hidden boom microphone and a wireless charging stand in t",
+    description: "Yealink BH78 stereo Bluetooth headset in Dubai from GS IT, with adaptive noise cancellation, hidden boom microphone and wireless charging stand.",
   },
   name: "Yealink BH78",
   image: "/assets/images/yealink/headsets/bh78/gallery-1.webp",

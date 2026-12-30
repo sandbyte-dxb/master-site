@@ -6,7 +6,7 @@ export const deskvisionA24: YealinkProductData = {
   slug: "yealink-deskvision-a24",
   seo: {
     title: "Yealink DeskVision A24 Dubai | Desktop Collaboration Display | GS IT",
-    description: "A 23.8-inch touch display with a built-in 4K camera, microphones and stereo speakers, for personal workspaces and focus rooms. It runs Teams or Zoom, or works",
+    description: "Yealink DeskVision A24 in Dubai from GS IT. A 23.8-inch touch display with 4K camera that runs Teams or Zoom, or works as a USB-C monitor.",
   },
   name: "Yealink DeskVision A24",
   image: "/assets/images/yealink/products/yealink-deskvision-a24/gallery-1.png",
