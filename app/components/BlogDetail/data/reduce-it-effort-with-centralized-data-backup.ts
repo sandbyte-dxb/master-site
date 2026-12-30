@@ -63,7 +63,7 @@ export const reduceItEffortWithCentralizedDataBackup: BlogPostContent = {
       },
       {
         "question": "Is cloud backup enough on its own?",
-        "answer": "It covers off-site protection, but restores can be slow for large systems. Many businesses keep a local copy for speed and a cloud copy for resilience."
+        "answer": "It covers off-site protection, but restores can be slow for large systems. Many businesses keep a <a href=\"/nas-solutions\">local copy</a> for speed and a cloud copy for resilience."
       }
     ]
   },

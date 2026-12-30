@@ -51,7 +51,7 @@ export const replacingPbxWithMicrosoftTeamsSbcIntegrationDubai: BlogPostContent 
     "items": [
       {
         "question": "Can we keep our existing phone numbers on Teams?",
-        "answer": "In most cases, yes, through Direct Routing with your operator. Confirm with your carrier which numbers can move and how before you commit."
+        "answer": "In most cases, yes, through <a href=\"/microsoft-teams-direct-routing-dubai\">Direct Routing</a> with your operator. Confirm with your carrier which numbers can move and how before you commit."
       },
       {
         "question": "Do we need hardware for Teams Phone?",
