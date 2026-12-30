@@ -6,7 +6,7 @@ export const rallyBar: LogitechProductData = {
   slug: "logitech-rally-bar",
   seo: {
     title: "Logitech Rally Bar Dubai | All-in-One Video Bar | GS IT",
-    description: "An all-in-one video bar for medium and large rooms with a 4K PTZ camera, six beamforming microphones and two speakers.",
+    description: "Logitech Rally Bar in Dubai from GS IT. An all-in-one video bar for medium and large rooms with a 4K PTZ camera and six beamforming microphones.",
   },
   name: "Logitech Rally Bar",
   sku: "Graphite 960-001308, White 960-001320, TAA 960-001564",

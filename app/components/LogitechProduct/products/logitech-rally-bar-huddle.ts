@@ -6,7 +6,7 @@ export const rallyBarHuddle: LogitechProductData = {
   slug: "logitech-rally-bar-huddle",
   seo: {
     title: "Logitech Rally Bar Huddle Dubai | All-in-One Video Bar | GS IT",
-    description: "An all-in-one video bar for huddle and small rooms with a 4K camera, six beamforming microphones and a motorized privacy shutter.",
+    description: "Logitech Rally Bar Huddle in Dubai from GS IT. A video bar for huddle and small rooms with a 4K camera and motorized privacy shutter.",
   },
   name: "Logitech Rally Bar Huddle",
   sku: "960-001485 (Graphite)",

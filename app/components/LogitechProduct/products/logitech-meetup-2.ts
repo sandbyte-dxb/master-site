@@ -6,7 +6,7 @@ export const meetup2: LogitechProductData = {
   slug: "logitech-meetup-2",
   seo: {
     title: "Logitech MeetUp 2 Dubai | All-in-One Compact Video Bar | GS IT",
-    description: "An all-in-one USB video bar for huddle and small rooms with a 4K camera, six beamforming microphones and AI audio and video features.",
+    description: "Logitech MeetUp 2 in Dubai from GS IT. A USB video bar for huddle and small rooms with a 4K camera, six beamforming microphones and AI audio.",
   },
   name: "Logitech MeetUp 2",
   sku: "960-001681",

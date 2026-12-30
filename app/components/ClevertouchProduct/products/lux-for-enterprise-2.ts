@@ -1,5 +1,5 @@
 import type { LogitechProductData } from "@/app/components/CiscoProduct/Index";
-import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry } from "./shared";
+import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry, ctFootNote } from "./shared";
 
 // Generated from the Clevertouch handoff: pages/store/interactive-displays/clevertouch/lux-for-enterprise-2/index.html
 export const luxForEnterprise2: LogitechProductData = {
@@ -54,7 +54,7 @@ export const luxForEnterprise2: LogitechProductData = {
       {
         icon: "<rect x=\"9\" y=\"3\" width=\"6\" height=\"11\" rx=\"3\"/><path d=\"M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7\"/>",
         title: "8-Microphone Array",
-        description: "Noise-cancelling microphones pick up voices across a 180° angle from as far as 8 metres away.",
+        description: "Noise-canceling microphones pick up voices across a 180° angle from as far as 8 meters away.",
       },
       {
         icon: "<path d=\"M4 9h4l5-4v14l-5-4H4z\"/><path d=\"M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12\"/>",
@@ -206,7 +206,7 @@ export const luxForEnterprise2: LogitechProductData = {
             { label: "Resolution", value: "4K UHD (3840 × 2160) at 60Hz" },
             { label: "Refresh rate", value: "60Hz" },
             { label: "Aspect ratio", value: "16:9" },
-            { label: "Display colours", value: "1.07 billion (10-bit)" },
+            { label: "Display colors", value: "1.07 billion (10-bit)" },
             { label: "Response time", value: "5ms" },
             { label: "Viewing angle", value: "178°" },
             { label: "Brightness", value: "500 cd/m²" },
@@ -268,7 +268,7 @@ export const luxForEnterprise2: LogitechProductData = {
             { label: "Internal storage", value: "128GB" },
             { label: "System architecture", value: "64-bit" },
             { label: "Android resolution", value: "4K" },
-            { label: "Google certification", value: "EDLA (Enterprise Device Licence Agreement)" },
+            { label: "Google certification", value: "EDLA (Enterprise Device License Agreement)" },
             { label: "Google Play Store apps", value: "Yes (certified)" },
             { label: "Microsoft apps", value: "Yes (certified)" },
             { label: "Google cloud services", value: "Yes (certified)" },
@@ -282,12 +282,12 @@ export const luxForEnterprise2: LogitechProductData = {
             { label: "Sound channels", value: "2.2" },
             { label: "Amplifier power", value: "95W" },
             { label: "Super wide sound", value: "Yes" },
-            { label: "Microphone", value: "8-element line array, noise-cancelling" },
+            { label: "Microphone", value: "8-element line array, noise-canceling" },
             { label: "Sound pickup angle", value: "180°" },
             { label: "Sound pickup distance", value: "8m" },
             { label: "Frequency domain", value: "32kHz" },
             { label: "Audio out", value: "Yes" },
-            { label: "S/PDIF / fibre", value: "Yes" },
+            { label: "S/PDIF / fiber", value: "Yes" },
           ],
         },
         {
@@ -300,7 +300,7 @@ export const luxForEnterprise2: LogitechProductData = {
             { label: "Operating temperature", value: "0 to 40 °C" },
             { label: "Storage temperature", value: "−20 to 60 °C" },
             { label: "Humidity", value: "10% to 90% RH (operating and storage)" },
-            { label: "Altitude", value: "Below 5000 metres" },
+            { label: "Altitude", value: "Below 5000 meters" },
           ],
         },
       ],
@@ -348,11 +348,11 @@ export const luxForEnterprise2: LogitechProductData = {
               value: "LYNX Whiteboard, CleverShare, CleverLive, CleverMDM, CleverLauncher, LynxShare, LynxCloud",
             },
             { label: "CleverShare", value: "Free for the life of the screen, with touch back" },
-            { label: "Remote management (CleverMDM)", value: "Yes, one-year licence included at no extra cost" },
+            { label: "Remote management (CleverMDM)", value: "Yes, one-year license included at no extra cost" },
             { label: "Embedded digital signage", value: "Yes" },
             { label: "Embedded room booking", value: "Yes" },
             { label: "Alerts & announcements", value: "Yes" },
-            { label: "Personalised account profiles", value: "Yes" },
+            { label: "Personalized account profiles", value: "Yes" },
             { label: "Cloud account access", value: "OneDrive, Google Drive, LYNX Cloud" },
             { label: "Whiteboard annotation", value: "Yes" },
             { label: "Email out from the touchscreen", value: "Yes" },
@@ -419,11 +419,11 @@ export const luxForEnterprise2: LogitechProductData = {
       },
       {
         question: "Is CleverMDM licensed with the display?",
-        answer: "Yes. A one-year CleverMDM licence is included at no extra cost, so remote management can start as soon as the display is installed. Over-the-air updates are supported too, and GS IT can explain renewal options for later years.",
+        answer: "Yes. A one-year CleverMDM license is included at no extra cost, so remote management can start as soon as the display is installed. Over-the-air updates are supported too, and GS IT can explain renewal options for later years.",
       },
       {
         question: "Can the screen display signage or alerts between sessions?",
-        answer: "Yes. Embedded digital signage through CleverLive can show organisation-wide content and custom screensavers, and one-touch alerts broadcast urgent messages from a computer, tablet or phone. Room booking is built in too.",
+        answer: "Yes. Embedded digital signage through CleverLive can show organization-wide content and custom screensavers, and one-touch alerts broadcast urgent messages from a computer, tablet or phone. Room booking is built in too.",
       },
       {
         question: "What should installers know about mounting?",
@@ -480,4 +480,5 @@ export const luxForEnterprise2: LogitechProductData = {
     highlightLast: 4,
     text: "Share a few details, and a GS IT specialist will get in touch to discuss sizes, availability and the setup you have in mind.",
   }, ["65″", "75″", "86″"]),
+  footNote: ctFootNote,
 };

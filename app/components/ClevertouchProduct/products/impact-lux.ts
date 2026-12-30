@@ -1,11 +1,11 @@
 import type { LogitechProductData } from "@/app/components/CiscoProduct/Index";
-import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry } from "./shared";
+import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry, ctFootNote } from "./shared";
 
 // Generated from the Clevertouch preview export for Clevertouch IMPACT Lux
 export const impactLux: LogitechProductData = {
   slug: "impact-lux",
   seo: {
-    title: "Clevertouch IMPACT Lux",
+    title: "Clevertouch IMPACT Lux Interactive Display in Dubai | GS IT",
     description: "Clevertouch IMPACT Lux interactive display from GS IT in Dubai. Google EDLA certified, Android 13, 50 touch points, in 65, 75 and 86 inch 4K sizes.",
   },
   name: "Clevertouch IMPACT Lux",
@@ -91,7 +91,7 @@ export const impactLux: LogitechProductData = {
     ],
     checks: [
       "The display is compatible with Google Classroom and Microsoft 365.",
-      "An 8-array noise-cancelling microphone supports calls and lessons with remote participants.",
+      "An 8-array noise-canceling microphone supports calls and lessons with remote participants.",
       "Work can be sent by email directly from the touchscreen.",
       "Firmware updates are delivered to the display over the air.",
     ],
@@ -132,7 +132,7 @@ export const impactLux: LogitechProductData = {
         alt: "CleverMDM dashboard on a laptop",
         label: "Manage",
         title: "CleverMDM",
-        description: "A one-year licence covers central display control.",
+        description: "A one-year license covers central display control.",
       },
     ],
     note: {
@@ -201,7 +201,7 @@ export const impactLux: LogitechProductData = {
             { label: "Resolution", value: "4K UHD, 3840 × 2160" },
             { label: "Refresh rate", value: "60Hz" },
             { label: "Aspect ratio", value: "16:9" },
-            { label: "Display colours", value: "1.07 billion (10-bit)" },
+            { label: "Display colors", value: "1.07 billion (10-bit)" },
             { label: "Brightness", value: "500 cd/m²" },
             { label: "Contrast ratio", value: "4000:1 (dynamic 6000:1)" },
             { label: "Response time", value: "5ms" },
@@ -253,7 +253,7 @@ export const impactLux: LogitechProductData = {
             { label: "Speakers", value: "2 × 20W front-facing + 2 × 10W subwoofers" },
             { label: "Sound channels", value: "2.2" },
             { label: "Amplifier power", value: "95W" },
-            { label: "Microphone", value: "8-array line array, noise cancelling" },
+            { label: "Microphone", value: "8-array line array, noise canceling" },
             { label: "Super wide sound", value: "Yes" },
             { label: "Audio in", value: "3.5mm" },
             { label: "Headphone out", value: "3.5mm" },
@@ -270,7 +270,7 @@ export const impactLux: LogitechProductData = {
             { label: "Operating temperature", value: "0 to 40 °C" },
             { label: "Storage temperature", value: "−20 to 60 °C" },
             { label: "Humidity", value: "10% to 90% RH (operating and storage)" },
-            { label: "Altitude", value: "Below 5000 metres" },
+            { label: "Altitude", value: "Below 5000 meters" },
           ],
         },
       ],
@@ -310,7 +310,7 @@ export const impactLux: LogitechProductData = {
             },
             { label: "Screen mirroring", value: "CleverShare, free for the life of the screen, with touch-back" },
             { label: "Digital signage", value: "CleverLive cloud signage" },
-            { label: "Remote management", value: "MDM through Radix Technologies, one-year licence" },
+            { label: "Remote management", value: "MDM through Radix Technologies, one-year license" },
             { label: "Other apps", value: "CleverLauncher, LynxShare, LynxCloud" },
             { label: "Platform compatibility", value: "Google Classroom, Microsoft 365" },
             { label: "Cloud storage", value: "OneDrive, Google Drive, LYNX Cloud" },
@@ -371,7 +371,7 @@ export const impactLux: LogitechProductData = {
       },
       {
         question: "Does the IMPACT Lux have a camera and microphone?",
-        answer: "A microphone is built in, and a camera is an optional extra. The 8-array noise-cancelling microphone suits calls and lessons with remote participants, and the top USB-C port is provided for a top-mounted camera.",
+        answer: "A microphone is built in, and a camera is an optional extra. The 8-array noise-canceling microphone suits calls and lessons with remote participants, and the top USB-C port is provided for a top-mounted camera.",
       },
       {
         question: "What ports and wireless options does it have?",
@@ -383,7 +383,7 @@ export const impactLux: LogitechProductData = {
       },
       {
         question: "How are the displays managed and updated?",
-        answer: "IT teams use MDM remote management, and the datasheet lists a one-year licence through Radix Technologies. Firmware updates arrive over the air. CleverLive is also included for managing digital signage content from the cloud.",
+        answer: "IT teams use MDM remote management, and the datasheet lists a one-year license through Radix Technologies. Firmware updates arrive over the air. CleverLive is also included for managing digital signage content from the cloud.",
       },
       {
         question: "What is needed to mount the display?",
@@ -436,4 +436,5 @@ export const impactLux: LogitechProductData = {
     highlightLast: 4,
     text: "Send your details, and GS IT will follow up on sizes, availability and installation for your rooms.",
   }, ["65″", "75″", "86″"]),
+  footNote: ctFootNote,
 };

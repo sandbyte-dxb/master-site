@@ -1,12 +1,12 @@
 import type { LogitechProductData } from "@/app/components/CiscoProduct/Index";
-import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry } from "./shared";
+import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry, ctFootNote } from "./shared";
 
 // Generated from the Clevertouch preview export for Clevertouch IMPACT Lux 2
 export const impactLux2: LogitechProductData = {
   slug: "impact-lux-2",
   seo: {
-    title: "Clevertouch IMPACT Lux 2 | GS IT",
-    description: "Clevertouch IMPACT Lux 2 interactive display from GS IT in Dubai. Google EDLA certified, Android 15, 50 touch points, in 65, 75 and 86 inch 4K sizes for classrooms and workspaces.",
+    title: "Clevertouch IMPACT Lux 2 Interactive Display Dubai | GS IT",
+    description: "Clevertouch IMPACT Lux 2 interactive display from GS IT in Dubai. Google EDLA certified, Android 15, 50 touch points, in 65, 75 and 86-inch 4K sizes.",
   },
   name: "Clevertouch IMPACT Lux 2",
   image: `${IMG}/front-view-of-the-clevertouch-impact-lux-2-interactive-display.webp`,
@@ -201,7 +201,7 @@ export const impactLux2: LogitechProductData = {
             { label: "Resolution", value: "4K UHD, 3840 × 2160 at 60Hz" },
             { label: "Aspect ratio", value: "16:9" },
             { label: "Refresh rate", value: "60Hz" },
-            { label: "Display colours", value: "1.07 billion (10-bit)" },
+            { label: "Display colors", value: "1.07 billion (10-bit)" },
             { label: "Response time", value: "5ms" },
             { label: "Viewing angle", value: "178°" },
             { label: "Brightness", value: "500 cd/m²" },
@@ -255,7 +255,7 @@ export const impactLux2: LogitechProductData = {
             { label: "Internal storage", value: "128GB" },
             { label: "System architecture", value: "64-bit" },
             { label: "Android resolution", value: "4K" },
-            { label: "Google certification", value: "EDLA (Enterprise Device Licence Agreement)" },
+            { label: "Google certification", value: "EDLA (Enterprise Device License Agreement)" },
             { label: "Google Play Store apps", value: "Yes (certified)" },
             { label: "Microsoft apps", value: "Yes (certified)" },
             { label: "Google cloud services", value: "Yes (certified)" },
@@ -268,12 +268,12 @@ export const impactLux2: LogitechProductData = {
             { label: "Sound channels", value: "2.2" },
             { label: "Amplifier power", value: "95W" },
             { label: "Super Wide Sound", value: "Yes" },
-            { label: "Microphone", value: "8-element line array, noise cancelling" },
+            { label: "Microphone", value: "8-element line array, noise canceling" },
             { label: "Sound pickup angle", value: "180°" },
             { label: "Sound pickup distance", value: "8m" },
             { label: "Frequency domain", value: "32kHz" },
             { label: "Audio out", value: "Yes" },
-            { label: "S/PDIF / fibre", value: "Yes" },
+            { label: "S/PDIF / fiber", value: "Yes" },
           ],
         },
         {
@@ -286,7 +286,7 @@ export const impactLux2: LogitechProductData = {
             { label: "Operating temperature", value: "0 to 40 °C" },
             { label: "Storage temperature", value: "−20 to 60 °C" },
             { label: "Humidity", value: "10% to 90% RH (operating and storage)" },
-            { label: "Altitude", value: "Below 5000 metres" },
+            { label: "Altitude", value: "Below 5000 meters" },
           ],
         },
       ],
@@ -327,7 +327,7 @@ export const impactLux2: LogitechProductData = {
             { label: "Screen mirroring", value: "CleverShare, free for the life of the screen, with touch-back" },
             { label: "Digital signage", value: "Embedded CleverLive" },
             { label: "Cloud accounts", value: "OneDrive, Google Drive, LYNX Cloud" },
-            { label: "User profiles", value: "Integrated personalised account profiles" },
+            { label: "User profiles", value: "Integrated personalized account profiles" },
             { label: "Room booking", value: "Embedded" },
             { label: "Alerts & announcements", value: "Yes" },
             {
@@ -339,7 +339,7 @@ export const impactLux2: LogitechProductData = {
               value: "Whiteboard, Annotate, Timer, Media Players, Browser, PDF Reader, Screen Record, Spinner, Voting, Maths Tools",
             },
             { label: "Updates", value: "Over-the-air" },
-            { label: "CleverMDM (remote management)", value: "One-year licence" },
+            { label: "CleverMDM (remote management)", value: "One-year license" },
           ],
         },
         {
@@ -383,7 +383,7 @@ export const impactLux2: LogitechProductData = {
       },
       {
         question: "Does the IMPACT Lux 2 have a microphone and camera?",
-        answer: "It has a built-in microphone, and a camera is available as an optional extra. The noise-cancelling microphone array picks up voices from up to 8 metres away, and a USB-C port on top of the display is provided for the camera.",
+        answer: "It has a built-in microphone, and a camera is available as an optional extra. The noise-canceling microphone array picks up voices from up to 8 meters away, and a USB-C port on top of the display is provided for the camera.",
       },
       {
         question: "Which Google and Microsoft apps can I use on the display?",
@@ -391,7 +391,7 @@ export const impactLux2: LogitechProductData = {
       },
       {
         question: "How many people can write on the screen at once?",
-        answer: "The screen supports up to 50 touch points at the same time. It comes with two Super Cool Stylus 2.0 pens that the display recognises separately, so two people can write with different pens at once. Palm rejection also ignores a hand resting on the screen.",
+        answer: "The screen supports up to 50 touch points at the same time. It comes with two Super Cool Stylus 2.0 pens that the display recognizes separately, so two people can write with different pens at once. Palm rejection also ignores a hand resting on the screen.",
       },
       {
         question: "What ports and wireless options does it have?",
@@ -415,7 +415,7 @@ export const impactLux2: LogitechProductData = {
       },
       {
         question: "How are the displays managed and kept secure?",
-        answer: "IT staff can manage the displays remotely with CleverMDM, which comes with a one-year licence. It lets them control, update and troubleshoot screens from anywhere. Software updates arrive over the air, and EDLA certification adds security features such as data encryption and remote lock or wipe.",
+        answer: "IT staff can manage the displays remotely with CleverMDM, which comes with a one-year license. It lets them control, update and troubleshoot screens from anywhere. Software updates arrive over the air, and EDLA certification adds security features such as data encryption and remote lock or wipe.",
       },
     ],
   },
@@ -460,4 +460,5 @@ export const impactLux2: LogitechProductData = {
     highlightLast: 5,
     text: "Send your details and GS IT will contact you about sizes, availability, installation and warranty cover.",
   }, ["65″", "75″", "86″"]),
+  footNote: ctFootNote,
 };
