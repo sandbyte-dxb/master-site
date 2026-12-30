@@ -18,7 +18,8 @@ export const newOfficeItSetupChecklist: BlogPostContent = {
   "card": {
     "src": "/assets/images/blog/new-office-it-setup-checklist/card.jpg",
     "width": 1016,
-    "height": 636
+    "height": 636,
+    "alt": "Bright open-plan office with rows of desks and monitors ready for a new office IT setup"
   },
   "listing": {
     "src": "/assets/images/blog/new-office-it-setup-checklist/listing.jpg",

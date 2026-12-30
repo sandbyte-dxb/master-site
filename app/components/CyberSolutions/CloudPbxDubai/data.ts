@@ -12,6 +12,7 @@ import { TrustedbyData as CLIENT_LOGOS } from "@/app/components/ItAmcDubai/data"
 const QUOTE = "#cloud-pbx-quote";
 // The SEO handoff links this page to the IP telephone page instead of ROUTES.ipPhone
 const IP_PHONE = "/ip-telephone-solutions-dubai";
+const TEAMS_DIRECT_ROUTING = "/microsoft-teams-direct-routing-dubai";
 const CALL = {
   text: contactData.phone,
   href: contactData.phoneHref,
@@ -781,8 +782,8 @@ export const cloudPbxDubai: CyberSolutionContent = {
                 },
               ],
               button: {
-                text: "Microsoft 365 solutions",
-                href: ROUTES.microsoft365,
+                text: "Teams Direct Routing in Dubai",
+                href: TEAMS_DIRECT_ROUTING,
               },
             },
           ],
@@ -1232,6 +1233,7 @@ export const cloudPbxDubai: CyberSolutionContent = {
           links: [
             { text: "Yeastar P-Series", href: ROUTES.yeastarPbx },
             { text: "Microsoft 365", href: ROUTES.microsoft365 },
+            { text: "Direct Routing", href: TEAMS_DIRECT_ROUTING },
           ],
         },
         {

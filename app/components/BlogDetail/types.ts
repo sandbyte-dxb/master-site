@@ -8,6 +8,7 @@ export interface BlogImage {
   src: string;
   width: number;
   height: number;
+  alt?: string; // what the photo shows; read by the /blogs listing (cards and featured article)
 }
 
 export interface BlogPostContent {

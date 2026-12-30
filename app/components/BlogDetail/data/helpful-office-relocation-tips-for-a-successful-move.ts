@@ -23,7 +23,8 @@ export const helpfulOfficeRelocationTipsForASuccessfulMove: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/helpful-office-relocation-tips-for-a-successful-move/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Mover wheeling a shrink-wrapped server rack marked fragile through an office lobby"
   },
   "dek": "How to move IT to a new office over a weekend with minimal disruption, covering inventory, lead times, the test plan and rollback.",
   "date": "2026-12-11",

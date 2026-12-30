@@ -23,7 +23,8 @@ export const reduceItEffortWithCentralizedDataBackup: BlogPostContent = {
   "listing": {
     "src": "/assets/images/blog/reduce-it-effort-with-centralized-data-backup/listing.jpg",
     "width": 493,
-    "height": 326
+    "height": 326,
+    "alt": "Four colleagues in business attire reviewing a laptop together"
   },
   "dek": "What to back up, where copies should live, how to prove restores work and who owns each part.",
   "date": "2026-12-11",

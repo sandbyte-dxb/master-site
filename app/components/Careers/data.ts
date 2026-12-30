@@ -1,19 +1,11 @@
 import { portfolioFormatted } from "@/app/components/common/data";
 
 // Fixed text for the careers pages. The jobs themselves come from the admin
-// Careers page (published jobs only), see app/lib/careers.ts.
+// Careers page (published jobs only), see app/lib/careers.ts. The SEO is in ./seo.ts.
 
 const IMG = "/assets/images/careers";
 
 export const CAREERS_EMAIL = "careers@gs-it.ae";
-
-export const seo = {
-  title: "Careers at GS IT | IT & AV Jobs in Dubai",
-  description:
-    "Join GS IT in Dubai. See current openings in IT and AV sales, engineering and delivery, and send us your CV.",
-  url: "https://www.gs-it.ae/careers",
-  image: `${IMG}/banner.jpeg`,
-};
 
 export const heroData = {
   tag: "Careers at GS IT",
@@ -32,7 +24,7 @@ export const openingsData = {
   heading: "Current openings at GS IT",
   highlightLast: 2,
   subhead:
-    "Browse our open positions by team. Open a role to read the full description and apply with your CV.",
+    "Browse our current openings. Open a role to read the full description and apply with your CV.",
   emptyText: "We have no openings right now, but we still read every CV we receive.",
 };
 
@@ -66,7 +58,7 @@ export const whyData = {
     },
   ],
   image: `${IMG}/team.jpeg`,
-  imageAlt: "Audience at a GS IT event",
+  imageAlt: "Rear view of an audience seated in a conference hall",
 };
 
 // Job detail page
