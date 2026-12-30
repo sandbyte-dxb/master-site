@@ -3,14 +3,6 @@ import { portfolioData } from "@/app/components/common/data";
 const IMG = "/assets/images/bose-professional-partner-dubai";
 const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  title: "Bose Professional Partner Dubai | Authorized Bose Reseller UAE | GS IT",
-  description:
-    "GS IT is an authorized Bose Professional (802 LABS) reseller and certified partner in Dubai. We design, install and support Bose Professional loudspeakers, amplifiers, ControlSpace processing and videobars across the UAE.",
-  // Share image: the page's mobile banner
-  image: `${IMG}/mob-banner.jpeg`,
-};
-
 export const bannerData = {
   badge: { label: "Authorized reseller, UAE", logo: `${IMG}/badge.webp`, alt: "Bose Professional" },
   tag: "Authorized Bose Professional Reseller",
@@ -19,9 +11,10 @@ export const bannerData = {
   description:
     "GS IT is an authorized Bose Professional (802 LABS) reseller and certified partner in the UAE. We design, install and support Bose Professional audio for offices, meeting rooms, hotels, restaurants, retail and venues. We size each space to the right system, let you hear it on site, and stay accountable after go-live.",
   backgroundImage: `${IMG}/banner.jpg`,
+  backgroundImageAlt: "Two black Bose Professional loudspeakers",
   mobbanner: `${IMG}/mob-banner.jpeg`,
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -246,7 +239,7 @@ export const whyData = {
     "A Bose Professional system depends on the network, the room, the meeting platform and the people using it. We support all four, so a fault has one owner.",
   data: [
     { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
-    { value: "10 min", title: "Critical remote response", text: "Remote response time on critical issues under our support agreements." },
+    { value: "0–10 min", title: "Remote response on all priorities", text: "Remote response time under our support agreements." },
     { value: `${portfolioData.employees}+`, title: "Specialists in-house", text: "Separate teams for AV installation, programming and network." },
   ],
 };
@@ -274,7 +267,7 @@ export const faqHeaderData = {
     {
       question: "Can you work with our existing Bose system?",
       answer:
-        "Yes. We audit existing Bose Professional installations, update firmware, reprogramme and retune zones, replace end-of-life units and extend the system to new spaces.",
+        "Yes. We audit existing Bose Professional installations, update firmware, reprogram and retune zones, replace end-of-life units and extend the system to new spaces.",
     },
     {
       question: "Is Bose Professional the same company as Bose?",
