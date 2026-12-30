@@ -152,6 +152,9 @@ interface BannerProps {
   // Phones, opt-in, with mobileImageHeight: zoom out. The photo keeps its full width at the top of that height, and its lower
   // edge fades into white; on wide phones, where it is taller than that height, it is cropped to it. Off by default.
   mobileImageFullWidth?: boolean;
+  // Wide phones (480–767px), opt-in, with mobileImageHeight: show the desktop photo (its right side) in place of the mobile one,
+  // so a tall mobile photo isn't cropped to a thin strip there. Off by default.
+  mobileWideUsesDesktop?: boolean;
   // Tablets (768–1279px), opt-in: button labels stay on one line and three stats sit in one row. Off by default.
   tabletOneLine?: boolean;
   // Tablets (768–1279px), opt-in: each button label stays on one line; a button that doesn't fit beside the other moves under it. Off by default.
@@ -309,6 +312,7 @@ export default function BannerMain({
   mobileImageFitBg,
   mobileImageZoomHeight,
   mobileImageFullWidth = false,
+  mobileWideUsesDesktop = false,
   tabletOneLine = false,
   tabletButtonsNoWrap = false,
 }: BannerProps) {
@@ -427,7 +431,7 @@ export default function BannerMain({
             sizes={mobileImageHeight && mobileImageZoomHeight ? `(max-width: 767px) ${mobileImageZoomHeight * 2}px, 1px` : "(max-width: 767px) 100vw, 1px"}
             quality={imageQuality}
             alt={(useMobbannerAlt ? bannerData.mobbannerAlt : undefined) ?? bannerData.backgroundImageAlt ?? ""}
-            className={`w-full rounded-t-2xl object-cover ${mobileImageRatio || mobileImageHeight ? "" : "min-h-[340px]"}`}
+            className={`w-full rounded-t-2xl object-cover ${mobileWideUsesDesktop && mobileImageHeight ? "min-[480px]:hidden" : ""} ${mobileImageRatio || mobileImageHeight ? "" : "min-h-[340px]"}`}
             style={
               mobileImageHeight
                 ? {
@@ -444,6 +448,18 @@ export default function BannerMain({
                 : undefined
             }
           />
+          {mobileWideUsesDesktop && mobileImageHeight && (
+            <Image
+              src={bannerData.backgroundImage}
+              width={1600}
+              height={686}
+              sizes="(max-width: 767px) 800px, 1px"
+              quality={imageQuality}
+              alt={bannerData.backgroundImageAlt ?? ""}
+              className="hidden w-full rounded-t-2xl object-cover object-right min-[480px]:block"
+              style={{ height: `${mobileImageHeight}px` }}
+            />
+          )}
 
           <div
             aria-hidden="true"

@@ -1,5 +1,6 @@
 
 
+import {  portfolioData } from "@/app/components/common/data";
 
 export const BannerFormItem = {
   tag: "Plan · Build · Integrate · Go-Live",
@@ -31,7 +32,7 @@ export const BannerFormItem = {
     },
   ],
   points: [
-    { value: "Since 2013", desc: "Operating in Dubai" },
+    { value: `${portfolioData.years}+ Years` },
     { value: "100+", desc: "Certified engineers" },
     { value: "SIRA-approved", desc: "CCTV in Dubai" },
     { value: "IT · AV · ELV", desc: "One project plan" },

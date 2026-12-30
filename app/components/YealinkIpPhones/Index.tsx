@@ -11,6 +11,7 @@ import { bannerData, waysData, catalogueData, rangeData, featuresData, procedure
 
 const Index = () => (
   <>
+ 
     <BannerMain bannerData={bannerData as FeatureItem} descstyle="max-w-[60ch]" desktopOverlay />
     <WaysCards data={waysData as WaysDataType} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <PhoneCatalogue data={catalogueData as PhoneCatalogueDataType} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />

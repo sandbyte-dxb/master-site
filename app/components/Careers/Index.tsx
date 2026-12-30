@@ -15,8 +15,10 @@ const Index = ({ careers }: { careers: PublicCareer[] }) => (
   <>
     {/* Hero: text on the left, team photo fading in from the right */}
     <section className="relative overflow-hidden rounded-2xl bg-white">
-      <div className="relative aspect-[16/10] w-full md:absolute md:inset-y-0 md:right-0 md:aspect-auto md:w-[62%]">
-        <Image src={heroData.image} alt={heroData.imageAlt} fill fetchPriority="high" sizes="(min-width: 768px) 62vw, 100vw" className="object-cover object-right" />
+      {/* Below 1024px: the tall photo, shown whole on phones (up to 540px tall). Desktop: the wide photo. */}
+      <div className="relative aspect-[1092/1308] max-h-[540px] w-full md:max-h-none md:absolute md:inset-y-0 md:right-0 md:aspect-auto md:w-[62%]">
+        <Image src={heroData.mobileImage} alt={heroData.imageAlt} fill fetchPriority="high" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 62vw, 1px" className="object-cover object-[center_15%] lg:hidden" />
+        <Image src={heroData.image} alt={heroData.imageAlt} fill fetchPriority="high" sizes="(min-width: 1024px) 62vw, 1px" className="hidden object-cover object-right lg:block" />
         <div className="absolute inset-0 bg-linear-to-t from-white via-white/10 to-transparent md:bg-linear-to-r md:from-white md:via-white/40 md:via-35% md:to-transparent md:to-70%" />
       </div>
       <div className="container relative">
