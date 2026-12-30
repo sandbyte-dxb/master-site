@@ -43,7 +43,7 @@ const certifications = Object.values(certs); // every certification in common/lo
 
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData} desktopOverlay />
+    <BannerMain bannerData={bannerData} desktopOverlay tabletOverlay mobileImageHeight={340} mobileImagePosition="center 95%" />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <Overview data={overviewData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
     <div id="walkthrough" className="scroll-mt-8">
@@ -63,7 +63,7 @@ const Index = () => (
     <RelatedServicesSection data={relatedServicesData}   variant={'defaultBorder'} subtitleClass=" lg:max-w-[40ch] 3xl:max-w-[53ch]"/>
     <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">
-      <FooterCtaWithForm data={ctaData} form={ctaData.form} descclass="max-w-[65ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]" />
+      <FooterCtaWithForm data={ctaData} form={ctaData.form} desktopOverlay descclass="md:max-w-[52ch] 2xl:max-w-[65ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[135.5px]" />
     </div>
   </>
 );

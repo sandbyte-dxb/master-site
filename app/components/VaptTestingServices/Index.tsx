@@ -25,7 +25,7 @@ const Index = () => {
 
   return (
     <>
-      <BannerMain bannerData={data.hero} sideFadeVariant="medium" sideFadeWide />
+      <BannerMain bannerData={data.hero} sideFadeVariant="medium" sideFadeWide tabletOverlay mobileImageHeight={340} mobileImagePosition="94% center" />
       <Overview data={overview} />
       <CardsSection data={risks} />
       <CardsSection data={services} />

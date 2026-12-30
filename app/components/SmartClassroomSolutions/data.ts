@@ -480,7 +480,7 @@ const faqHeaderData = {
 
 const ctaData: CtaData = {
   backgroundImage: "/assets/images/smartclassroom/ctabanner.jpeg",
-  mobbanner: "/assets/images/smartclassroom/ctabanner.jpeg",
+  mobbanner: "/assets/images/smartclassroom/mob-cta-full.webp",
   backgroundImageAlt: "Teacher holding a tablet and speaking to students working on laptops in front of a wall-mounted classroom display",
   tag: "Get in Touch",
   heading: "Planning New Classrooms \n or Upgrading Existing Ones?",

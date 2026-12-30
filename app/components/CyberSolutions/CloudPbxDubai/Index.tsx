@@ -11,7 +11,8 @@ import ChoicesSection from "../sections/ChoicesSection";
 // import QuoteSection from "../sections/QuoteSection";
 import ProblemsSection from "../sections/ProblemsSection";
 import TableSection from "../sections/TableSection";
-import ReviewsSection from "../sections/ReviewsSection";
+import Testimonials from "@/app/components/common/Testimonials";
+import { testimonialsData } from "@/app/components/common/data";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
 import { cloudPbxDubai as page } from "./data";
@@ -36,9 +37,9 @@ const Index = () => (
     <ProblemsSection s={section(page, 12, "problems")} /> {/* #cloud-pbx-use-cases */}
     <OverviewSection s={section(page, 13, "overview")} /> {/* #cloud-pbx-industries */}
     <TableSection s={section(page, 14, "table")} /> {/* #unified-communications-services */}
-    <ReviewsSection s={section(page, 15, "reviews")} /> {/* #client-reviews */}
-    <OverviewSection s={section(page, 16, "overview")} /> {/* #why-gs-it */}
-    <FaqBlock s={section(page, 17, "faq")} /> {/* #cloud-pbx-faq */}
+    <Testimonials data={testimonialsData.review} header={testimonialsData.Header} /> {/* the common client reviews, not in data.ts */}
+    <OverviewSection s={section(page, 15, "overview")} /> {/* #why-gs-it */}
+    <FaqBlock s={section(page, 16, "faq")} /> {/* #cloud-pbx-faq */}
     <Enquiry page={page} />
   </>
 );

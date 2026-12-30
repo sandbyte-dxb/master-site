@@ -50,7 +50,7 @@ export default function OfficeCabling() {
       <TechPartners headerData={cablingPartnersHeader} variant={"subtitle"} logo={logoData} />
       <RelatedServices data={data.relatedServices} loop={false} />
       <FaqSection {...data.faq} />
-      <ContactSection data={data.contact} mobileImageHeight={340} />
+      <ContactSection data={data.contact} desktopImageOnly />
     </>
   );
 }

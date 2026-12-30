@@ -10,34 +10,42 @@ export default function ContactSection({
   data,
   mobileImageHeight,
   mobileImagePosition,
+  mobileImageClass,
   tabletOverlay = false,
+  desktopImageOnly = false,
+  imageBlockOnTablet = false,
 }: {
   data: ContactSectionData;
   mobileImageHeight?: number; // phones, opt-in: photo height in px (e.g. 340); left off: 220px, 280px from 640px, as before
   mobileImagePosition?: string; // phones, opt-in: the part of the photo the crop keeps (CSS object-position), e.g. "center 35%"
+  mobileImageClass?: string; // phones, opt-in: extra classes on the photo, e.g. wider than the screen to leave out a faded left edge
   tabletOverlay?: boolean; // opt-in: extra white fade on tablets (768–1023px), where the copy runs full width over the photo; default off
+  desktopImageOnly?: boolean; // opt-in: no photo on phones and tablets (below 1024px), only the white section; default off
+  imageBlockOnTablet?: boolean; // opt-in: tablets (768–1023px) show the photo as a block above the copy, like phones, instead of behind it; default off
 }) {
   return (
     <section
       id="request"
       className="relative overflow-hidden rounded-2xl bg-white shadow-[0_2px_12px_rgba(0,0,0,0.06)]"
     >
-      <div
-        className={`relative md:hidden ${mobileImageHeight ? "" : "h-[220px] sm:h-[280px]"}`}
-        style={mobileImageHeight ? { height: `${mobileImageHeight}px` } : undefined}
-      >
-        <Image
-          src={data.mobileImage ?? data.image}
-          alt={data.imageAlt}
-          fill
-          sizes="100vw"
-          className={data.mobileImage ? "object-cover object-center" : "object-cover object-right"}
-          style={mobileImagePosition ? { objectPosition: mobileImagePosition } : undefined}
-        />
-        <div className="absolute inset-x-0 top-0 -bottom-2 bg-[linear-gradient(180deg,rgba(255,255,255,0)_35%,rgba(255,255,255,0.5)_62%,rgba(255,255,255,0.88)_82%,#fff_94%)]" />
-      </div>
+      {!desktopImageOnly && (
+        <div
+          className={`relative ${imageBlockOnTablet ? "lg:hidden" : "md:hidden"} ${mobileImageHeight ? "" : "h-[220px] sm:h-[280px]"}`}
+          style={mobileImageHeight ? { height: `${mobileImageHeight}px` } : undefined}
+        >
+          <Image
+            src={data.mobileImage ?? data.image}
+            alt={data.imageAlt}
+            fill
+            sizes="100vw"
+            className={`${data.mobileImage ? "object-cover object-center" : "object-cover object-right"}${mobileImageClass ? ` ${mobileImageClass}` : ""}`}
+            style={mobileImagePosition ? { objectPosition: mobileImagePosition } : undefined}
+          />
+          <div className="absolute inset-x-0 top-0 -bottom-2 bg-[linear-gradient(180deg,rgba(255,255,255,0)_35%,rgba(255,255,255,0.5)_62%,rgba(255,255,255,0.88)_82%,#fff_94%)]" />
+        </div>
+      )}
 
-      <div className="absolute inset-0 hidden md:block">
+      <div className={`absolute inset-0 hidden ${desktopImageOnly || imageBlockOnTablet ? "lg:block" : "md:block"}`}>
         <Image
           src={data.image}
           alt={data.imageAlt}

@@ -35,6 +35,7 @@ interface ctaProps {
   mobileImageRatio?: string; // phones: shape of the photo block above the text, cropped to fit (default "4/3")
   mobileImagePosition?: string; // phones: which part of the photo the crop keeps (default "center"), e.g. "top"
   mobileImageHeight?: number; // phones, opt-in: a fixed height in px for the photo block (e.g. 340), in place of mobileImageRatio
+  mobileImageMaxHeight?: number; // phones, opt-in, with mobileImageRatio: largest height in px (e.g. 440); wider phones crop the photo to it
   smoothMobileFade?: boolean; // phones, opt-in: a taller, gradual fade from the photo into the white text area (default: short fade)
   hideOverlay?: boolean; // from 768px: leave out the white gradient over the photo (default off)
   hideMobileFade?: boolean; // phones, opt-in: leave out the white fade at the bottom of the photo (default off)
@@ -46,14 +47,14 @@ interface ctaProps {
   mobileFadeRatio?: string;
 }
 
-export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, lightOverlay = false, stackPoints = false }: ctaProps) {
+export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, mobileImageMaxHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, lightOverlay = false, stackPoints = false }: ctaProps) {
   return (
     <section
       className="relative flex w-full flex-col overflow-hidden rounded-2xl bg-white md:min-h-[60dvh] md:flex-row md:items-center md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--cta-bg)] xl:min-h-[81.913dvh]"
       style={data.backgroundImageAlt ? undefined : ({ "--cta-bg": `url('${data.backgroundImage}')` } as CSSProperties)}
     >
       {/* Phones: the mobile photo as its own block at the top, cropped to fit, fading into the white text area below */}
-      <div className="relative w-full overflow-hidden rounded-t-2xl md:hidden" style={mobileImageHeight ? { height: `${mobileImageHeight}px` } : { aspectRatio: mobileImageRatio }}>
+      <div className="relative w-full overflow-hidden rounded-t-2xl md:hidden" style={mobileImageHeight ? { height: `${mobileImageHeight}px` } : { aspectRatio: mobileImageRatio, ...(mobileImageMaxHeight ? { maxHeight: `${mobileImageMaxHeight}px` } : {}) }}>
         <Image
           src={data.mobbanner}
           alt={data.backgroundImageAlt ?? ""}

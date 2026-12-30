@@ -32,6 +32,7 @@ export interface Btn {
 // heading: in place of title, a two-line section heading (h2) with the last words blue (IAM: "Still Sending MFA Codes by SMS?")
 export interface ProcData {
   image: Img;
+  imageClass?: string; // optional, extra classes on the photo, e.g. a lower height below 1024px; default none
   caption?: string;
   title?: string;
   titleAs?: "h2" | "h3" | "p"; // tag of the title (default h3); same look
@@ -61,6 +62,7 @@ export type Section =
       callout?: { strong?: string; text: string }; // strong: bold lead-in (IAM's callout is plain text)
       image: Img;
       centered?: boolean; // photo in a centred box at its own proportions instead of filling the column
+      imageBoxClass?: string; // optional, height of the photo box below 1024px, in place of the default 4:3 shape
       imageTop?: boolean; // anchor the cropped photo to its top edge (secure remote access)
     })
   // columns 4: four to a row from 1280px; iconLeft + tint: icon beside the text on tinted cards (IAM capabilities)

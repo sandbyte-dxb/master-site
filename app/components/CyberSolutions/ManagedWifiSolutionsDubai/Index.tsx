@@ -15,7 +15,7 @@ import { managedWifiSolutionsDubai as page } from "./data";
 // The head tags and JSON-LD are in ./seo.ts, printed by the route's page.tsx.
 const Index = () => (
   <>
-    <Hero page={page} />
+    <Hero page={page} mobileImageHeight={340} mobileImagePosition="70% 20%" />
     <LogosSection s={section(page, 0, "logos")} />
     <OverviewSection s={section(page, 1, "overview")} /> {/* #overview */}
     <GridSection s={section(page, 2, "grid")} /> {/* #wifi-challenges */}

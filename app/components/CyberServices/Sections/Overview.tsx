@@ -100,7 +100,7 @@ export default function Overview({ data }: { data: Data }) {
           className={`relative overflow-hidden rounded-2xl
   border border-[#efefef]
   shadow-[0_18px_40px_rgba(17,74,159,0.10)]
-  max-lg:aspect-[4/3]
+  ${data.imageBoxClass ?? "max-lg:aspect-[4/3]"}
   ${data.centered ? "lg:aspect-[4/3] lg:self-center" : "lg:min-h-[400px]"}
 `}
         >

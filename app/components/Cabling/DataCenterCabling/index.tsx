@@ -75,7 +75,7 @@ export default function DataCenterCabling() {
 
   return (
     <>
-      <BannerMain {...data.hero} />
+      <BannerMain {...data.hero} mobileImageHeight={340} mobileImagePosition="center 45%" />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <CablingOverview data={data.overview} id="what-we-install" columnOrder="column" />
       <PlanningSection data={data.planning} />

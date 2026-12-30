@@ -215,10 +215,6 @@ export const partnersHeaderData = {
  
  
 
-// Client reviews shown on this page, by name. The Raha International School review is left out (an audiovisual project).
-// Add a storage or NAS client's name here once their quote is approved.
-export const reviewNames = ["Likhitha Sudarsanan", "Sreejesh Sasikumar"];
-
 export const recomData = {
     backgroundImage: "/assets/images/nas-storage/ctabanner.jpeg",
     backgroundImageAlt: "IT engineer holding a tablet in a data center with server racks",

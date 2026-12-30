@@ -17,7 +17,7 @@ import { businessContinuityDisasterRecovery as page } from "./data";
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
 const Index = () => (
   <>
-    <Hero page={page} tabletFade buttonsOneLine pointsClass="xl:w-max xl:shrink-0 xl:not-last:mr-2 2xl:not-last:mr-7 3xl:not-last:mr-8" />
+    <Hero page={page} mobileImageHeight={340} tabletFade buttonsOneLine pointsClass="xl:w-max xl:shrink-0 xl:not-last:mr-2 2xl:not-last:mr-7 3xl:not-last:mr-8" />
     <DeliverSection s={section(page, 0, "deliver")} /> {/* #wwd */}
     <CompareSection s={section(page, 1, "compare")} /> {/* #compare */}
     <RisksSection s={section(page, 2, "risks")} /> {/* #problem */}

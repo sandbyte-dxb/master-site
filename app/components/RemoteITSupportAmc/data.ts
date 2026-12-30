@@ -6,7 +6,6 @@ import type { CallbackFormData } from "@/app/components/common/Banner/FooterCtaW
 import type { InfoTileGridData } from "@/app/components/common/Sections/InfoTileGrid";
 import type { CanCannotColumnsData } from "@/app/components/common/Sections/CanCannotColumns";
 import type { CtaBandData } from "@/app/components/common/Sections/CtaBand";
-import type { QuoteBandData } from "@/app/components/common/Sections/QuoteBand";
 import type { FactorTilesData } from "@/app/components/common/Sections/FactorTiles";
 import type { IconRoleItem } from "@/app/components/common/Sections/IconRoleGrid";
 import type { StepItem } from "@/app/components/ItAmcDubai/data";
@@ -384,19 +383,6 @@ export const teamData = {
       { id: "isc2", name: "ISC2 Certified in Cybersecurity", imageSrc: "/assets/images/itamc/certificates/Frame 5.svg" },
     ],
   },
-};
-
-// Client review
-export const reviewData: QuoteBandData = {
-  tag: "Client review",
-  heading: "What Clients Say\nAbout Our Support",
-  highlightLast: 3,
-  rating: 5,
-  source: "Google review",
-  quote:
-    "GS IT has been excellent in supporting our company. The supporting engineers have been very responsive, professional, and helpful. Their dedication and timely support have made a real positive impact on our operations. We truly appreciate their efforts and highly recommend their services.",
-  name: "Likhitha Sudarsanan",
-  role: "IT Administrator, Arab Expo",
 };
 
 // How we quote

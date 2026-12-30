@@ -9,7 +9,8 @@ import ChoicesSection from "../sections/ChoicesSection";
 import StepListSection from "../sections/StepListSection";
 import QuoteSection from "../sections/QuoteSection";
 import TableSection from "../sections/TableSection";
-import ReviewsSection from "../sections/ReviewsSection";
+import Testimonials from "@/app/components/common/Testimonials";
+import { testimonialsData } from "@/app/components/common/data";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
 import { callCenterBanner, callCenterSolutions as page } from "./data";
@@ -33,9 +34,9 @@ const Index = () => (
     <QuoteSection s={section(page, 10, "quote")} /> {/* #call-center-pricing */}
     <OverviewSection s={section(page, 11, "overview")} /> {/* #call-center-industries */}
     <TableSection s={section(page, 12, "table")} /> {/* #unified-communications-services */}
-    <ReviewsSection s={section(page, 13, "reviews")} /> {/* #client-reviews */}
-    <OverviewSection s={section(page, 14, "overview")} /> {/* #why-gs-it */}
-    <FaqBlock s={section(page, 15, "faq")} /> {/* #call-center-faq */}
+    <Testimonials data={testimonialsData.review} header={testimonialsData.Header} /> {/* the common client reviews, not in data.ts */}
+    <OverviewSection s={section(page, 13, "overview")} /> {/* #why-gs-it */}
+    <FaqBlock s={section(page, 14, "faq")} /> {/* #call-center-faq */}
     <Enquiry page={page} />
   </>
 );

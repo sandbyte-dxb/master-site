@@ -13,7 +13,7 @@ import WhatNASDelivers from '@/app/components/common/Boxgrid/GridGraySection';
 import HowWeWork from '@/app/components/common/Numbox/NumberBox';
 import StorageArchitecture from './section/RaidLevels';
 import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
-import { bannerData, recomData, faqHeaderData, RaidLevelsData, whychooseData, grayboxData, howweworkData, overviewData, servicesData, makingswichData, partnersHeaderData, partnerslogoData, reviewNames } from "./data";
+import { bannerData, recomData, faqHeaderData, RaidLevelsData, whychooseData, grayboxData, howweworkData, overviewData, servicesData, makingswichData, partnersHeaderData, partnerslogoData } from "./data";
 const Index = () => {
   return (
     <>
@@ -27,7 +27,7 @@ const Index = () => {
       <StorageComparison competitorData={makingswichData} variant={'subtitle'} subtitleClass="lmax-w-full" scenarioAsText />
       <WhyChooseUs data={whychooseData} variant={'subtitle'} subtitleClass='max-w-[140ch]' />
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} />
-      <Testimonials data={testimonialsData.review.filter((r) => reviewNames.includes(r.name))} header={testimonialsData.Header} />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <FooterCta data={recomData} descclass="max-w-[74ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
 

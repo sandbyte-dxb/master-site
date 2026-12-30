@@ -138,6 +138,7 @@ interface BannerProps {
   // Phones, opt-in: crop the mobile photo to this width/height (e.g. "4/3") so it takes less height;
   // mobileImagePosition picks the part kept (CSS object-position, e.g. "center 25%"). Left off: the photo at its own shape.
   mobileImageRatio?: string;
+  mobileImageMaxHeight?: number; // phones, opt-in, with mobileImageRatio: largest height in px (e.g. 440); wider phones crop the photo to it
   mobileImagePosition?: string;
   // Phones, opt-in: a fixed height in px for the mobile photo (e.g. 340), cropped to fill the width; mobileImagePosition
   // picks the part kept. Left off: the photo at its own shape (at least 340px tall), or mobileImageRatio when set.
@@ -302,6 +303,7 @@ export default function BannerMain({
   contentClass = "",
   art,
   mobileImageRatio,
+  mobileImageMaxHeight,
   mobileImagePosition = "center",
   mobileImageHeight,
   mobileImageFitBg,
@@ -438,7 +440,7 @@ export default function BannerMain({
                     ...(mobileImageFitBg ? { objectFit: "contain", backgroundColor: mobileImageFitBg } : {}),
                   }
                 : mobileImageRatio
-                ? { aspectRatio: mobileImageRatio, objectPosition: mobileImagePosition }
+                ? { aspectRatio: mobileImageRatio, objectPosition: mobileImagePosition, ...(mobileImageMaxHeight ? { maxHeight: `${mobileImageMaxHeight}px` } : {}) }
                 : undefined
             }
           />

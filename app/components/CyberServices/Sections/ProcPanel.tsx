@@ -18,7 +18,7 @@ export default function ProcPanel({ data, flush }: { data: ProcData; flush?: boo
           width={data.image.width}
           height={data.image.height}
           loading="lazy"
-          className="block min-h-[240px] w-full flex-1 object-cover"
+          className={`block min-h-[240px] w-full flex-1 object-cover${data.imageClass ? ` ${data.imageClass}` : ""}`}
         />
         {data.caption && <figcaption className="px-5 py-3.5 text-16 text-primary">{data.caption}</figcaption>}
       </figure>

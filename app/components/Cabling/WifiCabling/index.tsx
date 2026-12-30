@@ -29,6 +29,7 @@ export default function WifiCabling() {
         descriptionClassName="!font-normal !text-[18px] !leading-[1.444]"
         desktopOverlay
         mobileImageHeight={340}
+        mobileImagePosition="center 25%"
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <WifiIntro data={data.intro} />
