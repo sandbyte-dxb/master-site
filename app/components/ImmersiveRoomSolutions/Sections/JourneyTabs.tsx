@@ -1,7 +1,7 @@
 "use client";
 
 /* eslint-disable @next/next/no-img-element */
-import { useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import SectionHeader, {
   type SectionHeaderData,
 } from "@/app/components/common/Heading/SectionHeader";
@@ -36,7 +36,22 @@ export default function JourneyTabs({
 }: Props) {
   const uid = useId();
   const [active, setActive] = useState(0);
+  const listRef = useRef<HTMLDivElement>(null);
   const { steps } = data;
+
+  // Small screens: the tab row scrolls sideways so the chosen tab's full label is in view.
+  // Only the row moves, never the page; it does nothing when all the tabs fit.
+  useEffect(() => {
+    const list = listRef.current;
+    const tab = list?.children[active] as HTMLElement | undefined;
+    if (!list || !tab) return;
+    const l = list.getBoundingClientRect();
+    const t = tab.getBoundingClientRect();
+    list.scrollBy({
+      left: t.left + t.width / 2 - (l.left + l.width / 2),
+      behavior: "smooth",
+    });
+  }, [active]);
 
   if (!steps.length) return null;
 
@@ -54,7 +69,7 @@ export default function JourneyTabs({
 
         <div className="mt-52 grid items-start gap-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-12 3xl:grid-cols-[860px_1fr] 3xl:gap-[52px]">
           {/* Image: all steps stacked, only the active one visible */}
-          <div className="relative aspect-[860/575] w-full overflow-hidden bg-[#E9E9EC]">
+          <div className="relative aspect-[860/575] w-full md:max-lg:aspect-auto md:max-lg:h-[380px] overflow-hidden bg-[#E9E9EC] md:max-lg:bg-[#DAD9DF]">
             {steps.map((s, i) => (
               <img
                 key={s.label}
@@ -62,7 +77,7 @@ export default function JourneyTabs({
                 alt={s.alt}
                 loading={i === 0 ? "eager" : "lazy"}
                 aria-hidden={active !== i}
-                className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-500 ${
+                className={`absolute inset-0 h-full w-full object-cover md:max-lg:object-contain transition-opacity duration-500 ${
                   active === i ? "opacity-100" : "opacity-0"
                 }`}
               />
@@ -72,6 +87,7 @@ export default function JourneyTabs({
           {/* Tabs + content */}
           <div className="min-w-0">
             <div
+              ref={listRef}
               role="tablist"
               aria-label={data.heading.replace(/\n/g, " ")}
               className="scrollbar-hide flex w-fit max-w-full items-center gap-1 overflow-x-auto rounded-full bg-white p-1 shadow-[0_4px_20px_rgba(0,0,0,0.08)]"
@@ -94,7 +110,7 @@ export default function JourneyTabs({
                       if (e.key === "ArrowLeft")
                         setActive((active - 1 + steps.length) % steps.length);
                     }}
-                    className={`flex h-[54px] shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-4 text-18 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary md:px-6 ${
+                    className={`cursor-pointer flex h-[54px] shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-4 text-18 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary md:px-6 ${
                       isActive
                         ? "bg-[#E5E5E8] font-medium text-primary"
                         : "text-paragraph hover:text-primary"

@@ -59,7 +59,7 @@ export const bannerData: FeatureItem = {
   ],
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "Security & IT projects in Dubai" },
-    { value: "2025 Manual", desc: "Designs built to the current rules" },
+    { value: "SIRA Approved", desc: "Certified security system integrator" },
     { value: "Plan to NOC", desc: "One team, drawings to certificate" },
     { value: "SIRA AMC", desc: "Required maintenance from handover" },
   ],
