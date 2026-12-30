@@ -12,15 +12,7 @@ export const CONTACT_URL = "/contact-it-services-dubai";
 const card = (name: string) => `${AP_IMG}/${name}-card.webp`;
 const store = (slug: string) => `${AP_STORE}/${slug}`;
 
-export const seo = {
-  title: "Cisco Wireless Access Points in Dubai | GS IT",
-  description:
-    "Shop Cisco Catalyst and Meraki wireless access points in Dubai, from Wi-Fi 6 to Wi-Fi 7, indoor and outdoor, with site surveys and support.",
-  ogTitle: "Cisco Wi-Fi 6, 6E and Wi-Fi 7 Access Points in Dubai | GS IT",
-  ogDescription:
-    "Catalyst, Cisco Wireless and Meraki access points for offices, campuses and outdoor sites in the UAE, supplied, installed and supported by GS IT.",
-  image: MOB_BANNER, // Share image: the page's mobile banner
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: {
@@ -34,9 +26,10 @@ export const bannerData = {
   description:
     "Wi-Fi 7, Wi-Fi 6E and Wi-Fi 6 access points from Cisco Catalyst and Meraki, for offices, campuses, warehouses and outdoor spaces. GS IT surveys your site, supplies the right models, and installs and supports them.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "White Cisco wireless access point",
   mobbanner: MOB_BANNER,
   buttons: [
-    { text: "Explore access points", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore access points", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -248,7 +241,7 @@ export const procedureData = {
       text: "Access point models, placement, channel plan, PoE and licensing in one document.",
       highlight: true,
     },
-    { title: "Supply", text: "Genuine Cisco access points and licences with manufacturer warranty." },
+    { title: "Supply", text: "Genuine Cisco access points and licenses with manufacturer warranty." },
     { title: "Install and configure", text: "Mounting, cabling, SSIDs, security and testing, planned around your working hours." },
     { title: "Handover and support", text: "Coverage report, documentation, monitoring and ongoing support." },
   ],

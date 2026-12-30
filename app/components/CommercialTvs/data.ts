@@ -12,15 +12,7 @@ export const PAGE_PATH = "/store/commercial-tvs";
 export const HERO = `${IMG}/commercial-tvs-hero.webp`;
 export const MOB_BANNER = `${IMG}/commercial-tvs-mob-banner.jpeg`; // phones and the share image
 
-export const seo = {
-  title: "Commercial TVs in Dubai: Samsung, LG, Sony & More | GS IT",
-  description: `Commercial and hotel TVs in Dubai from Samsung, LG, Sony and Panasonic, supplied, mounted and configured by GS IT. ${portfolioData.years}+ years in the UAE. Get a quote.`,
-  ogTitle: "Commercial TVs in Dubai: Samsung, LG, Sony & More | GS IT",
-  ogDescription:
-    "Hotel and business TVs from Samsung, LG, Sony and Panasonic, supplied, mounted, configured and supported by GS IT across the UAE.",
-  image: MOB_BANNER, // share image = mobile banner (was HERO)
-  imageAlt: "Large wall-mounted commercial TV above the counter in a bright clothing store",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg-white", dark: false, href });
 
@@ -32,6 +24,7 @@ export const bannerData = {
   description:
     "Commercial TVs in Dubai only pay off when every room behaves the same way, every day. GS IT supplies hotel and business TVs from Samsung, LG, Sony and Panasonic across the UAE, then mounts, configures and supports them, so your guests get a familiar screen and your team gets one place to manage it.",
   backgroundImage: HERO,
+  backgroundImageAlt: "Commercial TV on the wall of a fashion store",
   mobbanner: MOB_BANNER, // own crop for phones (was the desktop hero)
   buttons: [
     {
@@ -40,11 +33,15 @@ export const bannerData = {
       bgButton: "bg-primary",
       dark: true,
       href: "#catalogue",
+      hideUrl: true,
     },
-    outline(
-      "Request a quote",
-      enq("commercial-tv", { src: "Hero: Request a quote" }),
-    ),
+    {
+      ...outline(
+        "Request a quote",
+        enq("commercial-tv", { src: "Hero: Request a quote" }),
+      ),
+      hideUrl: true,
+    },
   ],
   points: [
     { value: `${portfolioData.years}+ years`, desc: "In the UAE" },
@@ -131,7 +128,7 @@ const TVS: Tv[] = [
     title: "HQ60A QLED Hotel TV",
     sizes: [55, 65, 75],
     sizeLabel: '55" to 75"',
-    description: "QLED hotel TV with Quantum Dot colour for suites and premium rooms, managed through LYNK Cloud.",
+    description: "QLED hotel TV with Quantum Dot color for suites and premium rooms, managed through LYNK Cloud.",
     features: ["QLED 4K", "Tizen", "LYNK Cloud ready", "Tap View", "USB cloning"],
     image: `${IMG}/samsung/samsung-hq60a-front.webp`,
     alt: "Samsung HQ60A QLED Hotel TV front view",
@@ -346,7 +343,7 @@ export const compareData: TechMediumTableData = {
       brand: "LG",
       platform: "webOS, with Pro:Centric Cloud and Direct",
       controls: "Hotel mode, Google Cast and AirPlay",
-      fit: "Hotels standardised on Pro:Centric; humid or coastal sites (UM662H)",
+      fit: "Hotels standardized on Pro:Centric; humid or coastal sites (UM662H)",
     },
     {
       brand: "Sony",
@@ -384,7 +381,7 @@ export const procedureData = {
     { title: "IPTV and signal", text: "TVs connected to your IPTV or RF headend so live channels reach every room." },
     {
       title: "Ongoing support",
-      text: "An AV AMC with a 10-minute remote critical response for AMC clients, plus firmware and platform updates.",
+      text: "An AV AMC with a 0–10 minute remote response on all priorities for AMC clients, plus firmware and platform updates.",
     },
   ],
 };
@@ -420,7 +417,7 @@ export const faqHeaderData = {
     {
       question: "Does GS IT install and maintain commercial TVs in Dubai?",
       answer:
-        "Yes. GS IT supplies the TVs, surveys the rooms, handles mounting and cabling, and configures hotel mode, channel lists and the management platform. Once the TVs are live, an AV AMC keeps them maintained, with a 10-minute remote critical response for AMC clients.",
+        "Yes. GS IT supplies the TVs, surveys the rooms, handles mounting and cabling, and configures hotel mode, channel lists and the management platform. Once the TVs are live, an AV AMC keeps them maintained, with a 0–10 minute remote response on all priorities for AMC clients.",
     },
   ],
 };

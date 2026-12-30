@@ -1,7 +1,7 @@
 import type { FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
 import type { FeatureGridData } from "@/app/components/CiscoProduct/Sections/FeatureGrid";
 import { contactData, portfolioData } from "@/app/components/common/data";
-import { CT_IMG as IMG, CT_STORE as STORE, CT_CATEGORY } from "@/app/components/ClevertouchProduct/products/shared";
+import { CT_IMG as IMG, CT_STORE as STORE } from "@/app/components/ClevertouchProduct/products/shared";
 import type { TierRangeData } from "./Sections/TierRange";
 import type { DarkCtaData } from "@/app/components/common/Sections/DarkCta";
 
@@ -10,14 +10,8 @@ import type { DarkCtaData } from "@/app/components/common/Sections/DarkCta";
 
 export const CONTACT = "/contact-it-services-dubai";
 
-export const seo = {
-  url: CT_CATEGORY,
-  title: "Clevertouch Interactive Displays in Dubai & UAE | GS IT",
-  description:
-    "Clevertouch interactive displays in Dubai from GS IT, an Authorized Clevertouch Partner. Compare CORE, Pro Series 3, IMPACT Lux 2, Edge and more models.",
-  image: `${IMG}/presenter-writing-on-a-clevertouch-interactive-display-with.webp`,
-  imageAlt: "Presenter writing on a Clevertouch interactive display with a stylus",
-};
+// Visible content only: head tags and schema are in ./seo.ts
+const HERO = `${IMG}/presenter-writing-on-a-clevertouch-interactive-display-with.webp`;
 
 export const bannerData: BannerData = {
   crumbs: [{ label: "GS IT Store" }, { label: "Interactive Displays" }, { label: "Clevertouch" }],
@@ -26,10 +20,11 @@ export const bannerData: BannerData = {
   highlightLast: 6,
   description:
     "GS IT supplies and installs Clevertouch interactive displays in Dubai and across the UAE, with models for classrooms, meeting rooms and high-security sites.",
-  backgroundImage: seo.image,
+  backgroundImage: HERO,
+  backgroundImageAlt: "Man writing on a Clevertouch interactive display with collaboration apps around it",
   mobbanner: `${IMG}/mob-clevertouch-category-hero.webp`,
   buttons: [
-    { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range" },
+    { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: CONTACT },
   ],
   points: [
@@ -75,7 +70,7 @@ export const rangeData: TierRangeData = {
           image: `${IMG}/clevertouch-secure-interactive-display-front-view.webp`,
           alt: "Clevertouch SECURE interactive display, front view",
           specs: ["65, 75, 86 & 98 in"],
-          text: "Suits defence, finance and government sites, with USB ports locked and WiFi and Bluetooth off.",
+          text: "Suits defense, finance and government sites, with USB ports locked and WiFi and Bluetooth off.",
         },
       ],
     },
@@ -224,7 +219,7 @@ export const faqHeaderData = {
     {
       question: "What makes Clevertouch SECURE different?",
       answer:
-        "SECURE is designed for defence, finance, government and emergency services. Its USB ports are locked, local saving is blocked, and WiFi and Bluetooth are disabled. It keeps 50-point touch and dual stylus support for whiteboarding.",
+        "SECURE is designed for defense, finance, government and emergency services. Its USB ports are locked, local saving is blocked, and WiFi and Bluetooth are disabled. It keeps 50-point touch and dual stylus support for whiteboarding.",
     },
     {
       question: "What warranty do Clevertouch displays carry?",

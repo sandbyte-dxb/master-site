@@ -84,7 +84,7 @@ const shared = {
 export const quotePage: RequestPageData = {
   
   tag: "Yealink Gold Video Conferencing Partner",
-  heading: "Get a quote for {{Yealink products}}",
+  heading: "Get a Yealink Quote\n in Dubai",
   highlightLast: 2,
   description:
     "Choose a category, tick the products and quantities, and tell us how to reach you. We confirm everything before we send the quote.",
@@ -105,8 +105,8 @@ export const quotePage: RequestPageData = {
 export const demoPage: RequestPageData = {
    
   tag: "Yealink Gold Video Conferencing Partner",
-  heading: "Book a Yealink {{product demo}}",
-  highlightLast: 2,
+  heading: "Book a Yealink Product\n Demo in Dubai",
+  highlightLast: 3,
   description: "Choose a category and the products you want to see, then pick a date. We confirm the time before the demo.",
   contact,
   form: {

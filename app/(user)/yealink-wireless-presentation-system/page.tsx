@@ -1,37 +1,16 @@
-import type { Metadata } from "next";
-import Index from "../../components/YealinkWirelessPresentation/Index";
+import Index from "@/app/components/YealinkWirelessPresentation/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/YealinkWirelessPresentation/data";
+import { yealinkWirelessPresentationMetadata, yealinkWirelessPresentationJsonLd } from "@/app/components/YealinkWirelessPresentation/seo";
 
-export const metadata: Metadata = {
-  alternates: {
-    canonical: canonicalUrl("/yealink-wireless-presentation-system"),
-  },
-  title:
-    "Yealink Wireless Presentation System Dubai | RoomCast E2, WPP30, PA20 | GS IT",
-  description:
-    "Yealink wireless presentation in Dubai: RoomCast E2, WPP30 and PA20 presentation pods and the MB-Remote. Share up to four screens in 4K. Supplied and installed by GS IT.",
-};
+// Head tags and JSON-LD live in the page's SEO file (YealinkWirelessPresentation/seo.ts).
+export const metadata = yealinkWirelessPresentationMetadata;
 
-const page = async () => {
-  return (
+const page = () => (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd(
-            "/yealink-wireless-presentation-system",
-            faqHeaderData.faqData,
-          ),
-        }}
-      />
-      <PageSchema path="/yealink-wireless-presentation-system" />
-      <Index />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: yealinkWirelessPresentationJsonLd() }} />
+        <PageSchema path="/yealink-wireless-presentation-system" />
+        <Index />
     </>
-  );
-};
+);
 
 export default page;

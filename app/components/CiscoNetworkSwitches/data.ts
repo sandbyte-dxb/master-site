@@ -9,15 +9,7 @@ const MOB_BANNER = `${SWITCH_IMG}/cisco-network-switches-mob-banner.jpeg`;
 const CTA_BANNER = `${SWITCH_IMG}/cisco-network-switches-cta-banner.webp`;
 export const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  title: "Cisco Network Switches in Dubai | GS IT",
-  description:
-    "Shop Cisco Catalyst and Meraki network switches in Dubai, from small business to campus core, with PoE, stacking and cloud management.",
-  ogTitle: "Cisco Catalyst and Meraki Network Switches in Dubai | GS IT",
-  ogDescription:
-    "Cisco Catalyst 1200 to 9500 and Meraki MS130 and MS150 switches for businesses in the UAE, supplied, installed and supported by GS IT.",
-  image: MOB_BANNER, // Share image: the page's mobile banner
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: {
@@ -31,9 +23,10 @@ export const bannerData = {
   description:
     "Catalyst and Meraki switches for every part of your network, from an 8-port office switch to a campus core. GS IT supplies, configures and supports them, so the switch you buy fits the network you run.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Stack of Cisco network switches in different port sizes",
   mobbanner: MOB_BANNER,
   buttons: [
-    { text: "Explore switches", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore switches", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -54,7 +47,7 @@ export const waysData = {
       kicker: "Small offices",
       title: "Catalyst 1200 and 1300",
       text: "Managed switches for small and medium businesses, set up from a browser or the Cisco Business app.",
-      points: ["No licences to buy", "PoE+ for phones, cameras and Wi-Fi", "Stacking on Catalyst 1300 10G models"],
+      points: ["No licenses to buy", "PoE+ for phones, cameras and Wi-Fi", "Stacking on Catalyst 1300 10G models"],
     },
     {
       dark: true,
@@ -281,7 +274,7 @@ export const procedureData = {
   data: [
     { title: "Assessment", text: "Users, devices, PoE load, cabling and growth plans for each floor and site." },
     { title: "Design and proposal", text: "Switch models, stacking, uplinks, VLANs and licensing in one document.", highlight: true },
-    { title: "Supply", text: "Genuine Cisco switches and licences with manufacturer warranty." },
+    { title: "Supply", text: "Genuine Cisco switches and licenses with manufacturer warranty." },
     { title: "Deploy and configure", text: "Racking, configuration, migration and testing, planned around your working hours." },
     { title: "Handover and support", text: "Network documentation, monitoring and ongoing support." },
   ],
@@ -308,9 +301,9 @@ export const faqHeaderData = {
         "Cisco has stopped selling these models. Their replacements are the Meraki MS130, MS150 and Catalyst 9300-M, all listed above. We continue to support existing MS120, MS210 and MS350 networks and can plan a phased upgrade.",
     },
     {
-      question: "Do Cisco switches need a licence?",
+      question: "Do Cisco switches need a license?",
       answer:
-        "Catalyst 1200 and 1300 switches need no licence. Meraki switches need a Meraki licence to run on the dashboard. Catalyst 9000 switches are sold with a Cisco networking subscription. We size the right licence in the proposal.",
+        "Catalyst 1200 and 1300 switches need no license. Meraki switches need a Meraki license to run on the dashboard. Catalyst 9000 switches are sold with a Cisco networking subscription. We size the right license in the proposal.",
     },
     {
       question: "Can my switches power phones, cameras and Wi-Fi access points?",

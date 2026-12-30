@@ -6,14 +6,10 @@ import { CAREERS_EMAIL } from "@/app/components/Careers/data";
 
 export const PAGE_PATH = "/contact-it-services-dubai";
 
-export const seo = {
-  title: "Contact GS IT in Dubai | IT, AV & Security Services",
-  description:
-    `Contact GS IT in Dubai Silicon Oasis. Call ${contactData.phone} or send an enquiry, and a specialist for your network, AV or security project will call you back.`,
-};
+// Visible content only: head tags are in ./seo.ts
 
 export const intro = {
-  heading: "Contact Us",
+  heading: "Contact GS IT\n in Dubai", // two lines, each with the blue gradient
   text: "New office, a network that keeps dropping, or a system we already run for you: one message reaches the right GS IT team in Dubai, and a specialist calls you back.",
   phone: { label: "Phone", number: contactData.phone, href: contactData.phoneHref },
   emails: [

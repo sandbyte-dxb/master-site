@@ -15,26 +15,21 @@ const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg
 
 const BANNER = img("fortinet-endpoint-sase-hero.webp");
 
-export const seo = {
-  title: "Fortinet Endpoint Security, DLP and SASE in Dubai | GS IT",
-  description: "FortiClient, FortiEDR, FortiDLP and FortiSASE from GS IT, a Fortinet Authorized Partner in Dubai. Protect devices, data and remote users wherever they work.",
-  ogTitle: "Fortinet Endpoint Security, DLP and SASE | GS IT",
-  ogDescription: "Endpoint protection, EDR, data loss prevention and SASE from one Fortinet partner in Dubai.",
-  image: BANNER,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: { logo: "/assets/images/fortinet/fortinet-authorized-partner.jpg", alt: "Fortinet Authorized Partner", wide: true },
   crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Security" }, { label: "Fortinet" }, { label: "Endpoint, data and SASE" }],
   tag: "Fortinet Authorized Partner",
-  heading: "Endpoint, data and SASE\n security for work from anywhere",
-  highlightLast: 5,
+  heading: "Fortinet Endpoint Security & SASE\n in Dubai",
+  highlightLast: 2,
   description: "Your people work from home, client sites and the road, and your data lives on laptops and in SaaS apps. FortiClient, FortiEDR, FortiDLP and FortiSASE protect each device, each file and each connection, wherever it is. GS IT designs, deploys and supports them.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Fortinet endpoint security dashboard on a tablet",
   mobbanner: BANNER,
   buttons: [
-    { text: "Explore the products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#products" },
-    outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })),
+    { text: "Explore the products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#products", hideUrl: true },
+    { ...outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })), hideUrl: true },
   ],
   points: [
     { value: "4", desc: "products for devices, data and remote users" },
@@ -80,8 +75,8 @@ export const whyData: BentoData = {
 
 export const productsData: ProductCardsData = {
   tag: "The products",
-  heading: "Four products,\n one Security Fabric",
-  highlightLast: 3,
+  heading: "Fortinet Endpoint & SASE Products",
+  highlightLast: 2,
   subhead: "Start with the risk you need to close first. Each product works on its own and shares data with your FortiGate and the others.",
   data: [
     {
@@ -210,7 +205,7 @@ export const useCasesData: FeatureGridData = {
 
 export const howData = {
   tag: "How it fits together",
-  heading: "Four layers,\n one view of risk",
+  heading: "Layered Protection with One View of Risk",
   highlightLast: 4,
   subhead: "Each product protects a different layer. Together they share what they see, so one alert can trigger action everywhere.",
   data: [

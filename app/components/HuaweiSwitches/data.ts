@@ -12,25 +12,21 @@ const store = swHref;
 // Card images: the same generic photos the product pages use
 const img = (name: string) => `${SW_IMG}/${name}.webp`;
 
-export const seo = {
-  title: "Huawei CloudEngine Switches in Dubai | GS IT",
-  description: "Huawei CloudEngine access, multi-GE, aggregation, core, industrial and data center switches from GS IT in Dubai, with design, installation and support.",
-  image: "/assets/images/huawei/og/og-huawei-network-switches.jpg", // 1200 x 630 social card
-  imageAlt: "Huawei CloudEngine switches from desk to data center, GS IT",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: { label: "Huawei partner in Dubai", logo: "/assets/images/huawei/huawei-logo.svg", alt: "Huawei" },
   
   tag: "Huawei network switches",
-  heading: "Huawei CloudEngine switches\n from desk to data center",
+  heading: "Huawei CloudEngine Switches in Dubai\n from Desk to Data Center",
   highlightLast: 5,
   description: "Access, aggregation, core and data center switches from Huawei's current CloudEngine range, ready for Wi-Fi 7 and 10 Gbps campuses. GS IT sizes them to your site, installs them and supports them after go-live.",
   backgroundImage: "/assets/images/huawei/switches-hero-wide.webp",
+  backgroundImageAlt: "Stack of three Huawei CloudEngine network switches",
   mobbanner: "/assets/images/huawei/mob-switches-hero.webp",
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }) },
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }), hideUrl: true },
   ],
   points: [
     { value: "10G", desc: "multi-rate access ports" },
