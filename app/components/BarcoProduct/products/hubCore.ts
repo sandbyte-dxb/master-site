@@ -20,6 +20,7 @@ export const hubCoreData: BarcoProductData = {
     description:
       "Hub Core gives a small meeting room the essentials of a Microsoft Teams Room: one-tap meetings from the Control Panel and wireless 4K sharing with the 5th-gen ClickShare Button.",
     backgroundImage: `${CDN}/barco_hub_core.jpeg`,
+    backgroundImageAlt: "Barco ClickShare Hub Core with a ClickShare Button on a meeting table",
     mobbanner: `${CDN}/barco_hub_core_mob.jpeg`,
     buttons: [
       { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
@@ -41,10 +42,11 @@ export const hubCoreData: BarcoProductData = {
       { label: "Room type", value: "Small meeting rooms" },
       { label: "Buttons included", value: "1", sub: "ClickShare Button 5th gen" },
       { label: "Display output", value: "1 × HDMI", sub: "Up to 5120 × 2160 @30Hz" },
-      { label: "Platform", value: "Microsoft Teams Rooms", sub: "Built on MDEP; licence required" },
+      { label: "Platform", value: "Microsoft Teams Rooms", sub: "Built on MDEP; license required" },
     ],
     note: "See full specifications",
     noteHref: "#full-specs",
+    hideUrl: true,
   },
 
   featuresData: {
@@ -111,7 +113,7 @@ export const hubCoreData: BarcoProductData = {
           { label: "Model", value: ["ClickShare Hub Core"] },
           { label: "Meeting room type", value: ["Small meeting rooms"] },
           { label: "Operating system", value: ["Android (Microsoft Device Ecosystem Platform, MDEP)"] },
-          { label: "Microsoft Teams Rooms licence", value: ["Required"] },
+          { label: "Microsoft Teams Rooms license", value: ["Required"] },
           { label: "ClickShare Buttons", value: ["1 × ClickShare Button 5th generation"] },
           { label: "ClickShare App", value: ["Desktop"] },
           { label: "Management and reporting", value: ["XMS Cloud"] },
@@ -209,9 +211,9 @@ export const hubCoreData: BarcoProductData = {
           "Choose Hub Core for small rooms with one display. Hub Pro adds a second Button and a second display for medium rooms.",
       },
       {
-        question: "Do we need a Microsoft Teams Rooms licence?",
+        question: "Do we need a Microsoft Teams Rooms license?",
         answer:
-          "Yes. Barco lists a Microsoft Teams Rooms licence as a requirement for ClickShare Hub. We can include the licence in the proposal.",
+          "Yes. Barco lists a Microsoft Teams Rooms license as a requirement for ClickShare Hub. We can include the license in the proposal.",
       },
       {
         question: "Is the Control Panel included?",

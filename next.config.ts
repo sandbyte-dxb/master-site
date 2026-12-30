@@ -84,6 +84,8 @@ const nextConfig: NextConfig = {
         ["/synology-solutions", "/synology-partner-dubai"],
         // Old Veeam page replaced by the Veeam partner page (security partner pages handoff, approved 4 Dec 2026)
         ["/veeam-data-backup", "/veeam-partner-dubai"],
+        // Yealink CP900 page removed: goes to its replacement, the SP96
+        ["/store/yealink/speakerphone/cp900", "/store/yealink/speakerphone/sp96"],
         // Older IdeaHub models go to their current replacements
         ["/store/interactive-display/huawei/ideahub-es2-plus", "/store/interactive-display/huawei/ideahub-es3"],
         ["/store/interactive-display/huawei/ideahub-es2", "/store/interactive-display/huawei/ideahub-es3"],

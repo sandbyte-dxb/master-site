@@ -3,7 +3,8 @@ import type { BarcoProductData } from "../Index";
  import { portfolioData } from "@/app/components/common/data";
 import { compareData as conferenceCompare } from "@/app/components/BarcoClickShareConference/data";
 
-const CDN = "/assets/images/barco"; 
+const CDN = "/assets/images/barco";
+const DEMO_URL = "/barco-product-demo";
 
 export const cx50Data: BarcoProductData = {
   bannerData: {
@@ -19,9 +20,10 @@ export const cx50Data: BarcoProductData = {
     description:
       "The CX-50 Gen 2 is Barco's top ClickShare Conference model. It drives two displays, adds a wired room dock, and switches between an installed Teams or Zoom Room system and bring-your-own-meeting.",
     backgroundImage: `${CDN}/cx-50-banner.jpeg`,
+    backgroundImageAlt: "Hand pressing a Barco ClickShare CX-50 Button during a video meeting",
     mobbanner: `${CDN}/cx-50-mob-banner.jpeg`,
     buttons: [
-      { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: '' },
+      { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
       { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
     ],
     points: [
@@ -164,7 +166,7 @@ export const cx50Data: BarcoProductData = {
       "We bring a working unit and demo it on your laptops.",
       "You get a per-room proposal. Nothing is ordered until you agree.",
     ],
-    button: { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: '' },
+    button: { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
   },
 
   footNote: "Barco and ClickShare are trademarks of Barco NV.",

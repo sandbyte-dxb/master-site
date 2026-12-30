@@ -151,7 +151,6 @@ export const cp700: YealinkProductData = {
       { question: "What is the battery life of the CP700?", answer: "9 hours talk time and 230 days standby. A full charge takes 3 hours." },
       { question: "How does the CP700 connect?", answer: "By USB to a PC, or by Bluetooth 4.2 to a phone or tablet. The BT50 dongle for a PC is optional." },
       { question: "How much does the CP700 weigh?", answer: "220 g. It measures 120 mm across and 28 mm high." },
-      { question: "How is the CP700 different from the CP900?", answer: "The CP900 has six microphones, 2 m pickup, a 7 W speaker and 12 hours talk time. The CP700 is smaller and lighter." },
       {
         question: "Can I see the CP700 before buying?",
         answer: "Yes. GS IT is a Yealink Gold Video Conferencing Partner and brings demo units to your office. We order only after you approve the proposal.",
@@ -165,7 +164,6 @@ export const cp700: YealinkProductData = {
     subhead: "Other headsets and speakerphones in the Yealink range.",
     linkLabel: "View product",
     items: [
-      { title: "CP900", image: "/assets/images/yealink/speakerphones/cp900/gallery-1.webp", href: "/store/yealink/speakerphone/cp900" },
       { title: "SP92", image: "/assets/images/yealink/speakerphones/sp92/gallery-1.webp", href: "/store/yealink/speakerphone/sp92" },
       { title: "SP96", image: "/assets/images/yealink/speakerphones/sp96/gallery-1.webp", href: "/store/yealink/speakerphone/sp96" },
       { title: "YHS36 E2", image: "/assets/images/yealink/headsets/yhs36-e2/gallery-1.webp", href: "/store/yealink/headset/yhs36-e2" },
