@@ -30,11 +30,11 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
   slug: SLUG,
   hero: {
     crumbs: [{ label: "Home", href: "/" }, { label: "Cloud & AI", href: CLOUD_AI }, { label: "Web Hosting" }],
-    tag: "Business website hosting · Dubai & UAE",
+    tag: "Business website hosting · Dubai & UAE · Since 2013",
     heading: "Managed Web Hosting\nin Dubai",
     highlightLast: 2,
     description:
-      "Your website is often the first place a client meets your business. GS IT keeps it quick and protected with a managed web hosting service run by engineers who support companies from Dubai to Abu Dhabi and beyond.",
+      "GS IT provides managed web hosting for businesses across the UAE, covering setup, security, backups and ongoing support. Our engineers manage the technical side and help keep your website fast, protected and available to your customers.",
     buttons: [
       { text: "Get a hosting quote", href: FORM, outline: false, hideUrl: true },
       { text: "Compare hosting types", href: "#types", outline: true, hideUrl: true },
@@ -42,8 +42,8 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
     points: [
       { value: `${portfolioData.years}+ Years`, desc: "Delivering IT in the UAE" },
       { value: `${portfolioFormatted.clients}+`, desc: "UAE clients" },
-      { value: `${portfolioData.employees}+`, desc: "In-house specialists" },
-      { value: "Up to 24/7", desc: "Remote support, depending on your plan" },
+      { value: `${portfolioData.employees}+`, desc: "Experts across all domains" },
+      { value: "24/7", desc: "Remote support by plan" },
     ],
     image: {
       src: HERO,
@@ -51,6 +51,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       width: 1926,
       height: 817,
     },
+    mobbanner: `${IMG}/web-hosting-hero-mobile.jpg`, // phones: the right part of the same photo; also the share image
   },
   sections: [
     {
@@ -58,8 +59,8 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       type: "typeTabs",
       head: {
         tag: "Hosting types",
-        heading: "Match the Server\nto the Site",
-        highlightLast: 3,
+        heading: "Server Options\nFor Different Business Needs",
+        highlightLast: 4,
         subhead: "Our website hosting solutions vary in server resources, administrator access and monthly cost. Each type suits a different size of website, and both Windows and Linux environments are supported.",
       },
       label: "Hosting types",
@@ -92,25 +93,25 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         },
         {
           name: "Dedicated Servers",
-          hint: "A full machine",
+          hint: "Full physical server",
           title: "Dedicated Servers",
           text: "Dedicated servers are among our enterprise hosting solutions and reserve an entire physical machine for your business. No resources are shared with other customers, which gives consistent performance and full freedom over the configuration.",
           specs: [
-            { label: "Server control", text: "Complete hardware & software control" },
+            { label: "Server control", text: "Full software control & choice of hardware" },
             { label: "Growth path", text: "Add servers or upgrade hardware" },
             { label: "Good fit", text: "High-traffic stores & heavy workloads" },
-            { label: "Keep in mind", text: "Highest cost among hosting types" },
+            { label: "Keep in mind", text: "Usually costs more than shared or VPS" },
           ],
           art: "dedicated",
         },
         {
           name: "Cloud Hosting",
-          hint: "Scales with demand",
+          hint: "Flexible capacity",
           title: "Cloud Hosting",
           text: "Cloud hosting runs your site across a group of connected servers. Capacity can grow during busy periods and shrink when demand drops, with charges tied to the resources you use.",
           specs: [
             { label: "Server control", text: "Configurable, from managed to full access" },
-            { label: "Growth path", text: "Automatic scaling on demand" },
+            { label: "Growth path", text: "Automatic scaling where configured" },
             { label: "Good fit", text: "Online stores & seasonal traffic" },
             { label: "Keep in mind", text: "Usage-based bills need monitoring" },
           ],
@@ -120,7 +121,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       after: [
         {
           kind: "note",
-          text: { text: "Our team helps you pick the best web hosting platform for your traffic, and each type can be fully managed by GS IT." },
+          text: { text: "GS IT helps you pick the best web hosting platform for your traffic, and each type can be fully managed." },
         },
       ],
     },
@@ -128,18 +129,18 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       id: "included",
       type: "sideCards",
       head: {
-        tag: "What's included",
-        heading: "What Comes Standard\nWith Each Hosting Plan",
+        tag: "Hosting features",
+        heading: "Essentials That Support\nA Secure, Reliable Website",
         highlightLast: 4,
-        subhead: "These essentials are part of our web hosting services in the UAE.",
+        subhead: "Our web hosting services in the UAE bring together the security, backup and domain support a business website needs.",
       },
       items: [
-        { icon: I.lock, title: "Free SSL Certificates", text: "HTTPS encryption is installed at launch and renewed before it expires." },
+        { icon: I.lock, title: "Free SSL Certificates", text: "An SSL certificate is installed at launch and renewed before it expires." },
         { icon: I.globe, title: "Domain & DNS Control", text: "We manage DNS records and point your domain to the right server." },
-        { icon: I.database, title: "Automated Backups", text: "Site files and databases are copied on a schedule agreed with you." },
-        { icon: I.shield, title: "Firewall & DDoS Defense", text: "Hostile traffic is filtered out before it can reach your website." },
+        { icon: I.database, title: "Automated Backups", text: "Site files and databases follow a backup schedule agreed with you." },
+        { icon: I.shield, title: "Firewall & DDoS Defense", text: "Firewalls and DDoS protection filter hostile traffic aimed at your website." },
         { icon: I.panel, title: "Control Panel Access", text: "A web dashboard lets your team manage files, mailboxes and databases." },
-        { icon: I.mail, title: "Email on Your Domain", text: "Mailboxes carry your company name and match your website address." },
+        { icon: I.mail, title: "Email on Your Domain", text: "Mailboxes use your own domain, which gives clients a consistent address." },
       ],
     },
     {
@@ -147,21 +148,21 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       type: "factorRows",
       head: {
         tag: "Buyer checklist",
-        heading: "Choose With Clarity\nSize Hosting to Real Demand",
+        heading: "What to Consider\nWhen Choosing a Hosting Plan",
         highlightLast: 5,
         subhead:
           "Knowing how to choose a web hosting plan starts with your current traffic and the growth you expect. Our engineers review these factors with you before recommending a setup.",
       },
       items: [
-        { title: "Traffic & Peak Demand", text: "Sales events and marketing campaigns can multiply visits within a few hours.", fit: "Cloud hosting for sharp traffic swings" },
-        { title: "Purpose of the Website", text: "A company profile and a store that takes payments place very different loads on a server.", fit: "Shared for profiles, VPS or cloud for stores" },
-        { title: "Level of Server Control", text: "Custom applications often need specific software versions and administrator rights.", fit: "A VPS or a dedicated server" },
+        { title: "Traffic & Peak Demand", text: "Sales events and marketing campaigns can multiply visits within a few hours.", fit: "How high can your traffic peak?" },
+        { title: "Purpose of the Website", text: "A company profile and a store that takes payments place very different loads on a server.", fit: "What will visitors do on the site?" },
+        { title: "Level of Server Control", text: "Custom applications often need specific software versions and administrator rights.", fit: "Who needs administrator access?" },
         {
           title: "Data Location",
           text: "Regulated firms may need customer data kept local, which makes web hosting in Dubai a practical choice.",
-          fit: "Cloud regions inside the UAE",
+          fit: "Does your data need to stay in the UAE?",
         },
-        { title: "Budget & Billing Style", text: "Some finance teams want a fixed monthly figure, while others prefer paying for actual usage.", fit: "Fixed plans or pay-as-you-go" },
+        { title: "Budget & Billing Style", text: "Some finance teams want a fixed monthly figure, while others prefer paying for actual usage.", fit: "Do you prefer fixed or usage-based costs?" },
       ],
     },
     {
@@ -169,25 +170,25 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       type: "layers",
       head: {
         tag: "Security & availability",
-        heading: "Defenses at\nEvery Layer",
-        highlightLast: 2,
+        heading: "Website Protection\nAcross Network, Server & Data",
+        highlightLast: 5,
         subhead:
-          "Secure web hosting combines protection at the network edge, on the server and inside the application. We also plan recovery, because a well-defended site still needs a tested way back.",
+          "Secure web hosting can combine protection at the network edge, on the server and inside the application. A tested recovery plan supports these controls if something goes wrong.",
       },
       items: [
-        { tag: "Network edge", title: "Traffic Filtering", text: "Firewalls and DDoS mitigation stop hostile requests early.", depth: 1 },
+        { tag: "Network edge", title: "Traffic Filtering", text: "Firewalls and DDoS mitigation help filter hostile requests early.", depth: 1 },
         { tag: "Server", title: "Patching & Hardening", text: "Operating system updates follow a planned schedule.", depth: 2 },
-        { tag: "Application", title: "Web Application Firewall", text: "Attacks such as SQL injection are detected and blocked.", depth: 3 },
-        { tag: "Data", title: "Encryption & Isolation", text: "Data is encrypted at rest and backups are held elsewhere.", depth: 4 },
+        { tag: "Application", title: "Web Application Firewall", text: "Where needed, it filters common attacks such as SQL injection.", depth: 3 },
+        { tag: "Data", title: "Encryption & Isolation", text: "Data is encrypted at rest, with backup copies stored separately.", depth: 4 },
       ],
       dark: {
         title: "High Availability Design",
-        text: "For sites that cannot afford long outages, our enterprise hosting solutions spread servers across physically separate data center zones. A load balancer then directs visitors to a healthy server if one of them fails.",
+        text: "For sites that cannot afford long outages, our enterprise hosting solutions can spread servers across physically separate data center zones. A load balancer directs visitors to a healthy server if one of them fails.",
         zones: ["Zone 1", "Zone 2", "Zone 3"],
       },
       light: {
         title: "Restore Testing",
-        text: "A backup is only useful when it restores cleanly. We run a test restore at launch and repeat it on a schedule for clients under a GS IT AMC.",
+        text: "A backup is only useful when it restores cleanly. We run a test restore at launch and repeat it on a schedule as part of managed web hosting.",
       },
     },
     {
@@ -197,23 +198,23 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       columns: 5, // three to a row from 768px, five from 1280px
       head: {
         tag: "Migration support",
-        heading: "Change Providers\nWhile Your Site Stays Live",
-        highlightLast: 5,
-        subhead: "Changing your website hosting provider should not interrupt sales or inquiries. We test your site on the new server before switching any traffic.",
+        heading: "Change Hosting Providers\nWith Limited Disruption",
+        highlightLast: 3,
+        subhead: "When you change your website hosting provider, GS IT plans the move outside your busy hours and keeps your current site running until the new one is ready.",
       },
       items: [
         { number: "01", title: "Audit", description: "We record your site files, databases, email and DNS settings." },
         { number: "02", title: "Stage", description: "A full copy runs on the new server for your team to test." },
-        { number: "03", title: "Cut Over", description: "DNS records are switched during a low-traffic window." },
+        { number: "03", title: "Cut Over", description: "Our engineers switch DNS records during a low-traffic window." },
         { number: "04", title: "Verify", description: "We check forms and HTTPS while the old host stays active." },
-        { number: "05", title: "Maintain", description: "We monitor uptime and apply server updates as part of your hosting plan." },
+        { number: "05", title: "Maintain", description: "Managed hosting includes uptime monitoring and updates." },
       ],
       after: [
         {
           kind: "pair",
           items: [
-            { kind: "note", icon: I.sync, text: { text: "Mailboxes are moved with their messages, and the cut-over is timed to avoid lost email." } },
-            { kind: "note", icon: I.redirect, text: { text: "Existing page addresses are kept or redirected to protect the search visibility you have earned." } },
+            { kind: "note", icon: I.sync, text: { text: "If email is part of the move, mailboxes are transferred with their messages at a time that reduces missed email." } },
+            { kind: "note", icon: I.redirect, text: { text: "Existing page addresses are kept or redirected to help protect the search visibility you have earned." } },
           ],
         },
       ],
@@ -223,15 +224,15 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       type: "useCards",
       head: {
         tag: "Use cases",
-        heading: "Fit for Stores,\nPortals & More",
-        highlightLast: 3,
-        subhead: "The best web hosting in Dubai for your business depends on what the site needs to do.",
+        heading: "Hosting Suited To\nYour Type of Website",
+        highlightLast: 4,
+        subhead: "The best web hosting in Dubai for your business matches the way your website is used, including its traffic, features and access needs.",
       },
       items: [
         { title: "Corporate Websites", text: "Company profiles need dependable uptime and quick loading for visitors.", fit: "Shared or VPS" },
-        { title: "Online Stores", text: "Checkout pages need strong encryption and extra capacity during sales.", fit: "Cloud or dedicated" },
+        { title: "Online Stores", text: "Checkout pages need strong encryption and extra capacity during sales.", fit: "VPS or cloud" },
         { title: "Customer Portals & Web Apps", text: "Logins and dashboards rely on databases and developer access to the server.", fit: "VPS or cloud" },
-        { title: "Campaign & Event Sites", text: "Launch pages draw heavy traffic for a short time, then quiet down.", fit: "Cloud" },
+        { title: "Campaign & Event Sites", text: "Launch pages draw heavy traffic for a short time before visits settle.", fit: "Cloud" },
         { title: "Multi-Brand Groups", text: "Several brand websites can share one plan while keeping separate domains.", fit: "VPS or cloud" },
         { title: "Staff & Partner Sites", text: "Access can be limited to approved users or office networks.", fit: "VPS or cloud" },
       ],
@@ -241,13 +242,13 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       type: "ownerMatrix",
       head: {
         tag: "Shared responsibility",
-        heading: "Clear Ownership\nAfter Launch",
-        highlightLast: 2,
-        subhead: "Here is the usual split of tasks between your team and GS IT as your web hosting provider. The final scope is confirmed in your proposal.",
+        heading: "Clear Ownership\nFor Hosting & Website Tasks",
+        highlightLast: 5,
+        subhead: "Clear roles help avoid gaps between teams. As your web hosting provider, GS IT confirms the final scope in your proposal.",
       },
       aside: {
         title: "Typical Task Split",
-        text: "Your web agency or in-house team can keep working on the site while our engineers look after the hosting underneath it.",
+        text: "GS IT manages the hosting while your team or agency stays in charge of the website.",
         lead: "Leads the task",
         support: "Supports or approves",
       },
@@ -277,7 +278,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           icon: I.server,
           title: "Hosting Type & Server Size",
-          text: "Shared plans cost the least and dedicated servers the most. Server size then sets the price within each type.",
+          text: "Shared plans usually cost the least and dedicated servers the most, and server size affects each price.",
         },
         {
           icon: I.download,
@@ -292,14 +293,14 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           icon: I.licence,
           title: "Licenses & Add-Ons",
-          text: "Operating system licenses and extra IP addresses add to the bill. Existing licenses can sometimes be reused.",
+          text: "Windows licenses and extra IP addresses can add to the bill. Existing licenses can sometimes be reused.",
         },
       ],
       after: [
         {
           kind: "band",
-          title: "Send us your website address and typical monthly visitors.",
-          text: "We will return a clear web hosting cost estimate that reflects your traffic and preferred billing style.",
+          title: "Need a hosting cost estimate?",
+          text: "Share your website address and typical monthly visitors, and we will return a clear web hosting cost estimate.",
           buttons: [{ text: "Request a quote", href: FORM, hideUrl: true }],
         },
       ],
@@ -309,20 +310,20 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       type: "metricsAside",
       head: {
         tag: "Why GS IT",
-        heading: "Support From a Team\nThat Knows Your Environment",
+        heading: "Support from a Team\nThat Knows Your Environment",
         highlightLast: 4,
         subhead:
-          "GS IT has supported UAE businesses since 2013. As a web hosting company in Dubai that also manages networks, we can tell whether a slow site comes from the server, the code or the connection.",
+          "GS IT has supported UAE businesses since 2013. As a web hosting company in Dubai that also manages networks, we can check the server, the code and the connection when a site is slow.",
       },
       metrics: [
-        { value: `${portfolioData.employees}+`, text: "In-house specialists, including teams for cloud platforms, networking and cybersecurity." },
+        { value: `${portfolioData.employees}+`, text: "Experts across all domains, including cloud, networking and cybersecurity." },
         { value: `${portfolioFormatted.clients}+`, text: "Public and private sector clients supported across the Emirates." },
-        { value: "98%", text: "Client retention, earned through support that continues after launch." },
-        { value: "10 min", text: "Remote response on critical issues for clients with an AMC." },
+        { value: "98%", text: "Client retention, as businesses rely on GS IT for their changing needs." },
+        { value: "0–10 min", text: "Remote response on all priorities for managed hosting clients." },
       ],
       aside: {
-        title: "One Contact for the Whole Stack",
-        text: "Hosting, domains and email often depend on the same network and security setup. Working with a web hosting company that manages both shortens the path to a fix.",
+        title: "One Contact for Hosting & IT",
+        text: "Hosting, domains and email often depend on the same network and security setup. Working with a web hosting company that manages both helps resolve issues faster.",
         checks: ["Hosting & domains", "Business email & DNS", "Firewalls & backup"],
       },
     },
@@ -330,11 +331,10 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       id: "faq",
       type: "faq",
       head: {
-        tag: "FAQ",
-        heading: "Hosting Questions,\nAnswered",
-        highlightLast: 1,
+        tag: "FAQs",
+        heading: "Common Questions\nAbout Web Hosting",
+        highlightLast: 3,
         subhead: "",
-        contact: true,
       },
       left: 5,
       showAllOnMobile: true, // all 10 questions on phones, no "See All" button
@@ -347,18 +347,18 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           question: "How much does web hosting cost for a business?",
           answer:
-            "There is no single price, because the cost depends on your hosting type and the resources your website needs. After a short review of your site, we send a written quote with the monthly or annual amount. The quote also lists the services included, which makes budgeting easier.",
+            "There is no single price, because the cost depends on your hosting type and the resources your website needs. After a short review of your site, we send a written quote with the estimated monthly or annual cost. The quote also lists the services included, so you can compare options clearly.",
         },
         {
           question: "Can our website be hosted on servers located in the UAE?",
           answer:
-            "Yes, UAE web hosting is available through cloud regions inside the country, which keeps customer data local and shortens load times for visitors in the region. We confirm the region during setup and record it in your hosting documentation.",
+            "Yes, UAE web hosting is available through cloud regions inside the country. This can keep customer data local, provided backups and email are also set up in the UAE, and it shortens load times for visitors in the region. We confirm the region during setup and record it in your hosting documentation.",
           links: [{ text: "cloud regions", href: CLOUD_AI }],
         },
         {
           question: "Do you offer free web hosting?",
           answer:
-            "No, GS IT offers paid plans only. Free web hosting often limits storage, displays advertising or leaves you without help when something breaks. As a web hosting company in Dubai, we include SSL certificates and backups in each plan. Our team also stays available after launch whenever your site needs attention.",
+            "No, GS IT offers paid plans only. Free web hosting often limits storage, displays advertising or leaves you without help when something breaks. With managed hosting, GS IT sets up SSL certificates and backups and supports your site after launch.",
         },
         {
           question: "Does web hosting include business email?",
@@ -380,7 +380,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           question: "What happens if our website gets a sudden surge in visitors?",
           answer:
-            "On cloud hosting, your site can draw extra server capacity automatically while traffic is high and scale back once it settles. Fixed plans have set limits, and we can raise them ahead of a planned campaign. Our web hosting support team also receives alerts if a site starts slowing under load.",
+            "Cloud hosting can be set up to add server capacity automatically while traffic is high and scale back once it settles. Fixed plans have set limits, and we can raise them ahead of a planned campaign. Our web hosting support team also receives alerts if a site starts slowing under load.",
         },
         {
           question: "Does choosing a web hosting company in Dubai help search rankings?",
@@ -390,26 +390,26 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           question: "Do you offer an uptime guarantee?",
           answer:
-            "Yes, each proposal includes an uptime commitment that reflects how your hosting is designed. A single server carries more risk of downtime, while our enterprise hosting solutions spread critical sites across separate data center zones with load balancing. We explain what each design can achieve before you sign.",
+            "Yes, each proposal includes an uptime commitment that reflects how your hosting is designed. A single server carries more risk of downtime, while our enterprise hosting solutions can use a high availability design for critical sites. We explain what each design can achieve before you sign.",
         },
       ],
     },
   ],
   contact: {
     tag: "Next step",
-    heading: "Plan Your\nHosting Move",
+    heading: "Find the Right\nHosting Setup",
     text: "Tell us a little about your website, and we will recommend the right setup for web hosting in Dubai with an estimated monthly cost.",
     // Shown as numbered lines under the text: what to have ready
     steps: [
-      { title: "Website address & current host", text: "" },
-      { title: "Monthly visitors & busy periods", text: "" },
+      { title: "Website address and current host", text: "" },
+      { title: "Monthly visitors and busy periods", text: "" },
       { title: "Platform or code the site uses", text: "" },
-      { title: "Email & domain requirements", text: "" },
+      { title: "Email and domain requirements", text: "" },
     ],
     contacts: CONTACTS,
     formId: "hosting-enquiry",
-    formTitle: "Request a hosting assessment",
-    formSub: "A GS IT specialist will contact you to arrange it.",
+    formTitle: "Request a Hosting Quote",
+    formSub: "A GS IT specialist will contact you to confirm the details.",
     select: {
       name: "hosting_type",
       label: "Hosting type",
@@ -417,7 +417,8 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       options: ["Shared hosting", "VPS hosting", "Dedicated server", "Cloud hosting", "Not sure yet"],
     },
     fields: [{ name: "website", label: "Website address", type: "text", show: ["consultation"], placeholder: "https://" }],
+    messagePlaceholder: "Current host, monthly visitors, website platform and any email or domain needs",
     engineer: "hosting engineer",
-    submit: "Request assessment",
+    submit: "Submit request",
   },
 };

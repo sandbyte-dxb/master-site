@@ -60,7 +60,7 @@ export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="m
 
   return (
     <section
-      className={`w-full bg-cover  rounded-2xl relative  overflow-hidden ${(mobileImageHeight && imageAlt) || hideMobileImage ? "max-md:bg-white" : ""} ${isMobile ? (mobileFit ? "bg-top bg-white bg-no-repeat" : "bg-top") : "bg-right"} ${imageAlt ? "isolate" : ""}`}
+      className={`w-full bg-cover  rounded-2xl relative  overflow-hidden ${(mobileImageHeight && imageAlt) || hideMobileImage ? "max-md:bg-white" : ""} ${hideMobileImage ? "max-md:bg-none!" : ""} ${isMobile ? (mobileFit ? "bg-top bg-white bg-no-repeat" : "bg-top") : "bg-right"} ${imageAlt ? "isolate" : ""}`}
     style={imageAlt ? undefined : {
         backgroundImage: isMobile && hideMobileImage ? "none" : `url('${isMobile ? data.mobbanner : data.backgroundImage}')`,
         ...(isMobile && mobileFit ? { backgroundSize: "100% auto" } : {}),

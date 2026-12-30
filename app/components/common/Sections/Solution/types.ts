@@ -456,6 +456,7 @@ export interface CyberSolutionPage {
     narrowForm?: boolean; // optional: form card at most 542px wide, like the IT AMC page (BaaS)
     noImage?: boolean; // optional: photo layout on a plain white section, without the photo or its fade; default off
     steps?: { title: string; text: string }[];
+    stepChecks?: boolean; // optional (default off), navy layout: check marks in place of the step numbers
     stepsTitle?: string; // optional title above the steps (navy layout), e.g. "Helpful Details to Include:"
     companyLabel?: string; // optional label of the Company field, e.g. "School or organization"
     smallText?: string; // optional line beside the submit button, in place of "A GS IT {engineer} will review…"

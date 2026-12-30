@@ -7,6 +7,7 @@ import CardsSection from "../sections/CardsSection";
 import GridSection from "../sections/GridSection";
 import StepsSection from "../sections/StepsSection";
 import TableSection from "../sections/TableSection";
+import BlocksSection from "../sections/BlocksSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
 import { iotSolutionsDubai as page } from "./data";
@@ -30,7 +31,8 @@ const Index = async () => (
     <StepsSection s={section(page, 4, "steps")} /> {/* #approach */}
     <TableSection s={section(page, 5, "table")} /> {/* #before-after */}
     <CardsSection s={section(page, 6, "cards")} /> {/* #why */}
-    <FaqBlock s={section(page, 7, "faq")} /> {/* #faqs */}
+    <BlocksSection s={section(page, 7, "blocks")} /> {/* #related-services */}
+    <FaqBlock s={section(page, 8, "faq")} /> {/* #faqs */}
     <Enquiry page={page} />
   </>
 );

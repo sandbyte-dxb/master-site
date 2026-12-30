@@ -75,6 +75,7 @@ export interface EnquiryTabsData {
   ticksAfterSteps?: boolean; // plain layout: show the ticks in a row under the steps instead of above them
   need?: { title: string; text: string }; // optional "Helpful to have ready" block under the ticks (plain layout)
   companyLabel?: string; // optional label of the Company field (default "Company"), e.g. "School or organization"
+  stepChecks?: boolean; // optional (default off), dark navy layout: check marks in place of the step numbers
   stepsTitle?: string; // optional title above the steps (plain and dark navy layouts), e.g. "What happens next"
   contacts?: { text: string; href: string }[]; // optional phone / email links under the steps (background-photo layout)
   formSub?: string; // optional line under the form title

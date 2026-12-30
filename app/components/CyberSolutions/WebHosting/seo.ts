@@ -6,8 +6,8 @@ import { data as content } from "./data";
 
 // SEO for /web-hosting: meta, OG/Twitter and schema. The page content stays in ./data.ts;
 // app/(user)/web-hosting/page.tsx joins the two.
-// Share image, WebPage primaryImageOfPage and Service image come from the banner (bannerShareImage: no mobile banner,
-// so the desktop banner), and the FAQPage questions from the visible FAQ (solutionJsonLd).
+// Share image, WebPage primaryImageOfPage and Service image come from the banner (bannerShareImage: the
+// mobile banner), and the FAQPage questions from the visible FAQ (solutionJsonLd).
 const URL = `${CANONICAL_SITE}/web-hosting`;
 const TITLE = "Web Hosting in Dubai | Managed, Cloud & VPS Hosting | GS IT";
 const DESCRIPTION =

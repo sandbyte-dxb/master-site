@@ -4,9 +4,9 @@ import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import { serviceSchema, offersFrom } from "@/app/components/common/seo-schema/serviceSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
-import rawData from "./data.json";
+import rawData from "./data";
 
-// SEO for /room-acoustics-sound-masking-solutions: meta, OG/Twitter and JSON-LD. The page content is in ./data.json.
+// SEO for /room-acoustics-sound-masking-solutions: meta, OG/Twitter and JSON-LD. The page content is in ./data.ts.
 // The ProfessionalService block is printed site-wide by the shared layout; the Service points at it (businessRef).
 const PATH = "/room-acoustics-sound-masking-solutions";
 const URL = canonicalUrl(PATH);

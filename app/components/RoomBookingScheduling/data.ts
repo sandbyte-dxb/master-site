@@ -4,13 +4,13 @@ import { portfolioData } from "@/app/components/common/data";
 // Images: the page folder is public/assets/images/room-booking/ (see the file names below).
 
 export const bannerData = {
-  tag: "Room Booking & Scheduling Solutions",
-  heading: "Meeting Room \nBooking System for Businesses ",
-  highlightLast: 4,
+  tag: "Room Booking & Scheduling Solutions · Dubai & UAE",
+  heading: "Meeting Room Booking \nSystem in Dubai",
+  highlightLast: 3,
   description: "GS IT designs and installs meeting room schedulers that connect your meeting spaces to the calendar platform your organization already runs in the UAE. ",
   bannercta: "",
   backgroundImage: "/assets/images/room-booking/banner.jpeg",
-  mobbanner: "/assets/images/room-booking/banner.jpeg",
+  mobbanner: "/assets/images/room-booking/mob-banner.jpeg",
   backgroundImageAlt: "Room scheduling panel showing an available meeting room beside a glass-walled conference room",
   buttons: [
     {
@@ -22,7 +22,7 @@ export const bannerData = {
       dark: true,
     },
     {
-      text: "Book a consultation ",
+      text: "Book a site survey",
       href: "/contact-it-services-dubai",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
@@ -31,27 +31,27 @@ export const bannerData = {
   ],
   points: [
     {
-      value: `${portfolioData.years}+ Years`,
+      value: `${portfolioData.years}+ years`,
       desc: "Equipping meeting spaces across the UAE",
     },
     {
-      value: "Multi-Vendor",
+      value: "Multi-brand",
       desc: "Panels matched to your calendar platform",
     },
     {
-      value: "In-House Cabling",
-      desc: "Drops pulled by our own technicians",
+      value: "In-house",
+      desc: "Cabling by our own technicians",
     },
     {
-      value: "One Console",
-      desc: "The whole panel fleet can be managed centrally",
+      value: "Central",
+      desc: "Management for your room panels",
     },
   ],
 };
 
 export const overviewData = {
   tag: "Overview",
-  heading: "Total Control Over Your\nRoom Assets & Schedules ",
+  heading: "Clearer Control over \nYour Rooms & Schedules",
   highlightLast: 4,
   subhead: "A meeting room booking system turns each room into a bookable calendar resource and shows live availability on a panel at the door. It suits offices with shared meeting rooms, hot desks or hybrid teams that need fewer double bookings and clearer space-use data.",
   items: [
@@ -59,13 +59,13 @@ export const overviewData = {
       type: "card",
       icon: "CalendarCheck2",
       title: "Ghost Booking\nAuto-Release ",
-      description: "Automated system audits flag unused recurring holds, which allows dormant time slots to return to the active pool.",
+      description: "Rooms with no check-in are released after a set grace period, which makes them available for other teams to book.",
     },
     {
       type: "card",
       icon: "Users",
       title: "Multi-Vendor \nPanel Choices ",
-      description: "Match panels directly to specific rooms using a broad portfolio of supported hardware from various partners. \n",
+      description: "Choose from several panel brands, with each model matched to the room's size, wall type and calendar platform.",
     },
     {
       type: "image",
@@ -89,7 +89,7 @@ export const overviewData = {
       type: "card",
       icon: "ChartPie",
       title: "Actionable \nSpace Analytics",
-      description: "Configured during initial setup, usage reports offer your facilities teams clear insights into individual room trends. ",
+      description: "Usage reports show your facilities team which rooms are busy, underused or often booked but left empty.",
     },
   ],
 };
@@ -133,9 +133,9 @@ export const solutionsData = {
 
 export const platformsData = {
   tag: "INTEGRATION ",
-  heading: "Calendar Platforms the\nScheduling System Connects To ",
+  heading: "Platforms Your Room \nScheduling System Connects To",
   highlightLast: 4,
-  subhead: "Conference room management systems draw availability from your existing calendar tenant. Configuration happens inside that platform.",
+  subhead: "Conference room management systems draw availability from your existing calendar platform, and room setup happens inside it.",
   tablecolumn: [
     {
       key: "key1",
@@ -159,7 +159,7 @@ export const platformsData = {
     {
       key1: "Exchange Server on premises ",
       key2: "Room mailboxes reside on your local mail server ",
-      key3: "Standard panel functionality without dependence on cloud calendaring ",
+      key3: "Room status and booking on panels that support on-premises Exchange",
     },
     {
       key1: "Google Workspace ",
@@ -179,7 +179,7 @@ export const platformsData = {
   ],
   cta: {
     title: "Want to see how these panel integrations fit your current setup? ",
-    description: "We evaluate your existing infrastructure and provide hardware-neutral scheduling options built around your environment.",
+    description: "We review your existing setup and recommend scheduling panels that suit your rooms and calendar platform.",
     button: "Book a consultation",
     href: "/contact-it-services-dubai",
     background: "bg-[#F5F9FC]",
@@ -241,7 +241,7 @@ export const rolloutData = {
   tag: "Deployment Procedure",
   heading: "Structured Meeting \nRoom Scheduler Rollout",
   highlightLast: 3,
-  subhead: "Implementation proceeds through clear sequential stages with direct sign-offs at each delivery step.",
+  subhead: "GS IT plans the rollout around your working hours, and your team approves the design before installation begins.",
   data: [
     {
       number: "01",
@@ -256,7 +256,7 @@ export const rolloutData = {
     {
       number: "03",
       title: "System Design",
-      description: "After selecting display dimensions and mounts, we issue a clear costed proposal.",
+      description: "We select panel sizes and mounts and share a costed proposal for your approval.",
     },
     {
       number: "04",
@@ -266,7 +266,7 @@ export const rolloutData = {
     {
       number: "05",
       title: "Installation",
-      description: "Once technicians secure wall brackets, hardware cables link directly to switches.",
+      description: "Technicians fit the panels and connect each one to your network switch.",
     },
     {
       number: "06",
@@ -284,7 +284,7 @@ export const whyChooseUsData = {
   points: [
     {
       title: "Panels Matched to Platform",
-      description: "Panel models are chosen to work with your calendar platform, whether Microsoft 365, Google Workspace or Zoom Rooms.",
+      description: "Panels are chosen to work with Microsoft 365, Google Workspace or Zoom Rooms.",
     },
     {
       title: "Cabling Handled In-House",
@@ -292,11 +292,11 @@ export const whyChooseUsData = {
     },
     {
       title: "Clean Surface Finishing",
-      description: "Slim panels with concealed cabling give every door a neat, flush finish.",
+      description: "Slim panels and concealed cabling keep each doorway neat, whichever mount is used.",
     },
     {
       title: "Custom Display Interfaces",
-      description: "Touchscreen interfaces display corporate logos and preferred color themes.",
+      description: "Panels can show your logo and preferred colors where the platform allows it.",
     },
     {
       title: "Emirates-Wide Rollouts",
@@ -316,7 +316,7 @@ export const partnersHeaderData = {
   subhead: "",
 };
 
-// Partner logos match the approved list in FAQ 9 (Crestron, Logitech, Yealink, Onelan). The Onelan logo is not in the repo yet.
+// Partner logos match the approved list in FAQ 9 (Crestron, Logitech and Yealink).
 export const partnerslogoData = [
   {
     src: "/assets/images/room-booking/partner-yealink.svg",
@@ -332,20 +332,49 @@ export const partnerslogoData = [
   },
 ];
 
+export const relatedServicesData = {
+  tag: "Related Services",
+  heading: "Get More from \nYour Meeting Spaces",
+  highlightLast: 3,
+  subhead: "Easy booking is where a good meeting begins, and GS IT's specialist teams can help you improve the rest of the experience.",
+  data: [
+    {
+      title: "AV Control & Room Automation",
+      description: "Lights and displays that respond to bookings.",
+      href: "/av-control-room-automation",
+    },
+    {
+      title: "Digital Signage",
+      description: "Lobby screens for schedules and directions.",
+      href: "/digital-signage-solutions",
+    },
+    {
+      title: "Structured Cabling",
+      description: "Tested copper and fiber cabling for your offices.",
+      href: "/structured-cabling-company",
+    },
+    {
+      title: "Room Acoustics & Sound Masking",
+      description: "Better speech privacy in shared spaces.",
+      href: "/room-acoustics-sound-masking-solutions",
+    },
+  ],
+};
+
 export const recomData = {
   backgroundImage: "/assets/images/room-booking/cta-banner.jpeg",
-  mobbanner: "/assets/images/room-booking/cta-banner.jpeg",
-  tag: "",
-  heading: "Looking for a cleaner way to manage \nroom bookings? ",
-  highlightLast: 10,
+  mobbanner: "/assets/images/room-booking/cta-mob.jpeg",
+  tag: "Get Started",
+  heading: "Looking for a Simpler Way to \nManage Room Bookings?",
+  highlightLast: 3,
   description: "Our team aligns physical touchscreens and calendar platforms to deliver clear availability across your entire office. ",
   cta: "Book a consultation",
   ctaHref: "/contact-it-services-dubai",
   points: [
-    "No-Obligation Site Walkthrough ",
-    "Room-by-Room Panel Sizing ",
-    "Calendar Integration Handled ",
-    "Admin Training at Handover ",
+    "No-obligation site survey",
+    "Room-by-room panel sizing",
+    "Calendar integration handled",
+    "Admin training at handover",
   ],
 };
 
@@ -356,28 +385,28 @@ export const faqHeaderData = {
   faqData: [
     {
       question: "Can we keep our existing meeting room calendars when panels are installed?",
-      answer: "Yes, installing a conference room scheduling display keeps your existing calendar platform as the primary record. Rooms map as bookable resources inside your current tenant without rebuilding schedules. Staff continue reserving spaces using their familiar calendar client while the hardware reflects updates in real time.",
+      answer: "Yes, installing a conference room scheduling display keeps your existing calendar platform as the primary record. Rooms map as bookable resources inside your current tenant without rebuilding schedules. Staff continue reserving spaces using their familiar calendar client, and the panels update automatically.",
     },
     {
       question: "How long does a rollout across twenty meeting rooms usually take?",
-      answer: "Deploying a meeting room booking system across twenty rooms typically takes two to three weeks after hardware arrives. Initial surveys and calendar configuration take a few days, followed by floor-by-floor hardware setup to minimize disruption. Regional projects, such as a meeting room scheduling solution in Dubai, may require extra time for network cabling.",
+      answer: "Deploying a meeting room booking system across twenty rooms typically takes two to three weeks after hardware arrives. The site survey is completed before ordering, and panels are then installed floor by floor to minimize disruption. A meeting room scheduling solution in Dubai may need extra time where new network cabling is required.",
       links: [{ text: "network cabling", href: "/structured-cabling-company" }],
     },
     {
       question: "Do the panels still work if the internet connection drops?",
-      answer: "Yes, a digital meeting room booking system continues displaying the last synced schedule during network drops. On-screen room status stays visible, and new bookings sync once connectivity returns. Offline behavior depends on the panel model, which we confirm during the design phase. Local calendar deployments maintain sync paths internally, helping an office meeting room booking system run smoothly during internet outages.",
+      answer: "In most cases, yes. Many panels of a digital meeting room booking system keep showing the last synced schedule, and new bookings sync once the connection returns. Offline behavior depends on the panel model, which we confirm during the design phase. Local calendar deployments maintain sync paths internally, helping an office meeting room booking system run smoothly during internet outages.",
     },
     {
       question: "Can we restrict who is allowed to book certain rooms?",
-      answer: "Yes, access controls are configured individually for every conference room reservation system. Executive boardrooms can require named access or approval steps, while standard spaces remain open to all staff. Permission rules reside in your primary calendar service, so restrictions apply equally to desktop tools and the meeting room scheduler at the door.",
+      answer: "Yes, access controls are configured individually for every conference room reservation system. Executive boardrooms can require named access or approval steps, while standard spaces remain open to all staff. Permission rules are set in your calendar service, and walk-up booking on the meeting room scheduler at the door can be limited or turned off where the panel supports it.",
     },
     {
       question: "Do the room panels support Arabic display?",
-      answer: "Yes, select models within a conference room booking system offer full Arabic interface support. Language availability depends on hardware firmware, which we verify during the design phase. Room names pull directly from your calendar entries in their original script, and we confirm language options for the chosen panel model before deployment.",
+      answer: "Arabic is available on some setups, depending on the panel and the scheduling app it runs. We confirm language options for the chosen panel model during the design phase. Room names appear in the script used in your calendar entries.",
     },
     {
       question: "What happens when someone books a room and does not turn up?",
-      answer: "Unused spaces automatically release after a set grace period. Requiring check-in on the meeting room booking management system frees unconfirmed reservations back into the availability pool. Integrating occupancy sensors provides additional verification by tracking physical presence, with grace periods tailored during initial setup.",
+      answer: "Unused spaces automatically release after a set grace period. Requiring check-in on the meeting room booking management system frees unconfirmed reservations back into the availability pool. Occupancy sensors can add another check by detecting whether anyone is in the room, and the grace period is set during initial setup.",
     },
     {
       question: "Do we need a power socket at each meeting room door?",
@@ -385,11 +414,11 @@ export const faqHeaderData = {
     },
     {
       question: "Can desks be booked through the same platform as meeting rooms?",
-      answer: "Yes, multi-resource software allows desk booking alongside a meeting room scheduling system. Staff view desk availability and room schedules through an online meeting room booking system interface or mobile app. Expanding the platform to cover parking spots or shared amenities requires no separate management tools.",
+      answer: "Yes, multi-resource software allows desk booking alongside a meeting room scheduling system. Staff view desk availability and room schedules through an online meeting room booking system interface or mobile app. Some platforms also cover parking spots or shared amenities, which we confirm during the design phase.",
     },
     {
       question: "Which manufacturers does GS IT supply for room scheduling hardware?",
-      answer: "We supply hardware from Crestron, Logitech, Yealink, and Onelan. Hardware selection matches your calendar platform and room dimensions, as panel features and mounting formats vary. Operating across multiple vendor partnerships ensures your meeting room management system uses certified devices suited to your physical space.",
+      answer: "We supply hardware from Crestron, Logitech and Yealink. Hardware selection matches your calendar platform and room dimensions, as panel features and mounting formats vary. Working with several vendors helps us match your meeting room management system to your space with certified devices.",
     },
     {
       question: "What happens once the installation is complete?",

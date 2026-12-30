@@ -13,12 +13,6 @@ import type { FeatureItem as BannerData } from "@/app/components/common/Banner/B
 const QUOTE = "#call-center-quote";
 // The SEO handoff links this page to the IP telephone page instead of ROUTES.ipPhone
 const IP_PHONE = "/ip-telephone-solutions-dubai";
-const CALL = {
-  text: contactData.phone,
-  href: contactData.phoneHref,
-  outline: true,
-  icon: "Phone",
-};
 
 export const callCenterSolutions: CyberSolutionContent = {
   slug: "call-center-solutions",
@@ -70,90 +64,59 @@ export const callCenterSolutions: CyberSolutionContent = {
         heading: "Call Center Services,\nDesign to Support",
         highlightLast: 3,
         subhead:
-          "We size the platform to your call volume and channels, connect it to the systems you already run and stay on as your operation grows.",
+          "GS IT matches the platform to your call volume, connects it with the systems you already use and supports your team as it grows.",
       },
       columns: 3,
       items: [
         {
-          icon: "Search",
-          title: "Requirements review",
-          description:
-            "Call volumes, channels, agent numbers and the systems agents use, mapped before anything is ordered.",
-        },
-        {
           icon: "Layers",
-          title: "Platform & licensing",
+          title: "Platform & Licensing",
           description:
-            "Platform and edition matched to your agents, channels and budget, with licenses supplied by GS IT.",
+            "The right platform and licenses for your agents, channels and budget.",
         },
         {
           icon: "Route",
-          title: "Routing & queue design",
+          title: "Routing & Queue Design",
           description:
-            "Queues, skills, menus, opening hours and overflow designed around the service levels you set.",
+            "Queues, menus and opening hours planned to help shorten waiting times.",
         },
         {
           icon: "Plug",
-          title: "CRM & helpdesk integration",
+          title: "CRM & Helpdesk Integration",
           description:
-            "Caller details on screen and interactions logged in your CRM, ERP or helpdesk, where the platform supports it.",
+            "Customer details appear on screen, giving agents context for better service.",
         },
         {
           icon: "ArrowRightLeft",
-          title: "SIP trunks & numbers",
+          title: "Phone Lines & Network Readiness",
           description:
-            "Trunks, numbers and any number porting coordinated with your licensed telecom operator.",
+            "Phone lines, internet and backup checked to support clear calls at peak times.",
         },
         {
           icon: "Headset",
-          title: "Agent headsets & desks",
+          title: "Agent Headsets & Desks",
           description:
-            "Headsets, IP phones and softphone apps supplied, set up and tested for every agent.",
-        },
-        {
-          icon: "Server",
-          title: "Network readiness",
-          description:
-            "Voice priority (QoS), switching and internet backup checked, so calls stay clear at peak times.",
-        },
-        {
-          icon: "FileText",
-          title: "Training & handover",
-          description:
-            "Agent, supervisor and admin training, so your team can change queues and greetings itself.",
+            "Headsets, IP phones and calling apps set up, tested and ready for agents.",
         },
         {
           icon: "MonitorCog",
-          title: "Support & AMC",
+          title: "Call Center Support & AMC",
           description:
-            "Tuning, software updates and troubleshooting after go-live, within your support or AMC scope.",
+            "Continued help with updates, queue changes and faults under an AMC.",
         },
       ],
       after: [
         {
-          kind: "pair",
-          items: [
-            {
-              kind: "note",
-              icon: "Users",
-              title: "Who does what",
-              text: {
-                text: "GS IT designs, supplies, installs, integrates and supports the platform. Your licensed telecom operator provides the SIP trunk and numbers. After handover, your team owns day-to-day queue rules and agent schedules, with GS IT on hand for changes.",
-              },
-            },
-            {
-              kind: "note",
-              icon: "Phone",
-              title: "Need an office phone system instead?",
-              text: {
-                text: "For a cloud-hosted business phone system, see Cloud PBX. For an on-site phone system, IP phones and cabling, see IP phone solutions.",
-                links: [
-                  { text: "Cloud PBX", href: ROUTES.cloudPbx },
-                  { text: "IP phone solutions", href: IP_PHONE },
-                ],
-              },
-            },
-          ],
+          kind: "note",
+          icon: "Phone",
+          title: "Need an office phone system instead?",
+          text: {
+            text: "For a cloud-hosted business phone system, see Cloud PBX. For IP phones with an on-premises or cloud-hosted phone system, see IP phone solutions.",
+            links: [
+              { text: "Cloud PBX", href: ROUTES.cloudPbx },
+              { text: "IP phone solutions", href: IP_PHONE },
+            ],
+          },
         },
       ],
     },
@@ -165,12 +128,12 @@ export const callCenterSolutions: CyberSolutionContent = {
         heading: "From First Ring\nto the Right Agent",
         highlightLast: 4,
         subhead:
-          "Follow one customer contact through the platform. Each rule along the way is set up by GS IT to match how your team works.",
+          "See how calls and messages reach the right agent through the menus, queues and routing rules that GS IT configures for your team.",
       },
       items: [
         {
           title: "The customer calls or sends a message",
-          text: "A call arrives on your UAE number over a SIP trunk from your licensed telecom operator. A chat or messaging conversation arrives through the channels connected to the platform. Both enter the same routing rules.",
+          text: "Customers can reach you by phone, chat or messaging, and all contacts follow the same routing rules. Your licensed telecom operator provides the phone line.",
           receive: {
             label: "GS IT sets up",
             text: "SIP trunk, number mapping & messaging channel connections",
@@ -178,7 +141,7 @@ export const callCenterSolutions: CyberSolutionContent = {
         },
         {
           title: "Self-service handles simple requests",
-          text: "A voice menu or, where licensed, an AI voice agent answers common questions, collects an account or booking number and offers a callback instead of a wait. Anything it cannot resolve passes to an agent.",
+          text: "A voice menu or licensed AI agent answers common questions and can offer a callback, while requests that need more help pass to an agent.",
           receive: {
             label: "GS IT sets up",
             text: "Menus, languages, self-service flows & callback options",
@@ -186,7 +149,7 @@ export const callCenterSolutions: CyberSolutionContent = {
         },
         {
           title: "Routing picks the right agent",
-          text: "Automatic call distribution (ACD) places the customer in a queue and sends the contact to the next suitable agent, by skill, language, priority or how long agents have been idle.",
+          text: "Customers join a queue and are connected to a suitable agent based on skill, language or priority.",
           receive: {
             label: "GS IT sets up",
             text: "Queues, agent skills, priorities & overflow between teams",
@@ -194,7 +157,7 @@ export const callCenterSolutions: CyberSolutionContent = {
         },
         {
           title: "The agent sees the full history",
-          text: "The caller’s record opens on screen from your CRM or helpdesk, with earlier calls and messages, so the customer does not repeat themselves. Agent assist can add live transcription and suggested replies where licensed.",
+          text: "With CRM integration, the customer’s record opens on screen with earlier calls and messages, which saves customers from repeating themselves.",
           receive: {
             label: "GS IT sets up",
             text: "Agent workspace, CRM screen pop & interaction logging",
@@ -202,7 +165,7 @@ export const callCenterSolutions: CyberSolutionContent = {
         },
         {
           title: "Supervisors watch, coach & report",
-          text: "A live wallboard shows queue length, wait times and agent status. Supervisors can listen, whisper or join a call, review recordings and schedule reports on service levels and agent performance.",
+          text: "Supervisors can follow queues live, support agents during calls and use scheduled reports to improve service.",
           receive: {
             label: "GS IT sets up",
             text: "Wallboard, recording rules & scheduled reports",
@@ -213,8 +176,8 @@ export const callCenterSolutions: CyberSolutionContent = {
         {
           kind: "band",
           title: "Planning a new contact center or replacing an old one?",
-          text: "Tell us how many agents you have, the channels customers use and where calls should go today. We’ll map it to a platform design before anything is ordered.",
-          buttons: [{ text: "Discuss Your Contact Center", href: QUOTE, hideUrl: true }, CALL],
+          text: "GS IT can plan the queues, channels and routing rules that suit your team size and working hours.",
+          buttons: [{ text: "Discuss Your Contact Center", href: QUOTE, hideUrl: true }],
         },
       ],
     },
@@ -223,8 +186,8 @@ export const callCenterSolutions: CyberSolutionContent = {
       type: "grid",
       head: {
         tag: "Core capabilities",
-        heading: "The Features\nThat Make the Difference",
-        highlightLast: 4,
+        heading: "Call Center Features\nYour Team Can Rely On",
+        highlightLast: 5,
         subhead:
           "Most contact center platforms include the core routing and reporting tools. Others depend on the edition, plan or add-on you choose.",
       },
@@ -232,86 +195,65 @@ export const callCenterSolutions: CyberSolutionContent = {
       items: [
         {
           icon: "Route",
-          title: "Automatic call distribution",
+          title: "Smart Call Routing",
           description:
-            "Shares incoming calls fairly across available agents, so no one sits idle while customers wait.",
-          badge: { text: "Usually included", tone: "green" },
-        },
-        {
-          icon: "Users",
-          title: "Skills-based routing",
-          description:
-            "Matches each contact to an agent by language, product or priority, which cuts transfers.",
+            "Customers reach an agent with the right language or product knowledge.",
           badge: { text: "Depends on platform & edition" },
         },
         {
           icon: "Grid3x3",
-          title: "Voice menus & self-service",
+          title: "Voice Menus & Self-Service",
           description:
-            "Bilingual menus route callers and answer routine questions, such as opening hours or order status.",
+            "Bilingual menus answer routine questions and direct callers to the right team.",
           badge: { text: "Usually included", tone: "green" },
         },
         {
           icon: "PhoneOutgoing",
-          title: "Queue callback",
+          title: "Queue Callback",
           description:
-            "Callers keep their place in the queue and get a call back instead of waiting on hold.",
+            "Customers can request a return call and avoid waiting on hold.",
           badge: { text: "Depends on platform & edition" },
         },
         {
           icon: "MessageSquareText",
-          title: "Omnichannel messaging",
+          title: "Omnichannel Messaging",
           description:
-            "WhatsApp, SMS, website chat and email handled in the same workspace as calls.",
+            "WhatsApp, SMS, website chat and email managed alongside calls in one place.",
           badge: { text: "Plan or add-on", tone: "blue" },
         },
         {
           icon: "MonitorCog",
-          title: "Custom agent dashboards",
+          title: "Agent Workspace & CRM",
           description:
-            "Customer details, queue status and call controls on one screen for each agent.",
+            "Customer details, call controls and past interactions appear on one screen.",
           badge: { text: "Depends on platform & edition" },
         },
         {
-          icon: "Plug",
-          title: "Contact management & CRM",
-          description:
-            "Screen pop, click-to-call and automatic logging in supported CRM and helpdesk systems.",
-          badge: { text: "Depends on platform & plan" },
-        },
-        {
           icon: "CircleDot",
-          title: "Call recording",
+          title: "Call Recording",
           description:
-            "Record selected queues or all calls for training and dispute checks, with retention set to your policy.",
+            "Recorded calls support agent training and help settle customer disputes.",
           badge: { text: "Plan or add-on", tone: "blue" },
         },
         {
           icon: "ChartColumn",
-          title: "Wallboard & live monitoring",
+          title: "Live Monitoring & Coaching",
           description:
-            "Queue length, longest wait and agent status shown live for supervisors and team screens.",
-          badge: { text: "Depends on platform & edition" },
-        },
-        {
-          icon: "Headset",
-          title: "Listen, whisper & barge",
-          description:
-            "Supervisors listen to live calls, coach an agent privately or join the call when needed.",
+            "Supervisors follow queues live and can support agents during calls.",
           badge: { text: "Depends on platform & edition" },
         },
         {
           icon: "FileText",
-          title: "Reports & analytics",
+          title: "Reports & Analytics",
           description:
-            "Service levels, abandoned calls, handle time and agent performance, viewed live or scheduled.",
+            "Clear figures on wait times and missed calls help managers plan changes.",
           badge: { text: "Usually included", tone: "green" },
         },
         {
           icon: "Phone",
-          title: "Outbound & click-to-call",
+          title: "Outbound & Click-to-Call",
           description:
-            "Agents dial from the CRM or a call list for follow-ups, renewals and campaigns.",
+            "Agents can dial from the CRM for follow-ups, renewals and campaigns.",
           badge: { text: "Depends on platform & edition" },
         },
       ],
@@ -341,10 +283,10 @@ export const callCenterSolutions: CyberSolutionContent = {
         {
           variant: "light",
           icon: "Sparkles",
-          title: "Speech-to-speech AI agents",
+          title: "AI Voice Agents",
           dim: "",
           text: [
-            "Natural voice conversations that handle common requests, going beyond fixed menus.",
+            "AI answers common requests at any hour and passes others to your team.",
           ],
           list: [
             "Order status, bookings & FAQs",
@@ -355,10 +297,10 @@ export const callCenterSolutions: CyberSolutionContent = {
         {
           variant: "light",
           icon: "Headset",
-          title: "Live agent copilot",
+          title: "Live Agent Copilot",
           dim: "",
           text: [
-            "On-screen transcription, sentiment flags and suggested responses as the conversation happens.",
+            "On-screen suggestions and transcripts help agents respond with confidence.",
           ],
           list: [
             "Live transcription",
@@ -369,10 +311,10 @@ export const callCenterSolutions: CyberSolutionContent = {
         {
           variant: "light",
           icon: "Fingerprint",
-          title: "Fraud & identity verification",
+          title: "Fraud & Identity Verification",
           dim: "",
           text: [
-            "Voice biometrics and anomaly detection help flag suspicious callers before they reach an agent.",
+            "Voice checks help flag suspicious callers before they reach an agent.",
           ],
           list: [
             "Voiceprint checks for enrolled callers",
@@ -383,10 +325,10 @@ export const callCenterSolutions: CyberSolutionContent = {
         {
           variant: "light",
           icon: "ChartColumn",
-          title: "Quality & workforce planning",
+          title: "Quality & Workforce Planning",
           dim: "",
           text: [
-            "AI quality scoring across interactions, and forecasts that match staffing to real demand.",
+            "Quality scores and forecasts help managers coach agents and plan shifts.",
           ],
           list: [
             "QA scoring beyond manual sampling",
@@ -395,27 +337,41 @@ export const callCenterSolutions: CyberSolutionContent = {
           ],
         },
       ],
-      after: [
+    },
+    {
+      id: "call-center-rollout",
+      type: "steps",
+      head: {
+        tag: "How we deliver it",
+        heading: "From Discovery\nto Go-Live",
+        highlightLast: 2,
+        subhead:
+          "Your current system stays in use until the new platform is built, tested with real calls and approved by you.",
+      },
+      items: [
         {
-          kind: "pair",
-          items: [
-            {
-              kind: "note",
-              icon: "Info",
-              title: "What AI depends on",
-              text: {
-                text: "Each feature depends on the platform, edition, add-on license and configuration you choose, and some run as cloud services. Voice biometrics needs callers to enroll, and your own policies set how voice data is stored.",
-              },
-            },
-            {
-              kind: "note",
-              icon: "Users",
-              title: "AI alongside your agents",
-              text: {
-                text: "AI agents take routine requests and hand anything complex to a person with the conversation so far. You decide which requests are automated and when a customer reaches an agent.",
-              },
-            },
-          ],
+          number: "01",
+          title: "Review & Planning",
+          description:
+            "GS IT reviews your call volumes, channels and existing systems, along with recent call reports.",
+        },
+        {
+          number: "02",
+          title: "Design & Quotation",
+          description:
+            "You receive a routing plan, a platform recommendation and an itemized quote to approve.",
+        },
+        {
+          number: "03",
+          title: "Setup & Integration",
+          description:
+            "Our engineers configure queues, menus and channels, and connect your CRM or helpdesk.",
+        },
+        {
+          number: "04",
+          title: "Pilot & Training",
+          description:
+            "A small group of agents tests the system with real calls, and your team receives training.",
         },
       ],
     },
@@ -424,10 +380,10 @@ export const callCenterSolutions: CyberSolutionContent = {
       type: "blocks",
       head: {
         tag: "Benefits",
-        heading: "Faster Service.\nClearer Oversight.",
+        heading: "Faster Service,\nClearer Oversight",
         highlightLast: 2,
         subhead:
-          "The right platform keeps service quick and consistent, and gives supervisors a clear view of every queue.",
+          "The right platform helps keep service quick and consistent, and gives supervisors a clear view of each queue.",
       },
       after: [
         {
@@ -438,24 +394,24 @@ export const callCenterSolutions: CyberSolutionContent = {
               kicker: "What changes",
               icon: "Clock",
               dark: true,
-              title: "Lower handle time",
+              title: "Lower Handle Time",
               description:
-                "Caller details on screen and AI assist, where licensed, cut the time agents spend searching for information mid-call.",
+                "Customer information on screen reduces the time agents spend searching during each call.",
             },
             {
-              title: "Higher first-contact resolution",
+              title: "Higher First-Contact Resolution",
               description:
-                "Customers reach an agent with the right skills first time, so fewer calls are transferred or repeated.",
+                "Customers reach a skilled agent sooner, helping reduce transfers and repeat calls for your team.",
             },
             {
-              title: "Fewer lost customers",
+              title: "Fewer Lost Customers",
               description:
-                "Callback and overflow rules keep callers from hanging up in a long queue at peak times.",
+                "Callback and overflow options help customers get through at busy times without a long wait.",
             },
             {
-              title: "Growth without replacement",
+              title: "Growth Without Replacement",
               description:
-                "Add agents, channels or AI capacity by license as you grow, on the same platform.",
+                "Add agents and channels as your business grows, while your team keeps the same platform.",
             },
           ],
         },
@@ -469,7 +425,7 @@ export const callCenterSolutions: CyberSolutionContent = {
         heading: "Business Phone System\nvs Contact Center Platform",
         highlightLast: 4,
         subhead:
-          "A phone system shares calls between colleagues. A contact center platform manages customers waiting, agents working and the results.",
+          "A phone system shares calls between colleagues, while a contact center platform also manages queues, agents and service performance.",
       },
       after: [
         {
@@ -497,7 +453,7 @@ export const callCenterSolutions: CyberSolutionContent = {
               {
                 label: "While customers wait",
                 values: [
-                  { text: "Ringing, then voicemail" },
+                  { text: "Simple queues or voicemail" },
                   {
                     text: "Announcements, queue position & callback where supported",
                   },
@@ -529,7 +485,7 @@ export const callCenterSolutions: CyberSolutionContent = {
               {
                 label: "Reporting",
                 values: [
-                  { text: "Basic call history" },
+                  { text: "Call history & basic reports" },
                   {
                     text: "Service levels, abandoned calls & agent performance",
                   },
@@ -538,7 +494,7 @@ export const callCenterSolutions: CyberSolutionContent = {
               {
                 label: "AI features",
                 values: [
-                  { text: "Rarely available" },
+                  { text: "Available on some systems" },
                   {
                     text: "AI agents, agent assist & QA scoring on supported platforms",
                   },
@@ -554,203 +510,7 @@ export const callCenterSolutions: CyberSolutionContent = {
             ],
           },
         },
-        {
-          kind: "pair",
-          items: [
-            {
-              kind: "note",
-              icon: "Info",
-              title: "Call center or contact center?",
-              text: {
-                text: "A call center handles customers by phone. A contact center adds chat, messaging, email and social channels on the same platform, with shared routing and reporting. Most teams start with voice and add channels later.",
-              },
-            },
-            {
-              kind: "note",
-              icon: "Server",
-              title: "Already have a phone system?",
-              text: {
-                text: "Many platforms add contact center features to an existing system. See Cloud PBX for hosted phone systems and IP phone solutions for on-site systems.",
-                links: [
-                  { text: "Cloud PBX", href: ROUTES.cloudPbx },
-                  { text: "IP phone solutions", href: IP_PHONE },
-                ],
-              },
-            },
-          ],
-        },
       ],
-    },
-    {
-      id: "call-center-deployment",
-      type: "choices",
-      head: {
-        tag: "Deployment options",
-        heading: "Cloud, On-Premises\nor Hybrid",
-        highlightLast: 2,
-        subhead:
-          "The right model depends on your existing phone system, where agents work, your IT setup and your budget.",
-      },
-      columns: 3,
-      groups: [
-        {
-          items: [
-            {
-              icon: "Cloud",
-              badge: "Most teams",
-              title: "Cloud contact center",
-              text: {
-                text: "The platform provider hosts and updates the system. Agents work from browser or desktop apps in the office or at home.",
-              },
-              rows: [
-                {
-                  label: "Choose this when",
-                  checks: [
-                    "Agents work across sites or remotely",
-                    "You want to go live without new servers",
-                    "Seats and channels change through the year",
-                  ],
-                },
-              ],
-            },
-            {
-              icon: "Server",
-              title: "On-premises",
-              text: {
-                text: "The contact center runs on servers or an appliance in your building, usually alongside an on-site IP PBX.",
-              },
-              rows: [
-                {
-                  label: "Choose this when",
-                  checks: [
-                    "You have a recent on-site PBX investment",
-                    "Recordings and data must stay on your premises",
-                    "Your agent numbers are stable",
-                  ],
-                },
-              ],
-            },
-            {
-              icon: "Layers",
-              title: "Hybrid",
-              text: {
-                text: "Keep on-site telephony and add cloud channels, AI or reporting, or run the platform in your own Microsoft Azure subscription.",
-              },
-              rows: [
-                {
-                  label: "Choose this when",
-                  checks: [
-                    "You want to keep your current PBX",
-                    "You are moving to the cloud in stages",
-                    "You need custom integrations",
-                  ],
-                },
-              ],
-            },
-          ],
-        },
-      ],
-      after: [
-        {
-          kind: "pair",
-          items: [
-            {
-              kind: "note",
-              icon: "Landmark",
-              title: "Calling on UAE numbers",
-              text: {
-                text: "In the UAE, VoIP calls to and from the public phone network run through licensed telecom operators. We connect your platform to a business SIP trunk from a licensed operator and coordinate any number move with them.",
-              },
-            },
-            {
-              kind: "note",
-              icon: "ChartColumnIncreasing",
-              title: "Cost flexibility",
-              text: {
-                text: "Cloud platforms usually run on a subscription. On-premises systems carry a larger upfront cost and a support contract. We set out both over the same period so you can compare them fairly.",
-              },
-            },
-          ],
-        },
-      ],
-    },
-    {
-      id: "call-center-rollout",
-      type: "stepList",
-      head: {
-        tag: "How we deliver it",
-        heading: "From Discovery\nto Go-Live",
-        highlightLast: 2,
-        subhead:
-          "Your current system keeps taking calls until the new platform is built, tested with real traffic and approved by you.",
-      },
-      items: [
-        {
-          title: "Consult",
-          text: "Call volumes, channels, your existing PBX or contact center setup, and the CRM or helpdesk it needs to feed.",
-          part: {
-            label: "Your part:",
-            text: "Share a month of call reports and your list of queues",
-          },
-        },
-        {
-          title: "Design",
-          text: "Routing logic, voice menus, AI agent scope and the channel mix each team or campaign needs, with an itemized quote.",
-        },
-        {
-          title: "Deploy",
-          text: "The cloud, on-premises or hybrid platform is configured, SIP trunks and channels are connected, and CRM, ERP and helpdesk tools are integrated.",
-        },
-        {
-          title: "Test",
-          text: "A pilot on real call volume confirms routing accuracy, AI agent behavior and reporting before go-live.",
-          part: {
-            label: "Your part:",
-            text: "A pilot group of agents and one supervisor",
-          },
-        },
-        {
-          title: "Support",
-          text: "Ongoing tuning, software updates and a technical team on call as agents and channels grow.",
-        },
-      ],
-      aside: {
-        title: "Sample Contact Center Setup",
-        label: "Illustrative example",
-        rows: [
-          {
-            label: "Team",
-            text: "25 agents and 3 supervisors over two shifts",
-          },
-          { label: "Channels", text: "Voice, WhatsApp and website chat" },
-          {
-            label: "Systems",
-            text: "CRM screen pop and helpdesk ticket logging",
-          },
-        ],
-        bars: {
-          title: "Simultaneous calls the SIP trunk must carry",
-          items: [
-            { label: "Agents talking at peak", value: "22 calls", percent: 61 },
-            { label: "Talking plus callers in queue", value: "30 calls", percent: 83 },
-            {
-              label: "Provisioned with headroom",
-              value: "36 calls",
-              percent: 100,
-              ok: true,
-            },
-          ],
-          note: "Callers waiting in a queue still occupy a trunk channel, so the trunk is sized for talking plus queued calls, not for agent seats alone.",
-        },
-        chips: [
-          { text: "Backup internet failover", active: true },
-          { text: "Bilingual voice menu" },
-          { text: "Skills-based routing" },
-          { text: "Queue callback" },
-          { text: "Call recording" },
-          { text: "Supervisor wallboard" },
-        ],
-      },
     },
     {
       id: "call-center-brands",
@@ -760,7 +520,7 @@ export const callCenterSolutions: CyberSolutionContent = {
         heading: "Compare\nContact Center Brands",
         highlightLast: 3,
         subhead:
-          "Each brand packages contact center features differently: built into the phone system, as an add-on application or as a cloud service.",
+          "Each brand supports contact centers in a different way, through a phone system, a cloud platform or agent headsets.",
       },
       columns: 4,
       groups: [
@@ -776,7 +536,7 @@ export const callCenterSolutions: CyberSolutionContent = {
               rows: [
                 {
                   label: "Agent tools",
-                  text: "Call Center Console with wallboard, queue panel and a web workspace for agents and supervisors",
+                  text: "Wallboard, queue panel and web workspace for agents and supervisors",
                 },
                 {
                   label: "Channels",
@@ -882,74 +642,9 @@ export const callCenterSolutions: CyberSolutionContent = {
       after: [
         {
           kind: "band",
-          title: "Headsets & phones to match",
-          text: "We supply headsets, IP phones and softphone setups from the supported device list of the platform you choose. Existing SIP phones can often be reused.",
-          buttons: [{ text: "Compare Brands for Your Team", href: QUOTE, hideUrl: true }],
-        },
-      ],
-    },
-    {
-      id: "call-center-pricing",
-      type: "quote",
-      head: {
-        tag: "Call center cost factors",
-        heading: "Sizing, Licensing\n& Cost Factors",
-        highlightLast: 3,
-        subhead:
-          "Contact center platforms are licensed in different ways. Here is what we size against and what a GS IT quote lists, so you can compare like for like.",
-      },
-      checks: {
-        title: "What we size against",
-        items: [
-          "Agents & supervisors per shift",
-          "Peak calls, including callers in queue",
-          "Channels: voice, chat, messaging & email",
-          "Self-service & AI agent scope",
-          "Recording & retention period",
-          "CRM, ERP & helpdesk integrations",
-          "Sites & remote agents",
-          "Internet links & backup at each site",
-        ],
-        tip: {
-          label: "Tip:",
-          text: "compare quotes on the same basis. Some platforms charge per agent, others per system or by simultaneous calls, and AI features are often separate add-ons.",
-        },
-      },
-      table: {
-        title: "What a contact center quote is made of",
-        rows: [
-          {
-            label: "Platform license or subscription",
-            text: "Per agent, per system or per simultaneous call, depending on the platform.",
-          },
-          {
-            label: "Channel & AI add-ons",
-            text: "Messaging channels, AI agents, agent assist, biometrics or QA scoring, where chosen.",
-          },
-          {
-            label: "SIP trunk & calling charges",
-            text: "Line rental and call charges billed by your licensed telecom operator.",
-          },
-          {
-            label: "Headsets & devices",
-            text: "Agent headsets and any IP phones, bought once.",
-          },
-          {
-            label: "Setup, integration & training",
-            text: "Design, configuration, CRM integration, testing and training by GS IT.",
-          },
-          {
-            label: "Support (optional)",
-            text: "Tuning, changes and troubleshooting after go-live.",
-          },
-        ],
-      },
-      after: [
-        {
-          kind: "band",
-          title: "Want a like-for-like comparison with your current setup?",
-          text: "Share your agent count, channels and a recent month of call reports. We’ll send an itemized quote with each cost listed separately.",
-          buttons: [{ text: "Request an Itemized Quote", href: QUOTE, hideUrl: true }],
+          title: "Not sure which platform fits?",
+          text: "Share your number of agents and the channels you use, and GS IT will suggest a platform that suits your team.",
+          buttons: [{ text: "Get a platform recommendation", shortText: "Platform recommendation", href: QUOTE, hideUrl: true }],
         },
       ],
     },
@@ -958,10 +653,10 @@ export const callCenterSolutions: CyberSolutionContent = {
       type: "overview",
       head: {
         tag: "Use cases",
-        heading: "Solutions\nTuned to Your Industry",
-        highlightLast: 4,
+        heading: "Call Center Solutions\nfor Your Industry",
+        highlightLast: 3,
         subhead:
-          "The same platform, set up differently, covers a single support desk or a multi-brand contact center across the UAE.",
+          "Customer service needs differ by industry, and these examples show how a call center platform can support each one.",
       },
       layout: "side",
       tiles: [
@@ -971,7 +666,7 @@ export const callCenterSolutions: CyberSolutionContent = {
           title: "Banks & Financial Services",
           dim: "",
           text: [
-            "Caller verification, recording and audit trails set to your own policies, with voice biometrics where licensed.",
+            "Caller verification and recording help support your security policies.",
           ],
         },
         {
@@ -980,7 +675,7 @@ export const callCenterSolutions: CyberSolutionContent = {
           title: "Government Services",
           dim: "",
           text: [
-            "Multilingual menus and AI agents take high call volumes on public service lines, with agents for complex cases.",
+            "Multilingual menus help public service lines manage high call volumes.",
           ],
         },
         {
@@ -989,7 +684,7 @@ export const callCenterSolutions: CyberSolutionContent = {
           title: "Retail & E-Commerce",
           dim: "",
           text: [
-            "Order status, returns and campaigns handled across WhatsApp, chat and voice from one team.",
+            "Order updates and returns handled by phone, WhatsApp and website chat.",
           ],
         },
         {
@@ -998,7 +693,7 @@ export const callCenterSolutions: CyberSolutionContent = {
           title: "Healthcare & Clinics",
           dim: "",
           text: [
-            "Appointment booking and reminders through AI voice agents, which eases front-desk load.",
+            "Automated booking, where licensed, eases the load on front-desk teams.",
           ],
         },
         {
@@ -1018,128 +713,111 @@ export const callCenterSolutions: CyberSolutionContent = {
       ],
     },
     {
-      id: "unified-communications-services",
-      type: "table",
-      head: {
-        tag: "Unified communications",
-        heading: "Cloud PBX vs IP Phones\nvs Call Center",
-        highlightLast: 3,
-        subhead:
-          "Three related services for different needs. Use this to pick the right one.",
-      },
-      label: "Which phone service fits which need",
-      columns: ["Service", "Best for", "You might say"],
-      rows: [
-        {
-          label: "Cloud PBX",
-          href: ROUTES.cloudPbx,
-          cells: [
-            "A cloud-hosted phone system for offices, branches & remote staff",
-            "“We want to stop managing PBX hardware.”",
-          ],
-        },
-        {
-          label: "IP Phone Solutions",
-          href: IP_PHONE,
-          cells: [
-            "An on-premises phone system, IP phones & cabling in your building",
-            "“We want the phone system on site.”",
-          ],
-        },
-        {
-          label: "Call Center Solutions",
-          cells: [
-            "Agent queues, customer journeys, omnichannel & performance reporting",
-            "“We run a customer service team.”",
-          ],
-        },
-      ],
-      after: [
-        {
-          kind: "links",
-          title: "Related business communication solutions",
-          columns: 3,
-          items: [
-            {
-              title: "Cloud PBX",
-              text: "Cloud phone systems for every office",
-              href: ROUTES.cloudPbx,
-            },
-            {
-              title: "IP phone solutions",
-              text: "On-premises phone systems & IP phones",
-              href: IP_PHONE,
-            },
-            {
-              title: "Switching & routing",
-              text: "PoE switches & voice QoS for agent floors",
-              href: ROUTES.switching,
-            },
-            {
-              title: "Structured cabling",
-              text: "Data and voice cabling for new floors",
-              href: ROUTES.cabling,
-            },
-            {
-              title: "Next-generation firewall",
-              text: "Secure, prioritized internet for voice",
-              href: ROUTES.ngfw,
-            },
-            {
-              title: "IT AMC",
-              text: "Annual maintenance for your wider IT",
-              href: ROUTES.itAmc,
-            },
-          ],
-        },
-      ],
-    },
-    
-    {
       id: "why-gs-it",
       type: "overview",
       head: {
         tag: "Why GS IT",
-        heading: "Built Around Your Operation,\nNot a Generic Platform",
+        heading: "A Dependable Partner\nfor Your Call Center",
         highlightLast: 4,
-        subhead: `With ${portfolioData.years}+ years of UAE experience, GS IT delivers contact center technology that fits your call volume, channels and systems, and supports it for the long run.`,
+        subhead: `With ${portfolioData.years}+ years of UAE experience, GS IT provides call center technology that fits your team and continues to support it after launch.`,
       },
       layout: "row",
       tiles: [
         {
           variant: "dark",
           icon: "Layers",
-          title: "One accountable partner",
+          title: "One Accountable Partner",
           dim: "",
           text: [
-            "Platform, headsets, switching, cabling and firewalls from one team, so voice quality and internet failover are planned together and you have one number to call.",
+            "One point of contact covers your platform, headsets, network and ongoing support needs.",
           ],
         },
         {
           variant: "light",
           icon: "Plug",
-          title: "Business system integration",
+          title: "Business System Integration",
           dim: "",
           text: [
-            "We connect the platform to your CRM, ERP or helpdesk, so agents see customer information without switching screens.",
+            "Customer records from your CRM, ERP or helpdesk connect to the platform, reducing manual entry.",
           ],
         },
         {
           variant: "light",
           icon: "Search",
-          title: "Brand-neutral advice",
+          title: "Brand-Neutral Advice",
           dim: "",
           text: [
-            "We compare platforms against your agents, channels, systems and budget, and explain the trade-offs before you commit.",
+            "We compare platforms against your needs and budget and explain the trade-offs clearly.",
           ],
         },
         {
           variant: "light",
           icon: "MapPin",
-          title: "UAE-based support",
+          title: "UAE-Based Support",
           dim: "",
           text: [
-            "Engineers based at SIT Tower, Dubai Silicon Oasis, with remote support available 24/7. AMC clients get a 10-minute remote response to critical issues.",
+            "Remote support up to 24/7, depending on plan, with a 0–10 minute response for AMC clients.",
+          ],
+        },
+      ],
+    },
+    {
+      type: "logos",
+      label: "Call Center Partners",
+      logoClass:
+        "h-[28px] lg:h-[34px] 3xl:h-[40px] max-w-full object-contain mx-auto", // smaller than the default logo strip (42 / 50 / 58px)
+      logos: [
+        partnerLogo("yeastar-logo.png", "Yeastar logo"),
+        partnerLogo("3cx-logo.png", "3CX logo"),
+        partnerLogo("cisco-logo.svg", "Cisco logo"),
+        partnerLogo("yealink-logo.png", "Yealink logo"),
+      ],
+    },
+    {
+      id: "unified-communications-services",
+      type: "blocks",
+      head: {
+        tag: "Related services",
+        heading: "Related Business\nCommunication Solutions",
+        highlightLast: 2,
+        subhead:
+          "Call centers rely on phone systems, office networks and ongoing support, and GS IT can coordinate them through one point of contact.",
+      },
+      after: [
+        {
+          kind: "links",
+          columns: 3,
+          items: [
+            {
+              title: "Cloud PBX",
+              text: "Cloud phone systems for offices",
+              href: ROUTES.cloudPbx,
+            },
+            {
+              title: "IP Phone Solutions",
+              text: "IP phones, on-premises or cloud PBX",
+              href: IP_PHONE,
+            },
+            {
+              title: "Switching & Routing",
+              text: "PoE switches & voice QoS for agent floors",
+              href: ROUTES.switching,
+            },
+            {
+              title: "Structured Cabling",
+              text: "Data and voice cabling for new floors",
+              href: ROUTES.cabling,
+            },
+            {
+              title: "Next-Generation Firewall",
+              text: "Firewall protection & voice priority",
+              href: ROUTES.ngfw,
+            },
+            {
+              title: "IT AMC",
+              text: "AMC for phone systems & wider IT",
+              href: ROUTES.itAmc,
+            },
           ],
         },
       ],
@@ -1152,7 +830,6 @@ export const callCenterSolutions: CyberSolutionContent = {
         heading: "Call Center\nQuestions",
         highlightLast: 1,
         subhead: "",
-        contact: true,
       },
       left: 7,
       showAllOnMobile: true, // no "See All" button on phones
@@ -1165,17 +842,12 @@ export const callCenterSolutions: CyberSolutionContent = {
         {
           question: "How can call center solutions improve customer service?",
           answer:
-            "They get each customer to the right agent faster and give that agent the customer’s history on screen. Queue callback cuts time on hold, and live dashboards let supervisors move agents to busy queues. Reports on service levels and abandoned calls show where to improve next.",
+            "They connect customers with the right agent sooner and show that agent the customer’s history on screen. Queue callback can cut time on hold, and live dashboards let supervisors move agents to busy queues. Reports on service levels and abandoned calls show where to improve next.",
         },
         {
           question: "What is an IVR system in a call center?",
           answer:
-            "Interactive voice response (IVR) is the voice menu that answers a call, offers options such as “press 1 for sales” and routes the caller. It can also give routine information, collect an account number and offer a callback. AI voice agents, where licensed, replace fixed menus with natural conversation.",
-        },
-        {
-          question: "How does call routing work?",
-          answer:
-            "Automatic call distribution (ACD) places each caller in a queue and sends the call to the next suitable agent. Rules can match agents by skill, language or priority, send VIP callers ahead and overflow to another team when waits grow. Opening hours and holidays change the routing automatically.",
+            "Interactive voice response (IVR) is the voice menu that answers a call, offers options such as “press 1 for sales” and routes the caller. It can also give routine information, collect an account number and offer a callback. AI voice agents, where licensed, can replace fixed menus with natural conversation.",
         },
         {
           question: "Can call center solutions automate customer interactions?",
@@ -1190,17 +862,12 @@ export const callCenterSolutions: CyberSolutionContent = {
         {
           question: "Can call center solutions integrate with CRM systems?",
           answer:
-            "Most platforms integrate with common CRM and helpdesk systems, depending on the edition. Typical features are a screen pop of the caller’s record, click-to-call and automatic logging of calls and notes. We check your CRM against the platform’s supported integrations during the requirements review.",
+            "Most platforms integrate with common CRM and helpdesk systems, depending on the edition. Typical features are a screen pop of the caller’s record, click-to-call and automatic logging of calls and notes. We check your CRM against the platform’s supported integrations during the review and planning stage.",
         },
         {
           question: "Can businesses monitor and record customer calls?",
           answer:
-            "Yes. Supervisors can listen to live calls, whisper to an agent or join the call, depending on the platform. Calls can be recorded for training and dispute checks. You set which queues are recorded, how long recordings are kept and how callers are informed, in line with your own policies.",
-        },
-        {
-          question: "What analytics are available in call center solutions?",
-          answer:
-            "Most platforms report on calls answered and abandoned, wait times, service levels, handle time and agent status, live on a wallboard and in scheduled reports. Higher editions add channel reports, customer surveys and AI analytics such as sentiment and quality scoring. We set up the reports your managers use.",
+            "Yes. Supervisors can listen to live calls, whisper to an agent or join the call, depending on the platform. Calls can be recorded for training and dispute checks. You set which queues are recorded, how long recordings are kept and how callers are informed, in line with your own policies and applicable UAE regulations.",
         },
         {
           question:
@@ -1211,20 +878,13 @@ export const callCenterSolutions: CyberSolutionContent = {
         {
           question: "What security features do call center platforms offer?",
           answer:
-            "Common features include role-based access for agents and supervisors, encrypted connections where the platform and phones support them, and controlled access to recordings. Some platforms add voice biometrics and fraud alerts as licensed options. Security also depends on your network, so we review firewalls, access and updates as part of the design.",
+            "Common features include role-based access for agents and supervisors, encrypted connections where the platform and phones support them, and controlled access to recordings. Some platforms add voice biometrics and fraud alerts as licensed options. Security also depends on your network, so we review firewalls, access and updates as part of the design. Your own policies set how recordings and voice data are stored.",
           links: [{ text: "firewalls", href: ROUTES.ngfw }],
         },
         {
           question: "How much does a call center solution cost in Dubai?",
           answer:
-            "Cost depends on the platform, the number of agents or simultaneous calls, the channels and AI features you choose, SIP trunk charges from your operator, headsets, and the setup and integration work. GS IT sends an itemized quote after reviewing your needs. See sizing, licensing & cost factors.",
-          links: [
-            {
-              text: "sizing, licensing & cost factors",
-              href: "#call-center-pricing",
-              hideUrl: true,
-            },
-          ],
+            "Your team size, number of sites and call volume at busy times have the biggest effect on cost, including remote agents and callers waiting in the queue. Extra channels, AI features, longer recording storage and integration with your existing systems can add to the price. GS IT lists each of these in an itemized quote, along with any licenses, add-ons, headsets, setup, training and optional support. Line rental and call charges come separately from your telecom operator. When comparing quotes, check whether the platform charges per agent, per system or by simultaneous calls.",
         },
         {
           question:
@@ -1233,13 +893,18 @@ export const callCenterSolutions: CyberSolutionContent = {
             "A cloud PBX handles ring groups, simple queues and basic reporting well. If agents mainly handle customer contacts and you need wallboards, callback, omnichannel messaging or agent reporting, a contact center platform is the better fit. See Cloud PBX for office phone systems.",
           links: [{ text: "Cloud PBX", href: ROUTES.cloudPbx }],
         },
+        {
+          question: "Can a call center run in the cloud or on our premises?",
+          answer:
+            "Both are possible. A cloud platform is hosted and updated by the provider, which suits remote agents and changing team sizes. An on-premises system suits companies that must keep recordings and data in their own building. You can also keep your current phone system and add cloud channels in stages.",
+        },
       ],
     },
   ],
   contact: {
     tag: "Call center consultation",
-    heading: "Make Every Conversation Count.\nGet Started Today.",
-    highlightLast: 3,
+    heading: "Plan Your Call Center\nProject with GS IT",
+    highlightLast: 4,
     text: "Tell us how many agents you have, the channels your customers use and the systems your team works in. A GS IT engineer will review it and send a recommended platform, design and itemized quote.",
     steps: [
       { title: "Send your details", text: "Use the form, call or email us." },
@@ -1260,19 +925,19 @@ export const callCenterSolutions: CyberSolutionContent = {
     formTitle: "Request a Call Center Consultation",
     formSub: "Fields marked * are required.",
     engineer: "unified communications engineer",
-    submit: "Get Consultation",
+    submit: "Submit request",
   },
 };
 
 // Banner (BannerMain): copied from /call-center-solutions (CallCenterSolutions/data.json bannerData).
 // Buttons point to this page's features grid and enquiry form; same-page targets, so hideUrl.
 export const callCenterBanner: BannerData = {
-  tag: "Call Center Solutions · Dubai, UAE",
+  tag: "Contact Center Services · Dubai & UAE",
   heading:
-    "Advanced Call Center Solutions \n Built for Dubai's Fast-Paced Businesses",
-  highlightLast: 5,
+    "Call Center Solutions in Dubai \n for Better Customer Service",
+  highlightLast: 4,
   description:
-    "Connect customers with the right support, simplify call management, and give your teams the tools to deliver better service.",
+    "Connect customers with the right agent and give your team the tools to deliver better service. GS IT designs, installs and supports call center solutions for businesses across the UAE.",
   // Figma photo (1222px) on the right of the 1856×765 banner, white behind the copy
   backgroundImage: "/assets/images/call-center-solutions/hero-banner.webp",
   backgroundImageAlt: "Contact center agent wearing a headset at a computer in an office",
@@ -1280,7 +945,8 @@ export const callCenterBanner: BannerData = {
   mobbanner: "/assets/images/call-center-solutions/mob-banner-v2.jpg",
   buttons: [
     {
-      text: "Explore the solutions",
+      text: "Explore call center features",
+      shortText: "Explore features",
       icon: "ArrowRight",
       bgButton: "bg-primary",
       dark: true,
@@ -1288,7 +954,7 @@ export const callCenterBanner: BannerData = {
       hideUrl: true,
     },
     {
-      text: "Talk to an expert",
+      text: "Book a consultation",
       icon: "ArrowRight",
       hoverScroll: true,
       bgButton: "bg-white",
@@ -1298,9 +964,9 @@ export const callCenterBanner: BannerData = {
     },
   ],
   points: [
-    { value: `${portfolioData.years}+ Years`, desc: "UAE Industry Experience" },
-    { value: "Intelligent Routing", desc: "Smarter Call Distribution" },
-    { value: "Agent Intelligence", desc: "Real Time Support & Insights" },
-    { value: "Omnichannel", desc: "Unified Customer Communications" },
+    { value: `${portfolioData.years}+`, desc: "Years of experience" },
+    { value: "Right agent", desc: "Skills-based call routing" },
+    { value: "AI-ready", desc: "Agent support & insights" },
+    { value: "Omnichannel", desc: "Calls, chat & messaging" },
   ],
 };

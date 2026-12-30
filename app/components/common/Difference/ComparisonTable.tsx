@@ -187,10 +187,14 @@ export default function ComparisonTable({
     };
   }, [withFirst]);
 
-  // Phone slides: "without" and "with" columns (swiped beside the fixed scenario column)
+  // Phone slides: "without" and "with" columns (swiped beside the fixed scenario column).
+  // The first one gives up some width on narrow phones, so at least 5% (10px) of the next column always shows at
+  // the right edge as a hint to swipe. Where more than that already fits, it keeps its full width.
+  const firstSlideWidth = (full: number) => `min(${full}px, calc(100% - 10px))`;
+  const narrowText = "max-[359px]:hyphens-auto max-[359px]:wrap-break-word"; // long words split instead of running out of the narrower column
   const withoutSlide = (
-    <SwiperSlide key="without" style={{ width: 175, flexShrink: 0 }}>
-      <div className="relative   rounded-2xl bg-[#F7FBFF] bg1">
+    <SwiperSlide key="without" style={{ width: withFirst ? 175 : firstSlideWidth(175), flexShrink: 0 }}>
+      <div className={`relative   rounded-2xl bg-[#F7FBFF] bg1 ${withFirst ? "" : narrowText}`}>
         <ColumnTag     ref={setHeaderRef} className=" text-[16px] lg:text-27    leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-[#909090]  md:font-medium   md:mb-6  px-2 md:px-5 pt-5 pb-5 md:pb-0">
           {headers.without}
         </ColumnTag>
@@ -208,8 +212,8 @@ export default function ComparisonTable({
     </SwiperSlide>
   );
   const withSlide = (
-    <SwiperSlide key="with" style={{ width: 197, flexShrink: 0 }}>
-      <div className="relative rounded-2xl bg-[linear-gradient(135deg,#1A2E6E_0%,#1A3FA0_100%)] bg-2">
+    <SwiperSlide key="with" style={{ width: withFirst ? firstSlideWidth(197) : 197, flexShrink: 0 }}>
+      <div className={`relative rounded-2xl bg-[linear-gradient(135deg,#1A2E6E_0%,#1A3FA0_100%)] bg-2 ${withFirst ? narrowText : ""}`}>
         <ColumnTag     ref={setHeaderRef} className=" text-[16px] lg:text-27  leading-[1.75] lg:leading-[1.2967] tracking-[-3%]    text-white  md:font-medium  md:mb-6 ps-2 md:px-5 pt-5 pb-5 md:pb-0">
           {headers.with}
         </ColumnTag>{" "}

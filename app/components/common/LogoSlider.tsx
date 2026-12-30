@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef, useCallback } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import gsap from "gsap";
 
 const SWAP_INTERVAL = 3100;
@@ -11,6 +12,7 @@ export interface PartnerItem {
   src: string;
   alt: string;
   className?: string; // optional: own size classes for this logo (replaces imgheight)
+  href?: string; // optional: the logo links to this page (e.g. the partner page)
 }
 
 interface LogoSliderProps {
@@ -176,6 +178,16 @@ export default function LogoSlider({
       {shown.slice(0, slotCount).map((dataIndex, slotIndex) => {
         const partner = partnersData[dataIndex];
         if (!partner) return null;
+        const logo = (
+          <Image
+            src={partner.src}
+            alt={partner.alt}
+            width={190}
+            height={73}
+            unoptimized // logos are small files: serve them as-is so their edges stay crisp (no re-compression at quality 75)
+            className={`w-auto pointer-events-none ${partner.className ?? imgheight}`}
+          />
+        );
         return (
           <div
             key={slotIndex}
@@ -184,14 +196,13 @@ export default function LogoSlider({
             }}
             className="flex items-center"
           >
-            <Image
-              src={partner.src}
-              alt={partner.alt}
-              width={190}
-              height={73}
-              unoptimized // logos are small files: serve them as-is so their edges stay crisp (no re-compression at quality 75)
-              className={`w-auto pointer-events-none ${partner.className ?? imgheight}`}
-            />
+            {partner.href ? (
+              <Link href={partner.href} className="block w-full">
+                {logo}
+              </Link>
+            ) : (
+              logo
+            )}
           </div>
         );
       })}
