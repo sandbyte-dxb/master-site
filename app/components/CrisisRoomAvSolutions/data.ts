@@ -408,8 +408,8 @@ const whyData: WhyDataType = {
 
 const deploymentData: DeploymentDataType = {
   tag: "Deployment Procedure",
-  heading: "Six Stages. \n Two Approvals. One Team.",
-  highlightLast: 4,
+  heading: "From First Assessment \n to a Tested Crisis Room",
+  highlightLast: 5,
   subhead:
     "You approve the design before anything is ordered, and you approve the room after a live drill. One project team is accountable from assessment to handover.",
   labels: { list: "What happens", you: "Your involvement", out: "Output of this stage", time: "Typical duration" },
@@ -520,7 +520,7 @@ const amcData: AmcData = {
     title: "Readiness you can show to your board.",
     text: "Every visit ends with a written readiness report: what was tested, what was fixed and what needs a decision. Useful evidence for business continuity audits.",
     kpis: [
-      { value: "10 min", label: "Remote critical response" },
+      { value: "0–10 min", label: "Remote response on all priorities" },
       { value: "24/7", label: "Remote support" },
     ],
   },
@@ -544,8 +544,8 @@ const amcData: AmcData = {
 
 const faqData: FaqGroupsData = {
   tag: "FAQs",
-  heading: "Common Questions on \n Crisis Room AV Solutions",
-  highlightLast: 4,
+  heading: "Frequently Asked Questions \n on Crisis Room AV Solutions",
+  highlightLast: 5,
   // Two columns as in the design: groups 1–5 on the left, 6–10 on the right (a group can carry on into the next column)
   leftCount: 5,
   groups: [
