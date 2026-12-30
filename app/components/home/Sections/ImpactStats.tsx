@@ -29,7 +29,7 @@ export default function ImpactStats({ data,variant,subtitleClass }: ImpactStatsP
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-1 md:gap-8 lg:gap-7.5 mt-52  ">
           {data.stats.map((item, i) => (
             <div key={i} className="p-4 lg:p-6">
-              <div className="text-[42px] lg:text-[48px] text-primary font-bold tracking-[-2%] leading-[1]">
+              <div className="text-[42px] lg:text-[3.1vw] xl:text-[48px] text-primary font-bold tracking-[-2%] leading-[1]">
                 {item.stat}
               </div>
 
