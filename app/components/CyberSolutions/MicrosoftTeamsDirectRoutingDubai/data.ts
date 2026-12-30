@@ -56,8 +56,9 @@ export const microsoftTeamsDirectRouting: CyberSolutionContent = {
         height: 800,
       },
       paragraphs: [
-        "Microsoft Teams SBC integration in Dubai connects your Teams environment to PSTN (Public Switched Telephone Network) through telecom providers like e& (Etisalat)/du for reaching people outside the platform’s internal network. This setup replaces fragmented PBX systems with a unified cloud calling environment. With over 14 years of experience in IT deployment, GS IT offers expert Direct Routing services, handling SBC configuration and telecom connectivity required to turn Microsoft Teams into a fully functional business phone system. Once in place, the setup supports calling within a familiar Teams environment without disrupting daily communication flow.",
-        "As internal and external PSTN calls become possible through Microsoft Teams, users no longer need to switch between various tools. This makes it easier to manage conversations, respond faster, and keep communication consistent across the organization. We use Microsoft certified SBC platforms such as AudioCodes, Ribbon, and Oracle, and align them with your M365 environment and telecom provider, supporting both full PBX replacement and gradual migration.",
+        "Microsoft Teams SBC integration in Dubai connects your Teams environment to the PSTN (Public Switched Telephone Network) through e& (Etisalat) or du, so users can call people outside your organization. This setup replaces fragmented PBX systems with a unified cloud calling environment. With over 14 years of experience in IT deployment, GS IT offers expert Direct Routing services, handling SBC configuration and telecom connectivity required to turn Microsoft Teams into a fully functional business phone system. Once in place, the setup supports calling within a familiar Teams environment without disrupting daily communication flow.",
+        "Once internal and external calls both run through Microsoft Teams, users no longer need to switch between tools. This makes it easier to manage conversations, respond faster, and keep communication consistent across the organization. We use Microsoft certified SBC platforms such as AudioCodes, Ribbon, and Oracle, and align them with your M365 environment and telecom provider, supporting both full PBX replacement and gradual migration.",
+        "To use Direct Routing you need a Teams Phone license for each calling user, a Microsoft-certified SBC, a SIP trunk from e& or du, and a domain name with a CA-signed TLS certificate for the SBC. GS IT checks each of these during the first assessment.",
       ],
     },
     {
@@ -65,7 +66,7 @@ export const microsoftTeamsDirectRouting: CyberSolutionContent = {
       type: "compare",
       head: {
         tag: "Side by Side",
-        heading: "Teams Phone Systems vs\nTraditional PBX",
+        heading: "Teams Phone System vs\nTraditional PBX",
         highlightLast: 2,
         subhead:
           "Microsoft Teams phone system, when enabled through Direct Routing in UAE, moves business calling into a cost-efficient, cloud-based setup. Here's how it compares to legacy infrastructure.",
@@ -83,7 +84,7 @@ export const microsoftTeamsDirectRouting: CyberSolutionContent = {
         { label: "User Addition", values: [{ text: "Adding users requires hardware expansion and manual intervention", mark: "no" }, { text: "New users can be added quickly without setup changes", mark: "yes" }] },
         { label: "Daily Operations", values: [{ text: "Calling is not integrated with collaboration tools", mark: "no" }, { text: "Calling and collaboration (chats & meetings) happen in one platform", mark: "yes" }] },
         { label: "Business Continuity", values: [{ text: "Calling may be affected when office access is disrupted", mark: "no" }, { text: "Calling stays available even when office access is disrupted", mark: "yes" }] },
-        { label: "Cost Management", values: [{ text: "Requires investment in equipment and maintenance", mark: "no" }, { text: "Lower ongoing costs with no hardware dependency", mark: "yes" }] },
+        { label: "Cost Management", values: [{ text: "Requires investment in equipment and maintenance", mark: "no" }, { text: "No on-site PBX to maintain; calls run through an SBC and a SIP trunk", mark: "yes" }] },
         { label: "System Updates", values: [{ text: "Updates are handled manually and can interrupt system availability", mark: "no" }, { text: "Updates happen without interrupting daily use", mark: "yes" }] },
         { label: "Scalability", values: [{ text: "Scaling to new locations involves additional on-site hardware", mark: "no" }, { text: "Expansion across locations is simple to manage", mark: "yes" }] },
       ],
@@ -117,7 +118,7 @@ export const microsoftTeamsDirectRouting: CyberSolutionContent = {
         heading: "Our Microsoft Teams\nDirect Routing Services",
         highlightLast: 3,
         subhead:
-          "Our Direct Routing services enable Microsoft Teams voice calling in Dubai through an SBC for Microsoft Teams. This external calling service adapts to your existing setup or replaces PBX entirely.",
+          "Our Direct Routing services enable Microsoft Teams voice calling in Dubai through an SBC for Microsoft Teams. This external calling service works with your existing setup or replaces your PBX entirely.",
       },
       items: [
         { icon: "<path d=\"M12 3l9 5-9 5-9-5z\"/><path d=\"M3 13l9 5 9-5\"/>", title: "Existing PBX & Teams Integration", description: "We connect existing PBX systems with Microsoft Teams to extend your current voice setup without replacing infrastructure." },
@@ -152,10 +153,10 @@ export const microsoftTeamsDirectRouting: CyberSolutionContent = {
       items: [
         { icon: "<path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2\"/><path d=\"M15 3h6M15 6h6M15 9h4\"/>", title: "Multiple Call Management", description: "SBC regulates active calling sessions effectively to avoid overloads and maintain steady performance amid high-volume usage periods." },
         { icon: "<rect x=\"4\" y=\"3\" width=\"16\" height=\"18\" rx=\"2\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M7 18c1-2.5 3-3.5 5-3.5s4 1 5 3.5\"/>", title: "Caller ID Mapping", description: "Routing configurations map business numbers accurately, displaying correct caller identity on all your outbound calls to external contacts." },
-        { icon: "<rect x=\"5\" y=\"10\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3M12 14v3\"/>", title: "Encrypted Communication", description: "TLS and SRTP encrypt voice packets in secure channels that protect communication between cloud services and telecom infrastructure." },
-        { icon: "<path d=\"M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4\"/>", title: "Voice Traffic Prioritization", description: "QoS policies prioritize voice packets over data traffic, maintaining communication clarity even under heavy network demands consistently." },
+        { icon: "<rect x=\"5\" y=\"10\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3M12 14v3\"/>", title: "Encrypted Communication", description: "TLS encrypts call signaling and SRTP encrypts voice between Microsoft Teams and your SBC." },
+        { icon: "<path d=\"M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4\"/>", title: "Voice Traffic Prioritization", description: "QoS policies prioritize voice packets over data traffic, so calls stay clear even when the network is busy." },
         { icon: "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1\"/>", title: "Failover Mechanism", description: "Redundant SBC setup maintains call flow during failure scenarios and supports uninterrupted communication across business operations." },
-        { icon: "<circle cx=\"12\" cy=\"9\" r=\"6\"/><path d=\"M9 14.5L8 22l4-2 4 2-1-7.5\"/>", title: "Digital Certificate Oversight", description: "Provision and maintain CA-signed TLS certificates for effectively securing voice links between Teams and telecom networks in the UAE." },
+        { icon: "<circle cx=\"12\" cy=\"9\" r=\"6\"/><path d=\"M9 14.5L8 22l4-2 4 2-1-7.5\"/>", title: "Digital Certificate Oversight", description: "We provision and renew the CA-signed TLS certificates that secure the link between Microsoft Teams and your SBC." },
       ],
     },
     {
@@ -209,15 +210,15 @@ export const microsoftTeamsDirectRouting: CyberSolutionContent = {
       type: "faq",
       head: { tag: "FAQs", heading: "Frequently Asked Questions\non Teams Direct Routing", highlightLast: 4, subhead: "" },
       items: [
-        { question: "Why is Direct Routing for Microsoft Teams needed in UAE?", answer: "Microsoft Teams does not natively connect to UAE telecom networks. Direct Routing for Microsoft Teams UAE bridges this gap through licensed providers like e& or du. Without it, external calling will not function consistently, and businesses cannot use Teams as a complete Microsoft Teams phone system in Dubai." },
+        { question: "Why is Direct Routing for Microsoft Teams needed in the UAE?", answer: "Microsoft Teams does not natively connect to UAE telecom networks. Direct Routing for Microsoft Teams UAE bridges this gap through licensed providers like e& or du. Without it, external calling will not function consistently, and businesses cannot use Teams as a complete Microsoft Teams phone system in Dubai." },
         { question: "Can I keep my existing business numbers when moving to Teams?", answer: "In most cases, yes. Numbers on an e& or du line can be moved to a SIP trunk that connects to Teams through the SBC, so customers keep dialing the numbers they know. We confirm eligibility with your operator first and plan the cutover so calls are not missed." },
-        { question: "Do I need to replace my current PBX completely?", answer: "No. Direct Routing can run alongside your current PBX, so some teams move to Microsoft Teams while others stay on desk phones. Many organizations migrate site by site or department by department, then retire the PBX once everyone is calling from Teams.", links: [{ text: "desk phones", href: "/ip-phone-solutions" }] },
-        { question: "How long does it take to set up Teams Direct Routing?", answer: "It depends on the number of users and sites, whether numbers are being ported, and the operator's lead time for the SIP trunk. After a short assessment of your network, PBX and Microsoft 365 setup, we give you a confirmed schedule before work starts." },
-        { question: "Will call quality of the Teams phone system match traditional phone systems?", answer: "Yes, when the network is prepared for voice. We assess bandwidth, apply QoS so voice traffic is prioritized over data, and size the SBC for your call volumes. Call quality is then monitored after go-live so issues are caught early." },
+        { question: "Do I need to replace my current PBX completely?", answer: "No. Direct Routing can run alongside your current PBX, so some teams move to Microsoft Teams while others stay on desk phones. Many organizations migrate site by site or department by department, then retire the PBX once everyone is calling from Teams.", links: [{ text: "desk phones", href: "/ip-telephone-solutions-dubai" }] },
+        { question: "How long does it take to set up Teams Direct Routing?", answer: "It depends on the number of users and sites, whether numbers are being ported, and the operator's lead time for the SIP trunk. After a short assessment of your network, PBX and Microsoft 365 setup, we give you a confirmed schedule before work starts.", links: [{ text: "Microsoft 365 setup", href: "/microsoft-365" }] },
+        { question: "Will call quality of the Teams phone system match traditional phone systems?", answer: "Yes, when the network is prepared for voice. We assess bandwidth, apply QoS so voice traffic is prioritized over data, and size the SBC for your call volumes. Call quality is then monitored after go-live so issues are caught early.", links: [{ text: "assess bandwidth", href: "/network-solutions" }] },
         { question: "Can remote teams use the same business number?", answer: "Yes. Each user's business number is assigned in Teams, so calls ring on their laptop or mobile whether they are in the office, at home or on site. Outbound calls show your company number, so customers always see who is calling." },
-        { question: "Is Microsoft Teams calling secure for business use?", answer: "Yes. Signaling between Teams and the SBC is encrypted with TLS, and voice is encrypted with SRTP, using CA-signed certificates. The SBC also sits between your network and the telecom provider as a security boundary, while Microsoft 365 identity controls protect user access." },
-        { question: "What is the Teams phone standard license cost and what does it include?", answer: "Every calling user needs a Teams Phone Standard license. It adds phone system features to Teams, such as call transfer, voicemail, call queues and auto attendants. It is included in E5 plans and sold as an add-on for other Microsoft 365 plans. We include licensing in your quote." },
-        { question: "What devices can be used with Teams calling?", answer: "Users can call from the Teams desktop and mobile apps, Teams-certified desk phones, headsets and conference phones, and Teams Rooms. Analog devices such as door phones or fax lines can often stay connected through the SBC, and we check each one during planning." },
+        { question: "Is Microsoft Teams calling secure for business use?", answer: "Yes. Signaling between Teams and the SBC is encrypted with TLS, and voice is encrypted with SRTP, using CA-signed certificates. The SBC also sits between your network and the telecom provider as a security boundary, while Microsoft 365 identity controls protect user access.", links: [{ text: "identity controls", href: "/identity-and-access-management-solutions" }] },
+        { question: "What is the Teams phone standard license cost and what does it include?", answer: "Every calling user needs a Teams Phone Standard license. It adds phone system features to Teams, such as call transfer, voicemail, call queues and auto attendants. It is included in E5 plans and sold as an add-on for other Microsoft 365 plans. The cost per user depends on your current Microsoft 365 plan, and we confirm it in your quote.", links: [{ text: "Microsoft 365 plans", href: "/microsoft-365-pricing-plans" }] },
+        { question: "What devices can be used with Teams calling?", answer: "Users can call from the Teams desktop and mobile apps, Teams-certified desk phones, headsets and conference phones, and Teams Rooms. Analog devices such as door phones or fax lines can often stay connected through the SBC, and we check each one during planning.", links: [{ text: "Teams Rooms", href: "/meeting-room-solutions" }] },
         { question: "What is the difference between traditional PBX systems and Teams?", answer: "A traditional PBX is on-site hardware tied to desk phones. Teams Phone runs in Microsoft 365, so calling sits alongside chat and meetings and follows users to any device. Direct Routing connects it to your UAE operator for external calls. The comparison table above shows the differences point by point." },
         { question: "What support does GS IT offer after deployment?", answer: "We monitor the SBC and call routing, renew certificates, apply SBC updates, and handle changes such as new users, numbers or sites. Ongoing support can be covered under a GS IT IT AMC contract, with response times set in your agreement.", links: [{ text: "IT AMC contract", href: ROUTES.itAmc }] },
       ],
@@ -234,7 +235,7 @@ export const microsoftTeamsDirectRouting: CyberSolutionContent = {
   contact: {
     tag: "Get Started",
     heading: "Bring External Calling\nInto Microsoft Teams",
-    text: "Connect with GS IT for Microsoft certified SBC expertise. We manage SBC deployment, SIP connectivity, and routing for unified Teams calling.",
+    text: "Connect with GS IT for help choosing and deploying a Microsoft-certified SBC. We manage SBC deployment, SIP connectivity, and routing for unified Teams calling.",
     steps: [
       { title: "Tell us how many users and sites need Teams calling, and what phone system you use today.", text: "" },
       { title: "We review your network, PBX, Microsoft 365 setup and e&/du lines.", text: "" },

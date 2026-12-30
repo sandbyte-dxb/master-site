@@ -32,7 +32,7 @@ export const bannerData: FeatureItem = {
   description:
     "Update a proposal in Dubai, and your Abu Dhabi team reviews the exact same version moments later. GS IT makes this cross-office work effortless via synchronized storage solutions built on Synology, QNAP, or Microsoft 365 across the UAE.",
   backgroundImage: BANNER,
-  backgroundImageAlt: "Network storage servers in a server room",
+  backgroundImageAlt: "Two storage units exchanging data in a server room",
   mobbanner: BANNER_MOB,
   buttons: [
     { text: "Book a storage assessment", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#start", hideUrl: true },
@@ -104,7 +104,7 @@ export const deliverData: ServicesDataType = {
   heading: "One Accurate Copy,\nNo Matter Where You Look",
   highlightLast: 5,
   subhead:
-    "We scope each synchronized data deployment to your sites, users, and file types, helping teams access the latest files across offices, laptops, and Microsoft 365.",
+    "Synchronized data storage, also called synchronized file storage, keeps the same current files on connected office servers, devices and cloud accounts, so a change saved in one place appears in the others. We scope each synchronized data deployment to your sites, users, and file types, helping teams access the latest files across offices, laptops, and Microsoft 365.",
   data: [
     {
       icon: "Building2",
@@ -141,6 +141,7 @@ export const deliverData: ServicesDataType = {
       title: "Migration & Cut-Over",
       description: "Before cut-over, we move data, folders and permissions from the old server or cloud and check them with your teams.",
       cost: { label: "Outcome:", text: "Staff find their usual folders even after the switch." },
+      link: { href: "/onedrive-sharepoint-file-migration" }, // the card title links here; no text, so no extra link line
     },
   ],
 };
@@ -237,7 +238,7 @@ export const processData: ProcedureDataType = {
   heading: "The Path to\nSynced Storage",
   highlightLast: 2,
   subhead:
-    "A structured rollout for synchronized storage solutions from first assessment to a fully documented setup. Monitoring and support after handover are provided under a GS IT AMC.",
+    "A structured rollout for synchronized storage solutions from first assessment to a fully documented setup. Monitoring and support after handover are provided under a GS IT AMC. Timeline and cost depend on data volume, the number of sites and users, link speed and the platform you choose.",
   data: [
     { title: "Assess", text: "A review of your sites, users, data volumes, link speeds and current storage." },
     { title: "Design", text: "We recommend a platform and plan the folder structure, permissions and backup." },
@@ -270,17 +271,18 @@ export const whyData: WhyDataType = {
     "Slow or failed sync often traces back to network links or backup settings. GS IT covers storage, networking and backup, so the cause is investigated by one team.",
   columns: 4,
   data: [
-    { value: "20+", title: "Acronis-certified engineers for backup and recovery." },
-    { value: `${portfolioFormatted.clients}+`, title: "UAE clients, including Dubai Municipality, Emaar and Nakheel." },
-    { value: "98%", title: "Client retention, because we stay accountable after go-live." },
-    { value: "0–10 min", title: "Remote response on all priorities for AMC clients." },
+    // titleAs "p": the texts under the figures are labels, not headings (same look)
+    { value: "20+", title: "Acronis-certified engineers for backup and recovery.", titleAs: "p" },
+    { value: `${portfolioFormatted.clients}+`, title: "UAE clients, including Dubai Municipality, Emaar and Nakheel.", titleAs: "p" },
+    { value: "98%", title: "Client retention, because we stay accountable after go-live.", titleAs: "p" },
+    { value: "0–10 min", title: "Remote response on all priorities for AMC clients.", titleAs: "p" },
   ],
   related: {
-    text: "Related partner pages: Synology partner in Dubai, QNAP partner in Dubai, Microsoft Gold Partner, Acronis Gold Service Provider and Veeam partner in Dubai.",
+    text: "Related partner pages: Synology partner in Dubai, QNAP partner in Dubai, Microsoft Solutions Partner, Acronis Gold Service Provider and Veeam partner in Dubai.",
     links: [
       { text: "Synology partner in Dubai", href: SYNOLOGY.href },
       { text: "QNAP partner in Dubai", href: QNAP.href },
-      { text: "Microsoft Gold Partner", href: "/microsoft-partner-dubai" },
+      { text: "Microsoft Solutions Partner", href: "/microsoft-partner-dubai" },
       { text: "Acronis Gold Service Provider", href: ACRONIS.href },
       { text: "Veeam partner in Dubai", href: VEEAM.href },
     ],
@@ -296,21 +298,25 @@ export const faqData = {
       question: "Is file sync the same as backup?",
       answer:
         "No, because sync passes each change to all connected locations, including deletions and ransomware-encrypted files, while backup keeps point-in-time copies you can restore. Each synchronized data storage design we deliver includes a backup layer or connects to the one you already run.",
+      links: [{ text: "backup layer", href: "/backup-as-a-service" }],
     },
     {
       question: "Can you keep files in sync between our Dubai and Abu Dhabi offices?",
       answer:
         "Yes. Each office works from a local copy of shared folders, and changes replicate between sites over your internet links or a site-to-site VPN. How close the setup comes to real-time data synchronization depends on link speed, which is why we size the design from your file volumes and connections before recommending hardware.",
+      links: [{ text: "site-to-site VPN", href: "/secure-remote-access-dubai" }],
     },
     {
       question: "Do we need a NAS, or is Microsoft 365 enough?",
       answer:
         "That depends mainly on file size, user count and where your data needs to stay. OneDrive and SharePoint work well for Office documents and remote teams, whereas large design, video or engineering files tend to perform better on a NAS at each site. Many businesses combine both, and the assessment shows which mix of synchronized storage solutions fits.",
+      links: [{ text: "NAS at each site", href: "/nas-solutions" }],
     },
     {
       question: "Can our files stay in the UAE?",
       answer:
         "Yes, in most setups. A NAS keeps files on hardware in your own offices, and Microsoft 365 tenants provisioned in the UAE store SharePoint and OneDrive files at rest in Microsoft's UAE datacenters. Older tenants may be hosted in another region, so we check the data location in your admin center during the assessment.",
+      links: [{ text: "Microsoft 365 tenants", href: "/microsoft-365" }],
     },
     {
       question: "What happens if our internet connection drops?",
@@ -326,6 +332,7 @@ export const faqData = {
       question: "Can you keep a database in step across two servers?",
       answer:
         "Yes, by replicating it to a standby server that can take over if the primary fails. When clients ask us to sync a database between two servers, we check the database engine, edition and link speed first, then recommend an option such as SQL Server Always On or Veeam replication to a standby host.",
+      links: [{ text: "standby server", href: "/business-continuity-disaster-recovery-dubai" }],
     },
     {
       question: "Can you sync data between two databases at different sites?",
@@ -336,11 +343,13 @@ export const faqData = {
       question: "Can you work with the storage we already have?",
       answer:
         "In many cases we can, provided the hardware is still supported and has room to grow. Our assessment covers your current NAS, file server, Microsoft 365 tenant and any database sync already in place, and sound components carry over into the new design. If a device is too small for sync or no longer supported, you get a clear view of the risks of keeping it and what an upgrade would involve.",
+      links: [{ text: "file server", href: "/server-and-storage" }],
     },
     {
       question: "Who supports the system after go-live?",
       answer:
         "GS IT supports the system after go-live for clients on an AMC agreement. Under the AMC, our team monitors your synchronized data for sync health and storage capacity, applies firmware and security updates, and helps users locate missing files. Clients without an AMC can add one after handover.",
+      links: [{ text: "AMC agreement", href: "/it-amc-dubai" }],
     },
   ],
 };

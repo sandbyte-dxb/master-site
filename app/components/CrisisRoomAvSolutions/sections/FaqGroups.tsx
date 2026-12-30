@@ -1,10 +1,14 @@
 import { Plus } from "lucide-react";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
 import { keepCaseWords } from "@/app/components/common/KeepCase";
+import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
 
 interface FaqItem {
   question: string;
   answer: string;
+  // links (optional): phrases in the answer that link to another page (see common/TextLinks). The FAQPage schema
+  // keeps the plain answer text.
+  links?: TextWithLinks["links"];
 }
 
 export interface FaqGroupsData {
@@ -51,7 +55,9 @@ export default function FaqGroups({ data }: { data: FaqGroupsData }) {
                       </span>
                       <Plus aria-hidden="true" strokeWidth={1.6} className="size-[22px] shrink-0 transition-transform duration-300 group-open:rotate-45 motion-reduce:transition-none" />
                     </summary>
-                    <p className="max-w-[66ch] pb-5 pl-8 text-16 leading-[1.625] text-paragraph">{r.item.answer}</p>
+                    <p className="max-w-[66ch] pb-5 pl-8 text-16 leading-[1.625] text-paragraph">
+                      <Linked value={{ text: r.item.answer, links: r.item.links }} />
+                    </p>
                   </details>
                 </div>
               ))}

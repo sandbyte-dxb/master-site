@@ -15,6 +15,10 @@ const URL = canonicalUrl(PATH);
 const TITLE = "Crisis Room AV Solutions in Dubai & UAE | GS IT";
 const DESCRIPTION =
   "Crisis room AV solutions in Dubai and the UAE. GS IT designs, installs and supports video walls, conferencing and control for faster incident response.";
+// OG and Twitter have their own title and description (SEO sheet, Updates row 4896)
+const OG_TITLE = "Crisis Room Video Walls and Control Systems for UAE Teams | GS IT";
+const OG_DESCRIPTION =
+  "One wall, one panel and every stakeholder on the same call. See how GS IT designs, drills and supports crisis rooms for UAE organizations.";
 
 // Share image: the mobile banner (a crop of the hero photo), with its real size and type and the banner alt.
 // The design's own og-crisis-room.jpeg is not used: the site's rule is the page's mobile banner.
@@ -28,15 +32,16 @@ export async function crisisRoomAvMetadata(): Promise<Metadata> {
     openGraph: {
       type: "website",
       siteName: "GS IT",
+      locale: "en_US",
       url: URL,
-      title: TITLE,
-      description: DESCRIPTION,
+      title: OG_TITLE,
+      description: OG_DESCRIPTION,
       images: image ? [image] : undefined,
     },
     twitter: {
       card: "summary_large_image",
-      title: TITLE,
-      description: DESCRIPTION,
+      title: OG_TITLE,
+      description: OG_DESCRIPTION,
       images: image ? [image] : undefined,
     },
   };

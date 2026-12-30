@@ -100,7 +100,7 @@ const overviewData: ITArchitectureData = {
   heading: "Shared Situational Awareness \n for Operators & Leaders",
   highlightLast: 3,
   subhead:
-    "GS IT designs command and control centers around how your operators work, with controls a new shift can pick up quickly and room to add desks and feeds later.",
+    "A command and control center is a room where operators watch live video, maps, alarms and system data on a shared video wall and coordinate the response from their desks. GS IT designs command and control centers around how your operators work, with controls a new shift can pick up quickly and room to add desks and feeds later.",
   // Photo, four cards, photo (common GridwithImageCard)
   items: [
     {
@@ -126,7 +126,7 @@ const typesData: CenterTypesData = {
   tag: "Center Types",
   heading: "Designed for \n the Operations You Run",
   highlightLast: 4,
-  subhead: "GS IT designs command centers around what your team monitors and how it responds. Explore the common types we support.",
+  subhead: "GS IT designs command centers around what your team monitors and how it responds, for government authorities, transport operators, hospitals and corporate security teams. Explore the common types we support.",
   diagram: {
     title: "Typical wall & desk layout",
     legend: { cam: "Cameras", map: "Maps", data: "Data", vc: "Video calls", alarm: "Alarms" },
@@ -298,7 +298,7 @@ const componentsData: TechComponentsData = {
     },
     {
       title: "Processing & Distribution",
-      image: { src: `${IMG}/tech-processing-and-distribution.jpg`, alt: "AV over IP decoder with HDMI outputs", contain: true },
+      image: { src: `${IMG}/tech-processing-and-distribution.jpg`, alt: "Barco AV unit with two HDMI inputs and one HDMI output", contain: true },
       items: [
         { icon: ICON.chip, title: "Video Wall Controllers", text: "Place any source in any window and save it." },
         { icon: ICON.network, title: "Networked AV", text: "IP encoders and decoders share sources across rooms." },
@@ -475,8 +475,8 @@ const reviewsHeader = {
 
 const whyData: WhyDataType = {
   tag: "Why GS IT",
-  heading: "Stay Operational with \n GS IT's Command Centers",
-  highlightLast: 4,
+  heading: "Stay Operational with \n a Command Center Built by GS IT",
+  highlightLast: 7, // the whole second line, as before
   subhead:
     "GS IT has delivered more than 500 AV projects. Your wall, desks, network and cameras are handled by specialist teams under one contract.",
   subheadLinks: [{ text: "AV projects", href: "/audio-video-solutions" }],
@@ -654,11 +654,13 @@ const faqData = {
       question: "Should we choose an LED or LCD video wall?",
       answer:
         "LCD walls are a proven, cost-effective choice for most control rooms, with very narrow bezels between panels. LED walls have no seams at all, which suits maps and data that cross the whole wall, and are chosen by pixel pitch for your viewing distance. We recommend one once we know your room and your content, and can arrange a product demo if you want to see both before deciding.",
+      links: [{ text: "LED walls", href: "/video-wall-solutions" }],
     },
     {
       question: "Can you start while our building is still under fit-out?",
       answer:
         "Yes, and it is the best time to start. We coordinate power, structural, containment and cabling requirements with your main contractor, so the wall structure and console positions are ready before walls and ceilings are closed.",
+      links: [{ text: "cabling requirements", href: "/structured-cabling-company" }],
     },
     {
       question: "Can the wall show our existing CCTV, SCADA and BMS?",
@@ -669,6 +671,7 @@ const faqData = {
       question: "Can operators send content to the wall from their own desk?",
       answer:
         "Yes. With a video wall controller and KVM over IP, operators can push their screens or a camera to the wall, within permissions you set. Supervisors can recall saved layouts from a touch panel.",
+      links: [{ text: "touch panel", href: "/av-control-room-automation" }],
     },
     {
       question: "How is the room kept running 24/7?",
@@ -679,6 +682,7 @@ const faqData = {
       question: "Does a command center need SIRA approval?",
       answer:
         "SIRA rules apply to the security and CCTV systems at regulated sites in Dubai, not to the video wall itself. If your command center monitors CCTV under SIRA, the camera system must meet SIRA requirements. GS IT designs and installs SIRA-approved CCTV, so one partner can handle both sides.",
+      links: [{ text: "SIRA-approved CCTV", href: "/sira-approved-cctv-company-dubai" }],
     },
     {
       question: "Can you upgrade an existing control room?",
@@ -689,6 +693,7 @@ const faqData = {
       question: "Who supports the room after handover?",
       answer:
         "Your team runs the room day to day using the training and documentation provided at handover. For ongoing cover, an optional AV AMC adds scheduled preventive visits, remote troubleshooting and SLA-backed response times.",
+      links: [{ text: "AV AMC", href: "/av-annual-maintenance-contract" }],
     },
   ],
 };

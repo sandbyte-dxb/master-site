@@ -19,6 +19,9 @@ const DESCRIPTION =
 const OG_TITLE = "Retractable Monitor Systems in Dubai | GS IT";
 const OG_DESCRIPTION =
   "Motorized pop-up and flip-up monitors for boardrooms and council chambers, designed, installed and integrated by GS IT in Dubai.";
+// Service schema description (SEO sheet, "Updates" tab, row 4775): its own text, separate from the meta description
+const SERVICE_DESCRIPTION =
+  "GS IT designs, installs and integrates motorized retractable monitor systems for boardrooms and council chambers in Dubai and across the UAE.";
 
 // Share image: the banner (the page has no mobile banner), with its real size and type and the banner alt.
 // Async because bannerShareImage reads the file; the page uses this as its generateMetadata.
@@ -56,7 +59,7 @@ export const retractableMonitorService = serviceSchema({
   name: "Retractable Monitor Systems in Dubai",
   serviceType: "Retractable monitor supply and installation",
   category: "Audio Visual Services",
-  description: DESCRIPTION,
+  description: SERVICE_DESCRIPTION,
   audience: { audienceType: "Businesses in Dubai and the UAE" },
   catalog: {
     name: "Retractable Monitor Systems in Dubai",
