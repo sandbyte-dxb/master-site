@@ -3,7 +3,7 @@ import type { BlogPostSeo } from "../types";
 // Blog 03: meta, share text and schema values from the handoff page 03-sira-security-requirements-warehouse-compounds-dubai.html
 export const siraSecurityRequirementsWarehouseCompoundsDubaiSeo: BlogPostSeo = {
   "title": "SIRA Requirements for Warehouses & Compounds in Dubai | GS IT",
-  "description": "What SIRA's Preventive Systems Manual requires for warehouses and warehouse compounds in Dubai: camera views by location, alarms, recording, health monitoring and approvals.",
+  "description": "SIRA CCTV requirements for Dubai warehouses and compounds: camera views by location, alarms, 31-day recording, health monitoring and approval steps.",
   "ogTitle": "SIRA requirements for warehouses and warehouse compounds",
   "ogDescription": "What SIRA's Preventive Systems Manual requires for warehouses and warehouse compounds in Dubai: camera views by location, alarms, recording, health monitoring and approvals.",
   "path": "/blogs/sira-security-requirements-warehouse-compounds-dubai",

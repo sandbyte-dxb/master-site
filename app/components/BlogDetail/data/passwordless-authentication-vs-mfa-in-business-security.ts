@@ -52,7 +52,7 @@ export const passwordlessAuthenticationVsMfaInBusinessSecurity: BlogPostContent 
     "items": [
       {
         "question": "Is a passkey the same as MFA?",
-        "answer": "In Microsoft Entra ID, a passkey satisfies MFA requirements on its own, because it combines something you have (the device or key) with a biometric or PIN."
+        "answer": "In Microsoft Entra ID, a passkey satisfies <a href=\"/identity-and-access-management-solutions\">MFA requirements</a> on its own, because it combines something you have (the device or key) with a biometric or PIN."
       },
       {
         "question": "Can passkeys be phished?",
@@ -64,7 +64,7 @@ export const passwordlessAuthenticationVsMfaInBusinessSecurity: BlogPostContent 
       },
       {
         "question": "Should we turn off SMS codes?",
-        "answer": "Yes. Microsoft ends its own SMS and voice codes in Entra ID on February 1, 2027, and on July 1, 2027 for Global Administrators and external users. After that, anyone whose only method is SMS or voice must register a passkey to sign in. Move those users early, and keep a controlled recovery process for people who lose devices."
+        "answer": "Yes. Microsoft ends its own SMS and voice codes in <a href=\"/microsoft-entra\">Entra ID</a> on February 1, 2027, and on July 1, 2027 for Global Administrators and external users. After that, anyone whose only method is SMS or voice must register a passkey to sign in. Move those users early, and keep a controlled recovery process for people who lose devices."
       }
     ]
   },

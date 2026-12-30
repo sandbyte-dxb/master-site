@@ -55,7 +55,7 @@ export const voipSecurityWhyOfficeCallsAreCyberTargets: BlogPostContent = {
       },
       {
         "question": "Should our PBX be reachable from the internet?",
-        "answer": "It should not be reachable directly. Put SIP services behind a firewall or session border controller and use VPN for remote administration."
+        "answer": "It should not be reachable directly. Put SIP services behind a firewall or session border controller and use <a href=\"/secure-remote-access-dubai\">VPN</a> for remote administration."
       },
       {
         "question": "Do cloud phone systems remove the risk?",

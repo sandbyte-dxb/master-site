@@ -51,7 +51,7 @@ export const microsoftCspGracePeriodEndsWhatBusinessesShouldKnowBeforeRenewal: B
     "items": [
       {
         "question": "Is there still a grace period after a Microsoft 365 CSP subscription expires?",
-        "answer": "Do not count on one. Microsoft ended the general free grace period on May 4, 2026, so an expired subscription can renew, move into a paid extended service term or end immediately, depending on its settings. Only subscriptions that do not qualify for the extended service term keep a 30-day grace period. Ask your CSP partner which rule applies to yours."
+        "answer": "Do not count on one. Microsoft ended the general free grace period on May 4, 2026, so an expired subscription can renew, move into a paid extended service term or end immediately, depending on its settings. Only subscriptions that do not qualify for the extended service term keep a 30-day grace period. Ask your <a href=\"/microsoft-partner-dubai\">CSP partner</a> which rule applies to yours."
       },
       {
         "question": "How much does the extended service term cost?",

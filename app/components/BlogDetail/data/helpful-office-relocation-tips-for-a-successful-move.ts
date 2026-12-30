@@ -55,7 +55,7 @@ export const helpfulOfficeRelocationTipsForASuccessfulMove: BlogPostContent = {
       },
       {
         "question": "Can we move IT in one weekend?",
-        "answer": "Yes, if the new network is built and tested in advance and the move follows a written runbook."
+        "answer": "Yes, if the <a href=\"/network-solutions\">new network</a> is built and tested in advance and the move follows a written runbook."
       },
       {
         "question": "Should we cancel the old internet before moving?",

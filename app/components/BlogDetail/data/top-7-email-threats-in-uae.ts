@@ -59,7 +59,7 @@ export const top7EmailThreatsInUae: BlogPostContent = {
       },
       {
         "question": "Does Microsoft 365 include email security?",
-        "answer": "It includes baseline filtering. Advanced link and attachment scanning and impersonation protection depend on your plan or a third-party product. Check which protections your licenses include."
+        "answer": "It includes baseline filtering. Advanced link and attachment scanning and <a href=\"/microsoft-defender\">impersonation protection</a> depend on your plan or a third-party product. Check which protections your licenses include."
       },
       {
         "question": "What should staff do if they clicked a phishing link?",
