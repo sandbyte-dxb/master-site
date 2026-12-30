@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { canonicalUrl } from "@/app/components/common/site";
+import shareImageFile from "@/public/assets/images/careers/banner.jpeg";
+import { canonicalUrl, SITE } from "@/app/components/common/site";
 import { heroData } from "./data";
 
 // SEO for /careers: head tags. app/(user)/careers/page.tsx only imports it. The job pages (/careers/<slug>) take the
@@ -10,14 +10,24 @@ export const careersUrl = canonicalUrl("/careers");
 // The hero photo as a clean JPEG: banner.webp, shown in the hero, has a stray word on its left edge
 export const careersShareImage = "/assets/images/careers/banner.jpeg";
 
+// Not bannerShareImage: it opens the file in public/ with sharp, and this page is rendered on every request. On Vercel
+// the page's server function has no public/ folder, so that failed and the page didn't load. The import above reads the
+// real width and height at build time instead. Keep both paths on the same file.
+const shareImage = {
+  url: `${SITE}${careersShareImage}`,
+  type: "image/jpeg",
+  width: shareImageFile.width,
+  height: shareImageFile.height,
+  alt: heroData.imageAlt,
+};
+
 const TITLE = "Careers at GS IT | IT & AV Jobs in Dubai";
 const DESCRIPTION =
   "Join GS IT in Dubai. See current IT and AV sales jobs, learn what it is like to work across IT, AV, cloud and security, and send us your CV.";
 const OG_TITLE = "Careers at GS IT: Join Our Team in Dubai";
 const OG_DESCRIPTION = "See open IT and AV sales roles at GS IT in Dubai, or send us your CV for future openings.";
 
-export async function careersMetadata(): Promise<Metadata> {
-  const image = await bannerShareImage({ backgroundImage: careersShareImage, backgroundImageAlt: heroData.imageAlt });
+export function careersMetadata(): Metadata {
   return {
     title: TITLE,
     description: DESCRIPTION,
@@ -29,14 +39,14 @@ export async function careersMetadata(): Promise<Metadata> {
       url: careersUrl,
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: image && [image],
+      images: [shareImage],
     },
     twitter: {
       card: "summary_large_image",
       site: "@gsituae",
       title: OG_TITLE,
       description: OG_DESCRIPTION,
-      images: image && [{ url: image.url, alt: image.alt }],
+      images: [{ url: shareImage.url, alt: shareImage.alt }],
     },
   };
 }
