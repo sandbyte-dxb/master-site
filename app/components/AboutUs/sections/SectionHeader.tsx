@@ -3,7 +3,7 @@ import HeadingTag from "@/app/components/common/HeadingTag";
 import type { ReactNode } from "react";
 
 export interface SectionHeaderData {
-  tag: string;
+  tag?: string; // leave out to show the heading without the small line above it
   heading: string;
   highlightLast: number;
   highlight_first?: boolean;
@@ -68,10 +68,10 @@ export default function SectionHeader({
 
   return (
     <div className={config.border ? `pb-4 lg:pb-6 border-[#D3D3D3] border-b` : ""}>
-      <SectionTag text={data.tag} />
+      {data.tag && <SectionTag text={data.tag} />}
 
       <div
-        className={`pt-4 xl:pt-6.5 flex ${
+        className={`${data.tag ? "pt-4 xl:pt-6.5" : ""} flex ${
           !config.subtitle ? "gap-4 md:gap-6 lg:gap-6" : ""
         } flex-col lg:flex-row justify-between items-baseline lg:items-center`}
       >
