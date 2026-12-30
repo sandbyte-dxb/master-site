@@ -8,10 +8,10 @@ import FeatureGrid from "@/app/components/CiscoProduct/Sections/FeatureGrid";
 import WhyMetrics from "@/app/components/common/Sections/WhyMetrics";
 import DarkCta from "@/app/components/common/Sections/DarkCta";
 import FooterCta from "@/app/components/common/Banner/FooterCta";
-import type { AvPartnerData } from "./types";
+import type { AvPartnerContent } from "./types";
 
 // Shared layout for the AV brand partner pages; each brand has a data file in ./data
-const Index = ({ data }: { data: AvPartnerData }) => (
+const Index = ({ data }: { data: AvPartnerContent }) => (
   <>
     <BannerMain
       bannerData={data.bannerData}
