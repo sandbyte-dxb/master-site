@@ -9,6 +9,9 @@ export const OS_STORE = "/store/interactive-displays/onescreen";
 // Category page listing both ranges
 export const OS_CATEGORY = "/onescreen-interactive-display-products";
 
+// Trademark line at the end of every OneScreen product page
+export const osFootNote = "OneScreen and its product names are trademarks of their owner.";
+
 export const osCrumbs = (product: string) => [
   { label: "GS IT Store", href: "" },
   { label: "OneScreen Interactive Displays", href: OS_CATEGORY },
@@ -60,6 +63,7 @@ export const withQuoteForm = (p: LogitechProductData, path: string): LogitechPro
         b.href === "#enquiry" ? { ...b, href: enquiryHref("quote", { model, src: src(b.text) }), hideUrl: true } : b,
       ),
     },
+    footNote: osFootNote,
     enquiry: undefined,
     enquiryTabs: p.enquiry && {
       ...onescreenEnquiry({

@@ -362,7 +362,7 @@ const whyChoose: WhyChooseSectionData = {
   metrics: [
     { value: `${portfolioData.google_score}/5`, label: "Google rating" },
     { value: "98%", label: "Client Retention" },
-    { value: "10-minute", label: "critical remote response under AMC" },
+    { value: "0–10 min", label: "remote response on all priorities under AMC" },
   ],
   testimonials,
 };

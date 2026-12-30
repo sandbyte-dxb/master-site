@@ -12,7 +12,7 @@ const CART = "<rect x=\"5\" y=\"3\" width=\"14\" height=\"9\" rx=\"1\"/><path d=
 export const touchscreenTl7: LogitechProductData = {
   slug: "touchscreen-tl7",
   seo: {
-    title: "OneScreen Touchscreen TL7, Education & Business | GS IT",
+    title: "OneScreen TL7 Interactive Touchscreen in Dubai | GS IT",
     description: "OneScreen Touchscreen TL7 from GS IT in Dubai, in education and business versions. Zero-bonded touch, 55–105 inch sizes and supply with installation.",
   },
   name: "OneScreen Touchscreen TL7",
