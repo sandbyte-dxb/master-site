@@ -1,50 +1,13 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/CiscoVideoConferencing/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { seo, faqHeaderData } from "@/app/components/CiscoVideoConferencing/data";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { ciscoVideoConferencingMetadata, ciscoVideoConferencingJsonLd } from "@/app/components/CiscoVideoConferencing/seo";
 
-const URL = `${SITE}/cisco-video-conferencing`;
-
-export const metadata: Metadata = {
-    title: seo.title,
-    description: seo.description,
-    alternates: { canonical: canonicalUrl(URL) },
-    openGraph: {
-        type: "website",
-        siteName: "GS IT",
-        url: URL,
-        title: seo.ogTitle,
-        description: seo.ogDescription,
-        images: [`${SITE}${seo.image}`],
-    },
-};
-
-// Breadcrumb and FAQ structured data
-const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-            { "@type": "ListItem", position: 1, name: "GS IT Store", item: `${SITE}/` },
-            { "@type": "ListItem", position: 2, name: "Cisco Video Conferencing", item: URL },
-        ],
-    },
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: faqHeaderData.faqData.map((f) => ({
-            "@type": "Question",
-            name: f.question,
-            acceptedAnswer: { "@type": "Answer", text: f.answer },
-        })),
-    },
-];
+// Head tags and JSON-LD live in the page's SEO file (CiscoVideoConferencing/seo.ts).
+export const generateMetadata = ciscoVideoConferencingMetadata;
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ciscoVideoConferencingJsonLd() }} />
         <PageSchema path="/cisco-video-conferencing" />
         <Index />
     </>

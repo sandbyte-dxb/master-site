@@ -13,15 +13,7 @@ const BANNER = `${IMG}/fortigate-vm-hero.webp`;
 const primary = (text: string, href: string) => ({ text, icon: "ArrowRight", bgButton: "bg-primary", dark: true, href });
 const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg-white", dark: false, href });
 
-export const seo = {
-  title: "FortiGate VM Virtual and Cloud Firewalls in Dubai | GS IT",
-  description:
-    "FortiGate VM firewalls from 1 to 32 vCPU for Azure, AWS, Google Cloud, VMware and Hyper-V, plus FortiFlex, from GS IT in Dubai.",
-  ogTitle: "FortiGate VM Virtual and Cloud Firewalls | GS IT",
-  ogDescription:
-    "The same FortiGate protection for Azure, AWS, Google Cloud and private clouds, sized, licensed and supported by GS IT.",
-  image: BANNER,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: {
@@ -36,15 +28,16 @@ export const bannerData = {
     { label: "Virtual and cloud firewalls" },
   ],
   tag: "Fortinet Authorized Partner",
-  heading: "FortiGate VM\n virtual and cloud firewalls",
-  highlightLast: 4,
+  heading: "FortiGate VM Virtual & Cloud Firewalls\n in Dubai",
+  highlightLast: 2,
   description:
     "The same FortiGate protection for your private cloud, Azure, AWS and Google Cloud workloads, as a VM you run or as Fortinet's managed CNF service. GS IT sizes it, picks the license model that fits how you run it, then deploys and supports it.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "FortiGate VM virtual firewall management screen",
   mobbanner: BANNER,
   buttons: [
-    { text: "Compare VM sizes", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#sizes" },
-    outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })),
+    { text: "Compare VM sizes", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#sizes", hideUrl: true },
+    { ...outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })), hideUrl: true },
   ],
   points: [
     { value: "1 to 32", desc: "vCPU licenses, plus unlimited" },

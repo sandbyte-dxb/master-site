@@ -17,9 +17,10 @@ export const bannerData = {
   description:
     "The microphones, sharing boxes, expansion modules and dongles that complete a Yealink meeting room or desk. GS IT supplies genuine Yealink accessories across the UAE.",
   backgroundImage: "/assets/images/yealink-partner-dubai/banner.webp",
+  backgroundImageAlt: "Meeting room with a Yealink display, camera and touch console",
   mobbanner: "/assets/images/yealink-partner-dubai/banner.webp",
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -200,8 +201,8 @@ const accessories: CataloguePhone[] = [
 
 export const catalogueData = {
   tag: "Yealink accessories",
-  heading: "Popular\n accessories",
-  highlightLast: 1,
+  heading: "Yealink Accessories by Use",
+  highlightLast: 2,
   subhead: "The accessories we are asked for most. Need something else? Ask us for any Yealink accessory.",
   filters: {
     seriesTitle: "Used with",

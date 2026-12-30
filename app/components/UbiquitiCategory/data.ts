@@ -10,12 +10,7 @@ import range from "./range.json";
 export const PAGE_PATH = "/ubiquiti-scalable-wi-fi";
 export const HERO = range.hero;
 
-export const seo = {
-  title: "Ubiquiti Access Points in Dubai, UniFi WiFi Range | GS IT",
-  description:
-    "Ubiquiti access points in Dubai from GS IT, an Authorized Ubiquiti Partner. Compare UniFi WiFi 7 ceiling, wall, outdoor and bridge models for your site.",
-  imageAlt: "Ubiquiti E7 Audience access point mounted above arena seating",
-};
+// Visible content only: head tags and schema are in ./seo/ubiquiti-scalable-wi-fi.seo.ts
 
 export const bannerData = {
   
@@ -26,10 +21,11 @@ export const bannerData = {
   description:
     "As an Authorized Ubiquiti Partner, GS IT supplies and installs UniFi ceiling, wall and outdoor access points for offices, hotels, schools and warehouses across Dubai and the UAE.",
   backgroundImage: "/assets/images/ubiquiti/ubiquiti-wifi-hero-wide-v3.webp",
+  backgroundImageAlt: "Ubiquiti UniFi access point mounted above stadium seating",
   mobbanner: "/assets/images/ubiquiti/mob-ubiquiti-wifi-hero.webp",
   buttons: [
-    { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range" },
-    { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: enq("expert", { src: "Hero: Book a consultation" }) },
+    { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: enq("expert", { src: "Hero: Book a consultation" }), hideUrl: true },
   ],
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "Connecting businesses across the UAE" },

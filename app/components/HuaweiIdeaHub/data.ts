@@ -12,25 +12,21 @@ const BANNER = "/assets/images/huawei/ideahub-hero.webp";
 const store = (slug: string) => `${IH_STORE}/${slug}`;
 const img = (slug: string) => `${IH_IMG}/${slug}.webp`;
 
-export const seo = {
-  title: "Huawei IdeaHub Interactive Displays in Dubai | GS IT",
-  description: "Huawei IdeaHub meeting boards, interactive whiteboards and classroom displays from GS IT in Dubai, with room design, installation and support.",
-  image: "/assets/images/huawei/og/og-huawei-ideahub-interactive-display-products.jpg", // 1200 x 630 social card
-  imageAlt: "Huawei IdeaHub meeting boards and smart displays, GS IT",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: { label: "Huawei partner in Dubai", logo: "/assets/images/huawei/huawei-logo.svg", alt: "Huawei" },
   crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Interactive displays" }, { label: "Huawei" }],
   tag: "Huawei IdeaHub",
-  heading: "Huawei IdeaHub\n meeting boards and smart displays",
-  highlightLast: 5,
+  heading: "Huawei IdeaHub Interactive Displays\n in Dubai",
+  highlightLast: 2,
   description: "Current Huawei IdeaHub boards for meeting rooms, executive offices, open areas and classrooms: camera, microphones, speakers, whiteboard and wireless sharing in one screen. GS IT designs the room, installs the board and supports it after go-live.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Huawei IdeaHub interactive display in a bright meeting room",
   mobbanner: BANNER,
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }) },
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }), hideUrl: true },
   ],
   points: [
     { value: "16 ms", desc: "writing latency" },

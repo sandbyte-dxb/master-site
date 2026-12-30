@@ -6,19 +6,13 @@ import catalogue from "./catalogue.json";
 // HP Poly video conferencing category page (/hp-poly-video-conferencing), from the HP Poly pages handoff
 // (pages/hp-poly-video-conferencing.html). catalogue.json holds the 19 product cards and the FAQs as extracted from it.
 // No product pages yet, so every card shows "Enquire" (to the contact page) instead of a product link.
+// Visible content only: head tags and schema are in ./seo.ts
 
 const IMG = "/assets/images/hp-poly";
 export const PAGE_PATH = "/hp-poly-video-conferencing";
 export const CONTACT_URL = "/contact-it-services-dubai";
 export const PHONES_URL = "/hp-poly-phones";
 export const AV_AMC_URL = "/av-annual-maintenance-contract";
-
-export const seo = {
-  title: "HP Poly Video Conferencing Dubai | Studio X & V | GS IT",
-  description:
-    "HP Poly video conferencing in Dubai: Studio X and V video bars, G7500, Room Compute, cameras and mics. Supplied, installed and supported by GS IT.",
-  image: `${IMG}/hp-poly-video-conferencing-og.jpg`,
-};
 
 export const bannerData = {
   crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Video Conferencing" }, { label: "HP Poly" }],
@@ -28,9 +22,10 @@ export const bannerData = {
   description:
     "HP Poly video conferencing systems for every room size in Dubai and across the UAE: Studio X and Studio V video bars, modular systems for boardrooms, and the cameras, microphones and controllers around them. GS IT supplies, installs and supports the full range, and demos it in your own room before you buy.",
   backgroundImage: `${IMG}/hp-poly-video-conferencing-hero.webp`,
+  backgroundImageAlt: "Two colleagues in a video meeting with an HP Poly touch controller on the table",
   mobbanner: `${IMG}/hp-poly-video-conferencing-mob-banner.jpeg`,
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -43,7 +38,7 @@ export const bannerData = {
 
 export const waysData = {
   tag: "How HP Poly rooms work",
-  heading: "Three ways to run\n an HP Poly meeting room",
+  heading: "Ways to Run an HP Poly Meeting Room",
   highlightLast: 4,
   subhead:
     "The right setup depends on how the room meets: one platform every day, guests who bring their own meetings, or a large room that needs separate cameras and microphones.",

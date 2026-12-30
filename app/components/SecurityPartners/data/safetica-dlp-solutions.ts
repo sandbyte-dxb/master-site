@@ -1,25 +1,21 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { enquiryHref as enq } from "@/app/components/common/Sections/enquiry";
-import type { SecurityPartnerData } from "../types";
+import type { SecurityPartnerContent } from "../types";
 
 const img = (file: string) => `/assets/images/security-partners/${file}`;
 
 // Generated from the security partner pages handoff: pages/safetica-dlp-solutions.html
-export const safeticaDlpSolutions: SecurityPartnerData = {
+// Visible content only: head tags and schema are in ../seo/safetica-dlp-solutions.seo.ts
+export const safeticaDlpSolutions: SecurityPartnerContent = {
   slug: "safetica-dlp-solutions",
   heroStyle: "light",
-  seo: {
-    title: "Safetica DLP in Dubai | Data Loss Prevention | GS IT",
-    description: "Safetica DLP from GS IT in Dubai: find sensitive data, stop it leaving by device, cloud or AI tool, and keep audit trails. Licensing, setup and support.",
-    image: img("safetica/safetica-dlp-hero.webp"),
-    imageAlt: "Safetica DLP data protection shield",
-  },
   bannerData: { 
     tag: "Safetica DLP in Dubai",
     heading: "Safetica DLP in Dubai\n stop sensitive data leaving the business",
     highlightLast: 6,
     description: "Safetica DLP finds your confidential files, classifies them and controls where they can go, across laptops, cloud apps, external devices and AI assistants. GS IT supplies Safetica DLP in Dubai and across the UAE, sets policies that fit how your teams work, and manages it after go-live.",
     backgroundImage: img("safetica/safetica-dlp-hero.webp"),
+    backgroundImageAlt: "Safetica DLP security shield",
     mobbanner: img("safetica/mob-safetica-dlp-hero.webp"),
     buttons: [
       {
@@ -28,8 +24,9 @@ export const safeticaDlpSolutions: SecurityPartnerData = {
         bgButton: "bg-primary",
         dark: true,
         href: enq("new", { src: "Hero: Get a DLP quote" }),
+        hideUrl: true,
       },
-      { text: "How it works", icon: "", bgButton: "bg-white", dark: false, href: "#how" },
+      { text: "How it works", icon: "", bgButton: "bg-white", dark: false, href: "#how", hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "delivering IT in the UAE" },
@@ -109,7 +106,7 @@ export const safeticaDlpSolutions: SecurityPartnerData = {
       },
       {
         title: "Insider risk built in",
-        description: "Behaviour context from Safetica Insider Risk Management, so alerts show intent, not just events.",
+        description: "Behavior context from Safetica Insider Risk Management, so alerts show intent, not just events.",
       },
     ],
   },
@@ -129,7 +126,7 @@ export const safeticaDlpSolutions: SecurityPartnerData = {
         lead: "The same protection on every device. Only the management location changes.",
         categories: [
           { title: "Safetica Platform", text: "Cloud-managed. No servers to maintain, updates handled for you." },
-          { title: "Safetica On-Prem", text: "Management server in your own data centre, for data-residency requirements." },
+          { title: "Safetica On-Prem", text: "Management server in your own data center, for data-residency requirements." },
         ],
         enquire: {
           text: "Ask about it",
@@ -142,7 +139,7 @@ export const safeticaDlpSolutions: SecurityPartnerData = {
         alt: "Beyond DLP: Safetica insider risk and compliance",
         tag: "Beyond DLP",
         title: "Insider risk and compliance",
-        lead: "Add behaviour context and audit-ready reporting to the same console.",
+        lead: "Add behavior context and audit-ready reporting to the same console.",
         categories: [
           { title: "Insider Risk Management", text: "Flags unusual activity, such as mass downloads before a resignation." },
           { title: "Regulatory Compliance", text: "Supports GDPR, HIPAA, PCI DSS, ISO/IEC 27001 and UAE PDPL evidence." },
@@ -169,7 +166,7 @@ export const safeticaDlpSolutions: SecurityPartnerData = {
       {
         icon: "Package",
         title: "Licensing and supply",
-        description: "Genuine Safetica licences registered to your organisation, with every renewal date tracked.",
+        description: "Genuine Safetica licenses registered to your organization, with every renewal date tracked.",
       },
       {
         icon: "Wrench",
@@ -197,9 +194,9 @@ export const safeticaDlpSolutions: SecurityPartnerData = {
     data: [
       { value: "98%", title: "Client retention", text: "Most GS IT clients stay with us after the first project." },
       {
-        value: "10 min",
-        title: "Critical response on AMC",
-        text: "Remote response on critical issues for clients on a GS IT AMC contract.",
+        value: "0–10 min",
+        title: "Remote response on all priorities",
+        text: "Remote response for clients on a GS IT AMC contract.",
       },
       {
         value: `${portfolioData.employees}+`,
@@ -227,7 +224,7 @@ export const safeticaDlpSolutions: SecurityPartnerData = {
       },
       {
         question: "Which compliance frameworks does Safetica DLP support?",
-        answer: "Safetica supports evidence for GDPR, HIPAA, PCI DSS, GLBA, CCPA and ISO/IEC 27001. For UAE organisations it supports PDPL obligations by showing where personal data is and who moves it. Compliance still needs policies and processes, which we help you define.",
+        answer: "Safetica supports evidence for GDPR, HIPAA, PCI DSS, GLBA, CCPA and ISO/IEC 27001. For UAE organizations it supports PDPL obligations by showing where personal data is and who moves it. Compliance still needs policies and processes, which we help you define.",
       },
       {
         question: "Will Safetica DLP slow down our staff?",
@@ -235,7 +232,7 @@ export const safeticaDlpSolutions: SecurityPartnerData = {
       },
       {
         question: "Cloud or on-premises: which should we choose?",
-        answer: "Safetica Platform is cloud-managed, with no servers to maintain. Safetica On-Prem keeps the management server in your own data centre for data-residency requirements. Protection on the devices is the same either way, and we help you choose based on your data-residency rules and IT capacity.",
+        answer: "Safetica Platform is cloud-managed, with no servers to maintain. Safetica On-Prem keeps the management server in your own data center for data-residency requirements. Protection on the devices is the same either way, and we help you choose based on your data-residency rules and IT capacity.",
       },
     ],
   },
@@ -245,8 +242,8 @@ export const safeticaDlpSolutions: SecurityPartnerData = {
     highlightLast: 4,
     steps: [
       "Tell us your users, devices and what you need to protect.",
-      "We review your environment and recommend the right Safetica products and licences.",
-      "You get a clear proposal with scope, licences, timeline and quote.",
+      "We review your environment and recommend the right Safetica products and licenses.",
+      "You get a clear proposal with scope, licenses, timeline and quote.",
     ],
     glance: {
       strong: "Safetica partner in Dubai",
@@ -256,17 +253,17 @@ export const safeticaDlpSolutions: SecurityPartnerData = {
     tabs: [
       {
         value: "new",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Safetica DLP quote",
-        pickName: "New licences",
+        pickName: "New licenses",
         doneName: "Safetica DLP quote",
       },
       {
         value: "renewal",
         label: "Renewal",
-        title: "Renew your Safetica DLP licence",
+        title: "Renew your Safetica DLP license",
         pickName: "Renewal",
-        doneName: "licence renewal",
+        doneName: "license renewal",
       },
       {
         value: "upgrade",
@@ -290,7 +287,7 @@ export const safeticaDlpSolutions: SecurityPartnerData = {
         type: "select",
         show: ["new", "renewal", "upgrade", "managed"],
         empty: "Not sure yet",
-        options: ["Data loss prevention", "Insider risk management", "Cloud data protection", "Licence renewal"],
+        options: ["Data loss prevention", "Insider risk management", "Cloud data protection", "License renewal"],
       },
       {
         name: "seats",

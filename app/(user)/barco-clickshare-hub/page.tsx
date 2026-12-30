@@ -1,31 +1,16 @@
-import type { Metadata } from "next";
-import Index from "../../components/BarcoClickShareHub/Index";
+import Index from "@/app/components/BarcoClickShareHub/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { canonicalUrl } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/BarcoClickShareHub/data";
+import { barcoClickShareHubMetadata, barcoClickShareHubJsonLd } from "@/app/components/BarcoClickShareHub/seo";
 
-export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/barco-clickshare-hub") },
-  title: "Barco ClickShare Hub Room System - GS IT",
-  description:
-    "Barco ClickShare Hub: modular Microsoft Teams Rooms system with wireless 4K sharing. Compare Hub Core and Hub Pro and book an on-site demo with GS IT.",
-};
+// Head tags and JSON-LD live in the page's SEO file (BarcoClickShareHub/seo.ts).
+export const generateMetadata = barcoClickShareHubMetadata;
 
-const page = async () => {
-  return (
+const page = () => (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd("/barco-clickshare-hub", faqHeaderData.faqData),
-        }}
-      />
-      <PageSchema path="/barco-clickshare-hub" />
-      <Index />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: barcoClickShareHubJsonLd() }} />
+        <PageSchema path="/barco-clickshare-hub" />
+        <Index />
     </>
-  );
-};
+);
 
 export default page;

@@ -49,7 +49,15 @@ const Index = () => (
       {/* Contact details and form */}
       <div className={`${columns} items-start`}>
         <div className="@container min-w-0">
-          <h1 className={`${heading} ${gradient}`}>{intro.heading}</h1>
+          {/* One gradient per line, like "Visit Our Dubai Office"; the space keeps the words apart in the page text */}
+          <h1 className={heading}>
+            {intro.heading.split("\n").map((line, i) => (
+              <span key={i} className={`block ${gradient}`}>
+                {i > 0 ? " " : ""}
+                {line.trim()}
+              </span>
+            ))}
+          </h1>
           <p className="mt-4 text-18 text-paragraph">{intro.text}</p>
 
           <div className="mt-8 border-t border-[#ebebeb] pt-8">

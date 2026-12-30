@@ -28,7 +28,7 @@ import {
 // Fortinet FortiGate category page: links to every FortiGate under /store/next-generation-firewall-products/fortinet
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData as FeatureItem} descstyle="max-w-[60ch]" desktopOverlay />
+    <BannerMain bannerData={bannerData as FeatureItem} descstyle="max-w-[60ch]" desktopOverlay useMobbannerAlt />
     <WaysCards data={waysData as WaysDataType} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <FilterCatalogue
       data={catalogueData}

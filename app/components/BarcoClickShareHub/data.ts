@@ -6,11 +6,12 @@ export const bannerData = {
   badge: barcoBadge,
   
   tag: "ClickShare Hub range",
-  heading: "Barco ClickShare Hub\nMicrosoft Teams Room System",
+  heading: "Barco ClickShare Hub in Dubai\nMicrosoft Teams Room System",
   highlightLast: 4,
   description:
     "ClickShare Hub turns a meeting room into a Microsoft Teams Room. Start the call with one tap on the Control Panel and share content wirelessly with the ClickShare Button. GS IT supplies, installs and supports Hub Core and Hub Pro.",
   backgroundImage: `/assets/images/clickshare-hub-images/room1.webp`,
+  backgroundImageAlt: "Team on a video call in a meeting room with a Barco ClickShare Hub",
   mobbanner: `/assets/images/clickshare-hub-images/room1.webp`,
   buttons: [
     { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: '' },
@@ -62,7 +63,7 @@ export const overviewData = {
 
 export const modelsData = {
   tag: "Compare models",
-  heading: "Two ClickShare Hub models,\nsized by room",
+  heading: "ClickShare Hub Models Sized by Room",
   highlightLast: 3,
   subhead:
     "Hub Core covers small meeting rooms with one display. Hub Pro adds a second Button and a second display for medium rooms.",
@@ -75,7 +76,7 @@ export const modelsData = {
       title: "ClickShare Hub Core",
       points: ["One 5th-gen ClickShare Button", "One display, up to 5120 × 2160", "Wireless 4K content sharing"],
       fitLabel: "Best for",
-      fit: "small meeting rooms standardising on Microsoft Teams.",
+      fit: "small meeting rooms standardizing on Microsoft Teams.",
       link: { text: "View ClickShare Hub Core", href: '/barco/room-systems/clickshare-hub-core' },
     },
     {
@@ -105,7 +106,7 @@ export const compareData = {
     { label: "Wired video input", values: ["HDMI, 4K @30Hz", "HDMI, 4K @30Hz"] },
     { label: "Wireless", values: ["Wi-Fi 6E, Bluetooth 5.3", "Wi-Fi 6E, Bluetooth 5.3"] },
     { label: "Max. power draw", values: ["140 W", "160 W"] },
-    { label: "Teams Rooms licence required", values: ["Yes", "Yes"] },
+    { label: "Teams Rooms license required", values: ["Yes", "Yes"] },
     { label: "Warranty", values: ["3 years standard", "3 years standard"] },
   ],
   note: "Specifications from Barco's ClickShare Hub Core and Hub Pro product pages, checked November 2026.",
@@ -191,9 +192,9 @@ export const faqHeaderData = {
         "Hub Core suits small rooms with one display. Hub Pro suits medium rooms, adds a second Button and supports two displays. We confirm the fit during the on-site demo.",
     },
     {
-      question: "Do we need a Microsoft Teams Rooms licence?",
+      question: "Do we need a Microsoft Teams Rooms license?",
       answer:
-        "Yes. Barco lists a Microsoft Teams Rooms licence as a requirement for ClickShare Hub. We can include the licence in the proposal.",
+        "Yes. Barco lists a Microsoft Teams Rooms license as a requirement for ClickShare Hub. We can include the license in the proposal.",
     },
     {
       question: "Is the Control Panel included?",

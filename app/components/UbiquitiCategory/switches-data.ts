@@ -10,12 +10,7 @@ import range from "./switches-range.json";
 export const PAGE_PATH = "/ubiquiti-switches";
 export const HERO = range.hero;
 
-export const seo = {
-  title: "Ubiquiti Switches in Dubai, UniFi PoE & Aggregation | GS IT",
-  description:
-    "Ubiquiti switches in Dubai from GS IT, an Authorized Ubiquiti Partner. Compare UniFi Pro, Enterprise, Standard and Flex PoE switches for your network.",
-  imageAlt: "Ubiquiti rack switch and Flex 2.5G PoE desktop switch on a table",
-};
+// Visible content only: head tags and schema are in ./seo/ubiquiti-switches.seo.ts
 
 export const bannerData = {
   
@@ -26,10 +21,11 @@ export const bannerData = {
   description:
     "GS IT, an Authorized Ubiquiti Partner, supplies and configures UniFi PoE, aggregation and compact switches for comms rooms, server racks and branch offices in Dubai and across the UAE.",
   backgroundImage: "/assets/images/ubiquiti/ubiquiti-switches-hero-wide.webp",
+  backgroundImageAlt: "Ubiquiti UniFi rack switch and compact desktop switch",
   mobbanner: "/assets/images/ubiquiti/mob-ubiquiti-switches-hero.webp",
   buttons: [
-    { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range" },
-    { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: enq("expert", { src: "Hero: Book a consultation" }) },
+    { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: enq("expert", { src: "Hero: Book a consultation" }), hideUrl: true },
   ],
   points: [
     { value: `${portfolioData.years}+ Years`, desc: "Connecting businesses across the UAE" },
@@ -92,7 +88,7 @@ export const servicesData = {
     card("MapPin", "Network Design", "We map VLANs, uplinks and PoE loads before choosing models."),
     card("LayoutPanelLeft", "Rack Installation", "Engineers mount and patch each switch in your rack."),
     card("Wrench", "Configuration", "VLANs, port profiles and updates are set up in UniFi Network."),
-    card("ShieldCheck", "AMC Cover", "Critical faults get a 10-minute remote response for AMC clients."),
+    card("ShieldCheck", "AMC Cover", "AMC clients get a 0–10 minute remote response on all priorities."),
   ],
 };
 

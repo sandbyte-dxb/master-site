@@ -1,50 +1,13 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/FortinetZeroTrustAccess/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { seo, faqHeaderData } from "@/app/components/FortinetZeroTrustAccess/data";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
-import { schemaFilter } from "@/app/components/common/schemaFilter";
+import { fortinetZeroTrustAccessMetadata, fortinetZeroTrustAccessJsonLd } from "@/app/components/FortinetZeroTrustAccess/seo";
 
-const URL = `${SITE}/fortinet-zero-trust-access`;
-
-export const metadata: Metadata = {
-    title: seo.title,
-    description: seo.description,
-    alternates: { canonical: canonicalUrl(URL) },
-    openGraph: {
-        type: "website",
-        siteName: "GS IT",
-        url: URL,
-        title: seo.ogTitle,
-        description: seo.ogDescription,
-        images: [`${SITE}${seo.image}`],
-    },
-};
-
-// Breadcrumb and FAQ structured data
-const jsonLd = [
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-            { "@type": "ListItem", position: 1, name: "GS IT Store", item: `${SITE}/` },
-            { "@type": "ListItem", position: 2, name: "Fortinet Zero Trust Access", item: URL },
-        ],
-    },
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: faqHeaderData.faqData.map((f) => ({
-            "@type": "Question",
-            name: f.question,
-            acceptedAnswer: { "@type": "Answer", text: f.answer },
-        })),
-    },
-];
+// Head tags and JSON-LD live in the page's SEO file (FortinetZeroTrustAccess/seo.ts).
+export const generateMetadata = fortinetZeroTrustAccessMetadata;
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: fortinetZeroTrustAccessJsonLd() }} />
         <PageSchema path="/fortinet-zero-trust-access" />
         <Index />
     </>

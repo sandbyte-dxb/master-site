@@ -17,9 +17,10 @@ export const bannerData = {
   description:
     "Touch consoles that put Teams and Zoom meetings one tap away, and device navigators that run the displays, cameras and AV equipment in the room. GS IT supplies, installs and programs the full range.",
   backgroundImage: `${IMG}/banner.webp`,
+  backgroundImageAlt: "Meeting room with a Yealink touch console on the table",
   mobbanner: `${IMG}/banner.webp`,
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [

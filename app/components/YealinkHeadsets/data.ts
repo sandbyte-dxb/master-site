@@ -19,9 +19,10 @@ export const bannerData = {
   description:
     "Wireless and wired headsets for every desk, and speakerphones for small meetings. GS IT supplies and sets them up across the UAE, with ongoing support after go-live.",
   backgroundImage: "/assets/images/yealink-partner-dubai/banner.webp",
+  backgroundImageAlt: "Meeting room with a Yealink display, camera and touch console",
   mobbanner: "/assets/images/yealink-partner-dubai/banner.webp",
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [

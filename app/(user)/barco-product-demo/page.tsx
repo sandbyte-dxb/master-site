@@ -1,16 +1,9 @@
-import type { Metadata } from "next";
-import Index from "../../components/BarcoProductDemo/Index";
-import { canonicalUrl } from "@/app/components/common/site";
+import Index from "@/app/components/BarcoProductDemo/Index";
+import { barcoProductDemoMetadata } from "@/app/components/BarcoProductDemo/seo";
 
-export const metadata: Metadata = {
-    alternates: { canonical: canonicalUrl("/barco-product-demo") },
-    title: "Barco Product Demo",
-    description:
-        "",
-};
+// Head tags live in the page's SEO file (BarcoProductDemo/seo.ts).
+export const generateMetadata = barcoProductDemoMetadata;
 
-const page = async () => {
-    return <Index />;
-};
+const page = () => <Index />;
 
 export default page;

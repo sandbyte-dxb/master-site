@@ -12,15 +12,7 @@ export const CONTACT_URL = "/contact-it-services-dubai";
 const card = (name: string) => `${RT_IMG}/${name}-card.webp`;
 const store = (slug: string) => `${RT_STORE}/${slug}`;
 
-export const seo = {
-  title: "High Performing Cisco Routers Collection in Dubai | GS IT",
-  description:
-    "Buy Cisco Catalyst ISR and Meraki MX routers in Dubai, with SD-WAN, built-in security and LTE or 5G backup for branch offices.",
-  ogTitle: "Cisco Catalyst and Meraki Routers in Dubai | GS IT",
-  ogDescription:
-    "Cisco ISR 1100 and Meraki MX67 to MX95 routers for branch offices across the UAE, supplied, installed and supported by GS IT.",
-  image: MOB_BANNER, // Share image: the page's mobile banner
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: {
@@ -34,9 +26,10 @@ export const bannerData = {
   description:
     "Cisco Catalyst ISR and Meraki MX routers that connect your branches, internet links and cloud applications, with security built in. GS IT designs, installs and supports them, so every site stays connected.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Cisco routers mounted in a white network cabinet",
   mobbanner: MOB_BANNER,
   buttons: [
-    { text: "Explore routers", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore routers", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [

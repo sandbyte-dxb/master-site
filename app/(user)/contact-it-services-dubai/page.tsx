@@ -1,21 +1,9 @@
-import type { Metadata } from "next";
 import Index from "@/app/components/ContactUs/Index";
-import { seo, PAGE_PATH } from "@/app/components/ContactUs/data";
-import { SITE, canonicalUrl } from "@/app/components/common/site";
+import { contactMetadata } from "@/app/components/ContactUs/seo";
 
-const URL = `${SITE}${PAGE_PATH}`;
+// Head tags live in the page's SEO file (ContactUs/seo.ts).
+export const metadata = contactMetadata;
 
-export const metadata: Metadata = {
-    title: seo.title,
-    description: seo.description,
-    alternates: { canonical: canonicalUrl(URL) },
-    openGraph: { type: "website", siteName: "GS IT", locale: "en_AE", url: URL, title: seo.title, description: seo.description },
-};
-
-const page = () => (
-    <>
-        <Index />
-    </>
-);
+const page = () => <Index />;
 
 export default page;

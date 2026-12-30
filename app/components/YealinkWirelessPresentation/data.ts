@@ -16,9 +16,10 @@ export const bannerData = {
   description:
     "Share a laptop or phone screen to the room display in one press, with up to four presenters on screen in 4K. GS IT supplies and installs Yealink wireless presentation for meeting rooms and classrooms, with ongoing support after go-live.",
   backgroundImage: "/assets/images/yealink-partner-dubai/banner.webp",
+  backgroundImageAlt: "Meeting room with a Yealink display, camera and touch console",
   mobbanner: "/assets/images/yealink-partner-dubai/banner.webp",
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -31,8 +32,8 @@ export const bannerData = {
 
 export const waysData = {
   tag: "Choose by room",
-  heading: "Three Ways to Share\n Wirelessly in a Yealink Room",
-  highlightLast: 5,
+  heading: "Ways to Share Wirelessly in a Yealink Room",
+  highlightLast: 2,
   subhead: "The right setup depends on what is already in the room: just a display, a Yealink video system, or a MeetingBoard.",
   data: [
     {
