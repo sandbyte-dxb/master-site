@@ -1,4 +1,5 @@
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
+import HashButton from "@/app/components/common/HashButton";
 
 export interface SpecItem {
   label: string;
@@ -14,6 +15,7 @@ export interface SpecDataType {
   data: SpecItem[];
   note?: string;
   noteHref?: string; // turns the note into a link, e.g. "#full-specs"
+  hideUrl?: boolean; // optional, same-page noteHref ("#…"): a button instead of a link, so no address shows on hover
 }
 
 interface Props {
@@ -41,7 +43,11 @@ export default function SpecStrip({ data, variant, subtitleClass }: Props) {
           </div>
           {data.note && (
             <p className="mt-3 text-[13.5px] text-paragraph">
-              {data.noteHref ? (
+              {data.noteHref && data.hideUrl ? (
+                <HashButton href={data.noteHref} className="text-primary">
+                  {data.note}
+                </HashButton>
+              ) : data.noteHref ? (
                 <a href={data.noteHref} className="text-primary">
                   {data.note}
                 </a>

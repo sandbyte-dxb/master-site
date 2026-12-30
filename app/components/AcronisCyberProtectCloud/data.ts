@@ -30,17 +30,18 @@ export const bannerData: FeatureItem = {
   description:
     "Most businesses protect their data with three or four tools that never talk to each other. Acronis Cyber Protect Cloud puts backup, anti-ransomware and recovery into one agent and one console. GS IT deploys it, runs it for you, or licenses it to your team.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Acronis Cyber Protect Cloud layers for backup and security, with the Dubai skyline behind",
   mobbanner: mobileBanner(BANNER),
   buttons: [
-    primaryButton("Get a Cyber Protect Cloud proposal", acronisEnq.managed("Acronis Cyber Protect Cloud", PRODUCT)),
-    outlineButton("Request an Acronis licence quote", acronisEnq.licence("Acronis licensing / co-managed")),
+    { ...primaryButton("Get a Cyber Protect Cloud proposal", acronisEnq.managed("Acronis Cyber Protect Cloud", PRODUCT)), hideUrl: true },
+    { ...outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")), hideUrl: true },
   ],
   points: acronisPoints,
 };
 
 export const problemData: ProblemsDataType = {
   tag: "Why tool stacks fail",
-  heading: "Four Tools, \nFour Blind Spots",
+  heading: "Separate Tools \nLeave Blind Spots",
   highlightLast: 3,
   subhead:
     "Every separate backup, antivirus and patch tool is another console to check and another gap an attacker can use. The cost shows up on the day you need a clean restore.",
@@ -69,7 +70,7 @@ export const capabilitiesData: ServicesDataType = {
   subhead:
     "Cyber Protect Cloud is the base platform. Advanced packs add depth where you need it, so we scope only what your environment requires.",
   data: [
-    { icon: "ShieldCheck", title: "AI-based anti-ransomware", description: "Behavioural detection stops known and zero-day ransomware, and rolls back files it encrypted.", cost: { label: "", text: "An attack is stopped before it reaches your file shares." } },
+    { icon: "ShieldCheck", title: "AI-based anti-ransomware", description: "Behavioral detection stops known and zero-day ransomware, and rolls back files it encrypted.", cost: { label: "", text: "An attack is stopped before it reaches your file shares." } },
     { icon: "History", title: "Fast, flexible recovery", description: "File and folder, full system, bare-metal and Instant Restore, which boots a server as a virtual machine straight from its backup.", cost: { label: "", text: "The right restore for the problem, not a full rebuild every time." } },
     { icon: "Wrench", title: "Vulnerability assessment", description: "Find missing updates across Windows and third-party apps. Scheduled patch deployment comes with the Advanced Management pack.", cost: { label: "", text: "Known holes are found before they are exploited." } },
     { icon: "Database", title: "Your choice of storage", description: "Acronis-hosted cloud, public cloud such as Azure or Google Cloud, private cloud, or local network storage.", cost: { label: "", text: "Backups sit where your compliance rules say." } },
@@ -87,13 +88,13 @@ export const capabilitiesData: ServicesDataType = {
 export const capabilitiesCta: CtaBandData = {
   title: "Not sure you need Cyber Protect Cloud?",
   text: "Tell us what you run today. We check whether this pack fits, or whether another Acronis pack covers the gap better.",
-  button: { text: "Book a backup review", href: acronisEnq.review("Backup health review") },
+  buttons: [{ text: "Book a backup review", href: acronisEnq.review("Backup health review"), hideUrl: true }],
 };
 
 
 export const modelsData: TechMediumTableData = {
   tag: "Engagement models",
-  heading: "Licence It, \nor Have Us Run It",
+  heading: "License It, \nor Have Us Run It",
   highlightLast: 5,
   subhead:
     "Same Acronis Cyber Protect Cloud either way. The difference is who watches it every day and who acts when something goes wrong.",
@@ -108,10 +109,10 @@ export const modelsData: TechMediumTableData = {
     { feature: "Vulnerability review and patching", co: "Your IT team", managed: "GS IT" },
     { feature: "Recovery testing", co: "On request", managed: "Quarterly, documented" },
     { feature: "Monthly plain-language report", co: "Console access", managed: "Included" },
-    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 10-minute critical response" },
-    { feature: "Billing", co: "Licence subscription", managed: "One predictable monthly fee" },
+    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 0–10 minute remote response on all priorities" },
+    { feature: "Billing", co: "License subscription", managed: "One predictable monthly fee" },
   ],
-  cta: { button: "Compare both options for my setup", href: acronisEnq.managed("Fully managed Acronis"), background: "!p-0" },
+  cta: { button: "Compare both options for my setup", href: acronisEnq.managed("Fully managed Acronis"), background: "!p-0", hideUrl: true },
 };
 
 export const relatedData: RelatedCardsData = {
@@ -122,7 +123,7 @@ export const relatedData: RelatedCardsData = {
     "Cyber Protect Cloud runs on the same agent and console as the rest of Acronis Cyber Protect Cloud. Add packs as your needs grow.",
   linkLabel: "Learn more",
   items: [
-    { title: "Acronis partner hub", text: "Managed or licence-only Acronis from GS IT", href: "/acronis-partner-dubai" },
+    { title: "Acronis partner hub", text: "Managed or license-only Acronis from GS IT", href: "/acronis-partner-dubai" },
     { title: "Advanced Backup", text: "Continuous protection and database backup", href: "/acronis-advanced-backup" },
     { title: "Disaster Recovery", text: "Fail over to the cloud and keep working", href: "/acronis-disaster-recovery" },
     { title: "Advanced Security + EDR", text: "Detect, investigate and roll back attacks", href: "/acronis-security-edr" },
@@ -153,6 +154,6 @@ export const enquiryData = acronisEnquiry({
   steps: [
     { title: "Discovery call", text: "Tell us what you run, what you need to protect, and where your data must live." },
     { title: "Health review", text: "We check your current backup and security setup and show you the gaps." },
-    { title: "Your proposal", text: "Managed or licence-only, scoped to your environment, with the SLA in writing." },
+    { title: "Your proposal", text: "Managed or license-only, scoped to your environment, with the SLA in writing." },
   ],
 });

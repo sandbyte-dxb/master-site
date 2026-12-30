@@ -5,6 +5,7 @@ import { compareData as presentCompare } from "@/app/components/BarcoClickShareP
 
 const CDN = "/assets/images/barco";  
 const HERO = `${CDN}/cx-20.jpg`;
+const DEMO_URL = "/barco-product-demo";
 
 export const c10Data: BarcoProductData = {
   bannerData: {
@@ -20,9 +21,10 @@ export const c10Data: BarcoProductData = {
     description:
       "The C-10 brings two sources to the screen at once and adds touchback, blackboarding and annotation, so medium and large rooms can present and work on content together.",
     backgroundImage: HERO,
+    backgroundImageAlt: "Barco ClickShare base unit and ClickShare Button",
     mobbanner: HERO,
     buttons: [
-      { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: '' },
+      { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
       { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
     ], 
     points: [
@@ -142,7 +144,7 @@ export const c10Data: BarcoProductData = {
       "We bring a working unit and demo it on your laptops.",
       "You get a per-room proposal. Nothing is ordered until you agree.",
     ],
-    button: { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: '' },
+    button: { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
   },
 
   footNote: "Barco and ClickShare are trademarks of Barco NV.",

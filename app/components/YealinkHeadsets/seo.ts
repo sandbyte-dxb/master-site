@@ -9,7 +9,7 @@ import { catalogueData, faqHeaderData } from "./data";
 const PATH = "/yealink-headsets-and-speakerphones";
 const TITLE = "Yealink Headsets & Speakerphones in Dubai | GS IT";
 const DESCRIPTION =
-  "Yealink headsets and speakerphones in Dubai: Bluetooth, DECT and USB headsets, plus SP96, SP92, CP900 and CP700 speakerphones, supplied by GS IT.";
+  "Yealink headsets and speakerphones in Dubai: Bluetooth, DECT and USB headsets, plus SP96, SP92 and CP700 speakerphones, supplied by GS IT.";
 
 // Share image: the photo of the first product card on the page, with the product's name as alt text.
 export async function yealinkHeadsetsMetadata(): Promise<Metadata> {

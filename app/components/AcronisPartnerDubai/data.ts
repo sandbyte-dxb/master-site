@@ -37,8 +37,8 @@ export const bannerData: FeatureItem = {
   mobbanner: MOBILE_BANNER,
   buttons: [
     // Both open a tab of the quote form on this page
-    { ...primaryButton("Get a managed backup proposal", acronisEnq.managed("Fully managed Acronis")), hideUrl: true },
-    { ...outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")), hideUrl: true },
+    { ...primaryButton("Get a managed backup proposal", acronisEnq.managed("Fully managed Acronis")), shortText: "Get a backup proposal", hideUrl: true },
+    { ...outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")), shortText: "Request a license quote", hideUrl: true },
   ],
   points: acronisPoints,
 };
@@ -168,6 +168,7 @@ export const modelsData: TechMediumTableData = {
     title: "Renewing an Acronis license?",
     description: "Ask us to price both columns. Many teams find the managed plan replaces hours of weekly console work.",
     button: "Compare both options for my setup",
+    shortText: "Compare both options",
     href: acronisEnq.managed("Compare both models"),
     background: "bg-[#F5F9FC]",
   },

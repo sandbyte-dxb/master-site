@@ -3,7 +3,8 @@ import type { BarcoProductData } from "../Index";
  import { portfolioData } from "@/app/components/common/data";
 import { compareData as conferenceCompare } from "@/app/components/BarcoClickShareConference/data";
 
-const CDN = "/assets/images/barco"; 
+const CDN = "/assets/images/barco";
+const DEMO_URL = "/barco-product-demo";
 
 export const cx30Data: BarcoProductData = {
   bannerData: {
@@ -19,9 +20,10 @@ export const cx30Data: BarcoProductData = {
     description:
       "The CX-30 ships with two Buttons and shows two sources side by side, so two people can present in the same call. Touchback, blackboarding and annotation make it a working room, not just a screen.",
     backgroundImage: `${CDN}/cx-30-banner.jpeg`,
+    backgroundImageAlt: "Team meeting with a Barco ClickShare CX-30 and a remote participant on screen",
     mobbanner: `${CDN}/cx-30-mob-banner.jpeg`,
     buttons: [
-      { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: '' },
+      { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
       { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
     ],
     points: [
@@ -165,7 +167,7 @@ export const cx30Data: BarcoProductData = {
       "We bring a working unit and demo it on your laptops.",
       "You get a per-room proposal. Nothing is ordered until you agree.",
     ],
-    button: { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: '' },
+    button: { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
   },
 
   footNote: "Barco and ClickShare are trademarks of Barco NV.",
