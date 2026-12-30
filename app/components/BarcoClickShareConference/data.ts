@@ -9,11 +9,12 @@ export const bannerData = {
   badge: barcoBadge,
   crumbs: [{ label: "Barco", href: "/barco-partner-dubai" }, { label: "Wireless conferencing" }],
   tag: "ClickShare Conference range",
-  heading: "Barco ClickShare\nWireless Conferencing System",
-  highlightLast: 3,
+  heading: "Barco ClickShare\nWireless Conferencing in Dubai",
+  highlightLast: 4,
   description:
     "ClickShare Conference lets anyone start a Teams, Zoom or Webex call on their own laptop and run it through the room camera, microphones and display. GS IT supplies, installs and supports the CX-20, CX-30 and CX-50.",
   backgroundImage: `${CDN}/banner.jpeg`,
+  backgroundImageAlt: "Team presenting in a meeting room with a Barco ClickShare conferencing Button and laptop",
   mobbanner: `${CDN}/mob-banner.jpeg`,
   buttons: [
     { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
@@ -32,7 +33,7 @@ export const overviewData = {
   heading: "Bring your own meeting,\n use the room's AV",
   highlightLast:4,
   subhead:
-    "Plug in the Button and the laptop picks up the room camera, microphones, speakers and display. The call stays on whatever platform the organiser uses.",
+    "Plug in the Button and the laptop picks up the room camera, microphones, speakers and display. The call stays on whatever platform the organizer uses.",
   data: [
     {
       variant: "photo",
@@ -63,7 +64,7 @@ export const overviewData = {
 
 export const modelsData = {
   tag: "Compare models",
-  heading: "Three ClickShare Conference models,\nfrom huddle room to boardroom",
+  heading: "ClickShare Conference Models, from Huddle Room to Boardroom",
   highlightLast: 5,
   subhead: "Each step up adds Buttons, simultaneous sources and room integration.",
   data: [

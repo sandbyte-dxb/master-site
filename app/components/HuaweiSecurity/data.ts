@@ -12,25 +12,21 @@ const store = fwHref;
 // Card images: the product photos the firewall pages use
 const img = (slug: string) => `${FW_IMG}/${slug}.webp`;
 
-export const seo = {
-  title: "Huawei Firewalls in Dubai | HiSecEngine AI Firewalls | GS IT",
-  description: "Huawei HiSecEngine AI firewalls from GS IT in Dubai, from branch desktop models to data center firewalls, with policy design, installation and support.",
-  image: "/assets/images/huawei/og/og-huawei-network-security-products.jpg", // 1200 x 630 social card
-  imageAlt: "Huawei HiSecEngine AI firewalls, GS IT",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: { label: "Huawei partner in Dubai", logo: "/assets/images/huawei/huawei-logo.svg", alt: "Huawei" },
   
   tag: "Huawei network security",
-  heading: "Huawei HiSecEngine\n AI firewalls",
+  heading: "Huawei HiSecEngine AI Firewalls\n in Dubai",
   highlightLast: 2,
   description: "Current Huawei HiSecEngine firewalls for branches, head offices and data centers, including the new G series launched in 2026. GS IT designs your security policy, installs the firewalls and supports them after go-live.",
   backgroundImage: "/assets/images/huawei/security-hero-wide.webp",
+  backgroundImageAlt: "Huawei HiSecEngine firewall with a security shield behind it",
   mobbanner: "/assets/images/huawei/mob-security-hero.webp",
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }) },
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }), hideUrl: true },
   ],
   points: [
     { value: "240 Gbps", desc: "firewall throughput" },

@@ -3,8 +3,8 @@ const CDN = "/assets/images/barco";
 export const demoData = {
   logo: `${CDN}/barco.png`,
   tag: "Barco product demo",
-  heading: "Request a\nBarco demo",
-  highlightLast: 2,
+  heading: "Book a Barco ClickShare\nDemo in Dubai",
+  highlightLast: 3,
   description:
     "Share your details, the products you're interested in and a time that suits you. We'll confirm the demo by email.",
   form: {

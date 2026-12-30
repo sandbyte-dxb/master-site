@@ -8,11 +8,12 @@ const C10_URL = "/barco/wireless-presentation/clickshare-c-10";
 export const bannerData = {
   badge: barcoBadge,
   tag: "ClickShare Present range",
-  heading: "Barco ClickShare\nWireless Presentation System",
-  highlightLast: 3,
+  heading: "Barco ClickShare\nWireless Presentation in Dubai",
+  highlightLast: 4,
   description:
     "ClickShare Present connects any laptop to the meeting room display without cables, adapters or software installs. GS IT supplies, installs and supports the C-5 and C-10, and demos them in your own room first.",
   backgroundImage: `${CDN}/wps.jpg`,
+  backgroundImageAlt: "Presenter sharing charts wirelessly with a Barco ClickShare Button in a meeting room",
   mobbanner: `${CDN}/wps-mob-banner.jpeg`,
   buttons: [
     { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
@@ -62,7 +63,7 @@ export const overviewData = {
 
 export const modelsData = {
   tag: "Compare models",
-  heading: "Two ClickShare Present models,\nsized by room",
+  heading: "ClickShare Present Models Sized by Room",
   highlightLast: 3,
   subhead:
     "The C-5 covers huddle and small rooms with one source on screen. The C-10 adds a second source and interactive tools for medium to large rooms.",

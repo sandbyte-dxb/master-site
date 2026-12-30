@@ -1,57 +1,16 @@
-import type { Metadata } from "next";
-import Index from "../../components/BarcoClickShareConference/Index";
+import Index from "@/app/components/BarcoClickShareConference/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { canonicalUrl, SITE } from "@/app/components/common/site";
-import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
-import { faqHeaderData } from "@/app/components/BarcoClickShareConference/data";
+import { barcoClickShareConferenceMetadata, barcoClickShareConferenceJsonLd } from "@/app/components/BarcoClickShareConference/seo";
 
-const TITLE = "Barco ClickShare wireless conferencing system in Dubai - GS IT";
-const DESCRIPTION =
-  "Barco ClickShare Conference: run hybrid meetings from your laptop on the room camera and audio. Compare CX-20, CX-30 and CX-50 and book a demo with GS IT.";
-// Share image: the page's mobile banner
-const OG_IMAGE = `${SITE}/assets/images/barco/mob-banner.jpeg`;
+// Head tags and JSON-LD live in the page's SEO file (BarcoClickShareConference/seo.ts).
+export const generateMetadata = barcoClickShareConferenceMetadata;
 
-export const metadata: Metadata = {
-  alternates: {
-    canonical: canonicalUrl("/barco-clickshare-wireless-conferencing-systems"),
-  },
-  title: TITLE,
-  description: DESCRIPTION,
-  openGraph: {
-    title: TITLE,
-    description: DESCRIPTION,
-    type: "website",
-    url: canonicalUrl("/barco-clickshare-wireless-conferencing-systems"),
-    images: [
-      {
-        url: OG_IMAGE,
-        secureUrl: OG_IMAGE,
-        type: "image/jpeg",
-        width: 920,
-        height: 765,
-        alt: "Team in a meeting room sharing a laptop screen to the room display with a Barco ClickShare button",
-      },
-    ],
-  },
-};
-
-const page = async () => {
-  return (
+const page = () => (
     <>
-      {/* FAQPage schema built from the visible FAQ, so editing the FAQ updates the schema too */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: faqPageJsonLd(
-            "/barco-clickshare-wireless-conferencing-systems",
-            faqHeaderData.faqData,
-          ),
-        }}
-      />
-      <PageSchema path="/barco-clickshare-wireless-conferencing-systems" />
-      <Index />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: barcoClickShareConferenceJsonLd() }} />
+        <PageSchema path="/barco-clickshare-wireless-conferencing-systems" />
+        <Index />
     </>
-  );
-};
+);
 
 export default page;

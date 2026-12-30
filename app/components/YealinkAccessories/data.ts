@@ -17,9 +17,10 @@ export const bannerData = {
   description:
     "The microphones, sharing boxes, expansion modules and dongles that complete a Yealink meeting room or desk. GS IT supplies genuine Yealink accessories across the UAE.",
   backgroundImage: "/assets/images/yealink-partner-dubai/banner.webp",
+  backgroundImageAlt: "Meeting room with a Yealink display, camera and touch console",
   mobbanner: "/assets/images/yealink-partner-dubai/banner.webp",
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -48,7 +49,7 @@ export const waysData = {
       kicker: "Desk phones",
       title: "Modules and dongles",
       text: "Add line keys, Bluetooth, Wi-Fi or a wireless headset to Yealink IP phones.",
-      points: ["EXP50 and EXP43 colour modules", "BT41 Bluetooth, WF50 Wi-Fi", "EHS40 headset adapter"],
+      points: ["EXP50 and EXP43 color modules", "BT41 Bluetooth, WF50 Wi-Fi", "EHS40 headset adapter"],
       link: { text: "See desk phone accessories →", href: "#catalogue" },
     },
     {
@@ -127,8 +128,8 @@ const accessories: CataloguePhone[] = [
   accessory("yealink-exp50", {
     tag: "Expansion module",
     title: "Yealink EXP50",
-    text: "Expansion module with a 4.3-inch colour LCD for Yealink IP phones.",
-    pills: ["4.3-inch colour", "Line keys"],
+    text: "Expansion module with a 4.3-inch color LCD for Yealink IP phones.",
+    pills: ["4.3-inch color", "Line keys"],
     bestFor: "receptionists and assistants",
     series: "phone",
     features: ["module"],
@@ -136,9 +137,9 @@ const accessories: CataloguePhone[] = [
   accessory("yealink-exp43", {
     tag: "Expansion module",
     title: "Yealink EXP43",
-    text: "4.3-inch colour expansion module for T43U, T46U and T48U, with 20 keys per page across three pages.",
+    text: "4.3-inch color expansion module for T43U, T46U and T48U, with 20 keys per page across three pages.",
     pills: ["60 keys", "T4U series"],
-    bestFor: "receptionists and contact centres",
+    bestFor: "receptionists and contact centers",
     series: "phone",
     features: ["module"],
   }),
@@ -200,8 +201,8 @@ const accessories: CataloguePhone[] = [
 
 export const catalogueData = {
   tag: "Yealink accessories",
-  heading: "Popular\n accessories",
-  highlightLast: 1,
+  heading: "Yealink Accessories by Use",
+  highlightLast: 2,
   subhead: "The accessories we are asked for most. Need something else? Ask us for any Yealink accessory.",
   filters: {
     seriesTitle: "Used with",
@@ -270,7 +271,7 @@ export const faqHeaderData = {
     },
     {
       question: "Which expansion module fits our phones?",
-      answer: "The EXP43 is for the T43U, T46U and T48U. The EXP50 is the 4.3-inch colour module for other Yealink IP phones. Tell us your model and we confirm the right one.",
+      answer: "The EXP43 is for the T43U, T46U and T48U. The EXP50 is the 4.3-inch color module for other Yealink IP phones. Tell us your model and we confirm the right one.",
     },
     {
       question: "How do we add Bluetooth or Wi-Fi to a Yealink desk phone?",

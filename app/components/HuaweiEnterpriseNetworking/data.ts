@@ -10,25 +10,21 @@ import { contactData } from "@/app/components/common/data";
 const IMG = "/assets/images/huawei/networking";
 const BANNER = "/assets/images/huawei/networking-hero.webp";
 
-export const seo = {
-  title: "Huawei Enterprise Networking in Dubai | GS IT",
-  description: "Huawei CloudEngine switches, AirEngine Wi-Fi 7, NetEngine routers and HiSecEngine firewalls from GS IT in Dubai, with design, installation and support.",
-  image: "/assets/images/huawei/og/og-huawei-enterprise-networking.jpg", // 1200 x 630 social card
-  imageAlt: "Huawei enterprise networking switches, Wi-Fi 7, routers and firewalls, GS IT",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: { label: "Huawei partner in Dubai", logo: "/assets/images/huawei/huawei-logo.svg", alt: "Huawei" },
   crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Networking" }, { label: "Huawei", href: "/huawei-partner-dubai" }, { label: "Enterprise networking" }],
   tag: "Huawei enterprise networking",
-  heading: "Huawei enterprise networking\n switches, Wi-Fi 7, routers and firewalls",
+  heading: "Huawei Enterprise Networking in Dubai\n Switches, Wi-Fi 7, Routers & Firewalls",
   highlightLast: 6,
   description: "The current Huawei range for offices, campuses and data centers: CloudEngine switches, AirEngine Wi-Fi 7, NetEngine routers and HiSecEngine firewalls. GS IT designs the network, installs it and supports it after go-live.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Huawei enterprise networking range with switches, access points and an IdeaHub display",
   mobbanner: BANNER,
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }) },
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }), hideUrl: true },
   ],
   points: [
     { value: "No. 1", desc: "enterprise Wi-Fi 7 share, 2024" },
@@ -72,8 +68,8 @@ const ask = (type: string, title: string) => ({ text: "Ask about it", href: enq(
 // Learn more links go to the Huawei sub-category pages (switches, WLAN, routers, security)
 export const rangeData: FamilyGroupsData = {
   tag: "Huawei networking range",
-  heading: "Four product types,\n one network",
-  highlightLast: 2,
+  heading: "Huawei Products for Every Part of the Network",
+  highlightLast: 5,
   subhead: "Every Huawei networking family we supply, grouped by the job it does. Current generations only: end-of-sale and superseded models are left out, and we recommend their replacements.",
   navLabel: "Huawei product types",
   data: [

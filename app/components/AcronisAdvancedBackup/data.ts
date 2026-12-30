@@ -30,10 +30,11 @@ export const bannerData: FeatureItem = {
   description:
     "A nightly backup protects yesterday, so a 4pm server failure loses the whole day's work. Acronis Advanced Backup adds continuous protection, database backup and compliance reporting to Cyber Protect Cloud. GS IT sets it up and checks every job.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Acronis Advanced Backup layers of protected data beside servers, with the Dubai skyline behind",
   mobbanner: mobileBanner(BANNER),
   buttons: [
-    primaryButton("Get an Advanced Backup proposal", acronisEnq.managed("Acronis Advanced Backup", PRODUCT)),
-    outlineButton("Request an Acronis licence quote", acronisEnq.licence("Acronis licensing / co-managed")),
+    { ...primaryButton("Get an Advanced Backup proposal", acronisEnq.managed("Acronis Advanced Backup", PRODUCT)), hideUrl: true },
+    { ...outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")), hideUrl: true },
   ],
   points: acronisPoints,
 };
@@ -93,7 +94,7 @@ export const capabilitiesCta: CtaBandData = {
 
 export const modelsData: TechMediumTableData = {
   tag: "Engagement models",
-  heading: "Licence It, \nor Have Us Run It",
+  heading: "License It, \nor Have Us Run It",
   highlightLast: 5,
   subhead:
     "Same Acronis Advanced Backup either way. The difference is who watches it every day and who acts when something goes wrong.",
@@ -108,8 +109,8 @@ export const modelsData: TechMediumTableData = {
     { feature: "Failed-job remediation", co: "Your IT team, with escalation", managed: "GS IT, within SLA" },
     { feature: "Restore testing", co: "On request", managed: "Quarterly, documented" },
     { feature: "Monthly plain-language report", co: "Console access", managed: "Included" },
-    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 10-minute critical response" },
-    { feature: "Billing", co: "Licence subscription", managed: "One predictable monthly fee" },
+    { feature: "Escalation to a GS IT engineer", co: "Available", managed: "Included, 0–10 minute remote response on all priorities" },
+    { feature: "Billing", co: "License subscription", managed: "One predictable monthly fee" },
   ],
   cta: { button: "Compare both options for my setup", href: acronisEnq.managed("Fully managed Acronis"), background: "!p-0" },
 };
@@ -122,7 +123,7 @@ export const relatedData: RelatedCardsData = {
     "Advanced Backup runs on the same agent and console as the rest of Acronis Cyber Protect Cloud. Add packs as your needs grow.",
   linkLabel: "Learn more",
   items: [
-    { title: "Acronis partner hub", text: "Managed or licence-only Acronis from GS IT", href: "/acronis-partner-dubai" },
+    { title: "Acronis partner hub", text: "Managed or license-only Acronis from GS IT", href: "/acronis-partner-dubai" },
     { title: "Cyber Protect Cloud", text: "The base platform: backup and security in one agent", href: "/acronis-cyber-protect-cloud" },
     { title: "Disaster Recovery", text: "Fail over to the cloud and keep working", href: "/acronis-disaster-recovery" },
     { title: "Advanced Security + EDR", text: "Detect, investigate and roll back attacks", href: "/acronis-security-edr" },
@@ -138,7 +139,7 @@ export const faqHeaderData = {
   subhead: "",
   faqData: [
     { question: "What does Advanced Backup add to standard Acronis backup?", answer: "Continuous data protection, application-aware backup for database and mail clusters, the data protection map with compliance reporting, and more frequent Microsoft 365 and Google Workspace backups." },
-    { question: "Where are the backups stored?", answer: "On your own NAS or SAN, in the cloud, or both. Cloud options include Acronis-hosted storage, including the Acronis data centre in Dubai, and public clouds such as Microsoft Azure. We agree the destination with you during discovery." },
+    { question: "Where are the backups stored?", answer: "On your own NAS or SAN, in the cloud, or both. Cloud options include Acronis-hosted storage, including the Acronis data center in Dubai, and public clouds such as Microsoft Azure. We agree the destination with you during discovery." },
     { question: "How often are backups checked?", answer: "On the fully managed plan, our engineers review backup jobs every working day and fix failures within the SLA. Restores are tested every quarter and documented." },
     { question: "Can you take over our existing Acronis backups?", answer: "Yes. We review your current plans, retention and restore points, then close the gaps before changing anything." },
   ],
@@ -153,6 +154,6 @@ export const enquiryData = acronisEnquiry({
   steps: [
     { title: "Discovery call", text: "Tell us what you run, what you need to protect, and where your data must live." },
     { title: "Health review", text: "We check your current backup and security setup and show you the gaps." },
-    { title: "Your proposal", text: "Managed or licence-only, scoped to your environment, with the SLA in writing." },
+    { title: "Your proposal", text: "Managed or license-only, scoped to your environment, with the SLA in writing." },
   ],
 });

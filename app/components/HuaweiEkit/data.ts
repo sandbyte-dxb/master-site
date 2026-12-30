@@ -15,25 +15,21 @@ const isIdeaHub = (slug: string) => slug.startsWith("ideahub-");
 const store = (slug: string) => (isIdeaHub(slug) ? `${IH_STORE}/${slug}` : ekHref(slug));
 const img = (slug: string) => `${isIdeaHub(slug) ? IH_IMG : EK_IMG}/${slug}.webp`;
 
-export const seo = {
-  title: "Huawei eKit for SMEs in Dubai | Wi-Fi 7, Switches | GS IT",
-  description: "Huawei eKit Wi-Fi 7 access points, 2.5GE switches, routers and firewalls for SMEs, from GS IT in Dubai with design, installation and support.",
-  image: "/assets/images/huawei/og/og-huawei-ekit.jpg", // 1200 x 630 social card
-  imageAlt: "Huawei eKit networking for small and mid-size businesses, GS IT",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   
   crumbs: [{ label: "GS IT Store", href: "/" }, { label: "SME networking" }, { label: "Huawei" }],
   tag: "Huawei eKit",
-  heading: "Huawei eKit\n networking for small and mid-size businesses",
-  highlightLast: 6,
+  heading: "Huawei eKit Networking in Dubai\n for Small & Mid-Size Businesses",
+  highlightLast: 5,
   description: "Current Huawei eKit Wi-Fi 7 access points, 2.5GE switches, routers and firewalls, built for offices, hotels, schools and shops, and managed from one app. GS IT designs the network, installs it and supports it after go-live.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Huawei eKit access points, routers and switches for small businesses",
   mobbanner: "/assets/images/huawei/mob-ekit-hero.webp",
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }) },
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }), hideUrl: true },
   ],
   points: [
     { value: "Wi-Fi 7", desc: "access points" },

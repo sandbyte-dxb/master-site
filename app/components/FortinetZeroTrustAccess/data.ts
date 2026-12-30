@@ -15,26 +15,21 @@ const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg
 
 const BANNER = img("fortinet-zero-trust-hero.webp");
 
-export const seo = {
-  title: "Fortinet Zero Trust Access in Dubai | GS IT",
-  description: "FortiNAC, FortiAuthenticator, FortiToken Mobile and FortiPAM from GS IT in Dubai. Control every device, sign-in and admin session on your network.",
-  ogTitle: "Fortinet Zero Trust Access | GS IT",
-  ogDescription: "Network access control, MFA and privileged access management from one Fortinet partner in Dubai.",
-  image: BANNER,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: { logo: "/assets/images/fortinet/fortinet-authorized-partner.jpg", alt: "Fortinet Authorized Partner", wide: true },
   crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Security" }, { label: "Fortinet" }, { label: "Zero trust access" }],
   tag: "Fortinet Authorized Partner",
-  heading: "Zero trust access\n for every user and device",
+  heading: "Fortinet Zero Trust Access in Dubai\n for Every User & Device",
   highlightLast: 5,
   description: "Check every device, every sign-in and every admin session before it reaches your network. FortiNAC, FortiAuthenticator, FortiToken Mobile and FortiPAM work with your FortiGate, and GS IT designs, deploys and supports them.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Fortinet zero trust access gateway between users, devices and business apps",
   mobbanner: BANNER,
   buttons: [
-    { text: "Explore the products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#products" },
-    outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })),
+    { text: "Explore the products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#products", hideUrl: true },
+    { ...outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })), hideUrl: true },
   ],
   points: [
     { value: "4", desc: "products for devices, users and admins" },
@@ -80,7 +75,7 @@ export const whyData: BentoData = {
 
 export const productsData: ProductCardsData = {
   tag: "The products",
-  heading: "Four products,\n one access layer",
+  heading: "Fortinet Zero Trust Products",
   highlightLast: 3,
   subhead: "Start with the gap you need to close first. Each product works on its own and integrates with your FortiGate and the others.",
   data: [

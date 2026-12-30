@@ -7,15 +7,7 @@ import { VC_IMG, VC_STORE } from "@/app/components/CiscoProduct/products/video-c
 const BANNER = `${VC_IMG}/training-room-with-cisco-video-conferencing-dual-displays-and-ceiling-.webp`;
 export const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  title: "Cisco Video Conferencing in Dubai | Rooms, Boards, Desk | GS IT",
-  description:
-    "Buy Cisco video conferencing in Dubai: Room Bar, Room Bar Pro, Room Kit EQ, EQX, Room Kit Pro G2, Board Pro G3 and Desk Pro G2.",
-  ogTitle: "Cisco Video Conferencing in Dubai | GS IT",
-  ogDescription:
-    "Cisco room systems, boards and desk devices for Webex, Teams and Zoom, designed, installed and supported by GS IT in the UAE.",
-  image: BANNER,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: {
@@ -29,9 +21,10 @@ export const bannerData = {
   description:
     "Cisco room systems, boards and desk devices for Webex, Microsoft Teams and Zoom meetings. GS IT designs, installs and supports them, from a two-person huddle room to the boardroom.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Training room with Cisco video conferencing on two displays",
   mobbanner: BANNER,
   buttons: [
-    { text: "Explore systems", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore systems", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [

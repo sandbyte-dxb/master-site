@@ -13,25 +13,21 @@ const store = rtHref;
 // Card images: the same generic photos the product pages use
 const img = (name: string) => `${RT_IMG}/${name}.webp`;
 
-export const seo = {
-  title: "Huawei NetEngine AR Routers in Dubai | GS IT",
-  description: "Huawei NetEngine AR routers from GS IT in Dubai: branch gateways, SD-WAN, 5G and head office routers, with installation and support across the UAE.",
-  image: "/assets/images/huawei/og/og-huawei-network-routers.jpg", // 1200 x 630 social card
-  imageAlt: "Huawei NetEngine routers from branch to head office, GS IT",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: { label: "Huawei partner in Dubai", logo: "/assets/images/huawei/huawei-logo.svg", alt: "Huawei" },
   crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Routers" }, { label: "Huawei" }],
   tag: "Huawei network routers",
-  heading: "Huawei NetEngine routers\n from branch to head office",
+  heading: "Huawei NetEngine Routers in Dubai\n from Branch to Head Office",
   highlightLast: 5,
   description: "Current Huawei NetEngine AR enterprise routers for small offices, branches and headquarters, with SD-WAN, VPN, 5G and built-in Wi-Fi control. GS IT designs your WAN, installs the routers and supports them after go-live.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Stack of three Huawei NetEngine routers",
   mobbanner: BANNER,
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }) },
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }), hideUrl: true },
   ],
   points: [
     { value: "30 Gbps", desc: "head office forwarding" },

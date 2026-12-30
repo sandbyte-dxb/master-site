@@ -40,8 +40,7 @@ export const bannerData: FeatureItem = {
     { ...primaryButton("Get a managed backup proposal", acronisEnq.managed("Fully managed Acronis")), hideUrl: true },
     { ...outlineButton("Request an Acronis license quote", acronisEnq.licence("Acronis licensing / co-managed")), hideUrl: true },
   ],
-  // The shared Acronis stats with this page's response time; the other Acronis pages keep the shared list
-  points: acronisPoints.map((p) => (p.value === "10 min" ? { value: "0–10 min", desc: "Remote response on all priorities" } : p)),
+  points: acronisPoints,
 };
 
 export const problemData: ProblemsDataType = {
@@ -296,10 +295,6 @@ const enquiryForm = acronisEnquiry({
 });
 export const enquiryData = {
   ...enquiryForm,
-  // This page's response time in the form ticks; the other Acronis pages keep the shared tick
-  ticks: enquiryForm.ticks?.map((t) =>
-    t === "10-minute remote critical response on managed plans" ? "0–10 minute remote response on all priorities on managed plans" : t,
-  ),
   image: `${ACRONIS_IMG}/acronis-partner-dubai-cta.webp`,
   imagePosition: "right center", // the section is taller than the photo: keep the hands on the right in view
 };

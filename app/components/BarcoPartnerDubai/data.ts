@@ -89,7 +89,7 @@ export const rangeData = {
       ],
       fitLabel: "Best for",
       fit: "huddle rooms, training rooms and boardrooms.",
-      link: QUOTE,
+      links: [QUOTE, { text: "View ClickShare Present", href: "/barco-clickshare-wireless-presentation-system" }],
     },
     {
       media: "photo",
@@ -105,7 +105,7 @@ export const rangeData = {
       ],
       fitLabel: "Best for",
       fit: "hybrid rooms that join calls on any platform.",
-      link: QUOTE,
+      links: [QUOTE, { text: "View ClickShare Conference", href: "/barco-clickshare-wireless-conferencing-systems" }],
     },
     {
       media: "product",
@@ -138,7 +138,7 @@ export const rangeData = {
       ],
       fitLabel: "Best for",
       fit: "small and medium rooms using Microsoft Teams.",
-      link: QUOTE,
+      links: [QUOTE, { text: "View ClickShare Hub", href: "/barco-clickshare-hub" }],
     },
   ],
   platforms: {

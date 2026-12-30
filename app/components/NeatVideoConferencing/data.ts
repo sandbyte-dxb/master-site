@@ -9,15 +9,9 @@ import { NEAT_IMG as IMG, NEAT_STORE as STORE } from "@/app/components/NeatProdu
 // Neat category page (/neat-video-conferencing), from the Neat handoff (neat-video-conferencing/index.html).
 // Same layout as the Yealink category page, with a filterable catalogue and an enquiry form at the end.
 
-export const seo = {
-  url: "/neat-video-conferencing",
-  title: "Neat Video Conferencing Dubai | Bars, Boards, Pads | GS IT",
-  description:
-    "Neat video conferencing in Dubai: Neat Bar, Board, Pad and Center for every room size, on Teams, Zoom or Google Meet. Supplied and installed by GS IT.",
-  // Share image: the page's mobile banner
-  image: `${IMG}/neat-video-conferencing-mob-banner.jpeg`,
-  imageAlt: "Hybrid meeting in a conference room with a Neat Bar under the wall display and a Neat Pad on the table",
-};
+// Visible content only: head tags and schema are in ./seo.ts
+// The mobile banner, also the share image
+const MOB_BANNER = `${IMG}/neat-video-conferencing-mob-banner.jpeg`;
 
 export const bannerData: FeatureItem = {
   crumbs: [{ label: "GS IT Store" }, { label: "Video Conferencing" }, { label: "Neat" }],
@@ -27,9 +21,10 @@ export const bannerData: FeatureItem = {
   description:
     "Neat video conferencing for every room size: video bars, all-in-one boards, touch controllers and the 360° Neat Center. GS IT supplies, installs and supports the full range across the UAE as a Neat partner in Dubai.",
   backgroundImage: `${IMG}/neat-video-conferencing-banner.webp`,
-  mobbanner: seo.image,
+  backgroundImageAlt: "Two people on a video call with Neat devices in a meeting room",
+  mobbanner: MOB_BANNER,
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
   ],
   points: [
@@ -42,8 +37,8 @@ export const bannerData: FeatureItem = {
 
 export const waysData: WaysDataType = {
   tag: "How Neat rooms work",
-  heading: "Three ways to run\n a Neat meeting room",
-  highlightLast: 4,
+  heading: "Ways to Run a Neat Meeting Room",
+  highlightLast: 3,
   subhead: "The right setup depends on the screen you have, the size of the room, and whether guests bring their own meetings.",
   data: [
     {
@@ -63,7 +58,7 @@ export const waysData: WaysDataType = {
       kicker: "Most flexible",
       title: "BYOD",
       text: "A laptop runs any platform and uses the Neat camera and audio over USB-C.",
-      points: ["Webex, Meet or a client's platform", "No room licence needed", "Neat Bar BYOD edition for shared spaces"],
+      points: ["Webex, Meet or a client's platform", "No room license needed", "Neat Bar BYOD edition for shared spaces"],
     },
   ],
 };
@@ -217,9 +212,9 @@ export const faqHeaderData = {
         "Choose a Neat Bar if the room already has a good screen, or needs two or three displays. Choose a Neat Board if you want the screen, camera, audio and whiteboard in one touch device.",
     },
     {
-      question: "Do Neat rooms need a licence?",
+      question: "Do Neat rooms need a license?",
       answer:
-        "Yes, for native Microsoft Teams Rooms or Zoom Rooms, which are bought from Microsoft or Zoom. BYOD mode, where a laptop runs the meeting, does not need a room licence.",
+        "Yes, for native Microsoft Teams Rooms or Zoom Rooms, which are bought from Microsoft or Zoom. BYOD mode, where a laptop runs the meeting, does not need a room license.",
     },
     {
       question: "Can we mix Neat devices across the office?",

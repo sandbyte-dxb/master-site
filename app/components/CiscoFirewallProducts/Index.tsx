@@ -6,13 +6,13 @@ import ProcedureSteps, { type ProcedureDataType } from "@/app/components/common/
 import BarcoCta, { type CtaDataType } from "@/app/components/common/Sections/BarcoCta";
 import WaysCards, { type WaysDataType } from "@/app/components/common/Sections/WaysCards";
 import FirewallCatalogue from "@/app/components/common/Sections/FirewallCatalogue";
-import { bannerData, waysData, catalogueData, featuresData, procedureData, faqHeaderData, ctaData, footNote } from "./data";
+import { bannerData, waysData, catalogueData, featuresData, procedureData, faqHeaderData, ctaData, footNote, CONTACT_URL } from "./data";
 
 const Index = () => (
   <>
     <BannerMain bannerData={bannerData as FeatureItem} descstyle="max-w-[60ch]" desktopOverlay />
     <WaysCards data={waysData as WaysDataType} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
-    <FirewallCatalogue data={catalogueData} variant={"defaultBorder"} subtitleClass="max-w-[52ch] enquireHref='/" />
+    <FirewallCatalogue data={catalogueData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" enquireHref={CONTACT_URL} />
     <ServicesGrid data={featuresData as ServicesDataType} columns={3} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <ProcedureSteps data={procedureData as ProcedureDataType} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} />

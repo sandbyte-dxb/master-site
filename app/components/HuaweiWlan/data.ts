@@ -12,25 +12,21 @@ const store = wlHref;
 // Card images: the same generic photos the product pages use
 const img = (name: string) => `${WL_IMG}/${name}.webp`;
 
-export const seo = {
-  title: "Huawei AirEngine Wi-Fi 7 Access Points in Dubai | GS IT",
-  description: "Current Huawei AirEngine Wi-Fi 7 access points and WLAN controllers from GS IT in Dubai, with Wi-Fi survey, installation and support across the UAE.",
-  image: "/assets/images/huawei/og/og-huawei-wlan-solutions.jpg", // 1200 x 630 social card
-  imageAlt: "Huawei AirEngine Wi-Fi 7 access points and controllers, GS IT",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: { label: "Huawei partner in Dubai", logo: "/assets/images/huawei/huawei-logo.svg", alt: "Huawei" },
   
   tag: "Huawei WLAN",
-  heading: "Huawei AirEngine Wi-Fi 7\n access points and controllers",
+  heading: "Huawei AirEngine Wi-Fi 7\n Access Points in Dubai",
   highlightLast: 4,
   description: "Current Huawei Wi-Fi 7 access points for offices, schools, hotels and outdoor areas, plus the controllers that run them. GS IT surveys your site, plans coverage, installs the access points and supports them after go-live.",
   backgroundImage: "/assets/images/huawei/wlan-hero-wide.webp",
+  backgroundImageAlt: "Huawei AirEngine indoor and outdoor Wi-Fi access points",
   mobbanner: "/assets/images/huawei/mob-wlan-hero.webp",
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }) },
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("quote", { src: "Hero: Get a quote" }), hideUrl: true },
   ],
   points: [
     { value: "No. 1", desc: "enterprise Wi-Fi 7 share, 2024" },

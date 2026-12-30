@@ -15,26 +15,21 @@ const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg
 
 const BANNER = img("fortiap-hero.webp");
 
-export const seo = {
-  title: "FortiAP Wireless Access Points in Dubai | GS IT",
-  description: "FortiAP Wi-Fi 7, Wi-Fi 6E and Wi-Fi 6 access points from GS IT in Dubai, managed from your FortiGate, FortiEdge Cloud or FortiSASE.",
-  ogTitle: "FortiAP Wireless Access Points | GS IT",
-  ogDescription: "Secure Wi-Fi 7 access points managed from your FortiGate. Surveyed, installed and supported by GS IT.",
-  image: BANNER,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: { logo: "/assets/images/fortinet/fortinet-authorized-partner.jpg", alt: "Fortinet Authorized Partner", wide: true },
   crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Wireless" }, { label: "Fortinet" }, { label: "FortiAP" }],
   tag: "Fortinet Authorized Partner",
-  heading: "FortiAP\n secure Wi-Fi",
+  heading: "FortiAP Wireless Access Points\n in Dubai",
   highlightLast: 2,
   description: "Wi-Fi 7, Wi-Fi 6E and Wi-Fi 6 access points managed from your FortiGate, so wireless follows the same security policy as the rest of your network. GS IT surveys, installs and supports them.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Fortinet FortiAP access point from the front",
   mobbanner: BANNER,
   buttons: [
-    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-    outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })),
+    { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+    { ...outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })), hideUrl: true },
   ],
   points: [
     { value: "Wi-Fi 7", desc: "with the 6 GHz band" },
@@ -223,7 +218,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "Wi-Fi 7",
       extraTags: ["Outdoor"],
       title: "FortiAP 244K",
-      description: "Ruggedised IP67 Wi-Fi 7 for outdoor areas, with multi-gig and SFP+ uplinks.",
+      description: "Ruggedized IP67 Wi-Fi 7 for outdoor areas, with multi-gig and SFP+ uplinks.",
       image: img("fortiap-244k.webp"),
       href: store("fortiap-244K"),
       specs: [{ label: "Radios", value: "4 (2.4, 5, 6 GHz and scan), 2x2" }, { label: "Max data rate", value: "Up to 5.77 Gbps on 6 GHz" }, { label: "Ethernet", value: "1x multi-gig RJ45, 1x SFP+" }, { label: "PoE", value: "802.3bt" }],

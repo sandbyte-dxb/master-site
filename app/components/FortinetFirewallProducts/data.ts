@@ -18,15 +18,7 @@ const card = (file: string) => `${FG_IMG}/${file}`;
 const quote = (text: string, href: string) => ({ text, icon: "ArrowRight", bgButton: "bg-primary", dark: true, href });
 const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg-white", dark: false, href });
 
-export const seo = {
-  title: "Fortinet FortiGate Next-Gen Firewalls in Dubai | GS IT",
-  description:
-    "Compare current FortiGate next-generation firewalls for branch, campus and data center, with sizing, installation and support from GS IT in Dubai.",
-  ogTitle: "Fortinet FortiGate Firewalls in Dubai | GS IT",
-  ogDescription:
-    "Compare current FortiGate firewall models from branch to data center, supplied, installed and supported by GS IT in Dubai.",
-  image: MOB_BANNER, // Share image: the page's mobile banner
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: {
@@ -41,10 +33,13 @@ export const bannerData = {
   description:
     "Current FortiGate next-generation firewalls, from a small office to a data center. GS IT sizes each model to the traffic you need to inspect, then installs, licenses and supports it.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Two Fortinet FortiGate firewall appliances",
   mobbanner: MOB_BANNER,
+  // The mobile banner shows access points, so phones and the share image get their own alt
+  mobbannerAlt: "Three white Fortinet FortiAP wireless access points",
   buttons: [
-    { text: "Explore firewalls", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue" },
-    outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })),
+    { text: "Explore firewalls", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#catalogue", hideUrl: true },
+    { ...outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })), hideUrl: true },
   ],
   points: [
     { value: `${portfolioData.years}+ years`, desc: "delivering IT in the UAE" },

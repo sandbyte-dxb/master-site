@@ -15,26 +15,21 @@ const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg
 
 const BANNER = img("fortinet-management-analytics-hero.webp");
 
-export const seo = {
-  title: "Fortinet Management and Analytics in Dubai | GS IT",
-  description: "FortiManager, FortiAnalyzer, FortiGate Cloud and FortiAI from GS IT in Dubai. Configure, log and report on every Fortinet device in one place.",
-  ogTitle: "Fortinet Management and Analytics | GS IT",
-  ogDescription: "Central management, logging and AI-assisted operations for Fortinet networks, from one partner in Dubai.",
-  image: BANNER,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: { logo: "/assets/images/fortinet/fortinet-authorized-partner.jpg", alt: "Fortinet Authorized Partner", wide: true },
   crumbs: [{ label: "GS IT Store", href: "/" }, { label: "Security" }, { label: "Fortinet" }, { label: "Management and analytics" }],
   tag: "Fortinet Authorized Partner",
-  heading: "Management and analytics\n in one console",
-  highlightLast: 3,
+  heading: "Fortinet Management & Analytics\n in Dubai",
+  highlightLast: 2,
   description: "Every FortiGate, switch and access point configured, logged and reported from one place. FortiManager, FortiAnalyzer, FortiGate Cloud and FortiAI cut the time your team spends on routine changes and investigations. GS IT designs, deploys and supports them.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Fortinet management and analytics dashboard on a monitor with cloud and network icons",
   mobbanner: BANNER,
   buttons: [
-    { text: "Explore the products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#products" },
-    outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })),
+    { text: "Explore the products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#products", hideUrl: true },
+    { ...outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })), hideUrl: true },
   ],
   points: [
     { value: "1", desc: "console for every Fortinet device" },
@@ -80,7 +75,7 @@ export const whyData: BentoData = {
 
 export const productsData: ProductCardsData = {
   tag: "The products",
-  heading: "Four tools,\n one view of your network",
+  heading: "Fortinet Management Tools with One View of Your Network",
   highlightLast: 5,
   subhead: "Small networks often start with FortiGate Cloud. Larger ones run FortiManager and FortiAnalyzer, with FortiAI on top.",
   data: [
