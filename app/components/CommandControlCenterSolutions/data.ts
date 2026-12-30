@@ -614,7 +614,7 @@ const amcData: AmcData = {
     title: "Proof of readiness for your management.",
     text: "Every preventive maintenance visit ends with an inspection report covering tested hardware, resolved issues and current system health. You can use it as evidence in audits and management reviews.",
     kpis: [
-      { value: "10 min", label: "Remote critical response" },
+      { value: "0–10 min", label: "Remote response on all priorities" },
       { value: "Remote & On-Site", label: "Support for contract clients" },
     ],
   },
@@ -636,8 +636,8 @@ const amcData: AmcData = {
 
 const faqData = {
   tag: "FAQs",
-  heading: "Common Questions on \n Command and Control Centers",
-  highlightLast: 4,
+  heading: "Frequently Asked Questions \n on Command & Control Centers",
+  highlightLast: 5,
   items: [
     {
       question: "How much does a command center cost in Dubai?",
