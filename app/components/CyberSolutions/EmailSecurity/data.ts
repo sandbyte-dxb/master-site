@@ -514,7 +514,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         {
           question: "Do GS IT's email security solutions work with our existing Microsoft 365 environment?",
           answer: "Yes. Our email security gateway works with Microsoft 365 through mail routing or API integration, depending on the product selected, with no mail platform migration. Your existing mailboxes and licenses stay in place.",
-          links: [{ text: "Microsoft 365", href: "/m365" }],
+          links: [{ text: "Microsoft 365", href: "/microsoft-365" }],
         },
         {
           question: "We already have Microsoft Defender for Office 365. Why do we need additional email threat protection?",

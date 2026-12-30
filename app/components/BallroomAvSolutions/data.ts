@@ -20,11 +20,11 @@ const data = {
         hideUrl: true,
       },
       {
-        text: "Book a site survey",
+        text: "contavt us page",
         icon: "ArrowRight",
         bgButton: "bg-white",
         dark: false,
-        href: "#contact",
+        href: "/contact-it-services-dubai",
         hideUrl: true,
       },
     ],
@@ -51,7 +51,7 @@ const data = {
     tag: "Overview",
     heading: "Host Impactful \n Gatherings in Your Ballroom",
     highlightLast: 4,
-    subhead: "GS IT designs complete ballroom AV setups where voice clarity and high-definition visuals run without technical delays.",
+    subhead: "GS IT designs complete ballroom AV setups that give every table clear speech and sharp visuals.",
     items: [
       {
         type: "image",
@@ -512,7 +512,7 @@ const data = {
       ],
       cta: {
         text: "Ask about AV AMC",
-        href: "/contact-it-services-dubai",
+        href: "/av-annual-maintenance-contract",
       },
     },
     items: [
@@ -707,7 +707,7 @@ const data = {
           "Faults fixed before equipment reaches site",
           "Touch panel pages loaded and checked",
         ],
-        you: "We share progress updates and delivery dates",
+        you: "Review progress updates and confirm delivery dates",
         out: "Tested racks ready for installation",
         time: "Less time on site and fewer surprises during install",
       },
@@ -779,7 +779,7 @@ const data = {
       },
       {
         question: "Can the installation go ahead while our hotel keeps hosting events?",
-        answer: "Yes, system integration can proceed without disrupting your venue's ongoing booking schedule. Drilling, ceiling work, and primary cable pulls can be scheduled during after-hours or non-event windows. Divisible halls allow our team to work on one partitioned segment while remaining areas host guest functions normally.",
+        answer: "Yes. We plan the work around your booking calendar to keep disruption low. Drilling, ceiling work and main cable pulls can be scheduled after hours or between events. In divisible halls, our team can often work in one section while the others host events.",
       },
       {
         question: "What do you need from us to prepare a ballroom AV proposal?",
@@ -803,7 +803,7 @@ const data = {
       },
       {
         question: "Do wireless microphones need approval in the UAE?",
-        answer: "Yes, all wireless audio equipment in the UAE must use TDRA-approved frequency bands and type-approved hardware. GS IT supplies compliant wireless systems and performs RF spectrum scans on site to identify clear transmission channels. This step prevents signal overlap with nearby radio infrastructure in dense hospitality zones.",
+        answer: "Yes. Wireless microphones must use equipment and frequency bands approved by the UAE telecom regulator, TDRA, and some bands also need an individual TDRA authorization. GS IT recommends compliant systems, tells you if an authorization is needed, and scans your venue for clear channels to reduce the risk of interference during events.",
       },
       {
         question: "Will we need an AV technician on site for each event?",
@@ -811,7 +811,7 @@ const data = {
       },
       {
         question: "Can visiting DJs and bands connect to our ballroom sound system?",
-        answer: "Yes. We install stage boxes and audio tie-in panels near the stage for this purpose. Visiting crews can plug their mixer into the ballroom's sound system, and the DSP protects the speakers from sudden signal overload. Modern ballroom technology ensures that in-house microphone configurations and core room presets stay completely untouched for regular venue operations.",
+        answer: "Yes. We install stage boxes and audio tie-in panels near the stage for this purpose. Visiting crews can plug their mixer into the ballroom's sound system, and built-in limits help protect the speakers from overload. Your own microphone settings and room presets stay saved, so your team can return to them after the event.",
       },
       {
         question: "Can our ballroom host hybrid events?",

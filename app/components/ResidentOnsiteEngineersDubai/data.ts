@@ -17,7 +17,7 @@ const GRADIENT = {
 };
 
 export const residentOnsiteEngineers: ManagedItPage = {
-  slug: "resident-onsite-engineers-dubai",
+  slug: "resident-it-engineer-amc",
   seo: {
     title: TITLE,
     description: DESCRIPTION,

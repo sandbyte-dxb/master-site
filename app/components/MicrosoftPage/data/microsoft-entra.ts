@@ -52,7 +52,7 @@ export const page: MicrosoftPageData = {
     tag: "Microsoft Entra",
     heading: "Microsoft Entra ID in Dubai\nidentity and access for every app",
     highlightLast: 6,
-    description: "Microsoft Entra controls who can sign in, from which device and to which app. Entra ID, formerly Azure Active Directory, is the base. The wider Entra family adds identity governance, private app access and secure web access. GS IT designs your sign-in policies and rolls them out without locking users out.",
+    description: "Microsoft Entra controls who can sign in, from which device and to which app. Entra ID, formerly Azure Active Directory, is the base. The wider Entra family adds identity governance, private app access and secure web access. GS IT designs your sign-in policies and rolls them out in stages to reduce the risk of lockouts.",
     backgroundImage: "/assets/images/microsoft/microsoft-entra-banner.jpeg",
     backgroundImageAlt: "Employee signing in with face recognition on a phone next to a laptop",
     mobbanner: "/assets/images/microsoft/microsoft-entra-mob-banner.jpeg",

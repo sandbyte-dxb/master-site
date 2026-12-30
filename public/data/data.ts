@@ -31,8 +31,8 @@ export const footerData = {
       title: "IT Infrastructure",
       links: [
         { label: "Structured Cabling", href: "/structured-cabling-company" },
-        { label: "Switching & Routing", href: "/switching-routing" },
-        { label: "Business & Managed Wi-Fi", href: "/managed-wi-fi-solutions" },
+        { label: "Switching & Routing", href: "/switching-and-routing-solutions" },
+        { label: "Business & Managed Wi-Fi", href: "/managed-wifi-solutions-dubai" },
         { label: "Server Solutions", href: "/server-and-storage" },
         { label: "IP Telephony & PBX", href: "/ip-phone-solutions" },
       ],
@@ -71,7 +71,7 @@ export const footerData = {
     {
       title: "ELV & Surveillance",
       links: [
-        { label: "CCTV Installation", href: "/cctv-installation-and-maintenance" },
+        { label: "CCTV Installation", href: "/cctv-solutions" },
         { label: "SIRA CCTV Solutions", href: "/sira-approved-cctv-company-dubai" },
         { label: "Access Control", href: "/access-control-systems" },
         { label: "Biometric Attendance", href: "/biometric-attendance-solutions-dubai" },

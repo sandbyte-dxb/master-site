@@ -3,7 +3,7 @@ import Index from "@/app/components/SwitchingRouting/Index";
 import { canonicalUrl } from "@/app/components/common/site";
 
 export const metadata: Metadata = {
-  alternates: { canonical: canonicalUrl("/switching-routing") },
+  alternates: { canonical: canonicalUrl("/switching-and-routing-solutions") },
 };
 
 const page = async () => {

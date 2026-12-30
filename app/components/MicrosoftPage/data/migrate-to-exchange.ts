@@ -154,7 +154,7 @@ export const page: MicrosoftPageData = {
             points: [
               "Requires Exchange 2010 or later",
               "Express, minimal and full hybrid options",
-              "Full hybrid keeps shared free/busy and supports public folder migration",
+              "Full hybrid supports public folder migration, and can keep calendar availability shared if you run Exchange Server Subscription Edition",
               "Outlook reconnects with no profile rebuild",
             ],
             licence: {
@@ -174,7 +174,7 @@ export const page: MicrosoftPageData = {
             lead: "Batches of mailboxes move over time from very old Exchange versions.",
             points: [
               "Only for Exchange 2003 and 2007",
-              "For more than 2,000 mailboxes",
+              "Suits more than 150 mailboxes or a gradual move",
               "Needs directory synchronization",
             ],
             licence: {
@@ -257,7 +257,7 @@ export const page: MicrosoftPageData = {
             dim: "for Exchange 2016 and 2019",
             dimSpaced: true, // the h3 reads as one sentence: "End of support has passed for Exchange 2016 and 2019"
             text: [
-              "Microsoft stopped security updates for Exchange 2016 and 2019 on 14 October 2025.",
+              "Microsoft ended support for Exchange 2016 and 2019 on 14 October 2025. Its paid security updates ended in October 2026, so there is no longer any way to keep these servers patched.",
             ],
           },
           {

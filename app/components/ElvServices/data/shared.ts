@@ -4,7 +4,7 @@
 export const ELV_ROUTES = {
   elv: "/elv-company-in-dubai", // live /elv-company-in-dubai
   cctv: "/cctv-solutions", // live /sira-approved-cctv-company-dubai
-  cctvInstallation: "/cctv-installation-and-maintenance",
+  cctvInstallation: "/cctv-solutions",
   cctvAmc: "/cctv-amc-services-dubai",
   accessControl: "/access-control-systems",
   visitor: "/visitor-management-system",

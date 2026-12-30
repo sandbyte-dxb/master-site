@@ -440,7 +440,7 @@ export const intercomSystems: CyberSolutionPage = {
     },
     {
       type: "logos",
-      label: "Intercom Brands",
+      label: "Technology Partners",
       logos: [
         { src: `${LOGO}/dahua-logo.webp`, alt: "Dahua logo" },
         { src: `${LOGO}/hikvision-logo.webp`, alt: "Hikvision logo" },
@@ -647,7 +647,7 @@ export const intercomSystems: CyberSolutionPage = {
         {
           question: "Do you maintain intercom systems after installation?",
           answer:
-            "Yes, intercom maintenance is available under a GS IT annual maintenance contract (AMC), which covers scheduled checks and fault response. Maintenance and ongoing support are not offered outside an AMC. Systems installed by other intercom suppliers in Dubai can be added to a contract after an initial inspection.",
+            "Yes, intercom maintenance is available under a GS IT annual maintenance contract (AMC), which covers scheduled checks and fault response. If you don't need a contract, our on-call support can handle single faults, with the scope and cost approved by you first. Systems installed by other intercom suppliers in Dubai can be added to a contract after an initial inspection.",
           links: [
             { text: "annual maintenance contract (AMC)", href: "/it-amc-dubai" },
           ],
