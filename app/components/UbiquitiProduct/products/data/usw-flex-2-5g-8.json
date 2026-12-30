@@ -7,7 +7,7 @@
   "seo": {
     "title": "Ubiquiti Flex 2.5G (USW-Flex-2.5G-8) Switch in Dubai | GS IT",
     "description": "The Flex 2.5G brings eight 2.5 GbE ports to desks, walls or DIN rails in a small switch. Supplied and configured in Dubai and across the UAE by GS IT.",
-    "imageAlt": "Flex 2.5G front panel showing its 2.5 GbE jacks plus copper and fibre uplinks"
+    "imageAlt": "Flex 2.5G front panel showing its 2.5 GbE jacks plus copper and fiber uplinks"
   },
   "hero": {
     "tag": "Compact Series",
@@ -15,7 +15,7 @@
     "gallery": [
       {
         "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-2-5g-8-flex-2-5g-front-panel-showing-its-2-5-gbe-jacks-plus-copper-and-fibre.webp",
-        "alt": "Flex 2.5G front panel showing its 2.5 GbE jacks plus copper and fibre uplinks"
+        "alt": "Flex 2.5G front panel showing its 2.5 GbE jacks plus copper and fiber uplinks"
       },
       {
         "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-2-5g-8-flex-2-5g-rear-surface.webp",
@@ -71,7 +71,7 @@
     "subhead": "Eight multi-gig ports and two uplink connectors sit beside a USB-C power input.",
     "image": {
       "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-flex-2-5g-8-flex-2-5g-diagram-labelling-ports-led-usb-c-input-and-reset-button.webp",
-      "alt": "Flex 2.5G diagram labelling ports, LED, USB-C input and reset button",
+      "alt": "Flex 2.5G diagram labeling ports, LED, USB-C input and reset button",
       "width": 1400,
       "height": 812
     },
@@ -89,7 +89,7 @@
       {
         "icon": "<circle cx=\"5\" cy=\"12\" r=\"2\"/><circle cx=\"19\" cy=\"6\" r=\"2\"/><circle cx=\"19\" cy=\"18\" r=\"2\"/><path d=\"M7 12h4l6-6M11 12l6 6\"/>",
         "title": "10G SFP+",
-        "text": "The SFP+ port supports 10G and 1G fibre for an uplink to the core."
+        "text": "The SFP+ port supports 10G and 1G fiber for an uplink to the core."
       },
       {
         "icon": "<rect x=\"7\" y=\"9\" width=\"10\" height=\"6\" rx=\"3\"/><path d=\"M12 3v6M12 15v6\"/>",
@@ -453,7 +453,7 @@
       },
       {
         "question": "What does the GS IT AMC cover?",
-        "answer": "Under the optional AMC, GS IT covers firmware updates, user help and fault handling, and critical problems get a remote response within 10 minutes."
+        "answer": "Under the optional AMC, GS IT covers firmware updates, user help and fault handling, with a 0–10 minute remote response on all priorities."
       }
     ]
   },

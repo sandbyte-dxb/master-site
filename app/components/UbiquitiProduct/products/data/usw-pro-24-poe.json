@@ -6,7 +6,7 @@
   "model": "Pro 24 PoE",
   "seo": {
     "title": "Ubiquiti Pro 24 PoE (USW-Pro-24-PoE) Switch in Dubai | GS IT",
-    "description": "This 24-port Gigabit switch supplies PoE+ or PoE++ on every RJ45 port and adds two 10G SFP+ uplinks. Supplied and configured in Dubai by GS IT.",
+    "description": "Ubiquiti Pro 24 PoE (USW-Pro-24-PoE) switch in Dubai: 24 Gigabit ports with PoE+ or PoE++ and two 10G SFP+ uplinks. Supplied by GS IT.",
     "imageAlt": "Pro 24 PoE front, 24 Gigabit PoE jacks with two SFP+ ports at the right"
   },
   "hero": {
@@ -599,7 +599,7 @@
       },
       {
         "question": "What does an AMC from GS IT include?",
-        "answer": "Our optional AMC includes firmware work, help with user questions and fault fixes, with a 10-minute remote response for critical issues."
+        "answer": "Our optional AMC includes firmware work, help with user questions and fault fixes, with a 0–10 minute remote response on all priorities."
       }
     ]
   },

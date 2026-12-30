@@ -6,12 +6,12 @@
   "model": "Pro HD 24 PoE",
   "seo": {
     "title": "Ubiquiti Pro HD 24 PoE (USW-Pro-HD-24-PoE) in Dubai | GS IT",
-    "description": "The Pro HD 24 PoE gives every copper port PoE++ and adds four SFP+ ports for fibre uplinks. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "description": "The Ubiquiti Pro HD 24 PoE gives every copper port PoE++ and adds four SFP+ ports for fiber uplinks. Supplied and configured in Dubai by GS IT.",
     "imageAlt": "Pro HD 24 PoE front: 24 copper PoE++ ports beside four SFP+ uplinks"
   },
   "hero": {
     "tag": "Professional Series",
-    "description": "The Pro HD 24 PoE gives every copper port PoE++ and adds four SFP+ ports for fibre uplinks.",
+    "description": "The Pro HD 24 PoE gives every copper port PoE++ and adds four SFP+ ports for fiber uplinks.",
     "gallery": [
       {
         "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-hd-24-poe-pro-hd-24-poe-front-24-copper-poe-plus-plus-ports-beside-four-sfp-plus.webp",
@@ -71,7 +71,7 @@
     "subhead": "Twenty-two copper ports operate at 2.5 GbE, and a further two reach 10 GbE. Four SFP+ ports sit beside them.",
     "image": {
       "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-hd-24-poe-pro-hd-24-poe-panel-diagram-with-labelled-ports-and-inputs.webp",
-      "alt": "Pro HD 24 PoE panel diagram with labelled ports and inputs",
+      "alt": "Pro HD 24 PoE panel diagram with labeled ports and inputs",
       "width": 1400,
       "height": 892
     },
@@ -156,7 +156,7 @@
     "tag": "Network Features",
     "heading": "Routing & Security\n for PoE++ Deployments",
     "highlightLast": 3,
-    "subhead": "One switch can route, secure and prioritise traffic for the PoE++ devices it powers.",
+    "subhead": "One switch can route, secure and prioritize traffic for the PoE++ devices it powers.",
     "items": [
       {
         "icon": "<circle cx=\"6\" cy=\"6\" r=\"2.5\"/><circle cx=\"18\" cy=\"18\" r=\"2.5\"/><path d=\"M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5\"/>",
@@ -166,7 +166,7 @@
       {
         "icon": "<path d=\"M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2\"/>",
         "title": "AV-Friendly Settings",
-        "description": "Shure, Crestron, AES67, Dante, Q-SYS and NDI profiles are built in. QoS with DSCP prioritises media."
+        "description": "Shure, Crestron, AES67, Dante, Q-SYS and NDI profiles are built in. QoS with DSCP prioritizes media."
       },
       {
         "icon": "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
@@ -628,7 +628,7 @@
       },
       {
         "question": "Can GS IT help after the switch is installed?",
-        "answer": "GS IT offers an optional AMC that covers firmware maintenance, user assistance and fault repair. Critical problems receive a remote response within 10 minutes."
+        "answer": "GS IT offers an optional AMC that covers firmware maintenance, user assistance and fault repair, with a 0–10 minute remote response on all priorities."
       }
     ]
   },

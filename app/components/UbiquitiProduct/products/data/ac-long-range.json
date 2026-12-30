@@ -187,7 +187,7 @@
       },
       {
         "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
-        "title": "802.11k Neighbours",
+        "title": "802.11k Neighbors",
         "description": "Clients can ask which access points are close by."
       },
       {
@@ -615,7 +615,7 @@
       },
       {
         "question": "Can GS IT help after the installation?",
-        "answer": "An optional AMC from GS IT covers firmware, user questions and fault fixes, and urgent faults receive a remote response within 10 minutes."
+        "answer": "An optional AMC from GS IT covers firmware, user questions and fault fixes, with a 0–10 minute remote response on all priorities."
       }
     ]
   },

@@ -166,7 +166,7 @@
       {
         "icon": "<path d=\"M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2\"/>",
         "title": "Pro AV & QoS",
-        "description": "DSCP-based QoS prioritises sensitive streams. Profiles for Dante, Q-SYS, NDI, Crestron and others are built in."
+        "description": "DSCP-based QoS prioritizes sensitive streams. Profiles for Dante, Q-SYS, NDI, Crestron and others are built in."
       },
       {
         "icon": "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
@@ -184,7 +184,7 @@
     "tag": "Specifications",
     "heading": "USW-Pro-XG-48-PoE at a Glance",
     "highlightLast": 3,
-    "subhead": "All published details for the Pro XG 48 PoE are organised by category.",
+    "subhead": "All published details for the Pro XG 48 PoE are organized by category.",
     "note": "Performance figures are the maximum published values for the Pro XG 48 PoE.",
     "datasheet": "/assets/datasheets/ubiquiti/switches/Ubiquiti_Pro_XG_48_PoE_Data_Sheet.pdf",
     "panes": [
@@ -646,7 +646,7 @@
       },
       {
         "question": "Will GS IT remind us about warranty expiry?",
-        "answer": "We track warranty and licence dates as part of our standard service and send a reminder before each one ends, so renewals can be arranged in time."
+        "answer": "We track warranty and license dates as part of our standard service and send a reminder before each one ends, so renewals can be arranged in time."
       }
     ]
   },

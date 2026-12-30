@@ -6,7 +6,7 @@
   "model": "E7 Campus Indoor",
   "seo": {
     "title": "Ubiquiti E7 Campus WiFi 7 Access Point in Dubai | GS IT",
-    "description": "Both models come with wall and pole mounts, and VESA mounting is available as an option. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "description": "Ubiquiti E7 Campus WiFi 7 access point in Dubai from GS IT, with wall and pole mounts included and optional VESA mounting.",
     "imageAlt": "Front face of the Ubiquiti E7 Campus Indoor access point"
   },
   "hero": {
@@ -451,7 +451,7 @@
       {
         "icon": "<path d=\"M4 5h16l-6 7v6l-4 2v-8z\"/>",
         "title": "PRISM™ RF Filtering",
-        "description": "Active filtering inside the radios limits interference from neighbouring signals."
+        "description": "Active filtering inside the radios limits interference from neighboring signals."
       },
       {
         "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
@@ -490,7 +490,7 @@
         "kicker": "Captive hotspot portal",
         "title": "Visitor Login Methods",
         "items": [
-          "The landing page can show your organisation’s branding.",
+          "The landing page can show your organization’s branding.",
           "Vouchers and shared passwords are both accepted at sign-in.",
           "Paid access can be enabled through payment-based authentication.",
           "Sign-in can be handed to an external portal server.",

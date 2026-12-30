@@ -6,7 +6,7 @@
   "model": "U7 In-Wall",
   "seo": {
     "title": "Ubiquiti U7 In-Wall (U7-IW) Access Point in Dubai | GS IT",
-    "description": "Designed for hospitality rooms, the U7 In-Wall includes a 2.5 GbE switch that can pass PoE to one connected device when it receives…",
+    "description": "Ubiquiti U7 In-Wall WiFi 7 access point for hotel rooms in Dubai, with a built-in 2.5 GbE switch and PoE output. Supplied and configured by GS IT.",
     "imageAlt": "Ubiquiti U7 In-Wall faceplate in plain white"
   },
   "hero": {
@@ -27,7 +27,7 @@
       },
       {
         "src": "/assets/images/ubiquiti/wifi/ubiquiti-u7-in-wall-rear-of-the-ubiquiti-u7-in-wall-with-its-rj45-uplink-in-the-centre.webp",
-        "alt": "Rear of the Ubiquiti U7 In-Wall with its RJ45 uplink in the centre"
+        "alt": "Rear of the Ubiquiti U7 In-Wall with its RJ45 uplink in the center"
       }
     ],
     "keys": [
@@ -199,7 +199,7 @@
       {
         "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
         "title": "Assisted Roaming",
-        "description": "802.11k neighbour reports and 802.11v requests point clients to a nearby access point."
+        "description": "802.11k neighbor reports and 802.11v requests point clients to a nearby access point."
       },
       {
         "icon": "<path d=\"M3 18c3-8 6-8 9 0s6 8 9 0\" /><path d=\"M3 10c3-5 6-5 9 0s6 5 9 0\" opacity=\".55\"/>",

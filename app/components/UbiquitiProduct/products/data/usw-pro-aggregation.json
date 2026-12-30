@@ -71,7 +71,7 @@
     "subhead": "The front panel carries the network ports, and the rear panel holds the power inputs.",
     "image": {
       "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-aggregation-labelled-front-and-rear-panels-of-the-ubiquiti-hi-capacity-aggregation.webp",
-      "alt": "Labelled front and rear panels of the Ubiquiti Hi-Capacity Aggregation",
+      "alt": "Labeled front and rear panels of the Ubiquiti Hi-Capacity Aggregation",
       "width": 1400,
       "height": 892
     },
@@ -538,9 +538,9 @@
   },
   "accessories": {
     "tag": "Optional Accessories",
-    "heading": "Backup Power\n & Fibre Multiplexing",
+    "heading": "Backup Power\n & Fiber Multiplexing",
     "highlightLast": 3,
-    "subhead": "Battery backup and CWDM fibre options pair with this switch in a rack or comms room.",
+    "subhead": "Battery backup and CWDM fiber options pair with this switch in a rack or comms room.",
     "items": [
       {
         "image": "/assets/images/ubiquiti/switches/ubiquiti-ups-2u-rack-mount-battery-backup.webp",
@@ -558,16 +558,16 @@
       },
       {
         "image": "/assets/images/ubiquiti/switches/ubiquiti-cwdm-mux-demux-4-fibre-multiplexer.webp",
-        "alt": "Ubiquiti CWDM Mux Demux 4 fibre multiplexer",
+        "alt": "Ubiquiti CWDM Mux Demux 4 fiber multiplexer",
         "title": "CWDM Mux Demux 4",
-        "text": "Combines four CWDM wavelengths so several links can share one fibre.",
+        "text": "Combines four CWDM wavelengths so several links can share one fiber.",
         "enquire": true
       },
       {
         "image": "/assets/images/ubiquiti/switches/ubiquiti-cwdm-mux-demux-8-fibre-multiplexer.webp",
-        "alt": "Ubiquiti CWDM Mux Demux 8 fibre multiplexer",
+        "alt": "Ubiquiti CWDM Mux Demux 8 fiber multiplexer",
         "title": "CWDM Mux Demux 8",
-        "text": "Carries eight CWDM channels on one fibre and includes an expansion port.",
+        "text": "Carries eight CWDM channels on one fiber and includes an expansion port.",
         "enquire": true
       }
     ]
@@ -607,7 +607,7 @@
       },
       {
         "question": "Can GS IT support the switch after installation?",
-        "answer": "Through an optional AMC, GS IT handles firmware upkeep, end-user help and troubleshooting. Critical faults get a remote response within 10 minutes."
+        "answer": "Through an optional AMC, GS IT handles firmware upkeep, end-user help and troubleshooting, with a 0–10 minute remote response on all priorities."
       }
     ]
   },
