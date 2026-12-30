@@ -769,6 +769,7 @@ export const cloudPbxDubai: CyberSolutionContent = {
                 {
                   label: "Deployment",
                   text: "Microsoft 365 cloud, connected to a UAE SIP trunk through Direct Routing and a certified SBC",
+                  links: [{ text: "Direct Routing", href: "/microsoft-teams-direct-routing-dubai" }],
                 },
                 {
                   label: "Licensing",
