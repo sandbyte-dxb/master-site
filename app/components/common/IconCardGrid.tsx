@@ -22,6 +22,7 @@ export interface ctaItem {
   background: string;
   href?: string; // optional: where the button goes
   titleHref?: string; // optional: makes the title a link (see Cta)
+  hideUrl?: boolean; // optional, same-page href ("#…"): a button instead of a link, so no address shows on hover (default off)
 }
 export interface WorksWithItem {
   title: string;
@@ -136,7 +137,7 @@ export default function IconCardGrid({
           </div>
         )}
 
-        {data.cta?.title && <Cta items={data.cta} classcta="mt-52" />}
+        {data.cta?.title && <Cta items={data.cta} classcta="mt-52" hideUrl={data.cta.hideUrl} />}
         {footertext && (
           <p className="text-18 text-paragraph mt-52">
             Trusted by {portfolioFormatted.clients}+ UAE organizations to run
