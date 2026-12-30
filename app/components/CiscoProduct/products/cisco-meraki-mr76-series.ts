@@ -166,7 +166,7 @@ export const merakiMr76: LogitechProductData = {
           title: "Management",
           rows: [
             { label: "Platform", value: "Cisco Meraki dashboard" },
-            { label: "Licence", value: "Meraki licence required" },
+            { label: "License", value: "Meraki license required" },
           ],
         },
       ],
@@ -184,9 +184,9 @@ export const merakiMr76: LogitechProductData = {
           "No. Cisco's 2026 announcement covers Wi-Fi 6 indoor access points and states that the outdoor MR76 is not included.",
       },
       {
-        question: "Does it need a licence?",
+        question: "Does it need a license?",
         answer:
-          "Yes. Meraki access points need an active Meraki licence to run on the dashboard. We include the right licence tier and term in the proposal.",
+          "Yes. Meraki access points need an active Meraki license to run on the dashboard. We include the right license tier and term in the proposal.",
       },
       {
         question: "Are antennas included?",

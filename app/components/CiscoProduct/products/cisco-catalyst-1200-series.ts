@@ -47,7 +47,7 @@ export const catalyst1200: LogitechProductData = {
     highlightLast: 2,
     description:
       "Smart managed Gigabit switches for small businesses and branch offices, with PoE+ models and 1G or 10G uplinks.",
-    pills: ["No licence to buy", "Limited lifetime warranty"],
+    pills: ["No license to buy", "Limited lifetime warranty"],
     meta: [
       { label: "Brand", value: "Cisco" },
       { label: "Series", value: "Catalyst 1200" },
@@ -264,8 +264,8 @@ export const catalyst1200: LogitechProductData = {
         answer: "The 8-port, 16-port and most 24-port models are fanless. The 24FP and all 48-port models have one fan.",
       },
       {
-        question: "Does the Catalyst 1200 need a licence?",
-        answer: "No software licence is listed in Cisco’s datasheet. The features come with the switch.",
+        question: "Does the Catalyst 1200 need a license?",
+        answer: "No software license is listed in Cisco’s datasheet. The features come with the switch.",
       },
       {
         question: "Can it power access points and cameras?",

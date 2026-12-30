@@ -60,7 +60,7 @@ export const wireless9174: LogitechProductData = {
   },
   modelsData: {
     tag: "Models",
-    heading: "Two 9174 models\n for every ceiling",
+    heading: "9174 models\n for every ceiling",
     highlightLast: 3,
     subhead: "Same Wi-Fi 7 radios, with internal or external antennas. We pick the model for each space during the site survey.",
     groups: [

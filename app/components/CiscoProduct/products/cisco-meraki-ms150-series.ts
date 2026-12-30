@@ -148,7 +148,7 @@ export const merakiMs150: LogitechProductData = {
         icon: switchIcons.shieldLock,
         title: "Access security",
         description:
-          "802.1X, access lists, Dynamic ARP Inspection and DHCP snooping, with Adaptive Policy on the Advanced licence.",
+          "802.1X, access lists, Dynamic ARP Inspection and DHCP snooping, with Adaptive Policy on the Advanced license.",
       },
       {
         icon: switchIcons.cloud,
@@ -163,7 +163,7 @@ export const merakiMs150: LogitechProductData = {
     highlightLast: 3,
     paragraphs: [
       "The MS150 brings stacking and higher PoE to Meraki access switching. It replaces the MS210 and suits branches and campus floors that want cloud management with room to grow.",
-      "GS IT sizes the right models, stacks and licences for each site, then installs, configures and supports them after go-live.",
+      "GS IT sizes the right models, stacks and licenses for each site, then installs, configures and supports them after go-live.",
     ],
     facts: [
       { value: "80 Gbps", label: "stacking bandwidth" },
@@ -219,7 +219,7 @@ export const merakiMs150: LogitechProductData = {
           rows: [
             { label: "Access control", value: "802.1X, IPv4 and IPv6 access lists" },
             { label: "Protection", value: "Dynamic ARP Inspection, DHCP snooping, storm control" },
-            { label: "Adaptive Policy", value: "With Advanced licence" },
+            { label: "Adaptive Policy", value: "With Advanced license" },
           ],
         },
         {
@@ -253,9 +253,9 @@ export const merakiMs150: LogitechProductData = {
           "The MS150 suits branch and campus access with static routing. The Catalyst 9300-M adds full Layer 3, UPOE up to 90 W and higher stacking bandwidth.",
       },
       {
-        question: "Does the MS150 need a licence?",
+        question: "Does the MS150 need a license?",
         answer:
-          "Yes. Choose an Enterprise or Advanced licence for 1 to 10 years, or a Cisco Networking Subscription. Adaptive Policy needs the Advanced licence.",
+          "Yes. Choose an Enterprise or Advanced license for 1 to 10 years, or a Cisco Networking Subscription. Adaptive Policy needs the Advanced license.",
       },
       {
         question: "Will the MS150 fit a shallow rack?",
