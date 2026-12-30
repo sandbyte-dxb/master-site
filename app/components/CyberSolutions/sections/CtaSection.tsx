@@ -4,7 +4,8 @@ import type { SectionOf } from "./pick";
 
 // lightOverlay: optional (default off), a shorter white fade on desktop that keeps the right side of the photo clear;
 // tablets get a narrower text block, so it stays off the subject
-export default function CtaSection({ s, w = "max-w-[52ch]", lightOverlay = false }: { s: SectionOf<"cta">; w?: string; lightOverlay?: boolean }) {
+// mobileImageHeight / mobileImagePosition: optional, phones only: a fixed photo height in px and which part of the photo the crop keeps
+export default function CtaSection({ s, w = "max-w-[52ch]", lightOverlay = false, mobileImageHeight, mobileImagePosition }: { s: SectionOf<"cta">; w?: string; lightOverlay?: boolean; mobileImageHeight?: number; mobileImagePosition?: string }) {
   return (
     <Anchor id={s.id}>
       <FooterCta
@@ -23,6 +24,8 @@ export default function CtaSection({ s, w = "max-w-[52ch]", lightOverlay = false
         }}
         descclass={lightOverlay ? "max-w-[60ch] md:max-xl:max-w-[38ch]" : "max-w-[60ch]"}
         lightOverlay={lightOverlay}
+        mobileImageHeight={mobileImageHeight}
+        mobileImagePosition={mobileImagePosition}
         sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135px]"
       />
     </Anchor>
