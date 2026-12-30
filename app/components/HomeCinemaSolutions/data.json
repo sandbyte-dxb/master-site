@@ -144,7 +144,8 @@
     "rightItems": [
       {
         "title": "Effortless\nEntertainment Switching",
-        "description": "Move between movies, music, and gaming without constantly adjusting different system settings."
+        "description": "Move between movies, music, and gaming without constantly adjusting different system settings.",
+        "links": [{ "text": "gaming", "href": "/gaming-zone-solutions" }]
       },
       {
         "title": "Entertainment\nAcross Every Room",
