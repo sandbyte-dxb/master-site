@@ -106,7 +106,7 @@ export const meetingboardCByod: YealinkProductData = {
             { value: "Anti-glare panel" },
             { label: "Resolution", value: "3840 × 2160" },
             { label: "Color Gamut", value: "72% NTSC / 99% sRGB" },
-            { label: "Color Depth", value: "1.07 billion colours (10 bit)" },
+            { label: "Color Depth", value: "1.07 billion colors (10 bit)" },
             { label: "Contrast Ratio", value: "1200:1" },
             { label: "Max Brightness", value: "350 cd/m²" },
             { label: "Refresh Rate", value: "60 Hz" },

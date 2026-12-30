@@ -6,7 +6,7 @@ export const mvcs90: YealinkProductData = {
   slug: "yealink-mvcs90",
   seo: {
     title: "Buy Yealink MVC S90 Microsoft Teams Rooms System in Dubai | GS IT",
-    description: "A multi-camera Microsoft Teams Rooms system for boardrooms and large meeting spaces, with dual UVC86 PTZ cameras, an MCore Pro mini-PC, MTouch Plus panel and ",
+    description: "Yealink MVC S90 Microsoft Teams Rooms system in Dubai from GS IT, with dual UVC86 PTZ cameras and MCore Pro mini-PC for boardrooms and large rooms.",
   },
   name: "Yealink MVC S90",
   sku: "MVC S90-C5-007",

@@ -6,7 +6,7 @@ export const ct300: YealinkProductData = {
   slug: "yealink-ct300",
   seo: {
     title: "Yealink CT300 Advanced Room Device Navigator Dubai | GS IT",
-    description: "A professional room controller for AV-over-IP and Pro AV rooms, with RS232, RS422/485, relay, GPIO and IR control, dual network ports and open APIs for third-",
+    description: "Yealink CT300 room controller in Dubai from GS IT, with RS232, RS422/485, relay, GPIO and IR control for Pro AV and AV-over-IP rooms.",
   },
   name: "Yealink CT300",
   sku: "1303169",

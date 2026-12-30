@@ -6,7 +6,7 @@ export const uh46: YealinkProductData = {
   slug: "uh46",
   seo: {
     title: "Yealink UH46 USB Wired Headset Dubai | GS IT",
-    description: "The top Yealink USB wired headset, in mono or dual, with three AI noise-cancelling microphones, lift-to-mute boom and dual busylights for busy open offices an",
+    description: "Yealink UH46 USB headset in Dubai from GS IT, with three AI noise-canceling microphones, lift-to-mute boom and dual busylights.",
   },
   name: "Yealink UH46",
   image: "/assets/images/yealink/headsets/uh46/gallery-1.webp",

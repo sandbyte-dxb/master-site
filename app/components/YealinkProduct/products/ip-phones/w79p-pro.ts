@@ -6,7 +6,7 @@ export const w79pPro: YealinkProductData = {
   slug: "w79p-pro",
   seo: {
     title: "Yealink W79P Pro DECT IP Phone Dubai | Ruggedized DECT | GS IT",
-    description: "A DECT IP phone system: the W70B base station with the IP67 ruggedized W59R Pro handset. Up to 10 handsets, 10 SIP accounts and 20 simultaneous calls, with sa",
+    description: "Yealink W79P Pro DECT phone system in Dubai from GS IT, with the W70B base and IP67 W59R Pro handset. Up to 10 handsets and 20 calls.",
   },
   name: "Yealink W79P Pro",
   image: "/assets/images/yealink/ip-phones/w79p-pro/gallery-1.webp",

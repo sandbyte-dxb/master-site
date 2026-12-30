@@ -9,7 +9,7 @@ export const sp92: YealinkProductData = {
   slug: "sp92",
   seo: {
     title: "Yealink SP92 Bluetooth Speakerphone Dubai | GS IT",
-    description: "A compact Bluetooth 5.3 speakerphone with AI noise cancellation, a 50 mm speaker and up to 20 hours of talk time. Plug it in by USB-C, use the dongle, or pair",
+    description: "Yealink SP92 Bluetooth speakerphone in Dubai from GS IT, with AI noise cancellation, a 50 mm speaker and up to 20 hours of talk time.",
   },
   name: "Yealink SP92",
   image: `${IMG}/gallery-1.webp`,

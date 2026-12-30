@@ -6,7 +6,7 @@ export const yhs36E2: YealinkProductData = {
   slug: "yhs36-e2",
   seo: {
     title: "Yealink YHS36 E2 Wired Headset for IP Phones Dubai | GS IT",
-    description: "An analog wired headset in mono or dual that plugs straight into Yealink IP phones through a QD to RJ9 cable. Wideband audio, a noise-cancelling microphone an",
+    description: "Yealink YHS36 E2 wired headset in Dubai from GS IT. Plugs into Yealink IP phones by QD to RJ9 cable, with a noise-canceling microphone.",
   },
   name: "Yealink YHS36 E2",
   image: "/assets/images/yealink/headsets/yhs36-e2/gallery-1.webp",
@@ -92,7 +92,7 @@ export const yhs36E2: YealinkProductData = {
             { label: "Connection", value: "QD to RJ9" },
             { label: "Headset cable length", value: "0.9 m" },
             { label: "QD to RJ9 cable length", value: "1.2 m" },
-            { label: "Colour", value: "black" },
+            { label: "Color", value: "black" },
             { label: "Operating temperature", value: "-10 °C to +50 °C" },
             { label: "Boom", value: "300° bendable" },
           ],

@@ -6,7 +6,7 @@ export const mbRemote: YealinkProductData = {
   slug: "yealink-mb-remote",
   seo: {
     title: "Yealink MB-Remote Presenter Remote Dubai | MeetingBoard | GS IT",
-    description: "A presenter remote for MeetingBoard and MeetingBoard Pro, with page turning, air mouse, digital laser pointer and one-click meeting controls. Pre-paired and p",
+    description: "Yealink MB-Remote in Dubai from GS IT. A presenter remote for MeetingBoard with page turning, air mouse and digital laser pointer.",
   },
   name: "Yealink MB-Remote",
   sku: "1303133",

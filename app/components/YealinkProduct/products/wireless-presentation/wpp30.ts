@@ -6,7 +6,7 @@ export const wpp30: YealinkProductData = {
   slug: "yealink-wpp30",
   seo: {
     title: "Yealink WPP30 Wireless Presentation Pod Dubai | 4K | GS IT",
-    description: "A plug-and-play 4K wireless presentation pod. Plug it into a laptop, press the button and share to a Yealink MeetingBar, MVC, MeetingBoard or RoomCast, with n",
+    description: "Yealink WPP30 in Dubai from GS IT. A plug-and-play 4K wireless presentation pod for MeetingBar, MVC, MeetingBoard and RoomCast.",
   },
   name: "Yealink WPP30",
   image: "/assets/images/yealink/products/yealink-wpp30/gallery-1.webp",

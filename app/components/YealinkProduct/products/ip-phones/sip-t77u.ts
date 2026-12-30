@@ -6,7 +6,7 @@ export const sipT77u: YealinkProductData = {
   slug: "sip-t77u",
   seo: {
     title: "Yealink SIP-T77U IP Phone Dubai | 7-inch Touch SIP Phone | GS IT",
-    description: "A 7-inch touch SIP phone with dual USB ports, Ultra-HD voice and AI noise cancellation, for executives and professionals. Wi-Fi and Bluetooth through USB dong",
+    description: "Yealink SIP-T77U IP phone in Dubai from GS IT. A 7-inch touch SIP phone with dual USB ports, Ultra-HD voice and AI noise cancellation.",
   },
   name: "Yealink SIP-T77U",
   image: "/assets/images/yealink/ip-phones/sip-t77u/gallery-1.webp",
