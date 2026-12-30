@@ -17,9 +17,8 @@ import { largeHomeWifiSolutions as page } from "./data";
 // The head tags and JSON-LD are in ./seo.ts, printed by the route's page.tsx.
 const Index = () => (
   <>
-    <Hero page={page} desktopOverlay={false} sideFadeWide
-    
-     sideFadeVariant="medium" />
+    <Hero page={page} desktopOverlay={false} sideFadeWide sideFadeVariant="medium"
+      mobileImageHeight={340} mobileImagePosition="right 70%" imageQuality={90} />
     <TilesSection s={section(page, 0, "tiles")} /> {/* #overview */}
     <SolutionCardsSection s={section(page, 1, "solutionCards")} /> {/* #obstacles */}
     <CompareSection s={section(page, 2, "compare")} /> {/* #planning */}

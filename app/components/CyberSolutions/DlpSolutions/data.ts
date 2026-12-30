@@ -194,6 +194,10 @@ export const dlpSolutions: CyberSolutionContent = {
         height: 756,
       },
       imagePosition: "66% 50%",
+      // below 1024px: zoomed in so the laptop tile (68% across the photo) sits in the centre of the box
+      imageClass: "max-lg:!left-[-56.25%] max-lg:!w-[156.25%] max-lg:!max-w-none max-lg:!object-[68%_50%]",
+      imageSizes: "(min-width:1024px) 45vw, 157vw",
+      figureClass: "md:max-lg:min-h-[340px]",
       title: "What a DLP Policy Can Do",
       text: "Depending on the configured policy, the platform can block a transfer, restrict it, send an alert or ask for approval before sensitive data leaves the business. Policy events are recorded, giving your team and auditors a clear view of how data is handled.",
       button: {

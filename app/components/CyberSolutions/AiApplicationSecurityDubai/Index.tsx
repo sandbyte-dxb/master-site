@@ -6,7 +6,8 @@ import ChoicesSection from "../sections/ChoicesSection";
 import GridSection from "../sections/GridSection";
 import OverviewSection from "../sections/OverviewSection";
 import ProblemsSection from "../sections/ProblemsSection";
-import ReviewsSection from "../sections/ReviewsSection";
+import Testimonials from "@/app/components/common/Testimonials";
+import { testimonialsData } from "@/app/components/common/data";
 import BlocksSection from "../sections/BlocksSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
@@ -30,10 +31,10 @@ const Index = async () => (
     <ChoicesSection s={section(page, 6, "choices")} /> {/* #ai-deploy */}
     <LogosSection s={section(page, 7, "logos")} />
     <ChoicesSection s={section(page, 8, "choices")} /> {/* #ai-solutions */}
-    <ReviewsSection s={section(page, 9, "reviews")} /> {/* #client-reviews */}
-    <OverviewSection s={section(page, 10, "overview")} /> {/* #why-gs-it */}
-    <BlocksSection s={section(page, 11, "blocks")} /> {/* #ai-related */}
-    <FaqBlock s={section(page, 12, "faq")} /> {/* #ai-faq */}
+    <Testimonials data={testimonialsData.review} header={testimonialsData.Header} /> {/* the common client reviews, not in data.ts */}
+    <OverviewSection s={section(page, 9, "overview")} /> {/* #why-gs-it */}
+    <BlocksSection s={section(page, 10, "blocks")} /> {/* #ai-related */}
+    <FaqBlock s={section(page, 11, "faq")} /> {/* #ai-faq */}
     <Enquiry page={page} />
   </>
 );

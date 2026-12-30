@@ -1079,18 +1079,7 @@ export const cloudPbxDubai: CyberSolutionContent = {
         },
       ],
     },
-    {
-      id: "client-reviews",
-      type: "reviews",
-      head: {
-        tag: "Client reviews",
-        heading: "Trusted by\n1,500+ Dubai Businesses",
-        highlightLast: 3,
-        subhead: "",
-      },
-      // Without the Raha International School review (an AV project). Add a phone-system client's name here once one is approved.
-      only: ["Likhitha Sudarsanan", "Sreejesh Sasikumar"],
-    },
+  
     {
       id: "why-gs-it",
       type: "overview",

@@ -30,6 +30,7 @@ export default function TelephoneCabling() {
         desktopOverlay
         tabletOneLine
         mobileImageHeight={340}
+        mobileImagePosition="center 40%"
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <CablingExplainer data={data.explainer} hideMobileImage />
@@ -44,7 +45,14 @@ export default function TelephoneCabling() {
       <Testimonials data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />
       <TechPartners headerData={cablingPartnersHeader} variant={"subtitle"} logo={logoData} />
       <FaqSection {...data.faq} />
-      <ContactSection data={data.contact} mobileImageHeight={340} />
+      {/* phones and tablets: the photo as a 340px block above the copy. Its left edge is washed out, so it is laid out 15% wider than the screen from the right and that strip stays outside */}
+      <ContactSection
+        data={data.contact}
+        mobileImageHeight={340}
+        imageBlockOnTablet
+        mobileImagePosition="right top"
+        mobileImageClass="!left-auto !w-[115%] !max-w-none"
+      />
     </>
   );
 }

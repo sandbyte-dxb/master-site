@@ -17,6 +17,7 @@ const Index = () => {
   return (
     <>
       <BannerMain bannerData={bannerData}  darkMode={true}
+      mobileImageHeight={340} mobileImagePosition="center 38%"
       sideFadeVariant="light"
 
       darkModeDesktopOnly classpointdes="lg:w-[170px]  3xl:w-[219px]"
@@ -31,7 +32,7 @@ const Index = () => {
       <WhyChooseUs data={ITArchitectureData} variant={'subtitle'} subtitleClass="max-w-full" />
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} imgheight="h-[26px] w-[80px] max-w-full md:h-[32px] md:w-[104px] lg:h-[36px] lg:w-[124px] 2xl:h-[42px] 2xl:w-[144px] object-contain mx-auto" />
       <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
-      <FooterCta data={recomData} descclass="max-w-[74ch]" sectionspace="pt-[calc((100vw-32px)*0.831+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[175.5px]" />
+      <FooterCta data={recomData} mobileImageRatio="1000/831" mobileImageMaxHeight={440} mobileImagePosition="center 5%" descclass="max-w-[74ch]" sectionspace="pt-[calc((100vw-32px)*0.831+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[175.5px]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
     </>
   );

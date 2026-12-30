@@ -3,7 +3,8 @@ import TrustedBy from "@/app/components/common/TrustedBy";
 import InfoTileGrid from "@/app/components/common/Sections/InfoTileGrid";
 import CanCannotColumns from "@/app/components/common/Sections/CanCannotColumns";
 import CtaBand from "@/app/components/common/Sections/CtaBand";
-import QuoteBand from "@/app/components/common/Sections/QuoteBand";
+import Testimonials from "@/app/components/common/Testimonials";
+import { testimonialsData } from "@/app/components/common/data";
 import FactorTiles from "@/app/components/common/Sections/FactorTiles";
 import IconRoleGrid from "@/app/components/common/Sections/IconRoleGrid";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
@@ -25,7 +26,6 @@ import {
   processData,
   slaData,
   teamData,
-  reviewData,
   costData,
   costNote,
   startData,
@@ -57,7 +57,9 @@ const Index = () => (
     <GettingStartedSection data={processData} columns={4} id="process" />
     <SlaEscalationSection data={slaData} id="sla" />
     <TeamAccreditationSection data={teamData} columns={3} fadeOnMobile />
-    <QuoteBand data={reviewData} id="reviews" />
+    <div id="reviews" className="scroll-mt-8">
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+    </div>
     <FactorTiles data={costData} id="cost">
       <CtaBand data={costNote} className="mt-6" />
     </FactorTiles>

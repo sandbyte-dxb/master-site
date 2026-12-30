@@ -277,7 +277,7 @@ export type Section =
   // Large figure card beside four reasons
   | (Base & { type: "why"; lead: { value: string; title: string; text: string }; items: IconItem[] })
   // Photo beside a checklist panel; button: optional action under the text (e.g. "Book a backup assessment")
-  | (Base & { type: "platform"; image: Img; title: string; text: string; checks: string[]; button?: LinkItem & { shortText?: string; hideUrl?: boolean }; imagePosition?: string })
+  | (Base & { type: "platform"; image: Img; title: string; text: string; checks: string[]; button?: LinkItem & { shortText?: string; hideUrl?: boolean }; imagePosition?: string; imageClass?: string; figureClass?: string; imageSizes?: string })
   // Red-tagged risk cards with a "How we stop it" line (RiskCards; data protection pages)
   | (Base & { type: "risks"; items: RiskItem[] })
   // Photo beside a panel per service: title, text, button, then a two-column list of titled items or a checklist (ServiceRows)

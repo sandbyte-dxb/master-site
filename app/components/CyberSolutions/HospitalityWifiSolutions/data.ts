@@ -46,7 +46,7 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
       { value: "Up to 24/7", desc: "Remote support, depending on your plan" },
     ],
     image: { src: `${IMG}/hotel-wifi-hero.webp`, alt: HERO_ALT, width: 1886, height: 834 },
-    mobileImage: `${IMG}/hotel-wifi-hero-960.webp`,
+    mobileImage: `${IMG}/hero-mobile.jpg`,
   },
   sections: [
     {

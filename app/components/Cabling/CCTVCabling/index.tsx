@@ -30,6 +30,7 @@ export default function CCTVCabling() {
         desktopOverlay
         tabletOneLine
         mobileImageHeight={340}
+        mobileImagePosition="center 38%"
       />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <CablingExplainer data={data.explainer} />

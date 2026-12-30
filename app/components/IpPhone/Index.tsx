@@ -14,7 +14,7 @@ import Corebenefits, { type ChecklistData } from "@/app/components/common/Grid/G
 
 
 import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
-import { bannerData, recomData, faqHeaderData, installationData, makingswichData, partnersHeaderData, logoData, whygsData, checklistData, ipTelephoneData, reviewNames } from "./data";
+import { bannerData, recomData, faqHeaderData, installationData, makingswichData, partnersHeaderData, logoData, whygsData, checklistData, ipTelephoneData } from "./data";
 const Index = () => {
   return (
     <>
@@ -26,7 +26,7 @@ const Index = () => {
       <Deplyentprocedure approachData={installationData} variant={'subtitleBorder'} />
       <WhyGsit data={whygsData} variant={'subtitleBorder'} subtitleClass="max-w[200ch]" /> 
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={logoData} /> 
-      <Testimonials data={testimonialsData.review.filter((r) => reviewNames.includes(r.name))} header={testimonialsData.Header} />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
       <FooterCta data={recomData} descclass="max-w-[74ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[199.5px]" />
 

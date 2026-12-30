@@ -92,6 +92,8 @@ interface ctaProps {
   imageFromLg?: boolean;
   /** Opt-in: on tablet and small laptops (768-1279px), where the copy and form stack over the photo, a white overlay keeps them readable */
   tabletOverlay?: boolean;
+  /** Opt-in: on desktop (1280px and up), a light white overlay over the whole photo, behind the copy and the form (default off) */
+  desktopOverlay?: boolean;
   /** Opt-in: a whiter form card, so its labels stay readable over a dark part of the photo (default off) */
   whiterForm?: boolean;
 
@@ -162,6 +164,7 @@ export default function FooterCtaWithForm({
   mobileImageFade = false,
   imageFromLg = false,
   tabletOverlay = false,
+  desktopOverlay = false,
   whiterForm = false,
   customSubmit = true,
 }: ctaProps) {
@@ -505,6 +508,8 @@ export default function FooterCtaWithForm({
 
       {tabletOverlay && <div aria-hidden="true" className="hidden md:block xl:hidden absolute inset-0 bg-white/75" />}
 
+      {desktopOverlay && <div aria-hidden="true" className="hidden xl:block absolute inset-0 bg-white/45" />}
+
       <div className={`hidden ${imageFromLg ? "lg:block" : "md:block"} 3xl:hidden absolute inset-x-0 bottom-0 h-[55%] bg-[linear-gradient(0deg,#fff_0%,rgba(255,255,255,0.82)_38%,rgba(255,255,255,0)_100%)]`} />
 
 
@@ -537,7 +542,7 @@ export default function FooterCtaWithForm({
               </div>
 
               {data.points && data.points.length > 0 && (
-                <div className="grid grid-cols-1 md:grid-cols-[max-content_max-content] w-fit gap-2 md:gap-6 xl:gap-x-[52px]">
+                <div className="grid grid-cols-1  w-fit gap-2 md:gap-3 xl:gap-x-[52px]">
                   {data.points.map((item, i) => (
                     <div className="flex gap-2 items-start" key={i}>
                       <div className="mt-[3px] md:mt-1 flex items-center w-5 h-5 shrink-0 rounded-full bg-primary justify-center">

@@ -13,7 +13,7 @@ export const bannerData = {
   highlightLast: 3,
   description: "Create a professional podcast room with integrated AV systems that bring audio, video, lighting and control together around your recording workflow in the UAE.",
   backgroundImage: "/assets/images/podcast-room-solutions/banner.jpeg",
-  mobbanner: "/assets/images/podcast-room-solutions/mob-banner.jpg",
+  mobbanner: "/assets/images/podcast-room-solutions/mob-banner-full.jpg",
   backgroundImageAlt: "Podcast desk with microphones on boom arms, headphones and a laptop",
   points: [
     { value: `${portfolioData.years}+ years`, desc: "Delivering AV across the UAE" },
@@ -175,7 +175,7 @@ export const whyChooseUsData = {
 }
 export const recomData = {
   backgroundImage: "/assets/images/podcast-room-solutions/ctabanner.jpeg",
-  mobbanner: "/assets/images/podcast-room-solutions/mob-ctabanner.jpg",
+  mobbanner: "/assets/images/podcast-room-solutions/mob-cta-full.jpg",
   tag: "Get Started",
   heading: "Ready to Build Your \n Podcast Room in Dubai?",
   highlightLast: 8,

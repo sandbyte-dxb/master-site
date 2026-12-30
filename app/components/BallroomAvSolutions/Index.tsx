@@ -53,7 +53,7 @@ const certifications = Object.values(certs); // every certification in common/lo
 
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData as BannerData}   desktopOverlay />
+    <BannerMain bannerData={data.bannerData as BannerData} desktopOverlay mobileImageHeight={340} mobileImagePosition="center 42%" />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <Overview data={data.overviewData as ITArchitectureData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
     <div id="walkthrough" className="scroll-mt-8">

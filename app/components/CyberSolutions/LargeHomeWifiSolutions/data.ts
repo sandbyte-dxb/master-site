@@ -59,6 +59,7 @@ export const largeHomeWifiSolutions: CyberSolutionContent = {
       { value: "Survey-led", desc: "Layouts confirmed on-site before setup" },
     ],
     image: { src: HERO, alt: HERO_ALT, width: 1926, height: 817 },
+    mobileImage: `${IMG}/hero-mobile.jpg`, // phones: the desktop photo cropped to the man on the sofa
   },
   sections: [
     {

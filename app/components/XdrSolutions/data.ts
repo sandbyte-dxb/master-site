@@ -85,6 +85,8 @@ const data = fillPortfolio<CyberPageData>({
         width: 1600,
         height: 874,
       },
+      // below 1024px the photo sits under the text: a lower height, close to the screenshot's own shape
+      imageBoxClass: "max-lg:h-[220px] sm:max-lg:h-[300px] md:max-lg:h-[340px]",
     },
     {
       id: "xd-signals",
@@ -167,6 +169,9 @@ const data = fillPortfolio<CyberPageData>({
           width: 1386,
           height: 1135,
         },
+        // below 1024px the photo sits above the text: phones show almost the whole photo (up to 320px tall),
+        // larger screens a 16:9 crop from the bottom, so the head and the full monitor stay in view
+        imageClass: "max-lg:h-auto max-lg:min-h-0 max-lg:flex-none max-lg:object-top max-sm:aspect-[5/4] max-sm:max-h-[320px] sm:max-lg:aspect-[16/9]",
         caption: "Analysts review connected alerts in one incident view",
         title: "Need help planning your XDR deployment?",
         titleAs: "p",
