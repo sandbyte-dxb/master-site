@@ -1,9 +1,17 @@
 import Index from "@/app/components/CyberSolutions/MicrosoftTeamsDirectRoutingDubai/Index";
-import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { microsoftTeamsDirectRouting } from "@/app/components/CyberSolutions/MicrosoftTeamsDirectRoutingDubai/data";
+import {
+  teamsDirectRoutingJsonLd,
+  teamsDirectRoutingMetadata,
+} from "@/app/components/CyberSolutions/MicrosoftTeamsDirectRoutingDubai/seo";
 
-export const metadata = solutionMetadata(microsoftTeamsDirectRouting);
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts)
+export const generateMetadata = teamsDirectRoutingMetadata;
 
-const page = () => <Index />;
+const page = () => (
+  <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: teamsDirectRoutingJsonLd() }} />
+    <Index />
+  </>
+);
 
 export default page;

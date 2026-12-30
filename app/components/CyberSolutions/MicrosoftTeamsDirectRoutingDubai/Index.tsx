@@ -1,4 +1,3 @@
-import { solutionJsonLd } from "../seo";
 import { section } from "../sections/pick";
 import Hero from "../sections/Hero";
 import IntroSection from "../sections/IntroSection";
@@ -10,10 +9,10 @@ import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
 import { microsoftTeamsDirectRouting as page } from "./data";
 
-// Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
+// Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type.
+// Head tags and JSON-LD are in ./seo.ts, printed by the route's page.tsx.
 const Index = () => (
   <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
     <Hero page={page} />
     <IntroSection s={section(page, 0, "intro")} /> {/* #what-we-do */}
     <CompareSection s={section(page, 1, "compare")} /> {/* #compare */}

@@ -116,7 +116,7 @@ export const managedItServicesDubai: ManagedItContent = {
     ],
     points: [
       { value: "24/7", desc: "Proactive monitoring" },
-      { value: "10 Min", desc: "Remote response on \n all issues" },
+      { value: "0–10 Min", desc: "Remote response on \n all priorities" },
       { value: "Virtual CIO", desc: "for IT strategy" },
       { value: "One", desc: "Fixed monthly fee" },
     ],
@@ -616,7 +616,7 @@ export const managedItServicesDubai: ManagedItContent = {
             titleLinks: [
               {
                 text: "Assigned Engineer",
-                href: "/resident-onsite-engineers-dubai",
+                href: "/resident-it-engineer-amc",
               },
             ],
             description:
@@ -726,8 +726,8 @@ export const managedItServicesDubai: ManagedItContent = {
       id: "getting-started",
       head: {
         tag: "Getting started",
-        heading: "Fully Managed\nin Six Steps",
-        highlightLast: 3,
+        heading: "How We Take Over Your IT",
+        highlightLast: 4,
         subhead:
           "With each step scheduled to limit disruption, most clients are fully managed within two to three weeks of sign-off.",
         variant: "stackRule",
@@ -808,8 +808,8 @@ export const managedItServicesDubai: ManagedItContent = {
       id: "faq",
       head: {
         tag: "FAQs",
-        heading: "Frequently Asked Questions",
-        highlightLast: 0,
+        heading: "Frequently Asked Questions\non Managed IT Services",
+        highlightLast: 4,
         subhead: "",
       },
       items: FAQS,

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
+import { offersFrom, serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { data, faqItems } from "./data";
 
@@ -41,8 +42,25 @@ export async function crisisRoomAvMetadata(): Promise<Metadata> {
   };
 }
 
-// The design has FAQPage schema only. The ProfessionalService block is printed site-wide by the shared layout
-// (common/BusinessJsonLd.tsx). The FAQPage questions and answers come from the visible FAQ.
+// Service schema with an OfferCatalog. The text fields are from the SEO sheet ("product and partner seo", row 21);
+// category is the same as on the other AV pages. The offers are read from the six visible room cards,
+// so the schema follows the cards. provider, url and areaServed come from the helper.
+export const crisisRoomAvService = serviceSchema({
+  path: PATH,
+  name: "Crisis Room AV Solutions in Dubai",
+  serviceType: "Crisis room AV design and installation",
+  category: "Audio Visual Services",
+  description:
+    "Crisis room AV solutions in Dubai and the UAE. GS IT designs, installs and supports video walls, conferencing and control for faster incident response.",
+  audience: { audienceType: "Businesses in Dubai and the UAE" },
+  catalog: {
+    name: "Crisis Room AV Solutions in Dubai",
+    offers: offersFrom(data.roomsData.rooms, (r) => r.title, (r) => r.lead),
+  },
+});
+
+// FAQPage, its questions and answers from the visible FAQ, and the Service. The ProfessionalService block is
+// printed site-wide by the shared layout (common/BusinessJsonLd.tsx); the Service provider points at it.
 const blocks = [
   {
     "@context": "https://schema.org",
@@ -50,6 +68,7 @@ const blocks = [
     "@id": `${URL}#faq`,
     mainEntity: faqQuestions(faqItems),
   },
+  crisisRoomAvService,
 ];
 
 export const crisisRoomAvJsonLd = () =>
