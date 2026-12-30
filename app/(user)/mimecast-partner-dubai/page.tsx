@@ -1,16 +1,17 @@
 import Index from "@/app/components/SecurityPartners/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { securityMetadata, securityJsonLd } from "@/app/components/SecurityPartners/metadata";
 import { mimecastPartnerDubai as data } from "@/app/components/SecurityPartners/data/mimecast-partner-dubai";
-import { schemaFilter } from "@/app/components/common/schemaFilter";
+import {
+    mimecastPartnerMetadata,
+    mimecastPartnerJsonLd,
+} from "@/app/components/SecurityPartners/seo/mimecast-partner-dubai.seo";
 
-export const metadata = securityMetadata(data);
-
-const jsonLd = securityJsonLd(data);
+// Head tags and JSON-LD live in the page's SEO file (SecurityPartners/seo/mimecast-partner-dubai.seo.ts).
+export const generateMetadata = mimecastPartnerMetadata;
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: mimecastPartnerJsonLd() }} />
         <PageSchema path="/mimecast-partner-dubai" />
         <Index data={data} />
     </>

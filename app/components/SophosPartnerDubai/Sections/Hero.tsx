@@ -15,8 +15,9 @@ export interface PartnerHeroData {
   tag: string;
   heading: [string, string]; // white line, light-blue line
   sub: string;
-  primary: { text: string; href: string };
-  secondary: { text: string; href: string };
+  // hideUrl (optional, off by default): same-page target ("#…") as a button, so no address shows on hover
+  primary: { text: string; href: string; hideUrl?: boolean };
+  secondary: { text: string; href: string; hideUrl?: boolean };
   stats: { value: string; label: string }[];
 }
 
@@ -97,8 +98,8 @@ export default function PartnerHero({ data }: { data: PartnerHeroData }) {
           </h1>
           <p className={`mt-4 text-[18px] leading-[1.78] tracking-[-0.03em] min-[1800px]:text-[24px] min-[1800px]:leading-[1.67] ${photo ? "text-[#4f4f4f]" : "text-[#d3dcf0]"}`}>{data.sub}</p>
           <div className="flex flex-wrap gap-4 pt-12">
-            <PillLink href={data.primary.href} text={data.primary.text} arrow />
-            <PillLink href={data.secondary.href} text={data.secondary.text} kind={photo ? "light" : "outline"} />
+            <PillLink href={data.primary.href} text={data.primary.text} arrow hideUrl={data.primary.hideUrl} />
+            <PillLink href={data.secondary.href} text={data.secondary.text} kind={photo ? "light" : "outline"} hideUrl={data.secondary.hideUrl} />
           </div>
         </div>
 

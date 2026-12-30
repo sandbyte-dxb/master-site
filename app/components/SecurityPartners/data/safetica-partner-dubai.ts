@@ -1,29 +1,25 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { enquiryHref as enq } from "@/app/components/common/Sections/enquiry";
-import type { SecurityPartnerData } from "../types";
+import type { SecurityPartnerContent } from "../types";
 
 const img = (file: string) => `/assets/images/security-partners/${file}`;
 
 // Generated from the security partner pages handoff: pages/safetica-partner-dubai.html
-export const safeticaPartnerDubai: SecurityPartnerData = {
+// Visible content only: head tags and schema are in ../seo/safetica-partner-dubai.seo.ts
+export const safeticaPartnerDubai: SecurityPartnerContent = {
   slug: "safetica-partner-dubai",
   heroStyle: "light",
-  seo: {
-    title: "Safetica Partner in Dubai | DLP and Insider Risk | GS IT",
-    description: `GS IT is a Safetica partner in Dubai, supplying and managing Safetica DLP and insider risk protection for ${portfolioFormatted.clients}+ UAE clients. Talk to a security engineer.`,
-    image: img("safetica/safetica-hero.webp"),
-    imageAlt: "Safetica data protection with the Dubai skyline",
-  },
   bannerData: { 
     tag: "Safetica Partner in Dubai",
     heading: "Safetica partner in Dubai\n for data loss prevention and insider risk",
     highlightLast: 7,
-    description: "GS IT is a Safetica partner in Dubai, supplying and managing Safetica for organisations across the UAE. We license it, find where your sensitive data lives, and set policies that match how your teams actually work, so data stays inside the business without slowing anyone down.",
+    description: "GS IT is a Safetica partner in Dubai, supplying and managing Safetica for organizations across the UAE. We license it, find where your sensitive data lives, and set policies that match how your teams actually work, so data stays inside the business without slowing anyone down.",
     backgroundImage: img("safetica/safetica-hero.webp"),
+    backgroundImageAlt: "Dubai skyline behind Safetica data loss prevention branding",
     mobbanner: img("safetica/mob-safetica-hero.webp"),
     buttons: [
-      { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-      { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }) },
+      { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+      { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }), hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "delivering IT in the UAE" },
@@ -44,7 +40,7 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
         title: "Data security specialist",
         dim: "Built for mid-size teams",
         text: [
-          "Safetica has focused on data loss prevention and insider risk since 2007. It is designed for organisations without a large security department.",
+          "Safetica has focused on data loss prevention and insider risk since 2007. It is designed for organizations without a large security department.",
         ],
       },
       {
@@ -109,7 +105,7 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
         alt: "Safetica insider risk protection across devices, documents and activity history",
         tag: "Insider risk",
         title: "Insider risk and compliance",
-        lead: "Spot risky behaviour early and keep the evidence auditors ask for.",
+        lead: "Spot risky behavior early and keep the evidence auditors ask for.",
         categories: [
           {
             title: "Insider Risk Management",
@@ -142,7 +138,7 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
           { title: "Safetica Platform", text: "Cloud-managed. No servers to maintain, updates handled for you." },
           {
             title: "Safetica On-Prem",
-            text: "Management server in your own data centre, for organisations with data-residency requirements.",
+            text: "Management server in your own data center, for organizations with data-residency requirements.",
           },
         ],
         enquire: {
@@ -159,7 +155,7 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
   },
   licensingData: {
     tag: "Licensing and renewals",
-    heading: "The right licence,\n renewed before it lapses",
+    heading: "The right license,\n renewed before it lapses",
     highlightLast: 4,
     subhead: "We match the modules to your real risk, so you are not paying for features you will never switch on.",
     data: [
@@ -180,14 +176,14 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
       },
     ],
     button: {
-      text: "Get a licence quote",
+      text: "Get a license quote",
       icon: "ArrowRight",
       bgButton: "bg-primary",
       dark: true,
       href: enq("new", { src: "Licensing: Get a licence quote" }),
     },
     secondaryButton: {
-      text: "Renew a licence",
+      text: "Renew a license",
       icon: "",
       bgButton: "bg-white",
       dark: false,
@@ -198,17 +194,17 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
     tag: "What GS IT delivers",
     heading: "From first assessment\n to support after go-live",
     highlightLast: 4,
-    subhead: "Security tools only protect you when they are set up and looked after properly. We handle the licence, the setup and the day-to-day.",
+    subhead: "Security tools only protect you when they are set up and looked after properly. We handle the license, the setup and the day-to-day.",
     data: [
       {
         icon: "Search",
         title: "Assessment and sizing",
-        description: "We review your environment, users and risks, then recommend the Safetica products and licence level that fit, nothing more.",
+        description: "We review your environment, users and risks, then recommend the Safetica products and license level that fit, nothing more.",
       },
       {
         icon: "Package",
         title: "Licensing and supply",
-        description: "Genuine Safetica licences registered to your organisation, with every renewal date tracked.",
+        description: "Genuine Safetica licenses registered to your organization, with every renewal date tracked.",
       },
       {
         icon: "Wrench",
@@ -237,9 +233,9 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
     data: [
       { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
       {
-        value: "10 min",
-        title: "Critical response on AMC",
-        text: "Remote response time on critical issues for clients on a GS IT AMC contract.",
+        value: "0–10 min",
+        title: "Remote response on all priorities",
+        text: "Remote response time for clients on a GS IT AMC contract.",
       },
       {
         value: `${portfolioData.employees}+`,
@@ -255,15 +251,15 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
     faqData: [
       {
         question: "Is GS IT a Safetica partner in Dubai?",
-        answer: "Yes. Yes. GS IT is a Safetica partner in Dubai. We supply Safetica licences, deploy and configure the platform, write policies that fit how your teams work, and manage it after go-live for organisations across the UAE, from single offices to multi-site businesses.",
+        answer: "Yes. Yes. GS IT is a Safetica partner in Dubai. We supply Safetica licenses, deploy and configure the platform, write policies that fit how your teams work, and manage it after go-live for organizations across the UAE, from single offices to multi-site businesses.",
       },
       {
         question: "What does Safetica actually protect?",
-        answer: "Safetica protects sensitive data on Windows and macOS devices, in Microsoft 365 and Google Drive, and on removable media. It controls where data can go by email, web upload, USB, print and AI tools, and flags risky user behaviour. It also flags risky user behaviour, so you can act before data leaves.",
+        answer: "Safetica protects sensitive data on Windows and macOS devices, in Microsoft 365 and Google Drive, and on removable media. It controls where data can go by email, web upload, USB, print and AI tools, and flags risky user behavior. It also flags risky user behavior, so you can act before data leaves.",
       },
       {
         question: "Should we choose Safetica Platform or Safetica On-Prem?",
-        answer: "Choose Safetica Platform if you want a cloud console with no servers to run. Choose Safetica On-Prem if your policies require the management data to stay in your own data centre. Protection on the devices is the same either way, and we can help you choose.",
+        answer: "Choose Safetica Platform if you want a cloud console with no servers to run. Choose Safetica On-Prem if your policies require the management data to stay in your own data center. Protection on the devices is the same either way, and we can help you choose.",
       },
       {
         question: "Does Safetica help with UAE data protection compliance?",
@@ -275,7 +271,7 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
       },
       {
         question: "Can you take over an existing Safetica deployment?",
-        answer: "Yes. We renew existing Safetica licences, review the current policies and console settings, close any gaps we find, and take the deployment into ongoing support. This works whether Safetica was installed by another partner or by your own IT team.",
+        answer: "Yes. We renew existing Safetica licenses, review the current policies and console settings, close any gaps we find, and take the deployment into ongoing support. This works whether Safetica was installed by another partner or by your own IT team.",
       },
     ],
   },
@@ -285,8 +281,8 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
     highlightLast: 4,
     steps: [
       "Tell us your users, devices and what you need to protect.",
-      "We review your environment and recommend the right Safetica products and licences.",
-      "You get a clear proposal with scope, licences, timeline and quote.",
+      "We review your environment and recommend the right Safetica products and licenses.",
+      "You get a clear proposal with scope, licenses, timeline and quote.",
     ],
     glance: {
       strong: "Safetica partner in Dubai",
@@ -296,17 +292,17 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
     tabs: [
       {
         value: "new",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Safetica quote",
-        pickName: "New licences",
+        pickName: "New licenses",
         doneName: "Safetica quote",
       },
       {
         value: "renewal",
         label: "Renewal",
-        title: "Renew your Safetica licence",
+        title: "Renew your Safetica license",
         pickName: "Renewal",
-        doneName: "licence renewal",
+        doneName: "license renewal",
       },
       {
         value: "upgrade",
@@ -330,7 +326,7 @@ export const safeticaPartnerDubai: SecurityPartnerData = {
         type: "select",
         show: ["new", "renewal", "upgrade", "managed"],
         empty: "Not sure yet",
-        options: ["Data loss prevention", "Insider risk management", "Cloud data protection", "Licence renewal"],
+        options: ["Data loss prevention", "Insider risk management", "Cloud data protection", "License renewal"],
       },
       {
         name: "seats",

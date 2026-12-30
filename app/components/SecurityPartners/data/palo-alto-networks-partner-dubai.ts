@@ -1,19 +1,14 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { enquiryHref as enq } from "@/app/components/common/Sections/enquiry";
-import type { SecurityPartnerData } from "../types";
+import type { SecurityPartnerContent } from "../types";
 
 const img = (file: string) => `/assets/images/security-partners/${file}`;
 
 // Generated from the security partner pages handoff: pages/palo-alto-networks-partner-dubai.html
-export const paloAltoNetworksPartnerDubai: SecurityPartnerData = {
+// Visible content only: head tags and schema are in ../seo/palo-alto-networks-partner-dubai.seo.ts
+export const paloAltoNetworksPartnerDubai: SecurityPartnerContent = {
   slug: "palo-alto-networks-partner-dubai",
   heroStyle: "light",
-  seo: {
-    title: "Palo Alto Networks Partner in Dubai | NGFW and SASE | GS IT",
-    description: "GS IT is a Palo Alto Networks partner in Dubai, supplying PA-Series firewalls, Prisma SASE and Cortex, with design, deployment and support across the UAE.",
-    image: img("paloalto/paloalto-hero.webp"),
-    imageAlt: "Palo Alto Networks firewall security protecting a network in Dubai",
-  },
   bannerData: {
     
     tag: "Palo Alto Networks Partner in Dubai",
@@ -21,10 +16,11 @@ export const paloAltoNetworksPartnerDubai: SecurityPartnerData = {
     highlightLast: 6,
     description: "GS IT is a Palo Alto Networks partner in Dubai, supplying PA-Series firewalls, Prisma SASE and Cortex across the UAE. We size each firewall to your real traffic, migrate your rules and keep subscriptions current, so your protection works as hard in year three as on day one.",
     backgroundImage: img("paloalto/paloalto-hero-wide-v4.webp"),
+    backgroundImageAlt: "Palo Alto Networks firewall shield with the Dubai skyline behind",
     mobbanner: img("paloalto/mob-paloalto-hero-v4.webp"),
     buttons: [
-      { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
-      { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }) },
+      { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
+      { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }), hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "delivering IT in the UAE" },
@@ -68,7 +64,7 @@ export const paloAltoNetworksPartnerDubai: SecurityPartnerData = {
   },
   rangeData: {
     tag: "Palo Alto Networks products we supply",
-    heading: "Palo Alto Networks,\n from branch to data centre",
+    heading: "Palo Alto Networks,\n from branch to data center",
     highlightLast: 5,
     subhead: "Every Palo Alto Networks family we supply, grouped by the job it does. Current models only.",
     navLabel: "Palo Alto Networks product groups",
@@ -88,8 +84,8 @@ export const paloAltoNetworksPartnerDubai: SecurityPartnerData = {
             text: "PA-1400 and PA-1500 Series. The PA-1500 adds Layer 2 switching and PoE in one box.",
           },
           { title: "Perimeter and campus", text: "PA-3400 and PA-3500 Series for head offices and internet edge." },
-          { title: "Data centre", text: "PA-5400 and PA-5500 Series for high throughput and decryption at scale." },
-          { title: "Chassis", text: "PA-7500 for the largest data centres and service providers." },
+          { title: "Data center", text: "PA-5400 and PA-5500 Series for high throughput and decryption at scale." },
+          { title: "Chassis", text: "PA-7500 for the largest data centers and service providers." },
           { title: "Rugged and OT", text: "PA-400R and PA-50R Series for industrial and harsh sites." },
         ],
         enquire: {
@@ -209,14 +205,14 @@ export const paloAltoNetworksPartnerDubai: SecurityPartnerData = {
       },
     ],
     button: {
-      text: "Get a licence quote",
+      text: "Get a license quote",
       icon: "ArrowRight",
       bgButton: "bg-primary",
       dark: true,
       href: enq("new", { src: "Licensing: Get a licence quote" }),
     },
     secondaryButton: {
-      text: "Renew a licence",
+      text: "Renew a license",
       icon: "",
       bgButton: "bg-white",
       dark: false,
@@ -227,17 +223,17 @@ export const paloAltoNetworksPartnerDubai: SecurityPartnerData = {
     tag: "What GS IT delivers",
     heading: "From first assessment\n to support after go-live",
     highlightLast: 4,
-    subhead: "Security tools only protect you when they are set up and looked after properly. We handle the licence, the setup and the day-to-day.",
+    subhead: "Security tools only protect you when they are set up and looked after properly. We handle the license, the setup and the day-to-day.",
     data: [
       {
         icon: "Search",
         title: "Assessment and sizing",
-        description: "We review your environment, users and risks, then recommend the Palo Alto Networks products and licence level that fit, nothing more.",
+        description: "We review your environment, users and risks, then recommend the Palo Alto Networks products and license level that fit, nothing more.",
       },
       {
         icon: "Package",
         title: "Licensing and supply",
-        description: "Genuine Palo Alto Networks licences registered to your organisation, with every renewal date tracked.",
+        description: "Genuine Palo Alto Networks licenses registered to your organization, with every renewal date tracked.",
       },
       {
         icon: "Wrench",
@@ -265,9 +261,9 @@ export const paloAltoNetworksPartnerDubai: SecurityPartnerData = {
     data: [
       { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
       {
-        value: "10 min",
-        title: "Critical response on AMC",
-        text: "Remote response time on critical issues for clients on a GS IT AMC contract.",
+        value: "0–10 min",
+        title: "Remote response on all priorities",
+        text: "Remote response time for clients on a GS IT AMC contract.",
       },
       {
         value: `${portfolioData.employees}+`,
@@ -299,7 +295,7 @@ export const paloAltoNetworksPartnerDubai: SecurityPartnerData = {
       },
       {
         question: "Do we need Prisma Access if we already have firewalls?",
-        answer: "Prisma Access protects users outside the office with the same security policy as your firewalls, without routing their traffic back to head office. It suits hybrid teams, travelling staff and businesses with several branches that want consistent protection everywhere they work.",
+        answer: "Prisma Access protects users outside the office with the same security policy as your firewalls, without routing their traffic back to head office. It suits hybrid teams, traveling staff and businesses with several branches that want consistent protection everywhere they work.",
       },
       {
         question: "Can you renew subscriptions on a firewall we bought elsewhere?",
@@ -313,8 +309,8 @@ export const paloAltoNetworksPartnerDubai: SecurityPartnerData = {
     highlightLast: 4,
     steps: [
       "Tell us your users, devices and what you need to protect.",
-      "We review your environment and recommend the right Palo Alto Networks products and licences.",
-      "You get a clear proposal with scope, licences, timeline and quote.",
+      "We review your environment and recommend the right Palo Alto Networks products and licenses.",
+      "You get a clear proposal with scope, licenses, timeline and quote.",
     ],
     glance: {
       strong: "Palo Alto Networks partner in Dubai",
@@ -324,17 +320,17 @@ export const paloAltoNetworksPartnerDubai: SecurityPartnerData = {
     tabs: [
       {
         value: "new",
-        label: "New licences",
+        label: "New licenses",
         title: "Request a Palo Alto Networks quote",
-        pickName: "New licences",
+        pickName: "New licenses",
         doneName: "Palo Alto Networks quote",
       },
       {
         value: "renewal",
         label: "Renewal",
-        title: "Renew your Palo Alto Networks licence",
+        title: "Renew your Palo Alto Networks license",
         pickName: "Renewal",
-        doneName: "licence renewal",
+        doneName: "license renewal",
       },
       {
         value: "upgrade",

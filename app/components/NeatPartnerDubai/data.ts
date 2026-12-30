@@ -12,15 +12,7 @@ import { enquiryData as categoryEnquiry } from "@/app/components/NeatVideoConfer
 // Same layout as the Yealink partner page. No partner tier is claimed: "Neat partner in Dubai" only.
 const CATEGORY = "/neat-video-conferencing";
 
-export const seo = {
-  url: "/neat-partner-dubai",
-  title: "Neat Partner Dubai | Neat Video Conferencing | GS IT",
-  description:
-    "GS IT is a Neat partner in Dubai, supplying and installing Neat Bar, Board, Pad and Center for Teams, Zoom and Google Meet rooms across the UAE.",
-  // Share image: the page's mobile banner
-  image: `${IMG}/neat-partner-dubai-mob-banner.jpeg`,
-  imageAlt: "Neat video bar below two wall displays in a dark meeting room with an oval table",
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData: FeatureItem = {
   tag: "Neat partner in Dubai",
@@ -29,9 +21,10 @@ export const bannerData: FeatureItem = {
   description:
     "GS IT is a Neat partner in Dubai. We supply, install and support Neat video bars, all-in-one boards, touch panels and Neat Center, so every room from a focus booth to the boardroom joins Teams, Zoom or Google Meet in one tap.",
   backgroundImage: `${IMG}/neat-partner-dubai-banner.webp`,
-  mobbanner: seo.image,
+  backgroundImageAlt: "Neat video bar with two displays and a Neat Pad in a meeting room",
+  mobbanner: `${IMG}/neat-partner-dubai-mob-banner.jpeg`,
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: "/contact-it-services-dubai" },
   ],
   points: [
@@ -86,7 +79,7 @@ const family = (anchor: string, interest: string) => [
 
 export const rangeData: RangeData = {
   tag: "The Neat range we supply",
-  heading: "Four Neat families,\n matched to each space",
+  heading: "Neat Devices Matched to Each Space",
   highlightLast: 4,
   subhead:
     "Video bars and boards run the meeting, Pads start it, and Neat Center fills in the middle of wider rooms. See the full line-up on our Neat video conferencing page.",

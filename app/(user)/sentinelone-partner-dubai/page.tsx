@@ -1,16 +1,17 @@
 import Index from "@/app/components/SecurityPartners/Index";
 import PageSchema from "@/app/components/common/seo-schema/PageSchema";
-import { securityMetadata, securityJsonLd } from "@/app/components/SecurityPartners/metadata";
 import { sentinelonePartnerDubai as data } from "@/app/components/SecurityPartners/data/sentinelone-partner-dubai";
-import { schemaFilter } from "@/app/components/common/schemaFilter";
+import {
+    sentinelonePartnerMetadata,
+    sentinelonePartnerJsonLd,
+} from "@/app/components/SecurityPartners/seo/sentinelone-partner-dubai.seo";
 
-export const metadata = securityMetadata(data);
-
-const jsonLd = securityJsonLd(data);
+// Head tags and JSON-LD live in the page's SEO file (SecurityPartners/seo/sentinelone-partner-dubai.seo.ts).
+export const generateMetadata = sentinelonePartnerMetadata;
 
 const page = () => (
     <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: sentinelonePartnerJsonLd() }} />
         <PageSchema path="/sentinelone-partner-dubai" />
         <Index data={data} />
     </>

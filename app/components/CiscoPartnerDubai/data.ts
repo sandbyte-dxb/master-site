@@ -6,15 +6,7 @@ const IMG = "/assets/images/cisco/cisco-partner-dubai";
 const BANNER = `${IMG}/banner.jpeg`;
 const CONTACT_URL = "/contact-it-services-dubai";
 
-export const seo = {
-  title: "Cisco Partner in Dubai | Cisco Authorized Seller & Dealer | GS IT",
-  description:
-    "GS IT is a Cisco partner in Dubai, supplying and supporting Cisco switches, wireless, security and collaboration for businesses across the UAE.",
-  ogTitle: "Cisco Partner in Dubai | GS IT",
-  ogDescription:
-    "Cisco networking, security and collaboration from GS IT, a Cisco partner in Dubai, with design, installation and support across the UAE.",
-  image: BANNER,
-};
+// Visible content only: head tags and schema are in ./seo.ts
 
 export const bannerData = {
   badge: {
@@ -27,9 +19,10 @@ export const bannerData = {
   description:
     "GS IT is a Cisco partner and authorized reseller in the UAE. We supply genuine Cisco wireless, switching, firewalls, routing, IP phones and video conferencing, then design, deploy and support it as one network. One partner owns it from the first survey to the last firmware update.",
   backgroundImage: BANNER,
+  backgroundImageAlt: "Cisco collaboration display running a video meeting beside a laptop",
   mobbanner: `${IMG}/mob-banner-v2.jpg`,
   buttons: [
-    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range" },
+    { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
   ],
   points: [
@@ -364,9 +357,9 @@ export const whyData = {
   data: [
     { value: "98%", title: "Client retention", text: "Most clients stay with us after the first project." },
     {
-      value: "10 min",
-      title: "Critical remote response on AMC",
-      text: "Remote response time on critical issues for clients on a GS IT AMC contract.",
+      value: "0–10 min",
+      title: "Remote response on all priorities",
+      text: "Remote response time for clients on a GS IT AMC contract.",
     },
     {
       value: `${portfolioData.employees}+`,
