@@ -6,9 +6,7 @@ import StepTabsSection from "../sections/StepTabsSection";
 import OverviewSection from "../sections/OverviewSection";
 import BlocksSection from "../sections/BlocksSection";
 import ChoicesSection from "../sections/ChoicesSection";
-import StepListSection from "../sections/StepListSection";
-import QuoteSection from "../sections/QuoteSection";
-import TableSection from "../sections/TableSection";
+import StepsSection from "../sections/StepsSection";
 import Testimonials from "@/app/components/common/Testimonials";
 import { testimonialsData } from "@/app/components/common/data";
 import FaqBlock from "../sections/FaqBlock";
@@ -26,17 +24,16 @@ const Index = () => (
     <StepTabsSection s={section(page, 2, "stepTabs")} /> {/* #how-call-center-works */}
     <GridSection s={section(page, 3, "grid")} /> {/* #call-center-features */}
     <OverviewSection s={section(page, 4, "overview")} /> {/* #call-center-ai-features */}
-    <BlocksSection s={section(page, 5, "blocks")} /> {/* #call-center-benefits */}
-    <BlocksSection s={section(page, 6, "blocks")} /> {/* #call-center-vs-pbx */}
-    <ChoicesSection s={section(page, 7, "choices")} /> {/* #call-center-deployment */}
-    <StepListSection s={section(page, 8, "stepList")} /> {/* #call-center-rollout */}
-    <ChoicesSection s={section(page, 9, "choices")} /> {/* #call-center-brands */}
-    <QuoteSection s={section(page, 10, "quote")} /> {/* #call-center-pricing */}
-    <OverviewSection s={section(page, 11, "overview")} /> {/* #call-center-industries */}
-    <TableSection s={section(page, 12, "table")} /> {/* #unified-communications-services */}
+    <StepsSection s={section(page, 5, "steps")} /> {/* #call-center-rollout */}
+    <BlocksSection s={section(page, 6, "blocks")} /> {/* #call-center-benefits */}
+    <BlocksSection s={section(page, 7, "blocks")} /> {/* #call-center-vs-pbx */}
+    <ChoicesSection s={section(page, 8, "choices")} /> {/* #call-center-brands */}
+    <OverviewSection s={section(page, 9, "overview")} /> {/* #call-center-industries */}
     <Testimonials data={testimonialsData.review} header={testimonialsData.Header} /> {/* the common client reviews, not in data.ts */}
-    <OverviewSection s={section(page, 13, "overview")} /> {/* #why-gs-it */}
-    <FaqBlock s={section(page, 14, "faq")} /> {/* #call-center-faq */}
+    <OverviewSection s={section(page, 10, "overview")} /> {/* #why-gs-it */}
+    <LogosSection s={section(page, 11, "logos")} /> {/* Call center partners */}
+    <BlocksSection s={section(page, 12, "blocks")} /> {/* #unified-communications-services: related services */}
+    <FaqBlock s={section(page, 13, "faq")} /> {/* #call-center-faq */}
     <Enquiry page={page} />
   </>
 );

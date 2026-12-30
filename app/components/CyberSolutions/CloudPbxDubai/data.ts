@@ -1,7 +1,7 @@
 // Generated word for word from the design handoff (pages/cloud-pbx-dubai.html).
 // Visible page content only: meta, OG/Twitter and schema are in ./seo.ts.
 import type { CyberSolutionContent } from "../types";
-import { contactData, portfolioData } from "@/app/components/common/data";
+import { portfolioData } from "@/app/components/common/data";
 import {
   CONTACTS,
   ROUTES,
@@ -12,39 +12,27 @@ import { TrustedbyData as CLIENT_LOGOS } from "@/app/components/ItAmcDubai/data"
 const QUOTE = "#cloud-pbx-quote";
 // The SEO handoff links this page to the IP telephone page instead of ROUTES.ipPhone
 const IP_PHONE = "/ip-telephone-solutions-dubai";
-const TEAMS_DIRECT_ROUTING = "/microsoft-teams-direct-routing-dubai";
-const CALL = {
-  text: contactData.phone,
-  href: contactData.phoneHref,
-  outline: true,
-  icon: "Phone",
-};
 const IMG = "/assets/images/unified-communications";
 
 export const cloudPbxDubai: CyberSolutionContent = {
   slug: "cloud-pbx-dubai",
   pageName: "Cloud PBX", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
-    tag: "Cloud PBX · Dubai",
+    tag: "Cloud PBX · Dubai & UAE",
     heading: "Cloud PBX & Cloud Phone\nSystems in Dubai",
     highlightLast: 3,
     description:
-      "Replace the PBX box in your server room with a cloud phone system. GS IT sets up, migrates and supports cloud PBX for businesses in Dubai and across the UAE, so your team answers calls on desk phones, laptops or mobiles from one system.",
+      "Move from on-site PBX hardware to a cloud phone system. GS IT sets up, migrates and supports cloud PBX for businesses across the UAE, letting your team answer calls on desk phones, laptops or mobiles.",
 
     buttons: [
-      { text: "Request a Cloud PBX Consultation", href: QUOTE, outline: false, hideUrl: true },
-      {
-        text: `Call ${contactData.phone}`,
-        href: contactData.phoneHref,
-        outline: true,
-        icon: "Phone",
-      },
+      { text: "Compare cloud PBX brands", href: "#cloud-pbx-brands", outline: false, hideUrl: true },
+      { text: "Book a consultation", href: QUOTE, outline: true, hideUrl: true },
     ],
     points: [
-      { value: `${portfolioData.years}+`, desc: "Years Experience" },
-      { value: "Cloud-Hosted", desc: "No PBX hardware on site" },
-      { value: "Any Device", desc: "Desk, laptop & mobile" },
-      { value: "Number Migration", desc: "Planned with your operator" },
+      { value: `${portfolioData.years}+`, desc: "Years of experience" },
+      { value: "Hosted", desc: "No PBX hardware on site" },
+      { value: "Any device", desc: "Desk, laptop & mobile" },
+      { value: "UAE numbers", desc: "Moved with your operator" },
     ],
     image: {
       src: `${IMG}/cloud-pbx-dubai-banner.jpg`,
@@ -61,95 +49,58 @@ export const cloudPbxDubai: CyberSolutionContent = {
       type: "grid",
       head: {
         tag: "Cloud phone system Dubai",
-        heading: "Cloud PBX Services\nFrom GS IT",
+        heading: "Cloud PBX Services\nfrom GS IT",
         highlightLast: 3,
         subhead:
-          "Part of our VoIP and business communication solutions in the UAE. We plan the move, run it and support the system after go-live.",
+          "GS IT plans the move, sets up the system and supports it after go-live, as part of a wider range of VoIP and business communication solutions in the UAE.",
       },
       columns: 3,
       items: [
         {
-          icon: "Search",
-          title: "Requirements review",
-          description:
-            "Users, sites, call flows and internet links, mapped before anything is ordered.",
-        },
-        {
           icon: "Layers",
-          title: "Platform recommendation",
+          title: "Platform Recommendation",
           description:
-            "Options compared on features, apps and itemized cost for your size.",
+            "Features and itemized costs compared to find the right fit for your size.",
         },
         {
           icon: "ArrowRightLeft",
-          title: "SIP trunk & numbers",
+          title: "SIP Trunk & Numbers",
           description:
-            "Business SIP trunk and number move, planned with your licensed telecom operator.",
+            "Your SIP trunk and number move, coordinated with your telecom operator.",
         },
         {
           icon: "Headset",
-          title: "Call flow design",
+          title: "Call Flow Design",
           description:
-            "Auto-attendant, IVR menus, ring groups, business hours and holidays.",
+            "IVR menus, ring groups and business hours that guide callers quickly.",
         },
         {
           icon: "MonitorSmartphone",
-          title: "Phones & apps",
+          title: "Phones & Apps",
           description:
-            "IP desk phones, headsets, desktop and mobile apps set up and tested.",
+            "Desk phones, headsets and apps set up, tested and ready for your team.",
         },
         {
           icon: "Route",
-          title: "Network readiness",
+          title: "Network Readiness",
           description:
-            "Voice quality of service (QoS) and internet backup checked at each site.",
-        },
-        {
-          icon: "FileText",
-          title: "Training & handover",
-          description:
-            "User training and an admin handover so your team can make everyday changes.",
+            "Internet connection and backup checked at each site to support clear calls.",
         },
         {
           icon: "MonitorCog",
-          title: "Ongoing support",
+          title: "Cloud PBX Support & AMC",
           description:
-            "User adds, routing changes and troubleshooting, within the agreed support scope.",
+            "Continued help with new users, routing changes and faults under an AMC.",
         },
       ],
       after: [
         {
           kind: "band",
-          title: "Looking for a different phone solution?",
-          text: "If you want the phone system installed on site, see IP phone solutions. If you run a customer service or sales team with agents, queues and reporting, see call center solutions.",
-          buttons: [{ text: "Get a Cloud PBX Quote", href: QUOTE, hideUrl: true }],
+          title: "Need IP phones for your office?",
+          text: "GS IT supplies and installs IP phones for small offices and large enterprises, supporting both on-premises and cloud-hosted phone systems.",
+          buttons: [{ text: "Explore IP phone solutions", href: IP_PHONE }],
         },
       ],
-    },
-    {
-      id: "what-is-cloud-pbx",
-      type: "what",
-      head: {
-        tag: "What is cloud PBX",
-        heading: "What Is a Cloud PBX\nand How Is It Built?",
-        highlightLast: 5,
-        subhead:
-          "The PBX runs on a cloud platform. Your office only needs an internet connection and the phones or apps your team uses.",
-      },
-      lead: {
-        strong: "",
-      },
-      paragraphs: [
-        "A cloud PBX is a business phone system hosted in the cloud and delivered as a service. It provides extensions, call routing, an auto-attendant, voicemail and calling apps over the internet, without PBX hardware in your office.",
-        "PBX stands for private branch exchange: the system that connects your internal extensions and your outside lines. With a cloud PBX, the platform provider runs and updates that system in a data center. Calls to and from the public phone network travel over a SIP trunk, while your staff connect from IP desk phones, a desktop app or a mobile app.",
-        "You manage users, numbers and call flows from a web portal, and every office and remote worker connects to the same system.",
-      ],
-      image: {
-        src: `${IMG}/cloud-pbx-dubai-what.jpeg`,
-        alt: "Employee in a Dubai office taking a call on an IP desk phone, with the Cloud PBX portal on his monitor",
-        width: 1535,
-        height: 1024,
-      },
     },
     {
       id: "how-cloud-pbx-works",
@@ -159,12 +110,12 @@ export const cloudPbxDubai: CyberSolutionContent = {
         heading: "How Cloud PBX Handles\na Business Call",
         highlightLast: 3,
         subhead:
-          "Follow one call from the moment a customer dials your number. Each rule along the way is set up by GS IT to match how your business works.",
+          "See how a customer call reaches the right person through the greetings, menus and routing rules that GS IT configures for your business.",
       },
       items: [
         {
           title: "A customer dials your business number",
-          text: "The call reaches your UAE number and travels over a SIP trunk from your licensed telecom operator to the cloud PBX. Your existing 04 or 800 number can usually stay the same.",
+          text: "Your licensed telecom operator connects the call to your cloud phone system. In most cases, you can keep your existing 04 or 800 number.",
           receive: {
             label: "GS IT sets up",
             text: "SIP trunk connection, number mapping & outbound caller ID",
@@ -172,7 +123,7 @@ export const cloudPbxDubai: CyberSolutionContent = {
         },
         {
           title: "The auto-attendant greets the caller",
-          text: "A recorded greeting in English, Arabic or both offers a simple menu, such as “press 1 for sales”. After hours and on public holidays, callers hear a different message.",
+          text: "Callers hear a greeting in English, Arabic or both and choose from a simple menu, while a separate message covers after-hours calls and public holidays.",
           receive: {
             label: "GS IT sets up",
             text: "IVR menu, greetings, business hours & holiday calendar",
@@ -180,7 +131,7 @@ export const cloudPbxDubai: CyberSolutionContent = {
         },
         {
           title: "Routing rules pick the right person or team",
-          text: "Ring groups and call routing send the call to a person, a department or another branch, by menu choice, time of day or the number dialed.",
+          text: "Calls go to the right person, department or branch based on the menu choice, the time of day or the number dialed.",
           receive: {
             label: "GS IT sets up",
             text: "Ring groups, routing rules & overflow between teams or offices",
@@ -188,15 +139,15 @@ export const cloudPbxDubai: CyberSolutionContent = {
         },
         {
           title: "The call rings on desk, desktop & mobile",
-          text: "The same extension rings on the IP phone, the desktop app and the mobile app. Staff answer on whichever is closest and can transfer or move the call between devices.",
+          text: "The same extension rings on the desk phone, desktop app and mobile app. Staff can answer on any of them and move the call between devices.",
           receive: {
             label: "GS IT sets up",
-            text: "Phone provisioning, app sign-in & follow-me rules per user",
+            text: "Phone setup, app sign-in & call rules per user",
           },
         },
         {
           title: "Missed calls go to voicemail & email",
-          text: "If nobody answers, the caller can leave a voicemail that arrives in the user’s inbox as an audio file, or the call is forwarded to a colleague or mobile number. Every call is logged.",
+          text: "Callers can leave a voicemail that arrives by email, or the call can forward to a colleague. Call logs help your team follow up on missed calls.",
           receive: {
             label: "GS IT sets up",
             text: "Voicemail to email, forwarding rules & call logs or recording",
@@ -206,11 +157,10 @@ export const cloudPbxDubai: CyberSolutionContent = {
       after: [
         {
           kind: "band",
-          title: "Planning to move your phones to the cloud?",
-          text: "Tell us how many users and offices you have and how calls should flow today. We’ll map it to a cloud PBX design and check your internet links before anything is ordered.",
+          title: "Need a call flow for your business?",
+          text: "GS IT can design greetings, menus and routing rules that direct callers to the right department, during and after working hours.",
           buttons: [
-            { text: "Discuss Your Cloud PBX Setup", href: QUOTE, hideUrl: true },
-            CALL,
+            { text: "Plan your call flow", href: QUOTE, hideUrl: true },
           ],
         },
       ],
@@ -228,88 +178,104 @@ export const cloudPbxDubai: CyberSolutionContent = {
       columns: 3,
       items: [
         {
-          icon: "IdCard",
-          title: "Virtual extensions",
-          description:
-            "Every user gets an extension that follows them to any device, with no physical line or port tied to a desk.",
-          badge: { text: "Usually included", tone: "green" },
-        },
-        {
           icon: "Headset",
-          title: "Auto-attendant",
+          title: "Auto-Attendant",
           description:
-            "A virtual receptionist answers the main number, plays your greeting and connects callers by menu or extension number.",
-          badge: { text: "Usually included", tone: "green" },
-        },
-        {
-          icon: "Smartphone",
-          title: "Multi-level IVR",
-          description:
-            "Menus with sub-menus and language choice, so callers reach the right department in English or Arabic.",
+            "Greets callers in English or Arabic and guides them through IVR menus.",
           badge: { text: "Usually included", tone: "green" },
         },
         {
           icon: "Route",
-          title: "Call routing & ring groups",
+          title: "Call Routing & Ring Groups",
           description:
-            "Route calls by time of day, number dialed or caller, and ring a team at once or in order until someone answers.",
+            "Calls can ring several team members at once to help reduce wait times.",
           badge: { text: "Usually included", tone: "green" },
         },
         {
           icon: "PhoneForwarded",
-          title: "Call forwarding & follow-me",
+          title: "Call Forwarding & Follow-Me",
           description:
-            "Forward calls when a user is busy or away, or ring the extension and the mobile app together before going to voicemail.",
+            "Fewer missed calls, as the desk phone and mobile app can ring together.",
           badge: { text: "Usually included", tone: "green" },
         },
         {
           icon: "Voicemail",
-          title: "Voicemail to email",
+          title: "Voicemail to Email",
           description:
-            "Voicemails arrive in the user’s inbox as audio files, so messages are heard and shared without dialing in.",
+            "Messages reach the user’s inbox as audio files, ready to play or share.",
           badge: { text: "Usually included", tone: "green" },
         },
         {
           icon: "MonitorSmartphone",
-          title: "Mobile & desktop apps",
+          title: "Mobile & Desktop Apps",
           description:
-            "Softphone apps for Windows, macOS, iOS and Android make and take calls with your office caller ID, not a personal number.",
+            "Staff can use the office number for business calls on a laptop or mobile.",
           badge: { text: "Usually included", tone: "green" },
         },
         {
-          icon: "ArrowRightLeft",
-          title: "SIP connectivity",
-          description:
-            "Connects the platform to a business SIP trunk for local, mobile and international calling on your UAE numbers.",
-          badge: { text: "Depends on platform & operator" },
-        },
-        {
           icon: "Building2",
-          title: "Multi-location calling",
+          title: "Multi-Location Calling",
           description:
-            "Offices and remote staff share one directory and dial each other by extension, free of external call charges.",
+            "UAE sites call each other by extension without operator call charges.",
           badge: { text: "Usually included", tone: "green" },
         },
         {
           icon: "CircleDot",
-          title: "Call recording",
+          title: "Call Recording",
           description:
-            "Record selected users or all calls for training and dispute checks, with storage and retention set to your policy.",
+            "Recorded calls support staff training and help resolve disputes.",
           badge: { text: "Plan or add-on", tone: "blue" },
         },
         {
           icon: "MonitorCog",
-          title: "Web admin portal",
+          title: "Web Admin Portal",
           description:
-            "Add users, change greetings, update routing and view call logs from a browser, with no engineer visit needed.",
+            "Your team can add users and update call routing without an engineer visit.",
           badge: { text: "Usually included", tone: "green" },
         },
         {
           icon: "Plug",
-          title: "CRM & directory integration",
+          title: "CRM & Directory Integration",
           description:
-            "Click-to-call, caller lookup and call logging in supported CRMs, plus contacts and presence from your email and collaboration platform.",
+            "Caller details and call logs link to supported CRMs, saving manual entry.",
           badge: { text: "Depends on platform & plan" },
+        },
+      ],
+    },
+    {
+      id: "cloud-pbx-process",
+      type: "steps",
+      head: {
+        tag: "Deployment process",
+        heading: "A Planned Cloud PBX Rollout\nfor Your Business",
+        highlightLast: 3,
+        subhead:
+          "Your current phone system stays in place until the number move is complete, helping your team continue taking calls during the change.",
+      },
+      items: [
+        {
+          number: "01",
+          title: "Review & Design",
+          description:
+            "GS IT reviews your users and call flows and recommends a platform with an itemized quote.",
+        },
+        {
+          number: "02",
+          title: "Setup & Configuration",
+          description:
+            "Our engineers prepare your extensions, greetings, routing rules, phones and calling apps.",
+        },
+        {
+          number: "03",
+          title: "Testing & Number Migration",
+          description:
+            "Test calls confirm the setup before your operator moves your numbers at the agreed time.",
+        },
+        {
+          number: "04",
+          title: "Training & Handover",
+          description:
+            "Your staff learn to use the new system, and your administrators can manage everyday changes.",
         },
       ],
     },
@@ -321,7 +287,7 @@ export const cloudPbxDubai: CyberSolutionContent = {
         heading: "Why Dubai Businesses Move\nto a Cloud Phone System",
         highlightLast: 5,
         subhead:
-          "The main change is who runs the phone system. The platform provider hosts and updates it, so your team focuses on calls, not hardware.",
+          "With most cloud PBX plans, the provider hosts and updates the phone system, which frees your team from maintaining PBX hardware.",
       },
       layout: "five",
       tiles: [
@@ -337,24 +303,24 @@ export const cloudPbxDubai: CyberSolutionContent = {
         {
           variant: "light",
           icon: "Wallet",
-          title: "Lower upfront cost",
+          title: "Lower Upfront Cost",
           dim: "",
           text: [
-            "No PBX hardware to buy, house or replace. You pay a subscription or annual license instead.",
+            "Avoid the expense of buying, housing and replacing PBX hardware.",
           ],
           list: [
             "No server room equipment",
-            "Predictable monthly or annual cost",
-            "No operator charges for internal extension calls",
+            "Predictable monthly or annual platform cost",
+            "No operator charges for extension calls between UAE sites",
           ],
         },
         {
           variant: "light",
           icon: "ChartColumnIncreasing",
-          title: "Scales with your team",
+          title: "Scales with Your Team",
           dim: "",
           text: [
-            "Add users for new hires or seasonal staff from the admin portal, and remove them when they leave.",
+            "Add users as you hire, and remove them when staff leave.",
           ],
           list: [
             "Users added in the portal",
@@ -365,24 +331,24 @@ export const cloudPbxDubai: CyberSolutionContent = {
         {
           variant: "light",
           icon: "House",
-          title: "Any office, any device",
+          title: "Any Office, Any Device",
           dim: "",
           text: [
-            "Staff take office calls at home, at a branch or on a site visit, with the company number shown.",
+            "Take office calls at home, at a branch or while visiting clients.",
           ],
           list: [
             "Office caller ID on mobile",
             "One directory for every branch",
-            "Presence across the team",
+            "See who is available across the team",
           ],
         },
         {
           variant: "light",
           icon: "ShieldCheck",
-          title: "Easier to run & recover",
+          title: "Easier to Run & Recover",
           dim: "",
           text: [
-            "Hosted platforms are updated by the provider, and everyday changes are made in one web portal.",
+            "Provider updates and simple online controls save time for your IT team.",
           ],
           list: [
             "Greetings & routing changed by your team",
@@ -471,7 +437,7 @@ export const cloudPbxDubai: CyberSolutionContent = {
               {
                 label: "Office outage",
                 values: [
-                  { text: "Phones stop if the office loses power or internet" },
+                  { text: "Phones stop in a power cut without backup power; an internet outage can stop outside calls" },
                   {
                     text: "The platform stays online; calls can go to apps or another site if failover rules are set",
                   },
@@ -491,124 +457,463 @@ export const cloudPbxDubai: CyberSolutionContent = {
             ],
           },
         },
-        {
-          kind: "pair",
-          items: [
-            {
-              kind: "note",
-              icon: "Info",
-              title: "Cloud PBX or hosted PBX?",
-              text: {
-                text: "Providers often use the two terms for the same thing. Hosted PBX usually means a PBX instance run for you in a data center; cloud PBX usually means a platform delivered as a service with apps and automatic updates. We state exactly what a quote includes, whatever it is called.",
-              },
-            },
-            {
-              kind: "note",
-              icon: "Server",
-              title: "Prefer the PBX on site?",
-              text: {
-                text: "Some businesses need an on-premises system for control, a recent investment or site rules. Our IP phone solutions page covers on-premises systems and IP phones.",
-                links: [{ text: "IP phone solutions", href: IP_PHONE }],
-              },
-            },
-          ],
-        },
       ],
     },
     {
-      id: "cloud-pbx-deployment",
+      id: "cloud-pbx-brands",
       type: "choices",
       head: {
-        tag: "Cloud PBX deployment options",
-        heading: "Three Ways to Run\nYour Phones in the Cloud",
-        highlightLast: 5,
+        tag: "Cloud PBX brands in Dubai",
+        heading: "Compare\nCloud PBX Brands",
+        highlightLast: 3,
         subhead:
-          "The right option depends on how much control you want, the apps your team already uses and your budget.",
+          "Each brand packages cloud calling differently: hosted by the brand, in your own cloud or inside your collaboration app.",
       },
       columns: 3,
       groups: [
         {
           items: [
             {
-              icon: "Cloud",
-              badge: "Most businesses",
-              title: "Provider-hosted cloud PBX",
+              logo: partnerLogo("3cx-logo.png", "3CX logo"),
+              partner: "Partner",
+              title: "3CX Phone System",
               text: {
-                text: "The platform provider hosts and updates the PBX. You manage users and call flows from a web portal.",
+                text: "A software phone system sold as one annual license for the whole system.",
               },
               rows: [
                 {
-                  label: "Choose this when",
-                  checks: [
-                    "You want no servers to look after",
-                    "You want to go live quickly",
-                    "Your team works across sites or remotely",
-                  ],
+                  label: "Deployment",
+                  text: "Hosted by 3CX, self-hosted on Microsoft Azure, or on-premises",
+                },
+                {
+                  label: "Licensing",
+                  text: "Basic, PRO or AI edition, sized by simultaneous calls rather than per user",
+                },
+                {
+                  label: "Often a fit when",
+                  text: "You want one annual license for the whole system, sized by call volume",
+                  blue: true,
                 },
               ],
             },
             {
-              icon: "Server",
-              title: "Private cloud PBX on Microsoft Azure",
+              logo: partnerLogo("yeastar-logo.png", "Yeastar logo"),
+              partner: "Partner",
+              title: "Yeastar PBX System",
               text: {
-                text: "PBX software runs in your own Microsoft Azure subscription, set up and supported by GS IT.",
+                text: "A unified communications phone system offered as a cloud service, as software or as an appliance.",
               },
               rows: [
                 {
-                  label: "Choose this when",
-                  checks: [
-                    "You want control of data & hosting region",
-                    "You need custom integrations",
-                    "Your IT team already runs Azure",
-                  ],
+                  label: "Deployment",
+                  text: "Cloud Edition (hosted by Yeastar or in your own cloud), Software Edition or Appliance Edition",
+                },
+                {
+                  label: "Apps",
+                  text: "Linkus clients for web, Windows, macOS, iOS & Android",
+                },
+                {
+                  label: "Often a fit when",
+                  text: "You want simple administration and the option to mix cloud and on-site systems",
+                  blue: true,
                 },
               ],
+              button: { text: "Yeastar PBX", href: ROUTES.yeastarPbx },
             },
             {
-              icon: "MonitorSmartphone",
-              title: "Calling in your collaboration app",
+              logo: partnerLogo("microsoft-logo-3.png", "Microsoft logo"),
+              partner: "Partner",
+              title: "Microsoft Teams Phone",
               text: {
-                text: "Business calling runs inside the chat and meetings app your staff already use, connected to a UAE SIP trunk through a certified session border controller (SBC).",
+                text: "Adds business calling to Microsoft Teams, so staff call from the app they already use for chat and meetings.",
               },
               rows: [
                 {
-                  label: "Choose this when",
-                  checks: [
-                    "Your staff already work in that app",
-                    "You want calls, chat & meetings in one place",
-                    "The right user licenses are in place",
-                  ],
+                  label: "Deployment",
+                  text: "Microsoft 365 cloud, connected to your UAE numbers through a licensed operator",
+                },
+                {
+                  label: "Licensing",
+                  text: "Microsoft licenses per user, plus connection and operator costs",
+                },
+                {
+                  label: "Often a fit when",
+                  text: "Your organization is already standardized on Microsoft 365",
+                  blue: true,
                 },
               ],
+              button: {
+                text: "Microsoft 365 solutions",
+                href: ROUTES.microsoft365,
+              },
             },
           ],
         },
       ],
       after: [
         {
-          kind: "pair",
+          kind: "band",
+          title: "Not sure which platform fits?",
+          text: "Share your number of users and preferred features, and GS IT will suggest the platform that suits your business.",
+          buttons: [{ text: "Get a Platform Recommendation", shortText: "Platform recommendation", href: QUOTE, hideUrl: true }],
+        },
+      ],
+    },
+    {
+      id: "cloud-pbx-use-cases",
+      type: "problems",
+      head: {
+        tag: "Business applications",
+        heading: "Cloud PBX for SMEs, Enterprises\n& Distributed Teams",
+        highlightLast: 3,
+        subhead:
+          "Cloud PBX can support a small startup or a company with many branches, with call handling set up to suit each team.",
+      },
+      problemLabel: "Your situation",
+      solutionLabel: "How cloud PBX helps",
+      rows: [
+        {
+          problem: {
+            title: "Startup or SME without an IT team",
+            text: "You need a professional number and greeting, but no hardware to manage.",
+          },
+          solution: {
+            text: "Go live on apps and a few desk phones, then add users as you hire.",
+          },
+        },
+        {
+          problem: {
+            title: "Growing company with an office move ahead",
+            text: "A PBX tied to one building makes moves and expansion slow and costly.",
+          },
+          solution: {
+            text: "In most cases, your numbers and extensions move with you, and phones reconnect at the new office.",
+          },
+        },
+        {
+          problem: {
+            title: "Branches across the UAE on separate systems",
+            text: "Calls between offices cost money and each site has its own setup.",
+          },
+          solution: {
+            text: "One system for offices in Dubai, Abu Dhabi, Sharjah and other emirates, with extension dialing and a shared reception.",
+          },
+        },
+        {
+          problem: {
+            title: "Sales & field staff away from their desks",
+            text: "Customers call personal mobiles, and calls are lost when staff leave.",
+          },
+          solution: {
+            text: "Staff use the mobile app with the company caller ID, keeping customer calls on company numbers.",
+          },
+        },
+        {
+          problem: {
+            title: "Enterprise with an aging PBX",
+            text: "The PBX is near end of support, and staff already work in a collaboration app.",
+          },
+          solution: {
+            text: "Phased move to cloud PBX or collaboration-app calling, one site or department at a time.",
+          },
+        },
+        {
+          problem: {
+            title: "Hybrid team split between home & office",
+            text: "Callers can’t tell who is in today, and transfers fail outside the office.",
+          },
+          solution: {
+            text: "Presence, transfers and ring groups work the same at home and in the office.",
+          },
+        },
+      ],
+      after: [
+        {
+          kind: "note",
+          icon: "ChartColumn",
+          text: {
+            text: "Cloud PBX suits everyday call queues. Teams that need agent dashboards, call-back or detailed reporting can explore our call center solutions.",
+            links: [{ text: "call center solutions", href: ROUTES.callCenter }],
+          },
+        },
+      ],
+    },
+    {
+      id: "cloud-pbx-industries",
+      type: "overview",
+      head: {
+        tag: "Industries served",
+        heading: "Cloud Phone Systems\nAcross UAE Industries",
+        highlightLast: 3,
+        subhead:
+          "Call flows differ by industry, and these examples show how a cloud phone system can support each one.",
+      },
+      layout: "side",
+      tiles: [
+        {
+          variant: "light",
+          icon: "Building2",
+          title: "Real Estate & Brokerage",
+          dim: "",
+          text: [
+            "Agents answer listing calls on mobile using the agency number.",
+          ],
+        },
+        {
+          variant: "light",
+          icon: "Hotel",
+          title: "Hospitality & F&B",
+          dim: "",
+          text: [
+            "One reservation number serves several outlets, with after-hours messages.",
+          ],
+        },
+        {
+          variant: "light",
+          icon: "SquarePlus",
+          title: "Clinics & Healthcare",
+          dim: "",
+          text: [
+            "Bilingual menus direct patients to appointments or the right department.",
+          ],
+        },
+        {
+          variant: "light",
+          icon: "Briefcase",
+          title: "Professional Services",
+          dim: "",
+          text: [
+            "Direct lines for partners and professional call handling for clients.",
+          ],
+        },
+        {
+          variant: "dark",
+          tall: true,
+          label: "More sectors",
+          title: "Also Common in These Sectors",
+          dim: "",
+          text: [],
+          list: [
+            "Retail & e-commerce: stores and head office on one system",
+            "Logistics & trading: warehouse, office and drivers by extension",
+            "Education: admissions and departments behind one number",
+            "Facilities & construction: site teams on the mobile app",
+          ],
+        },
+      ],
+    },
+    {
+      id: "why-gs-it",
+      type: "overview",
+      head: {
+        tag: "Why GS IT",
+        heading: "Why Choose GS IT\nfor Your Cloud PBX",
+        highlightLast: 4,
+        subhead:
+          "Clear calls depend on a reliable network and careful setup, and GS IT plans both as part of your cloud PBX project.",
+      },
+      layout: "row",
+      tiles: [
+        {
+          variant: "dark",
+          icon: "Cloud",
+          title: "Brand-Neutral Advice",
+          dim: "",
+          text: [
+            "We compare platforms against your needs and budget and explain the trade-offs clearly.",
+          ],
+        },
+        {
+          variant: "light",
+          icon: "Route",
+          title: "Network-Ready Voice",
+          dim: "",
+          text: [
+            "Our specialists check the switching & routing, Wi-Fi and firewalls your calls depend on.",
+          ],
+          links: [
+            { text: "switching & routing", href: ROUTES.switching },
+            { text: "Wi-Fi", href: ROUTES.wifi },
+            { text: "firewalls", href: ROUTES.ngfw },
+          ],
+        },
+        {
+          variant: "light",
+          icon: "FileText",
+          title: "Planned Number Migration",
+          dim: "",
+          text: [
+            "Your telecom operator and our engineers agree on a switchover time to limit disruption.",
+          ],
+        },
+        {
+          variant: "light",
+          icon: "MapPin",
+          title: "Dubai-Based Delivery Team",
+          dim: "",
+          text: [
+            "Our engineers install your phones and apps and provide on-site training across the UAE.",
+          ],
+        },
+      ],
+    },
+    {
+      type: "logos",
+      label: "Cloud PBX Partners",
+      logoClass:
+        "h-[28px] lg:h-[34px] 3xl:h-[40px] max-w-full object-contain mx-auto", // smaller than the default logo strip (42 / 50 / 58px)
+      logos: [
+        partnerLogo("3cx-logo.png", "3CX logo"),
+        partnerLogo("yeastar-logo.png", "Yeastar logo"),
+        partnerLogo("microsoft-logo-3.png", "Microsoft logo"),
+      ],
+    },
+    {
+      id: "unified-communications-services",
+      type: "blocks",
+      head: {
+        tag: "Related services",
+        heading: "Related Business\nCommunication Solutions",
+        highlightLast: 2,
+        subhead:
+          "Cloud PBX often connects with meeting rooms, contact centers and office networks, and GS IT can coordinate them through one point of contact.",
+      },
+      after: [
+        {
+          kind: "links",
+          columns: 3,
           items: [
             {
-              kind: "note",
-              icon: "Landmark",
-              title: "Calling on UAE numbers",
-              text: {
-                text: "In the UAE, VoIP calls to and from the public phone network run through licensed telecom operators. We connect your cloud PBX to a business SIP trunk or calling service from a licensed operator, so your numbers and external calls stay on licensed services.",
-              },
+              title: "IP Phone Solutions",
+              text: "IP phones, on-premises or cloud PBX",
+              href: IP_PHONE,
             },
             {
-              kind: "note",
-              icon: "Layers",
-              title: "Keeping some phones on site?",
-              text: {
-                text: "A hybrid setup can keep an on-premises PBX at one site while others move to the cloud, or migrate site by site. See IP phone solutions for on-site systems.",
-                links: [{ text: "IP phone solutions", href: IP_PHONE }],
-              },
+              title: "Call Center Solutions",
+              text: "Agent queues, omnichannel & reporting",
+              href: ROUTES.callCenter,
+            },
+            {
+              title: "Video Conferencing",
+              text: "Meeting rooms set up for video calls",
+              href: ROUTES.videoConferencing,
+            },
+            {
+              title: "Wi-Fi Solutions",
+              text: "Wireless coverage for calls on the move",
+              href: ROUTES.wifi,
+            },
+            {
+              title: "Switching & Routing",
+              text: "PoE switches & voice QoS for your office",
+              href: ROUTES.switching,
+            },
+            {
+              title: "IT AMC",
+              text: "AMC for phone systems & wider IT",
+              href: ROUTES.itAmc,
             },
           ],
         },
       ],
     },
+    {
+      id: "cloud-pbx-faq",
+      type: "faq",
+      head: {
+        tag: "FAQs",
+        heading: "Cloud PBX\nQuestions",
+        highlightLast: 1,
+        subhead: ``,
+      },
+      left: 7,
+      showAllOnMobile: true, // no "See All" button on phones
+      items: [
+        {
+          question: "What is a cloud PBX?",
+          answer:
+            "A cloud PBX is a business phone system hosted in the cloud and delivered as a service. PBX stands for private branch exchange, the system that connects your internal extensions and outside lines. A cloud PBX gives you extensions, an auto-attendant, call routing, voicemail and calling apps over the internet, without PBX hardware in your office. Your office needs a stable internet connection, a SIP trunk or calling service, and phones or apps. GS IT sets up and supports cloud PBX for businesses in Dubai and across the UAE.",
+        },
+        {
+          question: "How is cloud PBX different from an on-premises IP PBX?",
+          answer:
+            "An on-premises IP PBX runs on hardware in your building, which you buy, maintain and eventually replace. A cloud PBX runs on a provider’s platform, so updates and capacity are handled for you and you pay a subscription or annual license. Our IP phone solutions cover handsets and installation for either option.",
+          links: [{ text: "IP phone solutions", href: IP_PHONE }],
+        },
+        {
+          question: "What is the difference between cloud PBX and hosted PBX?",
+          answer:
+            "The terms are often used for the same thing. Hosted PBX usually means a PBX instance run for you in a provider’s data center, while cloud PBX usually means a platform delivered as a service with apps and automatic updates. When we quote, we state exactly who hosts and maintains the system.",
+        },
+        {
+          question: "Can we use cloud PBX with UAE phone numbers?",
+          answer:
+            "Yes. In the UAE, VoIP calls to and from the public phone network run through licensed telecom operators. We connect your cloud PBX to a business SIP trunk or calling service from a licensed operator, so your UAE numbers and external calls run on licensed services.",
+        },
+        {
+          question: "Can we keep our existing business numbers?",
+          answer:
+            "In most cases, yes. Your numbers are held by your telecom operator, so we coordinate with them to move your number range from your current lines or PRI to the new SIP trunk or service. Timing depends on the operator, and your old system stays in place until the move completes.",
+        },
+        {
+          question: "What internet connection does cloud PBX need?",
+          answer:
+            "A stable connection matters more than a fast one. Ten calls at once need only about 1 Mbps in each direction, and we recommend a business fiber connection, voice priority (QoS) on your router or firewall and, for important sites, a backup internet link.",
+          links: [{ text: "voice priority (QoS)", href: ROUTES.switching }],
+        },
+        {
+          question: "Can we use our existing IP phones?",
+          answer:
+            "Often, yes. Most standard SIP desk phones can be registered to a cloud PBX if the platform supports the model. Older phones locked to one PBX brand usually cannot be reused. We check your phone models during the review.",
+        },
+        {
+          question: "How much does cloud PBX cost in Dubai?",
+          answer:
+            "Cost depends on the platform, the number of users or simultaneous calls, the calling plan or SIP trunk charges from your operator, any desk phones and headsets, and the setup work. After reviewing your users, sites and call flows, GS IT sends an itemized quote with each part listed separately. See our brand comparison for how each platform is licensed.",
+          links: [
+            {
+              text: "brand comparison",
+              href: "#cloud-pbx-brands",
+              hideUrl: true,
+            },
+          ],
+        },
+        {
+          question:
+            "What happens to our calls if the office internet goes down?",
+          answer:
+            "The cloud PBX is not in your office, so it stays reachable. If failover rules are set, calls can go to mobile apps, another branch or forwarding numbers until the connection is back. A second internet link at the office can keep desk phones working too.",
+          links: [{ text: "second internet link", href: "/sd-wan-branch-connectivity-dubai" }],
+        },
+        {
+          question:
+            "3CX, Yeastar or Microsoft Teams Phone: which should we choose?",
+          answer:
+            "It depends on how you want to license and run the system. 3CX is sold as one annual license sized by simultaneous calls. Yeastar P-Series comes as a cloud, software or appliance edition. Microsoft Teams Phone suits organizations already working in Microsoft 365, connected through Direct Routing. We compare them against your users, sites and budget.",
+          links: [
+            { text: "Yeastar P-Series", href: ROUTES.yeastarPbx },
+            { text: "Microsoft 365", href: ROUTES.microsoft365 },
+          ],
+        },
+        {
+          question: "Is cloud PBX suitable for a call center?",
+          answer:
+            "Cloud PBX handles everyday call queues, ring groups and basic reporting well. Teams that need agent dashboards, call-back, omnichannel messaging, quality monitoring or detailed agent analytics are better served by a dedicated contact center platform. See our call center solutions.",
+          links: [{ text: "call center solutions", href: ROUTES.callCenter }],
+        },
+        {
+          question: "How long does it take to move to cloud PBX?",
+          answer:
+            "It depends on the number of users and sites, how many numbers need to move and the phones involved. A small office can usually be set up faster than a multi-branch rollout. We agree a schedule in the quotation, including the operator’s number migration timing.",
+        },
+        {
+          question: "Can we choose where our cloud PBX is hosted?",
+          answer:
+            "Yes. Most businesses use a system hosted and updated by the platform provider. If you need more control over where data is stored, or custom integrations, the PBX software can run in your own Microsoft Azure subscription. You can also keep an on-premises PBX at one site and move the others to the cloud in stages.",
+        },
+      ],
+    },
+    // Not shown on the page (commented out in Index.tsx); kept as they were
     {
       id: "cloud-pbx-rollout",
       type: "stepList",
@@ -688,118 +993,6 @@ export const cloudPbxDubai: CyberSolutionContent = {
       },
     },
     {
-      type: "logos",
-      label: "Cloud PBX Partners",
-      logoClass:
-        "h-[28px] lg:h-[34px] 3xl:h-[40px] max-w-full object-contain mx-auto", // smaller than the default logo strip (42 / 50 / 58px)
-      logos: [
-        partnerLogo("3cx-logo.png", "3CX logo"),
-        partnerLogo("yeastar-logo.png", "Yeastar logo"),
-        partnerLogo("microsoft-logo-3.png", "Microsoft logo"),
-      ],
-    },
-    {
-      id: "cloud-pbx-brands",
-      type: "choices",
-      head: {
-        tag: "Cloud PBX brands in Dubai",
-        heading: "Compare\nCloud PBX Brands",
-        highlightLast: 3,
-        subhead:
-          "Each brand packages cloud calling differently: hosted by the brand, in your own cloud or inside your collaboration app.",
-      },
-      columns: 3,
-      groups: [
-        {
-          items: [
-            {
-              logo: partnerLogo("3cx-logo.png", "3CX logo"),
-              partner: "Partner",
-              title: "3CX Phone System",
-              text: {
-                text: "A software phone system sold as one annual license for the whole system.",
-              },
-              rows: [
-                {
-                  label: "Deployment",
-                  text: "Hosted by 3CX, self-hosted on Microsoft Azure, or on-premise",
-                },
-                {
-                  label: "Licensing",
-                  text: "Basic, PRO or AI edition, sized by simultaneous calls rather than per user",
-                },
-                {
-                  label: "Often a fit when",
-                  text: "You want one annual cost for the whole system, sized by call volume",
-                  blue: true,
-                },
-              ],
-            },
-            {
-              logo: partnerLogo("yeastar-logo.png", "Yeastar logo"),
-              partner: "Partner",
-              title: "Yeastar PBX System",
-              text: {
-                text: "A unified communications phone system offered as a cloud service, as software or as an appliance.",
-              },
-              rows: [
-                {
-                  label: "Deployment",
-                  text: "Cloud Edition (hosted by Yeastar or in your own cloud), Software Edition or Appliance Edition",
-                },
-                {
-                  label: "Apps",
-                  text: "Linkus clients for web, Windows, macOS, iOS & Android",
-                },
-                {
-                  label: "Often a fit when",
-                  text: "You want simple administration and the option to mix cloud and on-site systems",
-                  blue: true,
-                },
-              ],
-              button: { text: "Yeastar PBX", href: ROUTES.yeastarPbx },
-            },
-            {
-              logo: partnerLogo("microsoft-logo-3.png", "Microsoft logo"),
-              partner: "Partner",
-              title: "Microsoft Teams Phone",
-              text: {
-                text: "Adds business calling to Microsoft Teams, so staff call from the app they already use for chat and meetings.",
-              },
-              rows: [
-                {
-                  label: "Deployment",
-                  text: "Microsoft 365 cloud, connected to a UAE SIP trunk through Direct Routing and a certified SBC",
-                  links: [{ text: "Direct Routing", href: "/microsoft-teams-direct-routing-dubai" }],
-                },
-                {
-                  label: "Licensing",
-                  text: "Teams Phone and Microsoft Teams licenses per user, plus SBC and trunk costs",
-                },
-                {
-                  label: "Often a fit when",
-                  text: "Your organization is already standardized on Microsoft 365",
-                  blue: true,
-                },
-              ],
-              button: {
-                text: "Teams Direct Routing in Dubai",
-                href: TEAMS_DIRECT_ROUTING,
-              },
-            },
-          ],
-        },
-      ],
-      after: [
-        {
-          kind: "band",
-          title: "Phones & headsets to match",
-          text: "We supply IP desk phones, conference phones and headsets chosen from the supported device list of the platform you select. Existing SIP phones can often be reused.",
-          buttons: [{ text: "Get a Platform Recommendation", shortText: "Platform recommendation", href: QUOTE, hideUrl: true }],
-        },
-      ],
-    },
-    {
       id: "cloud-pbx-pricing",
       type: "quote",
       head: {
@@ -861,384 +1054,6 @@ export const cloudPbxDubai: CyberSolutionContent = {
         },
       ],
     },
-    {
-      id: "cloud-pbx-use-cases",
-      type: "problems",
-      head: {
-        tag: "Business applications",
-        heading: "Cloud PBX for SMEs, Enterprises\n& Distributed Teams",
-        highlightLast: 3,
-        subhead:
-          "The same platform is set up differently for a five-person startup and a multi-branch company. Here is how it fits common situations.",
-      },
-      problemLabel: "Your situation",
-      solutionLabel: "How cloud PBX helps",
-      rows: [
-        {
-          problem: {
-            title: "Startup or SME without an IT team",
-            text: "You need a professional number and greeting, but no hardware to manage.",
-          },
-          solution: {
-            text: "Go live on apps and a few desk phones, then add users as you hire.",
-          },
-        },
-        {
-          problem: {
-            title: "Growing company with an office move ahead",
-            text: "A PBX tied to one building makes moves and expansion slow and costly.",
-          },
-          solution: {
-            text: "Numbers and extensions move with you; phones simply reconnect at the new office.",
-          },
-        },
-        {
-          problem: {
-            title: "Branches across the UAE on separate systems",
-            text: "Calls between offices cost money and each site has its own setup.",
-          },
-          solution: {
-            text: "One system with extension dialing between sites and a shared reception.",
-          },
-        },
-        {
-          problem: {
-            title: "Sales & field staff away from their desks",
-            text: "Customers call personal mobiles, and calls are lost when staff leave.",
-          },
-          solution: {
-            text: "Staff use the mobile app with the company caller ID, and calls stay with the business.",
-          },
-        },
-        {
-          problem: {
-            title: "Enterprise with an aging PBX",
-            text: "The PBX is near end of support, and staff already work in a collaboration app.",
-          },
-          solution: {
-            text: "Phased move to cloud PBX or collaboration-app calling, one site or department at a time.",
-          },
-        },
-        {
-          problem: {
-            title: "Hybrid team split between home & office",
-            text: "Callers can’t tell who is in today, and transfers fail outside the office.",
-          },
-          solution: {
-            text: "Presence, transfers and ring groups work the same at home and in the office.",
-          },
-        },
-      ],
-      after: [
-        {
-          kind: "note",
-          icon: "ChartColumn",
-          text: {
-            text: "Cloud PBX handles everyday queues and ring groups well. If you run a customer service or telesales team that needs agent dashboards, call-back, omnichannel or detailed agent reporting, see our call center solutions.",
-            links: [{ text: "call center solutions", href: ROUTES.callCenter }],
-          },
-        },
-      ],
-    },
-    {
-      id: "cloud-pbx-industries",
-      type: "overview",
-      head: {
-        tag: "Industries served",
-        heading: "Cloud Phone Systems\nAcross UAE Industries",
-        highlightLast: 3,
-        subhead:
-          "Call flows differ by industry. These are the setups we plan most often.",
-      },
-      layout: "side",
-      tiles: [
-        {
-          variant: "light",
-          icon: "Building2",
-          title: "Real Estate & Brokerage",
-          dim: "",
-          text: [
-            "Agents answer listing calls on mobile with the agency number; leads are routed by project or language.",
-          ],
-        },
-        {
-          variant: "light",
-          icon: "Hotel",
-          title: "Hospitality & F&B",
-          dim: "",
-          text: [
-            "Reservation lines with after-hours messages, and one number routed across several outlets.",
-          ],
-        },
-        {
-          variant: "light",
-          icon: "SquarePlus",
-          title: "Clinics & Healthcare",
-          dim: "",
-          text: [
-            "Bilingual menus for appointments and departments, with overflow between reception desks.",
-          ],
-        },
-        {
-          variant: "light",
-          icon: "Briefcase",
-          title: "Professional Services",
-          dim: "",
-          text: [
-            "Direct lines for partners, a polished reception and call recording where the plan includes it.",
-          ],
-        },
-        {
-          variant: "dark",
-          tall: true,
-          label: "More sectors",
-          title: "Also Common in These Sectors",
-          dim: "",
-          text: [],
-          list: [
-            "Retail & e-commerce: stores and head office on one system",
-            "Logistics & trading: warehouse, office and drivers by extension",
-            "Education: admissions and departments behind one number",
-            "Facilities & construction: site teams on the mobile app",
-          ],
-        },
-      ],
-    },
-    {
-      id: "unified-communications-services",
-      type: "table",
-      head: {
-        tag: "Unified communications",
-        heading: "Cloud PBX vs IP Phones\nvs Call Center",
-        highlightLast: 3,
-        subhead:
-          "Three related services for different needs. Use this to pick the right one.",
-      },
-      label: "Which phone service fits which need",
-      columns: ["Service", "Best for", "You might say"],
-      rows: [
-        {
-          label: "IP Phone Solutions",
-          href: IP_PHONE,
-          cells: [
-            "An on-premises phone system, IP phones & cabling in your building",
-            "“We want the phone system on site.”",
-          ],
-        },
-        {
-          label: "Cloud PBX",
-          cells: [
-            "A cloud-hosted phone system for offices, branches & remote staff",
-            "“We want to stop managing PBX hardware.”",
-          ],
-        },
-        {
-          label: "Call Center Solutions",
-          href: ROUTES.callCenter,
-          cells: [
-            "Agent queues, customer journeys, omnichannel & performance reporting",
-            "“We run a customer service team.”",
-          ],
-        },
-      ],
-      after: [
-        {
-          kind: "links",
-          title: "Related business communication solutions",
-          columns: 3,
-          items: [
-            {
-              title: "IP phone solutions",
-              text: "On-premises phone systems & IP phones",
-              href: IP_PHONE,
-            },
-            {
-              title: "Call center solutions",
-              text: "Agent queues, omnichannel & reporting",
-              href: ROUTES.callCenter,
-            },
-            {
-              title: "Video conferencing",
-              text: "Meeting rooms that join calls in one click",
-              href: ROUTES.videoConferencing,
-            },
-            {
-              title: "Wi-Fi solutions",
-              text: "Wireless coverage for calls on the move",
-              href: ROUTES.wifi,
-            },
-            {
-              title: "Switching & routing",
-              text: "PoE switches & voice QoS for your office",
-              href: ROUTES.switching,
-            },
-            {
-              title: "IT AMC",
-              text: "Annual maintenance for your wider IT",
-              href: ROUTES.itAmc,
-            },
-          ],
-        },
-      ],
-    },
-  
-    {
-      id: "why-gs-it",
-      type: "overview",
-      head: {
-        tag: "Why GS IT",
-        heading: "Why Choose GS IT\nfor Your Cloud PBX",
-        highlightLast: 4,
-        subhead:
-          "A cloud phone system only sounds as good as the network and the setup behind it.",
-      },
-      layout: "row",
-      tiles: [
-        {
-          variant: "dark",
-          icon: "Cloud",
-          title: "Brand-neutral advice",
-          dim: "",
-          text: [
-            "We compare cloud PBX platforms and collaboration-app calling against your users, sites, apps and budget, and explain the trade-offs before you commit.",
-          ],
-        },
-        {
-          variant: "light",
-          icon: "Route",
-          title: "Network-ready voice",
-          dim: "",
-          text: [
-            "Our team also works on switching & routing, Wi-Fi and firewalls, so QoS, PoE and internet failover are planned for clear calls.",
-          ],
-          links: [
-            { text: "switching & routing", href: ROUTES.switching },
-            { text: "Wi-Fi", href: ROUTES.wifi },
-            { text: "firewalls", href: ROUTES.ngfw },
-          ],
-        },
-        {
-          variant: "light",
-          icon: "FileText",
-          title: "Planned number migration",
-          dim: "",
-          text: [
-            "We coordinate the SIP trunk and number move with your operator and switch over in an agreed window, with itemized costs up front.",
-          ],
-        },
-        {
-          variant: "light",
-          icon: "MapPin",
-          title: "Dubai-based delivery team",
-          dim: "",
-          text: [
-            "Our engineers work from SIT Tower, Dubai Silicon Oasis, and set up phones, apps and training on site across the UAE.",
-          ],
-        },
-      ],
-    },
-    {
-      id: "cloud-pbx-faq",
-      type: "faq",
-      head: {
-        tag: "FAQs",
-        heading: "Cloud PBX\nQuestions",
-        highlightLast: 1,
-        subhead: ``,
-      },
-      left: 7,
-      showAllOnMobile: true, // no "See All" button on phones
-      items: [
-        {
-          question: "What is a cloud PBX?",
-          answer:
-            "A cloud PBX is a business phone system hosted in the cloud and delivered as a service. It gives you extensions, an auto-attendant, call routing, voicemail and calling apps over the internet, without PBX hardware in your office. GS IT sets up and supports cloud PBX for businesses in Dubai and across the UAE.",
-        },
-        {
-          question: "How is cloud PBX different from an on-premises IP PBX?",
-          answer:
-            "An on-premises IP PBX runs on hardware in your building, which you buy, maintain and eventually replace. A cloud PBX runs on a provider’s platform, so updates and capacity are handled for you and you pay a subscription or annual license. If you need the system on site, see our IP phone solutions.",
-          links: [{ text: "IP phone solutions", href: IP_PHONE }],
-        },
-        {
-          question: "What is the difference between cloud PBX and hosted PBX?",
-          answer:
-            "The terms are often used for the same thing. Hosted PBX usually means a PBX instance run for you in a provider’s data center, while cloud PBX usually means a platform delivered as a service with apps and automatic updates. When we quote, we state exactly who hosts and maintains the system.",
-        },
-        {
-          question: "Can we use cloud PBX with UAE phone numbers?",
-          answer:
-            "Yes. In the UAE, VoIP calls to and from the public phone network run through licensed telecom operators. We connect your cloud PBX to a business SIP trunk or calling service from a licensed operator, so your UAE numbers and external calls run on licensed services.",
-        },
-        {
-          question: "Can we keep our existing business numbers?",
-          answer:
-            "In most cases, yes. Your numbers are held by your telecom operator, so we coordinate with them to move your number range from your current lines or PRI to the new SIP trunk or service. Timing depends on the operator, and your old system stays in place until the move completes.",
-        },
-        {
-          question: "What internet connection does cloud PBX need?",
-          answer:
-            "Each call needs only a small amount of bandwidth, roughly 90 to 100 kbps in each direction for a standard G.711 call. Stability matters more than speed, so we recommend a business fiber connection, voice priority (QoS) on your router or firewall and, for important sites, a backup internet link.",
-          links: [{ text: "voice priority (QoS)", href: ROUTES.switching }],
-        },
-        {
-          question: "Can we use our existing IP phones?",
-          answer:
-            "Often, yes. Most standard SIP desk phones can be registered to a cloud PBX if the platform supports the model. Older phones locked to one PBX brand usually cannot be reused. We check your phone models during the review.",
-        },
-        {
-          question: "Does cloud PBX work for remote and hybrid teams?",
-          answer:
-            "Yes. Staff use desktop and mobile apps to make and take calls with your company caller ID from home, on site or while traveling. Presence, transfers, ring groups and voicemail work the same in and out of the office.",
-        },
-        {
-          question: "How much does cloud PBX cost in Dubai?",
-          answer:
-            "Cost depends on the platform, the number of users or simultaneous calls, the calling plan or SIP trunk charges from your operator, any desk phones and headsets, and the setup work. After reviewing your users, sites and call flows, GS IT sends an itemized quote with each part listed separately. See Cloud PBX sizing, licensing & cost factors for what a quote includes.",
-          links: [
-            {
-              text: "Cloud PBX sizing, licensing & cost factors",
-              href: "#cloud-pbx-brands",
-              hideUrl: true,
-            },
-          ],
-        },
-        {
-          question:
-            "What happens to our calls if the office internet goes down?",
-          answer:
-            "The cloud PBX is not in your office, so it stays reachable. If failover rules are set, calls can go to mobile apps, another branch or forwarding numbers until the connection is back. A second internet link at the office keeps desk phones working too.",
-          links: [{ text: "second internet link", href: "/sd-wan-branch-connectivity-dubai" }],
-        },
-        {
-          question: "Can a cloud PBX connect offices in different emirates?",
-          answer:
-            "Yes. Offices in Dubai, Abu Dhabi, Sharjah or elsewhere connect to the same cloud PBX, share one directory and dial each other by extension without operator call charges. You can keep a local reception per site or answer every branch from one team.",
-        },
-        {
-          question:
-            "3CX, Yeastar or Microsoft Teams Phone: which should we choose?",
-          answer:
-            "It depends on how you want to license and run the system. 3CX is sold as one annual license sized by simultaneous calls. Yeastar P-Series comes as a cloud, software or appliance edition. Microsoft Teams Phone suits organizations already working in Microsoft 365, connected through Direct Routing. We compare them against your users, sites and budget.",
-          links: [
-            { text: "Yeastar P-Series", href: ROUTES.yeastarPbx },
-            { text: "Microsoft 365", href: ROUTES.microsoft365 },
-            { text: "Direct Routing", href: TEAMS_DIRECT_ROUTING },
-          ],
-        },
-        {
-          question: "Is cloud PBX suitable for a call center?",
-          answer:
-            "Cloud PBX handles everyday call queues, ring groups and basic reporting well. Teams that need agent dashboards, call-back, omnichannel messaging, quality monitoring or detailed agent analytics are better served by a dedicated contact center platform. See our call center solutions.",
-          links: [{ text: "call center solutions", href: ROUTES.callCenter }],
-        },
-        {
-          question: "How long does it take to move to cloud PBX?",
-          answer:
-            "It depends on the number of users and sites, how many numbers need to move and the phones involved. A small office can usually be set up faster than a multi-branch rollout. We agree a schedule in the quotation, including the operator’s number migration timing.",
-        },
-      ],
-    },
   ],
   contact: {
     tag: "Cloud PBX consultation",
@@ -1277,6 +1092,6 @@ export const cloudPbxDubai: CyberSolutionContent = {
     messageLabel: "Tell us about your phone setup",
     messagePlaceholder:
       "35 users, 2 offices, old on-premises PBX. Want mobile apps and to keep our 04 number.",
-    submit: "Request a Cloud PBX Consultation",
+    submit: "Submit request",
   },
 };

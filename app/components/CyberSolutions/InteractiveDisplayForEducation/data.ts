@@ -254,7 +254,7 @@ export const interactiveDisplayForEducation: CyberSolutionContent = {
           text: ["Our smart classroom solutions add audio, cameras and room control to your displays. An AV AMC keeps the installed equipment maintained after handover."],
           links: [{ text: "smart classroom solutions", href: ROUTES.smartClassroom }],
           list: ["Phased upgrades across classrooms", "Scheduled AV maintenance visits"],
-          link: { text: "See AV AMC plans", href: ROUTES.avAmc },
+          button: { text: "See AV AMC plans", href: ROUTES.avAmc },
         },
         { variant: "light", title: "Network", dim: "In-House", text: ["The same company plans the Wi-Fi and switching your displays rely on."] },
         { variant: "light", title: "0–10 Min", dim: "Remote Response", text: ["For AV AMC clients in agreed support hours, with on-site visits when needed."] },

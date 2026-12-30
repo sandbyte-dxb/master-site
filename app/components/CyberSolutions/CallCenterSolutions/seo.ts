@@ -12,8 +12,8 @@ const PATH = "/call-center-solutions";
 const URL = canonicalUrl(PATH);
 const TITLE = "Call Center Solutions Dubai | IVR & Omnichannel | GS IT";
 const DESCRIPTION =
-  "Call center and contact centre solutions in Dubai: IVR menus, call routing, CRM integration, recording and AI agents. Designed, installed and supported by GS IT.";
-const OG_TITLE = "Call Center & Contact Centre Solutions in Dubai | GS IT";
+  "Call center and contact center solutions in Dubai: IVR menus, call routing, CRM integration, recording and AI agents. Designed, installed and supported by GS IT.";
+const OG_TITLE = "Call Center & Contact Center Solutions in Dubai | GS IT";
 const OG_DESCRIPTION =
   "Set up queues, IVR menus, WhatsApp and chat, CRM screen pop and AI agent tools for your customer service team. GS IT designs, installs and supports it across the UAE.";
 // Share image: the page's own -og.jpg from the handoff (the banner photo in a wider crop), size read from the file; same alt as the banner

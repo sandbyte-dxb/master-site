@@ -24,10 +24,13 @@ interface IPTelephoneData {
 interface IPTelephoneSystemProps {
   data: IPTelephoneData;
   subtitleClass?:string;
+  id?: string; // opt-in: anchor for links to this section
+  mobileImageClass?: string; // opt-in: size classes of the photos below 1024px (default "aspect-[11/10]")
+  hideLabels?: boolean; // opt-in: leave out the "Component" and "What it Does" labels (default: shown)
   variant: "default" | "defaultBorder" | "subtitle" |"subtitleBorder"; 
 }
 
-export default function IPTelephoneSystem({ data ,variant, subtitleClass}: IPTelephoneSystemProps) {
+export default function IPTelephoneSystem({ data ,variant, subtitleClass, id, hideLabels = false, mobileImageClass = "aspect-[11/10]"}: IPTelephoneSystemProps) {
   const [activeId, setActiveId] = useState(data.items[0].id);
   const contentRefs = useRef<Record<string, HTMLDivElement | null>>({});
 
@@ -45,7 +48,7 @@ export default function IPTelephoneSystem({ data ,variant, subtitleClass}: IPTel
   };
 
   return (
-    <section className="py-82 bg-white rounded-2xl">
+    <section id={id} className={`py-82 bg-white rounded-2xl ${id ? "scroll-mt-8" : ""}`}>
       <div className="container">
         <SectionHeader
           data={data}
@@ -66,15 +69,17 @@ export default function IPTelephoneSystem({ data ,variant, subtitleClass}: IPTel
                     className="cursor-pointer w-full text-left pb-4 3xl:pb-10.5 flex items-start justify-between gap-4"
                   >
                     <span className="min-w-0">
+                    {!hideLabels && (
+                      <span
+                        className={`block text-16 font-medium tracking-[-3%] transition-colors duration-300 ${
+                          isActive ? "text-primary" : "text-[#AEAEAE]"
+                        }`}
+                      >
+                        Component
+                      </span>
+                    )}
                     <span
-                      className={`block text-16 font-medium tracking-[-3%] transition-colors duration-300 ${
-                        isActive ? "text-primary" : "text-[#AEAEAE]"
-                      }`}
-                    >
-                      Component
-                    </span>
-                    <span
-                      className={`block text-27-medium mt-2 transition-colors duration-300 text-paragraph`}
+                      className={`block text-27-medium ${hideLabels ? "" : "mt-2"} transition-colors duration-300 text-paragraph`}
                     >
                       {item.component}
                     </span>
@@ -101,7 +106,7 @@ export default function IPTelephoneSystem({ data ,variant, subtitleClass}: IPTel
                   >
                     <div className=" ">
                       {/* Mobile-only image */}
-                      <div className="relative w-full aspect-[11/10] overflow-hidden bg-gray-100 mb-4 lg:hidden">
+                      <div className={`relative w-full ${mobileImageClass} overflow-hidden bg-gray-100 mb-4 lg:hidden`}>
                         <Image
                           src={item.image}
                           alt={item.component}
@@ -110,9 +115,11 @@ export default function IPTelephoneSystem({ data ,variant, subtitleClass}: IPTel
                         />
                       </div>
 
-                      <span className="block text-18 text-primary tracking-[-3%] font-medium mb-1 3xl:mb-2">
-                        What it Does
-                      </span>
+                      {!hideLabels && (
+                        <span className="block text-18 text-primary tracking-[-3%] font-medium mb-1 3xl:mb-2">
+                          What it Does
+                        </span>
+                      )}
                       <p className={`${isActive ? 'text-paragraph' : 'text-paragraph/50'}  transition-colors duration-300 text-18 `}>
                         {item.description}
                       </p>

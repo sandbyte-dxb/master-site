@@ -11,22 +11,22 @@ export const virtualization: CyberSolutionContent = {
   slug: "virtualization",
   pageName: "Virtualization", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
-    tag: "Server & desktop virtualization · Dubai & UAE",
+    tag: "Server & Desktop Virtualization · Dubai & UAE",
     heading: "Virtualization Services\nin Dubai",
     highlightLast: 2,
     description:
       "GS IT turns underused servers into a shared pool of virtual machines that are easier to scale and quicker to recover. Our engineers plan, build and support these environments across the UAE.",
     buttons: [
-      { text: "Book a virtualization assessment", href: START, outline: false, hideUrl: true },
-      { text: "See what we virtualize", href: "#offer", outline: true, hideUrl: true },
+      { text: "See what we virtualize", shortText: "What we virtualize", href: "#offer", outline: false, hideUrl: true },
+      { text: "Book a virtualization assessment", shortText: "Book an assessment", href: START, outline: true, hideUrl: true },
     ],
     points: [
       {
-        value: `${portfolioData.years}+ Years`,
+        value: `${portfolioData.years}+ years`,
         desc: "Delivering IT in the UAE",
       },
       { value: "1,500+", desc: "UAE clients" },
-      { value: "150+", desc: "In-house specialists" },
+      { value: "150+", desc: "In-house experts" },
       { value: "10 min", desc: "AMC remote response" },
     ],
     image: {
@@ -60,7 +60,7 @@ export const virtualization: CyberSolutionContent = {
         {
           kicker: "Step 02",
           icon: '<rect x="3" y="3" width="5" height="6" rx="1"/><rect x="9.5" y="3" width="5" height="6" rx="1"/><rect x="16" y="3" width="5" height="6" rx="1"/><rect x="3" y="12" width="18" height="3" rx="1"/><rect x="3" y="17" width="18" height="4" rx="1"/>',
-          title: "Several Share One Server",
+          title: "Systems Share One Server",
           description:
             "A layer of software called a hypervisor divides the server's processing power and memory among the systems it hosts.",
         },
@@ -78,7 +78,7 @@ export const virtualization: CyberSolutionContent = {
       type: "problems",
       head: {
         tag: "Why it matters",
-        heading: "Problems It Solves\nfor Growing Businesses",
+        heading: "Challenges Virtualization Solves\nfor Growing Businesses",
         highlightLast: 3,
         subhead:
           "One server per system was standard practice for years, but that setup grows costly and slow to change as a business expands. Virtualization solutions address this by letting several systems share the same hardware.",
@@ -88,41 +88,41 @@ export const virtualization: CyberSolutionContent = {
       rows: [
         {
           problem: {
-            title: "Paying for Idle Hardware",
+            title: "Paying for idle hardware",
             text: "Each server typically runs a single system and uses only a fraction of its capacity, yet still has to be purchased, powered and supported.",
           },
           solution: {
-            title: "Reduced Hardware Costs",
+            title: "Reduced hardware costs",
             text: "Several systems run on one server, which reduces the hardware you need to buy and maintain.",
           },
         },
         {
           problem: {
-            title: "Long Waits for New Systems",
+            title: "Long waits for new systems",
             text: "Launching a new application usually means buying and configuring a dedicated server first, which can take weeks.",
           },
           solution: {
-            title: "Setup From Existing Capacity",
+            title: "Setup from existing capacity",
             text: "When spare capacity is available, new systems can be created on existing servers in minutes from ready-made templates.",
           },
         },
         {
           problem: {
-            title: "Disruptive Hardware Upgrades",
-            text: "Replacing an old server means reinstalling its operating system and applications, then moving the data across manually.",
+            title: "Disruptive hardware upgrades",
+            text: "Upgrading a server can take a business system offline for hours while software is reinstalled and data is copied.",
           },
           solution: {
-            title: "Upgrades Without Rebuilds",
+            title: "Upgrades without rebuilds",
             text: "Virtual machines move to new hardware with their software and data intact, which shortens upgrades and reduces disruption.",
           },
         },
         {
           problem: {
-            title: "Server Room Space & Cooling",
+            title: "Server room space and cooling",
             text: "Each additional server takes up rack space and adds to the power and cooling load in the server room.",
           },
           solution: {
-            title: "Freed Rack Space & Energy Savings",
+            title: "Freed rack space and energy savings",
             text: "Consolidating onto fewer physical servers frees rack space and lowers power and cooling demand.",
           },
         },
@@ -144,14 +144,14 @@ export const virtualization: CyberSolutionContent = {
           icon: '<rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/>',
           title: "Server Virtualization",
           description:
-            "Business systems move onto fewer servers and continue to run independently.",
-          cost: { label: "Best for", text: "Aging server rooms" },
+            "Email, file storage and other systems run separately on one physical server.",
+          cost: { label: "Best for", text: "Aging or underused servers" },
         },
         {
           icon: '<ellipse cx="12" cy="5" rx="8" ry="2.5"/><path d="M4 5v6c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V5"/><path d="M4 11v6c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-6"/>',
           title: "Storage Virtualization",
           description:
-            "Storage virtualization solutions pool several devices into one growing resource, including Synology storage that works with VMware and Microsoft SCVMM environments.",
+            "Combine several storage devices into one pool, which makes expansion simpler.",
           cost: { label: "Best for", text: "Growing file and data volumes" },
         },
         {
@@ -165,7 +165,7 @@ export const virtualization: CyberSolutionContent = {
           icon: '<rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M6 8h5v5H6z"/>',
           title: "Desktop Virtualization",
           description:
-            "Virtual desktop infrastructure (VDI) runs staff desktops on central servers. See our Desktop as a Service.",
+            "Virtual desktop infrastructure (VDI) hosts employee workspaces centrally, or as a managed Desktop as a Service.",
           links: [
             { text: "Desktop as a Service", href: "/desktop-as-a-service" },
           ],
@@ -175,7 +175,7 @@ export const virtualization: CyberSolutionContent = {
           icon: '<rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 14v6M14 17h6"/>',
           title: "Application Virtualization",
           description:
-            "Business apps are delivered from one central server and updated in one place.",
+            "Business applications are delivered and updated centrally for all users.",
           cost: { label: "Best for", text: "Shared business software" },
         },
         {
@@ -183,7 +183,7 @@ export const virtualization: CyberSolutionContent = {
           title: "Moving Existing Servers",
           description:
             "Current servers are converted into virtual machines with their data intact.",
-          cost: { label: "Best for", text: "First-time projects" },
+          cost: { label: "Best for", text: "Businesses new to virtualization" },
         },
       ],
     },
@@ -205,14 +205,14 @@ export const virtualization: CyberSolutionContent = {
         {
           label: "Management Complexity",
           cells: [
-            "Several business systems now depend on the same servers, which need closer monitoring.",
+            "Several business systems depend on the same servers, which need closer monitoring.",
             "We set up monitoring with alerts and hand over clear documentation to your IT team.",
           ],
         },
         {
           label: "Licensing Costs",
           cells: [
-            "Some software is priced per server or per processor, which affects the total cost.",
+            "Some software is priced by processor core, which affects the total cost.",
             "We size servers with licensing in mind and show the cost of each option upfront.",
           ],
         },
@@ -231,7 +231,7 @@ export const virtualization: CyberSolutionContent = {
       columns: 4,
       head: {
         tag: "Business continuity",
-        heading: "Keeping Your Systems Available",
+        heading: "Keeping Your Systems\nAvailable",
         highlightLast: 1,
         subhead:
           "Each design includes a recovery plan for hardware faults, failed updates and site outages, scaled to the level of protection you need.",
@@ -242,7 +242,7 @@ export const virtualization: CyberSolutionContent = {
           icon: '<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',
           title: "Live Migration",
           description:
-            "Updates can be applied during business hours, as running systems move to another server first.",
+            "With shared storage and two or more servers, systems keep running elsewhere during updates.",
         },
         {
           kicker: "Host Failure",
@@ -256,7 +256,7 @@ export const virtualization: CyberSolutionContent = {
           icon: '<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>',
           title: "Snapshot Rollback",
           description:
-            "If an update causes problems, the system returns to its earlier working state, limiting downtime.",
+            "If an update causes problems, we can restore the system to its earlier working state.",
         },
         {
           kicker: "Site Outage",
@@ -281,7 +281,7 @@ export const virtualization: CyberSolutionContent = {
       type: "table",
       head: {
         tag: "Hosting options",
-        heading: "Deployment Models for Your Data",
+        heading: "Deployment Models\nfor Your Data",
         highlightLast: 3,
         subhead:
           "Virtual machines can be hosted in your office, in the Azure cloud or across both, depending on your data requirements.",
@@ -324,15 +324,15 @@ export const virtualization: CyberSolutionContent = {
           label: "Data location",
           cells: [
             "Your own server room or rack space",
-            "The cloud region you select, including regions in the UAE",
+            "The cloud region you select, including Azure UAE North in Dubai",
             "Each system placed according to your data policies",
           ],
         },
         {
           label: "Ongoing care",
           cells: [
-            "Servers monitored and maintained by GS IT under an AMC",
-            "Data center run by the cloud provider, with your systems managed by GS IT under an AMC",
+            "Monitoring and maintenance available under a GS IT AMC",
+            "Data center run by the cloud provider, with GS IT management available under an AMC",
             "Both environments managed from one view where the tools allow",
           ],
         },
@@ -353,7 +353,6 @@ export const virtualization: CyberSolutionContent = {
         {
           items: [
             {
-              badge: "L1",
               title: "Server Level",
               checks: [
                 { text: "Unused features removed to reduce weak points" },
@@ -364,7 +363,6 @@ export const virtualization: CyberSolutionContent = {
               ],
             },
             {
-              badge: "L2",
               title: "System Level",
               dark: true,
               checks: [
@@ -374,7 +372,6 @@ export const virtualization: CyberSolutionContent = {
               ],
             },
             {
-              badge: "L3",
               title: "Network Level",
               checks: [
                 { text: "Admin traffic kept apart from everyday traffic" },
@@ -391,7 +388,7 @@ export const virtualization: CyberSolutionContent = {
       type: "steps",
       head: {
         tag: "Implementation",
-        heading: "A Phased Rollout\nWith Sign-Off at Each Stage",
+        heading: "A Phased Rollout\nwith Sign-Off at Each Stage",
         highlightLast: 5,
         subhead:
           "IT virtualization solutions from GS IT are delivered in planned stages, and the next stage begins only after your team approves.",
@@ -413,7 +410,7 @@ export const virtualization: CyberSolutionContent = {
           number: "03",
           title: "Build",
           description:
-            "We install and test the new servers before any business system moves.",
+            "We prepare and test the servers before any business system moves.",
         },
         {
           number: "04",
@@ -425,7 +422,7 @@ export const virtualization: CyberSolutionContent = {
           number: "05",
           title: "Manage",
           description:
-            "Ongoing care continues under an IT AMC, with updates and regular reviews.",
+            "Ongoing care is available under an IT AMC, with updates and regular reviews.",
           links: [{ text: "IT AMC", href: "/it-amc-dubai" }],
         },
       ],
@@ -436,10 +433,10 @@ export const virtualization: CyberSolutionContent = {
       columns: 4,
       head: {
         tag: "Why GS IT",
-        heading: "Server & Cloud\nExpertise in One Team",
+        heading: "Server & Cloud Specialists,\nOne Point of Contact",
         highlightLast: 4,
         subhead:
-          "GS IT delivers virtualization solutions in Dubai with engineers who also handle storage and networking. You have a single point of contact, even when an issue involves more than one area.",
+          "GS IT delivers virtualization solutions in Dubai through specialists in servers, storage, networking and cloud. You deal with one contact, even when an issue involves more than one area.",
       },
       groups: [
         {
@@ -447,13 +444,13 @@ export const virtualization: CyberSolutionContent = {
             {
               title: "150+",
               text: {
-                text: "In-house specialists, including teams for servers, cloud platforms and security.",
+                text: "In-house experts, including certified engineers for servers, cloud and security.",
               },
             },
             {
               title: "1,500+",
               text: {
-                text: "Organizations across the UAE supported with IT infrastructure.",
+                text: "Organizations across the UAE supported by GS IT since 2013.",
               },
             },
             {
@@ -507,7 +504,7 @@ export const virtualization: CyberSolutionContent = {
         {
           question: "Do we need new storage hardware?",
           answer:
-            "Only if you want systems to move or restart automatically between servers. A single server can run from its own disks, though a hardware fault would then stop all of its systems. For multi-server setups, we either add a shared storage unit or use storage virtualization solutions to pool the drives your servers already have.",
+            "Not always, as new storage hardware is usually required only when systems need to move or restart automatically between servers. A single server can run from its own disks, though a hardware fault would then stop all of its systems. For multi-server setups, we either add a shared storage unit, such as Synology storage for VMware and Microsoft SCVMM environments, or use storage virtualization solutions to pool the drives your servers already have.",
           links: [{ text: "shared storage unit", href: "/server-and-storage" }],
         },
         {
@@ -521,7 +518,7 @@ export const virtualization: CyberSolutionContent = {
         {
           question: "How is virtual desktop pricing worked out?",
           answer:
-            "Virtual desktop pricing depends on the number of users and how much computing power their desktops need. On-site virtual desktop hosting involves a server purchase followed by ongoing support costs. Desktops hosted in the cloud are usually billed monthly, which spreads the cost over time.",
+            "Virtual desktop pricing depends on the number of users and how much computing power their desktops need. On-site virtual desktop hosting may involve a server purchase, along with ongoing support costs. Desktops hosted in the cloud are usually billed monthly, which spreads the cost over time.",
           links: [{ text: "Desktops hosted in the cloud", href: "/desktop-as-a-service" }],
         },
         {
@@ -547,13 +544,14 @@ export const virtualization: CyberSolutionContent = {
   contact: {
     tag: "Get started",
     heading: "Plan Your\nVirtual Infrastructure",
-    text: "Share a few details about your servers and the systems they run. Our engineers will review your setup and recommend the right approach, along with a cost estimate.",
+    text: "Share a few details about your servers and the systems they run. Our engineers will review your setup and arrange an assessment, followed by an itemized proposal.",
     steps: [
       { title: "Number of servers and office locations", text: "" },
       { title: "Main business systems you rely on", text: "" },
       { title: "Age of your current hardware", text: "" },
       { title: "Software licenses already in place", text: "" },
     ],
+    stepChecks: true, // check marks in place of the numbers 1 to 4
     links: [
       { text: "Prefer to talk? Call " },
       { text: contactData.phone, href: contactData.phoneHref },
@@ -566,7 +564,7 @@ export const virtualization: CyberSolutionContent = {
       "For example: our file and accounting servers are out of warranty and running short on storage.",
     contacts: CONTACTS,
     formId: "enquiry",
-    formTitle: "Request a virtualization assessment",
+    formTitle: "Request a Virtualization Assessment",
     formSub: "A GS IT specialist will contact you to arrange it.",
     select: {
       name: "servers",
@@ -590,6 +588,31 @@ export const virtualization: CyberSolutionContent = {
       },
     ],
     engineer: "infrastructure engineer",
-    submit: "Request assessment",
+    submit: "Submit request",
   },
+};
+
+// Shown between "Why GS IT" and the FAQs (Index.tsx)
+export const relatedServicesData = {
+  tag: "Related Services",
+  heading: "The Infrastructure Behind\nYour Virtual Environment",
+  highlightLast: 3,
+  subhead: "GS IT provides related services that support your systems before, during and after the move.",
+  data: [
+    {
+      title: "Server & Storage Solutions",
+      description: "Hardware sized for shared workloads.",
+      href: "/server-and-storage",
+    },
+    {
+      title: "Backup as a Service",
+      description: "Managed copies kept off-site.",
+      href: "/backup-as-a-service",
+    },
+    {
+      title: "Azure Cloud Solutions",
+      description: "Cloud hosting for virtual machines.",
+      href: "/azure-cloud-solutions",
+    },
+  ],
 };

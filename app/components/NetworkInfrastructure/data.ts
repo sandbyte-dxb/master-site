@@ -1,6 +1,8 @@
 import type { FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
 import type { RoomSystemsData } from "@/app/components/common/AvSections/RoomSystems";
-import type { Choice, Head, PartnerTile } from "@/app/components/common/Sections/Solution/types";
+import type { RelatedServicesData } from "@/app/components/common/AvSections/RelatedServicesSection";
+import type { PartnerItem } from "@/app/components/common/LogoSlider";
+import type { Choice, Head } from "@/app/components/common/Sections/Solution/types";
 import type { CtaBandData } from "@/app/components/common/Sections/CtaBand";
 import type { CompareGridProps } from "@/app/components/common/Sections/Solution/HighlightCompare";
 import type { ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
@@ -23,7 +25,7 @@ const bannerData: BannerData = {
   heading: "Business & Enterprise \n Network Solutions in Dubai",
   highlightLast: 4,
   description:
-    "GS IT is a network solutions provider in Dubai. We design, install and support business and enterprise networks across the UAE. Switching, routing, Wi-Fi, SD-WAN and VPN are planned together, so your offices, branches and remote staff stay connected.",
+    "As a network solutions provider in Dubai, GS IT designs, installs and supports business and enterprise networks across the UAE, bringing switching, routing, Wi-Fi, SD-WAN and VPN together for offices, branches and remote staff.",
   backgroundImage: `${IMG}/network-solutions-dubai-hero.jpeg`,
   // One alt for every screen size (the mobile banner is a crop of the same photo); also the share image alt
   backgroundImageAlt: "Engineer in a hard hat checking an equipment cabinet",
@@ -31,6 +33,7 @@ const bannerData: BannerData = {
   buttons: [
     {
       text: "See our network solutions",
+      shortText: "Network solutions",
       icon: "ArrowRight",
       hoverScroll: true,
       bgButton: "bg-primary",
@@ -40,6 +43,7 @@ const bannerData: BannerData = {
     },
     {
       text: "Book a network assessment",
+      shortText: "Book an assessment",
       icon: "ArrowRight",
       bgButton: "bg-white",
       dark: false,
@@ -50,15 +54,15 @@ const bannerData: BannerData = {
   points: [
     { value: "{years}+", desc: "Years in the UAE" },
     { value: "{clients_formatted}+", desc: "UAE businesses served" },
-    { value: "Multi-vendor", desc: "Platform chosen by fit" },
+    { value: "Right fit", desc: "Platforms matched to your sites" },
     { value: "End-to-end", desc: "Design to support" },
   ],
 };
 
 const issuesData = {
-  title: "Does Your Network \n Do This?",
-  highlightLast: 2,
-  cta: "Let's fix your network",
+  title: "Are These Network Issues \n Affecting Your Business?",
+  highlightLast: 3,
+  cta: "Request a network review",
   href: FORM,
   hideUrl: true,
   items: [
@@ -72,14 +76,14 @@ const issuesData = {
 };
 
 // "What we do": photo beside one panel, the same pattern as Room Systems on /crisis-room-av-solutions (one room, no tabs).
-// The panel's four cells use the room spec keys: wall = Core, vc = Wireless, ctl = Site links, int = Monitoring.
+// The panel's four cells use the room spec keys: wall = Wired, vc = Wireless, ctl = Site links, int = Monitoring.
 const overviewData: RoomSystemsData = {
   tag: "What we do",
-  heading: "We Turn Patchwork \n Into a Planned Network",
+  heading: "We Turn Patchwork \n into a Planned Network",
   highlightLast: 4,
   subhead:
-    "A switch is added for a new team. An access point goes up after a complaint. A branch opens on whatever line is available. Each fix works on its own, but together they leave you with a network that is slow and hard to secure.",
-  specLabels: { wall: "Core", vc: "Wireless", ctl: "Site links", int: "Monitoring" },
+    "Business networks often grow in stages, with switches, access points and internet lines added as teams and sites expand. GS IT brings them into one design that is easier to manage and secure.",
+  specLabels: { wall: "Wired", vc: "Wireless", ctl: "Site links", int: "Monitoring" },
   button: { text: "Discuss your network", href: FORM, enquiry: "consultation" },
   rooms: [
     {
@@ -92,7 +96,7 @@ const overviewData: RoomSystemsData = {
       wall: "Switches and routers that move traffic",
       vc: "Wi-Fi your people and guests connect to",
       ctl: "Connections between offices, branches and remote staff",
-      int: "Alerts that show when something is wrong",
+      int: "Alerts on faults and performance issues",
     },
   ],
   note: {
@@ -103,10 +107,10 @@ const overviewData: RoomSystemsData = {
 
 const solutionsHead: Head = {
   tag: "Our network solutions",
-  heading: "Designed Together. \n One Connected Network.",
-  highlightLast: 3,
+  heading: "Networking Services \n Planned as One System",
+  highlightLast: 4,
   subhead:
-    "Our networking services suit one office or many sites. Take the full design or only the part you need. Either way, we check how it affects the rest of your network before anything changes.",
+    "Our networking services suit a single office or several sites. Choose the full design or one service, and we review its effect on the wider network before making changes.",
 };
 
 const solutions: Choice[] = [
@@ -114,7 +118,7 @@ const solutions: Choice[] = [
     image: { src: `${IMG}/switching-and-routing.jpeg`, alt: "Network engineer working on a switch rack with patch cables", width: 426, height: 284 },
     title: "Switching & Routing",
     text: {
-      text: "Managed switches and routers sized for your users, devices and floors, with separate VLANs for departments, guests and connected equipment.",
+      text: "Managed switches and routers sized for your users, devices and floors.",
     },
     link: { text: "Switching and routing solutions", href: "/switching-and-routing-solutions" },
   },
@@ -122,7 +126,7 @@ const solutions: Choice[] = [
     image: { src: `${IMG}/business-wifi.jpeg`, alt: "Man using a phone and laptop on office Wi-Fi", width: 426, height: 284 },
     title: "Business Wi-Fi",
     text: {
-      text: "Access points placed from a site survey and managed from one dashboard, so coverage holds across rooms, floors and outdoor areas.",
+      text: "Access points planned from a site survey for indoor and outdoor coverage.",
     },
     link: { text: "Wi-Fi solutions", href: "/wifi-solutions" },
     chips: [
@@ -140,7 +144,7 @@ const solutions: Choice[] = [
     },
     title: "SD-WAN & Branch Connectivity",
     text: {
-      text: "Two or more links per site, managed as one. Critical applications take the best path, and traffic moves to a second link when one fails.",
+      text: "Multiple links managed as one, with traffic moved automatically if one fails.",
     },
     link: { text: "SD-WAN and branch connectivity", href: "/sd-wan-branch-connectivity-dubai" },
   },
@@ -148,7 +152,7 @@ const solutions: Choice[] = [
     image: { src: `${IMG}/vpn-remote-access.jpeg`, alt: "Employee working remotely on a laptop", width: 810, height: 553 },
     title: "VPN & Remote Access",
     text: {
-      text: "Encrypted access for remote staff and site-to-site links between offices, with permissions set by user, device and application.",
+      text: "Zero trust and VPN access for remote staff, plus encrypted site-to-site links.",
     },
     link: { text: "Secure remote access", href: "/secure-remote-access-dubai" },
   },
@@ -161,7 +165,7 @@ const solutions: Choice[] = [
     },
     title: "Network Security",
     text: {
-      text: "Firewalls at the edge and segmentation inside, so a problem on one device or guest connection has less room to spread.",
+      text: "Firewalls and network segmentation that limit how far a threat can spread.",
     },
     link: { text: "Next-generation firewalls", href: "/next-generation-firewall" },
   },
@@ -169,7 +173,7 @@ const solutions: Choice[] = [
     image: { src: `${IMG}/network-monitoring.jpeg`, alt: "Engineer checking network equipment with a laptop", width: 426, height: 284 },
     title: "Monitoring & Optimization",
     text: {
-      text: "Alerts on links, switches and access points, with traffic priorities tuned so voice, video and business applications come first.",
+      text: "Faults are flagged early, and priority goes to calls and key applications.",
     },
     link: { text: "24/7 IT monitoring and NOC", href: "/24-7-it-monitoring-noc-dubai" },
   },
@@ -177,8 +181,8 @@ const solutions: Choice[] = [
 
 // Band under the solution cards
 const cablingBand: CtaBandData = {
-  title: "Is the cabling part of the problem?",
-  text: "Old or untested cabling limits even new switches and access points. We check it during the assessment and can handle it as its own scope.",
+  title: "Does your network cabling need an upgrade?",
+  text: "Old or untested cabling can limit even new switches and access points. We check it during the assessment and can handle it as its own scope.",
   buttons: [{ text: "Structured cabling", href: "/structured-cabling-company", outline: true }],
 };
 
@@ -190,7 +194,7 @@ const matchData: ServiceMatchData = {
     {
       problem: "The office is slow, but the internet line tests fine",
       link: { text: "Switching and routing", href: "/switching-and-routing-solutions" },
-      note: "The bottleneck is often an overloaded switch, uplink or flat network.",
+      note: "The cause can be an overloaded switch or uplink, or one large network with no separation.",
     },
     {
       problem: "Coverage is patchy in meeting rooms, corners or outdoor areas",
@@ -200,12 +204,12 @@ const matchData: ServiceMatchData = {
     {
       problem: "You run several branches, stores or warehouses",
       link: { text: "SD-WAN and branch connectivity", href: "/sd-wan-branch-connectivity-dubai" },
-      note: "One policy for every site, with a second link ready when the first fails.",
+      note: "One policy covers all sites, with a backup link if the main line goes down.",
     },
     {
       problem: "You have one office and a growing remote team",
       link: { text: "VPN and remote access", href: "/secure-remote-access-dubai" },
-      note: "A well-configured VPN is often enough. SD-WAN may be more than you need.",
+      note: "A well-configured VPN suits this setup, and we can plan for SD-WAN as you open branches.",
     },
     {
       problem: "Your servers, storage or phone system need work too",
@@ -219,7 +223,7 @@ const matchData: ServiceMatchData = {
 const gapsData: Omit<CompareGridProps, "className"> & { head: Head } = {
   head: {
     tag: "What your network needs",
-    heading: "Common Network Gaps \n and How We Close Them",
+    heading: "Common Network Gaps \n & How We Close Them",
     highlightLast: 5,
     subhead: "",
   },
@@ -230,15 +234,15 @@ const gapsData: Omit<CompareGridProps, "className"> & { head: Head } = {
   rows: [
     {
       label: "Visibility",
-      values: [{ text: "IT learns about a fault when users call" }, { text: "One dashboard with alerts for links, switches and access points" }],
+      values: [{ text: "IT learns about a fault when users call" }, { text: "Central monitoring with alerts for links, switches and access points" }],
     },
     {
       label: "Segmentation",
-      values: [{ text: "Guests, staff and cameras on one flat network" }, { text: "Separate VLANs, with access rules between them" }],
+      values: [{ text: "Departments and devices on one flat network" }, { text: "Separate VLANs, with access rules between them" }],
     },
     {
       label: "Resilience",
-      values: [{ text: "One internet line and one core switch" }, { text: "A second path where downtime costs the most, tested before handover" }],
+      values: [{ text: "One internet line and one core switch" }, { text: "Backup links and core switches where downtime costs the most, tested before handover" }],
     },
     {
       label: "Wi-Fi coverage",
@@ -253,7 +257,7 @@ const gapsData: Omit<CompareGridProps, "className"> & { head: Head } = {
     },
     {
       label: "Capacity",
-      values: [{ text: "Ports and PoE power already used up" }, { text: "Switches sized for today's devices, with room for planned growth" }],
+      values: [{ text: "Ports and PoE capacity already used up" }, { text: "Switches sized for today's devices, with room for planned growth" }],
     },
     {
       label: "Documentation",
@@ -264,15 +268,15 @@ const gapsData: Omit<CompareGridProps, "className"> & { head: Head } = {
 
 const processData: ProcedureDataType = {
   tag: "How we work",
-  heading: "From First Survey \n to Daily Support",
+  heading: "From Network Assessment \n to Ongoing Support",
   highlightLast: 3,
   subhead: "",
   data: [
     { title: "Assess", text: "We map your sites, equipment, links and problem areas, and list what can stay." },
     { title: "Design", text: "You get a topology, equipment list and written scope to approve." },
     { title: "Prepare", text: "We supply the hardware, then configure and test it before it reaches your live network." },
-    { title: "Switch over", text: "Critical changes happen in agreed maintenance windows, with a rollback plan." },
-    { title: "Support", text: "We hand over the documents and stay on under an AMC or managed service, if you want one." },
+    { title: "Switch Over", text: "Critical changes happen in agreed maintenance windows, with a rollback plan." },
+    { title: "Support", text: "We hand over the documents and can support you under an AMC or managed service." },
   ],
 };
 
@@ -283,24 +287,16 @@ const brandsHead: Head = {
   subhead: "We recommend a platform after the assessment, based on your sites, your existing equipment and who will manage it.",
 };
 
-// Logo files from the design; Cisco and Fortinet are trimmed to their drawing. displayWidth gives each logo the
-// width it has in the design (the drawing only), so the eight read at a similar weight.
-const brands: PartnerTile[] = [
-  { src: `${IMG}/brands/logo-cisco.jpeg`, alt: "Cisco", width: 246, height: 128, displayWidth: 72, href: "/cisco-partner-dubai" },
-  { src: `${IMG}/brands/logo-fortinet.jpeg`, alt: "Fortinet", width: 656, height: 76, displayWidth: 111, href: "/fortinet-partner-in-dubai" },
-  { src: `${IMG}/brands/logo-hpe-aruba-networking.jpeg`, alt: "HPE Aruba Networking", width: 290, height: 83, displayWidth: 81 },
-  { src: `${IMG}/brands/logo-huawei.jpeg`, alt: "Huawei", width: 290, height: 65, displayWidth: 102, href: "/huawei-partner-dubai" },
-  { src: `${IMG}/brands/logo-omada-tp-link.jpeg`, alt: "Omada by TP-Link", width: 284, height: 110, displayWidth: 80 },
-  {
-    src: `${IMG}/brands/logo-palo-alto-networks.jpeg`,
-    alt: "Palo Alto Networks",
-    width: 464,
-    height: 92,
-    displayWidth: 114,
-    href: "/palo-alto-networks-partner-dubai",
-  },
-  { src: `${IMG}/brands/logo-sophos.jpeg`, alt: "Sophos", width: 740, height: 80, displayWidth: 114, href: "/sophos-partner-dubai" },
-  { src: `${IMG}/brands/logo-ubiquiti-unifi.jpeg`, alt: "Ubiquiti UniFi", width: 290, height: 103, displayWidth: 87, href: "/ubiquiti-partner-dubai" },
+// Logo files from the design, shown like the Trusted By strip (LogoSlider in Index.tsx). href: the brand's partner page
+const brands: PartnerItem[] = [
+  { src: `${IMG}/brands/logo-cisco.jpeg`, alt: "Cisco", href: "/cisco-partner-dubai" },
+  { src: `${IMG}/brands/logo-fortinet.jpeg`, alt: "Fortinet", href: "/fortinet-partner-in-dubai" },
+  { src: `${IMG}/brands/logo-hpe-aruba-networking.jpeg`, alt: "HPE Aruba Networking" },
+  { src: `${IMG}/brands/logo-huawei.jpeg`, alt: "Huawei", href: "/huawei-partner-dubai" },
+  { src: `${IMG}/brands/logo-omada-tp-link.jpeg`, alt: "Omada by TP-Link" },
+  { src: `${IMG}/brands/logo-palo-alto-networks.jpeg`, alt: "Palo Alto Networks", href: "/palo-alto-networks-partner-dubai" },
+  { src: `${IMG}/brands/logo-sophos.jpeg`, alt: "Sophos", href: "/sophos-partner-dubai" },
+  { src: `${IMG}/brands/logo-ubiquiti-unifi.jpeg`, alt: "Ubiquiti UniFi", href: "/ubiquiti-partner-dubai" },
 ];
 
 const whyData: ServicesDataType = {
@@ -310,20 +306,20 @@ const whyData: ServicesDataType = {
   subhead: "",
   data: [
     {
-      title: "One team for every network layer",
-      description: "Switching, Wi-Fi, WAN and firewall are planned together, so faults are not passed between suppliers.",
+      title: "One Partner Across Your Network",
+      description: "Switching, Wi-Fi, WAN and firewall specialists work through one point of contact, keeping responsibility clear.",
     },
     {
-      title: "The right platform for the job",
-      description: "We work across several vendors and explain the trade-offs. You decide with the facts in front of you.",
+      title: "The Right Platform for the Job",
+      description: "We compare suitable vendors and explain the trade-offs, so you can make an informed choice.",
     },
     {
-      title: "A network you can take over",
-      description: "Diagrams, configurations and test results are yours at handover, whoever supports the network next.",
+      title: "Complete Handover Records",
+      description: "Diagrams, configurations and test results are yours to keep, whichever provider supports the network next.",
     },
     {
-      title: "Fast help after go-live",
-      description: "On an IT AMC, remote support responds within 10 minutes under a written SLA.",
+      title: "Remote Support After Go-Live",
+      description: "Under an IT AMC, remote response begins within 0–10 minutes on all priorities, during plan coverage hours.",
       links: [{ text: "IT AMC", href: "/it-amc-dubai" }],
     },
   ],
@@ -335,10 +331,39 @@ const reviewsHeader = {
   highlightLast: 3,
 };
 
+const relatedServicesData: RelatedServicesData = {
+  tag: "Related services",
+  heading: "More Ways to Strengthen \n Your IT Environment",
+  highlightLast: 3,
+  subhead: "Extend your network project with services that keep wider business systems reliable and well managed.",
+  data: [
+    {
+      title: "Server & Storage",
+      description: "Keep business data available to users across the network.",
+      href: "/server-and-storage",
+    },
+    {
+      title: "IP Phone Solutions",
+      description: "Bring office and branch calls onto the same network.",
+      href: "/ip-phone-solutions",
+    },
+    {
+      title: "Managed IT Services",
+      description: "Hand over daily IT operations for one fixed monthly fee.",
+      href: "/managed-it-services-dubai",
+    },
+    {
+      title: "IT AMC Services",
+      description: "Get planned maintenance and remote support under an SLA.",
+      href: "/it-amc-dubai",
+    },
+  ],
+};
+
 const faqHeader = {
-  tag: "Questions we get asked",
-  heading: "Network Solutions \n Questions",
-  highlightLast: 1,
+  tag: "FAQs",
+  heading: "Common Queries \n on Network Solutions",
+  highlightLast: 3,
 };
 
 // Also the FAQPage schema (seo.ts builds it from this list)
@@ -346,7 +371,7 @@ const faqData = [
   {
     question: "What do network solutions include?",
     answer:
-      "Network solutions cover the equipment and services that connect your people, devices and sites: switching, routing, Wi-Fi, SD-WAN, VPN, network security and monitoring. GS IT can deliver all of them or only the part you need.",
+      "Network solutions cover the equipment and services that connect your people, devices and sites: switching, routing, Wi-Fi, SD-WAN, VPN, network security and monitoring. GS IT can deliver the complete network or a single service.",
   },
   {
     question: "Do you handle enterprise networking?",
@@ -362,7 +387,7 @@ const faqData = [
   {
     question: "Can you upgrade our network without taking us offline?",
     answer:
-      "In most cases, disruption can be kept to agreed maintenance windows. We configure and test new equipment first, then switch over outside your busy hours. If a short outage is unavoidable, you will know when and for how long before we start.",
+      "In most cases, disruption can be kept to planned times that suit your business. New equipment is configured and tested first, then connected outside your busy hours. If a short outage is unavoidable, you will know when and for how long before we start.",
   },
   {
     question: "How long does a network project take?",
@@ -372,22 +397,22 @@ const faqData = [
   {
     question: "What affects the cost of a business network?",
     answer:
-      "The main factors are the number of users, floors and sites, the level of backup you need, the platform and its licenses, and how much existing equipment can stay. We quote against a written scope after the assessment.",
+      "The main factors are the number of users, floors and sites, the level of redundancy you need, the platform and its licenses, and how much existing equipment can stay. We quote against a written scope after the assessment.",
   },
   {
     question: "Does a single Dubai office need SD-WAN?",
     answer:
-      "Often not. SD-WAN earns its cost when you have several sites or depend heavily on cloud applications over more than one link. For a single office with remote staff, a good firewall and VPN may be enough, and we will tell you so.",
+      "Often not. SD-WAN earns its cost when you have several sites or depend heavily on cloud applications over more than one link. For a single office with remote staff, a good firewall and VPN may be enough.",
   },
   {
     question: "How do you size switches for a growing team?",
     answer:
-      "We count current devices, then plan for the growth you expect. Port numbers are only part of it. Uplink speed and PoE power for phones, cameras and access points usually run out first.",
+      "We count current devices, then plan for the growth you expect. Port numbers are only part of it. Uplink speed and PoE (Power over Ethernet) capacity for phones, cameras and access points also need room to grow.",
   },
   {
     question: "Can you work with our existing network equipment?",
     answer:
-      "Yes, where it is still supported by the manufacturer and suits the new design. The assessment shows what can stay, what needs reconfiguring and what should be replaced.",
+      "Yes, where it is still supported by the manufacturer and suits the new design. The assessment identifies equipment to keep, reconfigure or replace.",
   },
   {
     question: "Do you support the network after installation?",
@@ -410,9 +435,9 @@ const ctaData: EnquiryTabsData = {
   intro:
     "Tell us about your sites and what is slowing you down. We will assess the network and recommend what to keep, fix or replace.",
   steps: [
-    { title: "We Review Your Network", text: "An engineer looks at your sites, equipment and links." },
-    { title: "We Set the Priorities", text: "You see what can stay, what to fix first and what to replace." },
-    { title: "You Get a Written Scope", text: "The work and the quote are clear before anything starts." },
+    { title: "We review your network", text: "An engineer looks at your sites, equipment and links." },
+    { title: "We set the priorities", text: "You see which fixes come first and where new equipment is needed." },
+    { title: "You get a written scope", text: "The work and the quote are clear before anything starts." },
   ],
   note: "",
   image: `${IMG}/network-assessment-background.jpeg`,
@@ -454,7 +479,7 @@ const ctaData: EnquiryTabsData = {
   formKey: "cyber_service_enquiry",
   hidden: { product_page: "Network Solutions" },
   endpoint: "/api/lets-talk",
-  submitText: "Request an assessment",
+  submitText: "Submit request",
   sendingText: "Sending…",
   smallText: "A GS IT network engineer will review your request and reply with next steps.",
   errorText: "Sorry, your request did not send. Please try again, or call us.",
@@ -477,6 +502,7 @@ export const data = fillPortfolio({
   brands,
   whyData,
   reviewsHeader,
+  relatedServicesData,
   faqHeader,
   faqData,
   ctaData,
