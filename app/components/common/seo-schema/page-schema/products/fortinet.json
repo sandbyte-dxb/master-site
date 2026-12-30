@@ -1,0 +1,1087 @@
+{
+  "/store/network-security/fortinet/fortiai": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAI",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "AI assistant",
+      "description": "FortiAI from GS IT, a Fortinet Authorized Partner in Dubai. Generative AI assistant inside FortiManager and FortiAnalyzer. Licensing, deployment and support.",
+      "url": "https://www.gs-it.ae/store/network-security/fortinet/fortiai",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/management-analytics/fortinet-fortiai-card.webp"
+      ]
+    }
+  ],
+  "/store/network-security/fortinet/fortianalyzer": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAnalyzer",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Central logging and analytics",
+      "description": "FortiAnalyzer from GS IT, a Fortinet partner in Dubai. Central logs, reports and incident response for your Fabric. Licensing, deployment and support.",
+      "url": "https://www.gs-it.ae/store/network-security/fortinet/fortianalyzer",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/management-analytics/fortinet-fortianalyzer-card.webp"
+      ]
+    }
+  ],
+  "/store/network-security/fortinet/fortiauthenticator": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAuthenticator",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Identity and single sign-on",
+      "description": "FortiAuthenticator from GS IT, a Fortinet partner in Dubai. MFA, single sign-on and 802.1X from one identity server. Licensing, deployment and support.",
+      "url": "https://www.gs-it.ae/store/network-security/fortinet/fortiauthenticator",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/zero-trust-access/fortinet-fortiauthenticator-card.webp"
+      ]
+    }
+  ],
+  "/store/network-security/fortinet/forticlient": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiClient",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Endpoint agent and ZTNA",
+      "description": "FortiClient from GS IT, a Fortinet Authorized Partner in Dubai. One agent for VPN, zero trust access and endpoint protection. Licensing, deployment and support.",
+      "url": "https://www.gs-it.ae/store/network-security/fortinet/forticlient",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/endpoint-sase/fortinet-forticlient-card.webp"
+      ]
+    }
+  ],
+  "/store/network-security/fortinet/fortidlp": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiDLP",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Data loss prevention",
+      "description": "FortiDLP from GS IT, a Fortinet Authorized Partner in Dubai. Tracks sensitive data and stops it leaving the wrong way. Licensing, deployment and support.",
+      "url": "https://www.gs-it.ae/store/network-security/fortinet/fortidlp",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/endpoint-sase/fortinet-fortidlp-card.webp"
+      ]
+    }
+  ],
+  "/store/network-security/fortinet/fortiedr": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiEDR",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Endpoint detection and response",
+      "description": "FortiEDR from GS IT, a Fortinet Authorized Partner in Dubai. Stops threats at execution and contains them automatically. Licensing, deployment and support.",
+      "url": "https://www.gs-it.ae/store/network-security/fortinet/fortiedr",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/endpoint-sase/fortinet-fortiedr-card.webp"
+      ]
+    }
+  ],
+  "/store/network-security/fortinet/fortigate-cloud": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate Cloud",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Cloud management for smaller sites",
+      "description": "FortiGate Cloud from GS IT, a Fortinet partner in Dubai. Simple cloud management and one year of logs per FortiGate. Licensing and support.",
+      "url": "https://www.gs-it.ae/store/network-security/fortinet/fortigate-cloud",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/management-analytics/fortinet-fortigate-cloud-card.webp"
+      ]
+    }
+  ],
+  "/store/network-security/fortinet/fortimanager": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiManager",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Central management",
+      "description": "FortiManager from GS IT, a Fortinet Authorized Partner in Dubai. Configure and update every FortiGate from one console. Licensing, deployment and support.",
+      "url": "https://www.gs-it.ae/store/network-security/fortinet/fortimanager",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/management-analytics/fortinet-fortimanager-card.webp"
+      ]
+    }
+  ],
+  "/store/network-security/fortinet/fortinac": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiNAC",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Network access control",
+      "description": "FortiNAC from GS IT, a Fortinet partner in Dubai. See every device on your network and control what it can reach. Licensing, deployment and support.",
+      "url": "https://www.gs-it.ae/store/network-security/fortinet/fortinac",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/zero-trust-access/fortinet-fortinac-card.webp"
+      ]
+    }
+  ],
+  "/store/network-security/fortinet/fortipam": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiPAM",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Privileged access management",
+      "description": "FortiPAM from GS IT, a Fortinet Authorized Partner in Dubai. Vaults admin passwords and records every privileged session. Licensing, deployment and support.",
+      "url": "https://www.gs-it.ae/store/network-security/fortinet/fortipam",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/zero-trust-access/fortinet-fortipam-card.webp"
+      ]
+    }
+  ],
+  "/store/network-security/fortinet/fortisase": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSASE",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Secure access service edge",
+      "description": "FortiSASE from GS IT, a Fortinet Authorized Partner in Dubai. Cloud-delivered security for remote and hybrid users. Licensing, deployment and support.",
+      "url": "https://www.gs-it.ae/store/network-security/fortinet/fortisase",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/endpoint-sase/fortinet-fortisase-card.webp"
+      ]
+    }
+  ],
+  "/store/network-security/fortinet/fortitoken-mobile": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiToken Mobile",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Multi-factor authentication",
+      "description": "FortiToken Mobile from GS IT, a Fortinet partner in Dubai. One-tap push MFA on staff phones, with perpetual licenses. Licensing, deployment and support.",
+      "url": "https://www.gs-it.ae/store/network-security/fortinet/fortitoken-mobile",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/zero-trust-access/fortinet-fortitoken-mobile-card.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-1024E": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 1024E",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet aggregation switch",
+      "description": "FortiSwitch 1024E switch from GS IT, a Fortinet Authorized Partner in Dubai. 24x 10GE SFP+, 2x 100GE QSFP28, data only PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-1024E",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-1000-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-1048G": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 1048G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet data center switch",
+      "description": "FortiSwitch 1048G switch from GS IT, a Fortinet Authorized Partner in Dubai. 48x 10GE SFP+, 6x 100GE QSFP28, data only PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-1048G",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-1000-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-108F": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 108F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet desktop switch",
+      "description": "FortiSwitch 108F switch from GS IT, a Fortinet Authorized Partner in Dubai. 8x GE RJ45, 2x GE SFP, up to 130 W PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-108F",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-100-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-110G": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 110G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet multi-gig desktop switch",
+      "description": "FortiSwitch 110G from GS IT in Dubai: 2x 5GE RJ45, 8x 2.5GE RJ45, 4x 10GE SFP+ and 200 W PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-110G",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-100-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-124F": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 124F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet branch switch",
+      "description": "FortiSwitch 124F switch from GS IT, a Fortinet Authorized Partner in Dubai. 24x GE RJ45, 4x 10GE SFP+, up to 370 W PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-124F",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-100-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-124G": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 124G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet multi-gig branch switch",
+      "description": "FortiSwitch 124G switch from GS IT, a Fortinet Authorized Partner in Dubai. 24x 2.5GE RJ45, 6x 10GE SFP+, up to 780 W PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-124G",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-100-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-148F": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 148F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet branch switch",
+      "description": "FortiSwitch 148F switch from GS IT, a Fortinet Authorized Partner in Dubai. 48x GE RJ45, 4x 10GE SFP+, up to 740 W PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-148F",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-100-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-2048F": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 2048F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet campus core switch",
+      "description": "FortiSwitch 2048F from GS IT in Dubai: 48x 25GE SFP28, 8x 100GE QSFP28 and 2x 10GE SFP+ for the data center. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-2048F",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-2000-3000-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-224E": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 224E",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet office switch",
+      "description": "FortiSwitch 224E switch from GS IT, a Fortinet Authorized Partner in Dubai. 24x GE RJ45, 4x GE SFP, up to 180 W PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-224E",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-200-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-248E": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 248E",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet office switch",
+      "description": "FortiSwitch 248E switch from GS IT, a Fortinet Authorized Partner in Dubai. 48x GE RJ45, 4x GE SFP, up to 740 W PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-248E",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-200-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-3032G": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 3032G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet data center switch",
+      "description": "FortiSwitch 3032G switch from GS IT, a Fortinet Authorized Partner in Dubai. 32x 100GE QSFP28, 2x 10GE SFP+, data only PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-3032G",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-2000-3000-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-324G": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 324G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet multi-gig campus switch",
+      "description": "FortiSwitch 324G switch from GS IT, a Fortinet Authorized Partner in Dubai. 24x 2.5GE RJ45, 4x 10GE SFP+, up to 420 W PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-324G",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-300-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-348G": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 348G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet multi-gig campus switch",
+      "description": "FortiSwitch 348G from GS IT in Dubai: 24x GE, 24x 2.5GE and 4x 10GE SFP+, with up to 1,560 W PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-348G",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-300-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-624F": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 624F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet high-speed campus switch",
+      "description": "FortiSwitch 624F from GS IT in Dubai: 24x 1/2.5/5GE RJ45, 4x 25GE SFP28 and up to 1,440 W PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-624F",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-600-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-648F": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch 648F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet high-speed campus switch",
+      "description": "FortiSwitch 648F from GS IT in Dubai: 48 multi-gig RJ45 ports, 8x 25GE SFP28 and up to 1,800 W PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-648F",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-600-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-T1024E": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch T1024E",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet 10GE copper switch",
+      "description": "FortiSwitch T1024E from GS IT in Dubai: 24x 10G multi-gig RJ45, 2x 100GE QSFP28 and up to 1,440 W PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-T1024E",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-1000-series.webp"
+      ]
+    }
+  ],
+  "/store/network-switches/fortinet/fortiswitch-rugged": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiSwitch Rugged",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet industrial switch",
+      "description": "FortiSwitch Rugged switch from GS IT, a Fortinet Authorized Partner in Dubai. 6 to 30 ports, GE to 40GE, up to 421 W PoE. Sizing, installation and support.",
+      "url": "https://www.gs-it.ae/store/network-switches/fortinet/fortiswitch-rugged",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiswitch/fortiswitch-rugged-series.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-120g": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 120G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet mid-size firewall",
+      "description": "FortiGate 120G from GS IT, a Fortinet Authorized Partner in Dubai. 2.8 Gbps threat protection, 39 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-120g",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-120g-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-1800f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 1800F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet data center firewall",
+      "description": "FortiGate 1800F from GS IT, a Fortinet Authorized Partner in Dubai. 15 Gbps threat protection, 198 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-1800f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-1800f-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-200g": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 200G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet enterprise firewall",
+      "description": "FortiGate 200G from GS IT, a Fortinet Authorized Partner in Dubai. 6 Gbps threat protection, 39 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-200g",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-200g-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-2600f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 2600F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet data center firewall",
+      "description": "FortiGate 2600F from GS IT, a Fortinet Authorized Partner in Dubai. 25 Gbps threat protection, 198 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-2600f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-2600f-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-3000f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 3000F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet data center firewall",
+      "description": "FortiGate 3000F from GS IT, a Fortinet Authorized Partner in Dubai. 33 Gbps threat protection, 397 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-3000f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-3000f-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-30g": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 30G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet small office firewall",
+      "description": "FortiGate 30G from GS IT, a Fortinet Authorized Partner in Dubai. 500 Mbps threat protection, 4 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-30g",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-30g-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-3200f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 3200F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet data center firewall",
+      "description": "FortiGate 3200F from GS IT, a Fortinet Authorized Partner in Dubai. 45 Gbps threat protection, 387 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-3200f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-3200f-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-3500f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 3500F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet data center firewall",
+      "description": "FortiGate 3500F from GS IT, a Fortinet Authorized Partner in Dubai. 63 Gbps threat protection, 595 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-3500f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-3500f-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-3700f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 3700F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet data center firewall",
+      "description": "FortiGate 3700F from GS IT, a Fortinet Authorized Partner in Dubai. 75 Gbps threat protection, 589 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-3700f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-3700f-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-400g": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 400G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet enterprise firewall",
+      "description": "FortiGate 400G from GS IT, a Fortinet Authorized Partner in Dubai. 13 Gbps threat protection, 164 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-400g",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-400g-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-40f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 40F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet small office firewall",
+      "description": "FortiGate 40F from GS IT, a Fortinet Authorized Partner in Dubai. 600 Mbps threat protection, 5 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-40f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-40f-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-4200f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 4200F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet hyperscale firewall",
+      "description": "FortiGate 4200F from GS IT, a Fortinet Authorized Partner in Dubai. 45 Gbps threat protection, 800 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-4200f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-4200f-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-4400f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 4400F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet hyperscale firewall",
+      "description": "FortiGate 4400F from GS IT, a Fortinet Authorized Partner in Dubai. 75 Gbps threat protection, 1.15 Tbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-4400f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-4400f-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-4800f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 4800F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet hyperscale firewall",
+      "description": "FortiGate 4800F from GS IT, a Fortinet Authorized Partner in Dubai. 75 Gbps threat protection, 3.1 Tbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-4800f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-4800f-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-50g": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 50G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet small office firewall",
+      "description": "FortiGate 50G from GS IT, a Fortinet Authorized Partner in Dubai. 1.1 Gbps threat protection, 5 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-50g",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-50g-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-7081f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 7081F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet chassis firewall",
+      "description": "FortiGate 7081F from GS IT, a Fortinet Authorized Partner in Dubai. 312 Gbps threat protection, 1.89 Tbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-7081f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-7081f-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-70g": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 70G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet branch firewall",
+      "description": "FortiGate 70G from GS IT, a Fortinet Authorized Partner in Dubai. 1.3 Gbps threat protection, 10 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-70g",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-70g-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-7121f": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 7121F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet chassis firewall",
+      "description": "FortiGate 7121F from GS IT, a Fortinet Authorized Partner in Dubai. 520 Gbps threat protection, 1.89 Tbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-7121f",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-7121f-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-900g": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 900G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet enterprise firewall",
+      "description": "FortiGate 900G from GS IT, a Fortinet Authorized Partner in Dubai. 30 Gbps threat protection, 164 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-900g",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-900g-card.webp"
+      ]
+    }
+  ],
+  "/store/next-generation-firewall-products/fortinet/fortigate-90g": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiGate 90G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Fortinet branch firewall",
+      "description": "FortiGate 90G from GS IT, a Fortinet Authorized Partner in Dubai. 2.2 Gbps threat protection, 28 Gbps firewall.",
+      "url": "https://www.gs-it.ae/store/next-generation-firewall-products/fortinet/fortigate-90g",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortigate-firewalls/fortigate-90g-card.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/fortinet/fortiap-221K": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAP 221K",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Wi-Fi 7 indoor access point",
+      "model": "FAP-221K",
+      "description": "FortiAP 221K from GS IT in Dubai: entry-level Wi-Fi 7 for small offices, shops and classrooms. Licensing, deployment and support.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-221K",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-221k.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/fortinet/fortiap-222KL": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAP 222KL",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Wi-Fi 7 outdoor access point",
+      "model": "FAP-222KL",
+      "description": "FortiAP 222KL from GS IT in Dubai: outdoor IP67 Wi-Fi 7 with LoRaWAN, LTE and GNSS for IoT and remote sites. Deployment and support.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-222KL",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-222kl.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/fortinet/fortiap-231K": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAP 231K",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Wi-Fi 7 indoor access point",
+      "model": "FAP-231K",
+      "description": "FortiAP 231K from GS IT in Dubai: tri-band Wi-Fi 7 with 6 GHz on standard 802.3at PoE, a strong default for offices. Deployment and support.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-231K",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-231k.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/fortinet/fortiap-234G": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAP 234G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Wi-Fi 6E outdoor access point",
+      "model": "FAP-234G",
+      "description": "FortiAP 234G from GS IT in Dubai: outdoor Wi-Fi 6E on 802.3at PoE for courtyards, car parks and campuses. Deployment and support.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-234G",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-234g.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/fortinet/fortiap-23JF": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAP 23JF",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Wi-Fi 6 wall-plate access point",
+      "model": "FAP-23JF",
+      "description": "FortiAP 23JF from GS IT in Dubai: Wi-Fi 6 wall-plate access point with four wired ports for rooms and desks. Deployment and support.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-23JF",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-23jf.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/fortinet/fortiap-23JK": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAP 23JK",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Wi-Fi 7 wall-plate access point",
+      "model": "FAP-23JK",
+      "description": "FortiAP 23JK from GS IT in Dubai: Wi-Fi 7 wall-plate access point with three wired ports for hotels, dorms and home offices.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-23JK",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-23jk.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/fortinet/fortiap-241K": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAP 241K",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Wi-Fi 7 indoor access point",
+      "model": "FAP-241K",
+      "description": "FortiAP 241K from GS IT in Dubai: quad-radio Wi-Fi 7 with a dedicated scanning radio and a 10GE uplink. Deployment and support.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-241K",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-241k.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/fortinet/fortiap-243K": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAP 243K",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Wi-Fi 7 indoor access point",
+      "model": "FAP-243K",
+      "description": "FortiAP 243K from GS IT in Dubai: the 241K with external antenna connectors, for warehouses, halls and high ceilings. Deployment and support.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-243K",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-243k.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/fortinet/fortiap-244K": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAP 244K",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Wi-Fi 7 outdoor access point",
+      "model": "FAP-244K",
+      "description": "FortiAP 244K from GS IT in Dubai: ruggedized IP67 Wi-Fi 7 for outdoor areas, with multi-gig and SFP+ uplinks. Deployment and support.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-244K",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-244k.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/fortinet/fortiap-432FR": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAP 432FR",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Wi-Fi 6 industrial access point",
+      "model": "FAP-432FR",
+      "description": "FortiAP 432FR from GS IT in Dubai: hardened Wi-Fi 6 for industrial and C1D2 hazardous locations, with external N-type antennas.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-432FR",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-432fr.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/fortinet/fortiap-432G": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAP 432G",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Wi-Fi 6E outdoor access point",
+      "model": "FAP-432G",
+      "description": "FortiAP 432G from GS IT in Dubai: 4x4 outdoor Wi-Fi 6E with external antennas for stadiums and large sites. Deployment and support.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-432G",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-432g.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/fortinet/fortiap-441K": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAP 441K",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Wi-Fi 7 indoor access point",
+      "model": "FAP-441K",
+      "description": "FortiAP 441K from GS IT in Dubai: 4x4 Wi-Fi 7 for busy floors, auditoriums and high-density spaces. Licensing, deployment and support.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-441K",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-441k.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/fortinet/fortiap-443K": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAP 443K",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Wi-Fi 7 indoor access point",
+      "model": "FAP-443K",
+      "description": "FortiAP 443K from GS IT in Dubai: the 441K with external antenna connectors, for large halls and specialist coverage. Deployment and support.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-443K",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-443k.webp"
+      ]
+    }
+  ],
+  "/store/wireless-access-points/fortinet/fortiap-831F": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Fortinet FortiAP 831F",
+      "brand": {
+        "@type": "Brand",
+        "name": "Fortinet"
+      },
+      "category": "Wi-Fi 6 indoor access point",
+      "model": "FAP-831F",
+      "description": "FortiAP 831F from GS IT in Dubai: very high-density Wi-Fi 6 with 8x8 on 5 GHz, for lecture halls and arenas. Deployment and support.",
+      "url": "https://www.gs-it.ae/store/wireless-access-points/fortinet/fortiap-831F",
+      "image": [
+        "https://www.gs-it.ae/assets/images/fortinet/fortiap/fortiap-831f.webp"
+      ]
+    }
+  ]
+}

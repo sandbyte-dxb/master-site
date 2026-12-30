@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "../../../../components/BarcoProduct/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { hubProData } from "../../../../components/BarcoProduct/products/hubPro";
 import { canonicalUrl } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
@@ -26,6 +27,7 @@ const page = async () => {
           ),
         }}
       />
+      <PageSchema path="/barco/room-systems/clickshare-hub-pro" />
       <Index data={hubProData} />
     </>
   );

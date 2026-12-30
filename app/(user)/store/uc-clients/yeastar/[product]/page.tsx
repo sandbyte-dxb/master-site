@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Index from "@/app/components/YeastarProduct/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { yeastarUcClients } from "@/app/components/YeastarProduct/products/uc-clients";
 import { UC_CLIENTS } from "@/app/components/YeastarProduct/shared";
@@ -45,6 +46,7 @@ const page = async ({ params }: PageProps) => {
     return (
         <>
             <ProductJsonLd data={data} />
+            <PageSchema path={`/store/uc-clients/yeastar/${product}`} />
             <Index data={data} />
         </>
     );

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Index from "@/app/components/CiscoProduct/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import ProductJsonLd from "@/app/components/YealinkProduct/ProductJsonLd";
 import { huaweiStorageProducts } from "@/app/components/HuaweiProduct/products";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
@@ -45,6 +46,7 @@ const page = async ({ params }: PageProps) => {
     return (
         <>
             <ProductJsonLd data={data} />
+            <PageSchema path={`/store/storage/huawei/${product}`} />
             <Index data={data} />
         </>
     );

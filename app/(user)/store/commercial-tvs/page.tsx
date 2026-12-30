@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/CommercialTvs/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { seo, faqHeaderData, PAGE_PATH } from "@/app/components/CommercialTvs/data";
 import { SITE, canonicalUrl } from "@/app/components/common/site";
 
@@ -43,6 +44,7 @@ const jsonLd = [
 const page = () => (
     <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+        <PageSchema path="/store/commercial-tvs" />
         <Index />
     </>
 );

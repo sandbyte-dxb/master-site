@@ -1,0 +1,135 @@
+{
+  "/store/interactive-displays/onescreen/touchscreen-core": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "OneScreen Touchscreen Core",
+      "brand": {
+        "@type": "Brand",
+        "name": "OneScreen"
+      },
+      "category": "Interactive Classroom Display",
+      "description": "OneScreen Touchscreen Core in Dubai from GS IT. Android 14 with Google EDLA, AI teaching apps and 65, 75, 86 and 98 inch 4K sizes.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/onescreen/touchscreen-core",
+      "image": [
+        "https://www.gs-it.ae/assets/images/onescreen/touchscreen-core-interactive-touchscreen.jpg",
+        "https://www.gs-it.ae/assets/images/onescreen/angled-view-of-the-onescreen-touchscreen-core.jpg",
+        "https://www.gs-it.ae/assets/images/onescreen/side-profile-of-the-onescreen-touchscreen-core.jpg"
+      ]
+    }
+  ],
+  "/store/interactive-displays/onescreen/touchscreen-tl7": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "OneScreen Touchscreen TL7",
+      "brand": {
+        "@type": "Brand",
+        "name": "OneScreen"
+      },
+      "category": "Interactive Display for Schools & Offices",
+      "description": "OneScreen Touchscreen TL7 from GS IT in Dubai, in education and business versions. Zero-bonded touch, 55–105 inch sizes and supply with installation.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/onescreen/touchscreen-tl7",
+      "image": [
+        "https://www.gs-it.ae/assets/images/onescreen/touchscreen-tl7-interactive-touchscreen.jpg",
+        "https://www.gs-it.ae/assets/images/onescreen/angled-view-of-the-onescreen-touchscreen-tl7.jpg",
+        "https://www.gs-it.ae/assets/images/onescreen/side-profile-of-the-onescreen-touchscreen-tl7.jpg"
+      ]
+    }
+  ],
+  "/store/interactive-displays/onescreen/wandr": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "OneScreen Wandr",
+      "brand": {
+        "@type": "Brand",
+        "name": "OneScreen"
+      },
+      "category": "Battery-Powered Smart Display",
+      "description": "OneScreen Wandr in Dubai from GS IT: a 32 inch 4K touchscreen on a rolling stand with a 9500 mAh battery, built-in webcam and Android 13 with EDLA.",
+      "url": "https://www.gs-it.ae/store/interactive-displays/onescreen/wandr",
+      "image": [
+        "https://www.gs-it.ae/assets/images/onescreen/wandr-portable-touchscreen-on-its-stand.jpg",
+        "https://www.gs-it.ae/assets/images/onescreen/wandr-seen-from-the-side.jpg",
+        "https://www.gs-it.ae/assets/images/onescreen/rear-three-quarter-view-of-the-onescreen-wandr.jpg"
+      ]
+    }
+  ],
+  "/store/led-video-walls/onescreen/led-all-in-one": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "OneScreen LED All-in-One",
+      "brand": {
+        "@type": "Brand",
+        "name": "OneScreen"
+      },
+      "category": "Chip-on-Board Video Wall",
+      "description": "OneScreen LED All-in-One video wall in Dubai from GS IT, in 136, 163 and 217-inch sizes with an Android 13 controller and optional infrared touch.",
+      "url": "https://www.gs-it.ae/store/led-video-walls/onescreen/led-all-in-one",
+      "image": [
+        "https://www.gs-it.ae/assets/images/onescreen/led-all-in-one-video-wall.jpg",
+        "https://www.gs-it.ae/assets/images/onescreen/angled-view-of-the-onescreen-led-all-in-one-video-wall.jpg",
+        "https://www.gs-it.ae/assets/images/onescreen/side-profile-of-the-onescreen-led-all-in-one-video-wall.jpg"
+      ]
+    }
+  ],
+  "/store/led-video-walls/onescreen/led-digital-poster": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "OneScreen LED Digital Poster",
+      "brand": {
+        "@type": "Brand",
+        "name": "OneScreen"
+      },
+      "category": "Mobile Signage Display",
+      "description": "OneScreen LED Digital Poster from GS IT in Dubai. A 70.5 inch COB LED poster on wheels with 1000 nits, Wi-Fi and LAN content, cascading up to six units.",
+      "url": "https://www.gs-it.ae/store/led-video-walls/onescreen/led-digital-poster",
+      "image": [
+        "https://www.gs-it.ae/assets/images/onescreen/led-digital-poster.jpg",
+        "https://www.gs-it.ae/assets/images/onescreen/angled-view-of-the-onescreen-led-digital-poster.jpg",
+        "https://www.gs-it.ae/assets/images/onescreen/rear-of-the-onescreen-led-digital-poster.jpg"
+      ]
+    }
+  ],
+  "/store/led-video-walls/onescreen/led-foldable": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "OneScreen LED Foldable",
+      "brand": {
+        "@type": "Brand",
+        "name": "OneScreen"
+      },
+      "category": "Portable Video Wall",
+      "description": "OneScreen LED Foldable video walls in Dubai from GS IT. A 110 or 138 inch LED wall that folds on its stand, with a built-in Android controller and Cloud Studio.",
+      "url": "https://www.gs-it.ae/store/led-video-walls/onescreen/led-foldable",
+      "image": [
+        "https://www.gs-it.ae/assets/images/onescreen/led-foldable-video-wall.jpg",
+        "https://www.gs-it.ae/assets/images/onescreen/led-foldable-video-wall-partly-folded-angled-view.jpg",
+        "https://www.gs-it.ae/assets/images/onescreen/side-angle-of-the-onescreen-led-foldable-video-wall.jpg"
+      ]
+    }
+  ],
+  "/store/led-video-walls/onescreen/led-modular": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "OneScreen LED Modular",
+      "brand": {
+        "@type": "Brand",
+        "name": "OneScreen"
+      },
+      "category": "Made-to-Size Video Wall",
+      "description": "OneScreen LED Modular video walls in Dubai from GS IT. COB flip-chip cabinets in 27 and 54 inch sizes with 0.94–1.88 mm pitch, sized to your space.",
+      "url": "https://www.gs-it.ae/store/led-video-walls/onescreen/led-modular",
+      "image": [
+        "https://www.gs-it.ae/assets/images/onescreen/led-modular-video-wall-module.jpg",
+        "https://www.gs-it.ae/assets/images/onescreen/led-modular-cabinet-face-angled-view.jpg",
+        "https://www.gs-it.ae/assets/images/onescreen/back-of-a-onescreen-led-modular-cabinet.jpg"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "@/app/components/ClevertouchCategory/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { seo, faqHeaderData } from "@/app/components/ClevertouchCategory/data";
 import { SITE, canonicalUrl, siteRobots } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
@@ -47,6 +48,7 @@ const jsonLd = [
 const page = () => (
     <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, schemaFilter).replace(/</g, "\\u003c") }} />
+        <PageSchema path="/clevertouch-interactive-display-products" />
         <Index />
     </>
 );

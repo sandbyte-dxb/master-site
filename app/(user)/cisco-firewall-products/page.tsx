@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "../../components/CiscoFirewallProducts/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { canonicalUrl, SITE } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import { faqHeaderData } from "@/app/components/CiscoFirewallProducts/data";
@@ -45,6 +46,7 @@ const page = async () => {
           ),
         }}
       />
+      <PageSchema path="/cisco-firewall-products" />
       <Index />
     </>
   );

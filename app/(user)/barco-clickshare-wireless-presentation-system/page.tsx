@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Index from "../../components/BarcoClickSharePresent/Index";
+import PageSchema from "@/app/components/common/seo-schema/PageSchema";
 import { canonicalUrl, SITE } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import { faqHeaderData } from "@/app/components/BarcoClickSharePresent/data";
@@ -47,6 +48,7 @@ const page = async () => {
           ),
         }}
       />
+      <PageSchema path="/barco-clickshare-wireless-presentation-system" />
       <Index />
     </>
   );
