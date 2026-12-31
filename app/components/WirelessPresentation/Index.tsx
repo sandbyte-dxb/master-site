@@ -12,7 +12,7 @@ import Makingtheswitch from '@/app/components/common/Comparison';
 import TechPartners from "@/app/components/common/PartnersSlider";
 import WhyGsit from '@/app/components/common/GridThree/gridspace';
 import PreInstallationChecklist, { type ChecklistData } from "@/app/components/common/Grid/GridcornerImage";
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import { bannerData, recomData, faqHeaderData, overviewData, servicesData, installationData, featuresData, makingswichData, partnersHeaderData, partnerslogoData, whygsData, checklistData } from "./data";
 const Index = () => {
   return (
@@ -30,7 +30,7 @@ const Index = () => {
       <Makingtheswitch competitorData={makingswichData} variant={'subtitleBorder'} subtitleClass="" />
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} />
       <WhyGsit data={whygsData} minheight="sm:min-h-[225px] 2xl:min-h-[275px] 3xl:min-h-[325px]" variant={'subtitleBorder'} subtitleClass="max-w[200ch]" />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+      <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
       {/* The hero's "Book a site assessment" button scrolls here (#contact) */}
 
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />

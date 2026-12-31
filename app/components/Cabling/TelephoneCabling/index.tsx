@@ -14,7 +14,7 @@ import TechPartners from "@/app/components/common/PartnersSlider";
 import { logoData } from "@/app/components/StructuredCabling/data";
 import ContactSection from "@/app/components/CablingServicePage/Sections/ContactSection";
 import CallRouteLayout from "./sections/CallRouteLayout";
-import { TrustedbyData, cablingTestimonialsData, cablingPartnersHeader } from "../../common/data";
+import { TrustedbyData, testimonialsData, cablingPartnersHeader } from "../../common/data";
 import { telephoneCablingData as data } from "./data";
 
 export default function TelephoneCabling() {
@@ -42,7 +42,7 @@ export default function TelephoneCabling() {
       <CablingHandover data={data.handover} />
       <Pricing data={data.pricing} />
       <RelatedServicesMap data={data.relatedServices} />
-      <Testimonials data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={cablingPartnersHeader} variant={"subtitle"} logo={logoData} />
       <FaqSection {...data.faq} />
       {/* phones and tablets: the photo as a 340px block above the copy. Its left edge is washed out, so it is laid out 15% wider than the screen from the right and that strip stays outside */}

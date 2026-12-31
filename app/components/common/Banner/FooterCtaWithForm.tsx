@@ -53,7 +53,7 @@ export interface FormField {
   required?: boolean;
   placeholder?: string;
   autoComplete?: string;
-  options?: string[]; // for "select"
+  options?: (string | { value: string; label: string })[]; // for "select"; value is saved when it differs from the visible label
   half?: boolean; // half width beside the next half field (sm and up)
   rows?: number; // for "textarea"
 }
@@ -103,6 +103,9 @@ interface ctaProps {
 
   /** No longer used: the phone photo now always fades into the copy below it. Kept so existing pages still compile. */
   mobileImageFade?: boolean;
+
+  /** Opt-in: anchor id on the form itself, so "#id" buttons scroll to the form instead of the top of the section */
+  formId?: string;
 
   /** Submit with the shared CustomButton (default). Set false for the old plain full-width button */
   customSubmit?: boolean;
@@ -173,6 +176,7 @@ export default function FooterCtaWithForm({
   tabletOverlay = false,
   desktopOverlay = false,
   whiterForm = false,
+  formId,
   customSubmit = true,
 }: ctaProps) {
   const [isMobile, setIsMobile] = useState(false);
@@ -619,7 +623,7 @@ export default function FooterCtaWithForm({
           </div>
 
           {/* ───────── Right glass form card ───────── */}
-          {formEl}
+          {formId ? <div id={formId} className="w-full shrink-0 scroll-mt-4 xl:my-10 xl:w-auto">{formEl}</div> : formEl}
         </div>
       </div>
     </section>

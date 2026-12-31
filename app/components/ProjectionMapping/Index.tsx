@@ -14,7 +14,7 @@ import ThrowDistanceGuide from "../common/Throwdistanceguide";
 
 
 
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import { bannerData, recomData, WifiServicesData, throwDistanceData, IndustriesHeaderData, whyChooseUsData, postdevelopmentData, faqHeaderData, overviewData, partnersHeaderData, partnerslogoData } from "./data";
 const Index = () => {
   return (
@@ -28,7 +28,7 @@ const Index = () => {
       <Application data={IndustriesHeaderData} variant={'subtitle'} subtitleClass="max-w-[134ch]" />
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+      <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
       {/* The hero's "Book a consultation" button scrolls here (#contact) */}
       <div id="contact" className="scroll-mt-8">

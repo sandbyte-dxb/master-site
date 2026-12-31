@@ -10,7 +10,7 @@ import ContactSection from "@/app/components/CablingServicePage/Sections/Contact
 import LucideIcon from "@/app/components/common/LucideIcon";
 import TechPartners from "@/app/components/common/PartnersSlider";
 import { logoData } from "@/app/components/StructuredCabling/data";
-import { TrustedbyData, cablingPartnersHeader, cablingTestimonialsData } from "../../common/data";
+import { TrustedbyData, cablingPartnersHeader, testimonialsData } from "../../common/data";
 import { villaCablingData } from "./data";
 import CablingStandards from "../../CablingServicePage/Sections/CablingStandards";
 import CablingOverview from "../../CablingServicePage/Sections/CablingOverview";
@@ -56,7 +56,7 @@ export default function VillaCabling() {
       />
       <CablingHandover data={data.handover} />
       <Pricing data={data.pricing} />
-      <Testimonials data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={cablingPartnersHeader} variant="subtitle" logo={logoData} />
       <RelatedServices data={data.relatedServices} loop={false} />
       <FaqSection {...data.faq} />

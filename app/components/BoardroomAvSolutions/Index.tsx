@@ -4,7 +4,7 @@ import EquipmentAccordionTabs from "@/app/components/common/AvSections/Equipment
 import IconCardGrid from "@/app/components/common/IconCardGrid";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import Testimonials from "@/app/components/common/Testimonials";
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import ChallengesTable from "@/app/components/common/AvSections/ChallengesTable";
 import WhyChooseUs from "@/app/components/common/AvSections/WhyChooseUs";
 import SizingGuide from "@/app/components/common/AvSections/SizingGuide";
@@ -69,7 +69,6 @@ const Index = () => (
       variant={"default"}
       subtitleClass="lg:max-w-[40ch] 2xl:max-w-[52ch]"
     />
-    <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
     <WhyChooseUs
       data={data.whyData}
       variant={"default"}
@@ -82,6 +81,7 @@ const Index = () => (
       variant={"subtitle"}
       subtitleClass=""
     />
+    <Testimonials data={testimonialsAvSolutionData.review} header={data.reviewsHeader} />
      <RelatedServicesSection
       data={data.relatedServicesData}
       variant={"defaultBorder"}

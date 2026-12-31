@@ -11,7 +11,7 @@ import TechPartners from "@/app/components/common/PartnersSlider";
 import ContactCta, { type FeatureItem as CtaData } from "@/app/components/common/Banner/FooterCta";
 import RelatedServicesSection from "@/app/components/common/AvSections/RelatedServicesSection";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 import rawData from "./data";
 
@@ -31,7 +31,7 @@ const Index = () => (
     <IconCardGrid data={data.benefitsData as IconGridData} gridcount={3} variant={"subtitleBorder"} subtitleClass="max-w-[120ch]" />
     <IndustriesWeServe data={data.useCasesData} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
     <WhyChooseUsSection data={data.whyData as WhyData} variant={"subtitle"} subtitleClass="max-w-[80ch]" />
-    <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
+    <Testimonials data={testimonialsAvSolutionData.review} header={data.reviewsHeader} />
     <RelatedServicesSection data={data.relatedServicesData} variant={"defaultBorder"} subtitleClass="lg:max-w-[38ch] xl:max-w-[54ch]" />
     {/* <TechPartners headerData={data.partnersHeader} variant={"subtitle"} logo={data.partnersLogos} /> */}
     

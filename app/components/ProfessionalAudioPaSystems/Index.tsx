@@ -1,6 +1,6 @@
 import BannerMain from "@/app/components/common/Banner/BannerMain";
 import TrustedBy from "@/app/components/common/TrustedBy";
-import { TrustedbyData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import ContrastTable from "@/app/components/common/Sections/ContrastTable";
 import ControlFlow from "@/app/components/common/Sections/ControlFlow";
 // Column layout shared with the AV consulting, programming and control pages
@@ -8,6 +8,7 @@ import FactorGroups from "@/app/components/AvConsultingDesign/Sections/FactorGro
 import SpaceCards from "@/app/components/AvConsultingDesign/Sections/SpaceCards";
 import ProcessOutputs from "@/app/components/AvConsultingDesign/Sections/ProcessOutputs";
 import WhyCertified from "@/app/components/AvConsultingDesign/Sections/WhyCertified";
+import Testimonials from "@/app/components/common/Testimonials";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
 import {
@@ -34,6 +35,7 @@ const Index = () => (
     <SpaceCards data={spacesData} variant="default" subtitleClass="max-w-[60ch]" />
     <ProcessOutputs data={processData} variant="subtitleBorder" subtitleClass="max-w-[110ch]" />
     <WhyCertified data={whyData} variant="default" subtitleClass="max-w-[60ch]" />
+    <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
     <FaqSection faqHeaderData={faqData} faqData={faqData.faqData} variant="default" numberOfListLeft={5} />
     <EnquiryTabs id="start" data={ctaData} />
   </>

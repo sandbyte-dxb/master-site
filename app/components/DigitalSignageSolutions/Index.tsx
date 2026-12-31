@@ -16,7 +16,7 @@ import TechPartners from "@/app/components/common/PartnersSlider";
 import WhyGsit from '@/app/components/common/GridThree/gridspace';
 
 
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import { bannerData, recomData, faqHeaderData, techData, partnersData, logoData, whygsData, digitalsignageData, usecaseData, diffData, howweworkData, longtermValueData, featuresData } from "./data";
 const Index = () => {
   return (
@@ -32,7 +32,7 @@ const Index = () => {
       <Howwework approachData={howweworkData} variant={'subtitleBorder'} />
       <TechPartners headerData={partnersData} variant={'default'} logo={logoData} subtitleClass="max-w-[44ch]" />
       <WhyGsit data={whygsData} variant={'subtitleBorder'} subtitleClass="max-w[200ch]" minheight='min-h-[248px] xl:min-h-[318px]' />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+      <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
       <ExpertRecommendations data={recomData} descclass="max-w-[45ch] xl:!max-w-[73ch]" mobileImageHeight={340} hideMobileFade sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[199.5px]" />
       

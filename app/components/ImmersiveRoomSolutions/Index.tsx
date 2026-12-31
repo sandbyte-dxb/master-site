@@ -4,7 +4,7 @@ import EquipmentTabs from "@/app/components/common/TabCard/TabCards";
 import IconCardGrid from "@/app/components/common/IconCardGrid";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import Testimonials from "@/app/components/common/Testimonials";
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import ChallengesTable from "@/app/components/common/AvSections/ChallengesTable";
 import WhyChooseUs from "@/app/components/common/AvSections/WhyChooseUs";
 import RunOfShow from "./Sections/RunOfShow";
@@ -54,12 +54,12 @@ const Index = () => (
     <JourneyTabs data={journeyData} variant="default" subtitleClass=" lg:max-w-[40ch] 3xl:max-w-[53ch]"/>
      <IconCardGrid data={formatsData} gridcount={4} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
     <ChallengesTable data={challengesData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[67ch] max-w-[67ch]" />
-    <Testimonials data={testimonialsData.review} header={reviewsHeader} />
     {/* compactMobile: on phones the Why GS IT cards fit their text (no tall empty gap between title and description) */}
     <WhyChooseUs data={whyData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[55ch]" compactMobile />
     {/* listTitleTag h3: the "What happens" label in each stage panel is an <h3> (same look) */}
     <HowWeWork data={deploymentData} variant={"subtitle"} subtitleClass="" listTitleTag="h3" />
     <SupportPlanSection data={supportData} variant="default" subtitleClass="max-w-[53ch] lg:max-w-[53ch]" />
+    <Testimonials data={testimonialsAvSolutionData.review} header={reviewsHeader} />
     <RelatedServicesSection data={relatedServicesData}   variant={'defaultBorder'} subtitleClass=" lg:max-w-[40ch] 3xl:max-w-[53ch]"/>
     <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">

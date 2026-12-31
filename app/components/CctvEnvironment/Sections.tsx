@@ -442,7 +442,7 @@ function Checklist({ data }: { data: ChecklistSection }) {
         {data.items.map((it, i) => (
           <li
             key={it.title ?? it.text}
-            className="flex items-start gap-3.5 rounded-2xl border border-[#efefef] bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff] px-5 py-[18px] text-[16px] leading-[1.5] text-paragraph"
+            className="flex items-center gap-3.5 rounded-2xl border border-[#efefef] bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff] px-5 py-[18px] text-18 text-paragraph"
           >
             <span aria-hidden="true" className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-[#eef5ff] text-[14px] font-semibold text-primary">
               {String(i + 1).padStart(2, "0")}

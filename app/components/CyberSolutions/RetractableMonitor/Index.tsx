@@ -9,7 +9,7 @@ import Enquiry from "../sections/Enquiry";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import Testimonials from "@/app/components/common/Testimonials";
 import RelatedServicesSection from "@/app/components/common/AvSections/RelatedServicesSection";
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import PlanningFactors from "./PlanningFactors";
 import { retractableMonitor as page, planningFactors, relatedServicesData } from "./data";
 
@@ -26,7 +26,7 @@ const Index = () => (
     <GridSection s={section(page, 4, "grid")} /> {/* #features */}
     <PlanningFactors data={planningFactors} /> {/* #planning */}
     <OverviewSection s={section(page, 5, "overview")} /> {/* #why-gs-it */}
-    <Testimonials data={testimonialsData.review} header={testimonialsData.Header} /> {/* the common client reviews, not in data.ts */}
+    <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} /> {/* the common client reviews, not in data.ts */}
     <RelatedServicesSection data={relatedServicesData} subtitleClass="max-w-[52ch]" />
     <FaqBlock s={section(page, 6, "faq")} /> {/* #faq */}
     <Enquiry page={page} /> {/* #rm-quote */}

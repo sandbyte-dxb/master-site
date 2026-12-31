@@ -1,7 +1,7 @@
 import BannerMain, { type FeatureItem as BannerData } from "@/app/components/common/Banner/BannerMain";
 import OverviewBento, { type BentoData } from "@/app/components/common/Sections/OverviewBento";
 import TrustedBy from "@/app/components/common/TrustedBy";
-import { TrustedbyData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 import FactorGroups, { type FactorGroupsData } from "./Sections/FactorGroups";
 import ServiceStages, { type ServiceStagesData } from "./Sections/ServiceStages";
@@ -9,6 +9,7 @@ import SpaceCards, { type SpaceCardsData } from "./Sections/SpaceCards";
 import ProcessOutputs, { type ProcessOutputsData } from "./Sections/ProcessOutputs";
 import BenefitGrid, { type BenefitGridData } from "./Sections/BenefitGrid";
 import WhyCertified, { type WhyCertifiedData } from "./Sections/WhyCertified";
+import Testimonials from "@/app/components/common/Testimonials";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
 import type { EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
@@ -28,6 +29,7 @@ const Index = () => (
     <ProcessOutputs data={data.processData as ProcessOutputsData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
     <BenefitGrid data={data.benefitsData as BenefitGridData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" />
     <WhyCertified data={data.whyGsitData as WhyCertifiedData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" />
+    <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <EnquiryTabs id="contact" data={{ ...(data.ctaData as EnquiryTabsData), formKey: "service_tabbed_enquiry" }} />
   </>
