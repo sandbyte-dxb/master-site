@@ -15,7 +15,7 @@ const TITLE = "Bose Professional Partner in Dubai | Reseller UAE | GS IT";
 const DESCRIPTION =
   "GS IT is an authorized Bose Professional reseller in Dubai. We design, install and support loudspeakers, amplifiers, ControlSpace and videobars.";
 
-// Share image: the mobile banner (bose-professional-partner-dubai/mob-banner.jpeg), with its real size and type and the banner alt.
+// Share image: the mobile banner (bose-professional-partner-dubai/mob-banner-v2.jpg), with its real size and type and the banner alt.
 export async function boseProfessionalPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(bannerData);
   const images = image ? [{ ...image, secureUrl: image.url }] : undefined;

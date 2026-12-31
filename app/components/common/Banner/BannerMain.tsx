@@ -69,7 +69,7 @@ interface BannerProps {
   classpointdes?: string;
   subtitleClassName?: string;
   // Width of the hero text column, chosen per breakpoint. Each is a key
-  // ("65" | "60" | "57" | "50") mapped to a CSS width via the .hero-cw-* rules
+  // ("65" | "60" | "57" | "55" | "50") mapped to a CSS width via the .hero-cw-* rules
   // in globals.css (57 → 57.47%). lg applies from 1024px up; 3xl overrides it
   // from 1715px up. Defaults: lg 65, 3xl 57.
   contentWidthLg?: string;
@@ -156,6 +156,8 @@ interface BannerProps {
   // Wide phones (480–767px), opt-in, with mobileImageHeight: show the desktop photo (its right side) in place of the mobile one,
   // so a tall mobile photo isn't cropped to a thin strip there. Off by default.
   mobileWideUsesDesktop?: boolean;
+  // Phones, opt-in: leave out the fade at the bottom of the mobile photo, so a product there keeps its own colours. Off by default.
+  hideMobileFade?: boolean;
   // Tablets (768–1279px), opt-in: button labels stay on one line and three stats sit in one row. Off by default.
   tabletOneLine?: boolean;
   // Tablets (768–1279px), opt-in: each button label stays on one line; a button that doesn't fit beside the other moves under it. Off by default.
@@ -314,6 +316,7 @@ export default function BannerMain({
   mobileImageZoomHeight,
   mobileImageFullWidth = false,
   mobileWideUsesDesktop = false,
+  hideMobileFade = false,
   tabletOneLine = false,
   tabletButtonsNoWrap = false,
 }: BannerProps) {
@@ -462,17 +465,19 @@ export default function BannerMain({
             />
           )}
 
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bottom-[-1px]"
-            style={{
-              backgroundImage: phoneTone
-                ? `linear-gradient(0deg, ${phoneTone} 0%, ${phoneTone}99 14%, ${phoneTone}00 38%)`
-                : darkPhone
-                ? "linear-gradient(0deg, #0f4aa0 0%, #0f4aa0a6 25%, #0f4aa000 60%)"
-                : "linear-gradient(0deg, rgb(255, 255, 255) 0%, rgb(255 255 255 / 78%) 16%, rgb(255 255 255 / 0%) 44%)",
-            }}
-          />
+          {!hideMobileFade && (
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 bottom-[-1px]"
+              style={{
+                backgroundImage: phoneTone
+                  ? `linear-gradient(0deg, ${phoneTone} 0%, ${phoneTone}99 14%, ${phoneTone}00 38%)`
+                  : darkPhone
+                  ? "linear-gradient(0deg, #0f4aa0 0%, #0f4aa0a6 25%, #0f4aa000 60%)"
+                  : "linear-gradient(0deg, rgb(255, 255, 255) 0%, rgb(255 255 255 / 78%) 16%, rgb(255 255 255 / 0%) 44%)",
+              }}
+            />
+          )}
         </div>
       )}
       <div
