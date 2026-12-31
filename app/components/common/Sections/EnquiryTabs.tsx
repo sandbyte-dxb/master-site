@@ -376,7 +376,7 @@ export default function EnquiryTabs({
       )}
       <div
         className={`container grid grid-cols-1 items-start gap-8 lg:gap-14 [&>*]:min-w-0 ${
-          data.narrowForm ? "lg:grid-cols-[minmax(0,1fr)_minmax(0,542px)]" : "lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]"
+          data.narrowForm ? "lg:grid-cols-[minmax(0,1fr)_minmax(0,542px)]" : data.mediumForm ? "lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] min-[1440px]:grid-cols-[minmax(0,1fr)_620px]" : "lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]"
         }`}
       >
         {/* CTA copy */}
