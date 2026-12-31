@@ -39,7 +39,7 @@ export const overviewData = {
   tag: "Overview",
   heading: "Enterprise NAS Solutions for \n Critical Data Storage ",
   highlightLast: 3,
-  description: [`As NAS storage providers in Dubai, GS IT supplies and deploys NAS (Network Attached Storage) solutions for businesses that need a reliable central location to store, access, and protect their data. We size and configure every system to match the actual usage requirements, providing NAS solutions for small businesses to enterprises.`,
+  description: [`As a NAS storage provider in Dubai, GS IT supplies and deploys NAS (Network Attached Storage) solutions for businesses that need a reliable central location to store, access, and protect their data. We size and configure every system to match your actual usage, for businesses of every size, from small offices to large enterprises.`,
    `From RAID configuration and network integration to user access controls and scheduled backups, our team handles every layer of the NAS storage installation and stays available for support once you are live. We supply and support Synology and QNAP NAS systems, along with other leading brands.`]
  
 };  

@@ -9,7 +9,7 @@ import { contactData } from "@/app/components/common/data";
 // Generated from huawei-partner-dubai/huawei-wlan-solutions/index.html
 
 const store = wlHref;
-// Card images: the same generic photos the product pages use
+// Card images: each product's own photo, the same one its product page shows
 const img = (name: string) => `${WL_IMG}/${name}.webp`;
 
 // Visible content only: head tags and schema are in ./seo.ts
@@ -122,7 +122,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "Wi-Fi 7 entry",
       title: "AirEngine 5773-21",
       description: "Dual-band Wi-Fi 7 for SME offices, clinics, shops and supermarkets, with BLE 5.4 built in for IoT.",
-      image: img("ap-square"),
+      image: img("airengine-5773-21"),
       href: store("airengine-5773-21"),
       specs: [{ label: "Max rate", value: "3.57 Gbps" }, { label: "Streams", value: "2 + 2" }, { label: "Ports", value: "1 x 2.5GE, 1 x GE" }, { label: "Power", value: "802.3at/af PoE" }],
       filters: { radio: ["dual"], loc: ["indoor"], up: ["g25"] },
@@ -132,7 +132,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "In-room",
       title: "AirEngine 5773-21HW",
       description: "Dual-radio Wi-Fi 7 with four wired ports, for rooms that need Wi-Fi and wired connections from one device.",
-      image: img("ap-wallplate"),
+      image: img("airengine-5773-21hw"),
       href: store("airengine-5773-21hw"),
       specs: [{ label: "Max rate", value: "3.57 Gbps" }, { label: "Streams", value: "2 + 2" }, { label: "Uplink", value: "1 x 2.5GE optical" }, { label: "Wired ports", value: "4 x GE" }],
       filters: { radio: ["dual"], loc: ["room"], up: ["g25"] },
@@ -142,7 +142,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "Wi-Fi 7 office",
       title: "AirEngine 5776-26",
       description: "Dual-band Wi-Fi 7 with six spatial streams for offices, schools and retail stores.",
-      image: img("ap-round"),
+      image: img("airengine-5776-26"),
       href: store("airengine-5776-26"),
       specs: [{ label: "Max rate", value: "6.45 Gbps" }, { label: "Radios", value: "2.4 GHz 2x2, 5 GHz 4x4" }, { label: "Ports", value: "1 x 2.5GE, 1 x GE" }, { label: "Users", value: "Up to 1,200" }],
       filters: { radio: ["dual"], loc: ["indoor"], up: ["g25"] },
@@ -152,7 +152,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "High density",
       title: "AirEngine 6776-57T",
       description: "Tri-band Wi-Fi 7 with eight spatial streams for densely populated floors, lecture halls and meeting areas.",
-      image: img("ap-round"),
+      image: img("airengine-6776-57t"),
       href: store("airengine-6776-57t"),
       specs: [{ label: "Max rate", value: "13.66 Gbps" }, { label: "Radios", value: "2.4 GHz 2x2, 5 GHz 2x2, 6 GHz 4x4" }, { label: "Ports", value: "1 x 5GE, 1 x GE" }, { label: "Users", value: "Up to 1,800" }],
       filters: { radio: ["tri"], loc: ["indoor"], up: ["g5"] },
@@ -162,7 +162,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "Flagship",
       title: "AirEngine 8771-X1T",
       description: "Flagship Wi-Fi 7 with 12 spatial streams for the highest-density spaces, such as auditoriums and trading floors.",
-      image: img("ap-square"),
+      image: img("airengine-8771-x1t"),
       href: store("airengine-8771-x1t"),
       specs: [{ label: "Max rate", value: "18.67 Gbps" }, { label: "Radios", value: "2.4, 5 and 6 GHz, each 4x4" }, { label: "Ports", value: "2 x 10GE, 1 x 10GE SFP+" }, { label: "Users", value: "Up to 1,536" }],
       filters: { radio: ["tri"], loc: ["indoor"], up: ["g10"] },
@@ -172,7 +172,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "Outdoor",
       title: "AirEngine 5776I outdoor series",
       description: "Outdoor Wi-Fi 7 for courtyards, campus grounds, hotel pools and yards, with wireless mesh between access points.",
-      image: img("ap-outdoor"),
+      image: img("airengine-5776i-outdoor"),
       href: store("airengine-5776i-outdoor"),
       specs: [{ label: "Models", value: "5776I-X6H, 5776I-X6EH, 5776I-X7H" }, { label: "Radios", value: "Dual-radio Wi-Fi 7" }, { label: "Backhaul", value: "Wired or wireless mesh" }],
       filters: { radio: ["dual"], loc: ["outdoor"], up: ["g10"] },
@@ -182,7 +182,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "WLAN control",
       title: "AirEngine access controllers",
       description: "Central control for large Wi-Fi networks: access point management, roaming and user policy in one place.",
-      image: img("access-controller"),
+      image: img("airengine-access-controllers"),
       href: store("airengine-access-controllers"),
       specs: [{ label: "Models", value: "9700-M1, 9701-L, 9703-S, 9703-H" }, { label: "Role", value: "Wi-Fi control at scale" }, { label: "Alternatives", value: "Switch or router as controller" }],
       filters: { radio: ["ctrl"], loc: ["indoor"], up: ["g10"] },

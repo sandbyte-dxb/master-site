@@ -557,7 +557,7 @@ const data = fillPortfolio<CyberPageData>({
       items: [
         {
           icon: "Zap",
-          title: "Rollouts Without Disruption",
+          title: "Rollouts with Less Disruption",
           text: "Checking policies against real sign-ins first lowers the risk of lockouts when changes go live.",
         },
         {

@@ -59,19 +59,26 @@ interface ctaProps {
   // Opt-in: leave out the white gradient over the photo from this screen width up, in px, e.g. 1280 (xl), for photos
   // whose empty side keeps the text readable on its own; smaller screens keep it. As in BannerMain. Off by default.
   hideOverlayFrom?: number;
+  // Opt-in, for photos with a dark empty side: from 768px up, light text and a dark gradient in place of the white one
+  // (hideOverlay and hideOverlayFrom still apply). Phones keep the light layout. Same idea as in BannerMain. Off by default.
+  darkModeDesktopOnly?: boolean;
+  darkTone?: string; // with darkModeDesktopOnly: six-digit hex colour of the dark gradient, taken from the photo's empty side (default "#1f1f1f")
   // No longer used: phones now show the photo as its own block above the text. Kept so existing pages still compile.
   mobileBgSize?: string;
   mobileFadeRatio?: string;
 }
 
-export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, mobileImageMaxHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, lightOverlay = false, tabletOverlay = false, stackPoints = false, imageQuality = 75, tabletImageBox, hideOverlayFrom }: ctaProps) {
+export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, mobileImageMaxHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, lightOverlay = false, tabletOverlay = false, stackPoints = false, imageQuality = 75, tabletImageBox, hideOverlayFrom, darkModeDesktopOnly = false, darkTone = "#1f1f1f" }: ctaProps) {
   // hideOverlayFrom: one class per width, hidden by a media query printed once (see the <style> below)
   const hidePx = hideOverlayFrom && hideOverlayFrom > 0 ? Math.round(hideOverlayFrom) : 0;
   const hideCls = hidePx ? ` cta-overlay-hide-${hidePx}` : "";
   return (
     <section
-      className="relative flex w-full flex-col overflow-hidden rounded-2xl bg-white md:min-h-[60dvh] md:flex-row md:items-center md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--cta-bg)] xl:min-h-[81.913dvh]"
-      style={data.backgroundImageAlt ? undefined : ({ "--cta-bg": `url('${data.backgroundImage}')` } as CSSProperties)}
+      className={`relative flex w-full flex-col overflow-hidden rounded-2xl bg-white md:min-h-[60dvh] md:flex-row md:items-center md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--cta-bg)] xl:min-h-[81.913dvh]${darkModeDesktopOnly ? " md:bg-[color:var(--cta-tone)]" : ""}`}
+      style={{
+        ...(data.backgroundImageAlt ? {} : { "--cta-bg": `url('${data.backgroundImage}')` }),
+        ...(darkModeDesktopOnly ? { "--cta-tone": darkTone } : {}), // behind the photo, so the light text is readable while it loads
+      } as CSSProperties}
     >
       {/* Phones: the mobile photo as its own block at the top, cropped to fit, fading into the white text area below */}
       <div className="relative w-full overflow-hidden rounded-t-2xl md:hidden" style={mobileImageHeight ? { height: `${mobileImageHeight}px` } : { aspectRatio: mobileImageRatio, ...(mobileImageMaxHeight ? { maxHeight: `${mobileImageMaxHeight}px` } : {}) }}>
@@ -110,7 +117,25 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
         />
       )}
       {/* White behind the text, fading to transparent on the right (desktop) */}
-      {!hideOverlay && (
+      {!hideOverlay && darkModeDesktopOnly && (
+        <>
+          {/* Tablets: reaches further right, as the text takes up more of the width */}
+          {!data.tabletImage && (
+            <div
+              aria-hidden="true"
+              className={`absolute inset-0 hidden md:block xl:hidden${hideCls}`}
+              style={{ backgroundImage: `linear-gradient(90deg, ${darkTone} 0%, ${darkTone} 45%, ${darkTone}b3 65%, ${darkTone}00 92%)` }}
+            />
+          )}
+          {/* From 1280px: ends sooner, so the subject at the right stays clear */}
+          <div
+            aria-hidden="true"
+            className={`absolute inset-0 hidden xl:block${hideOverlay3xl ? " 3xl:hidden" : ""}${hideCls}`}
+            style={{ backgroundImage: `linear-gradient(90deg, ${darkTone} 0%, ${darkTone} 36%, ${darkTone}d9 47%, ${darkTone}00 66%)` }}
+          />
+        </>
+      )}
+      {!hideOverlay && !darkModeDesktopOnly && (
         <div className={`hidden ${data.tabletImage ? "xl:block" : "md:block"} ${hideOverlay3xl ? "3xl:hidden " : ""}absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent${lightOverlay ? " xl:from-36% xl:via-white/60 xl:via-50% xl:to-68%" : ""}${tabletOverlay ? " md:max-lg:from-60% md:max-lg:via-white/85 md:max-lg:via-76% md:max-lg:to-96% lg:max-xl:from-52% lg:max-xl:via-white/80 lg:max-xl:via-62% lg:max-xl:to-74%" : ""}${hideCls}`} />
       )}
       {hidePx > 0 && (
@@ -121,11 +146,11 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
         <div className="" >
           <div className={`${sectionspace} py-52 relative w-fit max-md:pt-2!`}>
             <div className="relative flex flex-col gap-6 2xl:gap-6">
-            <div>
+            <div className={darkModeDesktopOnly ? "darkstle-md" : undefined}>
               {data.tag && (
                 <SectionTag text={data.tag} />
               )}
-            <div className={`${data.tag ?'mt-4 md:mt-6.5':''}   `}>
+            <div className={`${data.tag ?'mt-4 md:mt-6.5':''}   ${darkModeDesktopOnly ? "headingstyle-md" : ""}`}>
               <HeadingTag
                 as="h2"
                 highlightLast={data.highlightLast}
@@ -134,7 +159,7 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
                 titlebrake="hidden " 
               />
             </div>
-             {data.description &&(<div><p className={`text-18 text-paragraph ${descclass} mt-4 2xl:mt-6`}>{data.description}</p></div>)}
+             {data.description &&(<div><p className={`text-18 text-paragraph ${darkModeDesktopOnly ? "md:!text-white" : ""} ${descclass} mt-4 2xl:mt-6`}>{data.description}</p></div>)}
             </div>
             {data?.points && data?.points.length > 0 &&(
             <div className={`grid grid-cols-1 w-fit gap-2 ${stackPoints ? "md:gap-3" : "md:grid-cols-[max-content_max-content] md:gap-6 xl:md:gap-x-[52px]"}${lightOverlay ? " md:max-xl:grid-cols-1! md:max-xl:gap-3!" : ""}`}>
@@ -145,7 +170,7 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
                       <path d="M0.75 2.75L2.75 4.75L6.75 0.75" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <p className="text-primary text-18">{item}</p>
+                  <p className={`text-primary text-18${darkModeDesktopOnly ? " md:!text-white" : ""}`}>{item}</p>
                 </div>
               ))}
             </div>

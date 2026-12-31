@@ -29,7 +29,8 @@ export default function CableRearrangement() {
         descstyle="max-w-[895px]"
         desktopOverlay
         bannerCtaBeforeDescription
-        bannerCtaClassName="!text-[24px] !leading-[36px] !tracking-[-0.03em] !py-0"
+        // Tablets and lg (768-1279px): 548px = 49ch at the 16px copy size (at this line's own 24px, 49ch would be 822px, over the photo)
+        bannerCtaClassName="!text-[24px] md:max-xl:max-w-[548px] !leading-[36px] !tracking-[-0.03em] !py-0"
         descriptionClassName="lg:!text-[18px] 3xl:!text-[18px] lg:!leading-[26px] 3xl:!leading-[26px] lg:!tracking-[0] 3xl:!tracking-[0]"
         mobileImageHeight={340}
       />

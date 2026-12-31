@@ -11,12 +11,12 @@ export const cloudengineS5735iHV2: LogitechProductData = {
   slug: "cloudengine-s5735i-h-v2",
   seo: { title: "Huawei CloudEngine S5735I-H-V2 in Dubai | Switches | GS IT", description: "CloudEngine S5735I-H-V2 from GS IT, a Huawei partner in Dubai. Fanless industrial switches for outdoor cabinets, plants and transport sites, -40°C to +75°C." },
   name: "Huawei CloudEngine S5735I-H-V2",
-  image: `${IMG}/access-switch.webp`,
+  image: `${IMG}/cloudengine-s5735i-h-v2.webp`,
   quals: swQuals,
   heroData: {
     crumbs: swCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/access-switch.webp`, alt: "Huawei CloudEngine S5735I-H-V2" },
+      { src: `${IMG}/cloudengine-s5735i-h-v2.webp`, alt: "Huawei CloudEngine S5735I-H-V2 industrial DIN rail switch" },
     ],
     badge: huaweiBadge,
     tag: "Huawei industrial switch",
@@ -114,6 +114,7 @@ export const cloudengineS5735iHV2: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -121,9 +122,9 @@ export const cloudengineS5735iHV2: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "CloudEngine S12700H", text: "4 or 8 slots · GE to 100GE", image: `${IMG}/campus-core-switches.webp`, href: swHref("cloudengine-s12700h") },
-      { title: "CloudEngine S16700", text: "14.4 Tbps per slot · M-LAG", image: `${IMG}/campus-core-switches.webp`, href: swHref("cloudengine-s16700") },
-      { title: "CloudEngine 8800", text: "Up to 400GE · VXLAN and BGP EVPN", image: `${IMG}/data-centre-switches.webp`, href: swHref("cloudengine-8800") },
+      { title: "CloudEngine S12700H", text: "4 or 8 slots · GE to 100GE", image: `${IMG}/cloudengine-s12700h-card.webp`, href: swHref("cloudengine-s12700h") },
+      { title: "CloudEngine S16700", text: "14.4 Tbps per slot · M-LAG", image: `${IMG}/cloudengine-s16700-card.webp`, href: swHref("cloudengine-s16700") },
+      { title: "CloudEngine 8800", text: "Up to 400GE · VXLAN and BGP EVPN", image: `${IMG}/cloudengine-8800-card.webp`, href: swHref("cloudengine-8800") },
     ],
   },
   enquiryTabs: swEnquiry({

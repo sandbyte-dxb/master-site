@@ -71,9 +71,10 @@ const hero: FeatureItem = {
     },
   ],
   points: [
-    { value: "Cat6+", desc: "solid copper per camera" },
-    { value: "30 min", desc: "UPS on recorder & PoE" },
-    { value: "2 ends", desc: "labeled on every run" },
+    { value: "14+ Years", desc: "of experience" },
+    { value: "Reliable", desc: "CCTV network connectivity" },
+    { value: "End-to-End", desc: "Installation and testing" },
+    { value: "Future-Ready", desc: "CCTV infrastructure" },
   ],
 };
 
@@ -567,7 +568,7 @@ const faq = {
     {
       question: "Should CCTV share the office network cabling?",
       answer:
-        "Each camera should have its own dedicated cable back to a CCTV switch or a separated part of the network. SIRA requires any connection between the security system and other networks to pass through a firewall, with its approval. Separate cabling keeps camera traffic and faults off the office network and simplifies the audit.",
+        "No. Each camera should have its own dedicated cable back to a CCTV switch. On SIRA-regulated sites, the security system needs its own separate connections. It can be linked to another network only for integration, through a firewall and with SIRA's prior written approval. Separate cabling also keeps camera traffic and faults off the office network and simplifies the audit.",
     },
     {
       question: "How much power do PTZ and infrared cameras need?",
