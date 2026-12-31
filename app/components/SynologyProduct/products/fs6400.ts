@@ -55,7 +55,7 @@ export const fs6400: SynologyProductData = {
   },
   capsData: {
     tag: "DSM Applications",
-    heading: "Limits Sized\n for Large Organisations",
+    heading: "Limits Sized\n for Large Organizations",
     highlightLast: 3,
     subhead: "Recommended figures show the scale the FS6400 can support across DSM services.",
     items: [
@@ -64,7 +64,7 @@ export const fs6400: SynologyProductData = {
       { value: "32", title: "Virtual machines", text: "Virtual DSM supports 32 instances as well." },
       { value: "65,536", title: "System snapshots", text: "A shared folder can keep 1,024." },
       { value: "256", title: "Internal volumes", text: "Btrfs and ext4 are both supported." },
-      { value: "485", title: "IP cameras at 1080p", text: "Paid licences cover cameras after two." },
+      { value: "485", title: "IP cameras at 1080p", text: "Paid licenses cover cameras after two." },
     ],
   },
   toolsData: {
@@ -182,10 +182,10 @@ export const fs6400: SynologyProductData = {
           title: "DSM Packages",
           rows: [
             { label: "Synology Drive", value: "20,500 users; 100,000,000 hosted files" },
-            { label: "Surveillance Station", value: "2 default licences; 485 channels at 1080p (H.264)" },
+            { label: "Surveillance Station", value: "2 default licenses; 485 channels at 1080p (H.264)" },
             { label: "Snapshot Replication", value: "1,024 per shared folder; 65,536 per system" },
             { label: "SAN Manager", value: "256 iSCSI targets; 512 LUNs" },
-            { label: "Virtual Machine Manager", value: "32 VM instances; 32 Virtual DSM (1 free licence)" },
+            { label: "Virtual Machine Manager", value: "32 VM instances; 32 Virtual DSM (1 free license)" },
             { label: "Synology Office", value: "16,200 users" },
             { label: "Synology Chat", value: "1,500 users" },
             { label: "MailPlus", value: "5 free accounts; 19,000 users" },
@@ -228,7 +228,7 @@ export const fs6400: SynologyProductData = {
       { question: "How much memory is installed?", answer: "32 GB comes pre-installed as two 16 GB modules. Sixteen slots allow up to 512 GB." },
       { question: "Is a 1 PB volume possible?", answer: "A 1 PB volume requires 64 GB of installed memory and applies to RAID 6 groups only." },
       { question: "Can Fibre Channel be added?", answer: "Compatible 16Gb HBAs from Marvell QLogic and HPE fit the PCIe slots." },
-      { question: "Who handles hardware faults?", answer: "Any fault covered by the 5-year warranty is resolved by GS IT together with Synology. An optional AMC also brings firmware updates and help with user queries, with a 10-minute remote response on critical faults." },
+      { question: "Who handles hardware faults?", answer: "Any fault covered by the 5-year warranty is resolved by GS IT together with Synology. An optional AMC also brings firmware updates and help with user queries, with a 0–10 minute remote response on all priorities." },
       { question: "What is in the package?", answer: "Along with the main unit, the package holds an accessory pack, a quick installation guide and two AC power cords." },
     ],
   },

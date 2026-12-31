@@ -28,12 +28,12 @@ export const sophosXgs_5580: SophosProductData = {
       },
       {
         src: "/assets/images/sophos/products/sophos-xgs-5580-front-view-with-labelled-ports.webp",
-        alt: "Sophos XGS 5580 front view with labelled ports",
+        alt: "Sophos XGS 5580 front view with labeled ports",
         thumb: "/assets/images/sophos/thumbs/sophos-xgs-5580-thumb-2.webp",
       },
       {
         src: "/assets/images/sophos/products/sophos-xgs-5580-rear-view-with-labelled-ports.webp",
-        alt: "Sophos XGS 5580 rear view with labelled ports",
+        alt: "Sophos XGS 5580 rear view with labeled ports",
         thumb: "/assets/images/sophos/thumbs/sophos-xgs-5580-thumb-3.webp",
       },
     ],

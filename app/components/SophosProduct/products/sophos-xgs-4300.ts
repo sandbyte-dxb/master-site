@@ -28,12 +28,12 @@ export const sophosXgs_4300: SophosProductData = {
       },
       {
         src: "/assets/images/sophos/products/sophos-xgs-4300-front-view-with-labelled-ports.webp",
-        alt: "Sophos XGS 4300 front view with labelled ports",
+        alt: "Sophos XGS 4300 front view with labeled ports",
         thumb: "/assets/images/sophos/thumbs/sophos-xgs-4300-thumb-2.webp",
       },
       {
         src: "/assets/images/sophos/products/sophos-xgs-4300-rear-view-with-labelled-ports.webp",
-        alt: "Sophos XGS 4300 rear view with labelled ports",
+        alt: "Sophos XGS 4300 rear view with labeled ports",
         thumb: "/assets/images/sophos/thumbs/sophos-xgs-4300-thumb-3.webp",
       },
     ],

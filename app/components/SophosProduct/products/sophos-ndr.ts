@@ -27,12 +27,12 @@ export const sophosNdr: SophosProductData = {
       },
       {
         src: "/assets/images/sophos/products/sophos-ndr-5500-front-view-with-labelled-ports.webp",
-        alt: "Sophos NDR 5500 front view with labelled ports",
+        alt: "Sophos NDR 5500 front view with labeled ports",
         thumb: "/assets/images/sophos/thumbs/sophos-ndr-thumb-2.webp",
       },
       {
         src: "/assets/images/sophos/products/sophos-ndr-5500-rear-view-with-labelled-parts.webp",
-        alt: "Sophos NDR 5500 rear view with labelled parts",
+        alt: "Sophos NDR 5500 rear view with labeled parts",
         thumb: "/assets/images/sophos/thumbs/sophos-ndr-thumb-3.webp",
       },
     ],

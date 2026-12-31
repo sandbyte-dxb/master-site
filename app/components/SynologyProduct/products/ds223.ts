@@ -71,7 +71,7 @@ export const ds223: SynologyProductData = {
     tag: "Backup & Recovery",
     heading: "Keep Copies Safe\n With Tools Included in DSM",
     highlightLast: 5,
-    subhead: "Several licence-free DSM tools help copy and restore data on the DS223.",
+    subhead: "Several license-free DSM tools help copy and restore data on the DS223.",
     items: [
       { title: "Hyper Backup", text: "Hyper Backup stores copies of selected folders and packages in several places, including C2 Storage." },
       { title: "Snapshot Replication", text: "Shared folder snapshots can be replicated onto another Synology unit for quick restores." },
@@ -166,7 +166,7 @@ export const ds223: SynologyProductData = {
           title: "DSM Packages",
           rows: [
             { label: "Synology Drive", value: "5 users; 100,000 hosted files" },
-            { label: "Surveillance Station", value: "2 default licences; 20 channels at 1080p" },
+            { label: "Surveillance Station", value: "2 default licenses; 20 channels at 1080p" },
             { label: "Snapshot Replication", value: "128 per shared folder; 1,024 per system" },
             { label: "SAN Manager", value: "2 iSCSI targets; 4 LUNs" },
             { label: "Synology Office", value: "5 users" },
@@ -208,11 +208,11 @@ export const ds223: SynologyProductData = {
       { question: "Which RAID levels does the DS223 support?", answer: "SHR, Basic, JBOD, RAID 0 and RAID 1 are available." },
       { question: "How much storage can one volume hold?", answer: "A single volume can reach 108 TB, though usable space depends on the drives and RAID setup." },
       { question: "How loud is it?", answer: "The DS223 measures 14.6 dB(A) at idle, tested with Synology SSDs installed." },
-      { question: "Can it record security cameras?", answer: "Yes. Surveillance Station supports up to 20 IP cameras at 1080p, and two licences are included." },
-      { question: "Does it work with cloud services?", answer: "Cloud Sync can synchronise files with Google Drive, Dropbox and Microsoft OneDrive." },
+      { question: "Can it record security cameras?", answer: "Yes. Surveillance Station supports up to 20 IP cameras at 1080p, and two licenses are included." },
+      { question: "Does it work with cloud services?", answer: "Cloud Sync can synchronize files with Google Drive, Dropbox and Microsoft OneDrive." },
       { question: "Which Synology drives work with it?", answer: "Synology HAT3300 and HAT5300 series hard drives are compatible, as are SAT5200 series SSDs." },
       { question: "Who handles warranty claims?", answer: "While the two-year Synology warranty runs, GS IT takes care of claims and replacements for you." },
-      { question: "Is there ongoing help?", answer: "Standard service covers licence and warranty tracking, reminders and renewals. The optional AMC adds firmware maintenance, help with user requests and fault fixing, plus a 10-minute remote reply time for critical problems." },
+      { question: "Is there ongoing help?", answer: "Standard service covers license and warranty tracking, reminders and renewals. The optional AMC adds firmware maintenance, help with user requests and fault fixing, plus a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

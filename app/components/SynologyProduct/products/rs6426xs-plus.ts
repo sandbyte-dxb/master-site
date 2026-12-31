@@ -72,7 +72,7 @@ export const rs6426xsPlus: SynologyProductData = {
     tag: "Virtualization & Backup",
     heading: "Hypervisor Ready\n With DSM Data Protection",
     highlightLast: 4,
-    subhead: "The RS6426xs+ is certified as storage for VMware, Microsoft, Citrix and OpenStack environments. DSM also covers backup and replication at no licence cost.",
+    subhead: "The RS6426xs+ is certified as storage for VMware, Microsoft, Citrix and OpenStack environments. DSM also covers backup and replication at no license cost.",
     items: [
       { title: "VMware vSphere", text: "ESXi 6.5, 6.7, 7.0 and 8.0 (up to U2)" },
       { title: "Microsoft Hyper-V", text: "Windows Server 2025 and Windows Server 2022" },
@@ -193,11 +193,11 @@ export const rs6426xsPlus: SynologyProductData = {
           title: "DSM Packages",
           rows: [
             { label: "Synology Drive", value: "5,900 users; 50,000,000 hosted files" },
-            { label: "Surveillance Station", value: "2 default licences; 285 channels at 1080p (H.265)" },
+            { label: "Surveillance Station", value: "2 default licenses; 285 channels at 1080p (H.265)" },
             { label: "Snapshot Replication", value: "1,024 per shared folder; 256 per LUN; 65,536 per system" },
             { label: "Replication Tasks", value: "128 for shared folders; 64 for LUNs; 128 per system" },
             { label: "SAN Manager", value: "256 iSCSI targets; 512 LUNs" },
-            { label: "Virtual Machine Manager", value: "16 VM instances; 16 Virtual DSM (1 free licence)" },
+            { label: "Virtual Machine Manager", value: "16 VM instances; 16 Virtual DSM (1 free license)" },
             { label: "Synology Office", value: "5,700 users" },
             { label: "Synology Chat", value: "500 users" },
             { label: "MailPlus", value: "5 free accounts; 6,800 users" },
@@ -246,7 +246,7 @@ export const rs6426xsPlus: SynologyProductData = {
       { question: "Which Fibre Channel adapters work with it?", answer: "QLogic QLE2690, QLE2692, QLE2670 and QLE2672 cards are supported." },
       { question: "How loud is the RS6426xs+?", answer: "Its noise level measures 42.2 dB(A), and the fans offer Full-Speed, Cool and Quiet modes." },
       { question: "How long is the Synology warranty?", answer: "Synology’s warranty lasts five years. During that time, GS IT manages claims and replacements with Synology." },
-      { question: "Does GS IT stay involved after installation?", answer: "Under standard service, GS IT records licence and warranty expiry, sends advance notice and completes renewals. You can also take an optional AMC for firmware maintenance, user support and fault handling, with critical tickets answered remotely within 10 minutes." },
+      { question: "Does GS IT stay involved after installation?", answer: "Under standard service, GS IT records license and warranty expiry, sends advance notice and completes renewals. You can also take an optional AMC for firmware maintenance, user support and fault handling, with a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {
