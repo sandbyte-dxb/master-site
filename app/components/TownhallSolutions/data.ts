@@ -580,7 +580,8 @@ export const ctaData: CtaData & { form: CallbackFormData } = {
     subtitle: "Let's discuss your townhall AV project",
     submitText: "Submit request",
     fields: [
-      { name: "name", label: "Name", type: "text", required: true, autoComplete: "name" },
+      { name: "name", label: "Name", type: "text", required: true, autoComplete: "name", half: true },
+      { name: "company", label: "Company", type: "text", required: true, autoComplete: "organization", half: true },
       { name: "email", label: "Work email", type: "email", required: true, autoComplete: "email", half: true },
       { name: "phone", label: "Phone number", type: "tel", required: true, autoComplete: "tel", half: true },
       {

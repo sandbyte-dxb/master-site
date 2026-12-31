@@ -209,11 +209,13 @@ export default function EnquiryTabs({
       else if (v && max && v > max)
         calendarErrs[f.name] = isMonth ? "Please choose this month or an earlier one." : "Please choose today or an earlier date.";
     }
-    const errs = {
-      ...validateContact(values, { phoneRequired: true }),
+    const errs: Partial<Record<string, string>> = {
+      ...validateContact(values, { phoneRequired: true, companyRequired: !data.personalContact }),
       ...validateNumberControls(form),
       ...calendarErrs,
     };
+    // A page with its own label for this field ("School or organization") names it in the message too
+    if (errs.company && data.companyLabel) errs.company = `Enter your ${data.companyLabel.toLowerCase()}.`;
     setErrors(errs);
     const firstInvalid = fields.find((field) => errs[field.name]) ?? CONTACT.find((field) => errs[field.name]);
     if (firstInvalid) {
@@ -662,7 +664,7 @@ export default function EnquiryTabs({
                 {CONTACT.filter((c) => !(data.personalContact && c.name === "company")).map((c) => (
                   <div key={c.name} className={`relative grid min-w-0 grid-cols-1 content-start gap-1.5 ${data.personalContact && c.name === "name" ? "sm:col-span-2" : ""}`}>
                     <label htmlFor={`${id}-${c.name}`} className={labelCls}>
-                      {data.personalContact && c.name === "email" ? "Email" : c.name === "company" ? (data.companyLabel ?? c.label) : c.label}{c.name !== "company" && <span className="text-[#c41a1a]" aria-hidden="true"> *</span>}
+                      {data.personalContact && c.name === "email" ? "Email" : c.name === "company" ? (data.companyLabel ?? c.label) : c.label}<span className="text-[#c41a1a]" aria-hidden="true"> *</span>
                     </label>
                     <input
                       ref={c.name === "name" ? nameRef : undefined}
@@ -671,7 +673,7 @@ export default function EnquiryTabs({
                       type={c.type}
                       autoComplete={c.autoComplete}
                       placeholder={"placeholder" in c ? c.placeholder : undefined}
-                      required={c.name !== "company"}
+                      required
                       value={values[c.name] ?? ""}
                       onInput={inputFilterFor(c.name, c.type)}
                       onChange={(e) => set(c.name, e.target.value)}

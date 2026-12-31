@@ -1,7 +1,7 @@
 "use client";
 
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import CustomButton from "@/app/components/common/CustomButton";
 import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/HeadingTag";
@@ -31,19 +31,11 @@ interface BannerProps {
 export default function Banner({ data }: BannerProps ) { 
    const [isMobile, setIsMobile] = useState(false);
 
-  const sourceRef = useRef<HTMLDivElement>(null);
-  const [height, setHeight] = useState(0);
-
   useEffect(() => {
     const check = () => setIsMobile(window.innerWidth < 768);
     check();
     window.addEventListener("resize", check);
     return () => window.removeEventListener("resize", check);
-  }, []);
-  useEffect(() => {
-    if (sourceRef.current) {
-      setHeight(sourceRef.current.offsetHeight);
-    }
   }, []);
 
   return (
@@ -52,12 +44,13 @@ export default function Banner({ data }: BannerProps ) {
     style={{
         backgroundImage: `url('${isMobile ? data.mobbanner : data.backgroundImage}')`,
       }}
-    > <div className="md:hidden absolute rounded-2xl bottom-[-1px]  w-full h-full bg-[linear-gradient(0deg,#F1F3F2_0%,rgba(248,249,249,0.9)_72.61%,rgba(255,255,255,0)_98.62%)]"
-      style={{ height: `${height}px` }}></div>
+    >
+      {/* Phone fade: starts below the clear part of the photo (208px top + 16px bottom padding, 1px overlap) */}
+      <div className="md:hidden absolute rounded-2xl top-[225px] bottom-[-1px] w-full bg-[linear-gradient(0deg,#F1F3F2_0%,rgba(248,249,249,0.9)_72.61%,rgba(255,255,255,0)_98.62%)]"></div>
            
       <div className="container">
         <div className="pt-[208px] md:pt-0 pb-4 md:pb-0 ">
-          <div className="pt-[95px]  md:pb-[82px]     xl:pt-[100px] xl:pb-[100px] 3xl:pt-[132px] 3xl:pb-[229px] relative"  ref={sourceRef}>
+          <div className="pt-[95px]  md:pb-[82px]     xl:pt-[100px] xl:pb-[100px] 3xl:pt-[132px] 3xl:pb-[229px] relative">
             <div className="relative">
               <SectionTag text={data.tag} />
             <div className="my-4 md:mb-6 md:mt-[26px]">

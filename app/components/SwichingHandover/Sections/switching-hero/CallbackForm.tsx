@@ -84,8 +84,9 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
           <FieldError id="cb-name-error" message={fieldErrors.name} floating />
         </Field>
 
-        <Field label={labels.company} htmlFor="cb-company">
-          <input id="cb-company" name="Company" type="text" className={inputClass} />
+        <Field label={labels.company} htmlFor="cb-company" required>
+          <input id="cb-company" name="Company" type="text" required aria-invalid={Boolean(fieldErrors.company)} aria-describedby="cb-company-error" onChange={() => { setFieldErrors((current) => ({ ...current, company: undefined })); setStatus("idle"); setErrorMessage(""); }} className={inputClass} />
+          <FieldError id="cb-company-error" message={fieldErrors.company} floating />
         </Field>
 
         <Field label={labels.email} htmlFor="cb-email" required>

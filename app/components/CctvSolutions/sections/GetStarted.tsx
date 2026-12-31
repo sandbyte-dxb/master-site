@@ -85,11 +85,10 @@ export default function GetStarted({ data, id }: { data: GetStartedData; id?: st
     }
   }
 
-  // Name, email and phone are required; company is optional, as on every site form
-  // (the "*" in the page data's company label is dropped). One field per row.
+  // Name, company, email and phone are required, as on every site form. One field per row.
   const fields = [
     { key: "name", name: "Name", type: "text", autoComplete: "name", label: labels.name, placeholder: labels.namePlaceholder, required: true },
-    { key: "company", name: "Company", type: "text", autoComplete: "organization", label: labels.company.replace(/\s*\*\s*$/, ""), placeholder: labels.companyPlaceholder, required: false },
+    { key: "company", name: "Company", type: "text", autoComplete: "organization", label: labels.company, placeholder: labels.companyPlaceholder, required: true },
     { key: "email", name: "EmailId", type: "email", autoComplete: "email", label: labels.email, placeholder: labels.emailPlaceholder, required: true },
     { key: "phone", name: "Phone", type: "tel", autoComplete: "tel", label: labels.phone, placeholder: labels.phonePlaceholder, required: true },
   ];

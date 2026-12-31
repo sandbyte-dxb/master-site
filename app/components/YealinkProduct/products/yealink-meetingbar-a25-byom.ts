@@ -14,9 +14,9 @@ export const meetingbarA25Byom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A25-BYOM" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg", alt: "Yealink MeetingBar A25-BYOM BYOM video bar" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-4.jpg", alt: "Yealink MeetingBar A25-BYOM BYOM video bar, view 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-3.jpg", alt: "Yealink MeetingBar A25-BYOM BYOM video bar, view 3" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg", alt: "Yealink MeetingBar A25-BYOM video bar" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-4.jpg", alt: "Yealink MeetingBar A25-BYOM video bar, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-3.jpg", alt: "Yealink MeetingBar A25-BYOM video bar, view 3" },
     ],
     tag: "BYOM video bar",
     heading: "Yealink MeetingBar A25-BYOM\n video bar for focus rooms",

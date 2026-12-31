@@ -18,7 +18,7 @@ import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
 import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
 import RequiredMark, { withoutStar } from "@/app/components/common/forms/RequiredMark";
-import { contactFieldForName, fieldErrorsFrom, type ContactField, type FormFieldErrors } from "@/app/lib/form-validation";
+import { contactFieldForName, fieldErrorsFrom, type FormFieldErrors } from "@/app/lib/form-validation";
 import type { FormKey } from "@/app/types/formSubmission";
 import { toTitleCase } from "@/app/components/common/titleCase";
 
@@ -63,7 +63,7 @@ export interface CallbackFormData {
   titleAs?: "h2" | "p"; // tag of the form title (default h2)
   subtitle?: string; // optional: no line under the title when left out
   submitText: string;
-  fields?: FormField[]; // defaults to name, email, phone, number of users
+  fields?: FormField[]; // defaults to name, company, email, phone, number of users
   userOptions?: string[]; // options for the default "Number of users" select
 }
 
@@ -112,7 +112,8 @@ interface ctaProps {
 const defaultUserOptions = ["1 - 10", "11 - 25", "26 - 50", "51 - 100", "100+"];
 
 const defaultFields = (userOptions = defaultUserOptions): FormField[] => [
-  { name: "name", label: "Name", type: "text", required: true, autoComplete: "name" },
+  { name: "name", label: "Name", type: "text", required: true, autoComplete: "name", half: true },
+  { name: "company", label: "Company", type: "text", required: true, autoComplete: "organization", half: true },
   { name: "email", label: "Work email", type: "email", required: true, autoComplete: "email", half: true },
   { name: "phone", label: "Phone number", type: "tel", required: true, autoComplete: "tel", half: true },
   {
@@ -196,7 +197,7 @@ export default function FooterCtaWithForm({
   const changeValue = (key: string, value: string) => {
     setValues((prev) => ({ ...prev, [key]: value }));
     const contactField = contactFieldForName(key);
-    if (contactField && contactField !== "company") {
+    if (contactField) {
       setFieldErrors((current) => ({ ...current, [contactField]: undefined }));
     }
     setSubmitMessage("");
@@ -217,7 +218,8 @@ export default function FooterCtaWithForm({
         name: values.name ?? "",
         email: values.email ?? "",
         phone: values.phone ?? "",
-        company: values.company ?? "",
+        // left out when the form has no Company field, so it is not asked for
+        ...(fields.some((field) => field.name === "company") && { company: values.company ?? "" }),
       };
       const answers = Object.entries(values)
         .filter(([key, value]) => !["name", "email", "phone", "company"].includes(key.toLowerCase()) && value !== "")
@@ -273,9 +275,10 @@ export default function FooterCtaWithForm({
                   const id = `cb-${field.name}`;
                   const value = values[field.name] ?? "";
                   const mappedField = contactFieldForName(field.name);
-                  const required = mappedField !== "company" && field.required;
+                  // Company is compulsory on every form that asks for it, whatever the page data says
+                  const required = mappedField === "company" || field.required;
                   const label = withoutStar(field.label);
-                  const errorField = mappedField && mappedField !== "company" ? mappedField as ContactField : null;
+                  const errorField = mappedField;
                   const errorId = `${id}-error`;
                   return (
                     <div key={field.name} className={`${field.half ? "" : "sm:col-span-2"} ${floatingErrors ? "relative" : ""}`}>
