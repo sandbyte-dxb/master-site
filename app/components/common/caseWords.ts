@@ -120,7 +120,7 @@ export const NAME_WORDS: string[] = [
 
   // Product names made of everyday words, kept as whole phrases only ("Plan Teams calling", "Get a Cyber Protect
   // Cloud proposal"); the single words stay ordinary
-  "Teams calling", "Teams Phone", "Cyber Protect Cloud", "Advanced Backup", "Power Automate", "Power Apps",
+  "Teams calling", "directly from Teams", "Teams Phone", "Cyber Protect Cloud", "Advanced Backup", "Power Automate", "Power Apps",
   "Microsoft Forms",
 ];
 

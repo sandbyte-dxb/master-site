@@ -19,12 +19,12 @@ export const netengineAr5710H: LogitechProductData = {
   slug: "netengine-ar5710-h",
   seo: { title: "Huawei NetEngine AR5710-H in Dubai | Routers | GS IT", description: "NetEngine AR5710-H from GS IT, a Huawei partner in Dubai. Hyper-converged branch gateways with high-speed WAN, 2.5GE LAN and LTE or 5G models." },
   name: "Huawei NetEngine AR5710-H",
-  image: `${IMG}/rack-router.webp`,
+  image: `${IMG}/netengine-ar5710-h.webp`,
   quals: rtQuals,
   heroData: {
     crumbs: rtCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/rack-router.webp`, alt: "Huawei NetEngine AR5710-H" },
+      { src: `${IMG}/netengine-ar5710-h.webp`, alt: "Huawei NetEngine AR5710-H series, two router models stacked" },
     ],
     badge: huaweiBadge,
     tag: "Huawei hyper-converged gateway",
@@ -143,6 +143,7 @@ export const netengineAr5710H: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -150,10 +151,10 @@ export const netengineAr5710H: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "NetEngine AR650 series", text: "Up to 2 Gbps with Boost · Fan-free", image: `${IMG}/desktop-router.webp`, href: rtHref("netengine-ar650") },
-      { title: "NetEngine AR5710-S", text: "10GE WAN · Wi-Fi 7 models", image: `${IMG}/desktop-router.webp`, href: rtHref("netengine-ar5710-s") },
-      { title: "NetEngine AR6100", text: "2 Gbps forwarding · 5G uplink", image: `${IMG}/rack-router.webp`, href: rtHref("netengine-ar6100") },
-      { title: "NetEngine AR6700", text: "Up to 13 Gbps · Controls 512 APs", image: `${IMG}/rack-router.webp`, href: rtHref("netengine-ar6700") },
+      { title: "NetEngine AR650 series", text: "Up to 2 Gbps with Boost · Fan-free", image: `${IMG}/netengine-ar650-card.webp`, href: rtHref("netengine-ar650") },
+      { title: "NetEngine AR5710-S", text: "10GE WAN · Wi-Fi 7 models", image: `${IMG}/netengine-ar5710-s-card.webp`, href: rtHref("netengine-ar5710-s") },
+      { title: "NetEngine AR6100", text: "2 Gbps forwarding · 5G uplink", image: `${IMG}/netengine-ar6100-card.webp`, href: rtHref("netengine-ar6100") },
+      { title: "NetEngine AR6700", text: "Up to 13 Gbps · Controls 512 APs", image: `${IMG}/netengine-ar6700-card.webp`, href: rtHref("netengine-ar6700") },
     ],
   },
   enquiryTabs: rtEnquiry({

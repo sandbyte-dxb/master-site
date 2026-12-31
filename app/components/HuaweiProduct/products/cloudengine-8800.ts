@@ -11,12 +11,12 @@ export const cloudengine8800: LogitechProductData = {
   slug: "cloudengine-8800",
   seo: { title: "Huawei CloudEngine 8800 in Dubai | Switches | GS IT", description: "CloudEngine 8800 from GS IT, a Huawei partner in Dubai. Data center switches for spine and aggregation, with ports from 10GE to 400GE." },
   name: "Huawei CloudEngine 8800",
-  image: `${IMG}/data-centre-switches.webp`,
+  image: `${IMG}/cloudengine-8800.webp`,
   quals: swQuals,
   heroData: {
     crumbs: swCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/data-centre-switches.webp`, alt: "Huawei CloudEngine 8800" },
+      { src: `${IMG}/cloudengine-8800.webp`, alt: "Huawei CloudEngine 8800 data center switch with two rows of ports" },
     ],
     badge: huaweiBadge,
     tag: "Huawei data center switch",
@@ -130,6 +130,7 @@ export const cloudengine8800: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -137,8 +138,8 @@ export const cloudengine8800: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "CloudEngine S16700", text: "14.4 Tbps per slot · M-LAG", image: `${IMG}/campus-core-switches.webp`, href: swHref("cloudengine-s16700") },
-      { title: "CloudEngine S5735I-H-V2", text: "DIN rail mount · -40°C to +75°C", image: `${IMG}/access-switch.webp`, href: swHref("cloudengine-s5735i-h-v2") },
+      { title: "CloudEngine S16700", text: "14.4 Tbps per slot · M-LAG", image: `${IMG}/cloudengine-s16700-card.webp`, href: swHref("cloudengine-s16700") },
+      { title: "CloudEngine S5735I-H-V2", text: "DIN rail mount · -40°C to +75°C", image: `${IMG}/cloudengine-s5735i-h-v2-card.webp`, href: swHref("cloudengine-s5735i-h-v2") },
     ],
   },
   enquiryTabs: swEnquiry({

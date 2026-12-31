@@ -11,12 +11,12 @@ export const airengine577321: LogitechProductData = {
   slug: "airengine-5773-21",
   seo: { title: "Huawei AirEngine 5773-21 in Dubai | Wireless | GS IT", description: "AirEngine 5773-21 from GS IT, a Huawei partner in Dubai. Dual-band Wi-Fi 7 access point for SME offices, clinics, shops and supermarkets, with BLE 5.4." },
   name: "Huawei AirEngine 5773-21",
-  image: `${IMG}/ap-square.webp`,
+  image: `${IMG}/airengine-5773-21.webp`,
   quals: wlQuals,
   heroData: {
     crumbs: wlCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/ap-square.webp`, alt: "Huawei AirEngine 5773-21" },
+      { src: `${IMG}/airengine-5773-21.webp`, alt: "Huawei AirEngine 5773-21 access point, front view" },
     ],
     badge: huaweiBadge,
     tag: "Huawei Wi-Fi 7 access point",
@@ -114,6 +114,7 @@ export const airengine577321: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -121,8 +122,8 @@ export const airengine577321: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "AirEngine 5773-21HW", text: "Wi-Fi 7 · 4 x GE wired ports", image: `${IMG}/ap-wallplate.webp`, href: wlHref("airengine-5773-21hw") },
-      { title: "AirEngine 5776-26", text: "6.45 Gbps · 1,200 users", image: `${IMG}/ap-round.webp`, href: wlHref("airengine-5776-26") },
+      { title: "AirEngine 5773-21HW", text: "Wi-Fi 7 · 4 x GE wired ports", image: `${IMG}/airengine-5773-21hw-card.webp`, href: wlHref("airengine-5773-21hw") },
+      { title: "AirEngine 5776-26", text: "6.45 Gbps · 1,200 users", image: `${IMG}/airengine-5776-26-card.webp`, href: wlHref("airengine-5776-26") },
     ],
   },
   enquiryTabs: wlEnquiry({

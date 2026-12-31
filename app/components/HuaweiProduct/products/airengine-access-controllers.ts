@@ -19,12 +19,12 @@ export const airengineAccessControllers: LogitechProductData = {
   slug: "airengine-access-controllers",
   seo: { title: "Huawei AirEngine access controllers in Dubai | GS IT", description: "AirEngine access controllers from GS IT, a Huawei partner in Dubai. Central control for large Wi-Fi networks: access point management, roaming and user policy." },
   name: "Huawei AirEngine access controllers",
-  image: `${IMG}/access-controller.webp`,
+  image: `${IMG}/airengine-access-controllers.webp`,
   quals: wlQuals,
   heroData: {
     crumbs: wlCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/access-controller.webp`, alt: "Huawei AirEngine access controllers" },
+      { src: `${IMG}/airengine-access-controllers.webp`, alt: "Huawei AirEngine 9700-M1 access controller with network ports" },
     ],
     badge: huaweiBadge,
     tag: "Huawei WLAN controllers",
@@ -145,6 +145,7 @@ export const airengineAccessControllers: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -152,8 +153,8 @@ export const airengineAccessControllers: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "AirEngine 8771-X1T", text: "18.67 Gbps · 12 spatial streams", image: `${IMG}/ap-square.webp`, href: wlHref("airengine-8771-x1t") },
-      { title: "AirEngine 5776I outdoor series", text: "Outdoor Wi-Fi 7 · Mesh backhaul", image: `${IMG}/ap-outdoor.webp`, href: wlHref("airengine-5776i-outdoor") },
+      { title: "AirEngine 8771-X1T", text: "18.67 Gbps · 12 spatial streams", image: `${IMG}/airengine-8771-x1t-card.webp`, href: wlHref("airengine-8771-x1t") },
+      { title: "AirEngine 5776I outdoor series", text: "Outdoor Wi-Fi 7 · Mesh backhaul", image: `${IMG}/airengine-5776i-outdoor-card.webp`, href: wlHref("airengine-5776i-outdoor") },
     ],
   },
   enquiryTabs: wlEnquiry({

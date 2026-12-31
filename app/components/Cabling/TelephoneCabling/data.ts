@@ -548,7 +548,7 @@ const faq = {
   },
   {
     question: "Who connects the operator line?",
-    answer: "The operator, Etisalat or du, brings its line to the handover point in the building or your comms room. We cable from that point: the operator box, the voice frame or router, and every extension beyond it. We coordinate dates with the operator so phones and internet go live together.",
+    answer: "The operator, e& or du, brings its line to the handover point in the building or your comms room. We cable from that point: the operator box, the voice frame or router, and every extension beyond it. We coordinate dates with the operator so phones and internet go live together.",
   },
   {
     question: "Can you cable a new office before the phone system is chosen?",

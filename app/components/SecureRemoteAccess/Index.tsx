@@ -31,8 +31,8 @@ const Index = () => {
       <StepsSection data={approach} />
       <WhySection data={why} />
       <ProviderCards data={platforms} />
-      <CyberEnquiry data={data} />
       <FaqBlock data={faq} />
+      <CyberEnquiry data={data} />
     </>
   );
 };

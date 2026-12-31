@@ -11,12 +11,12 @@ export const airengine8771X1t: LogitechProductData = {
   slug: "airengine-8771-x1t",
   seo: { title: "Huawei AirEngine 8771-X1T in Dubai | Wireless | GS IT", description: "AirEngine 8771-X1T from GS IT, a Huawei partner in Dubai. Flagship tri-band Wi-Fi 7 with 12 spatial streams and up to 18.67 Gbps, for the densest spaces." },
   name: "Huawei AirEngine 8771-X1T",
-  image: `${IMG}/ap-square.webp`,
+  image: `${IMG}/airengine-8771-x1t.webp`,
   quals: wlQuals,
   heroData: {
     crumbs: wlCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/ap-square.webp`, alt: "Huawei AirEngine 8771-X1T" },
+      { src: `${IMG}/airengine-8771-x1t.webp`, alt: "Huawei AirEngine 8771-X1T access point, front view" },
     ],
     badge: huaweiBadge,
     tag: "Huawei flagship Wi-Fi 7 access point",
@@ -116,6 +116,7 @@ export const airengine8771X1t: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -123,10 +124,10 @@ export const airengine8771X1t: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "AirEngine 5776-26", text: "6.45 Gbps · 1,200 users", image: `${IMG}/ap-round.webp`, href: wlHref("airengine-5776-26") },
-      { title: "AirEngine 6776-57T", text: "Tri-band with 6 GHz · 1,800 users", image: `${IMG}/ap-round.webp`, href: wlHref("airengine-6776-57t") },
-      { title: "AirEngine 5776I outdoor series", text: "Outdoor Wi-Fi 7 · Mesh backhaul", image: `${IMG}/ap-outdoor.webp`, href: wlHref("airengine-5776i-outdoor") },
-      { title: "AirEngine access controllers", text: "Central Wi-Fi control · Four models", image: `${IMG}/access-controller.webp`, href: wlHref("airengine-access-controllers") },
+      { title: "AirEngine 5776-26", text: "6.45 Gbps · 1,200 users", image: `${IMG}/airengine-5776-26-card.webp`, href: wlHref("airengine-5776-26") },
+      { title: "AirEngine 6776-57T", text: "Tri-band with 6 GHz · 1,800 users", image: `${IMG}/airengine-6776-57t-card.webp`, href: wlHref("airengine-6776-57t") },
+      { title: "AirEngine 5776I outdoor series", text: "Outdoor Wi-Fi 7 · Mesh backhaul", image: `${IMG}/airengine-5776i-outdoor-card.webp`, href: wlHref("airengine-5776i-outdoor") },
+      { title: "AirEngine access controllers", text: "Central Wi-Fi control · Four models", image: `${IMG}/airengine-access-controllers-card.webp`, href: wlHref("airengine-access-controllers") },
     ],
   },
   enquiryTabs: wlEnquiry({
