@@ -108,8 +108,8 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "3",
-        desc: "Tenant move \nscenarios covered",
+        value: "Multiple",
+        desc: "Scenarios handled",
       },
       {
         value: "1 license",

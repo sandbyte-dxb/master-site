@@ -20,7 +20,7 @@ const data = {
         hideUrl: true,
       },
       {
-        text: "contavt us page",
+        text: "Contact us",
         icon: "ArrowRight",
         bgButton: "bg-white",
         dark: false,

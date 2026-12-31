@@ -149,7 +149,7 @@ export const solutionsMenu = {
         {
           label: "Identity & Access",
           items: [
-            { label: "IAM & MFA", href: "/microsoft-entra" },
+            { label: "IAM & MFA", href: "/identity-and-access-management-solutions" },
             { label: "Privileged Access (PAM)" },
             { label: "Secure Remote Access (VPN / ZTNA)", href: "/fortinet-zero-trust-access" },
           ],

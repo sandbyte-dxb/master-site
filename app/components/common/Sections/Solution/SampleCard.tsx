@@ -12,8 +12,11 @@ const STATUS = {
 export default function SampleCard({ sample, className = "" }: { sample: Sample; className?: string }) {
   const s = sample;
   const split = !!(s.rows && s.bars); // rows on the left, bars on the right
+  // table.fitPhones: phones show the whole table, drawn as a grid, with no sideways scroll
+  const fit = !!s.table?.fitPhones;
+  const fitCell = fit ? "max-md:border-r max-md:border-[#dce3ee] max-md:last:border-r-0 max-md:px-1.5 max-[359px]:px-1 max-md:py-2.5 max-md:align-middle max-md:leading-[1.4]" : "";
   return (
-    <figure className={`m-0 rounded-2xl border border-[#e8ecf4] bg-[#f8f9fd] p-5 lg:p-7 ${className}`}>
+    <figure className={`m-0 rounded-2xl border border-[#e8ecf4] bg-[#f8f9fd] ${fit ? "p-3 md:p-5" : "p-5"} lg:p-7 ${className}`}>
       <figcaption className="flex flex-wrap items-baseline justify-between gap-2">
         <b className="text-[19px] font-medium tracking-[-0.02em] text-primary">{s.title}</b>
         {s.label && <span className="text-[13px] text-[#6d6d6d]">{s.label}</span>}
@@ -81,11 +84,11 @@ export default function SampleCard({ sample, className = "" }: { sample: Sample;
 
             {s.table && (
               <div className="overflow-x-auto rounded-xl border border-[#e3e8f0] bg-white">
-                <table className="w-full min-w-[460px] border-collapse text-left text-[14px]">
+                <table className={`w-full border-collapse text-left ${fit ? "text-[10.5px] min-[360px]:text-[11px] min-[390px]:text-[12px] md:min-w-[460px] md:text-[14px]" : "min-w-[460px] text-[14px]"}`}>
                   <thead>
                     <tr>
                       {[...s.table.columns].map((c) => (
-                        <th key={c} scope="col" className="border-b border-[#e3e8f0] px-4 py-2.5 font-normal text-[#6d6d6d]">
+                        <th key={c} scope="col" className={`border-b border-[#e3e8f0] px-4 py-2.5 font-normal text-[#6d6d6d] ${fit ? "max-md:bg-[#eaf1fd] max-md:font-medium max-md:text-primary" : ""} ${fitCell}`}>
                           {c}
                         </th>
                       ))}
@@ -93,9 +96,9 @@ export default function SampleCard({ sample, className = "" }: { sample: Sample;
                   </thead>
                   <tbody>
                     {s.table.rows.map((r, i) => (
-                      <tr key={i} className="border-b border-[#eef1f6] last:border-0">
+                      <tr key={i} className={`border-b border-[#eef1f6] last:border-0 ${fit ? "max-md:border-[#dce3ee]" : ""}`}>
                         {r.cells.map((c, j) => (
-                          <td key={j} className="px-4 py-3 text-[#111]">
+                          <td key={j} className={`px-4 py-3 text-[#111] ${fitCell}`}>
                             {typeof c === "string" ? (
                               c
                             ) : (
@@ -106,8 +109,8 @@ export default function SampleCard({ sample, className = "" }: { sample: Sample;
                             )}
                           </td>
                         ))}
-                        <td className="px-4 py-3">
-                          <span className={`whitespace-nowrap rounded-full px-2.5 py-0.5 text-[12.5px] font-medium ${STATUS[r.status.tone]}`}>{r.status.text}</span>
+                        <td className={`px-4 py-3 ${fitCell}`}>
+                          <span className={`rounded-full px-2.5 py-0.5 text-[12.5px] font-medium ${fit ? "max-md:inline-block max-md:rounded-lg max-md:px-1.5 max-[359px]:px-1 max-md:text-[length:inherit] md:whitespace-nowrap" : "whitespace-nowrap"} ${STATUS[r.status.tone]}`}>{r.status.text}</span>
                         </td>
                       </tr>
                     ))}

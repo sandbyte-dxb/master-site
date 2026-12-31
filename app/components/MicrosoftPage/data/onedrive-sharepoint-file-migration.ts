@@ -101,7 +101,7 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "6",
+        value: "Multiple ",
         desc: "source types supported"
       },
       {

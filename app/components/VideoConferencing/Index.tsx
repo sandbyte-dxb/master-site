@@ -44,6 +44,9 @@ const Index = () => {
         contentWidthLg="60"
         contentWidth3xl="60"
         hideOverlayFrom={1300}
+        mobileImageHeight={340}
+        // keeps the wall screen and both people in view: crops the ceiling and the floor
+        mobileImagePosition="center min(0px, max(-24vw, calc(380px - 125vw)))"
         contentClass="md:w-[65%]"
         classpointdes="lg:max-w-[200px] 2xl:max-w-[238px]"
         padding={
