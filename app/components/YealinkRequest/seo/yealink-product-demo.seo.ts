@@ -16,6 +16,6 @@ export async function yealinkDemoMetadata(): Promise<Metadata> {
     title: TITLE,
     description: DESCRIPTION,
     alternates: { canonical: canonicalUrl(PATH) },
-    ...(await shareTags(PATH, TITLE, DESCRIPTION, { src: bannerData.mobbanner, alt: bannerData.mobbannerAlt })),
+    ...(await shareTags(PATH, TITLE, DESCRIPTION, { src: bannerData.mobbanner, alt: bannerData.backgroundImageAlt })),
   };
 }

@@ -14,11 +14,9 @@ export const bannerData = {
   highlightLast: 3,
   description:
     "One partner. Every Yealink space. GS IT is a Yealink Gold Video Conferencing Partner bringing video rooms and desk calling together for organizations across the UAE, with one team that owns the result long after go-live.",
-  // The two banners are different photos, so each has its own alt; the share image uses the mobile one
-  backgroundImage: `${IMG}/banner.jpeg`,
-  backgroundImageAlt: "Yealink video desk phone on an office desk",
-  mobbanner: `${IMG}/banner.webp`,
-  mobbannerAlt: "Meeting room with a Yealink display, camera and touch console",
+  backgroundImage: `${IMG}/yealink-partner-hero.jpg`, // 1856×757, designer export
+  backgroundImageAlt: "People around a meeting table on a video call shown on a wall-mounted screen",
+  mobbanner: `${IMG}/yealink-partner-hero-mobile.jpg`, // 868×757 (390×340 shape), cut around the screen and the table
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -267,17 +265,21 @@ export const faqHeaderData = {
   ],
 };
 
+// Common photo CTA (FooterCta), as on /logitech-partner-dubai: the next steps are its points
 export const ctaData = {
+  backgroundImage: `${IMG}/yealink-partner-cta.jpg`, // 1856×765, designer export
+  backgroundImageAlt: "Colleagues in a meeting with green tracking frames around their faces",
+  mobbanner: `${IMG}/yealink-partner-cta-mobile.jpg`, // 877×765 (390×340 shape), cut around the three colleagues
   tag: "Get started",
   heading: "Find the Right Yealink\nSolution for Your Space",
   highlightLast: 4,
-  image: `${IMG}/cta.jpg`,
-  steps: [
+  points: [
     "Tell us how many rooms you have and how they are used.",
     "We bring a working system and demo it on your Teams or Zoom account.",
     "You receive a per-room proposal, and no hardware is supplied until you approve it.",
   ],
-  button: { text: "Book demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: DEMO_URL },
+  cta: "Book demo",
+  ctaHref: DEMO_URL,
 };
 
 export const footNote = "Yealink is a trademark of Yealink Network Technology Co., Ltd. Microsoft Teams and Zoom are trademarks of their respective owners.";
