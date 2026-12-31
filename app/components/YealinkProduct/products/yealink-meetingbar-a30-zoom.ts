@@ -15,10 +15,10 @@ export const meetingbarA30Zoom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A30" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-zoom/gallery-1.png", alt: "Yealink MeetingBar A30, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-2.png", alt: "Yealink MeetingBar A30, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-zoom/gallery-3.png", alt: "Yealink MeetingBar A30, image 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-4.png", alt: "Yealink MeetingBar A30, image 4" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-zoom/gallery-1.png", alt: "Yealink MeetingBar A30 Zoom Rooms appliance" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-2.png", alt: "Yealink MeetingBar A30 Zoom Rooms appliance, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-zoom/gallery-3.png", alt: "Yealink MeetingBar A30 Zoom Rooms appliance, view 3" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-4.png", alt: "Yealink MeetingBar A30 Zoom Rooms appliance, view 4" },
     ],
     tag: "Zoom Rooms appliance",
     heading: "Yealink MeetingBar A30\n for Zoom Rooms",

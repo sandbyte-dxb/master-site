@@ -14,10 +14,10 @@ export const meetingbarA50Zoom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A50" }],
     gallery: [
-      { src: "/assets/images/yealink/meetingbar-a50.png", alt: "Yealink MeetingBar A50, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a50/gallery-2.png", alt: "Yealink MeetingBar A50, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a50/gallery-3.png", alt: "Yealink MeetingBar A50, image 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a50/gallery-4.png", alt: "Yealink MeetingBar A50, image 4" },
+      { src: "/assets/images/yealink/meetingbar-a50.png", alt: "Yealink MeetingBar A50 Zoom Rooms appliance" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a50/gallery-2.png", alt: "Yealink MeetingBar A50 Zoom Rooms appliance, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a50/gallery-3.png", alt: "Yealink MeetingBar A50 Zoom Rooms appliance, view 3" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a50/gallery-4.png", alt: "Yealink MeetingBar A50 Zoom Rooms appliance, view 4" },
     ],
     tag: "Zoom Rooms appliance",
     heading: "Yealink MeetingBar A50\n for Zoom Rooms",

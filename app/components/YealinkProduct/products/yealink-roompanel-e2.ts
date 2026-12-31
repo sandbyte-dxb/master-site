@@ -17,7 +17,7 @@ export const roompanelE2: YealinkProductData = {
   phoneListing: { disable: false, order: 10, series: "panel", features: ["poe"], tag: "Android 13", text: "8-inch booking panel with full RGB LED bars, NFC/RFID and Bluetooth for room sensors.", pills: ["8-inch", "PoE"], bestFor: "standard meeting rooms and huddles" },
   heroData: {
     crumbs: [...roomSchedulingCrumbs, { label: "RoomPanel E2" }],
-    gallery: [1, 2, 3, 4].map((n) => ({ src: `${IMG}/gallery-${n}.webp`, alt: `Yealink RoomPanel E2, image ${n}` })),
+    gallery: [1, 2, 3, 4].map((n) => ({ src: `${IMG}/gallery-${n}.webp`, alt: n === 1 ? "Yealink RoomPanel E2 Room booking panel" : `Yealink RoomPanel E2 Room booking panel, view ${n}` })),
     tag: "Room booking panel",
     heading: "Yealink RoomPanel E2\n 8-inch meeting room booking panel",
     highlightLast: 5,

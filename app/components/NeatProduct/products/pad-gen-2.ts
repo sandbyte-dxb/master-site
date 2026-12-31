@@ -18,9 +18,9 @@ export const neatPadGen2: NeatProductData = {
       { label: "Neat Pad Gen 2" },
     ],
     gallery: [
-      { src: `${IMG}/neat-pad-gen-2-table.webp`, alt: "Neat Pad Gen 2, image 1" },
-      { src: `${IMG}/neat-pad-gen-2-wall.webp`, alt: "Neat Pad Gen 2, image 2" },
-      { src: `${IMG}/neat-pad-gen-2-room.webp`, alt: "Neat Pad Gen 2, image 3" },
+      { src: `${IMG}/neat-pad-gen-2-table.webp`, alt: "Neat Pad Gen 2 Meeting controller and scheduling display" },
+      { src: `${IMG}/neat-pad-gen-2-wall.webp`, alt: "Neat Pad Gen 2 Meeting controller and scheduling display, view 2" },
+      { src: `${IMG}/neat-pad-gen-2-room.webp`, alt: "Neat Pad Gen 2 Meeting controller and scheduling display, view 3" },
     ],
     tag: "Meeting controller and scheduling display",
     heading: "Neat Pad Gen 2\n meeting controller and room panel",

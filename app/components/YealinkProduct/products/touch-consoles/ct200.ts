@@ -16,10 +16,10 @@ export const ct200: YealinkProductData = {
   heroData: {
     crumbs: [...consoleCrumbs, { label: "CT200" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-ct200/gallery-1.webp", alt: "Yealink CT200, image 1" },
-      { src: "/assets/images/yealink/products/yealink-ct200/gallery-2.webp", alt: "Yealink CT200, image 2" },
-      { src: "/assets/images/yealink/products/yealink-ct200/gallery-3.webp", alt: "Yealink CT200, image 3" },
-      { src: "/assets/images/yealink/products/yealink-ct200/gallery-4.webp", alt: "Yealink CT200, image 4" },
+      { src: "/assets/images/yealink/products/yealink-ct200/gallery-1.webp", alt: "Yealink CT200 Room device navigator" },
+      { src: "/assets/images/yealink/products/yealink-ct200/gallery-2.webp", alt: "Yealink CT200 Room device navigator, view 2" },
+      { src: "/assets/images/yealink/products/yealink-ct200/gallery-3.webp", alt: "Yealink CT200 Room device navigator, view 3" },
+      { src: "/assets/images/yealink/products/yealink-ct200/gallery-4.webp", alt: "Yealink CT200 Room device navigator, view 4" },
     ],
     tag: "Room device navigator",
     heading: "Yealink CT200\n Room device navigator",

@@ -18,7 +18,7 @@ export const neatBoard50: NeatProductData = {
       { label: "Neat Board 50" },
     ],
     gallery: [
-      { src: `${IMG}/neat-board-50-front.webp`, alt: "Neat Board 50, image 1" },
+      { src: `${IMG}/neat-board-50-front.webp`, alt: "Neat Board 50 All-in-one board for small and medium rooms" },
     ],
     tag: "All-in-one board for small and medium rooms",
     heading: "Neat Board 50\n video board for small and medium rooms",

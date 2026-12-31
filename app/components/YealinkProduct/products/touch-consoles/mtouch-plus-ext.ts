@@ -15,10 +15,10 @@ export const mtouchPlusExt: YealinkProductData = {
   heroData: {
     crumbs: [...consoleCrumbs, { label: "MTouch Plus-EXT" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-1.webp", alt: "Yealink MTouch Plus-EXT, image 1" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-2.webp", alt: "Yealink MTouch Plus-EXT, image 2" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-3.webp", alt: "Yealink MTouch Plus-EXT, image 3" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-4.webp", alt: "Yealink MTouch Plus-EXT, image 4" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-1.webp", alt: "Yealink MTouch Plus-EXT Extension touch screen" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-2.webp", alt: "Yealink MTouch Plus-EXT Extension touch screen, view 2" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-3.webp", alt: "Yealink MTouch Plus-EXT Extension touch screen, view 3" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-4.webp", alt: "Yealink MTouch Plus-EXT Extension touch screen, view 4" },
     ],
     tag: "Extension touch screen",
     heading: "Yealink MTouch Plus-EXT\n Extension screen for MTouch Plus",

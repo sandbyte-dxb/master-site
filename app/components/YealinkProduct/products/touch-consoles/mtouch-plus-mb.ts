@@ -16,10 +16,10 @@ export const mtouchPlusMb: YealinkProductData = {
   heroData: {
     crumbs: [...consoleCrumbs, { label: "MTouch Plus-MB" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-1.webp", alt: "Yealink MTouch Plus-MB, image 1" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-2.webp", alt: "Yealink MTouch Plus-MB, image 2" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-3.webp", alt: "Yealink MTouch Plus-MB, image 3" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-4.webp", alt: "Yealink MTouch Plus-MB, image 4" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-1.webp", alt: "Yealink MTouch Plus-MB Touch console for MeetingBoard" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-2.webp", alt: "Yealink MTouch Plus-MB Touch console for MeetingBoard, view 2" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-3.webp", alt: "Yealink MTouch Plus-MB Touch console for MeetingBoard, view 3" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-4.webp", alt: "Yealink MTouch Plus-MB Touch console for MeetingBoard, view 4" },
     ],
     tag: "Touch console for MeetingBoard",
     heading: "Yealink MTouch Plus-MB\n Touch console for MeetingBoard",

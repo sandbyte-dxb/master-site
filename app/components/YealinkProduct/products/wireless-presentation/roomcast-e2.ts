@@ -15,9 +15,9 @@ export const roomcastE2: YealinkProductData = {
   heroData: {
     crumbs: [...presentationCrumbs, { label: "RoomCast E2" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-1.webp", alt: "Yealink RoomCast E2, image 1" },
-      { src: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-2.webp", alt: "Yealink RoomCast E2, image 2" },
-      { src: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-3.webp", alt: "Yealink RoomCast E2, image 3" },
+      { src: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-1.webp", alt: "Yealink RoomCast E2 Wireless presentation system" },
+      { src: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-2.webp", alt: "Yealink RoomCast E2 Wireless presentation system, view 2" },
+      { src: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-3.webp", alt: "Yealink RoomCast E2 Wireless presentation system, view 3" },
     ],
     tag: "Wireless presentation system",
     heading: "Yealink RoomCast E2\n Multi-user wireless presentation",

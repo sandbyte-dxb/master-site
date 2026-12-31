@@ -15,11 +15,11 @@ export const mvcs60: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MVC S60" }],
     gallery: [
-      { src: "/assets/images/yealink/mvc-s60.png", alt: "Yealink MVC S60, image 1" },
-      { src: "/assets/images/yealink/products/yealink-mvcs60/gallery-2.png", alt: "Yealink MVC S60, image 2" },
-      { src: "/assets/images/yealink/products/yealink-mvcs60/gallery-3.png", alt: "Yealink MVC S60, image 3" },
-      { src: "/assets/images/yealink/products/yealink-mvcs60/gallery-4.png", alt: "Yealink MVC S60, image 4" },
-      { src: "/assets/images/yealink/products/yealink-mvcs60/gallery-2.png", alt: "Yealink MVC S60, image 5" },
+      { src: "/assets/images/yealink/mvc-s60.png", alt: "Yealink MVC S60 Microsoft Teams Rooms on Windows" },
+      { src: "/assets/images/yealink/products/yealink-mvcs60/gallery-2.png", alt: "Yealink MVC S60 Microsoft Teams Rooms on Windows, view 2" },
+      { src: "/assets/images/yealink/products/yealink-mvcs60/gallery-3.png", alt: "Yealink MVC S60 Microsoft Teams Rooms on Windows, view 3" },
+      { src: "/assets/images/yealink/products/yealink-mvcs60/gallery-4.png", alt: "Yealink MVC S60 Microsoft Teams Rooms on Windows, view 4" },
+      { src: "/assets/images/yealink/products/yealink-mvcs60/gallery-2.png", alt: "Yealink MVC S60 Microsoft Teams Rooms on Windows, view 5" },
     ],
     tag: "Microsoft Teams Rooms on Windows",
     heading: "Yealink MVC S60\n Teams Rooms system with a 360° camera",

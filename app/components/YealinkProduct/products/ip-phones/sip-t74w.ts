@@ -14,9 +14,9 @@ export const sipT74w: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T74W" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", alt: "Yealink SIP-T74W, image 1" },
-      { src: "/assets/images/yealink/ip-phones/sip-t74w/gallery-2.webp", alt: "Yealink SIP-T74W, image 2" },
-      { src: "/assets/images/yealink/ip-phones/sip-t74w/gallery-3.webp", alt: "Yealink SIP-T74W, image 3" },
+      { src: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", alt: "Yealink SIP-T74W T7 series SIP phone" },
+      { src: "/assets/images/yealink/ip-phones/sip-t74w/gallery-2.webp", alt: "Yealink SIP-T74W T7 series SIP phone, view 2" },
+      { src: "/assets/images/yealink/ip-phones/sip-t74w/gallery-3.webp", alt: "Yealink SIP-T74W T7 series SIP phone, view 3" },
     ],
     tag: "T7 series SIP phone",
     heading: "Yealink SIP-T74W\n Multifunctional SIP phone",

@@ -14,10 +14,10 @@ export const sipT31w: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T31W" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t31w/gallery-1.webp", alt: "Yealink SIP-T31W, image 1" },
-      { src: "/assets/images/yealink/ip-phones/sip-t31w/gallery-2.webp", alt: "Yealink SIP-T31W, image 2" },
-      { src: "/assets/images/yealink/ip-phones/sip-t31w/gallery-3.webp", alt: "Yealink SIP-T31W, image 3" },
-      { src: "/assets/images/yealink/ip-phones/sip-t31w/gallery-4.webp", alt: "Yealink SIP-T31W, image 4" },
+      { src: "/assets/images/yealink/ip-phones/sip-t31w/gallery-1.webp", alt: "Yealink SIP-T31W Entry-level Wi-Fi IP phone" },
+      { src: "/assets/images/yealink/ip-phones/sip-t31w/gallery-2.webp", alt: "Yealink SIP-T31W Entry-level Wi-Fi IP phone, view 2" },
+      { src: "/assets/images/yealink/ip-phones/sip-t31w/gallery-3.webp", alt: "Yealink SIP-T31W Entry-level Wi-Fi IP phone, view 3" },
+      { src: "/assets/images/yealink/ip-phones/sip-t31w/gallery-4.webp", alt: "Yealink SIP-T31W Entry-level Wi-Fi IP phone, view 4" },
     ],
     tag: "Entry-level Wi-Fi IP phone",
     heading: "Yealink SIP-T31W\n Entry-level Wi-Fi IP phone",

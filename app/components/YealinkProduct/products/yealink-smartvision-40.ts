@@ -14,9 +14,9 @@ export const smartvision40: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "SmartVision 40" }],
     gallery: [
-      { src: "/assets/images/yealink/smartvision-40.png", alt: "Yealink SmartVision 40, image 1" },
-      { src: "/assets/images/yealink/products/yealink-smartvision-40/gallery-2.png", alt: "Yealink SmartVision 40, image 2" },
-      { src: "/assets/images/yealink/products/yealink-smartvision-40/gallery-3.png", alt: "Yealink SmartVision 40, image 3" },
+      { src: "/assets/images/yealink/smartvision-40.png", alt: "Yealink SmartVision 40 Intelligent all-in-one camera" },
+      { src: "/assets/images/yealink/products/yealink-smartvision-40/gallery-2.png", alt: "Yealink SmartVision 40 Intelligent all-in-one camera, view 2" },
+      { src: "/assets/images/yealink/products/yealink-smartvision-40/gallery-3.png", alt: "Yealink SmartVision 40 Intelligent all-in-one camera, view 3" },
     ],
     tag: "Intelligent all-in-one camera",
     heading: "Yealink SmartVision 40\n all-in-one AI camera bar",

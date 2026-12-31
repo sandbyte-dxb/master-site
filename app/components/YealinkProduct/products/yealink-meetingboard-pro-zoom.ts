@@ -14,10 +14,10 @@ export const meetingboardProZoom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBoard Pro" }],
     gallery: [
-      { src: "/assets/images/yealink/meetingboard-pro.png", alt: "Yealink MeetingBoard Pro, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-2.png", alt: "Yealink MeetingBoard Pro, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-3.png", alt: "Yealink MeetingBoard Pro, image 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-4.png", alt: "Yealink MeetingBoard Pro, image 4" },
+      { src: "/assets/images/yealink/meetingboard-pro.png", alt: "Yealink MeetingBoard Pro Zoom Rooms appliance" },
+      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-2.png", alt: "Yealink MeetingBoard Pro Zoom Rooms appliance, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-3.png", alt: "Yealink MeetingBoard Pro Zoom Rooms appliance, view 3" },
+      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-4.png", alt: "Yealink MeetingBoard Pro Zoom Rooms appliance, view 4" },
     ],
     tag: "Zoom Rooms appliance",
     heading: "Yealink MeetingBoard Pro\n for Zoom Rooms",

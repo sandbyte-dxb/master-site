@@ -17,10 +17,10 @@ export const sp96: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "SP96" }],
     gallery: [
-      { src: `${IMG}/gallery-1.webp`, alt: "Yealink SP96, image 1" },
-      { src: `${IMG}/gallery-2.webp`, alt: "Yealink SP96, image 2" },
-      { src: `${IMG}/gallery-3.webp`, alt: "Yealink SP96, image 3" },
-      { src: `${IMG}/gallery-4.webp`, alt: "Yealink SP96, image 4" },
+      { src: `${IMG}/gallery-1.webp`, alt: "Yealink SP96 Bluetooth speakerphone" },
+      { src: `${IMG}/gallery-2.webp`, alt: "Yealink SP96 Bluetooth speakerphone, view 2" },
+      { src: `${IMG}/gallery-3.webp`, alt: "Yealink SP96 Bluetooth speakerphone, view 3" },
+      { src: `${IMG}/gallery-4.webp`, alt: "Yealink SP96 Bluetooth speakerphone, view 4" },
     ],
     tag: "Bluetooth speakerphone",
     heading: "Yealink SP96\n Speakerphone for small meeting rooms",

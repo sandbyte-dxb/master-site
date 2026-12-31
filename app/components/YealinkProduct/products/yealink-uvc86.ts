@@ -14,11 +14,11 @@ export const uvc86: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "UVC86" }],
     gallery: [
-      { src: "/assets/images/yealink/uvc86.png", alt: "Yealink UVC86, image 1" },
-      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-2.png", alt: "Yealink UVC86, image 2" },
-      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-3.png", alt: "Yealink UVC86, image 3" },
-      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-4.png", alt: "Yealink UVC86, image 4" },
-      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-5.png", alt: "Yealink UVC86, image 5" },
+      { src: "/assets/images/yealink/uvc86.png", alt: "Yealink UVC86 4K dual-eye tracking camera" },
+      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-2.png", alt: "Yealink UVC86 4K dual-eye tracking camera, view 2" },
+      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-3.png", alt: "Yealink UVC86 4K dual-eye tracking camera, view 3" },
+      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-4.png", alt: "Yealink UVC86 4K dual-eye tracking camera, view 4" },
+      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-5.png", alt: "Yealink UVC86 4K dual-eye tracking camera, view 5" },
     ],
     tag: "4K dual-eye tracking camera",
     heading: "Yealink UVC86\n 4K dual-eye tracking camera",

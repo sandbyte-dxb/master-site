@@ -17,10 +17,10 @@ export const sp92: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "SP92" }],
     gallery: [
-      { src: `${IMG}/gallery-1.webp`, alt: "Yealink SP92, image 1" },
-      { src: `${IMG}/gallery-2.webp`, alt: "Yealink SP92, image 2" },
-      { src: `${IMG}/gallery-3.webp`, alt: "Yealink SP92, image 3" },
-      { src: `${IMG}/gallery-4.webp`, alt: "Yealink SP92, image 4" },
+      { src: `${IMG}/gallery-1.webp`, alt: "Yealink SP92 Bluetooth speakerphone" },
+      { src: `${IMG}/gallery-2.webp`, alt: "Yealink SP92 Bluetooth speakerphone, view 2" },
+      { src: `${IMG}/gallery-3.webp`, alt: "Yealink SP92 Bluetooth speakerphone, view 3" },
+      { src: `${IMG}/gallery-4.webp`, alt: "Yealink SP92 Bluetooth speakerphone, view 4" },
     ],
     tag: "Bluetooth speakerphone",
     heading: "Yealink SP92\n Portable speakerphone for desks and huddles",

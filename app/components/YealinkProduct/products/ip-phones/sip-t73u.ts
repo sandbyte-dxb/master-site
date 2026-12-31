@@ -14,8 +14,8 @@ export const sipT73u: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T73U" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t73u/gallery-1.webp", alt: "Yealink SIP-T73U, image 1" },
-      { src: "/assets/images/yealink/ip-phones/sip-t73u/gallery-2.webp", alt: "Yealink SIP-T73U, image 2" },
+      { src: "/assets/images/yealink/ip-phones/sip-t73u/gallery-1.webp", alt: "Yealink SIP-T73U T7 series SIP phone" },
+      { src: "/assets/images/yealink/ip-phones/sip-t73u/gallery-2.webp", alt: "Yealink SIP-T73U T7 series SIP phone, view 2" },
     ],
     tag: "T7 series SIP phone",
     heading: "Yealink SIP-T73U\n All-in-one business phone",

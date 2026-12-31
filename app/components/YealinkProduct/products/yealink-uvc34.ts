@@ -14,9 +14,9 @@ export const uvc34: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "UVC34" }],
     gallery: [
-      { src: "/assets/images/yealink/uvc34.png", alt: "Yealink UVC34, image 1" },
-      { src: "/assets/images/yealink/products/yealink-uvc34/gallery-2.png", alt: "Yealink UVC34, image 2" },
-      { src: "/assets/images/yealink/products/yealink-uvc34/gallery-3.png", alt: "Yealink UVC34, image 3" },
+      { src: "/assets/images/yealink/uvc34.png", alt: "Yealink UVC34 All-in-one USB video bar" },
+      { src: "/assets/images/yealink/products/yealink-uvc34/gallery-2.png", alt: "Yealink UVC34 All-in-one USB video bar, view 2" },
+      { src: "/assets/images/yealink/products/yealink-uvc34/gallery-3.png", alt: "Yealink UVC34 All-in-one USB video bar, view 3" },
     ],
     tag: "All-in-one USB video bar",
     heading: "Yealink UVC34\n USB video bar for huddle rooms",

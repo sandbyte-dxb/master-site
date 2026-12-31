@@ -14,10 +14,10 @@ export const uvc40E2: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "UVC40 E2" }],
     gallery: [
-      { src: "/assets/images/yealink/uvc40-e2.png", alt: "Yealink UVC40 E2, image 1" },
-      { src: "/assets/images/yealink/products/yealink-uvc40-e2/gallery-2.png", alt: "Yealink UVC40 E2, image 2" },
-      { src: "/assets/images/yealink/products/yealink-uvc40-e2/gallery-3.png", alt: "Yealink UVC40 E2, image 3" },
-      { src: "/assets/images/yealink/products/yealink-uvc40-e2/gallery-4.png", alt: "Yealink UVC40 E2, image 4" },
+      { src: "/assets/images/yealink/uvc40-e2.png", alt: "Yealink UVC40 E2 All-in-one USB video bar" },
+      { src: "/assets/images/yealink/products/yealink-uvc40-e2/gallery-2.png", alt: "Yealink UVC40 E2 All-in-one USB video bar, view 2" },
+      { src: "/assets/images/yealink/products/yealink-uvc40-e2/gallery-3.png", alt: "Yealink UVC40 E2 All-in-one USB video bar, view 3" },
+      { src: "/assets/images/yealink/products/yealink-uvc40-e2/gallery-4.png", alt: "Yealink UVC40 E2 All-in-one USB video bar, view 4" },
     ],
     tag: "All-in-one USB video bar",
     heading: "Yealink UVC40 E2\n USB video bar for small rooms",

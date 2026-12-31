@@ -16,7 +16,7 @@ export const uvc85Byod: YealinkProductData = {
 
   heroData: {
     crumbs: [...storeCrumbs, { label: "UVC85-BYOD" }],
-    gallery: [1, 2, 3, 4].map((n) => ({ src: `${IMG}/gallery-${n}.png`, alt: `Yealink UVC85-BYOD, image ${n}` })),
+    gallery: [1, 2, 3, 4].map((n) => ({ src: `${IMG}/gallery-${n}.png`, alt: n === 1 ? "Yealink UVC85-BYOD Premium BYOD meeting kit" : `Yealink UVC85-BYOD Premium BYOD meeting kit, view ${n}` })),
     tag: "Premium BYOD meeting kit",
     heading: "Yealink UVC85-BYOD\n BYOD kit for medium and large rooms",
     highlightLast: 6,

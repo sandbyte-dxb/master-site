@@ -14,10 +14,10 @@ export const bh74: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "BH74" }],
     gallery: [
-      { src: "/assets/images/yealink/headsets/bh74/gallery-1.webp", alt: "Yealink BH74, image 1" },
-      { src: "/assets/images/yealink/headsets/bh74/gallery-2.webp", alt: "Yealink BH74, image 2" },
-      { src: "/assets/images/yealink/headsets/bh74/gallery-3.webp", alt: "Yealink BH74, image 3" },
-      { src: "/assets/images/yealink/headsets/bh74/gallery-4.webp", alt: "Yealink BH74, image 4" },
+      { src: "/assets/images/yealink/headsets/bh74/gallery-1.webp", alt: "Yealink BH74 Bluetooth headset with hybrid ANC" },
+      { src: "/assets/images/yealink/headsets/bh74/gallery-2.webp", alt: "Yealink BH74 Bluetooth headset with hybrid ANC, view 2" },
+      { src: "/assets/images/yealink/headsets/bh74/gallery-3.webp", alt: "Yealink BH74 Bluetooth headset with hybrid ANC, view 3" },
+      { src: "/assets/images/yealink/headsets/bh74/gallery-4.webp", alt: "Yealink BH74 Bluetooth headset with hybrid ANC, view 4" },
     ],
     tag: "Bluetooth headset with hybrid ANC",
     heading: "Yealink BH74\n Bluetooth headset with hybrid ANC",
