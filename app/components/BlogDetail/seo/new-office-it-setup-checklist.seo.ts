@@ -9,7 +9,7 @@ export const newOfficeItSetupChecklistSeo: BlogPostSeo = {
   "path": "/blogs/new-office-it-setup-checklist",
   "headline": "New Office IT Setup Checklist for Dubai Businesses",
   "schemaDescription": "A phased new office IT setup checklist for Dubai: who owns each dependency, from fit-out and internet lead times to commissioning, handover and day-one support.",
-  "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
   "articleSection": "Managed IT"
 };

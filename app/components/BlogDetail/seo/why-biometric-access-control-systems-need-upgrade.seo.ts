@@ -9,7 +9,7 @@ export const whyBiometricAccessControlSystemsNeedUpgradeSeo: BlogPostSeo = {
   "path": "/blogs/why-biometric-access-control-systems-need-upgrade",
   "headline": "When to Upgrade Biometric Access Control in 2027",
   "schemaDescription": "Upgrade triggers for biometric access control, credential alternatives such as mobile and card, fallback planning and biometric data handling under UAE law.",
-  "datePublished": "2026-12-11",
+  "datePublished": "2026-09-29",
   "dateModified": "2026-12-29",
   "articleSection": "ELV & Surveillance"
 };

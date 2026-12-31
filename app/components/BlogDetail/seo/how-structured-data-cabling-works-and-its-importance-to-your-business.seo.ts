@@ -9,7 +9,7 @@ export const howStructuredDataCablingWorksAndItsImportanceToYourBusinessSeo: Blo
   "path": "/blogs/how-structured-data-cabling-works-and-its-importance-to-your-business",
   "headline": "Structured Cabling Checklist for Office Fit-Outs",
   "schemaDescription": "A structured cabling checklist for IT and fit-out teams: floor plans, cable category, containment, labeling, testing and handover documentation.",
-  "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "datePublished": "2026-11-05",
+  "dateModified": "2026-11-05",
   "articleSection": "IT Infrastructure"
 };

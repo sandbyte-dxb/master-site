@@ -27,8 +27,6 @@ export const microsoftCspGracePeriodEndsWhatBusinessesShouldKnowBeforeRenewal: B
     "alt": "Colleagues working on a laptop beside floating Microsoft 365 app icons"
   },
   "dek": "Do not count on a free grace period after a Cloud Solution Provider (CSP) subscription expires. This checklist sets out what to decide at 90, 60 and 30 days before renewal.",
-  "date": "2026-12-29",
-  "readTime": "4 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

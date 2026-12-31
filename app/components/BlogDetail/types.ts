@@ -20,8 +20,6 @@ export interface BlogPostContent {
   card: BlogImage; // "Keep Reading" card photo
   listing: BlogImage; // card photo on the /blogs listing page
   dek: string; // summary under the heading
-  date: string; // ISO date the article was reviewed, e.g. "2026-12-11"
-  readTime: string; // e.g. "5 min"
   author: string;
   answer: { heading: string; html: string };
   leadNote?: string; // optional note box under the short answer (HTML)
@@ -43,7 +41,7 @@ export interface BlogPostSeo {
   path: string; // e.g. "/blogs/new-office-it-setup-checklist"
   headline: string; // BlogPosting schema
   schemaDescription: string;
-  datePublished: string;
+  datePublished: string; // ISO date, e.g. "2026-12-11"; the one date shown on the listing card and the article page
   dateModified: string;
   articleSection: string;
 }

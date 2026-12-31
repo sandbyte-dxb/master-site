@@ -9,7 +9,7 @@ export const passwordlessAuthenticationVsMfaInBusinessSecuritySeo: BlogPostSeo =
   "path": "/blogs/passwordless-authentication-vs-mfa-in-business-security",
   "headline": "Passkeys & Phishing-Resistant MFA for Microsoft 365",
   "schemaDescription": "How passkeys satisfy MFA in Microsoft Entra ID, what changes when Microsoft ends SMS and voice codes in 2027, and how to plan enrollment and recovery.",
-  "datePublished": "2026-12-11",
+  "datePublished": "2026-11-10",
   "dateModified": "2026-12-29",
   "articleSection": "Cybersecurity"
 };

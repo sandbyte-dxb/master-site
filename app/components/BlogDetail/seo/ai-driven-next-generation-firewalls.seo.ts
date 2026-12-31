@@ -9,7 +9,7 @@ export const aiDrivenNextGenerationFirewallsSeo: BlogPostSeo = {
   "path": "/blogs/ai-driven-next-generation-firewalls",
   "headline": "How to Choose a Next-Generation Firewall",
   "schemaDescription": "Choose a next-generation firewall on deployment model, real inspection throughput, subscriptions, support and lifecycle, and ask for evidence behind AI claims.",
-  "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-10-01",
   "articleSection": "Cybersecurity"
 };

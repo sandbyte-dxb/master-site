@@ -9,7 +9,7 @@ export const aiInVideoConferencing2027Seo: BlogPostSeo = {
   "path": "/blogs/ai-in-video-conferencing-2027",
   "headline": "AI in Video Conferencing in 2027: Which Features Help in Meeting Rooms",
   "schemaDescription": "Which AI meeting room features are worth paying for in 2027: intelligent framing, speaker recognition, AI notes and translation, what each needs and how to handle voice and face data.",
-  "datePublished": "2026-12-11",
+  "datePublished": "2026-09-15",
   "dateModified": "2026-12-11",
   "articleSection": "Audio Visual"
 };
