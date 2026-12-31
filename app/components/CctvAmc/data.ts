@@ -2,7 +2,7 @@ import { portfolioData } from "@/app/components/common/data";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import { contactData } from "@/app/components/common/data";
 import type { MaintenanceData, InclusionsData, PlansData, SiraTableData, VisitsData, ProblemsData, WhyData, PartnersData } from "./Sections/AmcSections";
-import type { QuoteData } from "./Sections/QuoteForm";
+import type { CallbackFormData, FeatureItem as FormCtaItem } from "@/app/components/common/Banner/FooterCtaWithForm";
 
 // CCTV AMC page (/cctv-amc-services-dubai), from the CCTV handoff (pages/cctv-amc-services-dubai.html)
 const IMG = "/assets/images/cctv-amc";
@@ -172,8 +172,8 @@ export const siraData: SiraTableData = {
     links: [
       {
         text: "Preventive Systems Manual",
-        // Same PDF as on the SIRA page (MANUAL in SiraCctv/data.ts)
-        href: "https://www.sira.gov.ae/assets/4768cdc/Administrative%20Resolution%20No.%2013%20of%202025%20Approving%20the%20Preventive%20System%20Manual_638911154861069357.pdf.aspx",
+        // Local copy of the SIRA PDF (Administrative Resolution No. 13 of 2025)
+        href: "/assets/documents/sira-preventive-systems-manual-2025.pdf",
       },
       { text: "See SIRA-approved CCTV", href: "/sira-approved-cctv-company-dubai" },
     ],
@@ -376,30 +376,44 @@ export const relatedLinks = {
   ],
 };
 
-// "Get a CCTV AMC or Repair Quote": copy and contacts on the left, form on the right, over the hero photo
-export const quoteData: QuoteData = {
+// "Get a CCTV AMC or Repair Quote": the common call-to-action with form (FooterCtaWithForm), over the CTA photo.
+// The field names "Service" and "Comment" are what the form dashboard reads for "cctv_amc_enquiry".
+export const quoteData: FormCtaItem & { form: CallbackFormData } = {
   tag: "Get a quote",
   heading: "Get a CCTV AMC\n or Repair Quote",
   highlightLast: 3,
-  text: "Need scheduled maintenance or help with a CCTV fault? Tell us how many sites and cameras you have and what needs attention. We'll review your system and send an itemized AMC proposal or repair quote.",
-  image: `${IMG}/cctv-amc-cta-banner.webp`,
-  mobileImage: `${IMG}/mob-cctv-amc-cta-banner.webp`,
-  mobileImageHeight: 340,
-  mobileImagePosition: "60% 0%",
-  contacts: [
-    { icon: "<path d=\"M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z\"/>", text: contactData.phone, href: contactData.phoneHref },
-    { icon: "<rect x=\"2.5\" y=\"5\" width=\"19\" height=\"14\" rx=\"2\"/><path d=\"M3 6.5l9 6.5 9-6.5\"/>", text: contactData.email, href: contactData.emailHref },
-  ],
+  description: "Need scheduled maintenance or help with a CCTV fault? Tell us how many sites and cameras you have and what needs attention. We'll review your system and send an itemized AMC proposal or repair quote.",
+  backgroundImage: `${IMG}/cctv-amc-cta-banner.webp`,
+  mobbanner: `${IMG}/mob-cctv-amc-cta-banner.webp`,
+  cta: contactData.phone,
+  ctaHref: contactData.phoneHref,
+  ctaIcon: "Phone",
+  secondaryCta: contactData.email,
+  secondaryCtaHref: contactData.emailHref,
+  secondaryCtaIcon: "Mail",
   form: {
     title: "Tell Us About Your System",
-    serviceLabel: "What do you need?",
-    servicePlaceholder: "Select a service",
-    services: ["Comprehensive CCTV AMC", "Non-comprehensive CCTV AMC", "CCTV repair", "One-time service or health check", "Not sure yet"],
-    messageLabel: "System details or fault",
-    messagePlaceholder: "Example: Three Dubai branches, 24 cameras. Two cameras at our warehouse have stopped recording.",
     submitText: "Submit request",
-    sendingText: "Sending…",
-    doneText: "Thanks. We have received your request and will be in touch shortly.",
-    errorText: `Sorry, your request did not send. Please try again, or call us on ${contactData.phone}.`,
+    fields: [
+      {
+        name: "Service",
+        label: "What do you need?",
+        type: "select",
+        required: true,
+        placeholder: "Select a service",
+        options: ["Comprehensive CCTV AMC", "Non-comprehensive CCTV AMC", "CCTV repair", "One-time service or health check", "Not sure yet"],
+      },
+      {
+        name: "Comment",
+        label: "System details or fault",
+        type: "textarea",
+        rows: 4,
+        placeholder: "Example: Three Dubai branches, 24 cameras. Two cameras at our warehouse have stopped recording.",
+      },
+      { name: "name", label: "Name", type: "text", required: true, placeholder: "Your name", autoComplete: "name", half: true },
+      { name: "company", label: "Company name", type: "text", placeholder: "Company name", autoComplete: "organization", half: true },
+      { name: "email", label: "Email", type: "email", required: true, placeholder: "name@company.com", autoComplete: "email", half: true },
+      { name: "phone", label: "Phone", type: "tel", required: true, placeholder: "+971", autoComplete: "tel", half: true },
+    ],
   },
 };

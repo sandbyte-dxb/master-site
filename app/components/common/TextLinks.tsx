@@ -14,7 +14,7 @@ export interface TextWithLinks {
 const linkCls = "text-primary underline underline-offset-[3px] hover:no-underline";
 const boldCls = "font-medium text-primary";
 
-// Renders text with the given phrases turned into links (external hrefs open in a new tab)
+// Renders text with the given phrases turned into links (external hrefs and PDF files open in a new tab)
 export function Linked({ value, className = linkCls, boldClassName = boldCls }: { value: TextWithLinks; className?: string; boldClassName?: string }) {
   const links = value.links?.filter((l) => value.text.includes(l.text));
   if (!links?.length) return <>{value.text}</>;
@@ -37,9 +37,9 @@ export function Linked({ value, className = linkCls, boldClassName = boldCls }: 
           {l.text}
         </HashButton>,
       );
-    } else if (/^(https?:|tel:|mailto:)/.test(l.href)) {
+    } else if (/^(https?:|tel:|mailto:)|\.pdf$/.test(l.href)) {
       out.push(
-        <a key={`l${i}`} href={l.href} {...(l.href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})} className={className}>
+        <a key={`l${i}`} href={l.href} {...(/^http|\.pdf$/.test(l.href) ? { target: "_blank", rel: "noopener" } : {})} className={className}>
           {l.text}
         </a>,
       );

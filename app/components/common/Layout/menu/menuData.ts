@@ -570,7 +570,7 @@ export const companyMenu = {
   subtitle: "Who we are and who we work with",
   links: [
     { label: "About us", href: "/about-us" },
-    { label: "Technology partners", href: "/technology-partners" },
+    { label: "Technology partners", partners: true },
     { label: "Careers", href: "/careers" },
     { label: "Blog", href: "/blogs" },
   ] as CompanyLink[],
@@ -631,7 +631,7 @@ export const partnersMenu = {
           { label: "Crestron", href: "/crestron-partner-dubai" },
           { label: "MAXHUB", href: "/maxhub-partner-dubai" },
           { label: "Clevertouch", href: "/clevertouch-partner-dubai" },
-          { label: "OneScreen" },
+           
           { label: "Absen", href: "/absen-partner-dubai" },
           { label: "Jabra", href: "/jabra-partner-dubai" },
           { label: "AVer", href: "/aver-partner-dubai" },
@@ -647,8 +647,8 @@ export const partnersMenu = {
           { label: "Bose Professional", href: "/bose-professional-partner-dubai" },
           { label: "JBL", href: "/jbl-partner-dubai" },
           { label: "QSC", href: "/qsc-partner-dubai" },
-          { label: "Shure" },
-          { label: "Sennheiser" },
+          { label: "Shure", href:"/shure-partner-dubai"},
+          { label: "Sennheiser", href:"/sennheiser-partner-dubai"},
           { label: "Yamaha Audio", href: "/yamaha-audio-partner-dubai" },
         ],
       },

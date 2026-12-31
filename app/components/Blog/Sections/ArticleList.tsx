@@ -1,10 +1,11 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Check, ChevronDown, Search } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
+import { useLenis } from "@/app/components/common/Layout/LenisProvider";
 import { Collapse } from "@/app/components/common/Layout/menu/MenuPanels";
 import { formatArticleDate, type BlogArticle, type BlogCategory } from "../data";
 
@@ -28,8 +29,15 @@ export default function ArticleList({ data, categories, articles }: ArticleListP
   const [query, setQuery] = useState("");
   const [filtersOpen, setFiltersOpen] = useState(true);
 
-  const toggle = (c: BlogCategory) =>
+  const listRef = useRef<HTMLDivElement>(null);
+  const { scrollTo } = useLenis();
+
+  // Ticking or clearing a service brings the list back to its first row. From 1024px it stops 112px down,
+  // level with the sticky sidebar (lg:top-28); below that the filters sit above the list.
+  const toggle = (c: BlogCategory) => {
     setSelected((prev) => (prev.includes(c) ? prev.filter((x) => x !== c) : [...prev, c]));
+    if (listRef.current) scrollTo(listRef.current, { offset: window.innerWidth >= 1024 ? -112 : -20 });
+  };
 
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -94,7 +102,7 @@ export default function ArticleList({ data, categories, articles }: ArticleListP
           </aside>
 
           {/* Search + cards */}
-          <div>
+          <div ref={listRef}>
             <label className="flex w-full items-center gap-2 rounded-lg border border-[#E5E5E5] px-3 py-2.5 xl:py-[13px] transition-colors focus-within:border-primary">
               <span className="sr-only">Search articles</span>
               <input
@@ -102,7 +110,7 @@ export default function ArticleList({ data, categories, articles }: ArticleListP
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder={data.searchPlaceholder}
-                className="w-full bg-transparent text-14 !leading-[1.2] tracking-[-3%] text-paragraph outline-none placeholder:text-[#625B53]"
+                className="w-full bg-transparent text-14 !leading-[1.2] tracking-[-3%] text-paragraph outline-none placeholder:text-[#625B53] [&::-webkit-search-cancel-button]:cursor-pointer"
               />
               <Search className="size-4 shrink-0 text-primary" strokeWidth={1.5} aria-hidden />
             </label>
