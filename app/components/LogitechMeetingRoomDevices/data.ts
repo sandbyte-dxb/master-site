@@ -13,9 +13,9 @@ export const bannerData = {
   highlightLast: 3,
   description:
     "GS IT provides end-to-end implementation for Logitech meeting spaces across the UAE. We match every huddle room to boardrooms with reliable hardware, fully configured to work with your preferred video platforms.",
-  backgroundImage: `${IMG}/banner-wide.webp`,
-  backgroundImageAlt: "Logitech video bar, display and touch controller in a small meeting room",
-  mobbanner: `${IMG}/mob-banner.webp`,
+  backgroundImage: `${IMG}/logitech-hero-v2.jpg`, // 1856×740, dark and white strip at the bottom trimmed
+  backgroundImageAlt: "Meeting room with a Logitech video bar under a wall display and a touch controller on a round table",
+  mobbanner: `${IMG}/logitech-hero-v2-mobile.jpg`, // 849×740 (390×340 shape), cut around the display, video bar and table; also the share image
   buttons: [
     { text: "Get a free consultation", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },
     { text: "View the range", icon: "", bgButton: "bg-white", dark: false, href: "#range", hideUrl: true },
@@ -271,17 +271,21 @@ export const faqHeaderData = {
   ],
 };
 
+// Closing CTA on the common photo CTA (FooterCta), text on the photo's empty left side; the steps show as stacked points
 export const ctaData = {
+  backgroundImage: `${IMG}/logitech-cta-v2.jpg`, // 1856×765, designer export
+  backgroundImageAlt: "Meeting room with a video bar under two wall displays, a wooden table and brown chairs",
+  mobbanner: `${IMG}/logitech-cta-v2-mobile.jpg`, // 878×765 (390×340 shape), cut around the displays, video bar, table and chairs
   tag: "Get started",
   heading: "Plan Your Logitech\n Meeting Rooms with GS IT",
   highlightLast: 5,
-  image: `${IMG}/cta.jpg`,
-  steps: [
+  points: [
     "Tell us how many rooms you have and which meeting platform you use.",
     "We survey the rooms and recommend devices for each one.",
     "You receive a room-by-room proposal before any hardware is supplied.",
   ],
-  button: { text: "Get a free consultation", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },
+  cta: "Get a free consultation",
+  ctaHref: CONTACT_URL,
 };
 
 export const footNote =

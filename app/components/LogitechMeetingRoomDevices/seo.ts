@@ -14,7 +14,7 @@ const TITLE = "Logitech Partner Dubai | Logitech Meeting Room Devices | GS IT";
 const DESCRIPTION =
   "GS IT is a Logitech Partner in Dubai. We supply, install and configure Logitech meeting room devices for businesses across the UAE.";
 
-// Share image: the mobile banner (logitech-meeting-room-devices/mob-banner.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (logitech-meeting-room-devices/logitech-hero-v2-mobile.jpg), with its real size and type and the banner alt.
 export async function logitechPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(bannerData);
   const images = image ? [image] : undefined;
