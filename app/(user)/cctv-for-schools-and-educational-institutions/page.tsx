@@ -8,7 +8,7 @@ export const generateMetadata = schoolsCctvMetadata;
 const page = () => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: schoolsCctvJsonLd() }} />
-    <Index data={data} />
+    <Index data={data}  sideFadeVariant="light"/>
   </>
 );
 

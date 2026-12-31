@@ -9,7 +9,7 @@ export const itAmcDubaiCutCostsPreventDowntimeSeo: BlogPostSeo = {
   "path": "/blogs/it-amc-dubai-cut-costs-prevent-downtime",
   "headline": "How to Evaluate the Cost & Value of an IT AMC in 2027",
   "schemaDescription": "Evaluate an IT AMC with an illustrative cost calculation: downtime cost, current support spend, exclusions and how to compare quotes on like-for-like terms.",
-  "datePublished": "2026-12-11",
+  "datePublished": "2026-10-21",
   "dateModified": "2026-12-29",
   "articleSection": "Managed IT"
 };

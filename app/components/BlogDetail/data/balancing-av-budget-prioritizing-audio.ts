@@ -27,8 +27,6 @@ export const balancingAvBudgetPrioritizingAudio: BlogPostContent = {
     "alt": "Boardroom with an oval table, table microphones and a wall display showing four video call participants"
   },
   "dek": "Why audio decides whether a meeting room works, how to weigh spend by room type and what to test before sign-off.",
-  "date": "2026-12-11",
-  "readTime": "3 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

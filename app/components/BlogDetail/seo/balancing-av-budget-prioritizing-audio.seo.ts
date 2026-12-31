@@ -9,7 +9,7 @@ export const balancingAvBudgetPrioritizingAudioSeo: BlogPostSeo = {
   "path": "/blogs/balancing-av-budget-prioritizing-audio",
   "headline": "How to Budget for Meeting Room Audio",
   "schemaDescription": "Why audio decides whether a meeting room works, how to weigh display, camera and audio spend by room type and the acceptance tests for audibility and far-end intelligibility.",
-  "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "datePublished": "2026-11-18",
+  "dateModified": "2026-11-18",
   "articleSection": "Audio Visual"
 };

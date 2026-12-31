@@ -27,8 +27,6 @@ export const howStructuredDataCablingWorksAndItsImportanceToYourBusiness: BlogPo
     "alt": "Technician in safety glasses testing network cables at a patch panel"
   },
   "dek": "What IT and fit-out teams should decide, check and receive at each stage of an office cabling project.",
-  "date": "2026-12-11",
-  "readTime": "3 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

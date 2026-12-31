@@ -30,5 +30,6 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default function Page() {
-  return <Index page={page} />;
+  // Banner options: see BannerOptions in Index.tsx, e.g. desktopOverlay={false} sideFadeVariant="light", or hideOverlayFrom={1280}
+  return <Index page={page} sideFadeVariant="light" mobileImageHeight={340} mobileImagePosition="center 20%" />;
 }

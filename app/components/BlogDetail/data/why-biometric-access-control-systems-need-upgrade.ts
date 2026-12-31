@@ -27,8 +27,6 @@ export const whyBiometricAccessControlSystemsNeedUpgrade: BlogPostContent = {
     "alt": "Hand placing a finger on a wall-mounted fingerprint access control reader"
   },
   "dek": "The signs a biometric system needs replacing, the credential options to compare and how to handle fallback and biometric data.",
-  "date": "2026-12-29",
-  "readTime": "3 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

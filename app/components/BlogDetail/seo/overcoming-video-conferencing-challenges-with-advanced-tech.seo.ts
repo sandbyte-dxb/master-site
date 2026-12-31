@@ -9,7 +9,7 @@ export const overcomingVideoConferencingChallengesWithAdvancedTechSeo: BlogPostS
   "path": "/blogs/overcoming-video-conferencing-challenges-with-advanced-tech",
   "headline": "Troubleshooting Recurring Meeting Room Problems",
   "schemaDescription": "Fix recurring meeting room problems by symptom: echo, poor far-end audio, video freezing, slow starts and sharing failures, with diagnostic checks and support ownership.",
-  "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "datePublished": "2026-10-12",
+  "dateModified": "2026-10-12",
   "articleSection": "Audio Visual"
 };

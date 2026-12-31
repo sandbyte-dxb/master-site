@@ -9,7 +9,7 @@ export const top7EmailThreatsInUaeSeo: BlogPostSeo = {
   "path": "/blogs/top-7-email-threats-in-uae",
   "headline": "Business Email Threats & Controls for UAE Teams",
   "schemaDescription": "The email threats UAE businesses face, from phishing and invoice fraud to impersonation and malicious attachments, paired with the controls, reporting and response owners for each.",
-  "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "datePublished": "2026-10-27",
+  "dateModified": "2026-10-27",
   "articleSection": "Cybersecurity"
 };

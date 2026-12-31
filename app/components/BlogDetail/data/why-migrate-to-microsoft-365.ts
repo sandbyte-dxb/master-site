@@ -27,8 +27,6 @@ export const whyMigrateToMicrosoft365: BlogPostContent = {
     "alt": "Laptop showing a Microsoft 365 migration progress screen for mailboxes and files beside a paper checklist"
   },
   "dek": "A step-by-step plan for moving email and files to Microsoft 365 with minimal disruption.",
-  "date": "2026-12-29",
-  "readTime": "3 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

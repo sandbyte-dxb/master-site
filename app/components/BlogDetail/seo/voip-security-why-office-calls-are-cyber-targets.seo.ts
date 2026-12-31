@@ -9,7 +9,7 @@ export const voipSecurityWhyOfficeCallsAreCyberTargetsSeo: BlogPostSeo = {
   "path": "/blogs/voip-security-why-office-calls-are-cyber-targets",
   "headline": "VoIP Security for Office Phone Systems",
   "schemaDescription": "Protect office VoIP and IP PBX systems from toll fraud, eavesdropping and outages: patching, network separation, access control, monitoring and a fraud response plan.",
-  "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "datePublished": "2026-10-09",
+  "dateModified": "2026-10-09",
   "articleSection": "Cybersecurity"
 };

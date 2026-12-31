@@ -9,7 +9,7 @@ export const helpfulOfficeRelocationTipsForASuccessfulMoveSeo: BlogPostSeo = {
   "path": "/blogs/helpful-office-relocation-tips-for-a-successful-move",
   "headline": "Office Relocation IT Cutover Checklist",
   "schemaDescription": "An IT cutover checklist for office moves: existing-site inventory, ISP lead times, new-site readiness, move weekend runbook, test plan and rollback.",
-  "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "datePublished": "2026-09-23",
+  "dateModified": "2026-09-23",
   "articleSection": "Managed IT"
 };

@@ -9,7 +9,7 @@ export const p5KeyQuestionsToAskAnItCompanyInDubaiSeo: BlogPostSeo = {
   "path": "/blogs/5-key-questions-to-ask-an-it-company-in-dubai",
   "headline": "How to Evaluate an IT Provider in Dubai: A Procurement Scorecard",
   "schemaDescription": "A procurement scorecard for choosing an IT provider in Dubai: scope, SLAs, coverage, team ownership, security, references and exit terms, with questions to ask.",
-  "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
   "articleSection": "Managed IT"
 };

@@ -27,8 +27,6 @@ export const siraCctvApprovalRejectedDubai: BlogPostContent = {
     "alt": "Two outdoor CCTV bullet cameras mounted on a pole"
   },
   "dek": "A correction and reinspection workflow for Dubai premises whose CCTV system failed SIRA approval, with the checks engineers can verify before resubmitting.",
-  "date": "2026-12-11",
-  "readTime": "4 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

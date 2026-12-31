@@ -27,8 +27,6 @@ export const passwordlessAuthenticationVsMfaInBusinessSecurity: BlogPostContent 
     "alt": "Person typing on a laptop that shows a security presentation slide"
   },
   "dek": "How passkeys work as phishing-resistant multifactor authentication (MFA) in Microsoft Entra ID, and how to roll them out without locking people out.",
-  "date": "2026-12-29",
-  "readTime": "3 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

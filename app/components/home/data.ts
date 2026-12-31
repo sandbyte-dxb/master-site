@@ -344,6 +344,8 @@ export const gsitApproachData = {
       alt: "Microsoft Solutions Partner for AI Business Solutions",
       width: 88,
       height: 80,
+      // This file has wide empty margins around the logo, so it is scaled up to match the width of the logos beside it
+      className: "h-[42px] lg:h-[56px] 2xl:h-[72px] scale-135",
     },
     {
       src: "/assets/images/home/partners/client04.svg",
