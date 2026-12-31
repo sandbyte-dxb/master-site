@@ -31,7 +31,7 @@ export const bannerData: FeatureItem = {
   heading: "Synchronized Data Storage in Dubai\nSame Files, Every Office",
   highlightLast: 4,
   description:
-    "Update a proposal in Dubai, and your Abu Dhabi team reviews the exact same version moments later. GS IT makes this cross-office work effortless via synchronized storage solutions built on Synology, QNAP, or Microsoft 365 across the UAE.",
+    "Update a proposal in Dubai, and your Abu Dhabi team can open the same version once it syncs. GS IT makes this cross-office work easier with synchronized storage solutions built on Synology, QNAP, or Microsoft 365 across the UAE.",
   backgroundImage: BANNER,
   backgroundImageAlt: "Two storage units exchanging data in a server room",
   mobbanner: BANNER_MOB,

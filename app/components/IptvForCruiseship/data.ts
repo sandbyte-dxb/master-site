@@ -346,7 +346,7 @@ export const faqHeaderData = {
   },
   {
     question: "How is content handled when the vessel is in UAE waters?",
-    answer: "Channel lineups follow the licensing permissions and approvals that apply to your vessel. Platform rules automatically toggle specific feeds based on GPS coordinates, and media libraries are audited against UAE Media Council standards prior to loading. The vessel operator usually holds the content rights, and we can arrange licensing through authorized distributors if required.",
+    answer: "Channel lineups follow the licensing permissions and approvals that apply to your vessel. Platform rules automatically toggle specific feeds based on GPS coordinates, and media libraries are checked against the UAE's media content standards, set by the National Media Authority, before loading. The vessel operator usually holds the content rights, and we can arrange licensing through authorized distributors if required.",
   },
   {
     question: "What do you need from us before design work can begin?",

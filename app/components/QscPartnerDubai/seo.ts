@@ -15,7 +15,7 @@ const TITLE = "QSC Partner Dubai | Q-SYS and QSC Audio Systems | GS IT";
 const DESCRIPTION =
   "GS IT is a QSC partner in Dubai. We design, install and support Q-SYS meeting room AV and QSC loudspeakers across the UAE. Talk to an AV engineer today.";
 
-// Share image: the mobile banner (qsc/mob-qsc-k2-hero.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (qsc/qsc-hero-v2-mobile.jpg), with its real size and type and the banner alt.
 export async function qscPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(bannerData);
   const images = image ? [image] : undefined;

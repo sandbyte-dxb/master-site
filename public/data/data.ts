@@ -108,8 +108,7 @@ export const headerData = {
   nav: [
     { label: "Solutions", href: "/", menu: "solutions" },
     { label: "Product & licensing", href: "/", menu: "products" },
-    { label: "Company", href: "/", menu: "company" },
-    { label: "Contact", href: "/contact-it-services-dubai" },
+    { label: "Company", href: "/", menu: "company" }, 
   ] as { label: string; href: string; menu?: "solutions" | "products" | "company" }[],
   cta: {
     label: "Contact Us",

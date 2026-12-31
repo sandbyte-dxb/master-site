@@ -18,7 +18,7 @@ const TITLE = "QNAP Partner in Dubai | Authorized QNAP Dealer | GS IT";
 const DESCRIPTION =
   `QNAP partner in Dubai for NAS and cloud storage. GS IT supplies, installs and supports QNAP for ${portfolioFormatted.clients}+ UAE clients. Talk to a storage specialist today.`;
 
-// Share image: the mobile banner (qnap-partner-dubai/mob-qnap-nas-hero.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (qnap-partner-dubai/qnap-hero-v2-mobile.jpg), with its real size and type and the banner alt.
 export async function qnapPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(bannerData);
   const images = image ? [image] : undefined;

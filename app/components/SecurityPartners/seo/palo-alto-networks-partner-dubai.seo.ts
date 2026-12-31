@@ -15,7 +15,7 @@ const TITLE = "Palo Alto Networks Partner in Dubai | NGFW and SASE | GS IT";
 const DESCRIPTION =
   "GS IT is a Palo Alto Networks partner in Dubai, supplying PA-Series firewalls, Prisma SASE and Cortex, with design, deployment and support across the UAE.";
 
-// Share image: the mobile banner (security-partners/paloalto/mob-paloalto-hero-v4.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (security-partners/paloalto/paloalto-hero-v5-mobile.jpg), with its real size and type and the banner alt.
 export async function paloAltoNetworksPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(data.bannerData);
   return {

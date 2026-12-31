@@ -1,30 +1,13 @@
-import type { Metadata } from "next";
-import Index, { heroBanner } from "@/app/components/CyberSolutions/IotSolutionsDubai/Index";
-import { solutionMetadata } from "@/app/components/CyberSolutions/seo";
-import { iotSolutionsDubai } from "@/app/components/CyberSolutions/IotSolutionsDubai/data";
-import { iotServiceJsonLd } from "@/app/components/CyberSolutions/IotSolutionsDubai/service";
-import { canonicalUrl } from "@/app/components/common/site";
-import { bannerShareImage } from "@/app/components/common/bannerShareImage";
+import Index from "@/app/components/CyberSolutions/IotSolutionsDubai/Index";
+import { iotServicesJsonLd, iotServicesMetadata } from "@/app/components/CyberSolutions/IotSolutionsDubai/seo";
 
-// Share image: follows the banner by itself (mobile banner, its real size and type, the banner alt)
-export async function generateMetadata(): Promise<Metadata> {
-  const base = solutionMetadata(iotSolutionsDubai);
-  const shareImage = await bannerShareImage(heroBanner);
-  return {
-    ...base,
-    openGraph: {
-      ...base.openGraph,
-      url: canonicalUrl(`/${iotSolutionsDubai.slug}`), // og:url on the live domain, same as the canonical
-      images: shareImage ? [{ ...shareImage, secureUrl: shareImage.url }] : undefined,
-    },
-    twitter: { ...base.twitter, site: "@gsituae", images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : undefined },
-  };
-}
+// Meta, OG/Twitter and schema are in this page's own SEO file (seo.ts).
+// Async: the share image is read from the banner file (bannerShareImage)
+export const generateMetadata = iotServicesMetadata;
 
 const page = () => (
   <>
-    {/* Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc, offers read from the visible cards */}
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: iotServiceJsonLd() }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: iotServicesJsonLd() }} />
     <Index />
   </>
 );

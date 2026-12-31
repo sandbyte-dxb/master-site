@@ -1,18 +1,12 @@
 // Generated word for word from the design handoff (ai49-ganesh-gsit-it-infrastructure-handoff/pages/iot-solutions-dubai.html).
 // The hero and overview illustrations are the handoff's inline SVGs (IotArt.tsx).
-import type { CyberSolutionPage } from "../types";
-import { CANONICAL_SITE as LIVE } from "@/app/components/common/site";
+// Visible page content only: meta, OG/Twitter and schema are in ./seo.ts.
+import type { CyberSolutionContent } from "../types";
 import { contactData, portfolioData, portfolioFormatted } from "@/app/components/common/data";
-import { CONTACTS, ROBOTS } from "../shared/it-infrastructure-shared";
+import { CONTACTS } from "../shared/it-infrastructure-shared";
 const START = "#enquiry";
 const IMG = "/assets/images/iot-solutions-dubai";
 const SLUG = "iot-services";
-const PAGE_URL = `${LIVE}/${SLUG}`; // schema addresses on the live domain, as in the SEO handoff
-const TITLE = "IoT Solutions in Dubai | Smart Building IoT Company | GS IT";
-const OG_TITLE = "IoT Smart Building Solutions in Dubai | GS IT";
-const DESCRIPTION =
-  "GS IT is an IoT company in Dubai that integrates HVAC, lighting, access control and fire monitoring onto one connected smart building platform.";
-const OG_DESCRIPTION = "One connected platform for HVAC, lighting, access control and building data, planned and integrated by GS IT across Dubai and the UAE.";
 // The six services: shown in #services and listed in the Service schema's offer catalog, so the two always match
 const SERVICES = [
   { icon: "<path d=\"M14 14.8V5a2 2 0 1 0-4 0v9.8a4 4 0 1 0 4 0z\"/><path d=\"M12 9v7\"/>", title: "HVAC Control & Energy Optimization", text: "Sensors and controls adjust heating and cooling based on real-time occupancy data." },
@@ -24,24 +18,9 @@ const SERVICES = [
 ];
 const HERO_ALT = "Illustration of a multi-floor building whose cooling, lighting, access and fire sensors report to one central dashboard";
 
-export const iotSolutionsDubai: CyberSolutionPage = {
+export const iotSolutionsDubai: CyberSolutionContent = {
   slug: SLUG,
-  seo: {
-    title: TITLE,
-    description: DESCRIPTION,
-    robots: ROBOTS,
-    ogSiteName: "GS IT",
-    ogLocale: "en_AE",
-    ogTitle: OG_TITLE,
-    ogDescription: OG_DESCRIPTION,
-    // Share image: page.tsx swaps in the mobile banner (bannerShareImage), with its real size, type and the banner alt
-    image: `${IMG}/iot-solutions-dubai-mob-banner.jpeg`, // share image = mobile banner (was iot-solutions-dubai-og.jpg, 1200 x 630)
-    imageWidth: 920,
-    imageHeight: 765,
-    imageAlt: "Hand tapping a tablet with glowing IoT network icons for Wi-Fi, security, location and devices",
-    twitterTitle: OG_TITLE,
-    twitterDescription: OG_DESCRIPTION,
-  },
+  pageName: "IoT Smart Building Solutions", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
 
     tag: "IoT solutions · Dubai & UAE · Since 2013",
@@ -160,7 +139,7 @@ export const iotSolutionsDubai: CyberSolutionPage = {
         tag: "Before & after IoT",
         heading: "How IoT Changes\nDaily Building Operations",
         highlightLast: 3,
-        subhead: "A side-by-side look at daily operations before and after a move to IoT integrated automated building systems.",
+        subhead: "A side-by-side look at daily operations before and after a move to IoT-integrated automated building systems.",
       },
       label: "Building operations before and after IoT",
       columns: ["Area of Operation", "Traditional", "IoT-Enabled"],
@@ -280,23 +259,4 @@ export const iotSolutionsDubai: CyberSolutionPage = {
     smallText: "We will review your request and reply with next steps.",
     submit: "Submit request",
   },
-  // Schema from the SEO handoff. The GS IT ProfessionalService block is printed once by the shared layout (businessRef),
-  // the WebPage image is filled in from the mobile banner by Index.tsx, and the FAQPage answers come from the visible FAQ.
-  jsonLd: [
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": `${PAGE_URL}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${LIVE}/` },
-        { "@type": "ListItem", position: 2, name: "IoT Smart Building Solutions", item: PAGE_URL },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": `${PAGE_URL}#faq`,
-      mainEntity: [], // filled from the visible FAQ (solutionJsonLd)
-    },
-  ],
 };
