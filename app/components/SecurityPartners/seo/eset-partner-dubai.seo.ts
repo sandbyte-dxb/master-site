@@ -15,7 +15,7 @@ const TITLE = "ESET Partner in Dubai | ESET PROTECT Licenses | GS IT";
 const DESCRIPTION =
   "GS IT is an ESET partner in Dubai, supplying ESET PROTECT endpoint, XDR and MDR licenses, with deployment, renewals and managed support across the UAE.";
 
-// Share image: the mobile banner (security-partners/eset/eset-hero.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (security-partners/eset/eset-hero-v2-mobile.jpg), with its real size and type and the banner alt.
 export async function esetPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(data.bannerData);
   return {
