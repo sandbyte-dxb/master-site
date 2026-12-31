@@ -9,17 +9,13 @@ const img = (file: string) => `/assets/images/security-partners/${file}`;
 export const paloAltoNetworksPartnerDubai: SecurityPartnerContent = {
   slug: "palo-alto-networks-partner-dubai",
   heroStyle: "light",
-  // The logo sits on the right of the photo. From 1280px the white fade (solid up to `solid`, clear from `end`, in % of
-  // the banner) ends before the orange symbol, and the text column is narrower where the space is smallest: 40% at
-  // 1280–1439px, 46% at 1440–1535px. At 768–1279px the fade covers the whole photo, so the logo never shows in part
-  // behind the text. Phones show the phone cut 340px tall, with no white fade over it, so the full logo shows above the text
+  // The logo sits on the right of the photo. The medium white side fade (desktopOverlay off), as on the Safetica page,
+  // keeps more of the photo on tablets, where part of the logo shows behind the text; from 1715px there is no fade
+  // (the side fade stops at that width). The text column is narrower where the space is smallest: 40% at 1280–1439px,
+  // 46% at 1440–1535px. Phones show the phone cut 340px tall, with no white fade over it, so the full logo shows above the text
   bannerProps: {
-    overlayFade: [
-      { solid: 100, end: 100 },
-      { from: 1280, solid: 38, end: 44 },
-      { from: 1440, solid: 42, end: 49 },
-      { from: 1715, solid: 40, end: 56 },
-    ],
+    desktopOverlay: false,
+    sideFadeVariant: "medium",
     contentWidthLg: "50",
     contentWidth3xl: "50",
     contentClass: "xl:max-[1440px]:!w-[40%] min-[1440px]:max-[1536px]:!w-[46%]",
