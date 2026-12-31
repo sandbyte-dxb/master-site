@@ -128,7 +128,7 @@ export const data: EnvPageContent = {
           "icon": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"1.5\"/><path d=\"M7 20h10M12 16v4\"/>",
           "title": "Recording: NVR or Cloud",
           "text": {
-            "text": "Local recording on an NVR, cloud storage for remote access, or both. With cloud storage, footage is safe even if the recorder is stolen."
+            "text": "Local recording on an NVR, cloud storage for an off-site copy, or both. With cloud storage, footage is safe even if the recorder is stolen."
           },
           "outcome": {
             "text": "You get: footage kept for as long as you need it."
@@ -566,7 +566,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "Should I store footage on a recorder or in the cloud?",
-        "answer": "Local storage on an NVR is budget-friendly but can be lost if the recorder is stolen. Cloud storage allows remote access and keeps footage off-site, but costs more. Many homeowners use both."
+        "answer": "You can view your cameras on your phone with either option. Local storage on an NVR is budget-friendly, but footage can be lost if the recorder is stolen. Cloud storage keeps footage off-site, but costs more. Many homeowners use both."
       },
       {
         "question": "Will my cameras record my neighbor’s property?",

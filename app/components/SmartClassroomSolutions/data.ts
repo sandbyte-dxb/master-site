@@ -26,10 +26,12 @@ const bannerData: BannerData = {
   tag: "AV for Education · Dubai & UAE",
   heading: "Smart Classroom \n AV Solutions in Dubai",
   highlightLast: 4,
-  description: "GS IT delivers smart classroom systems for schools and universities across the UAE. Whether you are upgrading a single room or executing a full campus AV integration, we set up the audio-visual systems alongside the core network.",
-  backgroundImage: "/assets/images/smartclassroom/banner.jpeg",
-  mobbanner: "/assets/images/smartclassroom/13.jpeg",
-  backgroundImageAlt: "Teacher presenting beside a wall-mounted display in a bright smart classroom",
+  description:
+    "GS IT delivers smart classroom systems for schools and universities across the UAE. Whether you are upgrading a single room or executing a full campus AV integration, we set up the audio-visual systems alongside the core network.",
+  backgroundImage: "/assets/images/smartclassroom/smart-classroom.webp",
+  mobbanner: "/assets/images/smartclassroom/Instructor-presenting.webp",
+  backgroundImageAlt:
+    "Teacher presenting beside a wall-mounted display in a bright smart classroom",
   buttons: [
     {
       text: "Environments we support",
@@ -40,7 +42,14 @@ const bannerData: BannerData = {
       href: "#environments",
       hideUrl: true,
     },
-    { text: "Book a consultation", icon: "ArrowRight", bgButton: "bg-white", dark: false, href: "#contact", hideUrl: true },
+    {
+      text: "Book a consultation",
+      icon: "ArrowRight",
+      bgButton: "bg-white",
+      dark: false,
+      href: "#contact",
+      hideUrl: true,
+    },
   ],
   points: [
     { value: "{years}+ years", desc: "Of experience in AV & IT integration" },
@@ -54,7 +63,8 @@ const overviewData: ITArchitectureData = {
   tag: "Overview",
   heading: "Smart Classroom AV for \n Impactful Daily Lessons",
   highlightLast: 3,
-  subhead: "An AV integrated smart classroom combines high-definition displays and balanced audio with simple room controls. GS IT plans each space to suit your room layouts and teaching styles.",
+  subhead:
+    "An AV integrated smart classroom combines high-definition displays and balanced audio with simple room controls. GS IT plans each space to suit your room layouts and teaching styles.",
   items: [
     {
       type: "image",
@@ -66,29 +76,33 @@ const overviewData: ITArchitectureData = {
       type: "card",
       icon: "Monitor",
       title: "Readable From the Back Row",
-      description: "Screen dimensions and mounting positions reflect total room depth, so text stays clear from front to back.",
+      description:
+        "Screen dimensions and mounting positions reflect total room depth, so text stays clear from front to back.",
     },
     {
       type: "card",
       icon: "Volume2",
       title: "Even Sound Across the Room",
-      description: "Through balanced speaker placement, speech remains audible at consistent volume throughout the room.",
+      description:
+        "Through balanced speaker placement, speech remains audible at consistent volume throughout the room.",
     },
     {
       type: "card",
       icon: "TabletSmartphone",
       title: "One-Touch Lesson Start",
-      description: "A single touch powers on classroom displays and audio systems together, cutting setup delays.",
+      description:
+        "A single touch powers on classroom displays and audio systems together, cutting setup delays.",
     },
     {
       type: "card",
       icon: "PenLine",
       title: "Write & Save on Screen",
-      description: "On-screen annotation enables live slide markup and instant export of handwritten board notes.",
+      description:
+        "On-screen annotation enables live slide markup and instant export of handwritten board notes.",
     },
     {
       type: "image",
-      image: "/assets/images/smartclassroom/overview3.jpg",
+      image: "/assets/images/smartclassroom/woman-two.png",
       title: "Students in a smart classroom",
       alt: "Teacher presenting a chart on a wall-mounted display to seated students",
     },

@@ -452,7 +452,7 @@ export const data: EnvPageContent = {
             "Wireless only with SIRA approval"
           ],
           "text": {
-            "text": "The cameras must record from setup to the end of the event. We check whether your project needs approval during the site survey."
+            "text": "The cameras must record from setup to the end of the event, and exhibition recordings must be kept for one month after it ends. We check whether your project needs approval during the site survey."
           },
           "button": {
             "text": "Explore  <uppercase>SIRA CCTV</uppercase> Services",
@@ -744,7 +744,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "Which temporary projects need SIRA-compliant CCTV?",
-        "answer": "Temporary exhibitions that display jewelry, precious metals, gemstones or other high-value goods must use SIRA-compliant CCTV for the whole event period, and so must auction halls. Other temporary sites may need approval depending on the risk. GS IT provides SIRA-approved CCTV for these projects."
+        "answer": "Temporary exhibitions that display jewelry, precious metals, gemstones or other high-value goods must use SIRA-compliant CCTV for the whole event period and keep the recordings for one month after the exhibition ends. Auction halls also need SIRA-compliant CCTV. Other temporary sites may need approval depending on the risk. GS IT provides SIRA-approved CCTV for these projects."
       },
       {
         "question": "How does a temporary CCTV system work?",
