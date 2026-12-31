@@ -1,4 +1,4 @@
-import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
+import type { FeatureItem, OverlayFadeStep } from "@/app/components/common/Banner/BannerMain";
 import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { CategoryGroupsData } from "@/app/components/common/Sections/CategoryGroups";
 import type { ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
@@ -16,6 +16,9 @@ export interface AvPartnerData {
   bannerOverlay?: boolean; // black gradient over the hero photo behind the copy (e.g. Jabra); with bannerLight, a white fade instead
   bannerLight?: boolean; // opt-in: light hero (dark text, white fade) in place of the dark hero; default off
   bannerMobileImageHeight?: number; // opt-in: phone banner photo height in px (e.g. 340); left off: the banner default
+  bannerContentWidthLg?: string; // opt-in: hero text column width from 1024px (BannerMain contentWidthLg: "65", "60", "57", "55" or "50"); left off: 65
+  bannerOverlayFade?: OverlayFadeStep[]; // opt-in, with bannerOverlay + bannerLight: the soft white fade, set per screen width (BannerMain overlayFade)
+  bannerImageQuality?: number; // opt-in: banner photo quality, e.g. 90 (BannerMain imageQuality); left off: 75
   whyData: BentoData;
   rangeData: CategoryGroupsData;
   servicesData: ServicesDataType;
@@ -23,8 +26,17 @@ export interface AvPartnerData {
   whyGsitData: WhyDataType;
   faqHeaderData: { tag: string; heading: string; highlightLast: number; faqData: { question: string; answer: string }[] };
   ctaData?: DarkCtaData; // closing dark CTA (default layout)
-  // opt-in: the common photo CTA (FooterCta) in place of the dark CTA; steps show as stacked points
-  footerCta?: { data: FooterCtaData; mobileImageHeight?: number };
+  // opt-in: the common photo CTA (FooterCta) in place of the dark CTA; steps show as stacked points.
+  // The other fields are FooterCta's own opt-in props of the same name, all off when left out.
+  footerCta?: {
+    data: FooterCtaData;
+    mobileImageHeight?: number;
+    lightOverlay?: boolean;
+    tabletOverlay?: boolean;
+    hideOverlay3xl?: boolean;
+    hideMobileFade?: boolean;
+    imageQuality?: number;
+  };
   footNote: string;
 }
 

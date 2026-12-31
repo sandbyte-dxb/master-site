@@ -15,7 +15,7 @@ const TITLE = "AVer Partner Dubai | PTZ Cameras and Video Bars | GS IT";
 const DESCRIPTION =
   "GS IT is an AVer partner in Dubai. We supply, install and support AVer PTZ cameras, video bars and ceiling speakerphones in the UAE. Talk to an engineer.";
 
-// Share image: the mobile banner (aver/aver-hero-mobile.jpg), with its real size and type and the banner alt.
+// Share image: the mobile banner (aver/aver-hero-mobile-v2.jpg), with its real size and type and the banner alt.
 export async function averPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(data.bannerData);
   return {

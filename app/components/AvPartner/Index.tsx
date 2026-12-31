@@ -21,6 +21,10 @@ const Index = ({ data }: { data: AvPartnerContent }) => (
       darkTone={data.bannerOverlay && !data.bannerLight ? "#000000" : undefined}
       mobileImageHeight={data.bannerMobileImageHeight}
       descstyle="max-w-[62ch]"
+      // Opt-in per page; left out, BannerMain's defaults apply (text width 65, its standard fade, quality 75)
+      contentWidthLg={data.bannerContentWidthLg}
+      overlayFade={data.bannerOverlayFade}
+      imageQuality={data.bannerImageQuality}
     />
     <OverviewBento data={data.whyData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <CategoryGroups data={data.rangeData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
@@ -37,6 +41,12 @@ const Index = ({ data }: { data: AvPartnerContent }) => (
           sectionspace="md:py-82 2xl:py-[100px] 3xl:py-[135px]"
           mobileImageHeight={data.footerCta.mobileImageHeight}
           stackPoints
+          // Opt-in per page; left out, FooterCta's defaults apply (all off, quality 75)
+          lightOverlay={data.footerCta.lightOverlay}
+          tabletOverlay={data.footerCta.tabletOverlay}
+          hideOverlay3xl={data.footerCta.hideOverlay3xl}
+          hideMobileFade={data.footerCta.hideMobileFade}
+          imageQuality={data.footerCta.imageQuality}
         />
       </div>
     ) : (

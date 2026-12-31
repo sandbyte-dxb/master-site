@@ -10,9 +10,13 @@ export const bannerData = {
   highlightLast: 7,
   description:
     "GS IT is an authorized Bose Professional (802 LABS) reseller and certified partner in the UAE. We design, install and support Bose Professional audio for offices, meeting rooms, hotels, restaurants, retail and venues. We size each space to the right system, let you hear it on site, and stay accountable after go-live.",
-  backgroundImage: `${IMG}/banner.jpg`,
-  backgroundImageAlt: "Two black Bose Professional loudspeakers",
-  mobbanner: `${IMG}/mob-banner.jpeg`,
+  backgroundImage: `${IMG}/banner-v2.jpg`, // 2784×1148 (1.5× the 1856×765 frame), designer export
+  backgroundImageAlt: "Bose Professional speaker lineup: two compact cube speakers, a line array and a column loudspeaker",
+  mobbanner: `${IMG}/mob-banner-v2.jpg`, // 1391×808, the four speakers cut from banner-v2.jpg (no fade over them); also the share image
+  // Tablets (768–1279px): the four speakers of banner-v2.jpg with white space above, below and to the left (1591×3288),
+  // the photo's own background fading to white, so they sit at the right beside the text with no box; no fade over them
+  tabletImage: `${IMG}/banner-tablet.jpg`,
+  tabletImageFade: "linear-gradient(90deg, rgb(255 255 255 / 0) 0%, rgb(255 255 255 / 0) 100%)",
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -287,17 +291,23 @@ export const faqHeaderData = {
   ],
 };
 
+// Closing CTA on the common photo CTA (FooterCta); the steps show as stacked points
 export const ctaData = {
+  backgroundImage: `${IMG}/cta-v2.jpg`, // 1856×765, designer export
+  backgroundImageAlt: "Two black Bose Professional cube speakers next to a tall column loudspeaker",
+  // Phones and tablets: cut from the designer's "image 1120" (the same speakers with no fade), edges fading to white
+  mobbanner: `${IMG}/cta-mobile-v2.jpg`, // 1250×1090 (390×340 shape), the three speakers centered with white space around
+  tabletImage: `${IMG}/cta-tablet-v2.jpg`, // 1190×765, fitted beside the text (tabletImageBox in Index.tsx)
   tag: "Get started",
   heading: "Plan your Bose system\n with an AV engineer",
   highlightLast: 4,
-  image: `${IMG}/cta.webp`,
-  steps: [
+  points: [
     "Tell us which spaces you have and how they are used.",
     "We survey the site and demo Bose Professional on location.",
     "You get a per-zone proposal. Work starts only when you agree.",
   ],
-  button: { text: "Talk to an AV engineer", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },
+  cta: "Talk to an AV engineer",
+  ctaHref: CONTACT_URL,
 };
 
 export const footNote =
