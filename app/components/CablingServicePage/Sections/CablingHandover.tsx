@@ -106,20 +106,20 @@ export default function CablingHandover({
                 <p className="py-2 text-[12px] font-medium leading-[18px] tracking-[-0.02em] text-primary sm:text-[14px] sm:leading-[20px] md:py-[10px] md:text-[16px] md:leading-[26px] 3xl:text-[18px] 3xl:leading-[32px] 3xl:tracking-[-0.03em]">
                   {data.schedule.title}
                 </p>
-                <p className="shrink-0 whitespace-nowrap text-[11px] font-medium leading-[18px] text-primary sm:text-[13px] md:text-[14px] md:leading-[26px] 3xl:text-[18px] 3xl:leading-[32px] 3xl:tracking-[-0.03em]">
+                <p className="shrink-0 whitespace-nowrap text-[10px] font-medium leading-[18px] text-primary sm:text-[13px] md:text-[14px] md:leading-[26px] 3xl:text-[18px] 3xl:leading-[32px] 3xl:tracking-[-0.03em]">
                   {data.schedule.label}
                 </p>
               </div>
 
               {/* bordered table box */}
               <div className="mt-3 max-w-full overflow-x-auto rounded-xl border border-[#E5E7EB] md:mt-4 3xl:mt-6">
-                <table className="w-full table-auto border-collapse text-left text-[11px] font-medium leading-[16px] tracking-[-0.01em] text-paragraph sm:text-[12px] sm:leading-[20px] md:min-w-[460px] md:text-[14px] md:leading-[24px] 3xl:text-[18px] 3xl:leading-[32px] 3xl:tracking-[-0.03em]">
+                <table className="w-full table-auto border-collapse text-left text-[10px] md:text-[11px] lg:font-medium leading-[16px] tracking-[-0.01em] text-paragraph sm:text-[12px] sm:leading-[20px] md:min-w-[460px] md:text-[14px] md:leading-[24px] 3xl:text-[18px] 3xl:leading-[32px] 3xl:tracking-[-0.03em]">
                   <thead>
                     <tr>
                       {data.schedule.columns.map((column) => (
                         <th
                           key={column}
-                          className="border-b border-[#E5E7EB] px-1.5 py-2 font-medium text-primary sm:px-2 sm:py-2.5 md:whitespace-nowrap md:px-3 md:py-3 3xl:px-4"
+                          className="border-b border-[#E5E7EB] px-1 md:px-1.5 py-2 font-medium text-primary sm:px-2 sm:py-2.5 md:whitespace-nowrap md:px-3 md:py-3 3xl:px-4"
                         >
                           {column}
                         </th>

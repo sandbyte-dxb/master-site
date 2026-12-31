@@ -64,7 +64,7 @@ export const footerData = {
         { label: "Next-Generation Firewall", href: "/next-generation-firewall" },
         { label: "Endpoint Security & EDR", href: "/endpoint-security" },
         { label: "Email Security", href: "/email-security" },
-        { label: "IAM & MFA", href: "/microsoft-entra" },
+        { label: "IAM & MFA", href: "/identity-and-access-management-solutions" },
         { label: "Managed SOC & MDR", href: "/soc-as-a-service" },
       ],
     },

@@ -38,9 +38,10 @@ interface WhatWeOfferProps {
   mobileImageHeight?: number;
   mobileImagePosition?: string; // with mobileImageHeight: the part of the photo kept (CSS object-position, default "center")
   hideMobileImage?: boolean; // phones, opt-in: no photo below 768px (white section, text only); give spacey phone padding to match
+  hideImageBelowLg?: boolean; // phones and tablets, opt-in: no photo below 1024px (white section, text only); give spacey and maxw to match
 }
 
-export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false, headingAs = "h1", mobileFadeRatio, strongOverlay = false, mobileImageHeight, mobileImagePosition = "center", hideMobileImage = false }: WhatWeOfferProps) {
+export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="max-w-[61ch]", mobileFit = false, headingAs = "h1", mobileFadeRatio, strongOverlay = false, mobileImageHeight, mobileImagePosition = "center", hideMobileImage: hidePhoneImage = false, hideImageBelowLg = false }: WhatWeOfferProps) {
  
  
 
@@ -57,10 +58,11 @@ export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="m
   
 
   const imageAlt = data.backgroundImageAlt;
+  const hideMobileImage = hidePhoneImage || hideImageBelowLg;
 
   return (
     <section
-      className={`w-full bg-cover  rounded-2xl relative  overflow-hidden ${(mobileImageHeight && imageAlt) || hideMobileImage ? "max-md:bg-white" : ""} ${hideMobileImage ? "max-md:bg-none!" : ""} ${isMobile ? (mobileFit ? "bg-top bg-white bg-no-repeat" : "bg-top") : "bg-right"} ${imageAlt ? "isolate" : ""}`}
+      className={`w-full bg-cover  rounded-2xl relative  overflow-hidden ${(mobileImageHeight && imageAlt) || hideMobileImage ? "max-md:bg-white" : ""} ${hideMobileImage ? "max-md:bg-none!" : ""} ${hideImageBelowLg ? "max-lg:bg-white max-lg:bg-none!" : ""} ${isMobile ? (mobileFit ? "bg-top bg-white bg-no-repeat" : "bg-top") : "bg-right"} ${imageAlt ? "isolate" : ""}`}
     style={imageAlt ? undefined : {
         backgroundImage: isMobile && hideMobileImage ? "none" : `url('${isMobile ? data.mobbanner : data.backgroundImage}')`,
         ...(isMobile && mobileFit ? { backgroundSize: "100% auto" } : {}),
@@ -69,7 +71,7 @@ export default function BannerDesc({ data, spacey="py-82 2xl:py-[152px]",maxw="m
       {/* With alt text: the photos as images behind everything (isolate keeps -z-10 inside this section) */}
       {imageAlt && (
         <>
-          <Image src={data.backgroundImage} alt={imageAlt} fill sizes="100vw" className="-z-10 hidden md:block object-cover object-right" />
+          <Image src={data.backgroundImage} alt={imageAlt} fill sizes="100vw" className={`-z-10 hidden ${hideImageBelowLg ? "lg:block" : "md:block"} object-cover object-right`} />
           {hideMobileImage ? null : mobileImageHeight ? (
             <div className="-z-10 md:hidden absolute inset-x-0 top-0 overflow-hidden rounded-t-2xl" style={{ height: `${mobileImageHeight}px` }}>
               <Image src={data.mobbanner} alt={data.mobbannerAlt ?? imageAlt} fill sizes="100vw" className="object-cover" style={{ objectPosition: mobileImagePosition }} />

@@ -11,7 +11,7 @@ const [officeLead, officeHighlight] = toTitleCaseParts([office.heading, office.h
 const gradient = "w-fit bg-linear-to-r from-[#114a9f] to-[#6d9be3] bg-clip-text pe-[1px] text-transparent";
 const heading = "text-[34px] font-normal leading-[1.07] tracking-[-0.01em] lg:text-[46px] 3xl:text-[56px]";
 // Two columns from lg, split like the design (668px : 850px at full width)
-const columns = "grid gap-10 lg:grid-cols-[minmax(0,668fr)_minmax(0,850fr)] lg:gap-12 xl:gap-16 2xl:gap-[102px]";
+const columns = "grid gap-6 lg:gap-10 lg:grid-cols-[minmax(0,668fr)_minmax(0,850fr)] lg:gap-12 xl:gap-16 2xl:gap-[102px]";
 const label = "text-16 text-paragraph";
 const valueLink = "text-22-medium text text-primary underline-offset-4 hover:underline";
 // Line between the two working-hours items, shown once they sit side by side
@@ -31,6 +31,7 @@ const GoogleMark = () => (
 // Contact page (/contact-it-services-dubai): contact details and enquiry form, then the office and map.
 // The left column is a container: emails and working hours spread out only when it is wide enough.
 const Index = () => (
+  <>
   <section className="rounded-2xl bg-white py-82">
     <div className="container">
       {/* Breadcrumb hidden for now; uncomment to show it again
@@ -60,7 +61,7 @@ const Index = () => (
           </h1>
           <p className="mt-4 text-18 text-paragraph">{intro.text}</p>
 
-          <div className="mt-8 border-t border-[#ebebeb] pt-8">
+          <div className=" border-t border-[#ebebeb] pt-4 mt-4 lg:pt-8 lg:mt-8">
             <p className={label}>{intro.phone.label}</p>
             <a href={intro.phone.href} className={`mt-2 inline-block ${valueLink}`}>
               {intro.phone.number}
@@ -68,7 +69,7 @@ const Index = () => (
           </div>
 
           {/* One per row on phones, then two or three across; each column fits its address */}
-          <dl className="mt-6 grid gap-x-[30px] gap-y-5 @min-[480px]:grid-cols-[auto_auto] @min-[660px]:grid-cols-[auto_auto_auto]">
+          <dl className="mt-6 grid gap-x-[30px] gap-y-4  md:gap-y-5 @min-[480px]:grid-cols-[auto_auto] @min-[660px]:grid-cols-[auto_auto_auto]">
             {intro.emails.map((e) => (
               <div key={e.label} className="min-w-0">
                 <dt className={label}>{e.label}</dt>
@@ -81,7 +82,7 @@ const Index = () => (
             ))}
           </dl>
 
-          <div className="mt-10.5 rounded-2xl bg-[#eef0fc] p-4 ">
+          <div className="mt-6 md:mt-10.5 rounded-2xl bg-[#eef0fc] p-4 ">
             <h2 className="text-18 text-primary">{intro.hours.title}</h2>
             <dl className="mt-2.5 grid gap-1 text-18 text-paragraph @min-[600px]:flex @min-[600px]:items-center">
               {intro.hours.items.map((h, i) => (
@@ -98,16 +99,20 @@ const Index = () => (
           <ContactForm copy={formCopy} />
         </div>
       </div>
+</div>
+  </section>
 
+  <section className="rounded-2xl bg-white py-82">
+    <div className="container">
       {/* Office and map */}
-      <div className={`${columns} mt-16 md:mt-20 lg:mt-28 2xl:mt-36 3xl:mt-[196px]`}>
+      <div className={`${columns}`}>
         <div className="min-w-0">
           <h2 className={heading}>
             <span className={`block ${gradient}`}>{officeLead}</span>
             <span className={`block ${gradient}`}>{officeHighlight}</span>
           </h2>
 
-          <div className="mt-10 flex gap-4 lg:mt-[60px]">
+          <div className="mt-6 md:mt-10 flex flex-col sm:flex-row gap-4 lg:mt-[60px]">
             <span className="grid size-8 shrink-0 place-items-center rounded-md bg-[#eef5ff] text-primary">
               <MapPinCheckInside strokeWidth={1.25} className="size-4" aria-hidden />
             </span>
@@ -120,13 +125,13 @@ const Index = () => (
                   </span>
                 ))}
               </address>
-              <p className="mt-6 text-pretty text-16 font-semibold text-paragraph lg:mt-8">{office.note}</p>
+              <p className="mt-2 md:mt-6 text-pretty text-16 font-semibold text-paragraph lg:mt-8">{office.note}</p>
             </div>
           </div>
 
-          <div className="mt-10 flex flex-wrap items-center gap-x-10 gap-y-6 lg:mt-13 3xl:gap-x-20">
+          <div className="mt-6 md:mt-10 flex flex-col sm:flex-row flex-wrap sm:items-center gap-x-10 gap-y-2 md:gap-y-6 lg:mt-13 3xl:gap-x-20">
             {office.stats.map((s) => (
-              <div key={s.label} className="flex items-center gap-4">
+              <div key={s.label} className="flex flex-col sm:flex-row sm:items-center gap-4">
                 {s.google && <GoogleMark />}
                 <p className="text-18 !leading-[1.65] text-paragraph">
                   <span className="block">{s.value}</span>
@@ -149,6 +154,7 @@ const Index = () => (
       </div>
     </div>
   </section>
+  </>
 );
 
 export default Index;

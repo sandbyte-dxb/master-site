@@ -3,6 +3,7 @@ import type { ProblemsDataType } from "@/app/components/common/Sections/ProblemS
 import type { ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
 import type { ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
 import type { WhyDataType } from "@/app/components/common/Sections/WhyMetrics";
+import type { RelatedServicesData } from "@/app/components/common/AvSections/RelatedServicesSection";
 import type { EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
 import { contactData, portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import type { BackupData } from "./Sections/SyncVsBackup";
@@ -13,7 +14,7 @@ import type { ResponsibilityData } from "./Sections/ResponsibilityTable";
 // TODO: hero photo. The handoff's synchronized-data-storage-hero.webp was not supplied,
 // so the NAS storage banner stands in until it is added.
 const BANNER = "/assets/images/synchronized-data-storage/banner.webp";
-const BANNER_MOB = "/assets/images/synchronized-data-storage/banner-mob2.jpg";
+const BANNER_MOB = "/assets/images/synchronized-data-storage/banner-mob3.jpg";
 
 const SYNOLOGY = { text: "Synology", href: "/synology-partner-dubai" };
 const QNAP = { text: "QNAP", href: "/qnap-partner-dubai" };
@@ -35,13 +36,13 @@ export const bannerData: FeatureItem = {
   backgroundImageAlt: "Two storage units exchanging data in a server room",
   mobbanner: BANNER_MOB,
   buttons: [
-    { text: "Book a storage assessment", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#start", hideUrl: true },
-    { text: "Compare sync options", icon: "", bgButton: "bg-white", dark: false, href: "#options", hideUrl: true },
+    { text: "Compare sync options", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#options", hideUrl: true },
+    { text: "Book a storage assessment", icon: "", bgButton: "bg-white", dark: false, href: "#start", hideUrl: true },
   ],
   points: [
-    { value: `${portfolioData.years}+ Years`, desc: "Delivering IT in the UAE" },
+    { value: `${portfolioData.years}+`, desc: "Years delivering IT in the UAE" },
     { value: `${portfolioFormatted.clients}+`, desc: "UAE clients" },
-    { value: `${portfolioFormatted.employees}+`, desc: "In-house specialists" },
+    { value: `${portfolioFormatted.employees}+`, desc: "In-house experts and engineers" },
     { value: `${portfolioData.google_score}/5`, desc: "Google rating" },
   ],
 };
@@ -62,7 +63,7 @@ export const problemsData: ProblemsDataType = {
       },
       solution: {
         title: "One current version for everyone",
-        text: "Teams work in one shared folder synced across sites and devices, with earlier drafts kept in version history.",
+        text: "Teams work in one shared folder synced across sites and devices, with version history and file locking where supported.",
       },
     },
     {
@@ -71,18 +72,18 @@ export const problemsData: ProblemsDataType = {
         text: "Branch staff open large files from head office over a VPN, and saving a single drawing can take minutes.",
       },
       solution: {
-        title: "Instant local access, no VPN lag",
-        text: "Teams work directly from a synchronized local server at LAN speed instead of pulling heavy drawings over a slow VPN connection.",
+        title: "Local access without VPN delays",
+        text: "Teams open files from a synchronized server in their own office, while changes sync between sites in the background.",
       },
     },
     {
       problem: {
         title: "Files on personal laptops",
-        text: "Work is saved on desktops and personal cloud accounts. When an employee leaves or a laptop fails, the files go too.",
+        text: "Work is saved on desktops and personal cloud accounts. When an employee leaves or a laptop fails, those files can be lost.",
       },
       solution: {
         title: "Central storage under your control",
-        text: "Desktop and laptop folders sync straight to business storage, so files stay safe through device failures or staff changes.",
+        text: "Desktop and laptop folders sync to business storage, which keeps a central copy if a device fails or an employee leaves.",
       },
     },
     {
@@ -101,8 +102,8 @@ export const problemsData: ProblemsDataType = {
 // Each card's bottom line is the outcome for the business
 export const deliverData: ServicesDataType = {
   tag: "What We Deliver",
-  heading: "One Accurate Copy,\nNo Matter Where You Look",
-  highlightLast: 5,
+  heading: "The Latest File,\nWherever Your Teams Work",
+  highlightLast: 4,
   subhead:
     "Synchronized data storage, also called synchronized file storage, keeps the same current files on connected office servers, devices and cloud accounts, so a change saved in one place appears in the others. We scope each synchronized data deployment to your sites, users, and file types, helping teams access the latest files across offices, laptops, and Microsoft 365.",
   data: [
@@ -116,7 +117,7 @@ export const deliverData: ServicesDataType = {
       icon: "Laptop",
       title: "Device & Remote Sync",
       description: "Desktop and mobile apps give staff access to work files on laptops and phones, with chosen folders available offline.",
-      cost: { label: "Outcome:", text: "Remote staff can reach files without a VPN." },
+      cost: { label: "Outcome:", text: "Remote staff can reach files securely, often without a VPN." },
     },
     {
       icon: "CloudUpload",
@@ -134,13 +135,13 @@ export const deliverData: ServicesDataType = {
       icon: "History",
       title: "Version History",
       description: "Previous versions remain recoverable for a retention period agreed with you, subject to platform and capacity limits.",
-      cost: { label: "Outcome:", text: "A bad edit can be reversed in minutes." },
+      cost: { label: "Outcome:", text: "Earlier versions can be restored after a wrong edit." },
     },
     {
       icon: "ListChecks",
       title: "Migration & Cut-Over",
       description: "Before cut-over, we move data, folders and permissions from the old server or cloud and check them with your teams.",
-      cost: { label: "Outcome:", text: "Staff find their usual folders even after the switch." },
+      cost: { label: "Outcome:", text: "Staff know where to find their files after the switch." },
       link: { href: "/onedrive-sharepoint-file-migration" }, // the card title links here; no text, so no extra link line
     },
   ],
@@ -148,10 +149,10 @@ export const deliverData: ServicesDataType = {
 
 export const backupData: BackupData = {
   tag: "Data Protection",
-  heading: "Built for Speed.\nProtected by Design.",
+  heading: "Sync for Daily Access,\nBackup for Recovery",
   highlightLast: 3,
   subhead:
-    "Real-time sync keeps your team moving, while automated backups protect your data from accidental deletions or ransomware. We architect both together and verify a full restore before handover.",
+    "Your teams need current files every day, along with a dependable way to recover them when something goes wrong. We design real-time sync and separate backups together, and test a full restore before handover.",
   cards: [
     {
       title: "What Sync Does",
@@ -161,7 +162,7 @@ export const backupData: BackupData = {
         "Version history helps with single-file mistakes",
         "Built for live collaboration, not disaster recovery",
       ],
-      note: "Sync runs on Synology, QNAP or Microsoft 365, depending on your design.",
+      note: "The platform depends on your design.",
       more: { text: "See our Synology and QNAP services.", links: [SYNOLOGY, QNAP] },
     },
     {
@@ -184,7 +185,7 @@ export const optionsData: OptionsData = {
   heading: "NAS, Microsoft 365 or Both",
   highlightLast: 2,
   subhead:
-    "Choosing between synchronized storage solutions comes down to file size, site count, remote working and where your data needs to stay.",
+    "The right synchronized storage solution depends on your file sizes, number of sites, remote working needs and data location requirements.",
   caption: "Comparison of synchronized data storage options",
   columns: [
     { label: "On-site NAS sync", sub: "Synology, QNAP" },
@@ -206,7 +207,7 @@ export const optionsData: OptionsData = {
     },
     {
       label: "Offline working",
-      values: ["Full local access if the internet drops", "Files set to “Always keep on this device”", "Full local access in each office"],
+      values: ["Full local access if the internet drops", "Files already stored on the device", "Full local access in each office"],
     },
     {
       label: "Backup",
@@ -221,7 +222,7 @@ export const optionsData: OptionsData = {
       values: ["Hardware up front, then support", "Per-user licenses, which many businesses already have", "Hardware plus cloud storage"],
     },
     {
-      label: "Main watch-out",
+      label: "Points to plan for",
       values: [
         "Needs firmware updates and capacity planning over time",
         "Very large libraries need sync planning",
@@ -229,7 +230,7 @@ export const optionsData: OptionsData = {
       ],
     },
   ],
-  footer: "We work with Synology, QNAP and Microsoft 365. Cloud storage is delivered on Microsoft platforms.",
+  footer: "We work with Synology, QNAP and Microsoft 365. Our cloud file sync designs use Microsoft 365.",
   links: [SYNOLOGY, QNAP, { text: "Microsoft 365", href: "/microsoft-partner-dubai" }],
 };
 
@@ -238,13 +239,13 @@ export const processData: ProcedureDataType = {
   heading: "The Path to\nSynced Storage",
   highlightLast: 2,
   subhead:
-    "A structured rollout for synchronized storage solutions from first assessment to a fully documented setup. Monitoring and support after handover are provided under a GS IT AMC. Timeline and cost depend on data volume, the number of sites and users, link speed and the platform you choose.",
+    "GS IT delivers synchronized storage solutions in planned stages, with testing and documentation before handover. Monitoring and support after handover are provided under a GS IT AMC. Timeline and cost depend on data volume, the number of sites and users, link speed and the platform you choose.",
   data: [
     { title: "Assess", text: "A review of your sites, users, data volumes, link speeds and current storage." },
     { title: "Design", text: "We recommend a platform and plan the folder structure, permissions and backup." },
     { title: "Deploy & Migrate", text: "Once storage is configured, your data moves across and teams confirm access." },
     { title: "Handover", text: "Sign-off follows a tested sync, a full restore and handover of user guides." },
-    { title: "AMC Support", text: "Under a GS IT AMC, our team monitors sync, capacity and backups and applies updates." },
+    { title: "AMC Support", text: "An AMC covers sync, capacity and backup monitoring, along with regular updates." },
   ],
 };
 
@@ -268,13 +269,13 @@ export const whyData: WhyDataType = {
   heading: "One Partner for Synced\nStorage & Backups",
   highlightLast: 3,
   subhead:
-    "Slow or failed sync often traces back to network links or backup settings. GS IT covers storage, networking and backup, so the cause is investigated by one team.",
+    "Slow or failed sync often traces back to network links, permissions or storage settings. With GS IT, a single point of contact coordinates the specialists who investigate and resolve the cause.",
   columns: 4,
   data: [
     // titleAs "p": the texts under the figures are labels, not headings (same look)
     { value: "20+", title: "Acronis-certified engineers for backup and recovery.", titleAs: "p" },
-    { value: `${portfolioFormatted.clients}+`, title: "UAE clients, including Dubai Municipality, Emaar and Nakheel.", titleAs: "p" },
-    { value: "98%", title: "Client retention, because we stay accountable after go-live.", titleAs: "p" },
+    { value: `${portfolioFormatted.clients}+`, title: "UAE clients, including Dubai Municipality, Emaar and Dubai Holding.", titleAs: "p" },
+    { value: "98%", title: "Client retention across all GS IT services.", titleAs: "p" },
     { value: "0–10 min", title: "Remote response on all priorities for AMC clients.", titleAs: "p" },
   ],
   related: {
@@ -289,15 +290,27 @@ export const whyData: WhyDataType = {
   },
 };
 
+export const relatedData: RelatedServicesData = {
+  tag: "Related Services",
+  heading: "Build on Your\nSynchronized Storage",
+  highlightLast: 2,
+  subhead: "Explore other GS IT services that support the way your business stores and shares data.",
+  data: [
+    { title: "NAS Storage Solutions", description: "Local storage for shared office files.", href: "/nas-solutions" },
+    { title: "Backup as a Service", description: "Managed backups for file recovery.", href: "/backup-as-a-service" },
+    { title: "Microsoft 365", description: "OneDrive and SharePoint for your teams.", href: "/microsoft-365" },
+  ],
+};
+
 export const faqData = {
-  tag: "FAQ",
+  tag: "FAQs",
   heading: "Frequently Asked Questions\non Synchronized Data Storage",
   highlightLast: 4,
   faqData: [
     {
       question: "Is file sync the same as backup?",
       answer:
-        "No, because sync passes each change to all connected locations, including deletions and ransomware-encrypted files, while backup keeps point-in-time copies you can restore. Each synchronized data storage design we deliver includes a backup layer or connects to the one you already run.",
+        "No. Sync passes each change to all connected locations, including deletions and ransomware-encrypted files, while backup lets you return to an earlier copy. Each synchronized data storage design we deliver includes a backup layer or connects to the one you already run.",
       links: [{ text: "backup layer", href: "/backup-as-a-service" }],
     },
     {
@@ -321,15 +334,15 @@ export const faqData = {
     {
       question: "What happens if our internet connection drops?",
       answer:
-        "Staff keep working on local copies, and changes to your synchronized data upload once the connection is back. Offices with a NAS keep full access to shared folders over the local network, and OneDrive users can open any file stored on their device. If two people edit the same file offline, the platform saves both versions for review.",
+        "Staff keep working on local copies, and changes to your synchronized data upload once the connection is back. Offices with a NAS keep full access to shared folders over the local network, and OneDrive users can open any file stored on their device. If two people edit the same file offline, we set the platform to keep both versions for review where supported.",
     },
     {
       question: "How is database synchronization different from file sync?",
       answer:
-        "Database synchronization works at the transaction level, which keeps records consistent while the database is in use. File sync copies whole files after they change, and copying a live database file that way can corrupt it. For that reason, we keep databases out of shared sync folders and replicate them with tools designed for the database engine.",
+        "Database synchronization works at the transaction level, which keeps records consistent while the database is in use. File sync copies whole files after they change, and copying a live database file that way can corrupt it. For that reason, we keep databases out of shared sync folders and replicate them with database-aware tools.",
     },
     {
-      question: "Can you keep a database in step across two servers?",
+      question: "Can you keep a database synchronized across two servers?",
       answer:
         "Yes, by replicating it to a standby server that can take over if the primary fails. When clients ask us to sync a database between two servers, we check the database engine, edition and link speed first, then recommend an option such as SQL Server Always On or Veeam replication to a standby host.",
       links: [{ text: "standby server", href: "/business-continuity-disaster-recovery-dubai" }],
@@ -337,7 +350,7 @@ export const faqData = {
     {
       question: "Can you sync data between two databases at different sites?",
       answer:
-        "Yes. Data synchronization between two databases at separate locations usually runs asynchronously, with each change reaching the second site after a short delay. A stable link between offices matters most here, and the assessment shows whether that delay suits your applications.",
+        "Yes. Data synchronization between two databases at separate locations usually runs asynchronously, with each change reaching the second site after a short delay. A stable link between offices matters most here, and we check during the assessment if your applications can work with that delay.",
     },
     {
       question: "Can you work with the storage we already have?",
@@ -367,7 +380,6 @@ export const ctaData: EnquiryTabsData = {
     "Microsoft 365 use and any shared databases",
   ],
   steps: [],
-  note: "A GS IT specialist will contact you to arrange the assessment.",
   glance: {
     strong: "Synchronized data storage in Dubai",
     text: `· ${portfolioFormatted.clients}+ UAE clients · ${portfolioData.years}+ years. Storage, networking and backup from one accountable partner.`,
@@ -377,10 +389,10 @@ export const ctaData: EnquiryTabsData = {
     {
       value: "assessment",
       label: "Storage assessment",
-      title: "Request a storage assessment",
+      title: "Request a Storage Assessment",
       pickName: "Storage assessment",
       doneName: "storage assessment",
-      submitText: "Request assessment",
+      submitText: "Submit request",
     },
   ],
   formSub: "A GS IT specialist will contact you to arrange it.",
@@ -408,7 +420,7 @@ export const ctaData: EnquiryTabsData = {
   page: "synchronized-data-storage",
   formKey: "service_tabbed_enquiry",
   endpoint: "/api/form-submissions",
-  submitText: "Request assessment",
+  submitText: "Submit request",
   sendingText: "Sending…",
   smallText: "By submitting, you agree GS IT may contact you about this enquiry.",
   errorText: `Sorry, your request did not send. Please try again, or call ${contactData.phone}.`,

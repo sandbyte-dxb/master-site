@@ -16,7 +16,7 @@ import { bannerData,freeAssessmentData,handoverData,whyStayData,partnersData,tim
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} descstyle="max-w-[62ch]" desktopOverlay />
+      <BannerMain bannerData={bannerData} descstyle="max-w-[62ch]" desktopOverlay mobileImageHeight={340} mobileImagePosition="center 6%" />
       <div className="title-primary">
         <Theproblem data={SectionHeaderData} variant={'subtitle'} gridcount={4} subtitleClass="max-w-full" redtheme={true} />
       </div>

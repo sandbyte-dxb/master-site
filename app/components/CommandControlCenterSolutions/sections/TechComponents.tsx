@@ -28,13 +28,26 @@ export interface TechComponentsData {
 export default function TechComponents({ data }: { data: TechComponentsData }) {
   const [active, setActive] = useState(0);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
+  const row = useRef<HTMLDivElement>(null);
+
+  // Phones: the tabs are one swipeable row, so the picked tab slides to the left edge and shows in full (the last
+  // tabs stop at the end of the row). Moves only the row, never the page; does nothing where the tabs all fit.
+  const select = (i: number) => {
+    setActive(i);
+    const el = row.current;
+    const tab = tabs.current[i];
+    if (!el || !tab || el.scrollWidth <= el.clientWidth) return;
+    const left = el.scrollLeft + tab.getBoundingClientRect().left - el.getBoundingClientRect().left - 4; // 4px = the row's pl-1
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.scrollTo({ left, behavior: reduced ? "auto" : "smooth" });
+  };
 
   const onKey = (e: KeyboardEvent, i: number) => {
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
     e.preventDefault();
     const n = (i + (e.key === "ArrowRight" ? 1 : -1) + data.tabs.length) % data.tabs.length;
-    setActive(n);
-    tabs.current[n]?.focus();
+    select(n);
+    tabs.current[n]?.focus({ preventScroll: true });
   };
 
   return (
@@ -43,6 +56,7 @@ export default function TechComponents({ data }: { data: TechComponentsData }) {
         <SectionHeader data={data} variant="defaultBorder" />
 
         <div
+          ref={row}
           role="tablist"
           aria-label="Technical components"
           className="-ml-1 mt-52 flex gap-2 overflow-x-auto pb-1 pl-1 [scrollbar-width:none] md:ml-0 md:flex-wrap md:gap-4 md:overflow-visible md:pb-0 md:pl-0 [&::-webkit-scrollbar]:hidden"
@@ -59,7 +73,7 @@ export default function TechComponents({ data }: { data: TechComponentsData }) {
               aria-controls={`tc-panel-${i}`}
               aria-selected={active === i}
               tabIndex={active === i ? 0 : -1}
-              onClick={() => setActive(i)}
+              onClick={() => select(i)}
               onKeyDown={(e) => onKey(e, i)}
               className={`shrink-0 cursor-pointer whitespace-nowrap rounded-full border px-5 py-2.5 text-18 font-medium leading-[1.25] tracking-[-0.03em] transition-colors duration-200 lg:px-8 lg:py-4 lg:text-24 ${
                 active === i

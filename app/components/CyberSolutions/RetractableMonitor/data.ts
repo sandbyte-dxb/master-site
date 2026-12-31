@@ -2,7 +2,8 @@
 // Visible page content only: meta, OG/Twitter and schema are in ./seo.ts.
 import type { CyberSolutionContent } from "../types";
 import type { PlanningFactorsData } from "./PlanningFactors";
-import { contactData, portfolioData } from "@/app/components/common/data";
+import type { RelatedServicesData } from "@/app/components/common/AvSections/RelatedServicesSection";
+import { portfolioData } from "@/app/components/common/data";
 import { CONTACTS } from "../shared/network-security-shared";
 
 const IMG = "/assets/images/retractable-monitor";
@@ -35,20 +36,20 @@ export const retractableMonitor: CyberSolutionContent = {
   pageName: "Retractable Monitor Systems", // the enquiry form's product_page (was read from the breadcrumb schema)
   hero: {
     crumbs: [{ label: "Home", href: "/" }, { label: "Audio Visual Solutions", href: "/audio-video-solutions" }, { label: "Retractable Monitor Systems" }],
-    tag: "Retractable monitors Dubai",
+    tag: "Retractable Monitor Installation · Dubai & UAE",
     heading: "Retractable Monitor\nSystems in Dubai",
     highlightLast: 3,
     description:
       "A retractable monitor rises from the table when the meeting starts and sinks back flush when it ends. GS IT designs and installs them for boardrooms and council chambers in Dubai and across the UAE.",
     buttons: [
       { text: "Explore Monitor Types", href: "#monitor-types", outline: false, hideUrl: true },
-      { text: `Call ${contactData.phone}`, href: contactData.phoneHref, outline: true, icon: "Phone" },
+      { text: "Talk to experts", href: QUOTE, outline: true, hideUrl: true },
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "Delivering IT and AV in the UAE" },
       { value: "500+", desc: "AV projects delivered" },
-      { value: `${portfolioData.av_engineers}+`, desc: "In-house AV engineers" },
-      { value: "AVIXA CTS & ANP", desc: "Certified AV engineers" },
+      { value: "Motorized", desc: "Quiet lift & tilt" },
+      { value: "One-touch", desc: "Control from seat, remote or panel" },
     ],
     image: {
       src: `${IMG}/retractable-monitor-hero.jpg`,
@@ -63,10 +64,10 @@ export const retractableMonitor: CyberSolutionContent = {
       id: "monitor-types",
       type: "choices",
       head: {
-        tag: "Retractable monitor types",
-        heading: "Retractable Monitor Types for Every Table",
+        tag: "Monitor Options",
+        heading: "Retractable Monitor Types\nfor Every Table",
         highlightLast: 3,
-        subhead: "Unlike a fixed monitor, a retractable computer monitor leaves the table clear when it is not in use, which also helps in smaller meeting rooms. The right type depends on your table and on how people will use the screen.",
+        subhead: "GS IT supplies retractable computer monitors that leave the table clear between meetings, which is useful where space is limited. The right type depends on your table and how people will use the screen.",
       },
       columns: 4,
       groups: [
@@ -74,26 +75,26 @@ export const retractableMonitor: CyberSolutionContent = {
           items: [
             {
               image: { src: `${IMG}/retractable-monitor.jpg`, alt: "Motorized pop-up monitor rising vertically out of a slot in a conference table", width: 649, height: 403 },
-              title: "Vertical pop-up monitor",
-              text: { text: "The screen rises straight up through a narrow slot and tilts back to a comfortable viewing angle. When it lowers, only a slim strip stays visible on the table." },
+              title: "Vertical Pop-Up Monitor",
+              text: { text: "The screen rises through a narrow slot and tilts to a comfortable viewing angle." },
               rows: [{ label: "Suits", checks: ["Narrow boardroom tables", "Long rows of seats", "Tables with room underneath"] }],
             },
             {
               image: { src: `${IMG}/foldable.jpg`, alt: "Flip-up retractable monitor hinging up from a flush lid in a desk", width: 695, height: 384 },
-              title: "Flip-up (foldable) monitor",
-              text: { text: "The screen lies flat under the table surface and hinges up to the angle you set. It needs a wider cut-out but much less depth under the table." },
+              title: "Flip-Up (Foldable) Monitor",
+              text: { text: "Lies flat under the tabletop and hinges up to the angle you choose." },
               rows: [{ label: "Suits", checks: ["Thick tabletops, or tables with frames and drawers below", "Reception and executive desks"] }],
             },
             {
               image: { src: `${IMG}/retractable-monitor-rotatable.jpg`, alt: "Rotatable retractable monitor turning on its lift to face the other side of a conference table", width: 1152, height: 648 },
-              title: "Rotatable monitor",
-              text: { text: "The screen rises, then turns to face either side of the table or swings towards a presenter. One unit can serve facing seats and change direction when the room layout changes." },
+              title: "Rotatable Monitor",
+              text: { text: "Once raised, the screen turns on its lift to change the viewing direction." },
               rows: [{ label: "Suits", checks: ["Tables with seats on both sides", "Training rooms that change layout", "Seats that face a presenter"] }],
             },
             {
               image: { src: `${IMG}/retractable-monitor-all-in-one.jpg`, alt: "All-in-one retractable monitor with a conference microphone and connectivity at a delegate seat", width: 630, height: 354 },
-              title: "All-in-one monitor",
-              text: { text: "A retractable screen combined with a conference microphone and connectivity at each delegate seat, so people view, speak and connect from one position." },
+              title: "All-in-One Monitor",
+              text: { text: "View, speak and connect from a single retractable unit at each seat." },
               rows: [{ label: "Suits", checks: ["Council chambers, parliaments and assembly halls", "Boardrooms with conference microphones"] }],
             },
           ],
@@ -105,19 +106,19 @@ export const retractableMonitor: CyberSolutionContent = {
       id: "applications",
       type: "grid",
       head: {
-        tag: "Where they're used",
+        tag: "Use Cases",
         heading: "Built for Rooms Where\nEvery Seat Needs a Screen",
         highlightLast: 5,
         subhead: "A wall display works for presenting. Retractable monitor systems for boardrooms and chambers work when people read, review and decide together.",
       },
       columns: 3,
       items: [
-        { icon: I.gov, title: "Boardrooms", description: "Directors read board packs on their own screen while keeping eye contact across the table and a clear view of the video conferencing camera." },
-        { icon: I.users, title: "Council and committee chambers", description: "Each delegate sees the agenda and shared content at their seat, alongside the conference microphone system." },
-        { icon: I.target, title: "Training and operations rooms", description: "Screens rise for hands-on sessions and drop away when the room switches to briefings or workshops." },
-        { icon: I.monitor, title: "Executive offices", description: "A working screen when you need it and a clear desk when guests arrive." },
-        { icon: I.pin, title: "Reception and service desks", description: "Staff see their system while the counter stays clear for visitors." },
-        { icon: I.apps, title: "Multi-purpose meeting rooms", description: "One table serves screen-based meetings, dining and events, with the technology out of sight." },
+        { icon: I.gov, title: "Boardrooms", description: "Directors read board packs on screen and keep eye contact across the table." },
+        { icon: I.users, title: "Council & Committee Chambers", description: "Delegates follow the agenda and shared content at their seats during sessions." },
+        { icon: I.target, title: "Training & Operations Rooms", description: "Screens rise for hands-on sessions and lower when briefings begin." },
+        { icon: I.monitor, title: "Executive Offices", description: "A working screen when you need it and a clear desk when guests arrive." },
+        { icon: I.pin, title: "Reception & Service Desks", description: "Staff see their system while the counter stays clear for visitors." },
+        { icon: I.apps, title: "Multi-Purpose Meeting Rooms", description: "One table suits meetings, dining and events, with the technology out of sight." },
       ],
     },
     // 2
@@ -136,15 +137,15 @@ export const retractableMonitor: CyberSolutionContent = {
         {
           variant: "light",
           icon: I.sliders,
-          title: "Room design and selection",
+          title: "Monitor Selection & Layout",
           dim: "",
           text: ["We choose the movement, screen size and position for each seat around your table and sightlines."],
-          list: ["Seat-by-seat layout and screen sizes", "2D and 3D drawings on request"],
+          list: ["Monitor type matched to each seat", "Lift depth and clearance checked", "Screen height checked against sightlines"],
         },
         {
           variant: "light",
           icon: I.table,
-          title: "Furniture coordination",
+          title: "Furniture Coordination",
           dim: "",
           text: ["We give your carpenter or furniture supplier the cut-out sizes, clearances and cable paths before the table is built or modified."],
           list: ["Cut-out and depth details", "Power and data routes", "Finish matched to the tabletop"],
@@ -152,7 +153,7 @@ export const retractableMonitor: CyberSolutionContent = {
         {
           variant: "light",
           icon: I.route,
-          title: "Installation and integration",
+          title: "Installation & Integration",
           dim: "",
           text: ["We mount the lifts, run the cabling and connect each screen to your sources, switching and room control."],
           list: ["Mounting and cable management", "Video distribution to each seat", "Control system programming", "Testing of each lift and source"],
@@ -160,11 +161,11 @@ export const retractableMonitor: CyberSolutionContent = {
         {
           variant: "light",
           icon: I.refresh,
-          title: "Support and AV AMC",
+          title: "Support & AV AMC",
           dim: "",
           text: ["Moving parts need care. Our AV maintenance contract keeps lifts, screens and controls checked and working."],
           links: [{ text: "AV maintenance contract", href: "/av-annual-maintenance-contract" }],
-          list: ["Preventive visits with mechanism and control checks", "Fault response for AMC clients"],
+          list: ["Preventive visits with mechanism and control checks", "Inspection for wear on moving parts", "Fault response for AMC clients"],
         },
       ],
     },
@@ -179,11 +180,11 @@ export const retractableMonitor: CyberSolutionContent = {
         subhead: "You approve the layout and the table details before anything is ordered or cut.",
       },
       items: [
-        { title: "Site visit and brief", text: "We look at the room, the table (or its design), the seating plan and the AV you already have, and agree how the screens will be used.", receive: { label: "You receive", text: "A short brief covering seats, sources, control and finish" } },
-        { title: "Layout and drawings", text: "We select the monitor type and size for each position and check sightlines between seats and to the wall display and camera.", receive: { label: "You receive", text: "Layout, product list and quotation, with 2D or 3D drawings on request" } },
-        { title: "Furniture coordination and supply", text: "We share cut-out, clearance and cable details with your furniture maker, then supply the monitors and lifts.", receive: { label: "You receive", text: "Table details your furniture maker can build to, and the equipment on site" } },
-        { title: "Installation and programming", text: "Our installation team mounts and cables the lifts. Our programming team then links them to switching, video conferencing and room control.", receive: { label: "You receive", text: "Screens that rise, show the right source and respond to the room controls" } },
-        { title: "Testing and handover", text: "We test every lift, screen and control path, show your team how the room works, and hand over the documentation.", receive: { label: "You receive", text: "A tested room, user walkthrough and as-built documents" } },
+        { title: "Site Visit & Brief", text: "We check the table or its design, the seating plan and the AV you already have, and agree on how the screens will be used.", receive: { label: "You receive", text: "A short brief covering seats, sources, control and finish" } },
+        { title: "Layout & Quotation", text: "We select the monitor type and size for each position and check sightlines between seats and to the wall display and camera.", receive: { label: "You receive", text: "Monitor layout, product list and quotation" } },
+        { title: "Furniture Coordination & Supply", text: "We share cut-out, clearance and cable details with your furniture maker, then supply the monitors and lifts.", receive: { label: "You receive", text: "Table details your furniture maker can build to, and the equipment on site" } },
+        { title: "Installation & Programming", text: "Our installation team mounts and cables the lifts. Our programming team then links them to switching, video conferencing and room control.", receive: { label: "You receive", text: "Screens that rise, show the right source and respond to the room controls" } },
+        { title: "Testing & Handover", text: "We test every lift, screen and control path, show your team how to operate the monitors, and hand over the documentation.", receive: { label: "You receive", text: "Tested monitors, a user walkthrough and as-built documents" } },
       ],
     },
     // 4
@@ -198,12 +199,12 @@ export const retractableMonitor: CyberSolutionContent = {
       },
       columns: 3,
       items: [
-        { icon: I.tilt, title: "Quiet motorized lift and tilt", description: "The screen rises and angles itself towards the user as one quiet movement.", badge: { text: "Most motorized models", ...MOST } },
-        { icon: I.table, title: "Level with the table when closed", description: "Lowered, the monitor sits level with the tabletop. On vertical models only a slim strip shows, and some lids can be finished to match the table.", badge: { text: "Every motorized model", ...MOST } },
-        { icon: I.touch, title: "One-touch, remote or room control", description: "Raise screens one at a time from a sensor, or all together from a remote or the room's control panel.", badge: { text: "Depends on model", ...DEPENDS } },
-        { icon: I.layers, title: "Shared or individual content", description: "Show the same presentation at every seat, or let each seat view its own source.", badge: { text: "Depends on room design", ...DEPENDS } },
-        { icon: I.power, title: "Power saving when lowered", description: "Many models switch the screen off or to standby when it retracts.", badge: { text: "Depends on model", ...DEPENDS } },
-        { icon: I.shield, title: "Touch screens and safety stops", description: "Touch displays, built-in speakers, cameras and obstacle detection are available on selected ranges.", badge: { text: "Depends on model", ...DEPENDS } },
+        { icon: I.tilt, title: "Quiet Motorized Lift & Tilt", description: "The screen rises and angles itself toward the user as one quiet movement.", badge: { text: "Most motorized models", ...MOST } },
+        { icon: I.table, title: "Level with the Table When Closed", description: "The screen closes level with the table, leaving a slim strip on vertical models.", badge: { text: "Most motorized models", ...MOST } },
+        { icon: I.touch, title: "One-Touch, Remote or Room Control", description: "Raise one screen from its sensor, or all screens from a remote or control panel.", badge: { text: "Depends on model", ...DEPENDS } },
+        { icon: I.layers, title: "Shared or Individual Content", description: "Show the same presentation at every seat, or let each seat view its own source.", badge: { text: "Depends on room design", ...DEPENDS } },
+        { icon: I.power, title: "Power Saving When Lowered", description: "Many models switch the screen off or to standby when it retracts.", badge: { text: "Depends on model", ...DEPENDS } },
+        { icon: I.shield, title: "Touch Screens & Safety Stops", description: "Selected ranges offer touch displays, built-in speakers and obstacle detection.", badge: { text: "Depends on model", ...DEPENDS } },
       ],
     },
     // 5
@@ -212,27 +213,27 @@ export const retractableMonitor: CyberSolutionContent = {
       type: "overview",
       head: {
         tag: "Why GS IT",
-        heading: "One Partner\nfor the Whole Room",
+        heading: "Screens, Lifts & Controls\nPlanned as One System",
         highlightLast: 4,
-        subhead: "Retractable monitors rarely stand alone. They share a table with microphones, cabling and controls, and a room with cameras and displays.",
+        subhead: "Retractable monitors share the table with microphones, cabling and controls, and often connect to cameras and wall displays. GS IT plans these connections before the table is cut.",
       },
       layout: "row",
       tiles: [
-        { variant: "dark", icon: I.shield, title: "Certified AV engineers", dim: "", text: ["Our AV team includes AVIXA CTS and ANP holders, Certified Crestron Programmers and AMX Certified Experts."] },
+        { variant: "dark", icon: I.shield, title: `${portfolioData.av_engineers}+ Certified Engineers`, dim: "AVIXA, Crestron & AMX", dimAsText: true, text: ["Engineers plan the lifts and screens, and programmers connect the controls."] },
         {
           variant: "light",
           icon: I.route,
-          title: "The rest of the room, too",
+          title: "Connected Room Systems",
           dim: "",
-          text: ["We also deliver video conferencing, conference audio and complete boardroom AV, so the screens, microphones and camera can run from one control panel, with one team to call for support."],
+          text: ["We also deliver video conferencing, audio solutions and boardroom AV that run from the same control panel."],
           links: [
             { text: "video conferencing", href: "/video-conferencing-solutions" },
-            { text: "conference audio", href: "/audio-video-solutions" },
+            { text: "audio solutions", href: "/audio-video-solutions" },
             { text: "boardroom AV", href: "/boardroom-av-solutions" },
           ],
         },
-        { variant: "light", icon: I.users, title: "Specialists at each stage", dim: "", text: ["Design, installation, programming and support are handled by dedicated teams."] },
-        { variant: "light", icon: I.pin, title: "Dubai-based team", dim: "", text: ["Our engineers work from SIT Tower, Dubai Silicon Oasis, and on site across the UAE."] },
+        { variant: "light", icon: I.users, title: "Tested Seat by Seat", dim: "", text: ["Before handover, we test the lift movement, picture and controls at each seat and correct any faults we find."] },
+        { variant: "light", icon: I.pin, title: "Easier On-Site Support", dim: "", text: ["Our Dubai-based engineers handle site visits, installation and later maintenance visits for clients across the UAE."] },
       ],
     },
     // 6
@@ -251,38 +252,27 @@ export const retractableMonitor: CyberSolutionContent = {
         { question: "How does a motorized pop-up monitor work?", answer: "An electric lift under the table raises the screen through a slot, then tilts it to a viewing angle. A second press lowers it until it sits flush with the tabletop. Control can come from a sensor on the unit, a remote or the room control system, and many models switch the screen off when lowered." },
         { question: "Should I choose a pop-up or a flip-up retractable monitor?", answer: "Choose a vertical pop-up when the table has enough depth underneath and you want the slimmest visible strip. Choose a flip-up when the tabletop is thick, or when frames and drawers limit the space below. We confirm which type fits after checking your table on site." },
         { question: "Can retractable monitors be fitted into an existing conference table?", answer: "Often, yes. It depends on the tabletop thickness, the space and frame underneath, and whether power and cables can reach each seat. We check the table first. If it cannot take a lift safely, we recommend a different model or work with your furniture maker on a modified top." },
-        { question: "What does a retractable monitor need under the table?", answer: "Each lift needs clear depth for its mechanism, a power supply and a cable path for video and control. Vertical models need the most depth, roughly the height of the screen. We plan these routes with your furniture maker before the table is built or cut." },
+        { question: "What does a retractable monitor need under the table?", answer: "Each lift needs clear depth for its mechanism, a power supply and a cable path for video and control. Vertical models need the most depth because the whole screen and its lift are stored below the tabletop. We plan these routes with your furniture maker before the table is built or cut." },
         { question: "Can retractable monitors work with video conferencing and room control?", answer: "Yes. Each screen can show a laptop, the meeting room PC or the video call, and the lifts can be raised and lowered from a control panel together with lighting and the camera. How far this goes depends on the monitor models and the control system in the room.", links: [{ text: "control system", href: "/av-programming" }] },
-        { question: "How long does a retractable monitor installation take?", answer: "It depends on the number of seats, whether the table is new or existing, and how much integration the room needs. Table work usually sets the pace. We agree the schedule in the quotation and plan on-site work around your office hours where needed." },
+        { question: "How long does a retractable monitor installation take?", answer: "It depends on the number of seats, whether the table is new or existing, and how much integration the room needs. Table work usually sets the pace. We agree on the schedule in the quotation and plan on-site work around your office hours where needed." },
         { question: "Does GS IT maintain retractable monitors after installation?", answer: "Yes. Our AV annual maintenance contract covers preventive visits, checks on lifts, screens and controls, and fault response. Regular inspection catches wear on lifts and hinges early, so we recommend starting the contract at handover, on the day the room goes live." },
       ],
-      related: {
-        label: "Related",
-        links: [
-          { text: "AV solutions", href: "/audio-video-solutions" },
-          { text: "Meeting room solutions", href: "/meeting-room-solutions" },
-          { text: "Boardroom AV", href: "/boardroom-av-solutions" },
-          { text: "Video conferencing", href: "/video-conferencing-solutions" },
-          { text: "AV installation & integration", href: "/av-installation-and-integration" },
-          { text: "AV maintenance contract", href: "/av-annual-maintenance-contract" },
-        ],
-      },
     },
   ],
   contact: {
-    tag: "Retractable monitor quote",
-    heading: "Planning a Room With\nRetractable Monitors?",
+    tag: "Get in Touch",
+    heading: "Planning to Install\nRetractable Monitors?",
     highlightLast: 2,
-    text: "Send us the table size, the number of seats and a photo or drawing of the room. An AV engineer will reply with suitable models and a quotation. The price depends on the number of seats, the monitor type, the table work and the level of room control.",
+    text: "Send us the table size, the number of seats and a photo or drawing of the room. An AV engineer will review the details and arrange a site visit before preparing your quotation. The price depends on the number of seats, the monitor type, the table work and the level of room control.",
     steps: [
-      { title: "Share your room", text: "Use the form, or send a drawing of the table." },
+      { title: "Share your table details", text: "Use the form, or send a drawing of the table." },
       { title: "We visit and advise", text: "We check the table, seats and existing AV." },
       { title: "You receive options", text: "Monitor types, layout and an itemized quote." },
     ],
     image: `${IMG}/retractable-monitor.jpg`,
     contacts: CONTACTS,
     formId: QUOTE.slice(1),
-    formTitle: "Request a Retractable Monitor Quote",
+    formTitle: "Book a Consultation",
     formSub: "Fields marked * are required.",
     select: {
       name: "service",
@@ -298,8 +288,8 @@ export const retractableMonitor: CyberSolutionContent = {
       ],
     },
     engineer: "AV engineer",
-    messageLabel: "Tell us about your room",
-    submit: "Request a Quote",
+    messageLabel: "Tell us about your table and seats",
+    submit: "Submit request",
   },
 };
 
@@ -313,11 +303,25 @@ export const planningFactors: PlanningFactorsData = {
     subhead: "We check each of these points on the site visit, so the table and the screens fit the first time.",
   },
   items: [
-    { title: "Table thickness and depth below", text: "Vertical lifts need space under the table for the full screen height. Flip-up models need far less." },
-    { title: "Screen size and viewing distance", text: "Seat depth and reading distance set the screen size, from compact delegate screens to larger desk displays." },
-    { title: "Seats per screen", text: "One screen per person, one shared between two, or a rotatable screen that turns towards facing seats." },
-    { title: "Power and cable routes", text: "Each lift needs power and video. Paths through table legs, floor boxes or raised floors are planned early." },
-    { title: "Control and integration", text: "Stand-alone buttons, a remote, or full control from the room system alongside lighting and video conferencing." },
-    { title: "Finish and new or existing table", text: "New tables can be designed around the lifts. Existing tables can often be adapted once we have checked their structure." },
+    { title: "Table Thickness & Depth Below", text: "Vertical models store the full screen and lift under the table, while flip-up models suit tables with less space below." },
+    { title: "Screen Size & Viewing Distance", text: "Seat depth and reading distance set the screen size, from compact delegate screens to larger desk displays." },
+    { title: "Seats per Screen", text: "One screen per person, one shared between two, or a rotatable screen that turns toward facing seats." },
+    { title: "Power & Cable Routes", text: "Each lift needs power and video. Paths through table legs, floor boxes or raised floors are planned early." },
+    { title: "Control & Integration", text: "Stand-alone buttons, a remote, or full control from the room system alongside lighting and video conferencing." },
+    { title: "Finish & New or Existing Table", text: "New tables can be designed around the lifts. Existing tables can often be adapted once we have checked their structure." },
+  ],
+};
+
+// Related Services: link cards above the FAQ, rendered by the common RelatedServicesSection
+export const relatedServicesData: RelatedServicesData = {
+  tag: "Related Services",
+  heading: "AV Systems That Work\nwith Your Monitors",
+  highlightLast: 3,
+  subhead: "GS IT's specialists can also supply the AV systems that your retractable monitors connect to.",
+  data: [
+    { title: "Boardroom AV", description: "Displays, audio and control for executive rooms.", href: "/boardroom-av-solutions" },
+    { title: "Meeting Room Solutions", description: "Equipment for everyday team meetings.", href: "/meeting-room-solutions" },
+    { title: "Video Conferencing", description: "Cameras and audio for remote participants.", href: "/video-conferencing-solutions" },
+    { title: "AV Control & Room Automation", description: "One panel for screens, lights and sound.", href: "/av-control-room-automation" },
   ],
 };

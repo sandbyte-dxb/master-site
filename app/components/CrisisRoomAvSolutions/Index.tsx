@@ -23,7 +23,7 @@ import { data } from "./data";
 // Trusted By, client reviews, enquiry form and related cards stand in for the design's own versions of them.
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData} descstyle="max-w-[52ch]" desktopOverlay tabletOverlay />
+    <BannerMain bannerData={data.bannerData} descstyle="max-w-[52ch]" desktopOverlay tabletOverlay mobileImageHeight={340} mobileImagePosition="right 26%" />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <Overview data={data.overviewData} variant="defaultBorder" />
     <RoomSystems data={data.roomsData} variant="defaultBorder" />

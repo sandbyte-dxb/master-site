@@ -16,7 +16,7 @@ const boldCls = "font-medium text-primary";
 
 const asIs = (text: string): ReactNode => text;
 
-// Renders text with the given phrases turned into links (external hrefs open in a new tab)
+// Renders text with the given phrases turned into links (external hrefs and PDF files open in a new tab)
 // format (optional): applied to every piece of the text, links included, e.g. keepCaseWords for text forced to
 // lowercase. Left off, the text renders as given.
 export function Linked({
@@ -51,9 +51,9 @@ export function Linked({
           {format(l.text)}
         </HashButton>,
       );
-    } else if (/^(https?:|tel:|mailto:)/.test(l.href)) {
+    } else if (/^(https?:|tel:|mailto:)|\.pdf$/.test(l.href)) {
       out.push(
-        <a key={`l${i}`} href={l.href} {...(l.href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})} className={className}>
+        <a key={`l${i}`} href={l.href} {...(/^http|\.pdf$/.test(l.href) ? { target: "_blank", rel: "noopener" } : {})} className={className}>
           {format(l.text)}
         </a>,
       );
