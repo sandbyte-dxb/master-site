@@ -12,11 +12,11 @@ import ProblemSolution from "@/app/components/common/AvSections/ProblemSolution"
 import WhyChooseUs from "@/app/components/common/AvSections/WhyChooseUs";
 import DeploymentStages from "@/app/components/common/AvSections/DeploymentStages";
 import AmcSection from "@/app/components/common/AvSections/AmcSection";
+import RelatedServicesSection from "@/app/components/common/AvSections/RelatedServicesSection";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 // Page's own sections, where no shared component has the design's layout
 import CenterTypes from "./sections/CenterTypes";
 import TechComponents from "./sections/TechComponents";
-import RelatedList from "./sections/RelatedList";
 import { data } from "./data";
 
 // /command-and-control-center-solutions, built from the approved page design. The site's shared header, footer,
@@ -35,6 +35,7 @@ const Index = () => (
     <PartnerGroups data={data.partnersData} variant="defaultBorder" uniformLogos />
     <DeploymentStages data={data.deploymentData} variant="defaultBorder" />
     <AmcSection data={data.amcData} variant="defaultBorder" />
+    <RelatedServicesSection data={data.relatedData} columns={3} variant="defaultBorder" subtitleClass="max-w-[56ch]" />
     <FaqSection faqHeaderData={data.faqData} faqData={data.faqData.items} variant="defaultBorder" numberOfListLeft={5} />
     <EnquiryTabs
       id="contact"
@@ -55,7 +56,6 @@ const Index = () => (
         </>
       }
     />
-    <RelatedList data={data.relatedData} />
   </>
 );
 

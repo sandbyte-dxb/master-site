@@ -477,44 +477,6 @@ export const visitorManagementSystem: ElvPage = {
       ],
     },
     {
-      id: "quote",
-      type: "callback",
-      tag: "Get started",
-      image: `${IMG}/vms-hero.webp`,
-      imageRatio: 0.359,
-      tabletOverlay: true, // 768–1279px: the ticks run over the photo, so they need the tablet fade (as on queue management)
-      heading: "Switch to Visitor Management\nThat Speeds Up Check-In",
-      highlightLast: 4,
-      text: "Tell us how many visitors, couriers and contractors arrive each day, and we’ll plan the check-in flow with you.",
-      ticks: [
-        "Reception walkthrough before any quote",
-        "Software matched to your visitor volume",
-        "Tested with your access control",
-        "AMC support after handover",
-      ],
-      // Hidden: the form beside this section is the only action
-      // buttons: [
-      //   { text: "Book a Site Survey", href: "#quote" },
-      //   { text: "See How We Deploy", href: "#ac-steps" },
-      // ],
-      form: {
-        title: "Request a Call Back",
-        subtitle:
-          "Share a few details about your reception, and an engineer will plan your walkthrough.",
-        submitText: "Submit request",
-        fields: callbackFields([
-          "Visitor check-in kiosks",
-          "Emirates ID & passport scanning",
-          "Visitor pre-registration",
-          "Contractor management",
-          "Access control integration",
-          "Multi-site rollout",
-          "Visitor management AMC",
-          "Other",
-        ]),
-      },
-    },
-    {
       id: "faq",
       type: "faq",
       head: {
@@ -597,7 +559,12 @@ export const visitorManagementSystem: ElvPage = {
       heading: "Switch to Visitor Management\nThat Speeds Up Check-In",
       highlightLast: 4,
       text: "Tell us how many visitors, couriers and contractors arrive each day, and we’ll plan the check-in flow with you.",
-      ticks: ["Reception walkthrough before any quote", "Software matched to your visitor volume", "Tested with your access control", "AMC support after handover"],
+      ticks: [
+        "Reception walkthrough before any quote",
+        "Software matched to your visitor volume",
+        "Tested with your access control",
+        "AMC support after handover",
+      ],
       // Hidden: the form beside this section is the only action
       // buttons: [
       //   { text: "Book a Site Survey", href: "#quote" },
@@ -605,7 +572,8 @@ export const visitorManagementSystem: ElvPage = {
       // ],
       form: {
         title: "Request a Call Back",
-        subtitle: "Share a few details about your reception, and an engineer will plan your walkthrough.",
+        subtitle:
+          "Share a few details about your reception, and an engineer will plan your walkthrough.",
         submitText: "Submit request",
         fields: callbackFields([
           "Visitor check-in kiosks",

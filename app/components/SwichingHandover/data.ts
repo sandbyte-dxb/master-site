@@ -40,9 +40,9 @@ export const bannerData = {
     "If your current contract is not working, you do not have to wait it out or start from zero. GS IT manages the full handover, keeping your team supported through every stage of the switch.",
 
   bullets: [
-    "No obligation to switch",
-    "No gap in support",
-    "One engineer leads the switch",
+    "No obligation to \nswitch",
+    "No gap in \nsupport",
+    "One engineer leads the \nswitch",
   ],
 
   buttons: [
@@ -68,8 +68,11 @@ export const bannerData = {
   backgroundImage: "/assets/images/structured-handover/banner.webp",
   // One alt for every screen size and the share image
   backgroundImageAlt: "IT team reviewing handover plans around a table",
-  // Phone background image: add the path here when it is ready
+  // Phone background image
   mobbanner: "/assets/images/structured-handover/mobile-banner.jpg",
+  // Tablets (768–1279px): the same photo as phones, at the right behind a white fade
+  tabletImage: "/assets/images/structured-handover/mobile-banner.jpg",
+  tabletImageFade: "linear-gradient(90deg, #fff 0%, #fff 46%, rgb(255 255 255 / 85%) 57%, rgb(255 255 255 / 0) 74%)",
 };
 
 export const freeAssessmentData = {

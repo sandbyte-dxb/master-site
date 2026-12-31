@@ -20,7 +20,7 @@ const OG_TITLE = "Synchronized Data Storage in Dubai | GS IT";
 const OG_DESCRIPTION =
   "One current version of every file across your offices, devices and cloud. Designed, deployed and supported by GS IT in Dubai.";
 
-// Share image: the mobile banner (synchronized-data-storage/banner-mob2.jpg), with its real size and type and the banner alt.
+// Share image: the mobile banner (synchronized-data-storage/banner-mob3.jpg), with its real size and type and the banner alt.
 export async function synchronizedDataStorageMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(bannerData);
   return {

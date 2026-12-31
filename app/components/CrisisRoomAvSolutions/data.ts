@@ -47,40 +47,39 @@ const ICON = {
 const IMG = "/assets/images/crisis-room-av-solutions";
 
 const bannerData: BannerData = {
-  tag: "One Room. One Picture. Every Decision Faster.",
+  tag: "Emergency & Crisis Room Design · Dubai & UAE",
   heading: "Crisis Room AV Solutions \n in Dubai & the UAE",
   highlightLast: 5,
   description:
-    "When an incident breaks, your team should not be switching between laptops and phone lines. GS IT builds crisis rooms that put live feeds, data and every stakeholder on one wall, controlled from one panel, and kept ready for the day you need it.",
+    "When an incident happens, your team needs current information and direct contact with decision makers. GS IT designs crisis rooms with shared video walls, conferencing and simple controls to support a fast, informed response.",
   backgroundImage: `${IMG}/banner.jpeg`,
   // One alt for every screen size (mob-banner.jpeg is a crop of banner.jpeg); also the share image alt
   backgroundImageAlt: "Crisis team at a meeting table while a presenter points to a live map on a video wall",
   mobbanner: `${IMG}/mob-banner.jpeg`,
   buttons: [
     {
-      text: "Book a crisis room assessment",
-      shortText: "Book an assessment",
-      icon: "ArrowRight",
-      bgButton: "bg-primary",
-      dark: true,
-      href: enquiryHref("new"),
-      hideUrl: true,
-    },
-    {
       text: "Explore room types",
       icon: "ArrowRight",
       hoverScroll: true,
+      bgButton: "bg-primary",
+      dark: true,
+      href: "#rooms",
+      hideUrl: true,
+    },
+    {
+      text: "Book your consultation",
+      icon: "ArrowRight",
       bgButton: "bg-white",
       dark: false,
-      href: "#rooms",
+      href: enquiryHref("new"),
       hideUrl: true,
     },
   ],
   points: [
     { value: "{years}+ years", desc: "Delivering AV & IT in the UAE" },
     { value: "{clients_formatted}+", desc: "UAE businesses supported" },
-    { value: "{employees}+", desc: "In-house specialists" },
-    { value: "{google_score}/5", desc: "Google rating" },
+    { value: "{av_engineers}+", desc: "Certified AV engineers" },
+    { value: "500+", desc: "AV projects delivered" },
   ],
 };
 
@@ -89,7 +88,7 @@ const overviewData: ITArchitectureData = {
   heading: "Connect. Monitor. \n Respond.",
   highlightLast: 1,
   subhead:
-    "A crisis room is where scattered information becomes one shared picture, and that picture becomes a decision. GS IT designs crisis room management solutions for organizations in Dubai and the UAE that need to see an incident, agree a response and act quickly.",
+    "A crisis room gives decision makers and responders the same view of an incident as it develops. GS IT designs crisis room management solutions for organizations that need to assess the situation, agree on a response and act quickly.",
   // Photo, four cards, photo (common GridwithImageCard)
   items: [
     {
@@ -100,7 +99,7 @@ const overviewData: ITArchitectureData = {
     },
     { type: "card", icon: ICON.people, title: "Connect", description: "Leadership, response teams and remote stakeholders on one call." },
     { type: "card", icon: ICON.wall, title: "Monitor", description: "Your live sources on one wall, in layouts built for each incident type." },
-    { type: "card", icon: ICON.bolt, title: "Respond", description: "Decisions made on what is happening now, not minutes ago." },
+    { type: "card", icon: ICON.bolt, title: "Respond", description: "Decisions based on live information the whole room can see." },
     { type: "card", icon: ICON.panel, title: "One Panel Runs It All", description: "Trained staff can run the room without an AV technician present." },
     { type: "image", image: `${IMG}/usecase4.jpeg`, alt: "Leadership team reviewing data on a shared screen", title: "Leadership team" },
   ],
@@ -197,17 +196,17 @@ const roomsData: RoomSystemsData = {
 
 const componentsData: ComponentTabsData = {
   tag: "Technical Components",
-  heading: "See, Talk and Control. \n One Accountable Team.",
+  heading: "The Systems That Connect \n Your Crisis Team",
   highlightLast: 3,
   subhead:
-    "Visualization, communication, control and the infrastructure underneath, delivered end to end. Fewer gaps between an AV vendor, a cabling contractor and your IT team.",
+    "GS IT plans the displays, conferencing, control and infrastructure together, which reduces gaps between suppliers during an incident.",
   tabs: [
     {
       title: "Visualization",
       items: [
         { img: `${IMG}/comp-led-wall.jpeg`, alt: "Seamless fine-pitch LED wall in a meeting space", title: "Fine-Pitch LED Walls", text: "Bezel-free, bright and readable at operator distance." },
         { img: `${IMG}/comp-lcd-wall.jpeg`, alt: "Six-panel LCD video wall showing camera feeds", title: "LCD Video Walls", text: "Narrow-bezel tiles for 24/7 monitoring rooms." },
-        { img: `${IMG}/comp-wall-processor.jpeg`, alt: "Video wall processor in a rack beside its setup screen", title: "Wall Processors", text: "Connected sources in the windows you choose, saved as layouts." },
+        { img: `${IMG}/comp-wall-processor.jpeg`, alt: "Video wall processor in a rack beside its setup screen", title: "Wall Processors", text: "Arranges live sources on the wall and saves each layout." },
         { img: `${IMG}/comp-operator-displays.jpeg`, alt: "Operator desk with two monitors showing camera feeds and a floor plan", title: "Operator Displays", text: "Desk screens and KVM for each response role." },
       ],
     },
@@ -232,7 +231,7 @@ const componentsData: ComponentTabsData = {
     {
       title: "Infrastructure",
       items: [
-        { img: `${IMG}/comp-structured-cabling.jpeg`, alt: "Patch panel with neat cabling and a cable tester", title: "Structured Cabling", text: "TIA/EIA-standard cabling, Fluke tested." },
+        { img: `${IMG}/comp-structured-cabling.jpeg`, alt: "Patch panel with neat cabling and a cable tester", title: "Structured Cabling", text: "ANSI/TIA-standard cabling, Fluke tested." },
         { img: `${IMG}/comp-av-network.jpeg`, alt: "Network switch and firewall in an equipment rack", title: "Segmented AV Network", text: "Sensitive feeds kept off shared networks." },
         { img: `${IMG}/comp-ups.jpeg`, alt: "Rack-mounted UPS units", title: "UPS & Redundancy", text: "Backup power for key equipment during an outage." },
         { img: `${IMG}/comp-racks-mounting.jpeg`, alt: "Video wall mounting frame with an equipment rack beside it", title: "Racks & Mounting", text: "Labeled, tidy and easy to service." },
@@ -254,8 +253,8 @@ const componentsData: ComponentTabsData = {
 // Logos: the site's own partner logo files (sharper than the small JPEGs that came with the design)
 const partnersData: PartnerGroupsData = {
   tag: "Technology Partners & Certifications",
-  heading: "Proven Platforms. \n Certified Hands.",
-  highlightLast: 2,
+  heading: "Crisis Room Technology \n from Trusted Brands",
+  highlightLast: 3,
   subhead:
     "We specify from brands built for always-on rooms, chosen for your incidents and your existing systems, and installed by our certified AV engineers.",
   groups: [
@@ -300,19 +299,19 @@ const partnersData: PartnerGroupsData = {
     },
   ],
   creds: [
-    { icon: ICON.lines, title: "TIA/EIA Cabling Standards", text: "Every link Fluke tested and certified at handover." },
-    { icon: ICON.award, title: "Certified AV Engineers", text: "AVIXA CTS and ANP, plus AMX, Crestron and Biamp certifications." },
-    { icon: ICON.shield, title: "SIRA Requirements", text: "Delivered to SIRA requirements where the facility is regulated." },
-    { icon: ICON.doc, title: "Partner Status", text: "Crestron Certified Integrated Partner, Yealink Gold Partner and authorized Biamp dealer." },
+    { icon: ICON.lines, title: "Certified Cabling", text: "Links tested with Fluke equipment to ANSI/TIA standards." },
+    { icon: ICON.award, title: "AV Engineer Credentials", text: "Our engineers hold AVIXA CTS and ANP, AMX, Crestron and Biamp certifications." },
+    { icon: ICON.shield, title: "SIRA-Regulated Sites", text: "Security systems follow SIRA requirements where they apply." },
+    { icon: ICON.doc, title: "Manufacturer Partnerships", text: "Authorized Biamp dealer, Yealink Gold Partner and Crestron Certified Integrated Partner." },
   ],
 };
 
 const capabilitiesData: CapabilityOutcomesData = {
   tag: "Capabilities & Outcomes",
-  heading: "Every Capability \n Tied to a Faster Response",
-  highlightLast: 5,
+  heading: "What Your Team Gains \n During an Incident",
+  highlightLast: 3,
   subhead:
-    "What the room can do matters less than what your team can decide with it. Each capability below maps to an outcome you can test in a drill.",
+    "A well-planned crisis room helps leaders understand the situation, reach the right people and coordinate a unified response.",
   cards: [
     { cap: "Video wall integration", title: "Faster Decisions", text: "Live feeds, maps and dashboards on one fine-pitch LED or LCD wall.", outcome: "Leaders stop switching between systems to see the facts." },
     { cap: "Real-time information display", title: "Shared Situational Awareness", text: "CCTV, alerts and operational data presented side by side.", outcome: "Everyone in the room works from the same picture." },
@@ -348,28 +347,28 @@ const problemsData: ProblemsData = {
   solutionTag: "Our solution",
   rows: [
     {
-      problem: { title: "Information Is Scattered", text: "CCTV on one screen, the dashboard on another, the map on someone’s tablet. Few people get the whole picture." },
-      solution: { title: "Your Key Sources, One Wall", text: "A wall processor shows your connected sources side by side, so the room works from the same picture." },
+      problem: { title: "Key information is spread out", text: "Teams check CCTV, dashboards and maps on separate screens, and few people see the whole situation." },
+      solution: { title: "All key sources on one wall", text: "CCTV, dashboards and maps appear side by side on the video wall for everyone in the room." },
     },
     {
-      problem: { title: "Remote Leaders Struggle to Join", text: "The CEO is traveling and the agency liaison is off site. Valuable minutes go on dial-in codes." },
-      solution: { title: "One-Touch Conferencing", text: "Teams, Zoom or Webex start from the panel, with cameras and mics already framed for the table." },
+      problem: { title: "Remote leaders struggle to join", text: "Executives and agency contacts who are off site lose valuable minutes to dial-in codes and call setup." },
+      solution: { title: "Remote teams connected in one touch", text: "The room joins a Teams, Zoom or Webex call from the panel, with cameras and microphones already set up." },
     },
     {
-      problem: { title: "Too Few People Can Run It", text: "The room may depend on one technician who may not be there at 3 a.m. on the night it matters." },
-      solution: { title: "Incident Presets on One Panel", text: "Each scenario has a saved layout. Trained staff can bring the room up quickly." },
+      problem: { title: "Only one person can operate the room", text: "The response is delayed when the technician who knows the system is not available during an incident." },
+      solution: { title: "Simple presets for trained staff", text: "Trained staff can prepare the room for an incident from saved layouts on the touch panel." },
     },
     {
-      problem: { title: "The Room Can Fail After Months Idle", text: "Crisis rooms can sit unused for months. Firmware falls behind or a source stops working, and it may only show up during an incident." },
-      solution: { title: "Scheduled Readiness Checks", text: "An AV AMC tests every source, layout and call path on a set schedule, so problems are found early." },
+      problem: { title: "Faults stay hidden between incidents", text: "A room left unused for months can develop faults or run outdated firmware without anyone noticing." },
+      solution: { title: "Faults found through regular testing", text: "An AV AMC checks sources, layouts, firmware and call paths on schedule, leaving time for repairs before an incident." },
     },
     {
-      problem: { title: "Sensitive Feeds on a Shared Network", text: "Security video and incident data may share a network with guest Wi-Fi and printers." },
-      solution: { title: "Segmented, Secured AV Network", text: "AV traffic is isolated and access is controlled, agreed with your IT and security teams." },
+      problem: { title: "Sensitive feeds on a shared network", text: "Security footage and incident data can be exposed when they share a network with guest devices." },
+      solution: { title: "Segmented, secured AV network", text: "AV traffic runs on a separate network segment, with access rules agreed on with your IT and security teams." },
     },
     {
-      problem: { title: "A Wall Not Everyone Can Read", text: "Small windows on a distant wall are hard to read from some seats, so details can be missed." },
-      solution: { title: "Sized to the Viewing Distance", text: "Pixel pitch, wall size and layouts are set from where your team actually sits." },
+      problem: { title: "Wall content is hard to read", text: "People in the farthest seats miss important details when windows and text on the wall are too small." },
+      solution: { title: "Sized to the viewing distance", text: "We set the screen size, pixel pitch and layouts according to where your team sits and what it needs to read." },
     },
   ],
 };
@@ -382,12 +381,12 @@ const reviewsHeader = {
 
 const whyData: WhyDataType = {
   tag: "Why GS IT",
-  heading: "An AV Integrator \n That Also Runs Your IT",
-  highlightLast: 5,
+  heading: "Crisis Room AV Backed by \n Network & Security Specialists",
+  highlightLast: 4,
   subhead:
-    "A crisis room is only as reliable as the network, cabling and security underneath it. When those sit with different vendors, faults can fall between them. We own every layer.",
+    "A crisis room depends on the network, cabling and security systems behind it. GS IT has specialists in each of these areas who plan the room together, which makes faults easier to trace and resolve.",
   feature: {
-    title: "One partner. Every layer of the room.",
+    title: "AV, Network & Security in One Project",
     text: "A typical crisis room project involves an AV vendor, a cabling contractor, a network team and a security integrator. With GS IT, it is one contract and one point of accountability.",
     layers: [
       { label: "Video walls, conferencing & control", tag: "AV" },
@@ -398,12 +397,12 @@ const whyData: WhyDataType = {
     ],
   },
   items: [
-    { title: "Engineered Around Your Protocols", description: "Layouts follow your response plan, not a template." },
-    { title: "Existing Systems Integrated", description: "We reuse CCTV and dashboards that still work." },
-    { title: "Programming Kept In House", description: "Our engineers write and test your control code." },
-    { title: "Drilled Before Sign-Off", description: "Your team runs a live scenario before we close." },
-    { title: "Built to Expand", description: "Spare capacity to add screens and sources later." },
-    { title: "AVIXA-Certified AV Engineers", description: "CTS and ANP certified specialists on our AV team.", links: [{ text: "AV team", href: "/audio-video-solutions" }] },
+    { title: "Engineered Around Your Protocols", description: "Layouts and presets follow your response plan and the incident types you prepare for." },
+    { title: "Existing Systems Integrated", description: "CCTV and dashboards that still perform well stay in use, reducing replacement costs." },
+    { title: "Programming Kept In House", description: "Our engineers write, test and update the control code for your panels and presets." },
+    { title: "Drilled Before Sign-Off", description: "Your team practices a live scenario with our engineers before the project closes." },
+    { title: "Built to Expand", description: "Spare capacity leaves room for more screens, sources and operator desks later." },
+    { title: "AVIXA-Certified AV Engineers", description: "CTS and ANP certified specialists from our AV team design and commission the room.", links: [{ text: "AV team", href: "/audio-video-solutions" }] },
   ],
 };
 
@@ -412,14 +411,14 @@ const deploymentData: DeploymentDataType = {
   heading: "From First Assessment \n to a Tested Crisis Room",
   highlightLast: 5,
   subhead:
-    "You approve the design before anything is ordered, and you approve the room after a live drill. One project team is accountable from assessment to handover.",
+    "The project follows your response protocols, with your approval needed before ordering and again after a live drill.",
   labels: { list: "What happens", you: "Your involvement", out: "Output of this stage", time: "Typical duration" },
   nav: { prev: "← Previous", next: "Next stage →" },
   stages: [
     {
       title: "Assess",
       summary: "Room, sources and protocols",
-      lead: "We start with how your team responds, not with a product list. Everything that follows is sized to what we find here.",
+      lead: "This stage shows how your team responds today and what the room must support.",
       list: [
         "Room dimensions, seating and viewing distances measured",
         "Sources that must reach the wall listed and tested",
@@ -435,13 +434,13 @@ const deploymentData: DeploymentDataType = {
       title: "Design",
       gate: "Your approval",
       summary: "Wall layouts and signal flow",
-      lead: "You see what will be built, and how each incident will look on the wall, before anything is ordered.",
+      lead: "We turn your response plan into wall layouts, drawings and an equipment list for your approval.",
       list: [
-        "Wall size and pixel pitch set from the viewing distance",
-        "Layouts drafted for each incident type",
-        "Signal flow and system schematic issued",
-        "Network, security and redundancy agreed with IT",
-        "Power and containment needs shared with your fit-out team",
+        "Screen size and pixel pitch matched to the farthest seat",
+        "Wall layout prepared for each incident type",
+        "Signal paths and system schematic drawn up",
+        "Network, security and backup needs agreed on with IT",
+        "Power and containment details sent to your fit-out team",
       ],
       you: "Review and approve the design. Nothing is ordered until you approve.",
       out: "Approved design pack and final bill of materials",
@@ -450,13 +449,13 @@ const deploymentData: DeploymentDataType = {
     {
       title: "Build & Program",
       summary: "Rack built and tested off site",
-      lead: "The rack is built, wired and programmed in our workshop, so faults are found there, not in your room.",
+      lead: "Equipment is assembled and programmed off site, which gives us time to correct faults before delivery.",
       list: [
-        "Equipment ordered against the approved bill of materials",
-        "Rack assembled, wired and labeled off site",
-        "Devices powered up and firmware updated",
-        "Control code and incident presets written",
-        "Bench test of every source and output",
+        "Approved equipment ordered",
+        "Rack wired and labeled in our workshop",
+        "Firmware updated on each device",
+        "Incident presets and control code written",
+        "Sources and outputs tested on the bench",
       ],
       you: "None needed. We share progress and delivery dates.",
       out: "Tested rack, ready for site",
@@ -465,13 +464,13 @@ const deploymentData: DeploymentDataType = {
     {
       title: "Integrate",
       summary: "Install and connect your systems",
-      lead: "We install alongside your fit-out contractors and connect the room to the systems you already run.",
+      lead: "Our team installs the room around your fit-out schedule and links it to your existing systems.",
       list: [
-        "Cabling run and certified to TIA/EIA standards",
-        "Video wall, displays, cameras and audio mounted",
-        "Pre-built rack and control positions installed",
-        "CCTV, dashboards and other sources connected",
-        "AV placed on its own secured network segment",
+        "Cabling run, tested and certified to ANSI/TIA standards",
+        "Displays, cameras and audio fitted",
+        "Tested rack and operator controls installed",
+        "CCTV, dashboards and other feeds linked",
+        "AV traffic placed on its own secured network segment",
       ],
       you: "Site access and coordination with your IT team",
       out: "All hardware installed and connected",
@@ -480,12 +479,12 @@ const deploymentData: DeploymentDataType = {
     {
       title: "Commission",
       summary: "Presets, calls and failover tested",
-      lead: "This is where the room is tuned and proven, source by source and call by call.",
+      lead: "We tune the picture, sound and calls until the room performs as designed.",
       list: [
-        "Every layout checked against the approved design",
+        "Wall layouts compared with the approved design",
         "Audio tuned for clear in-room and remote speech",
-        "Conferencing tested on your chosen platforms",
-        "Failover and UPS behavior tested",
+        "Test calls made on your meeting platforms",
+        "Backup power and failover tested",
         "Presets refined with your operators",
       ],
       you: "Operators and IT available for testing",
@@ -496,13 +495,13 @@ const deploymentData: DeploymentDataType = {
       title: "Drill & Handover",
       gate: "Your sign-off",
       summary: "Live scenario, then sign-off",
-      lead: "Your team runs a live scenario in the room before we call the project complete.",
+      lead: "Your team responds to a simulated incident before the project closes.",
       list: [
-        "Scenario drill run with your operators and leadership",
-        "Every preset and call path checked on a signed list",
+        "Simulated incident run with operators and leadership",
+        "Presets and call paths signed off one by one",
         "Remote participants joined and tested",
-        "Snagging items closed out",
-        "Full handover pack delivered",
+        "Remaining snags corrected",
+        "Handover documents delivered",
       ],
       you: "Run the drill and sign off the room",
       out: "Signed handover and complete documentation",
@@ -513,8 +512,8 @@ const deploymentData: DeploymentDataType = {
 
 const amcData: AmcData = {
   tag: "AV AMC",
-  heading: "Ready on a Quiet Day. \n Proven Before the Bad One.",
-  highlightLast: 5,
+  heading: "Regular Testing That Keeps \n Your Crisis Room Ready",
+  highlightLast: 4,
   subhead:
     "A crisis room can sit idle for months. An AV AMC keeps it tested, updated and supported, so it is ready when you need it.",
   lead: {
@@ -522,14 +521,14 @@ const amcData: AmcData = {
     text: "Every visit ends with a written readiness report: what was tested, what was fixed and what needs a decision. Useful evidence for business continuity audits.",
     kpis: [
       { value: "0–10 min", label: "Remote response on all priorities" },
-      { value: "24/7", label: "Remote support" },
+      { value: "Up to 24/7", label: "Remote support, based on plan" },
     ],
   },
   items: [
-    { icon: ICON.checkbox, title: "Readiness Drills", text: "Every source, layout and call path tested on schedule." },
-    { icon: ICON.pulse, title: "Remote Monitoring", text: "Device faults flagged early, often before your team notices." },
+    { icon: ICON.checkbox, title: "Scheduled Room Tests", text: "Every source, layout and call path tested on schedule." },
+    { icon: ICON.pulse, title: "Remote Health Checks", text: "Device status reviewed on schedule to catch faults early." },
     { icon: ICON.refresh, title: "Firmware & Updates", text: "Codecs, processors and panels kept current and stable." },
-    { icon: ICON.clock, title: "SLA-Backed Response", text: "Engineers on call when the room is live." },
+    { icon: ICON.clock, title: "SLA-Backed Response", text: "Response times are set out in your AMC plan." },
     { icon: ICON.list, title: "Preset Changes", text: "New layouts and sources added as plans change." },
     { icon: ICON.team, title: "Refresher Training", text: "New operators trained as your team changes." },
   ],
@@ -610,7 +609,7 @@ const faqData: FaqGroupsData = {
         {
           question: "Does GS IT handle installation end to end?",
           answer:
-            "Yes. We assess, design, install, integrate, commission and train, then support the room after handover. One team is accountable from the first visit to the AMC.",
+            "Yes. We assess, design, install, integrate, commission and train, with one point of contact throughout the project. Ongoing support is available through an AV AMC.",
         },
         {
           question: "How do we start?",
@@ -624,27 +623,27 @@ const faqData: FaqGroupsData = {
 
 // Ticks beside the enquiry form, shown with the "Prefer to talk first?" line (Index.tsx passes both to EnquiryTabs)
 const ctaChecks = [
-  "On-Site Assessment",
-  "Existing CCTV and Systems Reviewed for Reuse",
-  "Wall Sized to Your Viewing Distance",
-  "One Team from Design Through Support",
+  "On-site assessment",
+  "Existing CCTV and systems reviewed for reuse",
+  "Wall sized to your viewing distance",
+  "One point of contact throughout the project",
 ];
 
 // Closing CTA and enquiry form (common EnquiryTabs), with the design's form fields and tab names
 const ctaData: EnquiryTabsData = {
   tag: "Planning a Crisis Room?",
-  heading: "Start With Your Response Plan. \n We’ll Build the Room Around It.",
-  highlightLast: 6,
+  heading: "Prepare Your Crisis Room \n Before You Need It",
+  highlightLast: 4,
   intro:
-    "Tell us the incidents you plan for, the sources you need to see and who needs to be on the call. An engineer will assess your space and come back with a design, not a catalog quote.",
+    "Tell us the incidents you plan for, the sources you need to see and who needs to be on the call. An engineer will assess your space and prepare a design based on your response plan.",
   image: `${IMG}/ctabanner.jpeg`,
   steps: [],
   legend: "What do you need?",
   tabs: [
-    { value: "new", label: "New crisis room", title: "Plan a new crisis room", pickName: "New crisis room", doneName: "crisis room", modelField: "room_type" },
-    { value: "upgrade", label: "Upgrade existing", title: "Upgrade your crisis room", pickName: "Upgrade existing", doneName: "crisis room upgrade", modelField: "room_type" },
-    { value: "amc", label: "AV AMC", title: "Get AV AMC cover", pickName: "AV AMC", doneName: "AV AMC", modelField: "room_type" },
-    { value: "expert", label: "Talk to an expert", title: "Talk to an AV specialist", pickName: "Talk to an expert", doneName: "consultation" },
+    { value: "new", label: "New crisis room", title: "Plan a New Crisis Room", pickName: "New crisis room", doneName: "crisis room", modelField: "room_type" },
+    { value: "upgrade", label: "Upgrade existing", title: "Upgrade Your Crisis Room", pickName: "Upgrade existing", doneName: "crisis room upgrade", modelField: "room_type" },
+    { value: "amc", label: "AV AMC", title: "Get AV AMC Cover", pickName: "AV AMC", doneName: "AV AMC", modelField: "room_type" },
+    { value: "expert", label: "Talk to an expert", title: "Talk to an AV Specialist", pickName: "Talk to an expert", doneName: "consultation" },
   ],
   fields: [
     { name: "room_type", label: "Room type", type: "select", show: ["new", "upgrade", "amc"], full: true, empty: "Not sure yet", options: ROOM_TYPES },
@@ -660,7 +659,7 @@ const ctaData: EnquiryTabsData = {
   page: "crisis-room-av-solutions",
   formKey: "service_tabbed_enquiry",
   endpoint: "/api/form-submissions",
-  submitText: "Send request",
+  submitText: "Submit request",
   sendingText: "Sending…",
   smallText: "A GS IT AV specialist will review your request and reply with next steps.",
   errorText: "Your request did not send, and your details are still in the form. Try again in a moment.",
@@ -671,16 +670,16 @@ const ctaData: EnquiryTabsData = {
 
 const relatedData: RelatedCardsData = {
   tag: "Related Services",
-  heading: "Every Layer Behind the Room. \n Same Team.",
-  highlightLast: 2,
-  subhead: "The services that connect to a crisis room, delivered and supported by GS IT.",
+  heading: "More Rooms & Systems \n That Support Your Response",
+  highlightLast: 4,
+  subhead: "GS IT also equips the meeting spaces, security systems and networks your teams rely on during an incident.",
   linkLabel: "Explore",
   items: [
-    { image: `${IMG}/usecase1.jpeg`, title: "Video Conferencing", text: "Reliable calls in every room, not just the crisis room.", href: "/video-conferencing-solutions" },
+    { image: `${IMG}/usecase1.jpeg`, title: "Video Conferencing", text: "Reliable calls across all your meeting rooms, with clear audio and video.", href: "/video-conferencing-solutions" },
     { image: `${IMG}/usecase4.jpeg`, title: "Meeting Room Solutions", text: "The same one-touch control across your meeting rooms.", href: "/meeting-room-solutions" },
     { image: `${IMG}/related-boardroom.jpeg`, title: "Boardroom AV", text: "Executive rooms that double as a fallback crisis space.", href: "/boardroom-av-solutions" },
-    { image: `${IMG}/usecase3.jpeg`, title: "CCTV & Surveillance", text: "Camera systems that feed the wall, delivered to SIRA requirements.", href: "/cctv-solutions" },
-    { image: `${IMG}/usecase5.jpeg`, title: "Structured Cabling", text: "TIA/EIA-standard, Fluke-tested cabling to the rack.", href: "/structured-cabling-company" },
+    { image: `${IMG}/usecase3.jpeg`, title: "CCTV & Surveillance", text: "Camera systems that feed the wall and meet SIRA requirements in Dubai.", href: "/cctv-solutions" },
+    { image: `${IMG}/usecase5.jpeg`, title: "Structured Cabling", text: "ANSI/TIA-standard, Fluke-tested cabling to the rack.", href: "/structured-cabling-company" },
     { image: `${IMG}/usecase2.jpeg`, title: "IT AMC", text: "SLA-backed support for the network the room depends on.", href: "/it-amc-dubai" },
   ],
 };
