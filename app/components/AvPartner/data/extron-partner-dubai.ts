@@ -8,15 +8,28 @@ const IMG = "/assets/images/extron";
 // Visible content only: head tags and schema are in ../seo/extron-partner-dubai.seo.ts
 export const extronPartner: AvPartnerContent = {
   slug: "extron-partner-dubai",
-  bannerOverlay: true, // dark fade behind the white copy: the hero is a full bright room photo
+  bannerOverlay: true,
+  bannerLight: true, // light hero: dark text on a white fade over the bright wall photo
+  bannerMobileImageHeight: 340, // phones: banner photo 340px tall
+  bannerContentWidthLg: "55", // from 1024px: narrower text column, so the copy stays clear of the touch panel
+  bannerImageQuality: 90,
+  // White fade over the photo (% of the banner width): solid white up to `solid`, clear from `end`.
+  // From 1024px the whole touch panel stays clear; at 768–1023px the fade covers the door frame and the panel's left half.
+  // From 1280px the fade is stronger, so the door frame and the blurred picture behind the glass stay faint behind the line ends.
+  bannerOverlayFade: [
+    { solid: 64, end: 84 },
+    { from: 1024, solid: 48, end: 64 },
+    { from: 1280, solid: 46, end: 64 },
+    { from: 1715, solid: 54, end: 66 },
+  ],
   bannerData: {
     tag: "Extron partner in Dubai",
     heading: "Extron partner in Dubai\n for AV that just works",
     highlightLast: 5,
     description: "GS IT is an Extron partner in Dubai. We design, supply, install and program Extron switching, control, audio and AV over IP, so your meeting rooms, classrooms and boardrooms across the UAE behave the same way every time someone walks in.",
-    backgroundImage: `${IMG}/extron-hero.webp`,
+    backgroundImage: `${IMG}/extron-hero-v2.jpg`, // 2750×1147, edge strips trimmed
     backgroundImageAlt: "Extron room booking touch panel on the wall outside a meeting room",
-    mobbanner: `${IMG}/extron-partner-dubai-mob-banner.jpeg`, // JPEG copy of mob-extron-hero.webp (same picture, 920×765); also the share image
+    mobbanner: `${IMG}/extron-hero-v2-mobile.jpg`, // 862×751 (390×340 shape), cut around the whole touch panel; also the share image
     buttons: [
       { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
       { text: "Talk to an AV engineer", icon: "", bgButton: "bg-white", dark: false, href: "#start", hideUrl: true },
@@ -284,21 +297,33 @@ export const extronPartner: AvPartnerContent = {
       },
     ],
   },
-  ctaData: {
-    tag: "Get started",
-    heading: "Plan your Extron system\n with an AV engineer",
-    highlightLast: 4,
-    steps: [
-      "Tell us which rooms or spaces you have and how they are used.",
-      "We survey the site and design the system, with drawings on request.",
-      "You get a clear proposal. Work starts only when you agree.",
-    ],
-    backgroundImage: `${IMG}/extron-partner-dubai-cta-banner.webp`, // was a plain dark band
-    imageAlt: "",
-    button: { text: "Talk to an AV engineer", href: "/contact-it-services-dubai" },
-
-    phone: ctaPhone,
-    email: ctaEmail,
+  footerCta: {
+    mobileImageHeight: 340, // phones: CTA photo 340px tall
+    lightOverlay: true, // from 1280px: shorter white fade, so the table and chairs stay clear
+    tabletOverlay: true, // 768–1279px: the white fade reaches further right, so the heading and points stay readable over the photo
+    hideMobileFade: true, // phones: no white fade at the photo's bottom, so the table and chairs stay clear
+    imageQuality: 90,
+    data: {
+      backgroundImage: `${IMG}/extron-cta-v2.jpg`, // 1856×765
+      backgroundImageAlt: "Meeting room with a long wooden table, mesh chairs and a conference phone",
+      mobbanner: `${IMG}/extron-cta-mobile.jpg`, // 878×765 (390×340 shape), cut around the table and chairs
+      tag: "Get started",
+      heading: "Plan your Extron system\n with an AV engineer",
+      highlightLast: 4,
+      points: [
+        "Tell us which rooms or spaces you have and how they are used.",
+        "We survey the site and design the system, with drawings on request.",
+        "You get a clear proposal. Work starts only when you agree.",
+      ],
+      cta: "Talk to an AV engineer",
+      ctaHref: "/contact-it-services-dubai",
+      secondaryCta: ctaPhone.text,
+      secondaryCtaHref: ctaPhone.href,
+      secondaryIcon: "Phone",
+      tertiaryCta: ctaEmail.text,
+      tertiaryCtaHref: ctaEmail.href,
+      tertiaryIcon: "Mail",
+    },
   },
   footNote: "Extron, NAV, TouchLink, ShareLink, IP Link, DTP3, XTP, VoiceLift, PoleVault and WallVault are trademarks of RGB Systems, Inc. Other names are trademarks of their respective owners.",
 };

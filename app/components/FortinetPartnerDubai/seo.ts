@@ -19,7 +19,7 @@ const OG_TITLE = "Fortinet Partner in Dubai | GS IT";
 const OG_DESCRIPTION =
   "FortiGate firewalls, FortiSwitch, FortiAP and Fortinet security from GS IT, a Fortinet partner in Dubai, with design, deployment and support across the UAE.";
 
-// Share image: the mobile banner (fortinet/partner-hub/mob-fortinet-hero-banner.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (fortinet/partner-hub/fortinet-hero-v2-mobile.jpg), with its real size and type and the banner alt.
 export async function fortinetPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(bannerData);
   const images = image ? [image] : undefined;
