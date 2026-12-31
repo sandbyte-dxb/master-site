@@ -31,8 +31,7 @@ export interface FeaturedPackage {
 }
 
 export const solutionsMenu = {
-  searchPlaceholder: "Search any services",
-  noResults: "No services match your search.",
+  noResults: "No services match your search.", // shown by the header search (HeaderSearch.tsx)
   help: { text: "Not sure which service you need?", link: { label: "Talk to an expert", href: "/contact-it-services-dubai" } },
   categories: [
     {

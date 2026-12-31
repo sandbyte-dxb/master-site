@@ -13,7 +13,7 @@ export interface TeamData {
   heading: string;
   highlightLast: number;
   subhead: string;
-  slides: { src: string; alt: string }[];
+  slides: { src: string; alt: string; position?: string }[]; // position: CSS object-position of the crop (default center)
   stats: { value: string; desc: string }[];
 }
 
@@ -54,6 +54,7 @@ export default function OurTeam({ data, variant = "default" }: OurTeamProps) {
                   sizes="100vw"
                   priority={i === 0}
                   className="object-cover"
+                  style={{ objectPosition: slide.position }}
                 />
               </div>
             </SwiperSlide>
@@ -88,6 +89,7 @@ export default function OurTeam({ data, variant = "default" }: OurTeamProps) {
                   fill
                   sizes="(min-width: 1024px) 480px, 45vw"
                   className="object-cover"
+                  style={{ objectPosition: slide.position }}
                 />
               </button>
             </SwiperSlide>

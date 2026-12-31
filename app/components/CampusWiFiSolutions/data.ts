@@ -376,7 +376,7 @@ export const ITArchitectureData = {
   {
     type: "card",
     title: "Post-Handover \n Continuity",
-    description: "Dedicated AMC preserves system health via proactive monitoring and long-term support.",
+    description: "A dedicated AMC helps keep your network healthy through proactive monitoring and long-term support.",
   },
 ],
 };

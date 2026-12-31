@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { canonicalUrl } from "@/app/components/common/site";
 import { businessRef } from "@/app/components/common/seo-schema/businessSchema";
-import { teamData } from "./data";
 
 // SEO for /about-us: head tags and JSON-LD. app/(user)/about-us/page.tsx only imports it.
 // The shared layout prints the GS IT ProfessionalService block. The page has no FAQ.
@@ -14,13 +13,14 @@ const OG_TITLE = "Meet GS IT: One Accountable Technology Team in Dubai";
 const OG_DESCRIPTION =
   "Our story, values and people: 150+ specialists across IT, security, cloud and AV supporting UAE businesses with one accountable team.";
 
-// Share image: the page has no banner photo, so it takes this photo (and its alt) from the team slider
+// Share image: the page has no banner photo, so it uses this team photo (no longer in the team slider)
 const SHARE_PHOTO = "/assets/images/about/team-4.jpeg";
+const SHARE_PHOTO_ALT = "GS IT team group photo outside an office building";
 
 export async function aboutUsMetadata(): Promise<Metadata> {
   const image = await bannerShareImage({
     backgroundImage: SHARE_PHOTO,
-    backgroundImageAlt: teamData.slides.find((s) => s.src === SHARE_PHOTO)?.alt,
+    backgroundImageAlt: SHARE_PHOTO_ALT,
   });
   return {
     title: TITLE,

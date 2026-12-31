@@ -118,7 +118,7 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
           badge: "Good for lighter walls",
           image: { src: `${IMG}/placement-2.svg`, alt: "Hotel floor plan with one access point shared by about three rooms, placed in alternating rooms", width: 400, height: 250 },
           title: "One for About Three Rooms",
-          text: "Access points in alternating rooms share their signal with neighboring rooms through lighter walls.",
+          text: "An access point in every third room shares its signal with the rooms on either side through lighter walls.",
           rows: [
             { label: "Best for", text: "Partition walls and tighter project scopes" },
             { label: "Key considerations", text: "A survey has to prove the signal reaches the rooms in between" },
@@ -154,7 +154,7 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
       columns: ["Area", "What it has to handle", "How we design it"],
       plainLast: true,
       rows: [
-        { label: "Guest Rooms", cells: ["Streaming, video calls and smart TVs, all peaking in the evening", "In-room or alternating access points, with a speed limit per device to reduce the effect of heavy use in one room"] },
+        { label: "Guest Rooms", cells: ["Streaming, video calls and smart TVs, all peaking in the evening", "An access point in every room, or one shared by about three rooms, with a speed limit per device to reduce the effect of heavy use in one room"] },
         { label: "Lobby & Reception", cells: ["Arrivals connecting at once, plus mobile check-in", "Access points placed for the crowd at the desk, and hardware agreed with your interior designer"] },
         { label: "Restaurants & Bars", cells: ["Tableside ordering and card terminals next to guest phones", "Staff and payment devices on their own network, with priority over guest traffic"] },
         { label: "Ballrooms & Meeting Rooms", cells: ["Hundreds of people connecting within minutes", "A high-density design that allows for about three devices per delegate, and can give each event its own network"] },
