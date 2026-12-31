@@ -7,7 +7,7 @@ import { section } from "@/app/components/CyberServices/section";
 import data from "./data";
 
 // /identity-and-access-management-solutions: identity and access management (IAM).
-// Sections in page order from ./data.ts; the closing form goes before the FAQ.
+// Sections in page order from ./data.ts; the closing form goes after the FAQ.
 // Section components are shared with the other cybersecurity pages (app/components/CyberServices/Sections).
 const Index = () => {
   const overview = section(data, "ia-overview", "overview");

@@ -23,7 +23,7 @@ const Index = () => {
 
   return (
     <>
-      <BannerMain bannerData={data.hero} desktopOverlay tabletOverlay contentClass="md:max-lg:w-[65%] md:max-xl:[&_.btntext]:whitespace-nowrap md:max-xl:[&_:is(a,button):has(.btntext)]:shrink-0" classpointdes="xl:w-min xl:min-w-[7.5rem] xl:[&>p:first-child]:whitespace-nowrap" mobileImageHeight={340} mobileImagePosition="right" />
+      <BannerMain bannerData={data.hero} sideFadeVariant="default" sideFadeWide contentClass="md:max-lg:w-[65%] md:max-xl:[&_.btntext]:whitespace-nowrap md:max-xl:[&_:is(a,button):has(.btntext)]:shrink-0" classpointdes="xl:w-min xl:min-w-[7.5rem] xl:[&>p:first-child]:whitespace-nowrap" mobileImageHeight={340} mobileImagePosition="right" />
       <Overview data={overview} />
       <CardsSection data={problem} />
       <CardsSection data={services} />

@@ -17,7 +17,7 @@ const data = fillPortfolio(rawData);
 // Hero buttons point to #solutions (what we install) and #contact (CTA banner).
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch] xl:max-w-[44ch] 3xl:max-w-[62ch]" desktopOverlay hideOverlayFrom={1280} mobileImageHeight={340} mobileImagePosition="center 45%" />
+    <BannerMain darkMode darkModeDesktopOnly bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch] xl:max-w-[44ch] 3xl:max-w-[62ch]" desktopOverlay hideOverlayFrom={1280} mobileImageHeight={340} mobileImagePosition="center 45%" />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <div id="solutions" className="scroll-mt-8">
       <SixFeaturesGrid data={data.solutionsData as SixFeaturesData} variant={"defaultBorder"} imagePosition="left" subtitleClass="lg:max-w-[38ch] xl:max-w-[54ch]" />
@@ -29,7 +29,7 @@ const Index = () => (
     <Testimonials data={testimonialsAvSolutionData.review} header={data.reviewsHeader} />
     <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">
-      <ContactCta data={data.ctaData as CtaData} descclass="max-w-[65ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]" />
+      <ContactCta darkModeDesktopOnly data={data.ctaData as CtaData} descclass="max-w-[65ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[135.5px]" />
     </div>
   </>
 );
