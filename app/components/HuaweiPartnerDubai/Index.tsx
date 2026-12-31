@@ -24,7 +24,23 @@ import {
 // Huawei partner page: links to every Huawei category page (enterprise networking, storage, IdeaHub, eKit)
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData as FeatureItem} descstyle="max-w-[60ch]" desktopOverlay />
+    <BannerMain
+      bannerData={bannerData as FeatureItem}
+      descstyle="max-w-[60ch]"
+      desktopOverlay
+      // The logo sits on the right of the photo: 768–1279px it is behind the text, so the white fade hides it
+      // completely; from 1280px the fade ends before the red symbol and the HUAWEI name (solid/end in % of the banner)
+      overlayFade={[
+        { solid: 90, end: 100 },
+        { from: 1280, solid: 46, end: 57 },
+        { from: 1440, solid: 42, end: 57 },
+        { from: 1715, solid: 30, end: 55 },
+      ]}
+      contentWidthLg="50"
+      contentWidth3xl="50"
+      imageQuality={90}
+      mobileImageHeight={340}
+    />
     <OverviewBento data={whyHuaweiData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <FamilyGroups data={rangeData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <WaysCards data={rangeChoiceData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
