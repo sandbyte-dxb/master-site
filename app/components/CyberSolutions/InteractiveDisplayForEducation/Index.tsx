@@ -10,6 +10,7 @@ import PartnersSection from "../sections/PartnersSection";
 import OverviewSection from "../sections/OverviewSection";
 import ReviewsSection from "../sections/ReviewsSection";
 import FaqBlock from "../sections/FaqBlock";
+import { testimonialsAvSolutionData } from "@/app/components/common/data";
 import Enquiry from "../sections/Enquiry";
 import { interactiveDisplayForEducation as page } from "./data";
 
@@ -26,7 +27,7 @@ const Index = () => (
     <TypeTabsSection s={section(page, 5, "typeTabs")} /> {/* #sizes */}
     <PartnersSection s={section(page, 6, "partners")} /> {/* #partners */}
     <OverviewSection s={section(page, 7, "overview")} /> {/* #why-gs-it */}
-    <ReviewsSection s={section(page, 8, "reviews")} /> {/* #client-reviews */}
+    <ReviewsSection s={section(page, 8, "reviews")} reviews={testimonialsAvSolutionData.review} /> {/* #client-reviews */}
     <FaqBlock s={section(page, 9, "faq")} /> {/* #faqs */}
     <Enquiry page={page} />
   </>

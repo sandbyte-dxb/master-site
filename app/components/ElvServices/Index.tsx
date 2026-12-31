@@ -131,7 +131,9 @@ export default function ElvService({ page }: { page: ElvPage }) {
           points: h.points,
         }}
         descstyle="md:max-w-[47ch] lg:max-w-[60ch]"
-        hideOverlayFrom={1600}
+        desktopOverlay={h.overlay}
+        tabletOverlay={h.overlay}
+        hideOverlayFrom={h.overlay ? undefined : 1600}
         sideFadeVariant="medium"
 
         contentWidthLg="57"

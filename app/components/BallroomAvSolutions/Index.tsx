@@ -4,7 +4,7 @@ import EquipmentTabs, { type FeatureItem as TabsData } from "@/app/components/co
 import IconCardGrid, { type FeatureItem as IconGridData } from "@/app/components/common/IconCardGrid";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import Testimonials from "@/app/components/common/Testimonials";
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import ChallengesTable, { type ChallengesTableData } from "@/app/components/common/AvSections/ChallengesTable";
 import WhyChooseUs, { type WhyDataType } from "@/app/components/common/AvSections/WhyChooseUs";
 import RunOfShow, { type RunOfShowData } from "./sections/RunOfShow";
@@ -67,12 +67,12 @@ const Index = () => (
     <ChallengesTable data={data.challengesData as ChallengesTableData} variant={"default"} subtitleClass="max-w-[40ch] lg:max-w-[52ch]" />
     {/* compactMobile: on phones the Why Choose Us cards fit their text (no tall empty gap between title and description) */}
     <WhyChooseUs data={data.whyData as WhyDataType} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[55ch]" compactMobile />
-    <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
     <Designfactor approachData={data.workData as cddata} gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-4  2xl:!gap-x-7.5   "
         variant={'subtitleBorder'} subtitleClass="max-w[200ch]"  />
     {/* listTitleTag h3: the "What happens" label in each stage panel is an <h3> (same look) */}
     <HowWeWork data={data.deploymentData as DeploymentDataType} variant={"subtitle"} subtitleClass="" listTitleTag="h3" />
     <SupportPlanSection data={data.supportData} variant="default" subtitleClass="max-w-[53ch] lg:max-w-[53ch]" />
+    <Testimonials data={testimonialsAvSolutionData.review} header={data.reviewsHeader} />
    <RelatedServicesSection data={data.relatedServicesData as RelatedServicesData}   variant={'defaultBorder'} subtitleClass=" lg:max-w-[40ch] 3xl:max-w-[53ch]"/>
   <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">

@@ -30,7 +30,7 @@ export default function CapabilityOutcomes({ data, variant = "defaultBorder", su
           {data.cards.map((c) => (
             <div
               key={c.title}
-              className="flex flex-col gap-3.5 rounded-2xl border border-[#D3D3D3] p-[26px] transition-colors duration-300 hover:border-primary"
+              className="flex flex-col gap-3.5 rounded-2xl border border-[#D3D3D3] p-4  lg:p-[26px] transition-colors duration-300 hover:border-primary"
             >
               <span className="text-[14px] uppercase tracking-[0.06em] text-paragraph">{keepCaseWords(c.cap)}</span>
               <h3 className="text-24 font-medium leading-[1.3] tracking-[-0.03em] text-primary">{c.title}</h3>

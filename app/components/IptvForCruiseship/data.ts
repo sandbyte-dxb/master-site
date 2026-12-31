@@ -365,6 +365,4 @@ export const faqHeaderData = {
 ],
 };
 
-// Client reviews (testimonialsData in common/data.ts) left out on this page, by name: this one is about a theater installation
-export const hiddenReviewNames = ["Mark Jestony Catolos"];
  

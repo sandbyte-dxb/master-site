@@ -17,8 +17,8 @@ import RelatedServicesSection from "../common/AvSections/RelatedServicesSection"
 
 
 
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
-import { bannerData, recomData, WifiServicesData,servicesData, throwDistanceData, sixFeaturesGridData,IndustriesHeaderData, whyChooseUsData, postdevelopmentData, faqHeaderData, overviewData, partnersHeaderData, partnerslogoData, hiddenReviewNames, relatedServicesData } from "./data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
+import { bannerData, recomData, WifiServicesData,servicesData, throwDistanceData, sixFeaturesGridData,IndustriesHeaderData, whyChooseUsData, postdevelopmentData, faqHeaderData, overviewData, partnersHeaderData, partnerslogoData, relatedServicesData } from "./data";
 const Index = () => {
   return (
     <>
@@ -33,7 +33,8 @@ const Index = () => {
        <DeploymentProcedure approachData={postdevelopmentData} variant={'subtitleBorder'} subtitleClass="max-w-[240ch]" gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3   2xl:!gap-x-7.5   " />
       <WhoWeSupport data={IndustriesHeaderData} variant={'subtitle'} subtitleClass="max-w-[134ch]" />
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />
-      <Testimonials data={testimonialsData.review.filter((r) => !hiddenReviewNames.includes(r.name))} header={testimonialsData.Header} />
+      <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
+          
       {/* every logo in the same box, scaled to fit, so wide (Sony) and square (JBL) logos look the same size (Bose and Shure: see partnerslogoData) */}
        
       <RelatedServicesSection data={relatedServicesData} variant={'defaultBorder'} />

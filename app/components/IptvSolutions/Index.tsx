@@ -7,7 +7,7 @@ import Oursolutions from "@/app/components/common/TabCard/GridCard";
 import BusinessOutcomes from '@/app/components/common/IconCardGrid';
 import Overview from "../common/Boxgrid/GridwithImageCard";
 import ExecutionWorkflow from '@/app/components/common/Numbox/NumberBox';
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import LearningEnvironments from "./section/LearningEnvironmentsSection";
 import LicensingComplianceSection from "./section/LicensingComplianceSection";
 import WhyChooseUsSection from "../common/WhyChooseUsSection";
@@ -28,7 +28,7 @@ const Index = () => {
       <LicensingComplianceSection data={licensingComplianceData} variant="subtitleBorder" />
       <ExecutionWorkflow approachData={postdevelopmentData} variant={'subtitleBorder'}  classdesc="max-w-[68ch]" subtitleClass="max-w-[240ch]" gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 3xl:grid-cols-3   2xl:!gap-x-7.5   " />
       <WhyChooseUsSection data={whyChooseUsData} variant="subtitle" />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+      <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
       <FooterCta data={recomData} descclass="max-w-[67ch] md:max-xl:max-w-[42ch]" mobileImageHeight={340} sectionspace="pt-[calc((100vw-32px)*0.807+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[162.5px]" />
    </>

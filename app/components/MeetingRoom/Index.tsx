@@ -15,7 +15,7 @@ import Testimonials from "../common/Testimonials";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 import WhyChooseUs from "../common/WhyChooseUsSection";
 
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import {
   bannerData, rightFitData, capabilitiesData, problemSolutionData, roomWalkthroughData, roomConfigTabsData, partnerBrandsData,
   whyChooseUsData, offersData, supportAfterGoLiveData, deploymentProcessData, consultationData, faqHeaderData
@@ -33,10 +33,10 @@ const Index = () => {
       <RoomWalkthroughSection data={roomWalkthroughData} variant={'subtitle'} />
       <CapabilitiesSection data={capabilitiesData} variant={'subtitle'} />
       <ProblemSolutionSection data={problemSolutionData} variant={'defaultBorder'} subtitleClass='max-w-[69ch]' />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" /> 
       <DeploymentProcessSection data={deploymentProcessData} variant={'subtitle'} />
       <SupportAfterGoLiveSection data={supportAfterGoLiveData} /> 
+      <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} /> 
       {/* #consultation: the Book a Room Consultation form section (hero and room configuration CTAs scroll here) */}
       <div id="consultation" className="scroll-mt-4">

@@ -14,10 +14,10 @@ import Integrations from "./sections/Integrations";
 import WhyChooseUs from "../common/WhyChooseUsSection";
 
 
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import {
   bannerData, solutionData, integrationsData, whyChooseUsData, BridgingData, overviewData, zoneCoverageData, recomData, partnersData, faqHeaderData,
-  logoData, howweworkData, reviewData
+  logoData, howweworkData
 } from "./data";
 const Index = () => {
   return (
@@ -32,12 +32,12 @@ const Index = () => {
       <DeliveryProcess approachData={howweworkData} variant={'subtitleBorder'} />
       <OwnershipSupport competitorData={BridgingData} theme="dark" gridclass="grid-cols-2 " variant={'subtitleBorder'} subtitleClass="lg:max-w-full" />
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />
-      <Testimonials data={reviewData} header={testimonialsData.Header} />
       {/* Brands We Integrate: hidden until GS IT confirms its IPTV partners (the logos are AV and video-wall brands) */}
       {/* <TechPartners headerData={partnersData} variant={'subtitle'} logo={logoData} /> */}
-      <FooterCta data={recomData} descclass="max-w-[65ch]" sectionspace="pt-[calc((100vw-32px)*0.912+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[162.5px]" />
+      <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
-    </>
+    <FooterCta data={recomData} descclass="max-w-[65ch]" sectionspace="pt-[calc((100vw-32px)*0.912+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[162.5px]" />
+      </>
   );
 };
 

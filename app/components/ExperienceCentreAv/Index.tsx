@@ -13,7 +13,7 @@ import HowWeWork from "@/app/components/common/AvSections/HowWeWork";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import ContactCta, { type FeatureItem as CtaData } from "@/app/components/common/Banner/FooterCta";
 import RelatedServicesSection, { type RelatedServicesData } from "@/app/components/common/AvSections/RelatedServicesSection";
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import { fillPortfolio } from "@/app/components/common/fillPortfolio";
 import rawData from "./data";
 import { certificationLogos as certs } from "@/app/components/common/logos";
@@ -44,9 +44,9 @@ const Index = () => (
     <AuthorisedPartners headerData={data.partnersHeader} category={data.partnersCategories as CategoryLogos[]} certTitle={certTitle} certifications={certifications} variant={"default"} />
     <IconCardGrid data={data.featuresData as IconGridData} gridcount={4} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
     <ChallengesTable data={data.challengesData as ChallengesTableData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[45ch] 2xl:max-w-[56ch]" />
-    <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
     <WhyChooseUs data={data.whyData as WhyDataType} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[45ch] 2xl:max-w-[56ch]" />
     <HowWeWork data={data.deploymentData as DeploymentDataType} variant={"subtitle"} subtitleClass="" listTitleTag="h3" />
+    <Testimonials data={testimonialsAvSolutionData.review} header={data.reviewsHeader} />
      <RelatedServicesSection data={data.relatedServicesData as RelatedServicesData} variant={"defaultBorder"} subtitleClass="lg:max-w-[40ch] 3xl:max-w-[53ch]" />
    <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">

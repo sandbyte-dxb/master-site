@@ -14,7 +14,7 @@ import RelatedServices from "@/app/components/CablingServicePage/Sections/Relate
 import Testimonials from "@/app/components/common/Testimonials";
 import TechPartners from "@/app/components/common/PartnersSlider";
 import { logoData } from "@/app/components/StructuredCabling/data";
-import { TrustedbyData, cablingTestimonialsData, cablingPartnersHeader } from "../../common/data";
+import { TrustedbyData, testimonialsData, cablingPartnersHeader } from "../../common/data";
 import { dataCenterCablingData } from "./data";
 
 function PlanningSection({ data }: { data: typeof dataCenterCablingData.planning }) {
@@ -83,7 +83,7 @@ export default function DataCenterCabling() {
       <CablingDelivery data={data.delivery} />
       <CablingHandover data={data.handover} />
       <Pricing data={data.pricing} />
-      <Testimonials data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={cablingPartnersHeader} variant={"subtitle"} logo={logoData} />
       <RelatedServices data={data.relatedServices} />
       <FaqSection {...data.faq} />

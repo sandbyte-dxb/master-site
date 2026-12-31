@@ -1,4 +1,4 @@
- import { portfolioData, testimonialsData } from "../common/data";
+ import { portfolioData } from "../common/data";
 
 export const bannerData = {
   tag: "HOSPITALITY & HEALTHCARE IPTV · DUBAI & UAE · SINCE 2013",
@@ -428,6 +428,3 @@ export const faqHeaderData = {
   },
 ],
 };
-// Client reviews: the shared list without the Raha International School quote (an AV and theatre lighting and sound job,
-// not IPTV). Add an approved hotel, hospital or IPTV quote here when GS IT supplies one.
-export const reviewData = testimonialsData.review.filter((r) => r.name !== "Mark Jestony Catolos");
