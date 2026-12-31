@@ -394,7 +394,6 @@ export const businessContinuityDisasterRecovery: CyberSolutionContent = {
     {
       id: "technology",
       type: "partners",
-      columns: 2,
       head: {
         tag: "Technology partners",
         heading: "Recovery Technology\nWe Work With",

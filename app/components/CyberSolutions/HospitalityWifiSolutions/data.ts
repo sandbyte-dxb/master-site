@@ -52,6 +52,7 @@ export const hospitalityWifiSolutions: CyberSolutionContent = {
     {
       id: "clients",
       type: "partners",
+      boxedLogos: true,
       head: {
         tag: "Hospitality clients",
         heading: "Trusted by Hotels\n& Resorts Across the UAE",
