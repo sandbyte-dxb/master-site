@@ -9,6 +9,7 @@ import TechPartners from "@/app/components/common/PartnersSlider";
 import Theproblem from "../common/IconCardGrid";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 import BannerMain from "@/app/components/common/Banner/BannerMain";
+import TalkFirstLine from "@/app/components/common/Banner/TalkFirstLine";
 import { clientSuccessData } from "@/app/components/common/data";
 import { bannerData,freeAssessmentData,handoverData,whyStayData,partnersData,timelineData,parnerpoints,assetsData,logoData,SectionHeaderData, faqHeaderData } from "./data";
 
@@ -27,7 +28,7 @@ const Index = () => {
       <ClientSuccessSlider data={clientSuccessData} rounded={true} />
       <TechPartners headerData={partnersData} variant={'defaultBorder'} subtitleClass="max-w-[44ch]" parnerpoints={parnerpoints} logo={logoData} imgheight=' 3xl:mt-[10px] 3xl:mb-6 h-[38px] lg:h-[50px] 2xl:h-[112px]' />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} containertopline={true} questionHeading />
-      <SwitchingHero data={freeAssessmentData} id="free-assessment" />
+      <SwitchingHero data={freeAssessmentData} id="free-assessment" extra={<TalkFirstLine />} />
     </>
   );
 };

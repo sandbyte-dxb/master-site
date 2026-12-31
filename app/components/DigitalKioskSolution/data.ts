@@ -277,10 +277,10 @@ export const faqHeaderData = {
     },
     {
       question: "How do you set up kiosk hardware in an occupied building?",
-      answer: "We schedule the process in phases to prevent disruption to daily operations. Technicians who set up kiosk hardware complete mounting and cable runs after business hours. Content configuration and system testing take place the next day.",
+      answer: "We schedule the work in phases to reduce disruption to your daily operations. Mounting and cable runs can be done after business hours. Content setup and testing follow, before the kiosk opens to visitors.",
     },
     {
-      question: "Are digital signage kiosks and self service kiosks the same thing?",
+      question: "Are digital signage kiosks and self-service kiosks the same thing?",
       answer: "No, digital signage kiosks display promotional content to passersby, while self-service units process user inputs and transactions. Certain deployments run both functions together on a single kiosk screen.",
       links: [{ text: "digital signage kiosks display promotional content to passersby", href: "/digital-signage-solutions" }],
     },

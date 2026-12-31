@@ -3,7 +3,7 @@
 import { useId, useState, type FormEvent } from "react";
 import { FileUp } from "lucide-react";
 import { submitFormElement } from "@/app/lib/form-submissions";
-import SendingText from "@/app/components/common/forms/SendingText";
+import CustomButton from "@/app/components/common/CustomButton";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import RequiredMark from "@/app/components/common/forms/RequiredMark";
 import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
@@ -97,9 +97,9 @@ export default function ApplyForm({ role }: { role: string }) {
           <label htmlFor={`${id}-cv`}>Upload your CV<RequiredMark /></label>
           <span className="mt-2 flex h-12 items-center justify-between gap-3 rounded-xl border border-[#D3D3D3] bg-white/70 pl-3 pr-1.5 focus-within:border-primary">
             <span className="min-w-0 truncate" title={fileName || undefined}>{fileName || "No file chosen"}</span>
-            <span className="relative inline-flex h-9 shrink-0 items-center gap-2 overflow-hidden rounded-lg border border-primary px-4 text-[14px] text-primary">
+            <span className="relative cursor-pointer inline-flex h-9 shrink-0 items-center gap-2 overflow-hidden rounded-lg border border-primary px-4 text-[14px] text-primary">
               Upload file
-              <FileUp className="size-4" strokeWidth={1.5} aria-hidden />
+              <FileUp className="size-4 " strokeWidth={1.5} aria-hidden />
               <input
                 id={`${id}-cv`}
                 name={FILE_FIELD}
@@ -127,14 +127,17 @@ export default function ApplyForm({ role }: { role: string }) {
       </div>
 
       <RecaptchaCheckbox className="mt-4" />
-      <button
-        type="submit"
-        disabled={sending}
-        aria-busy={sending}
-        className="mt-6 flex h-[52px] w-full items-center justify-center rounded-2xl bg-primary text-[18px] leading-none text-white transition-colors hover:bg-[#152d7a] disabled:cursor-not-allowed disabled:opacity-70"
-      >
-        {sending ? <SendingText /> : applyData.submitText}
-      </button>
+      <div className="mt-6">
+        <CustomButton
+          submit
+          disabled={sending}
+          text={sending ? "Sending…" : applyData.submitText}
+          icon="/assets/images/icons/fullarrow.svg"
+          dark
+          bgButton="bg-primary"
+          className="!w-full"
+        />
+      </div>
       {message && <p role="alert" className="mt-3 text-[14px] leading-5 text-red-700">{message}</p>}
       <p className="mt-3 text-center text-[14px] leading-5 text-paragraph">{applyData.afterText}</p>
     </form>

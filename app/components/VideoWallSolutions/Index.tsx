@@ -23,7 +23,7 @@ import {
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} mobileImageHeight={340} mobileImagePosition="25% 34%" classpointdes="lg:w-[185px] 3xl:w-[201px]" descstyle="max-w-[60ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136px]'} />
+      <BannerMain bannerData={bannerData} mobileImageHeight={340} mobileImageZoomHeight={460} mobileImagePosition="50% 47%" classpointdes="lg:w-[185px] 3xl:w-[201px]" descstyle="max-w-[60ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={overviewData} variant={'subtitleBorder'} />
       <WallTypes id="walls" label="Video wall types" data={wallTypesData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />

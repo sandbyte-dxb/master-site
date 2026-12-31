@@ -25,6 +25,7 @@ export default function AudioVideoCabling() {
         contentWidthLg="60"
         contentWidth3xl="55"
         contentClass="md:w-[65%]"
+        tabletButtonsNoWrap
         subtitleClassName="!font-medium"
         descriptionClassName="!font-normal !text-[18px] !leading-[1.444]"
         // The photo has its own grey wall on the left, so the white fade only covers the part of the photo under the copy:

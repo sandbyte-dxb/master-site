@@ -33,7 +33,7 @@ function ListColumn({ col }: { col: FlowColumn }) {
       <p className="mb-3 text-[12px] font-medium uppercase tracking-[0.06em] text-primary">{col.title}</p>
       <ul className="grid list-none gap-2 p-0">
         {col.items.map((it) => (
-          <li key={it} className="rounded-lg border border-[#e3e8f0] bg-white px-3.5 py-2.5 text-[15px] text-[#111]">
+          <li key={it} className="rounded-lg border border-[#e3e8f0] bg-white px-3.5 py-2.5 text-18 text-[#111]">
             {it}
           </li>
         ))}
@@ -64,18 +64,18 @@ export default function ControlFlow({ data, variant, subtitleClass }: Props) {
               <Cpu aria-hidden="true" strokeWidth={1.6} className="size-[22px]" />
             </span>
             <p className="text-[20px] font-medium tracking-[-0.02em] text-white">{data.core.title}</p>
-            <p className="text-[15px]">{data.core.text}</p>
+            <p className="text-18">{data.core.text}</p>
           </div>
           <Arrow />
           <ListColumn col={data.outputs} />
           <div className="rounded-2xl bg-linear-to-r from-[#eef4fd] to-[#eaf1fc] p-4 md:p-[22px] lg:col-span-full">
-            <p className="text-[15px] text-paragraph">
+            <p className="text-18 text-paragraph">
               <b className="font-medium text-[#111]">{data.band.strong}</b> {data.band.text}
             </p>
           </div>
         </div>
 
-        {data.note && <p className="mt-3.5 max-w-[100ch] text-[14px] text-paragraph">{data.note}</p>}
+        {data.note && <p className="mt-3.5 max-w-[100ch] text-16 text-paragraph">{data.note}</p>}
       </div>
     </section>
   );
