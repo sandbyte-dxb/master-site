@@ -102,31 +102,55 @@ export const companiesData = {
     "GS Group brings four specialist divisions under one roof, each independently certified and equipped to collaborate on complex technology projects.",
   items: [
     {
-      logo: { src: "/assets/images/about/gs-it.svg", alt: "GS IT", width: 108, height: 32 },
+      logo: {
+        src: "/assets/images/about/gs-it.svg",
+        alt: "GS IT",
+        width: 108,
+        height: 32,
+      },
       color: "#114A9F",
       title: "IT Support & Services",
       href: "/it-services-dubai",
-      description: "Managed IT, cloud, cybersecurity and network solutions, with helpdesk support across the UAE.",
+      description:
+        "Managed IT, cloud, cybersecurity and network solutions, with helpdesk support across the UAE.",
     },
     {
-      logo: { src: "/assets/images/about/gs-av.svg", alt: "GS AV", width: 124, height: 32 },
+      logo: {
+        src: "/assets/images/about/gs-av.svg",
+        alt: "GS AV",
+        width: 124,
+        height: 32,
+      },
       color: "#1FA58A",
       title: "AV Solutions",
       href: "/audio-video-solutions",
-      description: "AV design, installation, programming and support for workplaces, venues and public spaces.",
+      description:
+        "AV design, installation, programming and support for workplaces, venues and public spaces.",
     },
     {
-      logo: { src: "/assets/images/about/gs-security.svg", alt: "GS IT Security", width: 227, height: 32 },
+      logo: {
+        src: "/assets/images/about/gs-security.svg",
+        alt: "GS IT Security",
+        width: 227,
+        height: 32,
+      },
       color: "#9ACA3C",
       title: "ELV & Physical Security",
-      href: "/cctv-solutions",
-      description: "Security and business communication systems, with SIRA-approved installation in Dubai.",
+      href: "/elv-company-in-dubai",
+      description:
+        "Security and business communication systems, with SIRA-approved installation in Dubai.",
     },
     {
-      logo: { src: "/assets/images/about/gs-digital.svg", alt: "GS Digital", width: 147, height: 32 },
+      logo: {
+        src: "/assets/images/about/gs-digital.svg",
+        alt: "GS Digital",
+        width: 147,
+        height: 32,
+      },
       color: "#E03A34",
       title: "Digital Transformation",
-      description: "Business applications, AI and digital assets that support the way your company operates.",
+      description:
+        "Business applications, AI and digital assets that support the way your company operates.",
     },
   ],
 };
