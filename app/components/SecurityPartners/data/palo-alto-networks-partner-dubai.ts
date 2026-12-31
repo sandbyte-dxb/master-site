@@ -9,15 +9,33 @@ const img = (file: string) => `/assets/images/security-partners/${file}`;
 export const paloAltoNetworksPartnerDubai: SecurityPartnerContent = {
   slug: "palo-alto-networks-partner-dubai",
   heroStyle: "light",
+  // The logo sits on the right of the photo. From 1280px the white fade (solid up to `solid`, clear from `end`, in % of
+  // the banner) ends before the orange symbol, and the text column is narrower where the space is smallest: 40% at
+  // 1280–1439px, 46% at 1440–1535px. At 768–1279px the fade covers the whole photo, so the logo never shows in part
+  // behind the text. Phones show the phone cut 340px tall, with no white fade over it, so the full logo shows above the text
+  bannerProps: {
+    overlayFade: [
+      { solid: 100, end: 100 },
+      { from: 1280, solid: 38, end: 44 },
+      { from: 1440, solid: 42, end: 49 },
+      { from: 1715, solid: 40, end: 56 },
+    ],
+    contentWidthLg: "50",
+    contentWidth3xl: "50",
+    contentClass: "xl:max-[1440px]:!w-[40%] min-[1440px]:max-[1536px]:!w-[46%]",
+    mobileImageHeight: 340,
+    imageQuality: 90,
+    hideMobileFade: true,
+  },
   bannerData: {
     
     tag: "Palo Alto Networks Partner in Dubai",
     heading: "Palo Alto Networks partner in Dubai\n for firewalls, SASE and security operations",
     highlightLast: 6,
     description: "GS IT is a Palo Alto Networks partner in Dubai, supplying PA-Series firewalls, Prisma SASE and Cortex across the UAE. We size each firewall to your real traffic, migrate your rules and keep subscriptions current, so your protection works as hard in year three as on day one.",
-    backgroundImage: img("paloalto/paloalto-hero-wide-v4.webp"),
-    backgroundImageAlt: "Palo Alto Networks firewall shield with the Dubai skyline behind",
-    mobbanner: img("paloalto/mob-paloalto-hero-v4.webp"),
+    backgroundImage: img("paloalto/paloalto-hero-v5.jpg"), // 1856×765, designer export as is
+    backgroundImageAlt: "Palo Alto Networks logo on a light wall with orange panels and circuit lines",
+    mobbanner: img("paloalto/paloalto-hero-v5-mobile.jpg"), // 740×645 (390×340 shape), cut at x 1095, y 64, not enlarged: the full logo; also the share image
     buttons: [
       { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
       { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }), hideUrl: true },
