@@ -1,6 +1,6 @@
 // Generated word for word from the design handoff (ai-41-ganesh-gsit-managed-it-handoff/pages/on-call-it-support-dubai.html).
 import type { ManagedItContent } from "@/app/components/ManagedIt/types";
-import { FOUNDED_YEAR, portfolioData, portfolioFormatted } from "@/app/components/common/data";
+import { FOUNDED_YEAR, contactData, portfolioData, portfolioFormatted } from "@/app/components/common/data";
 
 const IMG = "/assets/images/on-call-it-support";
 // One alt for the hero on every screen; seo.ts uses it for the share image and the schema image too
@@ -26,7 +26,7 @@ export const onCallItSupport: ManagedItContent = {
     heading: "On-Call \nIT Support in Dubai",
     highlightLast: 4,
     description:
-      "GS IT provides on-call IT support to businesses across the UAE. Raise an issue when something stops working, and an engineer will assess it and confirm the scope and cost with you before starting the fix. On-call hours: Monday to Friday, 8:30am to 5:30pm. After-hours help on request, subject to engineer availability and at a rate you approve first.",
+      `GS IT provides on-call IT support to businesses across the UAE. Raise an issue when something stops working, and an engineer will assess it and confirm the scope and cost with you before starting the fix. On-call hours: ${contactData.officeHours}. After-hours help on request, subject to engineer availability and at a rate you approve first.`,
     buttons: [
       {
         text: "Connect with us",
@@ -290,7 +290,7 @@ export const onCallItSupport: ManagedItContent = {
         heading: "From First Call {{to Fix}}",
         highlightLast: 2,
         subhead:
-          "On-call hours: Monday to Friday, 8:30am to 5:30pm. After-hours help on request, subject to engineer availability and at a rate you approve first. Requests follow a set path, with your contact updated at each stage.",
+          `On-call hours: ${contactData.officeHours}. After-hours help on request, subject to engineer availability and at a rate you approve first. Requests follow a set path, with your contact updated at each stage.`,
         variant: "stackRule",
       },
       items: [
@@ -708,7 +708,7 @@ export const onCallItSupport: ManagedItContent = {
         {
           question: "Do you offer 24/7 IT support in Dubai?",
           answer:
-            "On-call support is not a 24/7 service. Requests are handled Monday to Friday, 8:30am to 5:30pm. After-hours help can be arranged on request, subject to engineer availability, at a separate rate you approve first. If you need guaranteed cover, support hours and response times can be agreed in an IT AMC.",
+            `On-call support is not a 24/7 service. Requests are handled ${contactData.officeHours}. After-hours help can be arranged on request, subject to engineer availability, at a separate rate you approve first. If you need guaranteed cover, support hours and response times can be agreed in an IT AMC.`,
         },
         {
           question: "How much does on-call IT support cost?",

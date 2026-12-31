@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Image from "next/image";
 import CustomButton from "@/app/components/common/CustomButton";
 import CallbackForm, { type CallbackFormData } from "./CallbackForm";
@@ -27,10 +28,12 @@ export default function SwitchingHero({
   data,
   id,
   headingAs = "h2",
+  extra,
 }: {
   data: SwitchingHeroData;
   id?: string;
   headingAs?: "h1" | "h2";
+  extra?: ReactNode; // optional line under the description, e.g. <TalkFirstLine />
 }) {
   const hasForm = Boolean(data.form);
   const hasBg = Boolean(data.backgroundImage);
@@ -72,6 +75,7 @@ export default function SwitchingHero({
                 />
               </div>
               <p className="mt-4 text-18 text-[#8CA1C0]">{data.desc}</p>
+              {extra && <div className="mt-4 text-18 text-[#8CA1C0] [&_a]:whitespace-nowrap [&_a]:text-white">{extra}</div>}
 
               {data.buttons && (
                 <div className="flex flex-col md:flex-row items-center gap-4 pt-52">
@@ -197,6 +201,7 @@ export default function SwitchingHero({
                 />
               </div>
               <p className="text-paragraph text-18">{data.desc}</p>
+              {extra && <div className="mt-4 text-18 text-paragraph">{extra}</div>}
             </div>
 
             {data.buttons && (

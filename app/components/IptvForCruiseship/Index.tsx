@@ -17,8 +17,8 @@ import {
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} classpointdes="lg:w-[185px] 3xl:w-[210.75px]" descstyle="max-w-[60ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
-      <Overview data={overviewData} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[50ch]"/> 
+      <BannerMain bannerData={bannerData} mobileImageHeight={340} classpointdes="lg:w-[185px] 3xl:w-[210.75px]" descstyle="max-w-[60ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
+      <Overview data={overviewData} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[50ch]" compactImages /> 
       {/* id: target of the hero "Our solutions" button (#solutions) */}
       <OurSolution data={servicesData} gridcount={3} variant={'subtitleBorder'} id="solutions" />
       {/* Row titles as h4 under the h3 column labels, same look */}

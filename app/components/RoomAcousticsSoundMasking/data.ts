@@ -22,7 +22,7 @@ const data = {
       {
         text: "Book a consultation",
         icon: "ArrowRight",
-        hoverScroll: true,
+        hoverScroll: false,
         bgButton: "bg-white",
         dark: false,
         href: "/contact-it-services-dubai",

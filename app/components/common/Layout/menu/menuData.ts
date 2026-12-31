@@ -237,7 +237,7 @@ export const solutionsMenu = {
         {
           label: "Unified Communications",
           items: [
-            { label: "IP Telephony & PBX", href: "/ip-phone-solutions" },
+            { label: "IP Telephony & PBX", href: "/ip-telephone-solutions-dubai" },
             { label: "Cloud PBX", href: "/cloud-pbx-dubai" },
             { label: "Call & Contact Center Solutions", href: "/call-center-solutions" },
           ],

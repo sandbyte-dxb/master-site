@@ -36,7 +36,7 @@ const Index = () => {
       {/* <TechPartners headerData={partnersData} variant={'subtitle'} logo={logoData} /> */}
       <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
-    <FooterCta data={recomData} descclass="max-w-[65ch]" sectionspace="pt-[calc((100vw-32px)*0.912+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[162.5px]" />
+    <FooterCta data={recomData} descclass="max-w-[42ch] xl:max-w-[65ch]" sectionspace="pt-[calc((100vw-32px)*0.912+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[162.5px]" />
       </>
   );
 };

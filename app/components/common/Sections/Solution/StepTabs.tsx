@@ -1,7 +1,9 @@
 "use client";
 
 import { useId, useState } from "react";
-import { FileCheck2 } from "lucide-react";
+import { flushSync } from "react-dom";
+import { ChevronRight, FileCheck2 } from "lucide-react";
+import { useLenis } from "@/app/components/common/Layout/LenisProvider";
 
 interface Step {
   title: string;
@@ -16,6 +18,24 @@ export default function StepTabs({ items, allInHtml = false }: { items: Step[]; 
   const [active, setActive] = useState(0);
   const uid = useId();
   const step = items[active];
+  const { scrollTo } = useLenis();
+
+  // Phones and tablets: the picked step moves to the top of the screen, so its detail is in view
+  const pick = (i: number, row: HTMLElement) => {
+    if (window.innerWidth >= 1024) return setActive(i);
+    // allInHtml: the open step above closes with an animation, so its height still has to come off the target
+    const above = i > active ? row.parentElement?.children[active].children[1] : undefined;
+    const closing = allInHtml && above instanceof HTMLElement ? above.offsetHeight : 0;
+    const top = row.getBoundingClientRect().top;
+    flushSync(() => setActive(i));
+    // Otherwise it closes at once: keep the picked step where it was, then scroll from there
+    const shift = row.getBoundingClientRect().top - top;
+    if (shift) window.scrollBy({ top: shift, behavior: "instant" });
+    scrollTo(window.scrollY + row.getBoundingClientRect().top - closing, {
+      offset: -12,
+      immediate: window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+    });
+  };
 
   const detail = (s: Step, i: number) => (
     <>
@@ -49,7 +69,7 @@ export default function StepTabs({ items, allInHtml = false }: { items: Step[]; 
               id={`${uid}-t${i}`}
               aria-selected={active === i}
               aria-controls={`${uid}-p`}
-              onClick={() => setActive(i)}
+              onClick={(e) => pick(i, e.currentTarget.parentElement as HTMLElement)}
               className={`flex w-full cursor-pointer items-center gap-4 py-4 text-left text-18 transition-colors lg:text-18 ${
                 active === i ? "text-primary lg:border-b-1 lg:border-[#111] lg:-mb-px" : "text-[#242e37] hover:text-primary"
               }`}
@@ -61,7 +81,13 @@ export default function StepTabs({ items, allInHtml = false }: { items: Step[]; 
               >
                 {String(i + 1).padStart(2, "0")}
               </span>
-              {s.title}
+              <span className="min-w-0 flex-1">{s.title}</span>
+              {/* phones and tablets: shows the step opens; points down while it is open */}
+              <ChevronRight
+                aria-hidden="true"
+                strokeWidth={1.5}
+                className={`size-5 shrink-0 text-primary transition-transform duration-300 lg:hidden ${active === i ? "rotate-90" : ""}`}
+              />
             </button>
             {/* phones and tablets: the detail opens under its step */}
             {allInHtml ? (

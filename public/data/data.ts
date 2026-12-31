@@ -34,7 +34,7 @@ export const footerData = {
         { label: "Switching & Routing", href: "/switching-and-routing-solutions" },
         { label: "Business & Managed Wi-Fi", href: "/managed-wifi-solutions-dubai" },
         { label: "Server Solutions", href: "/server-and-storage" },
-        { label: "IP Telephony & PBX", href: "/ip-phone-solutions" },
+        { label: "IP Telephony & PBX", href: "/ip-telephone-solutions-dubai" },
       ],
     },
     {
@@ -95,7 +95,9 @@ export const footerData = {
     { logo: "/assets/images/gs-av.svg", alt: "GS.AV", href: "#" },
   ],
   legal: [
-    { label: "Privacy", href: "/" },
+    { label: "Legal", href: "/legal" },
+    { label: "Privacy Policy", href: "/privacy-policy" },
+    { label: "Terms of Use", href: "/terms-of-use" },
   ],
   copyright: "GS IT. All rights reserved", // the footer puts "©" and the current year in front
 };

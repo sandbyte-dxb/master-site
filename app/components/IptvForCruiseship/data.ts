@@ -1,5 +1,7 @@
  import { portfolioData } from "../common/data";
 
+import type { ITArchitectureData } from "../common/Boxgrid/GridwithImageCard";
+
 export const bannerData = {
   tag: "IPTV FOR CRUISES · DUBAI & UAE · SINCE 2013",
   heading: "Maritime IPTV Solutions for \n Cruise Ship Fleets in the UAE",
@@ -269,7 +271,7 @@ export const recomData = {
   ctaHref: "#popup-quote",
   ctaHideUrl: true,
  };
- export const overviewData = {
+ export const overviewData: ITArchitectureData = {
   tag: "Overview",
   heading: "Marine IPTV Network \n Infrastructure in the UAE",
   highlightLast: 4 ,
@@ -293,12 +295,14 @@ export const recomData = {
     image: "/assets/images/iptv-cruiseship/overview1.jpeg",
     alt: "Guest holding a remote control in front of a cabin TV showing an on-screen IPTV menu",
     title: "",
+    smallScreenOrder: "first", // phones and tablets: this photo opens the grid
   },
   {
     type: "image",
     image: "/assets/images/iptv-cruiseship/overview2.jpeg",
     alt: "Cruise ship lounge with a large wall TV showing a ship at sea",
     title: "",
+    smallScreenOrder: "last", // phones and tablets: this photo closes the grid
   },
   {
     type: "card",

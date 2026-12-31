@@ -21,7 +21,7 @@ const data = fillPortfolio(rawData);
 // Hero buttons point to #solutions (solutions grid) and #contact (CTA banner).
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch]" sideFadeVariant="light" hideOverlayFrom={1750} mobileImageHeight={340} mobileImagePosition="center bottom" />
+    <BannerMain bannerData={data.bannerData as BannerData} descstyle="max-w-[62ch]" desktopOverlay tabletOverlay mobileImageHeight={340} mobileImagePosition="center bottom" />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <div id="solutions" className="scroll-mt-8">
       <ServicesCard data={data.solutionsData as ServicesData} variant={"subtitleBorder"} subtitleClass="max-w-[120ch]" />
