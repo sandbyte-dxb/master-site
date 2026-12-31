@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { submitFormElement } from "@/app/lib/form-submissions";
-import SendingText from "@/app/components/common/forms/SendingText";
+import CustomButton from "@/app/components/common/CustomButton";
 import FormSelect from "@/app/components/common/forms/FormSelect";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import FieldError from "@/app/components/common/forms/FieldError";
@@ -138,15 +138,20 @@ export default function CallbackForm({ data }: { data: CallbackFormData }) {
       </div>
 
       <RecaptchaCheckbox className="mt-5" />
-      <button
-        type="submit"
-        disabled={status === "sending"}
-        className="mt-6 w-full rounded-[15px] bg-gradient-to-r from-[#114A9F] to-[#032C69] px-[30px] py-3 text-base capitalize text-white transition-opacity hover:opacity-90 disabled:opacity-60"
-      >
-        {status === "sending" ? <SendingText text={data.sendingText} /> : data.submitText}
-      </button>
+      <div className="mt-6">
+        <CustomButton
+          submit
+          disabled={status === "sending"}
+          text={status === "sending" ? data.sendingText : data.submitText}
+          icon="/assets/images/icons/fullarrow.svg"
+          dark
+          bgButton="bg-primary"
+          className="!w-full"
+        />
+      </div>
 
       <p aria-live="polite" className="  text-sm">
+        {status === "sending" && <span className="sr-only">{data.sendingText}</span>}
         {status === "success" && <span className="text-green-700 mt-3 block">{data.successText}</span>}
         {status === "error" && !Object.keys(fieldErrors).length && <span className="text-red-600 mt-3 block">{errorMessage || data.errorText}</span>}
       </p>
