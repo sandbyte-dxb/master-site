@@ -2,7 +2,7 @@ import BannerMain from "@/app/components/common/Banner/BannerMain";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import SectionHeader from "@/app/components/common/Heading/SectionHeader";
-import { TrustedbyData, cablingPartnersHeader, cablingTestimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, cablingPartnersHeader, testimonialsData } from "@/app/components/common/data";
 import TechPartners from "@/app/components/common/PartnersSlider";
 import { logoData } from "@/app/components/StructuredCabling/data";
 
@@ -54,7 +54,7 @@ export default function CableRearrangement() {
         </div>
       </section>
       <Pricing data={data.pricing} />
-      <Testimonials data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={cablingPartnersHeader} variant="subtitle" logo={logoData} />
       <RelatedServices data={data.relatedServices} />
       <FaqSection {...data.faq} />

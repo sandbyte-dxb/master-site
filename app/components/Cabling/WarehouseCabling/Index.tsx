@@ -13,7 +13,7 @@ import TechPartners from "@/app/components/common/PartnersSlider";
 import { logoData } from "@/app/components/StructuredCabling/data";
 import { warehouseCablingData } from "./data";
 import { WarehousePlanning } from "./Sections/WarehousePlanning";
-import { TrustedbyData, cablingTestimonialsData, cablingPartnersHeader } from "../../common/data";
+import { TrustedbyData, testimonialsData, cablingPartnersHeader } from "../../common/data";
 
 
 export default function WarehouseCabling() {
@@ -29,7 +29,7 @@ export default function WarehouseCabling() {
       <CablingDelivery data={data.delivery} />
       <CablingHandover data={data.handover} />
       <Pricing data={data.pricing} />
-      <Testimonials data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />
+      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={cablingPartnersHeader} variant={"subtitle"} logo={logoData} />
       <RelatedServices data={data.relatedServices} />
       <FaqSection {...data.faq} />

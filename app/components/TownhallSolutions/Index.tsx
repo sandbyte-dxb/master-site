@@ -4,7 +4,7 @@ import EquipmentTabs from "@/app/components/common/TabCard/TabCards";
 import IconCardGrid from "@/app/components/common/IconCardGrid";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import Testimonials from "@/app/components/common/Testimonials";
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import ChallengesTable from "@/app/components/common/AvSections/ChallengesTable";
 import WhyChooseUs from "@/app/components/common/AvSections/WhyChooseUs";
 import RunOfShow from "./Sections/RunOfShow";
@@ -76,9 +76,9 @@ const Index = () => (
     <PartnerBrandsSection data={partnerBrandsData} />
     <IconCardGrid data={formatsData} gridcount={4} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
     <ChallengesTable data={challengesData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] max-w-[67ch]" />
-    <Testimonials data={testimonialsData.review} header={reviewsHeader} />
     <WhyChooseUs data={whyData} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[40ch] max-w-[60ch]" />
     <HowWeWork data={deploymentData} variant={"subtitle"} subtitleClass="max-w-[110ch]" gridCols="lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1fr)]" listTitleTag="h3" />
+    <Testimonials data={testimonialsAvSolutionData.review} header={reviewsHeader} />
     <RelatedServicesSection data={relatedServicesData}   variant={'defaultBorder'} subtitleClass="max-w-[56ch] lg:max-w-[40ch] 3xl:max-w-[60ch]" />
   <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">

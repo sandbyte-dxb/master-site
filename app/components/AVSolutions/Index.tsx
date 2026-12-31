@@ -10,7 +10,7 @@ import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
 import Testimonials from "../common/Testimonials";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 
-import { testimonialsData, TrustedbyData } from "@/app/components/common/data";
+import { testimonialsAvSolutionData, TrustedbyData } from "@/app/components/common/data";
 import { bannerData, faqHeaderData, CompetitorData, ctaEnquiryData, AvProfessionalSolutionsData, TechnologyAlliancesData, partnersHeaderData, certificationsData, workData, solutionstitleData, OverviewData } from "./data";
 const Index = () => (
   <>
@@ -23,7 +23,7 @@ const Index = () => (
     <HowWeWork approachData={workData} gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-4  2xl:!gap-x-7.5   " 
     variant={'subtitleBorder'} subtitleClass="max-w[200ch]"  />
     <TechPartner headerData={partnersHeaderData} variant={'subtitle'} logo={TechnologyAlliancesData} certifications={certificationsData} />
-    <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+    <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
     <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'}  />
     <EnquiryTabs id="contact" data={ctaEnquiryData} />
   </>

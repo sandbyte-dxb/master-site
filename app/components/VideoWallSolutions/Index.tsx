@@ -14,7 +14,7 @@ import AmcSection from "@/app/components/common/AvSections/AmcSection";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import FooterCtaWithForm from "@/app/components/common/Banner/FooterCtaWithForm";
 import RelatedCards from "@/app/components/common/Sections/RelatedCards";
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import {
   bannerData, overviewData, wallTypesData, usesData, componentsData, howItWorksData, partnersData, deploymentData,
   problemsData, reviewsHeader, whyData, amcData, faqHeaderData, contactCtaData, relatedData,
@@ -36,10 +36,10 @@ const Index = () => {
       <HowItWorks data={howItWorksData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
       <DeploymentStages data={deploymentData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
       <ProblemSolution data={problemsData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
-      <Testimonials data={testimonialsData.review} header={reviewsHeader} />
       <WhyChooseUs data={whyData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
       <PartnerGroups data={partnersData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
       <AmcSection data={amcData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
+      <Testimonials data={testimonialsAvSolutionData.review} header={reviewsHeader} />
       <RelatedCards data={relatedData} variant="defaultBorder" subtitleClass="max-w-[52ch]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant="default" numberOfListLeft={5} />
       <div id="contact" className="scroll-mt-8">

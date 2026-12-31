@@ -5,7 +5,7 @@ import Testimonials from "@/app/components/common/Testimonials";
 import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
 import TalkFirstLine from "@/app/components/common/Banner/TalkFirstLine";
 import RelatedCards from "@/app/components/common/Sections/RelatedCards";
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import CapabilityOutcomes from "@/app/components/common/AvSections/CapabilityOutcomes";
 import Overview from "@/app/components/common/Boxgrid/GridwithImageCard";
 import RoomSystems from "@/app/components/common/AvSections/RoomSystems";
@@ -30,11 +30,11 @@ const Index = () => (
     <ComponentTabs data={data.componentsData} />
     <CapabilityOutcomes data={data.capabilitiesData} />
     <ProblemSolution data={data.problemsData} />
-    <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
     <WhyChooseUs data={data.whyData} variant="defaultBorder" />
     <PartnerGroups data={data.partnersData} variant="defaultBorder" />
     <DeploymentStages data={data.deploymentData} variant="defaultBorder" />
     <AmcSection data={data.amcData} variant="defaultBorder" />
+    <Testimonials data={testimonialsAvSolutionData.review} header={data.reviewsHeader} />
     <FaqGroups data={data.faqData} />
     <EnquiryTabs
       id="contact"

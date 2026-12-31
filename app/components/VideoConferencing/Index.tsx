@@ -10,7 +10,7 @@ import FaqSection from "@/app/components/common/Faq/FaqSection";
 import TechnicalComponents from "../common/ServicesCard";
 import WhyChooseUs from "../common/WhyChooseUsSection";
 
-import { testimonialsData } from "@/app/components/common/data";
+import { testimonialsAvSolutionData } from "@/app/components/common/data";
 
 import {
   bannerData,
@@ -84,10 +84,6 @@ const Index = () => {
         subtitleClass="max-w-[67ch]"
       />
 
-      <Testimonials
-        data={testimonialsData.review}
-        header={testimonialsData.Header}
-      />
 
       <WhyChooseUs
         data={whyChooseUsData}
@@ -129,6 +125,10 @@ const Index = () => {
         subtitleClass=""
       /> */}
 
+      <Testimonials
+        data={testimonialsAvSolutionData.review}
+        header={testimonialsAvSolutionData.Header}
+      />
       <FaqSection
         faqHeaderData={faqHeaderData}
         faqData={faqHeaderData.faqData}

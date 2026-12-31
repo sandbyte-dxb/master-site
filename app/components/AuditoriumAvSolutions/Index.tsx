@@ -4,7 +4,7 @@ import EquipmentTabs, { type FeatureItem as TabsData } from "@/app/components/co
 import IconCardGrid, { type FeatureItem as IconGridData } from "@/app/components/common/IconCardGrid";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import Testimonials from "@/app/components/common/Testimonials";
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import ChallengesTable, { type ChallengesTableData } from "@/app/components/common/AvSections/ChallengesTable";
 import WhyChooseUs, { type WhyDataType } from "@/app/components/common/AvSections/WhyChooseUs";
 import SizingGuide, { type SizingGuideData } from "@/app/components/common/AvSections/SizingGuide";
@@ -62,10 +62,10 @@ const Index = () => (
 
      <IconCardGrid data={data.formatsData as IconGridData} gridcount={4} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
     <ChallengesTable data={data.challengesData as ChallengesTableData} variant={"default"} subtitleClass="lg:max-w-[40ch] 2xl:max-w-[52ch]" />
-    <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
     <WhyChooseUs data={data.whyData as WhyDataType} variant={"default"} subtitleClass=" lg:max-w-[40ch] 2xl:max-w-[55ch]" />
 
     <HowWeWork data={data.deploymentData as DeploymentDataType} variant={"subtitle"} subtitleClass="" listTitleTag="h3" />
+    <Testimonials data={testimonialsAvSolutionData.review} header={data.reviewsHeader} />
     <RelatedServicesSection data={data.relatedServicesData as RelatedServicesData}   variant={'defaultBorder'} subtitleClass=" lg:max-w-[40ch] 3xl:max-w-[53ch]"/>
   <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />
     <div id="contact" className="scroll-mt-8">

@@ -14,7 +14,7 @@ import RoomFit from "./Sections/RoomFit";
 
 
 
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import { bannerData, recomData, faqHeaderData, overviewData, usecaseData, roomFitItems, howitorksData, technicaldata, benefitsData, partnersHeaderData, logoData, whygsData } from "./data";
 const Index = () => {
   return (
@@ -29,7 +29,7 @@ const Index = () => {
       <WhyGsit data={benefitsData} variant={'subtitleBorder'} />
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={logoData} />
       <WhyGsit data={whygsData} variant={'subtitleBorder'} subtitleClass="max-w[200ch]" /> 
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
+      <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
         <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
       <FooterCta data={recomData} descclass="max-w-[74ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[215.5px]" />
     
