@@ -134,6 +134,7 @@ export interface ElvPage {
     points: { value: string; desc: string }[];
     image: Img;
     mobileImage?: string; // own crop for phones; omit to reuse image.src
+    overlay?: boolean; // opt-in: white overlay on the photo at every size from 768px up (default: soft side fade, none from 1600px)
     contentClass?: string; // optional: extra classes on the hero text column (BannerMain contentClass), e.g. a wider column in one range
   };
   sections: Section[];

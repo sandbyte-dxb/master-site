@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type KeyboardEvent, type MouseEvent } from "react";
+import { useLenis } from "@/app/components/common/Layout/LenisProvider";
 import type { CoverageSection } from "./types";
 import styles from "./CoveragePlan.module.css";
 
@@ -21,6 +22,7 @@ export default function CoveragePlan({ data }: { data: CoverageSection }) {
   const small = useSyncExternalStore(watchSmall, () => window.matchMedia(SMALL).matches, () => false);
   const open = chosen === undefined ? "1" : chosen; // accordion
   const active = small ? open : (chosen ?? null); // highlighted on the plan
+  const { scrollTo } = useLenis();
   const planRef = useRef<HTMLDivElement>(null);
   const listRef = useRef<HTMLOListElement>(null);
   const tapped = useRef<{ el: Element; top: number } | null>(null);
@@ -31,14 +33,19 @@ export default function CoveragePlan({ data }: { data: CoverageSection }) {
     });
   }, [active]);
 
-  // Accordion: the plan moves to the zone just opened, so keep that zone's row where it was on the screen
+  // Accordion: the plan moves to the zone just tapped, so first keep that zone's row where it was on the screen (no jump).
+  // An opened zone then scrolls to the top of the screen (the header slides away), so its text and plan are in view.
   useLayoutEffect(() => {
     const t = tapped.current;
     tapped.current = null;
     if (!t) return;
     const moved = t.el.getBoundingClientRect().top - t.top;
     if (Math.abs(moved) > 1) window.scrollBy({ top: moved, behavior: "instant" });
-  }, [chosen]);
+    if (chosen) {
+      const immediate = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      scrollTo(t.el as HTMLElement, { offset: -12, immediate });
+    }
+  }, [chosen, scrollTo]);
 
   const toggle = (z: string | null) => {
     if (!z) return;
@@ -64,7 +71,7 @@ export default function CoveragePlan({ data }: { data: CoverageSection }) {
     <div className="mt-52 flex flex-col [overflow-anchor:none] lg:grid lg:items-start lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-12">
       <figure
         style={{ "--o": Number(open) * 2 } as CSSProperties}
-        className={`m-0 max-lg:order-(--o)  max-lg:mb-4 ${open ? "flex" : "hidden lg:flex"} flex-col gap-3 overflow-hidden rounded-2xl border-[6px] border-[#f2f2f2] bg-white p-4 shadow-[0_24px_48px_-28px_rgba(17,74,159,0.35)]`}
+        className={`m-0 max-lg:order-(--o) max-lg:mb-4 ${open ? "flex" : "hidden lg:flex"} flex-col gap-3 overflow-hidden rounded-2xl border-[6px] border-[#f2f2f2] bg-white p-4 shadow-[0_24px_48px_-28px_rgba(17,74,159,0.35)]`}
       >
         <figcaption className="flex flex-wrap items-center justify-between gap-2">
           <b className="text-[18px] font-medium text-paragraph">{data.plan.title}</b>
@@ -75,7 +82,7 @@ export default function CoveragePlan({ data }: { data: CoverageSection }) {
           ref={planRef}
           onClick={(e) => pick(camera(e))}
           onKeyDown={onKey}
-          className={`${styles.plan} ${active ? styles.on : ""} flex flex-1 items-center rounded-[10px] bg-[#f2f2f9] p-2.5`}
+          className={`${styles.plan} ${active ? styles.on : ""} flex flex-1 items-center rounded-[10px] bg-[#f2f2f9] p-2.5 md:max-lg:[&>svg]:mx-auto md:max-lg:[&>svg]:max-w-[460px]`}
           dangerouslySetInnerHTML={{ __html: data.plan.svg }}
         />
       </figure>

@@ -23,7 +23,7 @@ import { data } from "./data";
 // banner, Trusted By, client reviews and enquiry form stand in for the design's own versions of them.
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData} descstyle="max-w-[52ch]" desktopOverlay tabletOverlay />
+    <BannerMain bannerData={data.bannerData} descstyle="max-w-[52ch]" desktopOverlay tabletOverlay mobileImageHeight={340} />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <Overview data={data.overviewData} variant="defaultBorder" />
     <CenterTypes data={data.typesData} />

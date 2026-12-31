@@ -128,6 +128,7 @@ export interface PartnersSection {
   id: string;
   head: Head;
   logos: { src: string; alt: string }[];
+  largerLogos?: boolean; // opt-in: logos 20% larger at every screen size
 }
 
 // Numbered tinted cards, e.g. "Why hotel CCTV fails SIRA inspection" (title optional)
