@@ -15,7 +15,7 @@ const TITLE = "Sennheiser Partner Dubai | TeamConnect and Wireless | GS IT";
 const DESCRIPTION =
   "GS IT is a Sennheiser partner in Dubai. We supply, install and support TeamConnect ceiling mics, video bars and wireless mics across the UAE. Talk to us.";
 
-// Share image: the mobile banner (sennheiser-partner-dubai/mob-sennheiser-teamconnect-ceiling-hero.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (sennheiser-partner-dubai/sennheiser-hero-v2-mobile.jpg), with its real size and type and the banner alt.
 export async function sennheiserPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(pageData.bannerData);
   const images = image ? [image] : undefined;
