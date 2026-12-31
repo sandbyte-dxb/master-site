@@ -552,7 +552,7 @@ export const intercomSystems: CyberSolutionPage = {
           icon: "Timer",
           title: "AMC Remote Response",
           description:
-            "Intercoms covered by a GS IT annual maintenance contract receive a remote response to critical issues within 10 minutes of being reported.",
+            "Intercoms covered by a GS IT annual maintenance contract get a 0–10 minute remote response on all priorities.",
           links: [{ text: "annual maintenance contract", href: "/it-amc-dubai" }],
         },
         {

@@ -71,7 +71,7 @@
     "subhead": "The panels bring together eight copper access ports, two SFP+ uplinks, a touchscreen and the AC power input on a compact desktop chassis.",
     "image": {
       "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-enterprise-8-poe-labelled-panel-views-of-the-ubiquiti-enterprise-8-poe-showing-ports-to.webp",
-      "alt": "Labelled panel views of the Ubiquiti Enterprise 8 PoE showing ports, touchscreen and power input",
+      "alt": "Labeled panel views of the Ubiquiti Enterprise 8 PoE showing ports, touchscreen and power input",
       "width": 1400,
       "height": 960
     },
@@ -84,7 +84,7 @@
       {
         "icon": "<path d=\"M12 19V5M6 11l6-6 6 6\"/>",
         "title": "2 × 10G SFP+",
-        "text": "These two SFP+ ports carry 10G or 1G fibre uplinks."
+        "text": "These two SFP+ ports carry 10G or 1G fiber uplinks."
       },
       {
         "icon": "<rect x=\"6\" y=\"3\" width=\"12\" height=\"18\" rx=\"2.5\"/><path d=\"M10 17h4\"/>",
@@ -156,7 +156,7 @@
     "tag": "Network Features",
     "heading": "Layer 3 Routing\n & Access Security",
     "highlightLast": 3,
-    "subhead": "With routing and access controls on the switch itself, traffic between device groups stays organised and under your control.",
+    "subhead": "With routing and access controls on the switch itself, traffic between device groups stays organized and under your control.",
     "items": [
       {
         "icon": "<circle cx=\"6\" cy=\"6\" r=\"2.5\"/><circle cx=\"18\" cy=\"18\" r=\"2.5\"/><path d=\"M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5\"/>",
@@ -555,7 +555,7 @@
       },
       {
         "question": "What speeds do the SFP+ ports support?",
-        "answer": "Both SFP+ ports accept 10G or 1G modules, which makes them suited to fibre uplinks toward an aggregation switch or gateway."
+        "answer": "Both SFP+ ports accept 10G or 1G modules, which makes them suited to fiber uplinks toward an aggregation switch or gateway."
       },
       {
         "question": "How is the switch powered?",

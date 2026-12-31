@@ -6,7 +6,7 @@ export const meetingbarA30: YealinkProductData = {
   slug: "yealink-meetingbar-a30",
   seo: {
     title: "Yealink MeetingBar A30 BYOD Dubai | Dual-Camera Video Bar | GS IT",
-    description: "Wide and 10× telephoto cameras, an 8-mic array and dual HDMI outputs equip medium rooms for BYOD meetings on any platform.",
+    description: "Yealink MeetingBar A30 BYOD in Dubai from GS IT. Wide and 10× telephoto cameras, an 8-mic array and dual HDMI outputs for medium rooms.",
   },
   name: "Yealink MeetingBar A30 BYOD",
   image: "/assets/images/yealink/meetingbar-a30.png",
@@ -14,11 +14,11 @@ export const meetingbarA30: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A30 BYOD" }],
     gallery: [
-      { src: "/assets/images/yealink/meetingbar-a30.png", alt: "Yealink MeetingBar A30 BYOD, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-2.png", alt: "Yealink MeetingBar A30 BYOD, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-3.png", alt: "Yealink MeetingBar A30 BYOD, image 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-4.png", alt: "Yealink MeetingBar A30 BYOD, image 4" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-5.png", alt: "Yealink MeetingBar A30 BYOD, image 5" },
+      { src: "/assets/images/yealink/meetingbar-a30.png", alt: "Yealink MeetingBar A30 BYOD video bar" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-2.png", alt: "Yealink MeetingBar A30 BYOD video bar, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-3.png", alt: "Yealink MeetingBar A30 BYOD video bar, view 3" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-4.png", alt: "Yealink MeetingBar A30 BYOD video bar, view 4" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-5.png", alt: "Yealink MeetingBar A30 BYOD video bar, view 5" },
     ],
     tag: "BYOD video bar",
     heading: "Yealink MeetingBar A30\n BYOD video bar for medium rooms",

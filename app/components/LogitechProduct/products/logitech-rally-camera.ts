@@ -6,7 +6,7 @@ export const rallyCamera: LogitechProductData = {
   slug: "logitech-rally-camera",
   seo: {
     title: "Logitech Rally Camera Dubai | PTZ Conference Camera | GS IT",
-    description: "An advanced PTZ video camera with Ultra-HD imaging and automatic camera control for professional video conferencing.",
+    description: "Logitech Rally Camera in Dubai from GS IT. A 4K Ultra-HD PTZ conference camera with automatic camera control and plug-and-play USB.",
   },
   name: "Logitech Rally Camera",
   sku: "960-001226",

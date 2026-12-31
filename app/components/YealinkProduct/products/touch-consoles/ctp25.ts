@@ -5,7 +5,7 @@ import { consoleCrumbs, heroButtons } from "../../shared";
 export const ctp25: YealinkProductData = {
   slug: "yealink-ctp25",
   seo: {
-    title: "Yealink CTP25 Touch Console Dubai | 10.1-inch MeetingBar Console | GS IT",
+    title: "Yealink CTP25 | MeetingBar Touch Console in Dubai | GS IT",
     description: "Yealink CTP25 in Dubai from GS IT. A 10.1-inch touch console for MeetingBar A25, A40 and A50 with one-touch join and 4K content sharing.",
   },
   name: "Yealink CTP25",
@@ -15,11 +15,11 @@ export const ctp25: YealinkProductData = {
   heroData: {
     crumbs: [...consoleCrumbs, { label: "CTP25" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-ctp25/gallery-1.webp", alt: "Yealink CTP25, image 1" },
-      { src: "/assets/images/yealink/products/yealink-ctp25/gallery-2.webp", alt: "Yealink CTP25, image 2" },
-      { src: "/assets/images/yealink/products/yealink-ctp25/gallery-3.webp", alt: "Yealink CTP25, image 3" },
-      { src: "/assets/images/yealink/products/yealink-ctp25/gallery-4.webp", alt: "Yealink CTP25, image 4" },
-      { src: "/assets/images/yealink/products/yealink-ctp25/gallery-5.webp", alt: "Yealink CTP25, image 5" },
+      { src: "/assets/images/yealink/products/yealink-ctp25/gallery-1.webp", alt: "Yealink CTP25 Touch console for MeetingBar" },
+      { src: "/assets/images/yealink/products/yealink-ctp25/gallery-2.webp", alt: "Yealink CTP25 Touch console for MeetingBar, view 2" },
+      { src: "/assets/images/yealink/products/yealink-ctp25/gallery-3.webp", alt: "Yealink CTP25 Touch console for MeetingBar, view 3" },
+      { src: "/assets/images/yealink/products/yealink-ctp25/gallery-4.webp", alt: "Yealink CTP25 Touch console for MeetingBar, view 4" },
+      { src: "/assets/images/yealink/products/yealink-ctp25/gallery-5.webp", alt: "Yealink CTP25 Touch console for MeetingBar, view 5" },
     ],
     tag: "Touch console for MeetingBar",
     heading: "Yealink CTP25\n 10.1-inch touch console",

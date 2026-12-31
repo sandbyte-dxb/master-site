@@ -59,10 +59,10 @@ export const fs200t: SynologyProductData = {
     items: [
       { value: "30", title: "Synology Drive users", text: "Hosting covers up to 500,000 files." },
       { value: "100", title: "Synology Chat users", text: "Team messaging runs on the NAS itself." },
-      { value: "40", title: "IP cameras at 1080p", text: "Cameras three and up need paid licences." },
+      { value: "40", title: "IP cameras at 1080p", text: "Cameras three and up need paid licenses." },
       { value: "4", title: "Virtual machines", text: "Virtual DSM supports four instances." },
       { value: "1,024", title: "Snapshots per system", text: "Up to 128 per shared folder." },
-      { value: "512", title: "Local user accounts", text: "Organised in as many as 128 groups." },
+      { value: "512", title: "Local user accounts", text: "Organized in as many as 128 groups." },
     ],
   },
   toolsData: {
@@ -76,7 +76,7 @@ export const fs200t: SynologyProductData = {
       { title: "Citrix XenServer", text: "XenServer 8 & Citrix Hypervisor 8.2 LTSR CU1" },
       { title: "OpenStack", text: "Cinder" },
     ],
-    checks: ["QuickConnect allows remote access without router setup.", "Adaptive MFA adds sign-in protection for user accounts.", "Active Insight monitors system health from the cloud.", "Synology Photos organises and shares photo libraries.", "Link aggregation can combine the two LAN ports."],
+    checks: ["QuickConnect allows remote access without router setup.", "Adaptive MFA adds sign-in protection for user accounts.", "Active Insight monitors system health from the cloud.", "Synology Photos organizes and shares photo libraries.", "Link aggregation can combine the two LAN ports."],
   },
   specsData: {
     tag: "Specifications",
@@ -174,10 +174,10 @@ export const fs200t: SynologyProductData = {
           title: "DSM Packages",
           rows: [
             { label: "Synology Drive", value: "30 users; 500,000 hosted files" },
-            { label: "Surveillance Station", value: "2 default licences; 40 channels at 1080p (H.264)" },
+            { label: "Surveillance Station", value: "2 default licenses; 40 channels at 1080p (H.264)" },
             { label: "Snapshot Replication", value: "128 per shared folder; 1,024 per system" },
             { label: "SAN Manager", value: "2 iSCSI targets; 4 LUNs" },
-            { label: "Virtual Machine Manager", value: "4 VM instances; 4 Virtual DSM (1 free licence)" },
+            { label: "Virtual Machine Manager", value: "4 VM instances; 4 Virtual DSM (1 free license)" },
             { label: "Synology Office", value: "30 users" },
             { label: "Synology Chat", value: "100 users" },
             { label: "MailPlus", value: "5 free accounts; 30 users" },
@@ -218,7 +218,7 @@ export const fs200t: SynologyProductData = {
       { question: "Is more memory possible?", answer: "Yes. Adding a D4NS01-4G module in the free slot brings memory to 8 GB." },
       { question: "How quiet is it?", answer: "Synology rates its noise level at 21.3 dB(A), which suits a home office." },
       { question: "What warranty cover applies?", answer: "Three years as standard. EW202 or Extended Warranty Plus lengthens it to five years." },
-      { question: "What does GS IT handle after purchase?", answer: "Warranty claims go through GS IT, and we remind you before licences lapse. An optional AMC is also available: it covers firmware updates, query help and fault fixing, with a 10-minute remote response for critical problems." },
+      { question: "What does GS IT handle after purchase?", answer: "Warranty claims go through GS IT, and we remind you before licenses lapse. An optional AMC is also available: it covers firmware updates, query help and fault fixing, with a 0–10 minute remote response on all priorities." },
       { question: "What accessories are packed?", answer: "In the box: the unit, its AC adapter and power cord, two RJ-45 network cables and the accessory pack." },
     ],
   },

@@ -188,7 +188,7 @@ export const forticlient: LogitechProductData = {
       },
       {
         question: "Do you deploy and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We set up EMS, build profiles, roll out the agent in phases and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We set up EMS, build profiles, roll out the agent in phases and support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
       },
     ],
   },

@@ -154,6 +154,8 @@ export async function POST(request: NextRequest) {
 
     const contactErrors = validateContact(contact, {
       phoneRequired: !OPTIONAL_PHONE_FORM_KEYS.has(formKey),
+      // The site sends a company key (even an empty one) from every form that requires it.
+      companyRequired: contactInput.company !== undefined,
     });
     if (Object.keys(contactErrors).length > 0) {
       return NextResponse.json(

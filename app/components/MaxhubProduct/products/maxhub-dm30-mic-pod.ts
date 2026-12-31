@@ -5,7 +5,7 @@ import { MX_IMG as IMG, MX_STORE, MX_DATASHEETS as DS, mxCrumbs, mxHeroButtons, 
 export const dm30MicPod: LogitechProductData = {
   slug: "dm30-mic-pod",
   seo: {
-    title: "MAXHUB DM30 Mic Pod | GS IT",
+    title: "MAXHUB DM30 Mic Pod | Expansion Mic in Dubai | GS IT",
     description: "MAXHUB DM30 Mic Pod from GS IT in Dubai. A 360° expansion microphone with eight silicon mics, one-touch mute, PoE over RJ45 and daisy-chaining for up to four pods.",
   },
   name: "MAXHUB DM30 Mic Pod",
@@ -13,8 +13,8 @@ export const dm30MicPod: LogitechProductData = {
   heroData: {
     crumbs: mxCrumbs("DM30 Mic Pod"),
     gallery: [
-      { src: `${IMG}/maxhub-dm30-mic-pod-angled-view.webp`, alt: "MAXHUB DM30 Mic Pod, a flat black round microphone with a green-lit mute button in the centre" },
-      { src: `${IMG}/maxhub-dm30-mic-pod-top-view.webp`, alt: "Top view of the MAXHUB DM30 Mic Pod showing its fabric cover and centre button" },
+      { src: `${IMG}/maxhub-dm30-mic-pod-angled-view.webp`, alt: "MAXHUB DM30 Mic Pod, a flat black round microphone with a green-lit mute button in the center" },
+      { src: `${IMG}/maxhub-dm30-mic-pod-top-view.webp`, alt: "Top view of the MAXHUB DM30 Mic Pod showing its fabric cover and center button" },
     ],
     tag: "Expansion Microphone",
     heading: "MAXHUB\n DM30 Mic Pod",
@@ -73,7 +73,7 @@ export const dm30MicPod: LogitechProductData = {
     tag: "Overview",
     heading: "Ready as Soon\n as It Is Plugged In",
     highlightLast: 5,
-    paragraphs: ["When the DM30 connects to a MAXHUB XBar, the video bar recognises it automatically and adds its microphones to the room’s pickup. No settings need to be changed before a meeting."],
+    paragraphs: ["When the DM30 connects to a MAXHUB XBar, the video bar recognizes it automatically and adds its microphones to the room’s pickup. No settings need to be changed before a meeting."],
     checks: [
       "One network cable carries the connection and power through the RJ45 input.",
       "Through the output RJ45 port, the next pod joins the chain.",
@@ -109,7 +109,7 @@ export const dm30MicPod: LogitechProductData = {
       {
         icon: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M8 20h8M12 16v4\"/>",
         title: "MAXHUB XBar Ready",
-        description: "The XBar series recognises pods with plug and play.",
+        description: "The XBar series recognizes pods with plug and play.",
       },
     ],
   },
@@ -186,7 +186,7 @@ export const dm30MicPod: LogitechProductData = {
     faqData: [
       {
         question: "Which MAXHUB products does the DM30 work with?",
-        answer: "It is plug-and-play with the MAXHUB XBar series, which recognises the pod automatically.",
+        answer: "It is plug-and-play with the MAXHUB XBar series, which recognizes the pod automatically.",
       },
       {
         question: "How many DM30 pods can be linked?",
@@ -205,7 +205,7 @@ export const dm30MicPod: LogitechProductData = {
         answer: "A light touch on the top button mutes or unmutes it, and the light turns red while it is muted.",
       },
       {
-        question: "What do the indicator colours mean?",
+        question: "What do the indicator colors mean?",
         answer: "Green shows the microphone is live in a meeting, red shows it is muted, and white shows standby.",
       },
       {

@@ -192,7 +192,7 @@
       },
       {
         "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
-        "title": "Neighbour Queries",
+        "title": "Neighbor Queries",
         "description": "Through 802.11k, devices may query which access points are within range."
       },
       {
@@ -227,7 +227,7 @@
         "kicker": "Captive hotspot portal",
         "title": "Hotspot Entry Methods",
         "items": [
-          "Sign-in pages can show your own logo and colours.",
+          "Sign-in pages can show your own logo and colors.",
           "Access codes can be issued as vouchers.",
           "Visitors can pay for access through payment-based authentication.",
           "Password authentication protects the hotspot with one shared key.",

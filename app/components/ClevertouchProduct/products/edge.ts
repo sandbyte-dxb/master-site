@@ -1,5 +1,5 @@
 import type { LogitechProductData } from "@/app/components/CiscoProduct/Index";
-import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry } from "./shared";
+import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry, ctFootNote } from "./shared";
 
 // Generated from the Clevertouch handoff: pages/store/interactive-displays/clevertouch/edge/index.html
 export const edge: LogitechProductData = {
@@ -64,7 +64,7 @@ export const edge: LogitechProductData = {
       {
         icon: "<rect x=\"9\" y=\"3\" width=\"6\" height=\"11\" rx=\"3\"/><path d=\"M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6\"/>",
         title: "Eight-Microphone Array",
-        description: "The noise-cancelling array picks up voices across a 180° angle at distances of up to 8 metres.",
+        description: "The noise-canceling array picks up voices across a 180° angle at distances of up to 8 meters.",
       },
       {
         icon: "<path d=\"M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>",
@@ -128,7 +128,7 @@ export const edge: LogitechProductData = {
         alt: "CleverMDM dashboard on a laptop",
         label: "Manage",
         title: "CleverMDM",
-        description: "A one-year licence covers remote display management.",
+        description: "A one-year license covers remote display management.",
       },
     ],
     note: {
@@ -206,7 +206,7 @@ export const edge: LogitechProductData = {
             { label: "Resolution", value: "4K UHD, 3840 × 2160 at 60Hz" },
             { label: "Refresh rate", value: "60Hz" },
             { label: "Aspect ratio", value: "16:9" },
-            { label: "Display colours", value: "1.07 billion (10-bit)" },
+            { label: "Display colors", value: "1.07 billion (10-bit)" },
             { label: "Response time", value: "3ms" },
             { label: "Viewing angle", value: "178°" },
             { label: "Brightness", value: "500 cd/m²" },
@@ -257,7 +257,7 @@ export const edge: LogitechProductData = {
             { label: "ePTZ", value: "Yes (electronic pan, tilt and zoom)" },
             { label: "4K video", value: "Supported" },
             { label: "Cloud meeting apps", value: "Adapts to mainstream cloud meeting apps" },
-            { label: "Microphone", value: "8-microphone array, noise cancelling" },
+            { label: "Microphone", value: "8-microphone array, noise canceling" },
             { label: "Sound pickup angle", value: "180°" },
             { label: "Sound pickup distance", value: "8m" },
             { label: "Frequency domain", value: "32kHz" },
@@ -270,7 +270,7 @@ export const edge: LogitechProductData = {
             { label: "Sound channels", value: "2.2" },
             { label: "Super wide sound", value: "Yes" },
             { label: "Audio out", value: "Yes" },
-            { label: "S/PDIF / fibre", value: "Yes" },
+            { label: "S/PDIF / fiber", value: "Yes" },
           ],
         },
         {
@@ -284,7 +284,7 @@ export const edge: LogitechProductData = {
             { label: "Operating temperature", value: "0 to 40 °C" },
             { label: "Storage temperature", value: "−20 to 60 °C" },
             { label: "Humidity", value: "10% to 90% RH (operating and storage)" },
-            { label: "Altitude", value: "Below 5000 metres" },
+            { label: "Altitude", value: "Below 5000 meters" },
           ],
         },
       ],
@@ -353,12 +353,12 @@ export const edge: LogitechProductData = {
             { label: "Wireless casting", value: "CleverCast, Miracast (WiFi Direct), AirPlay, Chromecast" },
             { label: "CleverLive", value: "Embedded digital signage" },
             { label: "CleverLive Rooms", value: "Embedded room booking" },
-            { label: "CleverLauncher", value: "Customisable welcome page with logo, clocks, apps and more" },
-            { label: "Remote management (CleverMDM)", value: "Yes, one-year licence" },
+            { label: "CleverLauncher", value: "Customizable welcome page with logo, clocks, apps and more" },
+            { label: "Remote management (CleverMDM)", value: "Yes, one-year license" },
             { label: "BYOM", value: "Yes" },
             { label: "Floating windows", value: "Unlimited, resizable" },
             { label: "Split screen", value: "Yes" },
-            { label: "Personalised account profiles", value: "Yes, integrated" },
+            { label: "Personalized account profiles", value: "Yes, integrated" },
             { label: "Cloud accounts", value: "OneDrive, Google Drive, Dropbox" },
             { label: "Email out from the screen", value: "Yes" },
             { label: "QR code for saving work", value: "Yes" },
@@ -418,7 +418,7 @@ export const edge: LogitechProductData = {
       },
       {
         question: "How many people can write on the screen at once?",
-        answer: "Edge supports 40 continuous touch points, and two people can write on the whiteboard at the same time. The display tells the two included styluses apart, recognises pen and finger input separately and ignores a resting palm.",
+        answer: "Edge supports 40 continuous touch points, and two people can write on the whiteboard at the same time. The display tells the two included styluses apart, recognizes pen and finger input separately and ignores a resting palm.",
       },
       {
         question: "Can a Windows PC be added to Edge?",
@@ -483,4 +483,5 @@ export const edge: LogitechProductData = {
     highlightLast: 3,
     text: "Share a few details about your space, and our team will contact you to discuss sizes, delivery and installation.",
   }, ["65″", "75″", "86″"]),
+  footNote: ctFootNote,
 };

@@ -248,7 +248,7 @@ export default function ConsultCta({ data }: { data: ConsultData }) {
                       form.companyLabel ?? "Company",
                       "text",
                       form.companyPlaceholder,
-                      false,
+                      !form.companyLabel, // compulsory, except where the field asks for something else (homes: "Community or area")
                       form.companyLabel ? "off" : "organization", // own label: the browser's saved company name wouldn't fit
                     )}
                     {field(

@@ -6,7 +6,7 @@ export const sipT73w: YealinkProductData = {
   slug: "sip-t73w",
   seo: {
     title: "Yealink SIP-T73W IP Phone Dubai | Wi-Fi Business Phone | GS IT",
-    description: "An all-in-one business phone with a 2.8-inch color screen, 8 LED line keys, 12 SIP accounts, and built-in Wi-Fi 6 and Bluetooth 5.0.",
+    description: "Yealink SIP-T73W IP phone in Dubai from GS IT, with a 2.8-inch color screen, 12 SIP accounts and built-in Wi-Fi 6 and Bluetooth 5.0.",
   },
   name: "Yealink SIP-T73W",
   image: "/assets/images/yealink/ip-phones/sip-t73w/gallery-1.webp",
@@ -14,9 +14,9 @@ export const sipT73w: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T73W" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t73w/gallery-1.webp", alt: "Yealink SIP-T73W, image 1" },
-      { src: "/assets/images/yealink/ip-phones/sip-t73w/gallery-2.webp", alt: "Yealink SIP-T73W, image 2" },
-      { src: "/assets/images/yealink/ip-phones/sip-t73w/gallery-3.webp", alt: "Yealink SIP-T73W, image 3" },
+      { src: "/assets/images/yealink/ip-phones/sip-t73w/gallery-1.webp", alt: "Yealink SIP-T73W T7 series SIP phone" },
+      { src: "/assets/images/yealink/ip-phones/sip-t73w/gallery-2.webp", alt: "Yealink SIP-T73W T7 series SIP phone, view 2" },
+      { src: "/assets/images/yealink/ip-phones/sip-t73w/gallery-3.webp", alt: "Yealink SIP-T73W T7 series SIP phone, view 3" },
     ],
     tag: "T7 series SIP phone",
     heading: "Yealink SIP-T73W\n All-in-one business phone",

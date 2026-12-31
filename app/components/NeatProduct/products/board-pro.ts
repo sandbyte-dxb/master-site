@@ -18,8 +18,8 @@ export const neatBoardPro: NeatProductData = {
       { label: "Neat Board Pro" },
     ],
     gallery: [
-      { src: `${IMG}/neat-board-pro-front.webp`, alt: "Neat Board Pro, image 1" },
-      { src: `${IMG}/neat-board-pro-buy.webp`, alt: "Neat Board Pro, image 2" },
+      { src: `${IMG}/neat-board-pro-front.webp`, alt: "Neat Board Pro All-in-one board for medium and large rooms" },
+      { src: `${IMG}/neat-board-pro-buy.webp`, alt: "Neat Board Pro All-in-one board for medium and large rooms, view 2" },
     ],
     tag: "All-in-one board for medium and large rooms",
     heading: "Neat Board Pro\n 65-inch video board for larger rooms",
@@ -36,7 +36,7 @@ export const neatBoardPro: NeatProductData = {
       { label: "Room coverage", text: "medium to large rooms, with a 10 m camera and microphone reach." },
       { label: "Display", text: "65-inch 4K multi-touch with anti-glare, anti-fingerprint 7H glass." },
       { label: "Camera", text: "dual 50 MP wide (113°) and telephoto (70°) cameras with up to 16x hybrid zoom." },
-      { label: "Audio", text: "5-mic end-fire array with localisation mics, 3 full-range speakers and woofers." },
+      { label: "Audio", text: "5-mic end-fire array with localization mics, 3 full-range speakers and woofers." },
       { label: "Platforms", text: "Google Meet, Microsoft Teams, Zoom Rooms and Neat Open apps." },
     ],
     buttons: neatHeroButtons,
@@ -136,7 +136,7 @@ export const neatBoardPro: NeatProductData = {
         {
           title: "Audio",
           rows: [
-            { label: "Microphones", value: "5-mic end-fire array plus 5 localisation and sensor mics" },
+            { label: "Microphones", value: "5-mic end-fire array plus 5 localization and sensor mics" },
             { label: "Reach", value: "10 m (33 ft)" },
             { label: "Speakers", value: "3 full-range speakers; woofers with two opposing drivers" },
             { label: "Processing", value: "Echo cancellation, noise suppression, automatic gain control, dereverberation" },

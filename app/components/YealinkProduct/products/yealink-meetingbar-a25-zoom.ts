@@ -6,7 +6,7 @@ export const meetingbarA25Zoom: YealinkProductData = {
   slug: "yealink-meetingbar-a25-zoom",
   seo: {
     title: "Yealink MeetingBar A25 for Zoom Rooms Dubai | GS IT",
-    description: "An all-in-one Android video bar with a 151° triple-lens 4K camera, 8-mic array and 10 W speaker, running Zoom Rooms natively in small and focus rooms.",
+    description: "Yealink MeetingBar A25 for Zoom Rooms in Dubai from GS IT. A 151° triple-lens 4K video bar with 8-mic array for small and focus rooms.",
   },
   name: "Yealink MeetingBar A25",
   image: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg",
@@ -14,10 +14,10 @@ export const meetingbarA25Zoom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A25" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg", alt: "Yealink MeetingBar A25, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-2.jpg", alt: "Yealink MeetingBar A25, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-3.jpg", alt: "Yealink MeetingBar A25, image 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-4.jpg", alt: "Yealink MeetingBar A25, image 4" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg", alt: "Yealink MeetingBar A25 Zoom Rooms appliance" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-2.jpg", alt: "Yealink MeetingBar A25 Zoom Rooms appliance, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-3.jpg", alt: "Yealink MeetingBar A25 Zoom Rooms appliance, view 3" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-4.jpg", alt: "Yealink MeetingBar A25 Zoom Rooms appliance, view 4" },
     ],
     tag: "Zoom Rooms appliance",
     heading: "Yealink MeetingBar A25\n for Zoom Rooms",

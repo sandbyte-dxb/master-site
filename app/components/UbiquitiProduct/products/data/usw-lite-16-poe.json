@@ -71,7 +71,7 @@
     "subhead": "Sixteen RJ45 ports face forward, while the AC inlet is on the back.",
     "image": {
       "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-lite-16-poe-lite-16-poe-labelled-views-of-the-port-rows-and-the-rear-power-inlet.webp",
-      "alt": "Lite 16 PoE labelled views of the port rows and the rear power inlet",
+      "alt": "Lite 16 PoE labeled views of the port rows and the rear power inlet",
       "width": 1400,
       "height": 960
     },
@@ -157,7 +157,7 @@
       {
         "icon": "<path d=\"M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9z\"/>",
         "title": "VLAN Tools",
-        "description": "Voice VLAN, LLDP-MED and virtual network override organise devices into networks. IP-based ACLs keep those networks apart."
+        "description": "Voice VLAN, LLDP-MED and virtual network override organize devices into networks. IP-based ACLs keep those networks apart."
       },
       {
         "icon": "<path d=\"M3 7h13M3 12h18M3 17h9\"/><path d=\"m14 4 3 3-3 3\"/>",
@@ -513,7 +513,7 @@
       },
       {
         "question": "Can GS IT look after warranty claims?",
-        "answer": "Whenever a fault arises within the manufacturer warranty, we take the claim to Ubiquiti and organise the replacement for you."
+        "answer": "Whenever a fault arises within the manufacturer warranty, we take the claim to Ubiquiti and organize the replacement for you."
       }
     ]
   },

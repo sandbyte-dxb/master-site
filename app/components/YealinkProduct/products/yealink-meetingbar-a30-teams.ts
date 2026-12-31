@@ -6,7 +6,7 @@ export const meetingbarA30Teams: YealinkProductData = {
   slug: "yealink-meetingbar-a30-teams",
   seo: {
     title: "Buy Yealink MeetingBar A30 for Teams in Dubai | GS IT",
-    description: "An all-in-one Android video bar with a dual-camera system for medium rooms, supplied with the CTP18 touch console and WPP30 sharing pod.",
+    description: "Yealink MeetingBar A30 for Microsoft Teams in Dubai from GS IT. A dual-camera video bar for medium rooms with CTP18 console and WPP30 pod.",
   },
   name: "Yealink MeetingBar A30",
   sku: "A30-025",
@@ -15,10 +15,10 @@ export const meetingbarA30Teams: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A30" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-1.png", alt: "Yealink MeetingBar A30, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-2.png", alt: "Yealink MeetingBar A30, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-3.png", alt: "Yealink MeetingBar A30, image 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-4.png", alt: "Yealink MeetingBar A30, image 4" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-1.png", alt: "Yealink MeetingBar A30 Microsoft Teams Rooms on Android" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-2.png", alt: "Yealink MeetingBar A30 Microsoft Teams Rooms on Android, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-3.png", alt: "Yealink MeetingBar A30 Microsoft Teams Rooms on Android, view 3" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-4.png", alt: "Yealink MeetingBar A30 Microsoft Teams Rooms on Android, view 4" },
     ],
     tag: "Microsoft Teams Rooms on Android",
     heading: "Yealink MeetingBar A30\n for Microsoft Teams",

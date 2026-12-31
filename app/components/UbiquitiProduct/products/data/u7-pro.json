@@ -6,7 +6,7 @@
   "model": "U7 Pro",
   "seo": {
     "title": "Ubiquiti U7 Pro WiFi 7 Access Point in Dubai | GS IT",
-    "description": "Its 6 GHz radio supports 320 MHz channels, with a published peak of 5.8 Gbps on that band. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "description": "Ubiquiti U7 Pro WiFi 7 access point in Dubai, with 320 MHz channels and up to 5.8 Gbps on 6 GHz. Supplied and configured by GS IT.",
     "imageAlt": "The Ubiquiti U7 Pro from the front"
   },
   "hero": {
@@ -199,7 +199,7 @@
     "tag": "Wireless Features",
     "heading": "Keeping Devices\n on the Right Access Point",
     "highlightLast": 5,
-    "subhead": "These controls govern how clients join the U7 Pro and leave it for a neighbouring access point.",
+    "subhead": "These controls govern how clients join the U7 Pro and leave it for a neighboring access point.",
     "items": [
       {
         "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
@@ -208,7 +208,7 @@
       },
       {
         "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
-        "title": "Neighbour Reports",
+        "title": "Neighbor Reports",
         "description": "Using 802.11k, clients learn which access points are nearby."
       },
       {
@@ -266,7 +266,7 @@
   },
   "specs": {
     "tag": "Specifications",
-    "heading": "The U7 Pro,\n Measured & Itemised",
+    "heading": "The U7 Pro,\n Measured & Itemized",
     "highlightLast": 3,
     "subhead": "Cable runs, PoE budgets and mounting plans depend on the numbers grouped here.",
     "note": "Performance figures are the maximum published values for the U7 Pro.",
@@ -699,13 +699,13 @@
       },
       {
         "question": "What does a GS IT maintenance contract cover?",
-        "answer": "The optional AMC keeps firmware updated, helps your users with questions and fixes faults. Critical faults get a remote response within 10 minutes."
+        "answer": "The optional AMC keeps firmware updated, helps your users with questions and fixes faults, with a 0–10 minute remote response on all priorities."
       }
     ]
   },
   "related": {
     "tag": "Related Products",
-    "heading": "Neighbours in the U7 Range",
+    "heading": "Neighbors in the U7 Range",
     "highlightLast": 3,
     "subhead": "Need more streams, a faster uplink or a smaller unit? These models cover those cases.",
     "items": [

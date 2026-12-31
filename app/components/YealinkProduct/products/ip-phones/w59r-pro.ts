@@ -6,7 +6,7 @@ export const w59rPro: YealinkProductData = {
   slug: "w59r-pro",
   seo: {
     title: "Yealink W59R Pro Ruggedized DECT Handset Dubai | GS IT",
-    description: "An IP67 ruggedized DECT handset with Bluetooth 5.2, vibration and safety alarms, for the W70B base and W75, W80 and W90 multi-cell systems.",
+    description: "Yealink W59R Pro DECT handset in Dubai from GS IT. IP67 ruggedized, with safety alarms and Bluetooth 5.2, for W70B, W75, W80 and W90 systems.",
   },
   name: "Yealink W59R Pro",
   image: "/assets/images/yealink/ip-phones/w59r-pro/gallery-1.webp",
@@ -14,10 +14,10 @@ export const w59rPro: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "W59R Pro" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-1.webp", alt: "Yealink W59R Pro, image 1" },
-      { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-2.webp", alt: "Yealink W59R Pro, image 2" },
-      { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-3.webp", alt: "Yealink W59R Pro, image 3" },
-      { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-4.webp", alt: "Yealink W59R Pro, image 4" },
+      { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-1.webp", alt: "Yealink W59R Pro Ruggedized DECT handset" },
+      { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-2.webp", alt: "Yealink W59R Pro Ruggedized DECT handset, view 2" },
+      { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-3.webp", alt: "Yealink W59R Pro Ruggedized DECT handset, view 3" },
+      { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-4.webp", alt: "Yealink W59R Pro Ruggedized DECT handset, view 4" },
     ],
     tag: "Ruggedized DECT handset",
     heading: "Yealink W59R Pro\n Ruggedized DECT handset",

@@ -14,7 +14,7 @@ export const ipPhone8800: LogitechProductData = {
   seo: {
     title: "Buy Cisco IP Phone 8800 Series in Dubai | GS IT",
     description:
-      "Buy Cisco IP Phone 8841, 8851 and 8861 in Dubai: 5\" color desk phones with Gigabit switch, Bluetooth, Wi-Fi and key expansion options.",
+      "Buy Cisco IP Phone 8800 Series in Dubai from GS IT: the 8841, 8851 and 8861 5-inch color desk phones with Gigabit switch and expansion options.",
     ogTitle: "Cisco IP Phone 8800 Series in Dubai | GS IT",
     ogDescription:
       "Cisco 8841, 8851 and 8861 desk phones to match existing 8800 fleets, supplied and supported by GS IT in the UAE.",
@@ -221,7 +221,7 @@ export const ipPhone8800: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+        answer: "Yes. GS IT is a Cisco partner. We supply, install and configure it, and support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
       },
     ],
   },

@@ -6,7 +6,7 @@
   "model": "U7 Long-Range",
   "seo": {
     "title": "Ubiquiti U7 Long-Range (U7-LR) Access Point in Dubai | GS IT",
-    "description": "It is a WiFi 7 access point aimed at extended signal range, working on the 5 GHz and 2.4 GHz bands. Supplied and configured in Dubai by GS IT.",
+    "description": "Ubiquiti U7 Long-Range (U7-LR) WiFi 7 access point in Dubai, built for extended range on 5 GHz and 2.4 GHz. Supplied and configured by GS IT.",
     "imageAlt": "Ubiquiti U7 Long-Range facing forward, white finish"
   },
   "hero": {
@@ -175,12 +175,12 @@
       {
         "icon": "<path d=\"M4 17h11M4 17l3-3M4 17l3 3\"/><path d=\"M20 7H9M20 7l-3-3M20 7l-3 3\"/>",
         "title": "802.11r Roaming",
-        "description": "Supported clients can use 802.11r when switching to a neighbouring access point."
+        "description": "Supported clients can use 802.11r when switching to a neighboring access point."
       },
       {
         "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
         "title": "802.11k Reports",
-        "description": "802.11k shares details of neighbouring access points with devices."
+        "description": "802.11k shares details of neighboring access points with devices."
       },
       {
         "icon": "<path d=\"M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0\"/><circle cx=\"16\" cy=\"6\" r=\"2\"/><circle cx=\"10\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"18\" r=\"2\"/>",

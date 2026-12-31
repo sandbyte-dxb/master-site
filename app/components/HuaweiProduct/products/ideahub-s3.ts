@@ -54,7 +54,7 @@ export const ideahubS3: LogitechProductData = {
       { icon: ihIcons.pen, title: "Bring your own meeting", description: "Move a laptop or phone call onto the room's camera, mics and speakers." },
       { icon: ihIcons.segments, title: "Security", description: "CC EAL6+ certified, with an electronic privacy shield." },
       { icon: ihIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: ihIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: ihIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -122,7 +122,7 @@ export const ideahubS3: LogitechProductData = {
       { question: "Who is the IdeaHub S3 for?", answer: "Executive offices and meeting rooms that run cloud meetings. We confirm the model after reviewing your rooms, seating and meeting platforms." },
       { question: "Is the IdeaHub S3 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing meeting room screens?", answer: "Yes, from Huawei or another brand. We survey the room, remove the old screens and equipment, and install and configure the IdeaHub with minimal disruption." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the IdeaHub S3, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the IdeaHub S3, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
       { question: "Does it work with Microsoft Teams and Zoom?", answer: "Yes, through bring-your-own-meeting: start the call on your laptop and the IdeaHub camera, microphones and speakers take over. We confirm the setup for your platform before you order." },
     ],
   },

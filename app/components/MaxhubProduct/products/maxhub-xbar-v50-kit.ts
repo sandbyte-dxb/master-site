@@ -5,7 +5,7 @@ import { VC_IMG as IMG, MX_DATASHEETS as DS, vcCrumbs, mxHeroButtons, mxEnquiry 
 export const xbarV50Kit: LogitechProductData = {
   slug: "xbar-v50-kit",
   seo: {
-    title: "MAXHUB XBar V50 Kit | GS IT",
+    title: "MAXHUB XBar V50 Kit | Video Bar in Dubai | GS IT",
     description: "MAXHUB XBar V50 Kit from GS IT. An Android video bar with two 50MP cameras, a 12-mic array, dual 15W speakers and Panel AP30, for small to medium meeting rooms.",
   },
   name: "MAXHUB XBar V50 Kit",

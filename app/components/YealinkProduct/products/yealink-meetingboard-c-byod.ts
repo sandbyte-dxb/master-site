@@ -6,7 +6,7 @@ export const meetingboardCByod: YealinkProductData = {
   slug: "yealink-meetingboard-c-byod",
   seo: {
     title: "Yealink MeetingBoard C BYOM Board Dubai | GS IT",
-    description: "A 4K interactive display with a built-in 50 MP camera, 8-mic array and stereo speakers. Run meeting apps from Google Play, or connect a laptop and bring your own meeting.",
+    description: "Yealink MeetingBoard C in Dubai from GS IT. A 4K interactive display with 50 MP camera and 8-mic array. Connect a laptop and bring your own meeting.",
   },
   name: "Yealink MeetingBoard C",
   image: "/assets/images/yealink/meetingboard-c-byod.png",
@@ -14,9 +14,9 @@ export const meetingboardCByod: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBoard C" }],
     gallery: [
-      { src: "/assets/images/yealink/meetingboard-c-byod.png", alt: "Yealink MeetingBoard C, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-c-byod/gallery-2.png", alt: "Yealink MeetingBoard C, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-c-byod/gallery-3.png", alt: "Yealink MeetingBoard C, image 3" },
+      { src: "/assets/images/yealink/meetingboard-c-byod.png", alt: "Yealink MeetingBoard C BYOM collaboration display" },
+      { src: "/assets/images/yealink/products/yealink-meetingboard-c-byod/gallery-2.png", alt: "Yealink MeetingBoard C BYOM collaboration display, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingboard-c-byod/gallery-3.png", alt: "Yealink MeetingBoard C BYOM collaboration display, view 3" },
     ],
     tag: "BYOM collaboration display",
     heading: "Yealink MeetingBoard C\n all-in-one BYOM board",

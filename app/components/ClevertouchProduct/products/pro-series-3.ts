@@ -1,5 +1,5 @@
 import type { LogitechProductData } from "@/app/components/CiscoProduct/Index";
-import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry } from "./shared";
+import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry, ctFootNote } from "./shared";
 
 // Generated from the Clevertouch handoff: pages/store/interactive-displays/clevertouch/pro-series-3/index.html
 export const proSeries3: LogitechProductData = {
@@ -193,7 +193,7 @@ export const proSeries3: LogitechProductData = {
             { label: "Screen type", value: "VA (65″ and 75″), IPS (86″), ADS LCD (98″), all with direct LED backlight" },
             { label: "Resolution", value: "4K UHD, 3840 × 2160 at 60Hz" },
             { label: "Aspect ratio", value: "16:9" },
-            { label: "Display colours", value: "1.07 billion (10-bit)" },
+            { label: "Display colors", value: "1.07 billion (10-bit)" },
             { label: "Response time", value: "6.5ms" },
             { label: "Refresh rate", value: "60Hz" },
             { label: "Viewing angle", value: "178°" },
@@ -246,7 +246,7 @@ export const proSeries3: LogitechProductData = {
           rows: [
             { label: "Operating system", value: "Android 16" },
             { label: "System version", value: "LUX 16" },
-            { label: "Google certification", value: "EDLA (Enterprise Device Licence Agreement)" },
+            { label: "Google certification", value: "EDLA (Enterprise Device License Agreement)" },
             { label: "App access", value: "Google Play Store apps, Microsoft apps and Google cloud services" },
             { label: "Video conferencing apps", value: "Access to Microsoft Teams, Google Meet, Zoom and similar apps" },
             { label: "RAM", value: "16GB" },
@@ -268,7 +268,7 @@ export const proSeries3: LogitechProductData = {
             { label: "Frequency domain", value: "32kHz" },
             { label: "Super Wide Sound", value: "Yes" },
             { label: "Audio out", value: "Yes" },
-            { label: "SPDIF / fibre", value: "Yes" },
+            { label: "SPDIF / fiber", value: "Yes" },
           ],
         },
         {
@@ -281,7 +281,7 @@ export const proSeries3: LogitechProductData = {
             { label: "Operating temperature", value: "0 to 40 °C" },
             { label: "Storage temperature", value: "−20 to 60 °C" },
             { label: "Humidity", value: "10% to 90% RH (operating and storage)" },
-            { label: "Altitude", value: "Below 5000 metres" },
+            { label: "Altitude", value: "Below 5000 meters" },
           ],
         },
       ],
@@ -326,8 +326,8 @@ export const proSeries3: LogitechProductData = {
             { label: "Other casting", value: "AirPlay, Miracast (WiFi Direct), Chromecast" },
             { label: "Digital signage", value: "CleverLive embedded signage, alerts and announcements" },
             { label: "Room booking", value: "CleverLive Rooms, with MS Exchange and Outlook 365 calendar sync" },
-            { label: "Welcome page", value: "CleverLauncher, customisable with logo, clocks and apps" },
-            { label: "Remote management", value: "CleverMDM, one-year licence" },
+            { label: "Welcome page", value: "CleverLauncher, customizable with logo, clocks and apps" },
+            { label: "Remote management", value: "CleverMDM, one-year license" },
             { label: "Cloud accounts", value: "OneDrive, Google Drive, LYNX Cloud" },
             { label: "Account profiles", value: "Yes, with NFC sign-in" },
             { label: "Windows", value: "Unlimited multi-floating resizable windows, split screen" },
@@ -405,7 +405,7 @@ export const proSeries3: LogitechProductData = {
       },
       {
         question: "How do IT teams manage several displays?",
-        answer: "They use CleverMDM, which Clevertouch provides for centralised device management, and the datasheet lists a one-year licence. The display also supports Wake-on-LAN and has an RS-232 port.",
+        answer: "They use CleverMDM, which Clevertouch provides for centralized device management, and the datasheet lists a one-year license. The display also supports Wake-on-LAN and has an RS-232 port.",
       },
       {
         question: "How is the Pro Series 3 mounted?",
@@ -458,4 +458,5 @@ export const proSeries3: LogitechProductData = {
     highlightLast: 4,
     text: "Tell us about your rooms, and our team will advise on screen size, mounting and delivery for your project.",
   }, ["65″", "75″", "86″", "98″"]),
+  footNote: ctFootNote,
 };

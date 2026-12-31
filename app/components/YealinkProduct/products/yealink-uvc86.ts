@@ -6,7 +6,7 @@ export const uvc86: YealinkProductData = {
   slug: "yealink-uvc86",
   seo: {
     title: "Yealink UVC86 Dual-Eye 4K Camera Dubai | GS IT",
-    description: "A 4K PTZ camera with a second panoramic lens for AI tracking, 12× optical zoom and a 90° field of view, for medium and large rooms.",
+    description: "Yealink UVC86 in Dubai from GS IT. A dual-eye 4K PTZ camera with 12× optical zoom and AI tracking for medium and large meeting rooms.",
   },
   name: "Yealink UVC86",
   image: "/assets/images/yealink/uvc86.png",
@@ -14,11 +14,11 @@ export const uvc86: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "UVC86" }],
     gallery: [
-      { src: "/assets/images/yealink/uvc86.png", alt: "Yealink UVC86, image 1" },
-      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-2.png", alt: "Yealink UVC86, image 2" },
-      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-3.png", alt: "Yealink UVC86, image 3" },
-      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-4.png", alt: "Yealink UVC86, image 4" },
-      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-5.png", alt: "Yealink UVC86, image 5" },
+      { src: "/assets/images/yealink/uvc86.png", alt: "Yealink UVC86 4K dual-eye tracking camera" },
+      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-2.png", alt: "Yealink UVC86 4K dual-eye tracking camera, view 2" },
+      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-3.png", alt: "Yealink UVC86 4K dual-eye tracking camera, view 3" },
+      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-4.png", alt: "Yealink UVC86 4K dual-eye tracking camera, view 4" },
+      { src: "/assets/images/yealink/products/yealink-uvc86/gallery-5.png", alt: "Yealink UVC86 4K dual-eye tracking camera, view 5" },
     ],
     tag: "4K dual-eye tracking camera",
     heading: "Yealink UVC86\n 4K dual-eye tracking camera",

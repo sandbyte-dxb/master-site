@@ -7,21 +7,24 @@ export const page: MicrosoftPageData = {
   slug: "onedrive-sharepoint-file-migration",
   seo: {
     title: "File Server Migration to SharePoint & OneDrive in Dubai | GS IT",
-    description: "File server migration in Dubai to SharePoint and OneDrive, from file shares, NAS, Box, Dropbox or Google Drive, with permissions mapped by GS IT.",
+    description:
+      "File server migration in Dubai to SharePoint and OneDrive, from file shares, NAS, Box, Dropbox or Google Drive, with permissions mapped by GS IT.",
     ogTitle: "Move Your File Server to SharePoint and OneDrive in Dubai",
-    ogDescription: "Scan, design, pilot, migrate, switch: GS IT moves file shares, NAS and cloud storage into SharePoint and OneDrive with permissions mapped and your team working throughout.",
+    ogDescription:
+      "Scan, design, pilot, migrate, switch: GS IT moves file shares, NAS and cloud storage into SharePoint and OneDrive with permissions mapped and your team working throughout.",
     // Share image: the page's mobile banner
-    image: "/assets/images/microsoft/onedrive-sharepoint-file-migration-phone-banner.jpg",
+    image:
+      "/assets/images/microsoft/onedrive-sharepoint-file-migration-phone-banner.jpg",
     imageWidth: 2474,
     imageHeight: 1904,
     imageType: "image/jpeg",
-    imageAlt: "Monitor showing a folder moving to SharePoint and OneDrive"
+    imageAlt: "Monitor showing a folder moving to SharePoint and OneDrive",
   },
   // Schema from the SEO handoff (IDs on the live domain); the FAQPage questions follow the visible FAQ.
   jsonLd: [
     {
       "@context": "https://schema.org",
-      "@type": "FAQPage"
+      "@type": "FAQPage",
     },
     {
       "@context": "https://schema.org",
@@ -31,27 +34,27 @@ export const page: MicrosoftPageData = {
           "@type": "ListItem",
           position: 1,
           name: "Microsoft",
-          item: "https://www.gs-it.ae/microsoft-partner-dubai"
+          item: "https://www.gs-it.ae/microsoft-partner-dubai",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Microsoft 365",
-          item: "https://www.gs-it.ae/microsoft-365"
+          item: "https://www.gs-it.ae/microsoft-365",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Migration",
-          item: "https://www.gs-it.ae/microsoft-365-migration-service"
+          item: "https://www.gs-it.ae/microsoft-365-migration-service",
         },
         {
           "@type": "ListItem",
           position: 4,
           name: "Files to SharePoint",
-          item: "https://www.gs-it.ae/onedrive-sharepoint-file-migration"
-        }
-      ]
+          item: "https://www.gs-it.ae/onedrive-sharepoint-file-migration",
+        },
+      ],
     },
     // Service schema from the "Service and OfferCatalog schema code - 25 Dec" doc (url on the live domain, provider points at the shared ProfessionalService)
     serviceSchema({
@@ -62,14 +65,18 @@ export const page: MicrosoftPageData = {
       category: "Microsoft Services",
       description:
         "GS IT moves company files from file servers, NAS devices and cloud storage into SharePoint, OneDrive and Teams for businesses in Dubai and across the UAE, with permissions mapped and content moved in waves.",
-      audience: { audienceType: "Businesses with file servers, NAS devices or cloud storage" },
+      audience: {
+        audienceType:
+          "Businesses with file servers, NAS devices or cloud storage",
+      },
     }),
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
   heroMobileImageHeight: 340, // phones: banner photo 340px tall
   heroMobileImagePosition: "center 8%", // large phones: keeps the whole monitor in view when the height is cropped
   // navy behind the copy, clear where the monitor starts
-  heroCustomFade: "linear-gradient(90deg, #00205c 0%, #00205ce6 40%, #00205c80 55%, #00205c00 66%)",
+  heroCustomFade:
+    "linear-gradient(90deg, #00205c 0%, #00205ce6 40%, #00205c80 55%, #00205c00 66%)",
   heroTabletButtonsNoWrap: true, // tablets: button labels on one line
   heroDark: true, // dark hero from 768px up (navy photo); phones keep the light hero
   heroOverlay: true, // white fade on the left, behind the copy
@@ -77,42 +84,47 @@ export const page: MicrosoftPageData = {
     tag: "File Server to SharePoint and OneDrive",
     heading: "File server migration to SharePoint\nand OneDrive",
     highlightLast: 2,
-    description: "GS IT moves company files from file servers, NAS devices and cloud storage into SharePoint, OneDrive and Teams for businesses in Dubai and across the UAE. We design where files should live, map the permissions, and move content in waves so your team keeps working.",
-    backgroundImage: "/assets/images/microsoft/onedrive-sharepoint-file-migration-wide-banner.jpg",
-    tabletImage: "/assets/images/microsoft/onedrive-sharepoint-file-migration-tablet-banner.jpg", // tablets: smaller monitor, clear of the copy
+    description:
+      "GS IT moves company files from file servers, NAS devices and cloud storage into SharePoint, OneDrive and Teams for businesses in Dubai and across the UAE. We design where files should live, map the permissions, and move content in waves so your team keeps working.",
+    backgroundImage:
+      "/assets/images/microsoft/onedrive-sharepoint-file-migration-wide-banner.jpg",
+    tabletImage:
+      "/assets/images/microsoft/onedrive-sharepoint-file-migration-tablet-banner.jpg", // tablets: smaller monitor, clear of the copy
     tabletImageFade: "linear-gradient(90deg, #00205c00, #00205c00)", // no white fade: the photo is navy behind the copy
-    backgroundImageAlt: "Monitor showing a folder moving to SharePoint and OneDrive",
-    mobbanner: "/assets/images/microsoft/onedrive-sharepoint-file-migration-phone-banner.jpg",
+    backgroundImageAlt:
+      "Monitor showing a folder moving to SharePoint and OneDrive",
+    mobbanner:
+      "/assets/images/microsoft/onedrive-sharepoint-file-migration-phone-banner.jpg",
     buttons: [
       {
         text: "See supported sources",
         icon: "ArrowDown",
         bgButton: "bg-primary",
         dark: true,
-        href: "#sources"
+        href: "#sources",
       },
       {
         text: "Plan a migration",
         icon: "ArrowDown",
         bgButton: "bg-white",
         dark: false,
-        href: "#enq=migrate&src=Hero%3A+Plan+a+migration"
-      }
+        href: "#enq=migrate&src=Hero%3A+Plan+a+migration",
+      },
     ],
     points: [
       {
-        value: "Multiple ",
-        desc: "source types supported"
+        value: "Multiple",
+        desc: "source types supported",
       },
       {
         value: "250 GB",
-        desc: "maximum file size"
+        desc: "maximum file size",
       },
       {
         value: "Delta sync",
-        desc: "for changes during the move"
-      }
-    ]
+        desc: "for changes during the move",
+      },
+    ],
   },
   sections: [
     {
@@ -122,11 +134,12 @@ export const page: MicrosoftPageData = {
         tag: "Supported sources",
         heading: "From any common\nfile storage",
         highlightLast: 2,
-        subhead: "Microsoft Migration Manager and the SharePoint Migration Tool cover the common sources: file shares, Box, Dropbox, Google Drive, Egnyte and SharePoint Server. We pick the tool for each source.",
+        subhead:
+          "Microsoft Migration Manager and the SharePoint Migration Tool cover the common sources: file shares, Box, Dropbox, Google Drive, Egnyte and SharePoint Server. We pick the tool for each source.",
         data: [
           {
             id: "file-shares",
-            icon: "<path d=\"M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5z\"></path>",
+            icon: '<path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5z"></path>',
             kicker: "On-premises",
             title: "File servers and NAS",
             lead: "Network shares move to SharePoint sites, Teams and OneDrive.",
@@ -134,20 +147,20 @@ export const page: MicrosoftPageData = {
               "Windows file servers and NAS devices with SMB 2.0 or later",
               "Department shares to SharePoint sites or Teams",
               "Home drives to each user's OneDrive",
-              "NTFS permissions mapped to Microsoft 365 users and groups"
+              "NTFS permissions mapped to Microsoft 365 users and groups",
             ],
             licence: {
               label: "Method",
-              text: "Moved with Microsoft Migration Manager."
+              text: "Moved with Microsoft Migration Manager.",
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=migrate&model=File+server+or+NAS&src=Product%3A+File+servers+and+NAS"
-            }
+              href: "#enq=migrate&model=File+server+or+NAS&src=Product%3A+File+servers+and+NAS",
+            },
           },
           {
             id: "cloud-storage",
-            icon: "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z\"></path>",
+            icon: '<circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"></path>',
             kicker: "Cloud",
             title: "Box, Dropbox, Google Drive and Egnyte",
             lead: "Cloud storage accounts move into Microsoft 365 with their sharing.",
@@ -155,20 +168,20 @@ export const page: MicrosoftPageData = {
               "Box notes converted to Word documents",
               "Google files converted to Office formats",
               "Older file versions from Google Drive, if agreed before the move",
-              "Shared folders mapped to SharePoint"
+              "Shared folders mapped to SharePoint",
             ],
             licence: {
               label: "Method",
-              text: "Moved with Microsoft Migration Manager."
+              text: "Moved with Microsoft Migration Manager.",
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=migrate&model=Box%2C+Dropbox%2C+Google+Drive+and+Egnyte&src=Product%3A+Box%2C+Dropbox%2C+Google+Drive+and+Egnyte"
-            }
+              href: "#enq=migrate&model=Box%2C+Dropbox%2C+Google+Drive+and+Egnyte&src=Product%3A+Box%2C+Dropbox%2C+Google+Drive+and+Egnyte",
+            },
           },
           {
             id: "sharepoint-server",
-            icon: "<rect x=\"4\" y=\"4\" width=\"16\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"16\" height=\"7\" rx=\"1.5\"></rect><path d=\"M8 7.5h.01M8 16.5h.01\"></path>",
+            icon: '<rect x="4" y="4" width="16" height="7" rx="1.5"></rect><rect x="4" y="13" width="16" height="7" rx="1.5"></rect><path d="M8 7.5h.01M8 16.5h.01"></path>',
             kicker: "On-premises",
             title: "SharePoint Server",
             titleHref: "/sharepoint-migration",
@@ -176,20 +189,20 @@ export const page: MicrosoftPageData = {
             points: [
               "SharePoint Server 2010, 2013, 2016 and 2019",
               "Sites, lists, libraries and metadata",
-              "Classic pages reviewed for modern SharePoint"
+              "Classic pages reviewed for modern SharePoint",
             ],
             licence: {
               label: "Method",
-              text: "Moved with the SharePoint Migration Tool."
+              text: "Moved with the SharePoint Migration Tool.",
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=migrate&model=SharePoint+Server&src=Product%3A+SharePoint+Server"
-            }
+              href: "#enq=migrate&model=SharePoint+Server&src=Product%3A+SharePoint+Server",
+            },
           },
           {
             id: "structure",
-            icon: "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect>",
+            icon: '<rect x="4" y="4" width="7" height="7" rx="1.5"></rect><rect x="13" y="4" width="7" height="7" rx="1.5"></rect><rect x="4" y="13" width="7" height="7" rx="1.5"></rect><rect x="13" y="13" width="7" height="7" rx="1.5"></rect>',
             kicker: "Design",
             title: "Information architecture",
             lead: "We decide where each folder should live before anything moves.",
@@ -197,19 +210,19 @@ export const page: MicrosoftPageData = {
               "Sites and Teams per department or project",
               "Libraries and metadata in place of deep folder trees",
               "Long paths shortened to fit SharePoint limits",
-              "Sharing settings agreed with your team"
+              "Sharing settings agreed with your team",
             ],
             licence: {
               label: "Included",
-              text: "In every file migration."
+              text: "In every file migration.",
             },
             enquire: {
               text: "Ask about it",
-              href: "#enq=migrate&model=Information+architecture&src=Product%3A+Information+architecture"
-            }
-          }
-        ]
-      }
+              href: "#enq=migrate&model=Information+architecture&src=Product%3A+Information+architecture",
+            },
+          },
+        ],
+      },
     },
     {
       type: "steps",
@@ -217,30 +230,31 @@ export const page: MicrosoftPageData = {
         tag: "How we deliver",
         heading: "Scanned, designed,\nthen moved in waves",
         highlightLast: 4,
-        subhead: "File migrations go wrong when a folder tree is copied as it is. We fix structure and permissions on the way.",
+        subhead:
+          "File migrations go wrong when a folder tree is copied as it is. We fix structure and permissions on the way.",
         data: [
           {
             title: "Scan",
-            text: "File counts, sizes, long paths, blocked file types and permissions."
+            text: "File counts, sizes, long paths, blocked file types and permissions.",
           },
           {
             title: "Design",
-            text: "Target sites, Teams, libraries and permissions agreed with you."
+            text: "Target sites, Teams, libraries and permissions agreed with you.",
           },
           {
             title: "Pilot",
-            text: "One department moved first to test structure and access."
+            text: "One department moved first to test structure and access.",
           },
           {
             title: "Migrate",
-            text: "Content moved in waves, with delta syncs to catch changes."
+            text: "Content moved in waves, with delta syncs to catch changes.",
           },
           {
             title: "Switch",
-            text: "Old shares set to read-only, users moved to SharePoint and OneDrive."
-          }
-        ]
-      }
+            text: "Old shares set to read-only, users moved to SharePoint and OneDrive.",
+          },
+        ],
+      },
     },
     {
       type: "services",
@@ -249,30 +263,35 @@ export const page: MicrosoftPageData = {
         tag: "Good to know",
         heading: "SharePoint limits\nwe plan around",
         highlightLast: 3,
-        subhead: "SharePoint is not a file server. A few limits shape how files should be organized.",
+        subhead:
+          "SharePoint is not a file server. A few limits shape how files should be organized.",
         data: [
           {
-            icon: "<path d=\"M7 3h7l5 5v13H7z\"></path><path d=\"M14 3v5h5M10 13h6M10 17h6\"></path>",
+            icon: '<path d="M7 3h7l5 5v13H7z"></path><path d="M14 3v5h5M10 13h6M10 17h6"></path>',
             title: "400-character paths",
-            description: "Full paths in SharePoint are limited to 400 characters. Deep folder trees are flattened."
+            description:
+              "Full paths in SharePoint are limited to 400 characters. Deep folder trees are flattened.",
           },
           {
-            icon: "<ellipse cx=\"12\" cy=\"6\" rx=\"8\" ry=\"3\"></ellipse><path d=\"M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3\"></path>",
+            icon: '<ellipse cx="12" cy="6" rx="8" ry="3"></ellipse><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"></path>',
             title: "250 GB per file",
-            description: "Files up to 250 GB are supported. Larger files stay on other storage."
+            description:
+              "Files up to 250 GB are supported. Larger files stay on other storage.",
           },
           {
-            icon: "<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"></path><path d=\"M9 12l2 2 4-4\"></path>",
+            icon: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M9 12l2 2 4-4"></path>',
             title: "Permissions by group",
-            description: "Permissions are set on sites and libraries, not on thousands of folders."
+            description:
+              "Permissions are set on sites and libraries, not on thousands of folders.",
           },
           {
-            icon: "<path d=\"M4 12a8 8 0 1 0 2.3-5.6L4 8.7\"></path><path d=\"M4 4v4.7h4.7\"></path><path d=\"M12 8v4l3 2\"></path>",
+            icon: '<path d="M4 12a8 8 0 1 0 2.3-5.6L4 8.7"></path><path d="M4 4v4.7h4.7"></path><path d="M12 8v4l3 2"></path>',
             title: "Files that cannot move",
-            description: "Some items are skipped or cannot be exported, such as shortcut files in cloud migrations and Dropbox Paper files. Our scan lists them before the move, and we agree with you on how to handle each one."
-          }
-        ]
-      }
+            description:
+              "Some items are skipped or cannot be exported, such as shortcut files in cloud migrations and Dropbox Paper files. Our scan lists them before the move, and we agree with you on how to handle each one.",
+          },
+        ],
+      },
     },
     {
       type: "services",
@@ -281,73 +300,85 @@ export const page: MicrosoftPageData = {
         tag: "Related",
         heading: "After the files move,\nmake SharePoint work for you",
         highlightLast: 5,
-        subhead: "Moving files is half the job. The other half is a SharePoint your team finds easy.",
+        subhead:
+          "Moving files is half the job. The other half is a SharePoint your team finds easy.",
         data: [
           {
-            icon: "<path d=\"M7 3h7l5 5v13H7z\"></path><path d=\"M14 3v5h5M10 13h6M10 17h6\"></path>",
+            icon: '<path d="M7 3h7l5 5v13H7z"></path><path d="M14 3v5h5M10 13h6M10 17h6"></path>',
             title: "SharePoint consulting",
-            description: "Intranets, document management and governance after the move.",
+            description:
+              "Intranets, document management and governance after the move.",
             link: {
               text: "Learn more",
-              href: "/microsoft-sharepoint-consultancy"
-            }
+              href: "/microsoft-sharepoint-consultancy",
+            },
           },
           {
-            icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"></rect><path d=\"M3 7l9 6 9-6\"></path>",
+            icon: '<rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path>',
             title: "Google Workspace migration",
-            description: "Gmail, calendars, contacts and Google Drive to Microsoft 365.",
+            description:
+              "Gmail, calendars, contacts and Google Drive to Microsoft 365.",
             link: {
               text: "Learn more",
-              href: "/gsuite-microsoft365-migration"
-            }
+              href: "/gsuite-microsoft365-migration",
+            },
           },
           {
-            icon: "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"></rect>",
+            icon: '<rect x="4" y="4" width="7" height="7" rx="1.5"></rect><rect x="13" y="4" width="7" height="7" rx="1.5"></rect><rect x="4" y="13" width="7" height="7" rx="1.5"></rect><rect x="13" y="13" width="7" height="7" rx="1.5"></rect>',
             title: "All Microsoft 365 migrations",
-            description: "Every migration type, the process and what we need from you.",
+            description:
+              "Every migration type, the process and what we need from you.",
             link: {
               text: "Learn more",
-              href: "/microsoft-365-migration-service"
-            }
-          }
-        ]
-      }
-    }
+              href: "/microsoft-365-migration-service",
+            },
+          },
+        ],
+      },
+    },
   ],
   faq: {
     tag: "FAQs",
-    heading: "File server migration to SharePoint and OneDrive\nquestions answered",
+    heading:
+      "File server migration to SharePoint and OneDrive\nquestions answered",
     highlightLast: 2,
     faqData: [
       {
         question: "Should files go to SharePoint or OneDrive?",
-        answer: "Shared company and team files go to SharePoint sites or Teams. Personal working files, such as home drives, go to each user's OneDrive. We agree on the split with you during design."
+        answer:
+          "Shared company and team files go to SharePoint sites or Teams. Personal working files, such as home drives, go to each user's OneDrive. We agree on the split with you during design.",
       },
       {
         question: "Will folder permissions be kept?",
-        answer: "Yes, for most of them. NTFS and cloud sharing permissions are mapped to Microsoft 365 users and groups. SharePoint permissions work differently from file server permissions, so complex cases such as explicit deny rules are reviewed with you. We also take the chance to simplify access, setting it at site or library level where possible."
+        answer:
+          "Yes, for most of them. NTFS and cloud sharing permissions are mapped to Microsoft 365 users and groups. SharePoint permissions work differently from file server permissions, so complex cases such as explicit deny rules are reviewed with you. We also take the chance to simplify access, setting it at site or library level where possible.",
       },
       {
         question: "Can users keep working during the migration?",
-        answer: "Yes. The first copy runs in the background, and delta syncs pick up later changes. Only at the final switch do the old shares become read-only."
+        answer:
+          "Yes. The first copy runs in the background, and delta syncs pick up later changes. Only at the final switch do the old shares become read-only.",
       },
       {
         question: "What happens to very long file paths?",
-        answer: "SharePoint limits full paths to 400 characters. Our scan finds paths that are too long, and we shorten or restructure them before the move."
+        answer:
+          "SharePoint limits full paths to 400 characters. Our scan finds paths that are too long, and we shorten or restructure them before the move.",
       },
       {
         question: "Can you migrate from Box, Dropbox or Google Drive?",
-        answer: "Yes. Microsoft Migration Manager moves content from Box, Dropbox, Google Drive and Egnyte into SharePoint and OneDrive, along with file share content."
+        answer:
+          "Yes. Microsoft Migration Manager moves content from Box, Dropbox, Google Drive and Egnyte into SharePoint and OneDrive, along with file share content.",
       },
       {
         question: "How long does a file server migration take?",
-        answer: "It depends on how much data you have, how many files and how fast your connection is. Small migrations can finish in days, while larger ones run in waves over several weeks. After the scan, your plan sets out the timeline and the cutover date."
+        answer:
+          "It depends on how much data you have, how many files and how fast your connection is. Small migrations can finish in days, while larger ones run in waves over several weeks. After the scan, your plan sets out the timeline and the cutover date.",
       },
       {
         question: "Are there files that cannot be migrated?",
-        answer: "A few. Files with paths over 400 characters need shortening first, shortcut files are skipped in Box, Dropbox, Google Drive and Egnyte migrations, and Dropbox Paper files cannot be exported. Our scan lists these before the move, so nothing is lost silently."
-      }
-    ]
+        answer:
+          "A few. Files with paths over 400 characters need shortening first, shortcut files are skipped in Box, Dropbox, Google Drive and Egnyte migrations, and Dropbox Paper files cannot be exported. Our scan lists these before the move, so nothing is lost silently.",
+      },
+    ],
   },
   enquiry: {
     tag: "Get started",
@@ -356,7 +387,7 @@ export const page: MicrosoftPageData = {
     steps: [
       "Tell us what you are moving and how much.",
       "We assess it and recommend the method and timeline.",
-      "You get a plan with scope, timeline and quote."
+      "You get a plan with scope, timeline and quote.",
     ],
     glance: {
       strong: "Microsoft partner in Dubai",
@@ -364,9 +395,9 @@ export const page: MicrosoftPageData = {
       links: [
         {
           text: "Microsoft 365 migration page",
-          href: "/microsoft-365-migration-service"
-        }
-      ]
+          href: "/microsoft-365-migration-service",
+        },
+      ],
     },
     legend: "What do you need?",
     tabs: [
@@ -376,7 +407,7 @@ export const page: MicrosoftPageData = {
         title: "Plan your migration",
         pickName: "Plan a migration",
         doneName: "plan a migration",
-        modelField: "source"
+        modelField: "source",
       },
       {
         value: "review",
@@ -384,18 +415,15 @@ export const page: MicrosoftPageData = {
         title: "Request a migration assessment",
         pickName: "Assessment",
         doneName: "assessment",
-        modelField: "source"
-      }
+        modelField: "source",
+      },
     ],
     fields: [
       {
         name: "source",
         label: "Moving from",
         type: "select",
-        show: [
-          "migrate",
-          "review"
-        ],
+        show: ["migrate", "review"],
         full: true,
         empty: "Select",
         options: [
@@ -405,51 +433,43 @@ export const page: MicrosoftPageData = {
           "Google Drive",
           "Egnyte",
           "SharePoint Server",
-          "Not sure"
-        ]
+          "Not sure",
+        ],
       },
       {
         name: "users",
         label: "Number of users or mailboxes",
         type: "select",
-        show: [
-          "migrate",
-          "review"
-        ],
+        show: ["migrate", "review"],
         empty: "Select",
         options: [
           "Up to 25",
           "26 to 100",
           "101 to 300",
           "301 to 1,000",
-          "Over 1,000"
-        ]
+          "Over 1,000",
+        ],
       },
       {
         name: "data_volume",
         label: "Approximate data volume",
         type: "select",
-        show: [
-          "migrate",
-          "review"
-        ],
+        show: ["migrate", "review"],
         empty: "Select",
         options: [
           "Under 100 GB",
           "100 GB to 1 TB",
           "1 TB to 5 TB",
           "Over 5 TB",
-          "Not sure"
-        ]
+          "Not sure",
+        ],
       },
       {
         name: "target_date",
         label: "Target completion date",
         type: "month",
-        show: [
-          "migrate"
-        ]
-      }
+        show: ["migrate"],
+      },
     ],
     detailsTitle: "Your details",
     messageLabel: "Anything else we should know?",
@@ -459,11 +479,14 @@ export const page: MicrosoftPageData = {
     endpoint: "/api/lets-talk",
     submitText: "Send request",
     sendingText: "Sending…",
-    smallText: "A GS IT Microsoft specialist will review your request and reply with next steps.",
-    errorText: "Sorry, your request did not send. Please try again, or call us.",
+    smallText:
+      "A GS IT Microsoft specialist will review your request and reply with next steps.",
+    errorText:
+      "Sorry, your request did not send. Please try again, or call us.",
     doneTitle: "Thank you. Your request is in.",
     engineer: "Microsoft specialist",
-    againText: "Send another request"
+    againText: "Send another request",
   },
-  footNote: "Microsoft, Microsoft 365, Azure, Microsoft Defender, Microsoft Entra, Microsoft Intune, Microsoft Purview, Microsoft Sentinel, Copilot, Teams, Windows and Windows 365 are trademarks of the Microsoft group of companies."
+  footNote:
+    "Microsoft, Microsoft 365, Azure, Microsoft Defender, Microsoft Entra, Microsoft Intune, Microsoft Purview, Microsoft Sentinel, Copilot, Teams, Windows and Windows 365 are trademarks of the Microsoft group of companies.",
 };

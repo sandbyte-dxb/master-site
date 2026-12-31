@@ -5,8 +5,8 @@ import { DCS_IMG as IMG, MX_DATASHEETS as DS, dcsCrumbs, mxHeroButtons, mxEnquir
 export const portableCaptureSystem: LogitechProductData = {
   slug: "portable-capture-system",
   seo: {
-    title: "MAXHUB Portable Capture System | GS IT",
-    description: "MAXHUB Portable Capture System from GS IT. A wireless recording and live streaming set with the CSP50M portable capture host, EP50 wireless PTZ camera and LM50 wireless microphones.",
+    title: "MAXHUB Portable Capture System in Dubai | GS IT",
+    description: "MAXHUB Portable Capture System from GS IT in Dubai. A wireless recording and live streaming set with capture host, PTZ camera and microphones.",
   },
   name: "MAXHUB Portable Capture System",
   image: `${IMG}/maxhub-portable-capture-system-capture-host.webp`,
@@ -117,7 +117,7 @@ export const portableCaptureSystem: LogitechProductData = {
         list: { label: "In its box", items: ["USB-C charging cable", "Three wind covers", "Lanyard, storage bag and headset"] },
       },
     ],
-    note: { title: "Suitable Venues", text: "The system can be used at outdoor events, in theatres and in large halls." },
+    note: { title: "Suitable Venues", text: "The system can be used at outdoor events, in theaters and in large halls." },
   },
   specsData: {
     tag: "Specifications",
@@ -140,7 +140,7 @@ export const portableCaptureSystem: LogitechProductData = {
                 { label: "Resolution", value: "1920 × 1080" },
                 { label: "Brightness", value: "250 nits" },
                 { label: "Backlight", value: "ELED" },
-                { label: "Colour gamut", value: "72% NTSC" },
+                { label: "Color gamut", value: "72% NTSC" },
                 { label: "Viewing angle", value: "More than 170°" },
                 { label: "Refresh rate", value: "60Hz" },
                 { label: "Glass", value: "7H tempered" },
@@ -257,7 +257,7 @@ export const portableCaptureSystem: LogitechProductData = {
                 { label: "Zoom", value: "20x optical, 40x hybrid" },
                 { label: "Minimum illumination", value: "0.5 lux (F1.8, AGC on)" },
                 { label: "Electronic shutter", value: "1/30s to 1/10000s" },
-                { label: "White balance", value: "Auto, indoor, outdoor, one-touch, manual, set colour temperature" },
+                { label: "White balance", value: "Auto, indoor, outdoor, one-touch, manual, set color temperature" },
                 { label: "Noise reduction", value: "2D and 3D" },
                 { label: "Signal-to-noise ratio", value: "55dB or more" },
                 { label: "Horizontal field of view", value: "60° to 3.5°" },
@@ -276,7 +276,7 @@ export const portableCaptureSystem: LogitechProductData = {
               title: "USB",
               rows: [
                 { label: "Operating systems", value: "Windows 7, 8, 10 and 11, macOS, Linux, Android" },
-                { label: "Colour space", value: "YUY2, MJPEG, H.264" },
+                { label: "Color space", value: "YUY2, MJPEG, H.264" },
                 { label: "Video format", value: "YUY2 up to 2560 × 1440 at 30fps; MJPEG and H.264 up to 3840 × 2160 at 30fps" },
                 { label: "USB audio", value: "Supported" },
                 { label: "Protocol", value: "UVC 1.1" },

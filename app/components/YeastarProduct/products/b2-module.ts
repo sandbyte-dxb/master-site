@@ -7,7 +7,7 @@ const IMG = "/assets/images/yeastar/products/b2-module";
 export const b2Module: YeastarProductData = {
   slug: "b2-module",
   seo: {
-    title: "Yeastar B2 Module | GS IT",
+    title: "Yeastar B2 Module | ISDN BRI Module in Dubai | GS IT",
     description:
       "Yeastar B2 Module with two NT/TE ISDN BRI ports for supported Yeastar P-Series and S-Series phone systems. Supplied and installed by GS IT.",
   },

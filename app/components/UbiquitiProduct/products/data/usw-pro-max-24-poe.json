@@ -6,7 +6,7 @@
   "model": "Pro Max 24 PoE",
   "seo": {
     "title": "Ubiquiti Pro Max 24 PoE Switch in Dubai | GS IT",
-    "description": "This 24-port Layer 3 switch offers PoE on every copper port, with eight of them running at 2.5 GbE. Supplied and configured in Dubai by GS IT.",
+    "description": "Ubiquiti Pro Max 24 PoE switch in Dubai: 24-port Layer 3 with PoE on every copper port, eight of them 2.5 GbE. Supplied by GS IT.",
     "imageAlt": "Pro Max 24 PoE seen from the front, Etherlighting visible on its ports"
   },
   "hero": {
@@ -71,7 +71,7 @@
     "subhead": "Copper ports come in two speeds, and two SFP+ slots carry the uplinks.",
     "image": {
       "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-24-poe-pro-max-24-poe-panels-with-labelled-ports-touchscreen-and-power-connec.webp",
-      "alt": "Pro Max 24 PoE panels with labelled ports, touchscreen and power connections",
+      "alt": "Pro Max 24 PoE panels with labeled ports, touchscreen and power connections",
       "width": 1400,
       "height": 892
     },
@@ -627,7 +627,7 @@
   },
   "related": {
     "tag": "Related Products",
-    "heading": "Neighbouring Professional Models",
+    "heading": "Neighboring Professional Models",
     "highlightLast": 2,
     "subhead": "Here are nearby Professional Series options with or without PoE.",
     "items": [

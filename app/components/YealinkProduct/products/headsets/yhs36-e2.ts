@@ -14,9 +14,9 @@ export const yhs36E2: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "YHS36 E2" }],
     gallery: [
-      { src: "/assets/images/yealink/headsets/yhs36-e2/gallery-1.webp", alt: "Yealink YHS36 E2, image 1" },
-      { src: "/assets/images/yealink/headsets/yhs36-e2/gallery-2.webp", alt: "Yealink YHS36 E2, image 2" },
-      { src: "/assets/images/yealink/headsets/yhs36-e2/gallery-3.webp", alt: "Yealink YHS36 E2, image 3" },
+      { src: "/assets/images/yealink/headsets/yhs36-e2/gallery-1.webp", alt: "Yealink YHS36 E2 Wired headset for desk phones" },
+      { src: "/assets/images/yealink/headsets/yhs36-e2/gallery-2.webp", alt: "Yealink YHS36 E2 Wired headset for desk phones, view 2" },
+      { src: "/assets/images/yealink/headsets/yhs36-e2/gallery-3.webp", alt: "Yealink YHS36 E2 Wired headset for desk phones, view 3" },
     ],
     tag: "Wired headset for desk phones",
     heading: "Yealink YHS36 E2\n Wired headset for Yealink IP phones",
@@ -103,7 +103,7 @@ export const yhs36E2: YealinkProductData = {
             { label: "Frequency response", value: "100 Hz to 14 kHz" },
             { label: "Bandwidth", value: "wideband" },
             { label: "Sensitivity", value: "-44.0 dB re 1 V/Pa" },
-            { value: "Noise-cancelling microphone" },
+            { value: "Noise-canceling microphone" },
           ],
         },
       ],

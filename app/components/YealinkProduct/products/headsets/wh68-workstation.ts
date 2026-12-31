@@ -14,10 +14,10 @@ export const wh68Workstation: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "WH68 Workstation" }],
     gallery: [
-      { src: "/assets/images/yealink/headsets/wh68-workstation/gallery-1.webp", alt: "Yealink WH68 Workstation, image 1" },
-      { src: "/assets/images/yealink/headsets/wh68-workstation/gallery-2.webp", alt: "Yealink WH68 Workstation, image 2" },
-      { src: "/assets/images/yealink/headsets/wh68-workstation/gallery-3.webp", alt: "Yealink WH68 Workstation, image 3" },
-      { src: "/assets/images/yealink/headsets/wh68-workstation/gallery-4.webp", alt: "Yealink WH68 Workstation, image 4" },
+      { src: "/assets/images/yealink/headsets/wh68-workstation/gallery-1.webp", alt: "Yealink WH68 Workstation ANC DECT & Bluetooth headset" },
+      { src: "/assets/images/yealink/headsets/wh68-workstation/gallery-2.webp", alt: "Yealink WH68 Workstation ANC DECT & Bluetooth headset, view 2" },
+      { src: "/assets/images/yealink/headsets/wh68-workstation/gallery-3.webp", alt: "Yealink WH68 Workstation ANC DECT & Bluetooth headset, view 3" },
+      { src: "/assets/images/yealink/headsets/wh68-workstation/gallery-4.webp", alt: "Yealink WH68 Workstation ANC DECT & Bluetooth headset, view 4" },
     ],
     tag: "ANC DECT & Bluetooth headset",
     heading: "Yealink WH68 Workstation\n ANC headset with UC workstation",

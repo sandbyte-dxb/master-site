@@ -6,7 +6,7 @@ export const sipT73u: YealinkProductData = {
   slug: "sip-t73u",
   seo: {
     title: "Yealink SIP-T73U IP Phone Dubai | Business SIP Phone | GS IT",
-    description: "An all-in-one business phone with a 2.8-inch color screen, 8 LED line keys, 12 SIP accounts and a USB port for headsets, recording or Wi-Fi.",
+    description: "Yealink SIP-T73U IP phone in Dubai from GS IT, with a 2.8-inch color screen, 8 LED line keys, 12 SIP accounts and a USB port.",
   },
   name: "Yealink SIP-T73U",
   image: "/assets/images/yealink/ip-phones/sip-t73u/gallery-1.webp",
@@ -14,8 +14,8 @@ export const sipT73u: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T73U" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t73u/gallery-1.webp", alt: "Yealink SIP-T73U, image 1" },
-      { src: "/assets/images/yealink/ip-phones/sip-t73u/gallery-2.webp", alt: "Yealink SIP-T73U, image 2" },
+      { src: "/assets/images/yealink/ip-phones/sip-t73u/gallery-1.webp", alt: "Yealink SIP-T73U T7 series SIP phone" },
+      { src: "/assets/images/yealink/ip-phones/sip-t73u/gallery-2.webp", alt: "Yealink SIP-T73U T7 series SIP phone, view 2" },
     ],
     tag: "T7 series SIP phone",
     heading: "Yealink SIP-T73U\n All-in-one business phone",

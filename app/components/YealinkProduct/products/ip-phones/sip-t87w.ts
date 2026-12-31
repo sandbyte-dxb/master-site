@@ -6,7 +6,7 @@ export const sipT87w: YealinkProductData = {
   slug: "sip-t87w",
   seo: {
     title: "Yealink SIP-T87W IP Phone Dubai | 7-inch Touch Business Phone | GS IT",
-    description: "A prime business phone with a 7-inch adjustable touch screen, AI noise cancellation, built-in Wi-Fi 6 and Bluetooth 5.0, and 84 DSS keys, for busy executives.",
+    description: "Yealink SIP-T87W IP phone in Dubai from GS IT, with a 7-inch adjustable touch screen, AI noise cancellation, Wi-Fi 6 and 84 DSS keys.",
   },
   name: "Yealink SIP-T87W",
   image: "/assets/images/yealink/ip-phones/sip-t87w/gallery-1.webp",
@@ -14,9 +14,9 @@ export const sipT87w: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T87W" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t87w/gallery-1.webp", alt: "Yealink SIP-T87W, image 1" },
-      { src: "/assets/images/yealink/ip-phones/sip-t87w/gallery-2.webp", alt: "Yealink SIP-T87W, image 2" },
-      { src: "/assets/images/yealink/ip-phones/sip-t87w/gallery-3.webp", alt: "Yealink SIP-T87W, image 3" },
+      { src: "/assets/images/yealink/ip-phones/sip-t87w/gallery-1.webp", alt: "Yealink SIP-T87W Prime business phone" },
+      { src: "/assets/images/yealink/ip-phones/sip-t87w/gallery-2.webp", alt: "Yealink SIP-T87W Prime business phone, view 2" },
+      { src: "/assets/images/yealink/ip-phones/sip-t87w/gallery-3.webp", alt: "Yealink SIP-T87W Prime business phone, view 3" },
     ],
     tag: "Prime business phone",
     heading: "Yealink SIP-T87W\n Prime business phone",
@@ -250,7 +250,7 @@ export const sipT87w: YealinkProductData = {
         {
           title: "Other Physical Features",
           rows: [
-            { label: "Color", value: "Classic Grey" },
+            { label: "Color", value: "Classic Gray" },
             { value: "Wall mountable (optional)" },
             { value: "External Yealink AC adapter (optional): AC 100~240V input and DC 5V/2A output" },
             { label: "USB output current", value: "5V/1A" },

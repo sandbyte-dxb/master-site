@@ -27,12 +27,12 @@ export const cs210_24fp: SophosProductData = {
       },
       {
         src: "/assets/images/sophos/products/sophos-cs210-24fp-front-view-with-labelled-ports.webp",
-        alt: "Sophos CS210-24FP front view with labelled ports",
+        alt: "Sophos CS210-24FP front view with labeled ports",
         thumb: "/assets/images/sophos/thumbs/sophos-cs210-24fp-thumb-2.webp",
       },
       {
         src: "/assets/images/sophos/products/sophos-cs210-24fp-rear-view-with-labelled-parts.webp",
-        alt: "Sophos CS210-24FP rear view with labelled parts",
+        alt: "Sophos CS210-24FP rear view with labeled parts",
         thumb: "/assets/images/sophos/thumbs/sophos-cs210-24fp-thumb-3.webp",
       },
     ],
@@ -75,7 +75,7 @@ export const cs210_24fp: SophosProductData = {
     {
       icon: "<rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M7 10h2v4H7zM11 10h2v4h-2zM15 10h2v4h-2z\"/>",
       title: "Cabling & Patching",
-      text: "Racked, patched and labelled by our team",
+      text: "Racked, patched and labeled by our team",
     },
     {
       icon: "<path d=\"M7 18h10a4 4 0 0 0 .6-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z\"/>",

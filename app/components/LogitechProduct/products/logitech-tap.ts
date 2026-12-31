@@ -6,7 +6,7 @@ export const tap: LogitechProductData = {
   slug: "logitech-tap",
   seo: {
     title: "Logitech Tap Dubai | Meeting Room Touch Controller | GS IT",
-    description: "A USB-connected touch controller with a 10.1-inch display for Microsoft Teams, Zoom and Google Meet room solutions.",
+    description: "Logitech Tap in Dubai from GS IT. A 10.1-inch USB touch controller for Microsoft Teams, Zoom and Google Meet meeting rooms.",
   },
   name: "Logitech Tap",
   sku: "939-001950 (Tap with Cat5e Kit)",
@@ -16,23 +16,23 @@ export const tap: LogitechProductData = {
     gallery: [
       {
         src: "/assets/images/logitech/products/logitech-tap/gallery-1.webp",
-        alt: "Logitech Tap front angle view",
+        alt: "Logitech Tap touch controller from the front",
       },
       {
         src: "/assets/images/logitech/products/logitech-tap/gallery-2.webp",
-        alt: "Logitech Tap front angle view",
+        alt: "Logitech Tap from the side",
       },
       {
         src: "/assets/images/logitech/products/logitech-tap/gallery-3.webp",
-        alt: "Logitech Tap front angle view",
+        alt: "Base of the Logitech Tap",
       },
       {
         src: "/assets/images/logitech/products/logitech-tap/gallery-4.webp",
-        alt: "Logitech Tap front angle view",
+        alt: "Logitech Tap touch screen from above",
       },
       {
         src: "/assets/images/logitech/products/logitech-tap/gallery-5.webp",
-        alt: "Logitech Tap front angle view",
+        alt: "Cable compartment under the Logitech Tap",
       },
     ],
     tag: "Meeting Room Touch Controller",
@@ -143,23 +143,23 @@ export const tap: LogitechProductData = {
       },
       {
         icon: "<rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"2\"/><path d=\"M7 12h4M15 12h2\"/>",
-        text: "Logitech Tap Receiver Cat5e Kit",
+        text: "Logitech Tap Receiver (Cat5e Kit)",
       },
       {
         icon: "<rect x=\"7\" y=\"8\" width=\"10\" height=\"13\" rx=\"2\"/><path d=\"M9.5 8V4h5v4\"/>",
-        text: "Dongle Transceiver Cat5e Kit",
+        text: "Dongle Transceiver (Cat5e Kit)",
       },
       {
         icon: "<path d=\"M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0z\"/><path d=\"M12 17v4\"/>",
-        text: "100-240 V power supply with international adaptor set Cat5e Kit",
+        text: "100-240 V power supply with international adapter set (Cat5e Kit)",
       },
       {
         icon: "<path d=\"M4 20c0-6 4-6 8-8s8-2 8-8\"/><rect x=\"2\" y=\"18\" width=\"4\" height=\"4\" rx=\"1\"/><rect x=\"18\" y=\"2\" width=\"4\" height=\"4\" rx=\"1\"/>",
-        text: "2.97 m Cat5e cable Cat5e Kit",
+        text: "2.97 m Cat5e cable (Cat5e Kit)",
       },
       {
         icon: "<path d=\"M4 20c0-6 4-6 8-8s8-2 8-8\"/><rect x=\"2\" y=\"18\" width=\"4\" height=\"4\" rx=\"1\"/><rect x=\"18\" y=\"2\" width=\"4\" height=\"4\" rx=\"1\"/>",
-        text: "7.0 m Cat5e cable Cat5e Kit",
+        text: "7.0 m Cat5e cable (Cat5e Kit)",
       },
       {
         icon: "<path d=\"M4 20c0-6 4-6 8-8s8-2 8-8\"/><rect x=\"2\" y=\"18\" width=\"4\" height=\"4\" rx=\"1\"/><rect x=\"18\" y=\"2\" width=\"4\" height=\"4\" rx=\"1\"/>",
@@ -440,7 +440,7 @@ export const tap: LogitechProductData = {
       },
       {
         question: "How is Logitech Tap powered?",
-        answer: "Tap receives power through the included Cat5e Kit. The kit has a 100-240 V power supply with an international adaptor set, and power is delivered inline over the Cat5e cabling. Tap does not use Power over Ethernet, which is a feature of Tap IP.",
+        answer: "Tap receives power through the included Cat5e Kit. The kit has a 100-240 V power supply with an international adapter set, and power is delivered inline over the Cat5e cabling. Tap does not use Power over Ethernet, which is a feature of Tap IP.",
       },
       {
         question: "How readable is the Tap display in a bright meeting room?",

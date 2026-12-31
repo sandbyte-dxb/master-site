@@ -17,10 +17,10 @@ export const sp96: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "SP96" }],
     gallery: [
-      { src: `${IMG}/gallery-1.webp`, alt: "Yealink SP96, image 1" },
-      { src: `${IMG}/gallery-2.webp`, alt: "Yealink SP96, image 2" },
-      { src: `${IMG}/gallery-3.webp`, alt: "Yealink SP96, image 3" },
-      { src: `${IMG}/gallery-4.webp`, alt: "Yealink SP96, image 4" },
+      { src: `${IMG}/gallery-1.webp`, alt: "Yealink SP96 Bluetooth speakerphone" },
+      { src: `${IMG}/gallery-2.webp`, alt: "Yealink SP96 Bluetooth speakerphone, view 2" },
+      { src: `${IMG}/gallery-3.webp`, alt: "Yealink SP96 Bluetooth speakerphone, view 3" },
+      { src: `${IMG}/gallery-4.webp`, alt: "Yealink SP96 Bluetooth speakerphone, view 4" },
     ],
     tag: "Bluetooth speakerphone",
     heading: "Yealink SP96\n Speakerphone for small meeting rooms",
@@ -175,7 +175,6 @@ export const sp96: YealinkProductData = {
     items: [
       { title: "SP92", image: "/assets/images/yealink/speakerphones/sp92/gallery-1.webp", href: "/store/yealink/speakerphone/sp92" },
       { title: "YHS36 E2", image: "/assets/images/yealink/headsets/yhs36-e2/gallery-1.webp", href: "/store/yealink/headset/yhs36-e2" },
-      { title: "CP900", image: "/assets/images/yealink/speakerphones/cp900/gallery-1.webp", href: "/store/yealink/speakerphone/cp900" },
       { title: "UH42", image: "/assets/images/yealink/headsets/uh42/gallery-1.webp", href: "/store/yealink/headset/uh42" },
       { title: "CP700", image: "/assets/images/yealink/speakerphones/cp700/gallery-1.webp", href: "/store/yealink/speakerphone/cp700" },
       { title: "UH44", image: "/assets/images/yealink/headsets/uh44/gallery-1.webp", href: "/store/yealink/headset/uh44" },

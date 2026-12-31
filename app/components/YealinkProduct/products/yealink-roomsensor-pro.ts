@@ -9,7 +9,7 @@ export const roomsensorPro: YealinkProductData = {
   slug: "yealink-roomsensor-pro",
   seo: {
     title: "Yealink RoomSensor Pro People Counting Sensor Dubai | GS IT",
-    description: "A ceiling sensor that counts people with Yealink AI and measures temperature, humidity and light, for automatic reservation, release and room analytics.",
+    description: "Yealink RoomSensor Pro in Dubai from GS IT. A ceiling sensor that counts people and measures temperature, humidity and light for room analytics.",
   },
   name: "Yealink RoomSensor Pro",
   image: `${IMG}/gallery-1.webp`,
@@ -17,7 +17,7 @@ export const roomsensorPro: YealinkProductData = {
   phoneListing: { disable: false, order: 40, series: "sensor", features: ["poe"], tag: "PoE", text: "Ceiling sensor with AI people counting and environmental detection.", pills: ["People counting", "PoE"], bestFor: "occupancy data and room analytics" },
   heroData: {
     crumbs: [...roomSchedulingCrumbs, { label: "RoomSensor Pro" }],
-    gallery: [1, 2, 3, 4].map((n) => ({ src: `${IMG}/gallery-${n}.webp`, alt: `Yealink RoomSensor Pro, image ${n}` })),
+    gallery: [1, 2, 3, 4].map((n) => ({ src: `${IMG}/gallery-${n}.webp`, alt: n === 1 ? "Yealink RoomSensor Pro People counting sensor" : `Yealink RoomSensor Pro People counting sensor, view ${n}` })),
     tag: "People counting sensor",
     heading: "Yealink RoomSensor Pro\n AI people counting sensor",
     highlightLast: 4,

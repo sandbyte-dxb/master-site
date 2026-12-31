@@ -6,7 +6,7 @@ export const meetingbarA10Zoom: YealinkProductData = {
   slug: "yealink-meetingbar-a10-zoom",
   seo: {
     title: "Buy Yealink MeetingBar A10 for Zoom Rooms in Dubai | GS IT",
-    description: "Zoom Rooms runs directly on this Android video bar, with a 4K camera, 8-mic array and speaker sized for huddle and small rooms.",
+    description: "Yealink MeetingBar A10 for Zoom Rooms in Dubai from GS IT. An Android video bar with a 4K camera and 8-mic array for huddle and small rooms.",
   },
   name: "Yealink MeetingBar A10",
   image: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-1.png",
@@ -14,10 +14,10 @@ export const meetingbarA10Zoom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A10" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-1.png", alt: "Yealink MeetingBar A10, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-2.png", alt: "Yealink MeetingBar A10, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-3.png", alt: "Yealink MeetingBar A10, image 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-4.png", alt: "Yealink MeetingBar A10, image 4" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-1.png", alt: "Yealink MeetingBar A10 Zoom Rooms appliance" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-2.png", alt: "Yealink MeetingBar A10 Zoom Rooms appliance, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-3.png", alt: "Yealink MeetingBar A10 Zoom Rooms appliance, view 3" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-4.png", alt: "Yealink MeetingBar A10 Zoom Rooms appliance, view 4" },
     ],
     tag: "Zoom Rooms appliance",
     heading: "Yealink MeetingBar A10\n for Zoom Rooms",

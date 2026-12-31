@@ -18,9 +18,9 @@ export const neatCenter: NeatProductData = {
       { label: "Neat Center" },
     ],
     gallery: [
-      { src: `${IMG}/neat-center-front.webp`, alt: "Neat Center, image 1" },
-      { src: `${IMG}/neat-center-room.webp`, alt: "Neat Center, image 2" },
-      { src: `${IMG}/neat-center-training.webp`, alt: "Neat Center, image 3" },
+      { src: `${IMG}/neat-center-front.webp`, alt: "Neat Center 360° companion for Neat rooms" },
+      { src: `${IMG}/neat-center-room.webp`, alt: "Neat Center 360° companion for Neat rooms, view 2" },
+      { src: `${IMG}/neat-center-training.webp`, alt: "Neat Center 360° companion for Neat rooms, view 3" },
     ],
     tag: "360° companion for Neat rooms",
     heading: "Neat Center\n 360° camera for the middle of the table",
@@ -56,7 +56,7 @@ export const neatCenter: NeatProductData = {
       {
         icon: "<rect x=\"9\" y=\"3\" width=\"6\" height=\"11\" rx=\"3\"/><path d=\"M5 11a7 7 0 0 0 14 0M12 18v3\"/>",
         title: "16-mic array",
-        description: "Beamforming pickup from the centre of the room, up to 5 m in every direction.",
+        description: "Beamforming pickup from the center of the room, up to 5 m in every direction.",
       },
       {
         icon: "<path d=\"M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M7 18c1-2.5 3-3.5 5-3.5s4 1 5 3.5\"/>",

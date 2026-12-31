@@ -76,7 +76,7 @@ export const cloudengineS16700: LogitechProductData = {
       { icon: swIcons.lock, title: "Hitless upgrades", description: "M-LAG keeps traffic flowing during upgrades." },
       { icon: swIcons.chart, title: "Two chassis", description: "S16700-4 and S16700-8." },
       { icon: swIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: swIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: swIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -145,7 +145,7 @@ export const cloudengineS16700: LogitechProductData = {
       { question: "Who is the CloudEngine S16700 for?", answer: "Large campuses, universities and hospitals building a 10 Gbps network. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the CloudEngine S16700 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing switches?", answer: "Yes, from Huawei or another brand. We map every port and VLAN to the new switches and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the CloudEngine S16700, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the CloudEngine S16700, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

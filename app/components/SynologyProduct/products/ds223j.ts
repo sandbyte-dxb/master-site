@@ -59,7 +59,7 @@ export const ds223j: SynologyProductData = {
     highlightLast: 0,
     subhead: "Going beyond these suggested figures may lead to slower responses.",
     items: [
-      { value: "12", title: "IP cameras at 1080p", text: "Two licences are bundled with the NAS." },
+      { value: "12", title: "IP cameras at 1080p", text: "Two licenses are bundled with the NAS." },
       { value: "100,000", title: "Hosted Drive files", text: "Synology Drive supports five users." },
       { value: "64", title: "Shared folders", text: "Shared Folder Sync allows two tasks." },
       { value: "16", title: "Replication tasks", text: "This limit covers shared folders." },
@@ -168,7 +168,7 @@ export const ds223j: SynologyProductData = {
           title: "DSM Packages",
           rows: [
             { label: "Synology Drive", value: "5 users; 100,000 hosted files" },
-            { label: "Surveillance Station", value: "2 default licences; 12 channels at 1080p" },
+            { label: "Surveillance Station", value: "2 default licenses; 12 channels at 1080p" },
             { label: "Snapshot Replication", value: "128 per shared folder; 1,024 per system" },
             { label: "SAN Manager", value: "2 iSCSI targets; 4 LUNs" },
             { label: "Synology Office", value: "5 users" },
@@ -212,10 +212,10 @@ export const ds223j: SynologyProductData = {
       { question: "Which RAID options are available?", answer: "It supports SHR and Basic volumes, as well as JBOD and RAID levels 0 and 1. A Basic volume can also be migrated to RAID 1." },
       { question: "Do 2.5-inch SSDs fit?", answer: "They fit with the optional Disk Holder (Type C), which is sold separately." },
       { question: "Is Btrfs supported?", answer: "Btrfs and Snapshot Replication are available from DSM 7.2-64570." },
-      { question: "What is the camera limit?", answer: "Up to 12 IP cameras at 1080p can be recorded. Its two bundled licences cover the first two cameras." },
+      { question: "What is the camera limit?", answer: "Up to 12 IP cameras at 1080p can be recorded. Its two bundled licenses cover the first two cameras." },
       { question: "How loud is the DS223j?", answer: "With hard drives installed and idle, the noise level is 18.2 dB(A)." },
       { question: "What does the warranty cover?", answer: "Synology covers the hardware for two years. Over that period, GS IT liaises with Synology on claims and replacement units." },
-      { question: "Can GS IT support it after setup?", answer: "Yes. Our standard service watches licence and warranty dates, reminds you ahead of expiry and handles renewals. An AMC is also available as an option, covering firmware updates, user query handling and fault fixing, with a 10-minute remote reply on critical matters." },
+      { question: "Can GS IT support it after setup?", answer: "Yes. Our standard service watches license and warranty dates, reminds you ahead of expiry and handles renewals. An AMC is also available as an option, covering firmware updates, user query handling and fault fixing, with a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

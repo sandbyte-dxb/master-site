@@ -132,9 +132,9 @@ const specColumns = (m: Model): SpecGroup[][] => [
 export const taFxsGateways: YeastarProductData = {
   slug: "ta-fxs-gateways",
   seo: {
-    title: "Yeastar TA FXS Gateways | GS IT",
+    title: "Yeastar TA FXS Gateways in Dubai | TA400 to TA3200 | GS IT",
     description:
-      "Yeastar TA400, TA800, TA1600, TA2400 and TA3200 FXS gateways that connect analog phones and fax machines to SIP and IAX2 phone systems. GS IT supplies, installs and supports the range.",
+      "Yeastar TA FXS gateways in Dubai connect analog phones and fax machines to SIP phone systems. TA400 to TA3200, supplied and installed by GS IT.",
   },
   name: "Yeastar TA FXS Gateways",
   image: `${IMG}/ta400.webp`,
@@ -205,7 +205,7 @@ export const taFxsGateways: YeastarProductData = {
       {
         icon: "Lightbulb",
         title: "Message Waiting Lamps",
-        description: "Voicemail lamps on analog phones can light through FSK, neon or polarity reversal signalling.",
+        description: "Voicemail lamps on analog phones can light through FSK, neon or polarity reversal signaling.",
       },
       {
         icon: "AudioWaveform",
@@ -226,7 +226,7 @@ export const taFxsGateways: YeastarProductData = {
     text: "The Yeastar TA FXS Gateways let analog phones and fax machines work as extensions of an IP PBX or softswitch. The range includes compact desktop units and wider rack-mount models.",
     checks: [
       "SIP (RFC3261) and IAX2 support helps the gateways work with many IP PBX systems and softswitches.",
-      "UDP, TCP, TLS and SRTP transport options help protect signalling and voice traffic.",
+      "UDP, TCP, TLS and SRTP transport options help protect signaling and voice traffic.",
       "Caller ID works with BELL202, ETSI (V23), NTT (V23-Japan) and DTMF-based formats.",
       "Auto provisioning, backup and restore, and HTTP or TFTP firmware upgrades simplify upkeep.",
       "A built-in firewall, IP blacklist and attack alerts add network protection.",

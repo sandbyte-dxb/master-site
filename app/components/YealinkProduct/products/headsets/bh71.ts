@@ -14,9 +14,9 @@ export const bh71: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "BH71" }],
     gallery: [
-      { src: "/assets/images/yealink/headsets/bh71/gallery-1.webp", alt: "Yealink BH71, image 1" },
-      { src: "/assets/images/yealink/headsets/bh71/gallery-2.webp", alt: "Yealink BH71, image 2" },
-      { src: "/assets/images/yealink/headsets/bh71/gallery-3.webp", alt: "Yealink BH71, image 3" },
+      { src: "/assets/images/yealink/headsets/bh71/gallery-1.webp", alt: "Yealink BH71 Mono Bluetooth earpiece" },
+      { src: "/assets/images/yealink/headsets/bh71/gallery-2.webp", alt: "Yealink BH71 Mono Bluetooth earpiece, view 2" },
+      { src: "/assets/images/yealink/headsets/bh71/gallery-3.webp", alt: "Yealink BH71 Mono Bluetooth earpiece, view 3" },
     ],
     tag: "Mono Bluetooth earpiece",
     heading: "Yealink BH71\n Bluetooth earpiece and workstation",

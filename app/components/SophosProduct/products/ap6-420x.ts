@@ -40,7 +40,7 @@ export const ap6_420x: SophosProductData = {
       },
       {
         src: "/assets/images/sophos/products/sophos-ap6-420x-rear-view-with-labelled-ports.webp",
-        alt: "Sophos AP6 420X rear view with labelled ports",
+        alt: "Sophos AP6 420X rear view with labeled ports",
         thumb: "/assets/images/sophos/thumbs/sophos-ap6-420x-thumb-3.webp",
       },
     ],

@@ -201,7 +201,7 @@ export const fortipam: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We discover your privileged accounts, design the vault and approval rules, onboard admins and vendors, and support FortiPAM after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We discover your privileged accounts, design the vault and approval rules, onboard admins and vendors, and support FortiPAM after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
       },
     ],
   },

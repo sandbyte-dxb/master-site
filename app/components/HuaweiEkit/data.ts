@@ -308,7 +308,7 @@ export const faqHeaderData = {
     { question: "Do I need a wireless controller?", answer: "Usually not. eKit access points are managed from the eKit app or SNC cloud platform, and the AR180 and AR280 routers can manage up to 8 and 16 access points." },
     { question: "Can I get 2.5GE speeds on my existing cabling?", answer: "In most buildings, yes. Huawei designs its Wi-Fi 7 and 2.5GE solution to run over existing Cat5e cabling. We test your cabling during the survey." },
     { question: "Can you extend our existing eKit Wi-Fi 6 network?", answer: "Yes. This page lists current Wi-Fi 7 models, but we can add to an existing eKit network and plan the move to Wi-Fi 7." },
-    { question: "Do you install and support Huawei eKit?", answer: "Yes. GS IT is a Huawei partner in Dubai. We survey, design, install and configure your eKit network, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+    { question: "Do you install and support Huawei eKit?", answer: "Yes. GS IT is a Huawei partner in Dubai. We survey, design, install and configure your eKit network, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
   ],
 };
 

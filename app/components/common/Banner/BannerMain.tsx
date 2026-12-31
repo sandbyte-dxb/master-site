@@ -7,7 +7,7 @@ import SectionTag from "@/app/components/common/SectionTag";
 import HeadingTag from "@/app/components/common/Heading/HeadingTag";
 import { parseMaxW } from "@/lib/utils/cmsMaxWidth";
 import Image from "next/image";
-import { Linked } from "@/app/components/common/TextLinks";
+import { Linked, type TextWithLinks } from "@/app/components/common/TextLinks";
 import { keepCaseWords, startsWithKeptCase } from "@/app/components/common/KeepCase";
 
 export interface ButtonItem {
@@ -26,6 +26,7 @@ export interface ButtonItem {
 export interface PointsItem {
   value?: string;
   desc?: string;
+  links?: TextWithLinks["links"]; // optional: phrases in desc that link to another page (see common/TextLinks)
 }
 export interface CrumbItem {
   label: string;
@@ -746,7 +747,11 @@ export default function BannerMain({
                               className={`mt-2 ${onDark("text-paragraph", "!text-white", "md:!text-white")} text-16 lowercase ${startsWithKeptCase(point.desc ?? "", { names: true }) ? "" : "first-letter:uppercase"} font-medium lg:font-normal xl:!whitespace-pre-line`}
                             >
                               {/* Sentence case: lowercase apart from the first letter; acronyms and names (UAE, IT, Azure) keep their case */}
-                              {keepCaseWords(point.desc ?? "", { names: true })}
+                              {point.links?.length ? (
+                                <Linked value={{ text: point.desc ?? "", links: point.links }} format={(t) => keepCaseWords(t, { names: true })} />
+                              ) : (
+                                keepCaseWords(point.desc ?? "", { names: true })
+                              )}
                             </p>
                           </div>
                         ))}

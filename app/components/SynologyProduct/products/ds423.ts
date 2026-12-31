@@ -59,9 +59,9 @@ export const ds423: SynologyProductData = {
     highlightLast: 3,
     subhead: "Each figure is a suggested limit for this model under typical use.",
     items: [
-      { value: "30", title: "IP cameras at 1080p", text: "Cameras beyond the two included need licences." },
+      { value: "30", title: "IP cameras at 1080p", text: "Cameras beyond the two included need licenses." },
       { value: "1,024", title: "System snapshots", text: "A shared folder can hold 128 of them." },
-      { value: "256", title: "Local user accounts", text: "These can be organised into 64 groups." },
+      { value: "256", title: "Local user accounts", text: "These can be organized into 64 groups." },
       { value: "64", title: "Shared folders", text: "Shared Folder Sync supports two tasks." },
       { value: "4", title: "iSCSI LUNs", text: "Two iSCSI targets are available." },
       { value: "80", title: "Download tasks", text: "Download Station handles them concurrently." },
@@ -71,7 +71,7 @@ export const ds423: SynologyProductData = {
     tag: "Backup & Recovery",
     heading: "Protect Data\n Through Built-In Tools",
     highlightLast: 3,
-    subhead: "DSM includes licence-free tools for copying, syncing and rolling back data.",
+    subhead: "DSM includes license-free tools for copying, syncing and rolling back data.",
     items: [
       { title: "Hyper Backup", text: "Folders and packages can be copied to another server, a public cloud or C2 Storage." },
       { title: "Snapshot Replication", text: "Point-in-time copies of shared folders can be replicated to another Synology system." },
@@ -166,7 +166,7 @@ export const ds423: SynologyProductData = {
           title: "DSM Packages",
           rows: [
             { label: "Synology Drive", value: "5 users; 100,000 hosted files" },
-            { label: "Surveillance Station", value: "2 default licences; 30 channels at 1080p" },
+            { label: "Surveillance Station", value: "2 default licenses; 30 channels at 1080p" },
             { label: "Snapshot Replication", value: "128 per shared folder; 1,024 per system" },
             { label: "SAN Manager", value: "2 iSCSI targets; 4 LUNs" },
             { label: "Synology Office", value: "5 users" },
@@ -207,12 +207,12 @@ export const ds423: SynologyProductData = {
     faqData: [
       { question: "Which RAID types can I use?", answer: "SHR, Basic, JBOD and RAID 0, 1, 5, 6 and 10 are supported." },
       { question: "Can the memory be expanded?", answer: "No. Synology offers no compatible memory modules, so the DS423 keeps its 2 GB of DDR4 non-ECC memory." },
-      { question: "How many cameras can it record?", answer: "Up to 30 IP cameras at 1080p are supported with H.264 or H.265. Two licences are included, and each extra camera needs its own licence." },
+      { question: "How many cameras can it record?", answer: "Up to 30 IP cameras at 1080p are supported with H.264 or H.265. Two licenses are included, and each extra camera needs its own license." },
       { question: "Is there an expansion unit for it?", answer: "Synology offers no expansion unit for the DS423. Capacity grows by fitting larger drives." },
       { question: "What are the power figures?", answer: "It uses 32.41 W during access. Hibernating drives bring that down to 4.97 W." },
       { question: "Which drives are compatible?", answer: "Compatible Synology drives include the HAT5300 and HAT3300 hard drive families and the SAT5200 SSD family." },
       { question: "What warranty comes with it?", answer: "The DS423 has a two-year hardware warranty, and EW201 or EW202 extensions are offered in Asia, Africa and Oceania. For as long as the unit is under warranty, we handle any claim or replacement with Synology." },
-      { question: "What happens after installation?", answer: "We keep a record of licence and warranty dates, remind you before they lapse and arrange renewals. With an optional AMC, we also handle firmware updates, user queries and faults, responding remotely within 10 minutes when an issue is critical." },
+      { question: "What happens after installation?", answer: "We keep a record of license and warranty dates, remind you before they lapse and arrange renewals. With an optional AMC, we also handle firmware updates, user queries and faults, with a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

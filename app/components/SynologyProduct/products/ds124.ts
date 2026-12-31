@@ -69,9 +69,9 @@ export const ds124: SynologyProductData = {
   },
   toolsData: {
     tag: "Backup & Recovery",
-    heading: "Restore Files\n Using Licence-Free DSM Tools",
+    heading: "Restore Files\n Using License-Free DSM Tools",
     highlightLast: 4,
-    subhead: "DSM brings backup, sync and snapshot features to the DS124 at no extra licence cost.",
+    subhead: "DSM brings backup, sync and snapshot features to the DS124 at no extra license cost.",
     items: [
       { title: "Hyper Backup", text: "Selected folders and packages are copied to other servers, USB storage or public clouds such as C2 Storage." },
       { title: "Snapshot Replication", text: "Shared folder snapshots restore quickly and can also be copied off-site to another NAS." },
@@ -167,7 +167,7 @@ export const ds124: SynologyProductData = {
           title: "DSM Packages",
           rows: [
             { label: "Synology Drive", value: "5 users; 100,000 hosted files" },
-            { label: "Surveillance Station", value: "2 default licences; 12 channels at 1080p" },
+            { label: "Surveillance Station", value: "2 default licenses; 12 channels at 1080p" },
             { label: "Snapshot Replication", value: "128 per shared folder; 1,024 per system" },
             { label: "SAN Manager", value: "2 iSCSI targets; 4 LUNs" },
             { label: "Synology Office", value: "5 users" },
@@ -209,11 +209,11 @@ export const ds124: SynologyProductData = {
       { question: "Can I use an SSD in the DS124?", answer: "Yes. A 2.5-inch SATA SSD fits once a Disk Holder (Type C), sold separately, is installed." },
       { question: "Is there any drive redundancy?", answer: "No. With a single bay, the DS124 supports the Basic RAID type only, so regular backups to another device are recommended." },
       { question: "Can the drive be swapped while it runs?", answer: "Hot-swapping is not supported. Shut the NAS down before removing or replacing the drive." },
-      { question: "Is the DS124 suitable for video recording?", answer: "Surveillance Station handles 12 cameras at 1080p resolution. Two licences are part of the package, and more cameras need extra licences." },
+      { question: "Is the DS124 suitable for video recording?", answer: "Surveillance Station handles 12 cameras at 1080p resolution. Two licenses are part of the package, and more cameras need extra licenses." },
       { question: "How much power does the DS124 use?", answer: "The DS124 draws 10.69 W during access and 3.44 W when the drive hibernates." },
       { question: "Does it come with a power adapter?", answer: "It does. The box includes an AC power adapter, an RJ-45 LAN cable, an accessory pack and a quick installation guide." },
-      { question: "Who deals with warranty issues?", answer: "Two years of Synology hardware warranty apply. Within that time, GS IT raises claims and organises replacements with Synology." },
-      { question: "What support follows installation?", answer: "As standard, we monitor licence and warranty expiry, remind you in advance and process renewals. An optional AMC extends this with firmware updates, answers to user queries and fault fixes, plus a response remotely within 10 minutes for critical issues." },
+      { question: "Who deals with warranty issues?", answer: "Two years of Synology hardware warranty apply. Within that time, GS IT raises claims and organizes replacements with Synology." },
+      { question: "What support follows installation?", answer: "As standard, we monitor license and warranty expiry, remind you in advance and process renewals. An optional AMC extends this with firmware updates, answers to user queries and fault fixes, plus a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

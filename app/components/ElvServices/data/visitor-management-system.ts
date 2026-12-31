@@ -13,17 +13,37 @@ export const visitorManagementSystem: ElvPage = {
     tag: "Digital Visitor Check-In · Dubai & UAE",
     heading: "Visitor Management Systems\nin Dubai",
     highlightLast: 2,
-    description: "GS IT deploys visitor management systems that register guests, capture ID details and issue badges at business receptions across the UAE.",
+    description:
+      "GS IT deploys visitor management systems that register guests, capture ID details and issue badges at business receptions across the UAE.",
     buttons: [
-      { text: "View solutions", href: "#solutions", outline: false, hideUrl: true },
-      { text: "Book a site survey", href: "#quote", outline: true, hideUrl: true },
+      {
+        text: "View solutions",
+        href: "#solutions",
+        outline: false,
+        hideUrl: true,
+      },
+      {
+        text: "Book a site survey",
+        href: "#quote",
+        outline: true,
+        hideUrl: true,
+      },
     ],
     points: [
-      { value: `${portfolioData.years}+ years`, desc: "Delivering security systems in the UAE" },
+      {
+        value: `${portfolioData.years}+ years`,
+        desc: "Delivering security systems in the UAE",
+      },
       { value: "One partner", desc: "Access control and visitor systems" },
       { value: "End-to-end", desc: "Survey, design and installation" },
     ],
-    image: { src: `${IMG}/vms-hero.webp`, alt: HERO_ALT, width: 2092, height: 752 },
+    image: {
+      src: `${IMG}/visitor-ms-hero.jpg`,
+      alt: HERO_ALT,
+      width: 2092,
+      height: 752,
+    },
+    mobileImage: `${IMG}/visitor-mobile-hero.jpg`, // own photo for phones
     // 1024–1279px only: a wider text column, so "Visitor Management Systems" stays on one line (at 57% it wraps up to ~1110px)
     contentClass: "lg:max-xl:!w-[65%]",
   },
@@ -31,12 +51,22 @@ export const visitorManagementSystem: ElvPage = {
     {
       id: "overview",
       type: "overview",
-      head: { tag: "Overview", heading: "What a Visitor Management System\nDoes at Your Reception", highlightLast: 4, subhead: "" },
+      head: {
+        tag: "Overview",
+        heading: "What a Visitor Management System\nDoes at Your Reception",
+        highlightLast: 4,
+        subhead: "",
+      },
       paragraphs: [
         "A visitor management system is front-desk software that works with kiosks and ID readers to manage guest arrivals, host approvals and departures in one place. It replaces the paper logbook with a searchable, timestamped record of who visited, whom they met and when they left.",
         "GS IT surveys your reception and entry points, selects the software and hardware, and configures host alerts, badge printing and access rights. We connect it to your access control, test the full check-in flow with your reception team, and train your administrators.",
       ],
-      image: { src: `${IMG}/vms-overview.webp`, alt: "Receptionist greeting visitors at a front desk", width: 1400, height: 788 },
+      image: {
+        src: `${IMG}/vms-overview.webp`,
+        alt: "Receptionist greeting visitors at a front desk",
+        width: 1400,
+        height: 788,
+      },
     },
     {
       id: "risks",
@@ -45,15 +75,34 @@ export const visitorManagementSystem: ElvPage = {
         tag: "Why it matters",
         heading: "Where Paper Logbooks\n& Sticker Badges Fall Short",
         highlightLast: 5,
-        subhead: "Most reception problems show up on a busy morning or right after an incident.",
+        subhead:
+          "Most reception problems show up on a busy morning or right after an incident.",
       },
       items: [
-        { title: "Illegible & Incomplete Logbooks", text: "Handwritten names and missing exit times leave you with no usable record after an incident." },
-        { title: "Reception Queues at 9 AM", text: "Candidates, couriers and contractors arriving together wait in line while staff copy their ID details by hand." },
-        { title: "Guests Walking Unescorted", text: "Without a controlled pass, visitors can move beyond reception with no record of the areas they enter." },
-        { title: "Contractor Passes That Outlive the Job", text: "Contractor badges can still be used after the work ends unless someone remembers to collect them." },
-        { title: "No Visitor Headcount in an Evacuation", text: "When the fire alarm sounds, wardens cannot tell which visitors are still inside the building." },
-        { title: "Unsecured ID Photocopies", text: "Copies of Emirates IDs and passports kept at reception expose personal data to anyone passing by." },
+        {
+          title: "Illegible & Incomplete Logbooks",
+          text: "Handwritten names and missing exit times leave you with no usable record after an incident.",
+        },
+        {
+          title: "Reception Queues at 9 AM",
+          text: "Candidates, couriers and contractors arriving together wait in line while staff copy their ID details by hand.",
+        },
+        {
+          title: "Guests Walking Unescorted",
+          text: "Without a controlled pass, visitors can move beyond reception with no record of the areas they enter.",
+        },
+        {
+          title: "Contractor Passes That Outlive the Job",
+          text: "Contractor badges can still be used after the work ends unless someone remembers to collect them.",
+        },
+        {
+          title: "No Visitor Headcount in an Evacuation",
+          text: "When the fire alarm sounds, wardens cannot tell which visitors are still inside the building.",
+        },
+        {
+          title: "Unsecured ID Photocopies",
+          text: "Copies of Emirates IDs and passports kept at reception expose personal data to anyone passing by.",
+        },
       ],
     },
     {
@@ -63,16 +112,53 @@ export const visitorManagementSystem: ElvPage = {
         tag: "The difference",
         heading: "Paper Logbook\nvs Visitor Management System",
         highlightLast: 4,
-        subhead: "A digital system keeps complete visit records and applies access rules that a paper logbook cannot.",
+        subhead:
+          "A digital system keeps complete visit records and applies access rules that a paper logbook cannot.",
       },
       columns: ["", "Paper logbook", "Visitor management system"],
       rows: [
-        { label: "Identity check", values: ["Guard glances at an ID", "Required identity information captured using supported Emirates ID or passport readers"] },
-        { label: "Record", values: ["Handwriting, often incomplete", "Timestamped entry with host, purpose and exit time"] },
-        { label: "Visitor pass", values: ["Sticker or reusable card", "Photo badge with printed validity or a time-limited QR pass"] },
-        { label: "Door access", values: ["None, or a shared visitor card", "Access limited to approved turnstiles, doors and lift floors where integrated"] },
-        { label: "Evacuation", values: ["No reliable list", "Current visitor list available to fire wardens"] },
-        { label: "Personal data", values: ["Photocopies kept indefinitely", "Automatic deletion after a set period on supported platforms"] },
+        {
+          label: "Identity check",
+          values: [
+            "Guard glances at an ID",
+            "Required identity information captured using supported Emirates ID or passport readers",
+          ],
+        },
+        {
+          label: "Record",
+          values: [
+            "Handwriting, often incomplete",
+            "Timestamped entry with host, purpose and exit time",
+          ],
+        },
+        {
+          label: "Visitor pass",
+          values: [
+            "Sticker or reusable card",
+            "Photo badge with printed validity or a time-limited QR pass",
+          ],
+        },
+        {
+          label: "Door access",
+          values: [
+            "None, or a shared visitor card",
+            "Access limited to approved turnstiles, doors and lift floors where integrated",
+          ],
+        },
+        {
+          label: "Evacuation",
+          values: [
+            "No reliable list",
+            "Current visitor list available to fire wardens",
+          ],
+        },
+        {
+          label: "Personal data",
+          values: [
+            "Photocopies kept indefinitely",
+            "Automatic deletion after a set period on supported platforms",
+          ],
+        },
       ],
     },
     {
@@ -82,20 +168,57 @@ export const visitorManagementSystem: ElvPage = {
         tag: "Our solutions",
         heading: "Visitor Management Solutions\nfor UAE Offices & Sites",
         highlightLast: 5,
-        subhead: "We set up the software, kiosks and readers your reception needs, sized to your daily visitor numbers.",
+        subhead:
+          "We set up the software, kiosks and readers your reception needs, sized to your daily visitor numbers.",
       },
       groups: [
         {
           items: [
-            { icon: "<rect x=\"6\" y=\"2.5\" width=\"12\" height=\"12\" rx=\"1.5\"/><path d=\"M9 6h6M9 9h4M10 14.5v4h4v-4M7 21.5h10\"/>", title: "Self-Service Check-In Kiosks", text: "Visitors scan a QR invite or their ID at a floor-standing or desktop kiosk and print their own badge." },
-            { icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><circle cx=\"9\" cy=\"11\" r=\"2.2\"/><path d=\"M5.5 16a3.5 3.5 0 0 1 7 0M14 10h4M14 13h3\"/>", title: "Emirates ID & Passport Scanning", text: "Card readers pull the name and ID number from the Emirates ID chip, so reception stops typing details." },
-            { icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4M8 14h3\"/>", title: "Visitor Pre-Registration", text: "Hosts invite guests from Outlook or a web portal, and each guest receives a QR code for arrival." },
-            { icon: "<path d=\"M6 16V11a6 6 0 0 1 12 0v5l2 2H4z\"/><path d=\"M10 20a2 2 0 0 0 4 0\"/>", title: "Host Notifications", text: "Hosts receive an email, SMS or Teams message as soon as their guest completes check-in at reception." },
-            { icon: "<rect x=\"5\" y=\"6\" width=\"14\" height=\"15\" rx=\"2\"/><path d=\"M10 3h4v4h-4zM9 17h6\"/><circle cx=\"12\" cy=\"12.5\" r=\"2\"/>", title: "Badges & Temporary Credentials", text: "Printed photo badges identify approved visitors, while temporary QR passes or access credentials can expire automatically and operate linked turnstiles." },
-            { icon: "<path d=\"M3 17h18v2H3z\"/><path d=\"M5 17a7 7 0 0 1 14 0\"/><path d=\"M10 10V6h4v4\"/>", title: "Contractor & Vendor Management", text: "Contractors upload trade licenses, insurance and induction records before arrival, and passes match contract dates." },
-            { icon: "<path d=\"M3 7l9-4 9 4v10l-9 4-9-4z\"/><path d=\"M3 7l9 4 9-4M12 11v10\"/>", title: "Delivery & Courier Handling", text: "Couriers log parcels on a desk tablet, and the recipient gets an alert to collect the item from reception." },
-            { icon: "<path d=\"M3 21h18M5 21V8l5-3v16M14 21V10l5 2v9\"/>", title: "Multi-Site Visitor Dashboard", text: "Reception logs from every branch appear in one central dashboard, with reports available by site, host or date." },
-            { icon: "<path d=\"M5 21V4M5 4h12l-2 4 2 4H5\"/>", title: "Watchlist Checks", text: "Reception sees a flag when a visitor matches your internal list of people barred from the premises." },
+            {
+              icon: '<rect x="6" y="2.5" width="12" height="12" rx="1.5"/><path d="M9 6h6M9 9h4M10 14.5v4h4v-4M7 21.5h10"/>',
+              title: "Self-Service Check-In Kiosks",
+              text: "Visitors scan a QR invite or their ID at a floor-standing or desktop kiosk and print their own badge.",
+            },
+            {
+              icon: '<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.5 16a3.5 3.5 0 0 1 7 0M14 10h4M14 13h3"/>',
+              title: "Emirates ID & Passport Scanning",
+              text: "Card readers pull the name and ID number from the Emirates ID chip, so reception stops typing details.",
+            },
+            {
+              icon: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/>',
+              title: "Visitor Pre-Registration",
+              text: "Hosts invite guests from Outlook or a web portal, and each guest receives a QR code for arrival.",
+            },
+            {
+              icon: '<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/>',
+              title: "Host Notifications",
+              text: "Hosts receive an email, SMS or Teams message as soon as their guest completes check-in at reception.",
+            },
+            {
+              icon: '<rect x="5" y="6" width="14" height="15" rx="2"/><path d="M10 3h4v4h-4zM9 17h6"/><circle cx="12" cy="12.5" r="2"/>',
+              title: "Badges & Temporary Credentials",
+              text: "Printed photo badges identify approved visitors, while temporary QR passes or access credentials can expire automatically and operate linked turnstiles.",
+            },
+            {
+              icon: '<path d="M3 17h18v2H3z"/><path d="M5 17a7 7 0 0 1 14 0"/><path d="M10 10V6h4v4"/>',
+              title: "Contractor & Vendor Management",
+              text: "Contractors upload trade licenses, insurance and induction records before arrival, and passes match contract dates.",
+            },
+            {
+              icon: '<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>',
+              title: "Delivery & Courier Handling",
+              text: "Couriers log parcels on a desk tablet, and the recipient gets an alert to collect the item from reception.",
+            },
+            {
+              icon: '<path d="M3 21h18M5 21V8l5-3v16M14 21V10l5 2v9"/>',
+              title: "Multi-Site Visitor Dashboard",
+              text: "Reception logs from every branch appear in one central dashboard, with reports available by site, host or date.",
+            },
+            {
+              icon: '<path d="M5 21V4M5 4h12l-2 4 2 4H5"/>',
+              title: "Watchlist Checks",
+              text: "Reception sees a flag when a visitor matches your internal list of people barred from the premises.",
+            },
           ],
         },
       ],
@@ -107,18 +230,55 @@ export const visitorManagementSystem: ElvPage = {
         tag: "Core capabilities",
         heading: "How the System\nHandles Each Visit",
         highlightLast: 3,
-        subhead: "Automated check-in reduces manual reception tasks and keeps visitor records accurate and easy to review.",
+        subhead:
+          "Automated check-in reduces manual reception tasks and keeps visitor records accurate and easy to review.",
       },
       items: [
-        { icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><rect x=\"6\" y=\"9\" width=\"5\" height=\"5\" rx=\"1\"/><path d=\"M14 10h4M14 13h3\"/>", title: "Emirates ID Chip Reading", text: "Visitor data comes directly from the card’s chip, which avoids the spelling errors of manual entry at reception." },
-        { icon: "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><path d=\"M14 14h3v3M21 14v.01M14 21h.01M17 21h4v-4\"/>", title: "QR Codes Tied to One Visit", text: "The invite works only within its approved date and time window, which limits the use of forwarded codes." },
-        { icon: "<path d=\"M4 21V8M20 21V8M4 8h5M20 8h-5\"/><path d=\"M9 8l3 3M15 8l-3 3\"/><path d=\"M2 21h20M12 14v7\"/>", title: "Access Control Link", text: "Visitor passes open only the turnstiles and lift floors their host approved, through your existing access control platform." },
-        { icon: "<path d=\"M14 4h5v16h-5\"/><path d=\"M10 12h9M7 9l-3 3 3 3\"/>", title: "Visitor Evacuation List", text: "Share the latest list of visitors recorded as checked in to support fire wardens during evacuation and roll calls." },
-        { icon: "<path d=\"M4 20h16\"/><path d=\"M6 16l9-9 3 3-9 9H6z\"/>", title: "On-Screen NDA & Induction Sign-Off", text: "Visitors sign NDAs, safety rules or site inductions on the kiosk before their badge prints." },
-        { icon: "<path d=\"M4 7h16M10 11v6M14 11v6M6 7l1 14h10l1-14M9 7V4h6v3\"/>", title: "Automatic Data Deletion", text: "Supported platforms automatically delete visitor records and stored ID images according to the approved data retention policy." },
-        { icon: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z\"/>", title: "Arabic & English Screens", text: "Kiosk screens and badges can run in Arabic and English, depending on the software platform chosen." },
+        {
+          icon: '<rect x="3" y="5" width="18" height="14" rx="2"/><rect x="6" y="9" width="5" height="5" rx="1"/><path d="M14 10h4M14 13h3"/>',
+          title: "Emirates ID Chip Reading",
+          text: "Visitor data comes directly from the card’s chip, which avoids the spelling errors of manual entry at reception.",
+        },
+        {
+          icon: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v.01M14 21h.01M17 21h4v-4"/>',
+          title: "QR Codes Tied to One Visit",
+          text: "The invite works only within its approved date and time window, which limits the use of forwarded codes.",
+        },
+        {
+          icon: '<path d="M4 21V8M20 21V8M4 8h5M20 8h-5"/><path d="M9 8l3 3M15 8l-3 3"/><path d="M2 21h20M12 14v7"/>',
+          title: "Access Control Link",
+          text: "Visitor passes open only the turnstiles and lift floors their host approved, through your existing access control platform.",
+        },
+        {
+          icon: '<path d="M14 4h5v16h-5"/><path d="M10 12h9M7 9l-3 3 3 3"/>',
+          title: "Visitor Evacuation List",
+          text: "Share the latest list of visitors recorded as checked in to support fire wardens during evacuation and roll calls.",
+        },
+        {
+          icon: '<path d="M4 20h16"/><path d="M6 16l9-9 3 3-9 9H6z"/>',
+          title: "On-Screen NDA & Induction Sign-Off",
+          text: "Visitors sign NDAs, safety rules or site inductions on the kiosk before their badge prints.",
+        },
+        {
+          icon: '<path d="M4 7h16M10 11v6M14 11v6M6 7l1 14h10l1-14M9 7V4h6v3"/>',
+          title: "Automatic Data Deletion",
+          text: "Supported platforms automatically delete visitor records and stored ID images according to the approved data retention policy.",
+        },
+        {
+          icon: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/>',
+          title: "Arabic & English Screens",
+          text: "Kiosk screens and badges can run in Arabic and English, depending on the software platform chosen.",
+        },
       ],
-      cta: { icon: "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-4-4\"/>", title: "See the check-in flow on your site", link: { text: "Book a reception walkthrough", href: "#quote", hideUrl: true } },
+      cta: {
+        icon: '<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>',
+        title: "See the check-in flow on your site",
+        link: {
+          text: "Book a reception walkthrough",
+          href: "#quote",
+          hideUrl: true,
+        },
+      },
     },
     {
       id: "industries",
@@ -127,42 +287,73 @@ export const visitorManagementSystem: ElvPage = {
         tag: "Industries we serve",
         heading: "Where Visitor\nManagement Fits",
         highlightLast: 2,
-        subhead: "Check-in rules, access rights and visitor records can be configured for different types of premises.",
+        subhead:
+          "Check-in rules, access rights and visitor records can be configured for different types of premises.",
       },
       items: [
         {
-          image: { src: `${IMG}/vms-ind-corporate-offices-headquarters.webp`, alt: "Visitors checking in on a tablet kiosk at a corporate office reception", width: 1000, height: 562 },
-          icon: "<rect x=\"4\" y=\"3\" width=\"16\" height=\"18\" rx=\"1\"/><path d=\"M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M10 21v-3h4v3\"/>",
+          image: {
+            src: `${IMG}/vms-ind-corporate-offices-headquarters.webp`,
+            alt: "Visitors checking in on a tablet kiosk at a corporate office reception",
+            width: 1000,
+            height: 562,
+          },
+          icon: '<rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M10 21v-3h4v3"/>',
           title: "Corporate Offices & Headquarters",
           text: "Guests, interview candidates and auditors check in quickly, and their hosts know they have arrived.",
         },
         {
-          image: { src: `${IMG}/vms-ind-multi-tenant-towers.webp`, alt: "Visitor scanning a QR pass at a lobby kiosk beside turnstiles", width: 1000, height: 563 },
-          icon: "<path d=\"M3 21h18M5 21V5h6v16M13 21V9h6v12M7.5 9h1M7.5 13h1M15.5 13h1M15.5 17h1\"/>",
+          image: {
+            src: `${IMG}/vms-ind-multi-tenant-towers.webp`,
+            alt: "Visitor scanning a QR pass at a lobby kiosk beside turnstiles",
+            width: 1000,
+            height: 563,
+          },
+          icon: '<path d="M3 21h18M5 21V5h6v16M13 21V9h6v12M7.5 9h1M7.5 13h1M15.5 13h1M15.5 17h1"/>',
           title: "Multi-Tenant Towers",
           text: "The building lobby registers each guest once, and every tenant sees only visitors coming to its floors.",
         },
         {
-          image: { src: `${IMG}/vms-ind-healthcare-facilities.webp`, alt: "Healthcare staff reviewing documents in a hospital corridor", width: 1000, height: 667 },
-          icon: "<rect x=\"4\" y=\"4\" width=\"16\" height=\"17\" rx=\"1\"/><path d=\"M12 8v6M9 11h6M10 21v-3h4v3\"/>",
+          image: {
+            src: `${IMG}/vms-ind-healthcare-facilities.webp`,
+            alt: "Healthcare staff reviewing documents in a hospital corridor",
+            width: 1000,
+            height: 667,
+          },
+          icon: '<rect x="4" y="4" width="16" height="17" rx="1"/><path d="M12 8v6M9 11h6M10 21v-3h4v3"/>',
           title: "Healthcare Facilities",
           text: "Visiting hours, contractor access and supplier deliveries each follow their own rules and time windows.",
         },
         {
-          image: { src: `${IMG}/vms-ind-schools-universities.webp`, alt: "Students studying together at a table with books", width: 1000, height: 563 },
-          icon: "<path d=\"M2 9l10-5 10 5-10 5z\"/><path d=\"M6 11v5c3 2 9 2 12 0v-5\"/>",
+          image: {
+            src: `${IMG}/vms-ind-schools-universities.webp`,
+            alt: "Students studying together at a table with books",
+            width: 1000,
+            height: 563,
+          },
+          icon: '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',
           title: "Schools & Universities",
           text: "Parents and visitors are checked against an authorized list before entering areas where students are present.",
         },
         {
-          image: { src: `${IMG}/vms-ind-industrial-sites-warehouses.webp`, alt: "Warehouse workers and managers inspecting stock on tall shelves", width: 1000, height: 667 },
-          icon: "<path d=\"M3 21V9l9-5 9 5v12\"/><path d=\"M7 21v-8h10v8M7 17h10\"/>",
+          image: {
+            src: `${IMG}/vms-ind-industrial-sites-warehouses.webp`,
+            alt: "Warehouse workers and managers inspecting stock on tall shelves",
+            width: 1000,
+            height: 667,
+          },
+          icon: '<path d="M3 21V9l9-5 9 5v12"/><path d="M7 21v-8h10v8M7 17h10"/>',
           title: "Industrial Sites & Warehouses",
           text: "Contractors complete safety inductions and show valid permits before their site pass activates.",
         },
         {
-          image: { src: `${IMG}/vms-ind-government-semi-government-offices.webp`, alt: "Two women greeting each other in a modern office atrium", width: 1000, height: 560 },
-          icon: "<path d=\"M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6z\"/>",
+          image: {
+            src: `${IMG}/vms-ind-government-semi-government-offices.webp`,
+            alt: "Two women greeting each other in a modern office atrium",
+            width: 1000,
+            height: 560,
+          },
+          icon: '<path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6z"/>',
           title: "Government & Semi-Government Offices",
           text: "Emirates ID scanning and exportable logs suit offices that must record every external visitor.",
         },
@@ -175,15 +366,34 @@ export const visitorManagementSystem: ElvPage = {
         tag: "How we deploy",
         heading: "From Reception Walkthrough\nto Go-Live",
         highlightLast: 2,
-        subhead: "We settle the process and the data rules before any kiosk or reader is ordered.",
+        subhead:
+          "We settle the process and the data rules before any kiosk or reader is ordered.",
       },
       items: [
-        { title: "Assess", text: "We survey the check-in area and record daily visitor numbers before choosing any hardware." },
-        { title: "Design", text: "We select the software, kiosk count and ID readers, and agree badge design, host rules and retention periods with you." },
-        { title: "Configure", text: "Engineers install the kiosks and readers, add hosts from Active Directory or your HR list, and set up NDAs and alerts." },
-        { title: "Integrate & Test", text: "We link visitor passes to access control, test check-in end to end, and run a trial day at reception." },
-        { title: "Handover", text: "Reception and admin teams get hands-on training, written procedures and admin access." },
-        { title: "Support", text: "AMC plans cover kiosk checks, printer servicing and reader faults once the system is live." },
+        {
+          title: "Assess",
+          text: "We survey the check-in area and record daily visitor numbers before choosing any hardware.",
+        },
+        {
+          title: "Design",
+          text: "We select the software, kiosk count and ID readers, and agree badge design, host rules and retention periods with you.",
+        },
+        {
+          title: "Configure",
+          text: "Engineers install the kiosks and readers, add hosts from Active Directory or your HR list, and set up NDAs and alerts.",
+        },
+        {
+          title: "Integrate & Test",
+          text: "We link visitor passes to access control, test check-in end to end, and run a trial day at reception.",
+        },
+        {
+          title: "Handover",
+          text: "Reception and admin teams get hands-on training, written procedures and admin access.",
+        },
+        {
+          title: "Support",
+          text: "AMC plans cover kiosk checks, printer servicing and reader faults once the system is live.",
+        },
       ],
     },
     {
@@ -193,14 +403,35 @@ export const visitorManagementSystem: ElvPage = {
         tag: "Why choose us",
         heading: "What GS IT Brings to\nYour Visitor Management Project",
         highlightLast: 4,
-        subhead: "Careful planning, testing and on-site support help your reception team adopt the new system with confidence.",
+        subhead:
+          "Careful planning, testing and on-site support help your reception team adopt the new system with confidence.",
       },
       items: [
-        { icon: "<path d=\"M12 3v18M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z\"/>", title: "Software Selected for Your Process", text: "We compare platforms against your visitor volume, sites and integrations before recommending one." },
-        { icon: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m8 12 3 3 5-6\"/>", title: "Integration Tested Before Go-Live", text: "Visitor passes are tested on your own turnstiles and lift readers before the new check-in system goes live." },
-        { icon: "<rect x=\"4\" y=\"10\" width=\"16\" height=\"11\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3M12 14v3\"/>", title: "Privacy Settings Agreed Up Front", text: "Retention periods, ID image storage and consent text are agreed with you before the first registration." },
-        { icon: "<rect x=\"9\" y=\"2.5\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"2\" y=\"16.5\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"16\" y=\"16.5\" width=\"6\" height=\"5\" rx=\"1\"/><path d=\"M12 7.5V12M5 16.5v-3h14v3\"/>", title: "Visitor & Access Control Specialists", text: "Security specialists configure visitor credentials for the readers and turnstiles already on your site." },
-        { icon: "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"/>", title: "On-Site Support at Go-Live", text: "Engineers assist your reception team on the first live morning and adjust the workflow where it is needed." },
+        {
+          icon: '<path d="M12 3v18M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/>',
+          title: "Software Selected for Your Process",
+          text: "We compare platforms against your visitor volume, sites and integrations before recommending one.",
+        },
+        {
+          icon: '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
+          title: "Integration Tested Before Go-Live",
+          text: "Visitor passes are tested on your own turnstiles and lift readers before the new check-in system goes live.",
+        },
+        {
+          icon: '<rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/>',
+          title: "Privacy Settings Agreed Up Front",
+          text: "Retention periods, ID image storage and consent text are agreed with you before the first registration.",
+        },
+        {
+          icon: '<rect x="9" y="2.5" width="6" height="5" rx="1"/><rect x="2" y="16.5" width="6" height="5" rx="1"/><rect x="16" y="16.5" width="6" height="5" rx="1"/><path d="M12 7.5V12M5 16.5v-3h14v3"/>',
+          title: "Visitor & Access Control Specialists",
+          text: "Security specialists configure visitor credentials for the readers and turnstiles already on your site.",
+        },
+        {
+          icon: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+          title: "On-Site Support at Go-Live",
+          text: "Engineers assist your reception team on the first live morning and adjust the workflow where it is needed.",
+        },
       ],
       highlight: {
         value: `${portfolioData.years}+`,
@@ -215,14 +446,73 @@ export const visitorManagementSystem: ElvPage = {
         tag: "Related services",
         heading: "More in\nAccess & Building Systems",
         highlightLast: 3,
-        subhead: "Explore other systems in our ELV and surveillance range for managing entry, staff attendance and customer queues.",
+        subhead:
+          "Explore other systems in our ELV and surveillance range for managing entry, staff attendance and customer queues.",
       },
       items: [
-        { kicker: KICKER, title: "Access Control", text: "Card, biometric and vehicle access for every entry point.", href: ROUTES.accessControl },
-        { kicker: KICKER, title: "Biometric Time & Attendance", text: "Fingerprint and face clock-in linked to payroll.", href: ROUTES.biometric },
-        { kicker: KICKER, title: "Intercom Systems", text: "Audio and video door entry for buildings and villas.", href: ROUTES.intercom },
-        { kicker: KICKER, title: "Queue Management", text: "Ticket kiosks, calling displays and wait-time reports.", href: ROUTES.queue },
+        {
+          kicker: KICKER,
+          title: "Access Control",
+          text: "Card, biometric and vehicle access for every entry point.",
+          href: ROUTES.accessControl,
+        },
+        {
+          kicker: KICKER,
+          title: "Biometric Time & Attendance",
+          text: "Fingerprint and face clock-in linked to payroll.",
+          href: ROUTES.biometric,
+        },
+        {
+          kicker: KICKER,
+          title: "Intercom Systems",
+          text: "Audio and video door entry for buildings and villas.",
+          href: ROUTES.intercom,
+        },
+        {
+          kicker: KICKER,
+          title: "Queue Management",
+          text: "Ticket kiosks, calling displays and wait-time reports.",
+          href: ROUTES.queue,
+        },
       ],
+    },
+    {
+      id: "quote",
+      type: "callback",
+      tag: "Get started",
+      image: `${IMG}/vms-hero.webp`,
+      imageRatio: 0.359,
+      tabletOverlay: true, // 768–1279px: the ticks run over the photo, so they need the tablet fade (as on queue management)
+      heading: "Switch to Visitor Management\nThat Speeds Up Check-In",
+      highlightLast: 4,
+      text: "Tell us how many visitors, couriers and contractors arrive each day, and we’ll plan the check-in flow with you.",
+      ticks: [
+        "Reception walkthrough before any quote",
+        "Software matched to your visitor volume",
+        "Tested with your access control",
+        "AMC support after handover",
+      ],
+      // Hidden: the form beside this section is the only action
+      // buttons: [
+      //   { text: "Book a Site Survey", href: "#quote" },
+      //   { text: "See How We Deploy", href: "#ac-steps" },
+      // ],
+      form: {
+        title: "Request a Call Back",
+        subtitle:
+          "Share a few details about your reception, and an engineer will plan your walkthrough.",
+        submitText: "Submit request",
+        fields: callbackFields([
+          "Visitor check-in kiosks",
+          "Emirates ID & passport scanning",
+          "Visitor pre-registration",
+          "Contractor management",
+          "Access control integration",
+          "Multi-site rollout",
+          "Visitor management AMC",
+          "Other",
+        ]),
+      },
     },
     {
       id: "faq",
@@ -236,45 +526,64 @@ export const visitorManagementSystem: ElvPage = {
       items: [
         {
           question: "How much does a visitor management system cost in Dubai?",
-          answer: "Software licensing, the number of reception points and the integrations needed have the greatest effect on visitor management system cost in Dubai. Cloud platforms are usually licensed per site or per host each year, while on-premises software is often a one-time license. Emirates ID readers, badge printers and kiosk enclosures add hardware cost at each check-in point. GS IT quotes after a reception walkthrough, once visitor volume and integrations are clear.",
+          answer:
+            "Software licensing, the number of reception points and the integrations needed have the greatest effect on visitor management system cost in Dubai. Cloud platforms are usually licensed per site or per host each year, while on-premises software is often a one-time license. Emirates ID readers, badge printers and kiosk enclosures add hardware cost at each check-in point. GS IT quotes after a reception walkthrough, once visitor volume and integrations are clear.",
         },
         {
-          question: "How long does it take to set up a visitor management system?",
-          answer: "The timeline for a single-site visitor management setup is shaped by kiosk lead times and integrations, and we confirm it when the design is approved. Access control integration and Active Directory sync add testing time. Multi-site rollouts usually go live one branch at a time.",
+          question:
+            "How long does it take to set up a visitor management system?",
+          answer:
+            "The timeline for a single-site visitor management setup is shaped by kiosk lead times and integrations, and we confirm it when the design is approved. Access control integration and Active Directory sync add testing time. Multi-site rollouts usually go live one branch at a time.",
         },
         {
           question: "Can a visitor management system read Emirates ID?",
-          answer: "Yes, a visitor management system can read the Emirates ID chip through a connected card reader and fill in the visitor’s name and ID number automatically. Passports and other IDs are read with a document scanner that captures the photo page. Supported ID types depend on the software and reader model, so we test them with sample IDs during design.",
+          answer:
+            "Yes, a visitor management system can read the Emirates ID chip through a connected card reader and fill in the visitor’s name and ID number automatically. Passports and other IDs are read with a document scanner that captures the photo page. Supported ID types depend on the software and reader model, so we test them with sample IDs during design.",
         },
         {
-          question: "Is collecting visitor ID data allowed under UAE data protection law?",
-          answer: "Yes, provided there is a lawful basis for collecting visitor data and it is handled as the law requires. UAE Federal Decree-Law No. 45 of 2021 governs personal data processing in general, while DIFC and ADGM have their own data protection laws. We configure consent text, retention periods and access to ID images to match your policy. Your legal team should approve that policy before go-live.",
+          question:
+            "Is collecting visitor ID data allowed under UAE data protection law?",
+          answer:
+            "Yes, provided there is a lawful basis for collecting visitor data and it is handled as the law requires. UAE Federal Decree-Law No. 45 of 2021 governs personal data processing in general, while DIFC and ADGM have their own data protection laws. We configure consent text, retention periods and access to ID images to match your policy. Your legal team should approve that policy before go-live.",
         },
         {
           question: "Does a visitor management system replace reception staff?",
-          answer: "No, a visitor management system replaces the paper logbook, not your reception or security staff. Staff still greet guests, handle exceptions such as forgotten IDs, and escort visitors into restricted areas. What changes is that every check-in is recorded, timestamped and searchable.",
+          answer:
+            "No, a visitor management system replaces the paper logbook, not your reception or security staff. Staff still greet guests, handle exceptions such as forgotten IDs, and escort visitors into restricted areas. What changes is that every check-in is recorded, timestamped and searchable.",
         },
         {
           question: "Can visitor passes open our turnstiles and doors?",
-          answer: "Yes, visitor passes can open turnstiles, doors and lift floors when the visitor management software integrates with your access control platform. The pass is usually a QR code or a temporary card, limited to the areas and hours the host approved. We check that a supported integration exists for your access control systems brand before recommending software.",
-          links: [{ text: "access control systems", href: ROUTES.accessControl }],
+          answer:
+            "Yes, visitor passes can open turnstiles, doors and lift floors when the visitor management software integrates with your access control platform. The pass is usually a QR code or a temporary card, limited to the areas and hours the host approved. We check that a supported integration exists for your access control systems brand before recommending software.",
+          links: [
+            { text: "access control systems", href: ROUTES.accessControl },
+          ],
         },
         {
-          question: "Cloud or on-premises visitor management: which suits my business?",
-          answer: "Cloud visitor management suits businesses with several branches and a small IT team, because the provider handles updates and backups. On-premises suits sites that must keep visitor data on their own servers, such as some regulated entities. If you choose cloud and need data to stay in the UAE, we check the provider’s hosting region before you sign.",
+          question:
+            "Cloud or on-premises visitor management: which suits my business?",
+          answer:
+            "Cloud visitor management suits businesses with several branches and a small IT team, because the provider handles updates and backups. On-premises suits sites that must keep visitor data on their own servers, such as some regulated entities. If you choose cloud and need data to stay in the UAE, we check the provider’s hosting region before you sign.",
         },
         {
-          question: "Can we reuse our existing tablets, printers or ID readers?",
-          answer: "Most existing tablets can run kiosk software if they support the vendor’s app and a current operating system version. Badge printers and ID readers need to be on the software’s supported hardware list, which we check model by model. Consumer tablets usually need a lockable stand or enclosure to work as unattended kiosks.",
+          question:
+            "Can we reuse our existing tablets, printers or ID readers?",
+          answer:
+            "Most existing tablets can run kiosk software if they support the vendor’s app and a current operating system version. Badge printers and ID readers need to be on the software’s supported hardware list, which we check model by model. Consumer tablets usually need a lockable stand or enclosure to work as unattended kiosks.",
         },
         {
           question: "Does SIRA require a visitor management system in Dubai?",
-          answer: "SIRA does not require a visitor management system at every site in Dubai. What you need is determined by the type of premises and its security plan. GS IT reviews both during design to confirm whether visitor registration and access management are needed for your site.",
+          answer:
+            "SIRA does not require a visitor management system at every site in Dubai. What you need is determined by the type of premises and its security plan. GS IT reviews both during design to confirm whether visitor registration and access management are needed for your site.",
         },
         {
-          question: "Do you support the visitor management system after installation?",
-          answer: "Yes, GS IT supports visitor management systems through an Annual Maintenance Contract (AMC). It covers on-premises software updates, kiosk and printer servicing, ID reader faults, and changes such as new hosts or badge designs. Updates and subscription renewals for cloud software are handled by the vendor. AMC clients receive a remote response within 0–10 minutes, while on-site response times follow the priority level set in the contract.",
-          links: [{ text: "Annual Maintenance Contract (AMC)", href: ROUTES.itAmc }],
+          question:
+            "Do you support the visitor management system after installation?",
+          answer:
+            "Yes, GS IT supports visitor management systems through an Annual Maintenance Contract (AMC). It covers on-premises software updates, kiosk and printer servicing, ID reader faults, and changes such as new hosts or badge designs. Updates and subscription renewals for cloud software are handled by the vendor. AMC clients receive a remote response within 0–10 minutes, while on-site response times follow the priority level set in the contract.",
+          links: [
+            { text: "Annual Maintenance Contract (AMC)", href: ROUTES.itAmc },
+          ],
         },
       ],
     },

@@ -14,10 +14,10 @@ export const zenoffice32: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "ZenOffice32" }],
     gallery: [
-      { src: "/assets/images/yealink/headsets/zenoffice32/gallery-1.webp", alt: "Yealink ZenOffice32, image 1" },
-      { src: "/assets/images/yealink/headsets/zenoffice32/gallery-2.webp", alt: "Yealink ZenOffice32, image 2" },
-      { src: "/assets/images/yealink/headsets/zenoffice32/gallery-3.webp", alt: "Yealink ZenOffice32, image 3" },
-      { src: "/assets/images/yealink/headsets/zenoffice32/gallery-4.webp", alt: "Yealink ZenOffice32, image 4" },
+      { src: "/assets/images/yealink/headsets/zenoffice32/gallery-1.webp", alt: "Yealink ZenOffice32 Bluetooth headset" },
+      { src: "/assets/images/yealink/headsets/zenoffice32/gallery-2.webp", alt: "Yealink ZenOffice32 Bluetooth headset, view 2" },
+      { src: "/assets/images/yealink/headsets/zenoffice32/gallery-3.webp", alt: "Yealink ZenOffice32 Bluetooth headset, view 3" },
+      { src: "/assets/images/yealink/headsets/zenoffice32/gallery-4.webp", alt: "Yealink ZenOffice32 Bluetooth headset, view 4" },
     ],
     tag: "Bluetooth headset",
     heading: "Yealink ZenOffice32\n Bluetooth headset for large rollouts",

@@ -32,8 +32,8 @@ function Field({ f, preset, errors, onChange }: {
 }) {
   const id = `popup-${f.name}`;
   const mappedField = contactFieldForName(f.name);
-  const required = mappedField !== "company" && f.required;
-  const errorField = mappedField && mappedField !== "company" ? mappedField : null;
+  const required = mappedField === "company" || f.required; // Company is compulsory on every form
+  const errorField = mappedField;
   const errorId = `${id}-error`;
   return (
     <div className={`relative ${f.half ? "" : "sm:col-span-2"}`}>

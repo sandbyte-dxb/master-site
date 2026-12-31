@@ -6,7 +6,7 @@ export const tapIp: LogitechProductData = {
   slug: "logitech-tap-ip",
   seo: {
     title: "Logitech Tap IP Dubai | Meeting Room Touch Controller | GS IT",
-    description: "A network-connected touch controller with PoE connectivity for starting and managing video meetings in Logitech room solutions.",
+    description: "Logitech Tap IP in Dubai from GS IT. A network-connected touch controller with PoE for starting and managing meetings in Logitech rooms.",
   },
   name: "Logitech Tap IP",
   sku: "Graphite 952-000085, White 952-000088",

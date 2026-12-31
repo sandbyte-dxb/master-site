@@ -76,7 +76,7 @@ export const oceanprotectXSeries: LogitechProductData = {
       { icon: stIcons.segments, title: "Immutable copies", description: "WORM and air gap keep backups out of reach." },
       { icon: stIcons.chart, title: "Data reduction", description: "Up to 72:1 cuts the capacity you buy." },
       { icon: stIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: stIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -154,7 +154,7 @@ export const oceanprotectXSeries: LogitechProductData = {
       { question: "Who is the OceanProtect X series for?", answer: "Businesses that need fast recovery and ransomware-safe backup copies for their core systems. We confirm the model after reviewing your capacity, workloads and growth." },
       { question: "Is the OceanProtect X series a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing storage?", answer: "Yes, from Huawei or another brand. We plan the migration around your applications, move the data and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanProtect X series, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the OceanProtect X series, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
       { question: "Does it work with our backup software?", answer: "OceanProtect works with common enterprise backup software over NFS, SMB, FC and iSCSI. We confirm compatibility with your software and version before you order." },
     ],
   },

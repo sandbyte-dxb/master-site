@@ -8,16 +8,16 @@ import { contactData } from "@/app/components/common/data";
 const categories: Record<string, string[]> = {
   "Video conferencing": [
     "MeetingBar A10", "MeetingBar A25", "MeetingBar A30", "MeetingBar A40", "MeetingBar A50",
-    "MVC340", "MVC S40", "MVC S50", "MVC S60", "MVC640", "MVC860", "MVC S80", "MVC940", "MVC S90", "MVC S98",
-    "MCore Teams Room Kit", "ZVC860", "ZVC S90", "SmartVision 40", "SmartVision 60", "SmartVision 80",
-    "UVC30-Room", "UVC30 + CP900 kit", "UVC34", "UVC40 E2", "UVC85-BYOD", "UVC86",
+    "MVC S40", "MVC S50", "MVC S60", "MVC S80", "MVC S90",
+    "SmartVision 40", "SmartVision 60", "SmartVision 80",
+    "UVC34", "UVC40 E2", "UVC85-BYOD", "UVC86",
     "MeetingBoard Pro", "MeetingBoard C BYOD", "DeskVision A24",
   ],
   "Touch consoles": ["CTP25", "MTouch Plus", "MTouch Plus-EXT", "MTouch Plus-MB", "CT200", "CT300"],
   "Wireless presentation": ["RoomCast E2", "WPP30", "PA20", "MB-Remote"],
   "Room scheduling": ["RoomPanel E2", "RoomPanel Plus E2", "RoomSensor", "RoomSensor Pro"],
   Headsets: ["BH78", "BH74", "BH70", "BH71", "ZenOffice32", "WH64 Workstation", "WH68 Workstation", "UH42", "UH44", "UH46", "YHS36 E2"],
-  Speakerphones: ["SP96", "SP92", "CP900", "CP700"],
+  Speakerphones: ["SP96", "SP92", "CP700"],
   "IP phones": [
     "SIP-T88V Pro", "SIP-T88W Pro", "SIP-T88W", "SIP-T87W", "SIP-T85W", "SIP-T77U", "SIP-T74W", "SIP-T74U",
     "SIP-T73W", "SIP-T73U", "SIP-T31W", "W79P Pro", "W59R Pro",

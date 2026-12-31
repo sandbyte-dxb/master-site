@@ -195,8 +195,8 @@
       },
       {
         "icon": "<path d=\"M3 6h18M3 12h12M3 18h6\"/><path d=\"m17 15 3 3-3 3\"/>",
-        "title": "Neighbour Awareness",
-        "description": "Neighbour reports (802.11k) and transition requests (802.11v) inform roaming choices."
+        "title": "Neighbor Awareness",
+        "description": "Neighbor reports (802.11k) and transition requests (802.11v) inform roaming choices."
       },
       {
         "icon": "<path d=\"M3 18c3-8 6-8 9 0s6 8 9 0\" /><path d=\"M3 10c3-5 6-5 9 0s6 5 9 0\" opacity=\".55\"/>",

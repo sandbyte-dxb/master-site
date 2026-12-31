@@ -7,7 +7,7 @@ const IMG = "/assets/images/yeastar/products/o2-module";
 export const o2Module: YeastarProductData = {
   slug: "o2-module",
   seo: {
-    title: "Yeastar O2 Module | GS IT",
+    title: "Yeastar O2 Module | FXO Module in Dubai | GS IT",
     description:
       "Yeastar O2 Module with two FXO ports for analog PSTN lines on supported Yeastar P-Series and S-Series phone systems. Supplied and installed by GS IT.",
   },

@@ -212,8 +212,9 @@ export default function DemoForm({ data }: { data: DemoFormData }) {
                   className={fieldCls}
                 />
               </Field>
-              <Field id="company" label="Company" required={false}>
-                <input id="company" name="company" type="text" autoComplete="organization" className={fieldCls} />
+              <Field id="company" label="Company">
+                <input id="company" name="company" type="text" required aria-invalid={Boolean(fieldErrors.company)} aria-describedby="company-error" onChange={() => setFieldErrors((current) => ({ ...current, company: undefined }))} autoComplete="organization" className={fieldCls} />
+                <FieldError id="company-error" message={fieldErrors.company} floating />
               </Field>
               <Field id="email" label="Work email">
                 <input

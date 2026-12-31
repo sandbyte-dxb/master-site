@@ -194,7 +194,7 @@ export const fortiedr: LogitechProductData = {
       },
       {
         question: "Do you deploy and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We deploy in monitor mode first, tune policies, then enforce, and support FortiEDR after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We deploy in monitor mode first, tune policies, then enforce, and support FortiEDR after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
       },
     ],
   },

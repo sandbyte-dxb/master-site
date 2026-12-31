@@ -319,7 +319,7 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
         { value: `${portfolioData.employees}+`, text: "Experts across all domains, including cloud, networking and cybersecurity." },
         { value: `${portfolioFormatted.clients}+`, text: "Public and private sector clients supported across the Emirates." },
         { value: "98%", text: "Client retention, as businesses rely on GS IT for their changing needs." },
-        { value: "0–10 min", text: "Remote response on all priorities for managed hosting clients." },
+        { value: "0–10 min", text: "Remote response on all priorities for clients under an AMC." },
       ],
       aside: {
         title: "One Contact for Hosting & IT",

@@ -6,7 +6,7 @@ export const mvcS80MicrosoftTeamsSystem: YealinkProductData = {
   slug: "yealink-mvc-s80-microsoft-teams-system",
   seo: {
     title: "Yealink MVC S80 Microsoft Teams Rooms System Dubai | GS IT",
-    description: "Large conference rooms get full Teams Rooms coverage from the quad-lens SmartVision 80, with 20× optical zoom and AI presenter tracking.",
+    description: "Yealink MVC S80 Microsoft Teams Rooms system in Dubai from GS IT, with the quad-lens SmartVision 80, 20× optical zoom and presenter tracking.",
   },
   name: "Yealink MVC S80",
   sku: "MVC S80-C5U",
@@ -15,11 +15,11 @@ export const mvcS80MicrosoftTeamsSystem: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MVC S80" }],
     gallery: [
-      { src: "/assets/images/yealink/mvc-s80.png", alt: "Yealink MVC S80, image 1" },
-      { src: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/gallery-4.png", alt: "Yealink MVC S80, image 2" },
-      { src: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/gallery-3.png", alt: "Yealink MVC S80, image 3" },
-      { src: "/assets/images/yealink/products/yealink-mvc-s80-microsoft-teams-system/gallery-4.png", alt: "Yealink MVC S80, image 4" },
-      { src: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/gallery-2.png", alt: "Yealink MVC S80, image 5" },
+      { src: "/assets/images/yealink/mvc-s80.png", alt: "Yealink MVC S80 Microsoft Teams Rooms on Windows" },
+      { src: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/gallery-4.png", alt: "Yealink MVC S80 Microsoft Teams Rooms on Windows, view 2" },
+      { src: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/gallery-3.png", alt: "Yealink MVC S80 Microsoft Teams Rooms on Windows, view 3" },
+      { src: "/assets/images/yealink/products/yealink-mvc-s80-microsoft-teams-system/gallery-4.png", alt: "Yealink MVC S80 Microsoft Teams Rooms on Windows, view 4" },
+      { src: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/gallery-2.png", alt: "Yealink MVC S80 Microsoft Teams Rooms on Windows, view 5" },
     ],
     tag: "Microsoft Teams Rooms on Windows",
     heading: "Yealink MVC S80\n Teams Rooms system for large rooms",

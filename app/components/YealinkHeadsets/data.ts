@@ -37,7 +37,7 @@ export const waysData = {
   tag: "Choose by how you work",
   heading: "Which Yealink Device\n Fits the Job",
   highlightLast: 3,
-  subhead: "Fifteen devices cover three ways of working: on the move, at a fixed desk and in small meeting rooms.",
+  subhead: "Fourteen devices cover three ways of working: on the move, at a fixed desk and in small meeting rooms.",
   data: [
     {
       kicker: "On the move and hybrid",
@@ -57,7 +57,7 @@ export const waysData = {
     {
       kicker: "Small meetings and huddles",
       title: "Speakerphones",
-      text: "SP96, SP92, CP900 and CP700 turn a laptop or phone into a hands-free conference unit.",
+      text: "SP96, SP92 and CP700 turn a laptop or phone into a hands-free conference unit.",
       points: ["Up to 5 m pickup (SP96)", "Daisy chain two SP96 units", "USB and Bluetooth on every model"],
       link: { text: "View the SP96 →", href: `${SPEAKERPHONE_STORE}/sp96` },
     },
@@ -156,7 +156,7 @@ export const faqHeaderData = {
     },
     {
       question: "Which speakerphone fits a small meeting room?",
-      answer: "The SP96: six microphones pick up voices up to 5 m away, and a second unit can be linked wirelessly for a longer table. For one or two people, the SP92, CP900 or CP700 is enough.",
+      answer: "The SP96: six microphones pick up voices up to 5 m away, and a second unit can be linked wirelessly for a longer table. For one or two people, the SP92 or CP700 is enough.",
     },
     {
       question: "Can we try them before we buy?",

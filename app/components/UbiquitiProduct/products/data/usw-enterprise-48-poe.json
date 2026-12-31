@@ -68,10 +68,10 @@
     "tag": "Front & Rear Panels",
     "heading": "Multi-Gig PoE+ Ports\n Beside 10G SFP+ Uplinks",
     "highlightLast": 4,
-    "subhead": "All 48 access ports deliver PoE+ at 2.5 GbE. Four SFP+ ports next to them handle the fibre uplinks.",
+    "subhead": "All 48 access ports deliver PoE+ at 2.5 GbE. Four SFP+ ports next to them handle the fiber uplinks.",
     "image": {
       "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-enterprise-48-poe-diagram-of-the-enterprise-48-poe-front-and-rear-with-labelled-port-gro.webp",
-      "alt": "Diagram of the Enterprise 48 PoE front and rear with labelled port groups and power inputs",
+      "alt": "Diagram of the Enterprise 48 PoE front and rear with labeled port groups and power inputs",
       "width": 1400,
       "height": 892
     },
@@ -84,7 +84,7 @@
       {
         "icon": "<path d=\"M12 19V5M6 11l6-6 6 6\"/>",
         "title": "4 × 10G SFP+",
-        "text": "These four SFP+ ports take 10G or 1G fibre modules."
+        "text": "These four SFP+ ports take 10G or 1G fiber modules."
       },
       {
         "icon": "<rect x=\"6\" y=\"3\" width=\"12\" height=\"18\" rx=\"2.5\"/><path d=\"M10 17h4\"/>",
@@ -176,7 +176,7 @@
       {
         "icon": "<path d=\"M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/>",
         "title": "Monitoring Tools",
-        "description": "Port mirroring sends copies of traffic to an analyser. LLDP-MED and voice VLAN support help with IP phone deployments."
+        "description": "Port mirroring sends copies of traffic to an analyzer. LLDP-MED and voice VLAN support help with IP phone deployments."
       }
     ]
   },
@@ -563,7 +563,7 @@
     "items": [
       {
         "question": "Who is the Enterprise 48 PoE suited to?",
-        "answer": "It suits organisations that need many PoE+ devices on 2.5 GbE links in a single rack unit, with four 10G uplinks to the rest of the network."
+        "answer": "It suits organizations that need many PoE+ devices on 2.5 GbE links in a single rack unit, with four 10G uplinks to the rest of the network."
       },
       {
         "question": "How much PoE can it deliver?",
@@ -591,7 +591,7 @@
       },
       {
         "question": "Is an AMC available from GS IT?",
-        "answer": "An optional AMC is available, covering firmware upkeep, help with user questions and fault fixes, with a 10-minute remote response when a problem is critical."
+        "answer": "An optional AMC is available, covering firmware upkeep, help with user questions and fault fixes, with a 0–10 minute remote response on all priorities."
       }
     ]
   },

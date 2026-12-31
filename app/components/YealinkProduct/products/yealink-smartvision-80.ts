@@ -6,7 +6,7 @@ export const smartvision80: YealinkProductData = {
   slug: "yealink-smartvision-80",
   seo: {
     title: "Yealink SmartVision 80 Dubai | 4-Lens PTZ Camera | GS IT",
-    description: "A four-lens AI camera with PTZ tracking for large rooms, with 20× optical zoom, adaptive framing and automatic lens covers.",
+    description: "Yealink SmartVision 80 in Dubai from GS IT. A four-lens AI camera with PTZ tracking and 20× optical zoom for large meeting rooms.",
   },
   name: "Yealink SmartVision 80",
   image: "/assets/images/yealink/smartvision-80.png",
@@ -14,9 +14,9 @@ export const smartvision80: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "SmartVision 80" }],
     gallery: [
-      { src: "/assets/images/yealink/smartvision-80.png", alt: "Yealink SmartVision 80, image 1" },
-      { src: "/assets/images/yealink/products/yealink-smartvision-80/gallery-2.png", alt: "Yealink SmartVision 80, image 2" },
-      { src: "/assets/images/yealink/products/yealink-smartvision-80/gallery-3.png", alt: "Yealink SmartVision 80, image 3" },
+      { src: "/assets/images/yealink/smartvision-80.png", alt: "Yealink SmartVision 80 Premium intelligent PTZ camera" },
+      { src: "/assets/images/yealink/products/yealink-smartvision-80/gallery-2.png", alt: "Yealink SmartVision 80 Premium intelligent PTZ camera, view 2" },
+      { src: "/assets/images/yealink/products/yealink-smartvision-80/gallery-3.png", alt: "Yealink SmartVision 80 Premium intelligent PTZ camera, view 3" },
     ],
     tag: "Premium intelligent PTZ camera",
     heading: "Yealink SmartVision 80\n premium intelligent PTZ camera",

@@ -8,9 +8,9 @@ const DATASHEET = { text: "Download datasheet (PDF)", href: "/assets/datasheets/
 export const p550: YeastarProductData = {
   slug: "p550",
   seo: {
-    title: "Yeastar P550 | GS IT",
+    title: "Yeastar P550 IP PBX in Dubai | 50 Users | GS IT",
     description:
-      "Yeastar P550 IP PBX appliance for 50 users and 25 concurrent calls, with Linkus UC Clients, telephony module ports and Standard Plan features. Supplied and installed by GS IT.",
+      "Yeastar P550 IP PBX for 50 users and 25 concurrent calls, with Linkus UC Clients and telephony module ports. Supplied and installed in Dubai by GS IT.",
   },
   name: "Yeastar P550",
   image: `${IMG}/front.webp`,
@@ -92,7 +92,7 @@ export const p550: YeastarProductData = {
   },
   panelData: {
     tag: "Interfaces",
-    heading: "Clearly labelled\n front and rear connections",
+    heading: "Clearly labeled\n front and rear connections",
     highlightLast: 4,
     subhead:
       "Network, storage and telephony connections are on the front panel. Power, grounding and antenna connections are on the rear.",

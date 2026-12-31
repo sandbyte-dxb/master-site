@@ -6,7 +6,7 @@ export const uvc34: YealinkProductData = {
   slug: "yealink-uvc34",
   seo: {
     title: "Yealink UVC34 USB Video Bar Dubai | GS IT",
-    description: "A compact USB video bar for small and huddle rooms, with a 4K 120° camera, an 8-mic array and an electric lens cap for privacy.",
+    description: "Yealink UVC34 in Dubai from GS IT. A compact USB video bar with a 4K 120° camera, 8-mic array and electric lens cap for huddle rooms.",
   },
   name: "Yealink UVC34",
   image: "/assets/images/yealink/uvc34.png",
@@ -14,9 +14,9 @@ export const uvc34: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "UVC34" }],
     gallery: [
-      { src: "/assets/images/yealink/uvc34.png", alt: "Yealink UVC34, image 1" },
-      { src: "/assets/images/yealink/products/yealink-uvc34/gallery-2.png", alt: "Yealink UVC34, image 2" },
-      { src: "/assets/images/yealink/products/yealink-uvc34/gallery-3.png", alt: "Yealink UVC34, image 3" },
+      { src: "/assets/images/yealink/uvc34.png", alt: "Yealink UVC34 All-in-one USB video bar" },
+      { src: "/assets/images/yealink/products/yealink-uvc34/gallery-2.png", alt: "Yealink UVC34 All-in-one USB video bar, view 2" },
+      { src: "/assets/images/yealink/products/yealink-uvc34/gallery-3.png", alt: "Yealink UVC34 All-in-one USB video bar, view 3" },
     ],
     tag: "All-in-one USB video bar",
     heading: "Yealink UVC34\n USB video bar for huddle rooms",

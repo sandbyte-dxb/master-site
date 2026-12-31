@@ -17,10 +17,10 @@ export const sp92: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "SP92" }],
     gallery: [
-      { src: `${IMG}/gallery-1.webp`, alt: "Yealink SP92, image 1" },
-      { src: `${IMG}/gallery-2.webp`, alt: "Yealink SP92, image 2" },
-      { src: `${IMG}/gallery-3.webp`, alt: "Yealink SP92, image 3" },
-      { src: `${IMG}/gallery-4.webp`, alt: "Yealink SP92, image 4" },
+      { src: `${IMG}/gallery-1.webp`, alt: "Yealink SP92 Bluetooth speakerphone" },
+      { src: `${IMG}/gallery-2.webp`, alt: "Yealink SP92 Bluetooth speakerphone, view 2" },
+      { src: `${IMG}/gallery-3.webp`, alt: "Yealink SP92 Bluetooth speakerphone, view 3" },
+      { src: `${IMG}/gallery-4.webp`, alt: "Yealink SP92 Bluetooth speakerphone, view 4" },
     ],
     tag: "Bluetooth speakerphone",
     heading: "Yealink SP92\n Portable speakerphone for desks and huddles",
@@ -144,7 +144,7 @@ export const sp92: YealinkProductData = {
     faqData: [
       {
         question: "Who is the SP92 for?",
-        answer: "One person or a small group taking calls from a laptop or phone, at the desk, in a huddle room or while travelling. Its pickup range is up to 4 m.",
+        answer: "One person or a small group taking calls from a laptop or phone, at the desk, in a huddle room or while traveling. Its pickup range is up to 4 m.",
       },
       {
         question: "What is the battery life of the SP92?",
@@ -172,7 +172,6 @@ export const sp92: YealinkProductData = {
     subhead: "Other headsets and speakerphones in the Yealink range.",
     linkLabel: "View product",
     items: [
-      { title: "CP900", image: "/assets/images/yealink/speakerphones/cp900/gallery-1.webp", href: "/store/yealink/speakerphone/cp900" },
       { title: "SP96", image: "/assets/images/yealink/speakerphones/sp96/gallery-1.webp", href: "/store/yealink/speakerphone/sp96" },
       { title: "CP700", image: "/assets/images/yealink/speakerphones/cp700/gallery-1.webp", href: "/store/yealink/speakerphone/cp700" },
       { title: "YHS36 E2", image: "/assets/images/yealink/headsets/yhs36-e2/gallery-1.webp", href: "/store/yealink/headset/yhs36-e2" },

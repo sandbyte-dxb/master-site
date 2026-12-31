@@ -6,7 +6,7 @@ export const mvcs40: YealinkProductData = {
   slug: "yealink-mvcs40",
   seo: {
     title: "Buy Yealink MVC S40 Microsoft Teams Rooms System in Dubai | GS IT",
-    description: "This Microsoft Teams Rooms system centers on the SmartVision 40 camera bar, with dual 48 MP cameras and 6 m voice pickup.",
+    description: "Yealink MVC S40 Microsoft Teams Rooms system in Dubai from GS IT, with the SmartVision 40 camera bar for small to medium rooms.",
   },
   name: "Yealink MVC S40",
   sku: "MVC S40-C4-000",
@@ -15,11 +15,11 @@ export const mvcs40: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MVC S40" }],
     gallery: [
-      { src: "/assets/images/yealink/mvc-s40.jpg", alt: "Yealink MVC S40, image 1" },
-      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-2.png", alt: "Yealink MVC S40, image 2" },
-      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-3.png", alt: "Yealink MVC S40, image 3" },
-      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-4.png", alt: "Yealink MVC S40, image 4" },
-      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-5.png", alt: "Yealink MVC S40, image 5" },
+      { src: "/assets/images/yealink/mvc-s40.jpg", alt: "Yealink MVC S40 Microsoft Teams Rooms on Windows" },
+      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-2.png", alt: "Yealink MVC S40 Microsoft Teams Rooms on Windows, view 2" },
+      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-3.png", alt: "Yealink MVC S40 Microsoft Teams Rooms on Windows, view 3" },
+      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-4.png", alt: "Yealink MVC S40 Microsoft Teams Rooms on Windows, view 4" },
+      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-5.png", alt: "Yealink MVC S40 Microsoft Teams Rooms on Windows, view 5" },
     ],
     tag: "Microsoft Teams Rooms on Windows",
     heading: "Yealink MVC S40\n Teams Rooms system for small to medium rooms",

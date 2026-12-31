@@ -208,7 +208,7 @@ export const faqHeaderData = {
     { question: "Do we need a wireless controller?", answer: "Not always. Small sites can control access points from a NetEngine router or from iMaster NCE-Campus. Larger buildings and campuses with many access points usually get a dedicated AirEngine access controller." },
     { question: "What is the difference between the USG6500F and the USG6500G?", answer: "Both are branch and small-business firewalls. The G series launched in 2026 on new hardware, and its desktop models combine firewall, router and switch, with 5G and PoE options. The F series stays in Huawei's current range and suits rack-mounted and desktop deployments." },
     { question: "Can you replace our existing network?", answer: "Yes. We survey your current network, map every port, VLAN and firewall rule to the new equipment, then cut over outside working hours so your team is not disrupted." },
-    { question: "Do you install and support Huawei networking?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure the network, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+    { question: "Do you install and support Huawei networking?", answer: "Yes. GS IT is a Huawei partner in Dubai. We design, install and configure the network, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
   ],
 };
 

@@ -8,7 +8,7 @@ const DATASHEET = "https://support.yealink.com/document-detail/51e856f79d05413ba
 export const roompanelPlusE2: YealinkProductData = {
   slug: "yealink-roompanel-plus-e2",
   seo: {
-    title: "Yealink RoomPanel Plus E2 Room Booking Panel Dubai | 10.1-inch | GS IT",
+    title: "Yealink RoomPanel Plus E2 | Booking Panel in Dubai | GS IT",
     description: "Yealink RoomPanel Plus E2 in Dubai from GS IT. A 10.1-inch room booking panel with RGB LED bars, NFC/RFID and a gateway for room sensors.",
   },
   name: "Yealink RoomPanel Plus E2",
@@ -17,7 +17,7 @@ export const roompanelPlusE2: YealinkProductData = {
   phoneListing: { disable: false, order: 20, series: "panel", features: ["poe", "gateway"], tag: "Android 13", text: "10.1-inch booking panel with LED bars, NFC/RFID, mullion mounting and a built-in sensor gateway.", pills: ["10.1-inch", "Gateway"], bestFor: "large rooms and glass walls" },
   heroData: {
     crumbs: [...roomSchedulingCrumbs, { label: "RoomPanel Plus E2" }],
-    gallery: [1, 2, 3, 4].map((n) => ({ src: `${IMG}/gallery-${n}.webp`, alt: `Yealink RoomPanel Plus E2, image ${n}` })),
+    gallery: [1, 2, 3, 4].map((n) => ({ src: `${IMG}/gallery-${n}.webp`, alt: n === 1 ? "Yealink RoomPanel Plus E2 Room booking panel" : `Yealink RoomPanel Plus E2 Room booking panel, view ${n}` })),
     tag: "Room booking panel",
     heading: "Yealink RoomPanel Plus E2\n 10.1-inch meeting room booking panel",
     highlightLast: 5,

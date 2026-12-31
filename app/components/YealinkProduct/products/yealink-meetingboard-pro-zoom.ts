@@ -6,7 +6,7 @@ export const meetingboardProZoom: YealinkProductData = {
   slug: "yealink-meetingboard-pro-zoom",
   seo: {
     title: "Yealink MeetingBoard Pro for Zoom Rooms Dubai | GS IT",
-    description: "A 4K interactive touch display with a built-in triple 50 MP camera, 16-mic array and speakers, running Zoom Rooms natively, with the Zoom whiteboard built in.",
+    description: "Yealink MeetingBoard Pro for Zoom Rooms in Dubai from GS IT. A 4K touch display with triple 50 MP camera, 16-mic array and Zoom whiteboard.",
   },
   name: "Yealink MeetingBoard Pro",
   image: "/assets/images/yealink/meetingboard-pro.png",
@@ -14,10 +14,10 @@ export const meetingboardProZoom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBoard Pro" }],
     gallery: [
-      { src: "/assets/images/yealink/meetingboard-pro.png", alt: "Yealink MeetingBoard Pro, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-2.png", alt: "Yealink MeetingBoard Pro, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-3.png", alt: "Yealink MeetingBoard Pro, image 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-4.png", alt: "Yealink MeetingBoard Pro, image 4" },
+      { src: "/assets/images/yealink/meetingboard-pro.png", alt: "Yealink MeetingBoard Pro Zoom Rooms appliance" },
+      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-2.png", alt: "Yealink MeetingBoard Pro Zoom Rooms appliance, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-3.png", alt: "Yealink MeetingBoard Pro Zoom Rooms appliance, view 3" },
+      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-4.png", alt: "Yealink MeetingBoard Pro Zoom Rooms appliance, view 4" },
     ],
     tag: "Zoom Rooms appliance",
     heading: "Yealink MeetingBoard Pro\n for Zoom Rooms",

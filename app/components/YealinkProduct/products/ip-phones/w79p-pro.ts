@@ -14,10 +14,10 @@ export const w79pPro: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "W79P Pro" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/w79p-pro/gallery-1.webp", alt: "Yealink W79P Pro, image 1" },
-      { src: "/assets/images/yealink/ip-phones/w79p-pro/gallery-2.webp", alt: "Yealink W79P Pro, image 2" },
-      { src: "/assets/images/yealink/ip-phones/w79p-pro/gallery-3.webp", alt: "Yealink W79P Pro, image 3" },
-      { src: "/assets/images/yealink/ip-phones/w79p-pro/gallery-4.webp", alt: "Yealink W79P Pro, image 4" },
+      { src: "/assets/images/yealink/ip-phones/w79p-pro/gallery-1.webp", alt: "Yealink W79P Pro Ruggedized DECT IP phone system" },
+      { src: "/assets/images/yealink/ip-phones/w79p-pro/gallery-2.webp", alt: "Yealink W79P Pro Ruggedized DECT IP phone system, view 2" },
+      { src: "/assets/images/yealink/ip-phones/w79p-pro/gallery-3.webp", alt: "Yealink W79P Pro Ruggedized DECT IP phone system, view 3" },
+      { src: "/assets/images/yealink/ip-phones/w79p-pro/gallery-4.webp", alt: "Yealink W79P Pro Ruggedized DECT IP phone system, view 4" },
     ],
     tag: "Ruggedized DECT IP phone system",
     heading: "Yealink W79P Pro\n Ruggedized DECT IP phone system",
@@ -195,7 +195,7 @@ export const w79pPro: YealinkProductData = {
             },
             { label: "Three LED indicators on W70B", value: "1 x Registration LED; 1 x Network Status LED; 1 x Power Indicator LED" },
             { label: "External Yealink AC adapter", value: "AC 100-240 V Input and DC 5 V/600 mA Output" },
-            { label: "Color", value: "Handset: Black;- Base: Classic Grey" },
+            { label: "Color", value: "Handset: Black;- Base: Classic Gray" },
             { label: "Handset size", value: "160 mm x 55.3 mm x 22 mm" },
             { label: "Base station size", value: "130 mm x 100 mm x 25.1 mm" },
             { label: "Operating humidity", value: "10-95%" },

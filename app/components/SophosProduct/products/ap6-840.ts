@@ -32,12 +32,12 @@ export const ap6_840: SophosProductData = {
       },
       {
         src: "/assets/images/sophos/products/sophos-ap6-840-front-view-with-labelled-led.webp",
-        alt: "Sophos AP6 840 front view with labelled LED",
+        alt: "Sophos AP6 840 front view with labeled LED",
         thumb: "/assets/images/sophos/thumbs/sophos-ap6-840-thumb-2.webp",
       },
       {
         src: "/assets/images/sophos/products/sophos-ap6-840-rear-view-with-labelled-ports.webp",
-        alt: "Sophos AP6 840 rear view with labelled ports",
+        alt: "Sophos AP6 840 rear view with labeled ports",
         thumb: "/assets/images/sophos/thumbs/sophos-ap6-840-thumb-3.webp",
       },
     ],

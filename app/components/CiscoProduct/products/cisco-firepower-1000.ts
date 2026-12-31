@@ -6,7 +6,8 @@ export const firewall1000: LogitechProductData = {
   slug: "cisco-firepower-1000",
   seo: {
     title: "Cisco Firepower 1000 Series Dubai | Small Business Firewall | GS IT",
-    description: "Next-generation firewalls for small businesses and branch offices, in desktop and 1U rack models.",
+    description:
+      "Cisco Firepower 1000 Series in Dubai from GS IT. Next-generation firewalls for small businesses and branches, in desktop and 1U rack models.",
   },
   name: "Cisco Firepower 1000 Series",
   sku: "firepower-1000",
@@ -252,7 +253,7 @@ export const firewall1000: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Cisco partner. We migrate your rules, install and configure the firewall outside working hours, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+        answer: "Yes. GS IT is a Cisco partner. We migrate your rules, install and configure the firewall outside working hours, and support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
       },
     ],
   },

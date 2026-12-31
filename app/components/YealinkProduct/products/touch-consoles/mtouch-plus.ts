@@ -5,7 +5,7 @@ import { consoleCrumbs, heroButtons } from "../../shared";
 export const mtouchPlus: YealinkProductData = {
   slug: "yealink-mtouch-plus",
   seo: {
-    title: "Yealink MTouch Plus Touch Panel Dubai | 11.6-inch Teams Rooms Panel | GS IT",
+    title: "Yealink MTouch Plus | Teams Rooms Panel in Dubai | GS IT",
     description: "Yealink MTouch Plus in Dubai from GS IT. An 11.6-inch touch panel for MVC Teams Rooms systems with wireless sharing and laptop charging.",
   },
   name: "Yealink MTouch Plus",
@@ -15,11 +15,11 @@ export const mtouchPlus: YealinkProductData = {
   heroData: {
     crumbs: [...consoleCrumbs, { label: "MTouch Plus" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-1.webp", alt: "Yealink MTouch Plus, image 1" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-2.webp", alt: "Yealink MTouch Plus, image 2" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-3.webp", alt: "Yealink MTouch Plus, image 3" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-4.webp", alt: "Yealink MTouch Plus, image 4" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-5.webp", alt: "Yealink MTouch Plus, image 5" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-1.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-2.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems, view 2" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-3.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems, view 3" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-4.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems, view 4" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-5.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems, view 5" },
     ],
     tag: "Touch panel for MVC systems",
     heading: "Yealink MTouch Plus\n 11.6-inch 1080p touch panel",

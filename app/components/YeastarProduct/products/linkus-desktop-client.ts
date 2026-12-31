@@ -8,9 +8,9 @@ const DATASHEET = { text: "Download datasheet (PDF)", href: "/assets/datasheets/
 export const linkusDesktopClient: YeastarProductData = {
   slug: "linkus-desktop-client",
   seo: {
-    title: "Yeastar Linkus Desktop Client | GS IT",
+    title: "Yeastar Linkus Desktop Client | Softphone in Dubai | GS IT",
     description:
-      "Yeastar Linkus Desktop Client for Windows and macOS, with Operator Panel, Call Center Console, CTI mode and Microsoft Teams and Outlook integration for P-Series phone systems.",
+      "Yeastar Linkus Desktop Client for Windows and macOS, with Operator Panel, Call Center Console and Teams integration. Set up in Dubai by GS IT.",
   },
   name: "Yeastar Linkus Desktop Client",
   image: `${IMG}/front.webp`,
@@ -66,7 +66,7 @@ export const linkusDesktopClient: YeastarProductData = {
       {
         icon: "PanelsTopLeft",
         title: "Microsoft Teams & Outlook",
-        description: "Calls start inside Teams with no Teams calling licence. Outlook contacts get click-to-call.",
+        description: "Calls start inside Teams with no Teams calling license. Outlook contacts get click-to-call.",
       },
       {
         icon: "Headset",
@@ -80,13 +80,13 @@ export const linkusDesktopClient: YeastarProductData = {
     tag: "Overview",
     heading: "A full extension on\n Windows & Mac computers",
     highlightLast: 4,
-    text: "Linkus Desktop Client is the Yeastar softphone for Windows and macOS, designed for P-Series phone systems. It gives staff their office extension at the office, at home or while travelling.",
+    text: "Linkus Desktop Client is the Yeastar softphone for Windows and macOS, designed for P-Series phone systems. It gives staff their office extension at the office, at home or while traveling.",
     checks: [
       "Depending on the plan, WhatsApp, SMS and internal chats are handled in one place.",
       "Call Flip & Switch moves a live call to Linkus Mobile or a desk phone without dropping it.",
       "Function keys give one-click access to speed dial, voicemail and similar actions.",
       "Door phone video preview shows the visitor before the call is answered.",
-      "Traffic is tunnelled and encrypted through the Yeastar Remote Access Solution.",
+      "Traffic is tunneled and encrypted through the Yeastar Remote Access Solution.",
     ],
     image: `${IMG}/overview.webp`,
     alt: "Woman wearing a headset at a laptop beside a Linkus video call window",
@@ -186,8 +186,8 @@ export const linkusDesktopClient: YeastarProductData = {
           "Yes. In CTI mode, users dial from the computer while the call runs on the desk phone, with transfer, hold and retrieval available.",
       },
       {
-        question: "Is a Teams calling licence required?",
-        answer: "The embedded Teams app comes at no extra charge and works without a Teams calling licence.",
+        question: "Is a Teams calling license required?",
+        answer: "The embedded Teams app comes at no extra charge and works without a Teams calling license.",
       },
       {
         question: "Which CRM and helpdesk tools can it work with?",

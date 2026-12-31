@@ -6,7 +6,7 @@ export const meetingbarA10Teams: YealinkProductData = {
   slug: "yealink-meetingbar-a10-teams",
   seo: {
     title: "Buy Yealink MeetingBar A10 for Teams in Dubai | GS IT",
-    description: "Yealink MeetingBar A10 for Microsoft Teams (A10-025) with CTP18 touch console and WPP30 pod. 4K camera, 8-mic array, in stock in Dubai from GS IT, a Yealink Gold partner.",
+    description: "Yealink MeetingBar A10 for Microsoft Teams in Dubai from GS IT, with 4K camera, 8-mic array, CTP18 touch console and WPP30 sharing pod.",
   },
   name: "Yealink MeetingBar A10 for Microsoft Teams",
   sku: "A10-025",

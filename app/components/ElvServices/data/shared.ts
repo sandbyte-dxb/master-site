@@ -19,7 +19,8 @@ export const ROBOTS = "index, follow, max-image-preview:large, max-snippet:-1, m
 
 // Call-back form fields: name, work email and phone, then the page's "What do you need?" select
 export const callbackFields = (options: string[], placeholder = "Select a solution") => [
-  { name: "name", label: "Name", type: "text" as const, required: true, autoComplete: "name" },
+  { name: "name", label: "Name", type: "text" as const, required: true, autoComplete: "name", half: true },
+  { name: "company", label: "Company", type: "text" as const, required: true, autoComplete: "organization", half: true },
   { name: "email", label: "Work email", type: "email" as const, required: true, autoComplete: "email", half: true },
   { name: "phone", label: "Phone number", type: "tel" as const, required: true, autoComplete: "tel", half: true },
   { name: "service", label: "What do you need?", type: "select" as const, required: true, placeholder, options },

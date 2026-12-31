@@ -1,5 +1,5 @@
 import type { LogitechProductData } from "@/app/components/CiscoProduct/Index";
-import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry } from "./shared";
+import { CT_IMG as IMG, CT_DATASHEETS as DS, ctCrumbs, ctSizes, ctHeroButtons, ctEnquiry, ctFootNote } from "./shared";
 
 // Generated from the Clevertouch handoff: pages/store/interactive-displays/clevertouch/secure/index.html
 export const secure: LogitechProductData = {
@@ -29,7 +29,7 @@ export const secure: LogitechProductData = {
     tag: "Interactive Display for Protected Environments",
     heading: "Clevertouch\n SECURE",
     highlightLast: 1,
-    description: "Clevertouch SECURE is a 4K interactive display for government, defence, finance and emergency service environments, offered in four screen sizes.",
+    description: "Clevertouch SECURE is a 4K interactive display for government, defense, finance and emergency service environments, offered in four screen sizes.",
     keys: [
       { label: "Platform", value: "Android 14, LUX 14" },
       { label: "Memory", value: "16GB RAM, 128GB storage" },
@@ -74,7 +74,7 @@ export const secure: LogitechProductData = {
       {
         icon: "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 3.5v17M3.5 12h17\"/><path d=\"M12 7.5l1.3 3.2 3.2 1.3-3.2 1.3L12 16.5l-1.3-3.2L7.5 12l3.2-1.3z\"/>",
         title: "NATO Codification",
-        description: "NATO stock numbers on the 65″, 75″ and 86″ models simplify ordering through defence supply systems.",
+        description: "NATO stock numbers on the 65″, 75″ and 86″ models simplify ordering through defense supply systems.",
       },
     ],
   },
@@ -83,7 +83,7 @@ export const secure: LogitechProductData = {
     heading: "Focused Discussions,\n With Content Kept On Site",
     highlightLast: 5,
     paragraphs: [
-      "Developed with high-security professionals, Clevertouch SECURE serves meeting rooms, training centres and shared workspaces. Presenters connect laptops by HDMI or USB-C and talk through plans on a 4K screen. The display also works with existing infrastructure and supports multi-site connectivity.",
+      "Developed with high-security professionals, Clevertouch SECURE serves meeting rooms, training centers and shared workspaces. Presenters connect laptops by HDMI or USB-C and talk through plans on a 4K screen. The display also works with existing infrastructure and supports multi-site connectivity.",
     ],
     checks: [
       "An 8-microphone array picks up voices across a 180° angle at distances of up to 8m.",
@@ -125,7 +125,7 @@ export const secure: LogitechProductData = {
     ],
     note: {
       title: "Trusted in High-Security Sites",
-      text: "The UK Ministry of Defence, the NHS, the US Air Force and the Prison Service are among the organisations that have deployed Clevertouch SECURE.",
+      text: "The UK Ministry of Defence, the NHS, the US Air Force and the Prison Service are among the organizations that have deployed Clevertouch SECURE.",
     },
   },
   packageData: {
@@ -184,7 +184,7 @@ export const secure: LogitechProductData = {
             { label: "Panel type", value: "VA (65″, 75″), IPS (86″), ADS LCD (98″); direct LED backlight on all sizes" },
             { label: "Resolution", value: "4K UHD, 3840 × 2160 at 60Hz" },
             { label: "Aspect ratio", value: "16:9" },
-            { label: "Display colours", value: "1.07 billion (10-bit)" },
+            { label: "Display colors", value: "1.07 billion (10-bit)" },
             { label: "Response time", value: "6.5ms" },
             { label: "Viewing angle", value: "178°" },
             { label: "Brightness", value: "450 cd/m²" },
@@ -248,7 +248,7 @@ export const secure: LogitechProductData = {
             { label: "Sound pickup", value: "180° angle, up to 8m" },
             { label: "Frequency domain", value: "32kHz" },
             { label: "Audio out", value: "Yes" },
-            { label: "S/PDIF / fibre", value: "Yes" },
+            { label: "S/PDIF / fiber", value: "Yes" },
           ],
         },
         {
@@ -261,7 +261,7 @@ export const secure: LogitechProductData = {
             { label: "Operating temperature", value: "0 to 40 °C" },
             { label: "Storage temperature", value: "−20 to 60 °C" },
             { label: "Humidity", value: "10% to 90% RH (operating and storage)" },
-            { label: "Altitude", value: "Below 5000 metres" },
+            { label: "Altitude", value: "Below 5000 meters" },
           ],
         },
       ],
@@ -356,7 +356,7 @@ export const secure: LogitechProductData = {
     faqData: [
       {
         question: "Where is Clevertouch SECURE typically used?",
-        answer: "In environments where on-screen information must stay protected. Clevertouch names defence, finance, government and emergency services as its main sectors, with meeting rooms, training centres and secure workspaces as typical settings.",
+        answer: "In environments where on-screen information must stay protected. Clevertouch names defense, finance, government and emergency services as its main sectors, with meeting rooms, training centers and secure workspaces as typical settings.",
       },
       {
         question: "Which sizes are available, and do they differ?",
@@ -437,4 +437,5 @@ export const secure: LogitechProductData = {
     highlightLast: 2,
     text: "Share a few details, and GS IT will get in touch to discuss sizes, configuration options and delivery for your site.",
   }, ["65″", "75″", "86″", "98″"]),
+  footNote: ctFootNote,
 };

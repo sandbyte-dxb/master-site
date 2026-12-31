@@ -7,7 +7,7 @@
   "seo": {
     "title": "Ubiquiti Pro Max 48 PoE Switch in Dubai | GS IT",
     "description": "The Pro Max 48 PoE mixes Gigabit and 2.5 GbE PoE ports under a shared 720 W budget. Supplied and configured in Dubai and across the UAE by GS IT.",
-    "imageAlt": "Pro Max 48 PoE front: 48 copper ports with coloured Etherlighting and four SFP+ slots"
+    "imageAlt": "Pro Max 48 PoE front: 48 copper ports with colored Etherlighting and four SFP+ slots"
   },
   "hero": {
     "tag": "Professional Series",
@@ -15,7 +15,7 @@
     "gallery": [
       {
         "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-48-poe-pro-max-48-poe-front-48-copper-ports-with-coloured-etherlighting-and-f.webp",
-        "alt": "Pro Max 48 PoE front: 48 copper ports with coloured Etherlighting and four SFP+ slots"
+        "alt": "Pro Max 48 PoE front: 48 copper ports with colored Etherlighting and four SFP+ slots"
       },
       {
         "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-max-48-poe-pro-max-48-poe-photographed-side-on.webp",
@@ -66,7 +66,7 @@
   },
   "panels": {
     "tag": "Front & Rear Panels",
-    "heading": "1 GbE & 2.5 GbE PoE\n Plus 10G SFP+ Fibre Slots",
+    "heading": "1 GbE & 2.5 GbE PoE\n Plus 10G SFP+ Fiber Slots",
     "highlightLast": 5,
     "subhead": "PoE+ and PoE++ ports are spread across the Gigabit and 2.5 GbE groups. Four SFP+ slots handle the uplinks.",
     "image": {
@@ -89,7 +89,7 @@
       {
         "icon": "<path d=\"M12 19V5M6 11l6-6 6 6\"/>",
         "title": "4 × 10G SFP+",
-        "text": "These fibre slots support 10G and 1G connections to the core."
+        "text": "These fiber slots support 10G and 1G connections to the core."
       },
       {
         "icon": "<path d=\"M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0z\"/><path d=\"M12 16v5\"/>",
@@ -171,7 +171,7 @@
       {
         "icon": "<path d=\"M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2\"/>",
         "title": "AV & QoS",
-        "description": "Dante, AES67, Shure, NDI, SDVoE and further profiles are provided. DSCP-based QoS handles prioritisation."
+        "description": "Dante, AES67, Shure, NDI, SDVoE and further profiles are provided. DSCP-based QoS handles prioritization."
       },
       {
         "icon": "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
@@ -624,8 +624,8 @@
         "answer": "You can add a USP RPS on the DC input as a second power source for the switch."
       },
       {
-        "question": "Can GS IT renew licences and warranties for us?",
-        "answer": "Renewals are part of our standard service, together with tracking licence and warranty dates and reminding you before they expire."
+        "question": "Can GS IT renew licenses and warranties for us?",
+        "answer": "Renewals are part of our standard service, together with tracking license and warranty dates and reminding you before they expire."
       }
     ]
   },

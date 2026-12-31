@@ -14,8 +14,8 @@ export const sipT77u: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T77U" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t77u/gallery-1.webp", alt: "Yealink SIP-T77U, image 1" },
-      { src: "/assets/images/yealink/ip-phones/sip-t77u/gallery-2.webp", alt: "Yealink SIP-T77U, image 2" },
+      { src: "/assets/images/yealink/ip-phones/sip-t77u/gallery-1.webp", alt: "Yealink SIP-T77U T7 series SIP phone" },
+      { src: "/assets/images/yealink/ip-phones/sip-t77u/gallery-2.webp", alt: "Yealink SIP-T77U T7 series SIP phone, view 2" },
     ],
     tag: "T7 series SIP phone",
     heading: "Yealink SIP-T77U\n 7-inch touch SIP phone",
@@ -223,7 +223,7 @@ export const sipT77u: YealinkProductData = {
         {
           title: "Other Physical Features",
           rows: [
-            { label: "Color", value: "Classic Grey" },
+            { label: "Color", value: "Classic Gray" },
             { value: "Wall mountable (optional)" },
             { value: "External Yealink AC adapter (optional): AC 100~240V input and DC 5V/2A output" },
             { label: "USB output current", value: "5V/500mA" },

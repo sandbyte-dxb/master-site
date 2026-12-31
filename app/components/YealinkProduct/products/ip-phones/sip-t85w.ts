@@ -6,7 +6,7 @@ export const sipT85w: YealinkProductData = {
   slug: "sip-t85w",
   seo: {
     title: "Yealink SIP-T85W IP Phone Dubai | Prime Business Phone | GS IT",
-    description: "A prime business phone with an adjustable 5.5-inch color screen, 12 LED line keys, AI noise cancellation, and built-in Wi-Fi 6 and Bluetooth 5.0.",
+    description: "Yealink SIP-T85W IP phone in Dubai from GS IT, with an adjustable 5.5-inch color screen, 12 LED line keys, Wi-Fi 6 and Bluetooth 5.0.",
   },
   name: "Yealink SIP-T85W",
   image: "/assets/images/yealink/ip-phones/sip-t85w/gallery-1.webp",
@@ -14,9 +14,9 @@ export const sipT85w: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T85W" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t85w/gallery-1.webp", alt: "Yealink SIP-T85W, image 1" },
-      { src: "/assets/images/yealink/ip-phones/sip-t85w/gallery-2.webp", alt: "Yealink SIP-T85W, image 2" },
-      { src: "/assets/images/yealink/ip-phones/sip-t85w/gallery-3.webp", alt: "Yealink SIP-T85W, image 3" },
+      { src: "/assets/images/yealink/ip-phones/sip-t85w/gallery-1.webp", alt: "Yealink SIP-T85W Prime business phone" },
+      { src: "/assets/images/yealink/ip-phones/sip-t85w/gallery-2.webp", alt: "Yealink SIP-T85W Prime business phone, view 2" },
+      { src: "/assets/images/yealink/ip-phones/sip-t85w/gallery-3.webp", alt: "Yealink SIP-T85W Prime business phone, view 3" },
     ],
     tag: "Prime business phone",
     heading: "Yealink SIP-T85W\n Prime business phone",
@@ -244,7 +244,7 @@ export const sipT85w: YealinkProductData = {
         {
           title: "Other Physical Features",
           rows: [
-            { label: "Color", value: "Classic Grey" },
+            { label: "Color", value: "Classic Gray" },
             { value: "Wall mountable (optional)" },
             { value: "External Yealink AC adapter (optional): AC 100~240V input and DC 5V/2A output" },
             { label: "USB output current", value: "5V/1A" },

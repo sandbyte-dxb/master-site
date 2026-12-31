@@ -14,11 +14,11 @@ export const deskvisionA24Zoom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "DeskVision A24" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-1.png", alt: "Yealink DeskVision A24, image 1" },
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-2.png", alt: "Yealink DeskVision A24, image 2" },
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-3.png", alt: "Yealink DeskVision A24, image 3" },
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-4.png", alt: "Yealink DeskVision A24, image 4" },
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-5.png", alt: "Yealink DeskVision A24, image 5" },
+      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-1.png", alt: "Yealink DeskVision A24 Zoom Rooms appliance" },
+      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-2.png", alt: "Yealink DeskVision A24 Zoom Rooms appliance, view 2" },
+      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-3.png", alt: "Yealink DeskVision A24 Zoom Rooms appliance, view 3" },
+      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-4.png", alt: "Yealink DeskVision A24 Zoom Rooms appliance, view 4" },
+      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-5.png", alt: "Yealink DeskVision A24 Zoom Rooms appliance, view 5" },
     ],
     tag: "Zoom Rooms appliance",
     heading: "Yealink DeskVision A24\n for Zoom Rooms",

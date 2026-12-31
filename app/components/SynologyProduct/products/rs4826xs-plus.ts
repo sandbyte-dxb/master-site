@@ -70,7 +70,7 @@ export const rs4826xsPlus: SynologyProductData = {
   },
   toolsData: {
     tag: "Virtualization & Backup",
-    heading: "Hypervisor Platforms\n & Licence-Free Recovery",
+    heading: "Hypervisor Platforms\n & License-Free Recovery",
     highlightLast: 3,
     subhead: "This RackStation holds VM storage certification from four hypervisor vendors. DSM includes tools to back up endpoints, VMs and SaaS data.",
     items: [
@@ -193,11 +193,11 @@ export const rs4826xsPlus: SynologyProductData = {
           title: "DSM Packages",
           rows: [
             { label: "Synology Drive", value: "5,100 users; 50,000,000 hosted files" },
-            { label: "Surveillance Station", value: "2 default licences; 125 channels at 1080p" },
+            { label: "Surveillance Station", value: "2 default licenses; 125 channels at 1080p" },
             { label: "Snapshot Replication", value: "1,024 per shared folder; 256 per LUN; 65,536 per system" },
             { label: "Replication Tasks", value: "128 for shared folders; 64 for LUNs; 128 per system" },
             { label: "SAN Manager", value: "256 iSCSI targets; 512 LUNs" },
-            { label: "Virtual Machine Manager", value: "16 VM instances; 16 Virtual DSM (1 free licence)" },
+            { label: "Virtual Machine Manager", value: "16 VM instances; 16 Virtual DSM (1 free license)" },
             { label: "Synology Office", value: "5,000 users" },
             { label: "Synology Chat", value: "500 users" },
             { label: "MailPlus", value: "5 free accounts; 6,000 users" },
@@ -246,7 +246,7 @@ export const rs4826xsPlus: SynologyProductData = {
       { question: "What is the power draw?", answer: "Access consumption is 155.24 W. Hibernating drives lower it to 76.15 W." },
       { question: "Can the network ports be combined?", answer: "Yes. Link Aggregation bonds the two 10GbE ports for failover and load balancing." },
       { question: "Who manages warranty replacements?", answer: "Synology warrants it for five years, and GS IT coordinates any claim or replacement unit with Synology throughout." },
-      { question: "What support continues after setup?", answer: "Our standard service logs the expiry of licences and warranties, alerts you ahead of time and renews them. An AMC, available as an option, adds firmware updates, assistance with user queries and fault diagnosis, with critical issues answered remotely within 10 minutes." },
+      { question: "What support continues after setup?", answer: "Our standard service logs the expiry of licenses and warranties, alerts you ahead of time and renews them. An AMC, available as an option, adds firmware updates, assistance with user queries and fault diagnosis, with a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

@@ -6,7 +6,7 @@ export const meetingbarA25: YealinkProductData = {
   slug: "yealink-meetingbar-a25",
   seo: {
     title: "Yealink MeetingBar A25 Dubai | Small Room Video Bar | GS IT",
-    description: "A triple-lens 4K camera with a 151° view, an 8-mic array and a 10 W speaker, with AI auto-framing and speaker tracking for small and focus rooms.",
+    description: "Yealink MeetingBar A25 in Dubai from GS IT. A 151° triple-lens 4K camera, 8-mic array and AI speaker tracking for small and focus rooms.",
   },
   name: "Yealink MeetingBar A25",
   image: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg",
@@ -14,10 +14,10 @@ export const meetingbarA25: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A25" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg", alt: "Yealink MeetingBar A25, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-2.jpg", alt: "Yealink MeetingBar A25, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-3.jpg", alt: "Yealink MeetingBar A25, image 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-4.jpg", alt: "Yealink MeetingBar A25, image 4" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg", alt: "Yealink MeetingBar A25 Android video bar for Teams and Zoom" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-2.jpg", alt: "Yealink MeetingBar A25 Android video bar for Teams and Zoom, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-3.jpg", alt: "Yealink MeetingBar A25 Android video bar for Teams and Zoom, view 3" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-4.jpg", alt: "Yealink MeetingBar A25 Android video bar for Teams and Zoom, view 4" },
     ],
     tag: "Android video bar for Teams and Zoom",
     heading: "Yealink MeetingBar A25\n video bar for small and focus rooms",

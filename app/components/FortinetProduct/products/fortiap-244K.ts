@@ -6,9 +6,9 @@ export const fortiap244K: LogitechProductData = {
   slug: "fortiap-244K",
   seo: {
     title: "FortiAP 244K in Dubai | Fortinet Partner | GS IT",
-    description: "FortiAP 244K from GS IT in Dubai: ruggedised IP67 Wi-Fi 7 for outdoor areas, with multi-gig and SFP+ uplinks. Deployment and support.",
+    description: "FortiAP 244K from GS IT in Dubai: ruggedized IP67 Wi-Fi 7 for outdoor areas, with multi-gig and SFP+ uplinks. Deployment and support.",
     ogTitle: "FortiAP 244K in Dubai | Fortinet Partner | GS IT",
-    ogDescription: "Ruggedised IP67 Wi-Fi 7 for outdoor areas, with multi-gig and SFP+ uplinks. Managed from your FortiGate, FortiEdge Cloud.",
+    ogDescription: "Ruggedized IP67 Wi-Fi 7 for outdoor areas, with multi-gig and SFP+ uplinks. Managed from your FortiGate, FortiEdge Cloud.",
   },
   name: "FortiAP 244K",
   image: `${IMG}/fortiap-244k.webp`,
@@ -20,7 +20,7 @@ export const fortiap244K: LogitechProductData = {
     tag: "Wi-Fi 7 outdoor access point",
     heading: "FortiAP\n 244K",
     highlightLast: 1,
-    description: "Ruggedised IP67 Wi-Fi 7 for outdoor areas, with multi-gig and SFP+ uplinks. Managed from your FortiGate, FortiEdge Cloud.",
+    description: "Ruggedized IP67 Wi-Fi 7 for outdoor areas, with multi-gig and SFP+ uplinks. Managed from your FortiGate, FortiEdge Cloud.",
     pills: ["Wi-Fi 7", "2x2 MIMO", "802.3bt PoE"],
     meta: [
       { label: "Brand", value: "Fortinet" },
@@ -202,7 +202,7 @@ export const fortiap244K: LogitechProductData = {
       },
       {
         question: "Do you install and support it?",
-        answer: "Yes. GS IT is a Fortinet Authorized Partner. We survey the site, install and configure the access points, then support the Wi-Fi after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+        answer: "Yes. GS IT is a Fortinet Authorized Partner. We survey the site, install and configure the access points, then support the Wi-Fi after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
       },
     ],
   },

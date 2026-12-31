@@ -6,12 +6,12 @@
   "model": "Aggregation",
   "seo": {
     "title": "Ubiquiti Aggregation (USW-Aggregation) in Dubai | GS IT",
-    "description": "The Aggregation joins up to eight 10G fibre links in a shallow 1U switch. Supplied and configured in Dubai and across the UAE by GS IT.",
+    "description": "The Ubiquiti Aggregation switch joins up to eight 10G fiber links in a shallow 1U unit. Supplied and configured in Dubai and across the UAE by GS IT.",
     "imageAlt": "Aggregation switch front with eight SFP+ ports and a small display"
   },
   "hero": {
     "tag": "Value Series",
-    "description": "The Aggregation joins up to eight 10G fibre links in a shallow 1U switch.",
+    "description": "The Aggregation joins up to eight 10G fiber links in a shallow 1U switch.",
     "gallery": [
       {
         "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-aggregation-aggregation-switch-front-with-eight-sfp-plus-ports-and-a-small-display.webp",
@@ -66,12 +66,12 @@
   },
   "panels": {
     "tag": "Front & Rear Panels",
-    "heading": "10G SFP+ Fibre\n Ports in a Shallow Chassis",
+    "heading": "10G SFP+ Fiber\n Ports in a Shallow Chassis",
     "highlightLast": 5,
     "subhead": "Eight SFP+ ports and a touch display occupy the front of this 120 mm-deep unit.",
     "image": {
       "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-aggregation-labelled-aggregation-panels-with-the-sfp-plus-ports-display-and-ac-inl.webp",
-      "alt": "Labelled Aggregation panels with the SFP+ ports, display and AC inlet",
+      "alt": "Labeled Aggregation panels with the SFP+ ports, display and AC inlet",
       "width": 1400,
       "height": 800
     },
@@ -145,7 +145,7 @@
   },
   "features": {
     "tag": "Network Features",
-    "heading": "Layer 2 Controls\n for Fibre Aggregation",
+    "heading": "Layer 2 Controls\n for Fiber Aggregation",
     "highlightLast": 3,
     "subhead": "The Aggregation focuses on link, security and multicast features, managed through UniFi Network.",
     "items": [
@@ -480,15 +480,15 @@
   },
   "accessories": {
     "tag": "Optional Accessories",
-    "heading": "CWDM Mux Demux\n for Shared Fibre Runs",
+    "heading": "CWDM Mux Demux\n for Shared Fiber Runs",
     "highlightLast": 4,
-    "subhead": "These units add wavelength channels so existing fibre can carry more links.",
+    "subhead": "These units add wavelength channels so existing fiber can carry more links.",
     "items": [
       {
         "image": "/assets/images/ubiquiti/switches/ubiquiti-usw-aggregation-cwdm-mux-demux-4-in-a-rack-mount-enclosure.webp",
         "alt": "CWDM Mux Demux 4 in a rack-mount enclosure",
         "title": "CWDM Mux Demux 4",
-        "text": "Four channels at 1270 to 1330 nm share a single COM fibre through this unit.",
+        "text": "Four channels at 1270 to 1330 nm share a single COM fiber through this unit.",
         "enquire": true
       },
       {
@@ -507,7 +507,7 @@
     "items": [
       {
         "question": "What is the Aggregation used for?",
-        "answer": "It brings several 10G fibre uplinks from access switches together at one point. CWDM accessories can add capacity to existing fibre."
+        "answer": "It brings several 10G fiber uplinks from access switches together at one point. CWDM accessories can add capacity to existing fiber."
       },
       {
         "question": "How many SFP+ ports are there?",
@@ -535,7 +535,7 @@
       },
       {
         "question": "Will GS IT handle replacements under warranty?",
-        "answer": "During the warranty term, we handle the claim and replacement process with Ubiquiti and send you reminders for licence and warranty dates."
+        "answer": "During the warranty term, we handle the claim and replacement process with Ubiquiti and send you reminders for license and warranty dates."
       }
     ]
   },

@@ -6,7 +6,7 @@ export const tapScheduler: LogitechProductData = {
   slug: "logitech-tap-scheduler",
   seo: {
     title: "Logitech Tap Scheduler Dubai | Room Scheduling Panel | GS IT",
-    description: "A 10.1-inch touch panel for meeting room booking, with availability lights and mounts for glass, mullion and wall.",
+    description: "Logitech Tap Scheduler in Dubai from GS IT. A 10.1-inch room booking panel with availability lights and mounts for glass, mullion and wall.",
   },
   name: "Logitech Tap Scheduler",
   sku: "Graphite 952-000091, White 952-000094",

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonicalUrl } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
@@ -25,7 +25,7 @@ export async function acronisAdvancedBackupMetadata(): Promise<Metadata> {
     alternates: { canonical: URL },
     openGraph: {
       type: "website",
-      url: URL,
+      url: `${SITE}${PATH}`, // follows SITE: staging for now, the live domain once SITE changes at go-live
       title: TITLE,
       description: DESCRIPTION,
       images,

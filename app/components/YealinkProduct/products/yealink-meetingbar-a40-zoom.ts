@@ -6,7 +6,7 @@ export const meetingbarA40Zoom: YealinkProductData = {
   slug: "yealink-meetingbar-a40-zoom",
   seo: {
     title: "Yealink MeetingBar A40 for Zoom Rooms Dubai | GS IT",
-    description: "An all-in-one Android video bar with dual 48 MP cameras, an 8-mic array and dual 10 W stereo speakers, running Zoom Rooms natively in small to medium rooms.",
+    description: "Yealink MeetingBar A40 for Zoom Rooms in Dubai from GS IT. Dual 48 MP cameras, an 8-mic array and stereo speakers for small to medium rooms.",
   },
   name: "Yealink MeetingBar A40",
   image: "/assets/images/yealink/meetingbar-a40.png",
@@ -14,12 +14,12 @@ export const meetingbarA40Zoom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A40" }],
     gallery: [
-      { src: "/assets/images/yealink/meetingbar-a40.png", alt: "Yealink MeetingBar A40, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a40/gallery-2.png", alt: "Yealink MeetingBar A40, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a40/gallery-3.png", alt: "Yealink MeetingBar A40, image 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a40/gallery-4.png", alt: "Yealink MeetingBar A40, image 4" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a40/gallery-5.png", alt: "Yealink MeetingBar A40, image 5" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a40/gallery-6.png", alt: "Yealink MeetingBar A40, image 6" },
+      { src: "/assets/images/yealink/meetingbar-a40.png", alt: "Yealink MeetingBar A40 Zoom Rooms appliance" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a40/gallery-2.png", alt: "Yealink MeetingBar A40 Zoom Rooms appliance, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a40/gallery-3.png", alt: "Yealink MeetingBar A40 Zoom Rooms appliance, view 3" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a40/gallery-4.png", alt: "Yealink MeetingBar A40 Zoom Rooms appliance, view 4" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a40/gallery-5.png", alt: "Yealink MeetingBar A40 Zoom Rooms appliance, view 5" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a40/gallery-6.png", alt: "Yealink MeetingBar A40 Zoom Rooms appliance, view 6" },
     ],
     tag: "Zoom Rooms appliance",
     heading: "Yealink MeetingBar A40\n for Zoom Rooms",

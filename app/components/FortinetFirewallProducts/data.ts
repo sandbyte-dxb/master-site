@@ -552,7 +552,7 @@ export const faqHeaderData = {
     {
       question: "What if the firewall fails?",
       answer:
-        "For sites that cannot afford downtime, we deploy two FortiGates in high availability, so the second takes over automatically. FortiCare Premium covers hardware replacement and firmware updates. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+        "For sites that cannot afford downtime, we deploy two FortiGates in high availability, so the second takes over automatically. FortiCare Premium covers hardware replacement and firmware updates. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
     },
     {
       question: "Do we need in-house IT staff to manage a FortiGate?",

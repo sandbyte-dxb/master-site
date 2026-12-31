@@ -18,10 +18,10 @@ export const neatBarGen2: NeatProductData = {
       { label: "Neat Bar Gen 2" },
     ],
     gallery: [
-      { src: `${IMG}/neat-bar-gen-2-buy-1.webp`, alt: "Neat Bar Gen 2, image 1" },
-      { src: `${IMG}/neat-bar-gen-2-front.webp`, alt: "Neat Bar Gen 2, image 2" },
-      { src: `${IMG}/neat-bar-gen-2-buy-2.webp`, alt: "Neat Bar Gen 2, image 3" },
-      { src: `${IMG}/neat-bar-gen-2-room.webp`, alt: "Neat Bar Gen 2, image 4" },
+      { src: `${IMG}/neat-bar-gen-2-buy-1.webp`, alt: "Neat Bar Gen 2 Video bar for small and medium rooms" },
+      { src: `${IMG}/neat-bar-gen-2-front.webp`, alt: "Neat Bar Gen 2 Video bar for small and medium rooms, view 2" },
+      { src: `${IMG}/neat-bar-gen-2-buy-2.webp`, alt: "Neat Bar Gen 2 Video bar for small and medium rooms, view 3" },
+      { src: `${IMG}/neat-bar-gen-2-room.webp`, alt: "Neat Bar Gen 2 Video bar for small and medium rooms, view 4" },
     ],
     tag: "Video bar for small and medium rooms",
     heading: "Neat Bar Gen 2\n video bar for small and medium rooms",
@@ -90,7 +90,7 @@ export const neatBarGen2: NeatProductData = {
     highlightLast: 6,
     paragraphs: [
       "Most offices have more small rooms than boardrooms, and those rooms carry the bulk of daily calls. The Neat Bar Gen 2 is built for them: one slim bar under or above the screen, one cable run, and a Neat Pad on the table to start the meeting.",
-      "Choose the full appliance edition when the room runs one platform every day, on Microsoft Teams Rooms or Zoom Rooms. Choose the BYOD edition for shared spaces where visitors bring their own laptop and their own meeting. It is the same hardware, so you can standardise every small room on one device and one support path.",
+      "Choose the full appliance edition when the room runs one platform every day, on Microsoft Teams Rooms or Zoom Rooms. Choose the BYOD edition for shared spaces where visitors bring their own laptop and their own meeting. It is the same hardware, so you can standardize every small room on one device and one support path.",
       "GS IT sizes each room, supplies the right edition, mounts and cables the bar, and sets up the room account and Neat Pulse management. Our AV installers and our platform engineers are separate teams, so each step is handled by the people who do it every day.",
       "Planning several rooms? See the full Neat video conferencing range, or read about GS IT as a Neat partner in Dubai and our AV support and maintenance.",
     ],
@@ -164,7 +164,7 @@ export const neatBarGen2: NeatProductData = {
           title: "Platforms",
           open: true,
           rows: [
-            { label: "Native", value: "Zoom Rooms or Microsoft Teams Rooms on Android (licence not included)" },
+            { label: "Native", value: "Zoom Rooms or Microsoft Teams Rooms on Android (license not included)" },
             { label: "Also supported", value: "Google Meet; BYOD for any platform" },
             { label: "Meeting control", value: "Neat Pad Gen 2 or Neat Pad Pro (not needed for BYOD)" },
           ],
@@ -207,7 +207,7 @@ export const neatBarGen2: NeatProductData = {
       },
       {
         question: "Does the Neat Bar Gen 2 work with Google Meet?",
-        answer: "Yes. Neat lists Google Meet, Microsoft Teams and Zoom for the Bar Gen 2. Native appliance mode needs a Zoom Rooms or Microsoft Teams Rooms licence, which is bought separately.",
+        answer: "Yes. Neat lists Google Meet, Microsoft Teams and Zoom for the Bar Gen 2. Native appliance mode needs a Zoom Rooms or Microsoft Teams Rooms license, which is bought separately.",
       },
       {
         question: "Do I need a Neat Pad?",

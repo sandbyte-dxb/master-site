@@ -6,7 +6,7 @@ export const rallyPlus: LogitechProductData = {
   slug: "logitech-rally-plus",
   seo: {
     title: "Logitech Rally Plus Dubai | Modular Conference Camera System | GS IT",
-    description: "A modular video conferencing system for large rooms with a 4K PTZ camera, two speakers and two mic pods.",
+    description: "Logitech Rally Plus in Dubai from GS IT. A modular video conferencing system for large rooms with a 4K PTZ camera, two speakers and two mic pods.",
   },
   name: "Logitech Rally Plus",
   sku: "960-001275, 960-001224 (depending on region)",
@@ -306,7 +306,7 @@ export const rallyPlus: LogitechProductData = {
           rows: [
             {
               label: "RightSound",
-              value: "AI speech detection, acoustic echo cancellation, voice activity detection, background noise suppression and auto-levelling of loud and soft voices",
+              value: "AI speech detection, acoustic echo cancellation, voice activity detection, background noise suppression and auto-leveling of loud and soft voices",
             },
             {
               label: "Mic matrix",

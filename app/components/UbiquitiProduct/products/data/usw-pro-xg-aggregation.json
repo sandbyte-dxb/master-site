@@ -66,12 +66,12 @@
   },
   "panels": {
     "tag": "Front & Rear Panels",
-    "heading": "25G SFP28\n Fibre on Every Network Port",
+    "heading": "25G SFP28\n Fiber on Every Network Port",
     "highlightLast": 5,
     "subhead": "All thirty-two network ports are SFP28 ports, with a small touchscreen beside them on the front panel.",
     "image": {
       "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-xg-aggregation-pro-xg-aggregation-diagram-labelling-the-sfp28-ports-display-and-rear.webp",
-      "alt": "Pro XG Aggregation diagram labelling the SFP28 ports, display and rear power connections",
+      "alt": "Pro XG Aggregation diagram labeling the SFP28 ports, display and rear power connections",
       "width": 1400,
       "height": 892
     },
@@ -166,7 +166,7 @@
       {
         "icon": "<path d=\"M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2\"/>",
         "title": "AV Network Profiles",
-        "description": "Presets for NDI, Dante, Shure, SDVoE, AES67, Q-SYS, Crestron and Play simplify AV setups. Querier and fast-leave options refine IGMP behaviour."
+        "description": "Presets for NDI, Dante, Shure, SDVoE, AES67, Q-SYS, Crestron and Play simplify AV setups. Querier and fast-leave options refine IGMP behavior."
       },
       {
         "icon": "<rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/>",
@@ -555,7 +555,7 @@
     "items": [
       {
         "question": "What is the Pro XG Aggregation designed for?",
-        "answer": "It serves the aggregation or core layer of a UniFi network, linking gateways and access switches over 25G fibre and routing traffic between VLANs."
+        "answer": "It serves the aggregation or core layer of a UniFi network, linking gateways and access switches over 25G fiber and routing traffic between VLANs."
       },
       {
         "question": "How many SFP28 ports does it have?",
@@ -589,9 +589,9 @@
   },
   "related": {
     "tag": "Related Products",
-    "heading": "Fibre & Multi-Gig Switch Options",
+    "heading": "Fiber & Multi-Gig Switch Options",
     "highlightLast": 2,
-    "subhead": "These switches either aggregate fibre links or connect access devices at multi-gig speeds.",
+    "subhead": "These switches either aggregate fiber links or connect access devices at multi-gig speeds.",
     "items": [
       {
         "slug": "usw-pro-aggregation",

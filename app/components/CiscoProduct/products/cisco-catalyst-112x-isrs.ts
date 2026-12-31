@@ -15,7 +15,7 @@ export const isr112x: LogitechProductData = {
   seo: {
     title: "Get Cisco ISR 112x Routers in Dubai | GS IT",
     description:
-      "Buy Cisco ISR 112x branch routers in Dubai, with Ethernet, DSL or G.SHDSL WAN, pluggable LTE or 5G, and SD-WAN options.",
+      "Buy Cisco ISR 1100 Series (112x) branch routers in Dubai from GS IT, with Ethernet or DSL WAN, pluggable LTE or 5G and SD-WAN options.",
     ogTitle: "Cisco ISR 112x Routers in Dubai | GS IT",
     ogDescription:
       "Cisco C1121, C1126, C1127 and C1128 branch routers for offices across the UAE, supplied, installed and supported by GS IT.",
@@ -255,7 +255,7 @@ export const isr112x: LogitechProductData = {
       {
         question: "Do you install and support it?",
         answer:
-          "Yes. GS IT is a Cisco partner. We stage and configure the router, cut over outside working hours, and support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+          "Yes. GS IT is a Cisco partner. We stage and configure the router, cut over outside working hours, and support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
       },
     ],
   },

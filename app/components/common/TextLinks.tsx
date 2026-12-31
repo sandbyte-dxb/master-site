@@ -14,45 +14,59 @@ export interface TextWithLinks {
 const linkCls = "text-primary underline underline-offset-[3px] hover:no-underline";
 const boldCls = "font-medium text-primary";
 
+const asIs = (text: string): ReactNode => text;
+
 // Renders text with the given phrases turned into links (external hrefs and PDF files open in a new tab)
-export function Linked({ value, className = linkCls, boldClassName = boldCls }: { value: TextWithLinks; className?: string; boldClassName?: string }) {
+// format (optional): applied to every piece of the text, links included, e.g. keepCaseWords for text forced to
+// lowercase. Left off, the text renders as given.
+export function Linked({
+  value,
+  className = linkCls,
+  boldClassName = boldCls,
+  format = asIs,
+}: {
+  value: TextWithLinks;
+  className?: string;
+  boldClassName?: string;
+  format?: (text: string) => ReactNode;
+}) {
   const links = value.links?.filter((l) => value.text.includes(l.text));
-  if (!links?.length) return <>{value.text}</>;
+  if (!links?.length) return <>{format(value.text)}</>;
   const out: ReactNode[] = [];
   let rest = value.text;
   links.forEach((l, i) => {
     let at = rest.indexOf(l.text);
     for (let n = 1; at >= 0 && n < (l.occurrence ?? 1); n++) at = rest.indexOf(l.text, at + l.text.length);
     if (at < 0) return;
-    out.push(<Fragment key={`t${i}`}>{rest.slice(0, at)}</Fragment>);
+    out.push(<Fragment key={`t${i}`}>{format(rest.slice(0, at))}</Fragment>);
     if (!l.href) {
       out.push(
         <b key={`l${i}`} className={boldClassName}>
-          {l.text}
+          {format(l.text)}
         </b>,
       );
     } else if (l.hideUrl && l.href.startsWith("#")) {
       out.push(
         <HashButton key={`l${i}`} href={l.href} className={className} inText>
-          {l.text}
+          {format(l.text)}
         </HashButton>,
       );
     } else if (/^(https?:|tel:|mailto:)|\.pdf$/.test(l.href)) {
       out.push(
         <a key={`l${i}`} href={l.href} {...(/^http|\.pdf$/.test(l.href) ? { target: "_blank", rel: "noopener" } : {})} className={className}>
-          {l.text}
+          {format(l.text)}
         </a>,
       );
     } else {
       out.push(
         <Link key={`l${i}`} href={l.href} className={className}>
-          {l.text}
+          {format(l.text)}
         </Link>,
       );
     }
     rest = rest.slice(at + l.text.length);
   });
-  out.push(<Fragment key="end">{rest}</Fragment>);
+  out.push(<Fragment key="end">{format(rest)}</Fragment>);
   return <>{out}</>;
 }
 

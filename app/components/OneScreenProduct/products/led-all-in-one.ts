@@ -10,7 +10,7 @@ export const ledAllInOne: LogitechProductData = {
   slug: "led-all-in-one",
   seo: {
     title: "OneScreen LED All-in-One Video Wall in Dubai | GS IT",
-    description: "An all-in-one COB flip-chip LED video wall in 136, 163 and 217 inch sizes with an Android 13 controller, optional Windows i5 module and optional infrared touch.",
+    description: "OneScreen LED All-in-One video wall in Dubai from GS IT, in 136, 163 and 217-inch sizes with an Android 13 controller and optional infrared touch.",
   },
   name: "OneScreen LED All-in-One",
   image: `${IMG}/led-all-in-one-video-wall.jpg`,

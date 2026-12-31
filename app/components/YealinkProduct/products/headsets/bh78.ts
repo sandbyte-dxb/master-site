@@ -14,10 +14,10 @@ export const bh78: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "BH78" }],
     gallery: [
-      { src: "/assets/images/yealink/headsets/bh78/gallery-1.webp", alt: "Yealink BH78, image 1" },
-      { src: "/assets/images/yealink/headsets/bh78/gallery-2.webp", alt: "Yealink BH78, image 2" },
-      { src: "/assets/images/yealink/headsets/bh78/gallery-3.webp", alt: "Yealink BH78, image 3" },
-      { src: "/assets/images/yealink/headsets/bh78/gallery-4.webp", alt: "Yealink BH78, image 4" },
+      { src: "/assets/images/yealink/headsets/bh78/gallery-1.webp", alt: "Yealink BH78 Bluetooth headset with adaptive ANC" },
+      { src: "/assets/images/yealink/headsets/bh78/gallery-2.webp", alt: "Yealink BH78 Bluetooth headset with adaptive ANC, view 2" },
+      { src: "/assets/images/yealink/headsets/bh78/gallery-3.webp", alt: "Yealink BH78 Bluetooth headset with adaptive ANC, view 3" },
+      { src: "/assets/images/yealink/headsets/bh78/gallery-4.webp", alt: "Yealink BH78 Bluetooth headset with adaptive ANC, view 4" },
     ],
     tag: "Bluetooth headset with adaptive ANC",
     heading: "Yealink BH78\n Bluetooth headset with ANC",
@@ -125,7 +125,7 @@ export const bh78: YealinkProductData = {
             { value: "Volume up and down" },
             { label: "Microphone mute", value: "move the boom arm up to mute, down to unmute" },
             { value: "Power on, off and pairing" },
-            { value: "Ambient sound, noise cancelling, off and adaptive ANC modes" },
+            { value: "Ambient sound, noise canceling, off and adaptive ANC modes" },
             { value: "Play and pause" },
             { value: "Dual busylights" },
           ],

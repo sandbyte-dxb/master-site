@@ -5,8 +5,8 @@ import { VC_IMG as IMG, MX_DATASHEETS as DS, vcCrumbs, mxHeroButtons, mxEnquiry 
 export const xbarW70Kit: LogitechProductData = {
   slug: "xbar-w70-kit",
   seo: {
-    title: "MAXHUB XBar W70 Kit | GS IT",
-    description: "MAXHUB XBar W70 Kit from GS IT. A Windows-based Microsoft Teams Rooms video bar with four 50MP cameras, a 16-mic array and a TCP31T touch console for medium to large rooms.",
+    title: "MAXHUB XBar W70 Kit | Teams Video Bar in Dubai | GS IT",
+    description: "MAXHUB XBar W70 Kit from GS IT in Dubai. A Windows-based Teams Rooms video bar with four 50 MP cameras, a 16-mic array and touch console.",
   },
   name: "MAXHUB XBar W70 Kit",
   image: `${IMG}/maxhub-xbar-w70-kit-full-kit.webp`,

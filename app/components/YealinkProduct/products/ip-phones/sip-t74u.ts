@@ -6,7 +6,7 @@ export const sipT74u: YealinkProductData = {
   slug: "sip-t74u",
   seo: {
     title: "Yealink SIP-T74U IP Phone Dubai | Color Screen SIP Phone | GS IT",
-    description: "A multifunctional SIP phone with a 4.3-inch color screen, 10 LED line keys and a USB port for a headset, recording, Wi-Fi or Bluetooth dongles.",
+    description: "Yealink SIP-T74U IP phone in Dubai from GS IT, with a 4.3-inch color screen, 10 LED line keys and a USB port for headsets and dongles.",
   },
   name: "Yealink SIP-T74U",
   image: "/assets/images/yealink/ip-phones/sip-t74u/gallery-1.webp",
@@ -14,8 +14,8 @@ export const sipT74u: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T74U" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t74u/gallery-1.webp", alt: "Yealink SIP-T74U, image 1" },
-      { src: "/assets/images/yealink/ip-phones/sip-t74u/gallery-2.webp", alt: "Yealink SIP-T74U, image 2" },
+      { src: "/assets/images/yealink/ip-phones/sip-t74u/gallery-1.webp", alt: "Yealink SIP-T74U T7 series SIP phone" },
+      { src: "/assets/images/yealink/ip-phones/sip-t74u/gallery-2.webp", alt: "Yealink SIP-T74U T7 series SIP phone, view 2" },
     ],
     tag: "T7 series SIP phone",
     heading: "Yealink SIP-T74U\n Multifunctional SIP phone",

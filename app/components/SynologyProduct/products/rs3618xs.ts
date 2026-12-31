@@ -61,16 +61,16 @@ export const rs3618xs: SynologyProductData = {
       { value: "500", title: "SMB connections", text: "The count comes from FSCT testing." },
       { value: "900", title: "Synology Office users", text: "Synology Drive matches this figure." },
       { value: "4,096", title: "System snapshots", text: "Each shared folder can keep 256." },
-      { value: "75", title: "IP cameras at 1080p", text: "Two licences ship with the unit." },
+      { value: "75", title: "IP cameras at 1080p", text: "Two licenses ship with the unit." },
       { value: "128", title: "Internal volumes", text: "Volumes can use Btrfs or ext4." },
-      { value: "1,100", title: "MailPlus users", text: "Extra accounts require licences." },
+      { value: "1,100", title: "MailPlus users", text: "Extra accounts require licenses." },
     ],
   },
   toolsData: {
     tag: "Virtualization & Backup",
     heading: "Hypervisor Support\n With Built-In Recovery",
     highlightLast: 3,
-    subhead: "The RS3618xs serves as VM storage for Microsoft, VMware, Citrix and OpenStack platforms. Licence-free backup and restore tools come with DSM.",
+    subhead: "The RS3618xs serves as VM storage for Microsoft, VMware, Citrix and OpenStack platforms. License-free backup and restore tools come with DSM.",
     items: [
       { title: "VMware vSphere", text: "ESXi 6.5, 6.7, 7.0 and 8.0 (up to U2)" },
       { title: "Microsoft Hyper-V", text: "Windows Server 2025, 2019, 2016, 2012 R2 and 2012" },
@@ -81,7 +81,7 @@ export const rs3618xs: SynologyProductData = {
   },
   specsData: {
     tag: "Specifications",
-    heading: "Unit Data\n Organised for Comparison",
+    heading: "Unit Data\n Organized for Comparison",
     highlightLast: 3,
     subhead: "Hardware, power and service values for the RS3618xs are arranged by topic.",
     columns: [
@@ -187,11 +187,11 @@ export const rs3618xs: SynologyProductData = {
           title: "DSM Packages",
           rows: [
             { label: "Synology Drive", value: "900 users; 15,000,000 hosted files" },
-            { label: "Surveillance Station", value: "2 default licences; 75 channels at 1080p" },
+            { label: "Surveillance Station", value: "2 default licenses; 75 channels at 1080p" },
             { label: "Snapshot Replication", value: "256 per shared folder; 64 per LUN; 4,096 per system" },
             { label: "Replication Tasks", value: "32 for shared folders; 16 for LUNs; 32 per system" },
             { label: "SAN Manager", value: "64 iSCSI targets; 128 LUNs" },
-            { label: "Virtual Machine Manager", value: "8 VM instances; 8 Virtual DSM (1 free licence)" },
+            { label: "Virtual Machine Manager", value: "8 VM instances; 8 Virtual DSM (1 free license)" },
             { label: "Synology Office", value: "900 users" },
             { label: "Synology Chat", value: "500 users" },
             { label: "MailPlus", value: "5 free accounts; 1,100 users" },
@@ -238,8 +238,8 @@ export const rs3618xs: SynologyProductData = {
       { question: "Which hypervisors are certified?", answer: "VMware vSphere ESXi 6.5 to 8.0, Hyper-V on Windows Server 2025, 2019, 2016, 2012 R2 and 2012, XenServer 7 and OpenStack Cinder are all certified." },
       { question: "What is the maximum drive count?", answer: "Two RX1217 or RX1217RP units bring the system to 36 drives." },
       { question: "Is there an SSD cache option?", answer: "SATA SSDs in the bays can act as read/write cache. NVMe SSDs can also serve as cache when installed in an M2D20 or E10M20-T1 card." },
-      { question: "What does the warranty include?", answer: "Synology’s hardware warranty runs for five years. While it lasts, our team raises claims with Synology and organises any replacement." },
-      { question: "What help is available after setup?", answer: "We follow licence and warranty expiry for you, send renewal reminders and take care of renewals. With the optional AMC, firmware is kept updated, user requests are answered, faults are fixed and critical issues get a 10-minute remote response." },
+      { question: "What does the warranty include?", answer: "Synology’s hardware warranty runs for five years. While it lasts, our team raises claims with Synology and organizes any replacement." },
+      { question: "What help is available after setup?", answer: "We follow license and warranty expiry for you, send renewal reminders and take care of renewals. With the optional AMC, firmware is kept updated, user requests are answered, faults are fixed and you get a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

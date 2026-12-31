@@ -13,11 +13,13 @@ export const page: MicrosoftPageData = {
     title: "Microsoft 365 Tenant-to-Tenant Migration in Dubai | GS IT",
     description:
       "Microsoft 365 (Office 365) tenant-to-tenant migration in Dubai for mergers, acquisitions and divestitures: mailboxes, OneDrive, domains and devices, by GS IT.",
-    ogTitle: "Merging or Splitting Microsoft 365 Tenants? Plan the Move with GS IT",
+    ogTitle:
+      "Merging or Splitting Microsoft 365 Tenants? Plan the Move with GS IT",
     ogDescription:
       "Mailboxes and OneDrive pre-staged in the background, specialist tools for Teams and SharePoint, and one planned cutover window for your domain. Based in Dubai.",
     // Share image: app/(user)/tenant-to-tenant-migration-services/page.tsx takes it from the banner (mobile banner, real size and type, banner alt)
-    image: "/assets/images/microsoft/tenant-to-tenant-migration-services-mobile-banner-wide.jpg",
+    image:
+      "/assets/images/microsoft/tenant-to-tenant-migration-services-mobile-banner-wide.jpg",
     imageWidth: 1600,
     imageHeight: 1520,
     imageType: "image/jpeg",
@@ -70,7 +72,10 @@ export const page: MicrosoftPageData = {
       category: "Microsoft Services",
       description:
         "GS IT moves mailboxes, OneDrive, Teams, SharePoint and domains between Microsoft 365 tenants for mergers, acquisitions and divestitures, and reconnects users and devices afterwards.",
-      audience: { audienceType: "Businesses going through mergers, acquisitions, divestitures or rebranding" },
+      audience: {
+        audienceType:
+          "Businesses going through mergers, acquisitions, divestitures or rebranding",
+      },
     }),
   ],
   heroPhoto: true, // full-width photo banner (was a framed illustration)
@@ -84,12 +89,16 @@ export const page: MicrosoftPageData = {
     highlightLast: 5,
     description:
       "When companies merge, split or rebrand, their Microsoft 365 (formerly Office 365) tenants have to follow. GS IT moves mailboxes, OneDrive, Teams, SharePoint and domains between tenants, keeps the switch short, and reconnects users and devices afterwards.",
-    backgroundImage: "/assets/images/microsoft/tenant-to-tenant-migration-services-banner-wide.jpeg",
+    backgroundImage:
+      "/assets/images/microsoft/tenant-to-tenant-migration-services-banner-wide.jpeg",
     backgroundImageAlt:
       "Monitor showing Microsoft 365 data moving between two tenants, with Teams, OneDrive, SharePoint and Outlook icons",
-    mobbanner: "/assets/images/microsoft/tenant-to-tenant-migration-services-mobile-banner-wide.jpg",
-    tabletImage: "/assets/images/microsoft/tenant-to-tenant-migration-services-tablet-banner.jpg", // tablets: smaller monitor, clear of the copy
-    tabletImageFade: "linear-gradient(90deg, #fff 0%, #fff 50%, rgb(255 255 255 / 0) 66%)",
+    mobbanner:
+      "/assets/images/microsoft/tenant-to-tenant-migration-services-mobile-banner-wide.jpg",
+    tabletImage:
+      "/assets/images/microsoft/tenant-to-tenant-migration-services-tablet-banner.jpg", // tablets: smaller monitor, clear of the copy
+    tabletImageFade:
+      "linear-gradient(90deg, #fff 0%, #fff 50%, rgb(255 255 255 / 0) 66%)",
     buttons: [
       {
         text: "See what moves",

@@ -5,7 +5,7 @@ import { DCS_IMG as IMG, MX_DATASHEETS as DS, dcsCrumbs, mxHeroButtons, mxEnquir
 export const wt15Dongle: LogitechProductData = {
   slug: "wt15-dongle-wt15m-wt15s",
   seo: {
-    title: "MAXHUB WT15 Dongle (WT15M / WT15S) | GS IT",
+    title: "MAXHUB WT15 | Wireless Sharing Dongle in Dubai | GS IT",
     description: "MAXHUB WT15 wireless screen sharing dongle from GS IT. WT15M and WT15S models with 4K sharing, touchback, USB-C with a USB-A adapter and wireless BYOD on the WT15M.",
   },
   name: "MAXHUB WT15 Dongle (WT15M / WT15S)",

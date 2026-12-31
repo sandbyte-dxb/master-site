@@ -13,7 +13,7 @@ type FieldConfig = NonNullable<ContactSectionData["formFields"]>[number];
 
 const DEFAULT_FIELDS: FieldConfig[] = [
   { label: "Name*", type: "text" },
-  { label: "Company", type: "text" },
+  { label: "Company*", type: "text" },
   { label: "Phone*", type: "tel" },
   { label: "Email*", type: "email" },
 ];
@@ -25,15 +25,14 @@ const AUTOCOMPLETE: Record<string, string> = {
   email: "email",
 };
 
-// "Company*" -> { name: "company", label: "Company", required: false }.
-// Company is always optional, whatever the page data says; name, email and phone
-// are always required. Other fields are required when their label ends in "*".
+// "Company*" -> { name: "company", label: "Company", required: true }.
+// Name, company, email and phone are always required, whatever the page data says. Other fields are required when their label ends in "*".
 // The label keeps no "*": the form shows a red RequiredMark instead.
 function describeField({ label, type }: FieldConfig) {
   const text = withoutStar(label).trim();
   const name = text.replace(/[^a-zA-Z0-9]/g, "").toLowerCase() || type;
   const contactField = contactFieldForName(name);
-  const required = contactField ? contactField !== "company" : /\*\s*$/.test(label);
+  const required = contactField ? true : /\*\s*$/.test(label);
   return { name, type, contactField, required, label: text };
 }
 

@@ -53,7 +53,7 @@ export const cloudengineS5735LV2: LogitechProductData = {
       { icon: swIcons.lock, title: "Stacking", description: "2 x 12GE dedicated stack ports." },
       { icon: swIcons.chart, title: "PoE+", description: "Powers phones, cameras and Wi-Fi 6 access points." },
       { icon: swIcons.wrench, title: "Sized and installed by GS IT", description: "We survey your site, size the model and install it to a documented design." },
-      { icon: swIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Critical issues get a 10-minute remote response under a GS IT AMC contract." },
+      { icon: swIcons.headset, title: "Support after go-live", description: "Monitoring, firmware updates and on-site help. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   overviewData: {
@@ -111,7 +111,7 @@ export const cloudengineS5735LV2: LogitechProductData = {
       { question: "Who is the CloudEngine S5735-L-V2 for?", answer: "Offices that need Layer 3 access, with 2.5GE where Wi-Fi 6 access points or faster devices connect. We confirm the model after reviewing your site, users and requirements." },
       { question: "Is the CloudEngine S5735-L-V2 a current Huawei model?", answer: "Yes. It is in Huawei's current product range. We don't list end-of-sale models, and we can recommend the replacement for older equipment you run today." },
       { question: "Can you replace our existing switches?", answer: "Yes, from Huawei or another brand. We map every port and VLAN to the new switches and cut over outside working hours." },
-      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the CloudEngine S5735-L-V2, then support it after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response." },
+      { question: "Do you install and support it?", answer: "Yes. GS IT is a Huawei partner in Dubai. We configure and install the CloudEngine S5735-L-V2, then support it after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

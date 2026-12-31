@@ -1,18 +1,29 @@
 import type { Metadata } from "next";
 import ElvService from "@/app/components/ElvServices/Index";
 import { elvJsonLd, elvMetadata } from "@/app/components/ElvServices/seo";
-import { visitorManagementSystem } from "@/app/components/ElvServices/data/visitor-management-system";
+import { visitorManagementSystem as data } from "@/app/components/ElvServices/data/visitor-management-system";
+import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 
-const base = elvMetadata(visitorManagementSystem);
+// Share image follows the banner by itself: the mobile banner, its real size and type, and the banner alt
+const shareImageOf = () =>
+  bannerShareImage({ mobbanner: data.hero.mobileImage, backgroundImage: data.hero.image.src, backgroundImageAlt: data.hero.image.alt });
 
-// og:locale from the handoff (en_AE)
-export const metadata: Metadata = { ...base, openGraph: { ...base.openGraph, locale: "en_AE" } };
+export async function generateMetadata(): Promise<Metadata> {
+  const base = elvMetadata(data);
+  const shareImage = await shareImageOf();
+  return {
+    ...base,
+    // og:locale from the handoff (en_AE)
+    openGraph: { ...base.openGraph, locale: "en_AE", images: shareImage ? [shareImage] : base.openGraph?.images },
+    twitter: { ...base.twitter, images: shareImage ? [{ url: shareImage.url, alt: shareImage.alt }] : base.twitter?.images },
+  };
+}
 
-const page = () => (
-  <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: elvJsonLd(visitorManagementSystem) }} />
-    <ElvService page={visitorManagementSystem} />
-  </>
-);
-
-export default page;
+export default function Page() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: elvJsonLd(data) }} />
+      <ElvService page={data} />
+    </>
+  );
+}

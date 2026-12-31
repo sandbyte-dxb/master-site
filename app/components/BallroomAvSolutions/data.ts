@@ -5,10 +5,12 @@ const data = {
     tag: "Ballroom Audio Visual Solutions · Dubai & UAE",
     heading: "Ballroom AV \n Solutions in Dubai",
     highlightLast: 3,
-    description: "GS IT transforms ballroom spaces through integrated AV infrastructure, helping your venue teams run formal events, high-stakes galas, and banquets with total confidence.",
-    backgroundImage: "/assets/images/ballroom/banner.jpeg",
-    mobbanner: "/assets/images/ballroom/22.jpeg",
-    backgroundImageAlt: "Ballroom set with round banquet tables, a draped stage and projection screens on truss stands",
+    description:
+      "GS IT transforms ballroom spaces through integrated AV infrastructure, helping your venue teams run formal events, high-stakes galas, and banquets with total confidence.",
+    backgroundImage: "/assets/images/ballroom/ballroom-hero.jpg",
+    mobbanner: "/assets/images/ballroom/ballroom-banner-mobile.jpg",
+    backgroundImageAlt:
+      "Ballroom set for a banquet with round tables, white rose centerpieces, gold chairs and a projection screen on a truss frame",
     buttons: [
       {
         text: "Plan your room layouts",
@@ -51,11 +53,12 @@ const data = {
     tag: "Overview",
     heading: "Host Impactful \n Gatherings in Your Ballroom",
     highlightLast: 4,
-    subhead: "GS IT designs complete ballroom AV setups that give every table clear speech and sharp visuals.",
+    subhead:
+      "GS IT designs complete ballroom AV setups that give every table clear speech and sharp visuals.",
     items: [
       {
         type: "image",
-        image: "/assets/images/ballroom/overview1.jpeg",
+        image: "/assets/images/ballroom/ballroom-overview.jpg",
         title: "",
         alt: "Ballroom with blue lighting, round banquet tables and two projection screens flanking a draped stage",
       },
@@ -63,31 +66,35 @@ const data = {
         type: "card",
         icon: "DoorClosed",
         title: "High-Resolution Visuals",
-        description: "Direct-view LED screens keep content bright and sharp, while projection covers large or irregular walls.",
+        description:
+          "Direct-view LED screens keep content bright and sharp, while projection covers large or irregular walls.",
       },
       {
         type: "card",
         icon: "Volume2",
         title: "Speech-First Audio Tuning",
-        description: "Digital processors tune each speaker zone, and feedback control reduces microphone ringing.",
+        description:
+          "Digital processors tune each speaker zone, and feedback control reduces microphone ringing.",
       },
       {
         type: "card",
         icon: "UserStar",
         title: "Same-Day Event Turnovers",
-        description: "Reconfigure lighting, audio, and displays in seconds using single-touch global presets on the touch panels.",
+        description:
+          "Reconfigure lighting, audio, and displays in seconds using single-touch global presets on the touch panels.",
       },
       {
         type: "card",
         icon: "Users",
         title: "Hybrid Event Readiness",
-        description: "PTZ cameras and streaming encoders connect remote speakers and online guests with the live ballroom event.",
+        description:
+          "PTZ cameras and streaming encoders connect remote speakers and online guests with the live ballroom event.",
       },
       {
         type: "image",
-        image: "/assets/images/ballroom/overview2.jpeg",
+        image: "/assets/images/ballroom/ballroom-overview-2.jpg",
         title: "",
-        alt: "Ballroom set for a gala dinner with blue table linens, linear ceiling lighting, a large screen and speakers on stands",
+        alt: "Ballroom set for a gala dinner with blue table linens, two large screens, speakers on stands and a stage with blue and purple drapes",
       },
     ],
   },
@@ -95,7 +102,8 @@ const data = {
     tag: "Room Combining",
     heading: "Divide the Hall \n or Open It as One Room",
     highlightLast: 4,
-    subhead: "Our ballroom AV solutions let one hall run as several rooms or as one open space. Sound and screens change as air walls move.",
+    subhead:
+      "Our ballroom AV solutions let one hall run as several rooms or as one open space. Sound and screens change as air walls move.",
     planLabel: "Ballroom plan · top view",
     legend: [
       {
@@ -196,7 +204,8 @@ const data = {
     ],
     cta: {
       title: "Not sure which layout suits your space?",
-      description: "Share your floor plan and the event formats you host, and we will outline the best layout options.",
+      description:
+        "Share your floor plan and the event formats you host, and we will outline the best layout options.",
       button: "Talk to an AV specialist",
       href: "#contact",
       hideUrl: true,
@@ -206,7 +215,8 @@ const data = {
     tag: "AV Technology Range",
     heading: "Complete Ballroom \n AV Setup for Your Venue",
     highlightLast: 5,
-    subhead: "Selecting the right hardware components adapts your ballroom setup for clear acoustic coverage and sharp visual presentation.",
+    subhead:
+      "Selecting the right hardware components adapts your ballroom setup for clear acoustic coverage and sharp visual presentation.",
     cardData: [
       {
         id: "audio-qa",
@@ -215,19 +225,22 @@ const data = {
           {
             titleLine1: "Fine-Pitch LED Video Wall",
             titleLine2: "",
-            description: "Bright, bezel-free panels suit galas and high-impact stage backdrops.",
+            description:
+              "Bright, bezel-free panels suit galas and high-impact stage backdrops.",
             image: "/assets/images/ballroom/d1.jpeg",
           },
           {
             titleLine1: "Laser Projection & Motorized Screens",
             titleLine2: "",
-            description: "High-lumen projectors paired with drop-down screens fit large walls.",
+            description:
+              "High-lumen projectors paired with drop-down screens fit large walls.",
             image: "/assets/images/ballroom/d2.jpeg",
           },
           {
             titleLine1: "Confidence & Side Displays",
             titleLine2: "",
-            description: "Stage monitors prompt presenters while side displays serve rear seats.",
+            description:
+              "Stage monitors prompt presenters while side displays serve rear seats.",
             image: "/assets/images/ballroom/d3.jpeg",
           },
         ],
@@ -239,25 +252,29 @@ const data = {
           {
             titleLine1: "Line Array Systems",
             titleLine2: "",
-            description: "Rigged speaker clusters project clear audio across deep, tall halls.",
+            description:
+              "Rigged speaker clusters project clear audio across deep, tall halls.",
             image: "/assets/images/ballroom/sl1.jpeg",
           },
           {
             titleLine1: "Distributed Ceiling Speakers",
             titleLine2: "",
-            description: "Low-profile ceiling speakers deliver balanced speech and background music.",
+            description:
+              "Low-profile ceiling speakers deliver balanced speech and background music.",
             image: "/assets/images/ballroom/sl2.jpeg",
           },
           {
             titleLine1: "Delay & Fill Speakers",
             titleLine2: "",
-            description: "Delays keep far tables in sync with the stage as fills cover front rows and corners.",
+            description:
+              "Delays keep far tables in sync with the stage as fills cover front rows and corners.",
             image: "/assets/images/ballroom/sl3.jpeg",
           },
           {
             titleLine1: "Assistive Listening Systems",
             titleLine2: "",
-            description: "IR or RF receivers carry room audio to guests who need hearing support.",
+            description:
+              "IR or RF receivers carry room audio to guests who need hearing support.",
             image: "/assets/images/ballroom/sl4.jpeg",
           },
         ],
@@ -269,25 +286,29 @@ const data = {
           {
             titleLine1: "Handheld & Headset Wireless",
             titleLine2: "",
-            description: "Handheld mics fit panel talks, and headsets free walking presenters.",
+            description:
+              "Handheld mics fit panel talks, and headsets free walking presenters.",
             image: "/assets/images/ballroom/mm1.jpeg",
           },
           {
             titleLine1: "Gooseneck Lectern Microphones",
             titleLine2: "",
-            description: "Fixed podium mics pick up stable audio at set speaking distances.",
+            description:
+              "Fixed podium mics pick up stable audio at set speaking distances.",
             image: "/assets/images/ballroom/mm2.jpeg",
           },
           {
             titleLine1: "Ceiling & Audience Microphones",
             titleLine2: "",
-            description: "Ceiling arrays suit low-ceiling sections while roving mics take audience Q&A.",
+            description:
+              "Ceiling arrays suit low-ceiling sections while roving mics take audience Q&A.",
             image: "/assets/images/ballroom/mm3.jpeg",
           },
           {
             titleLine1: "Digital Mixing Consoles",
             titleLine2: "",
-            description: "Compact digital mixers give operators hands-on control at live galas.",
+            description:
+              "Compact digital mixers give operators hands-on control at live galas.",
             image: "/assets/images/ballroom/mm4.jpeg",
           },
         ],
@@ -299,25 +320,29 @@ const data = {
           {
             titleLine1: "Audio DSP Processors",
             titleLine2: "",
-            description: "Processors manage levels, delays and feedback control for each zone.",
+            description:
+              "Processors manage levels, delays and feedback control for each zone.",
             image: "/assets/images/ballroom/pc1.jpeg",
           },
           {
             titleLine1: "Control Processors & Touch Panels",
             titleLine2: "",
-            description: "A central processor runs the logic while staff use simple panel pages.",
+            description:
+              "A central processor runs the logic while staff use simple panel pages.",
             image: "/assets/images/ballroom/pc2.jpeg",
           },
           {
             titleLine1: "Matrix Switching & AV over IP",
             titleLine2: "",
-            description: "Networked matrix switchers route video sources to target displays.",
+            description:
+              "Networked matrix switchers route video sources to target displays.",
             image: "/assets/images/ballroom/pc3.jpeg",
           },
           {
             titleLine1: "DMX Lighting Integration",
             titleLine2: "",
-            description: "DMX gateways let AV presets recall house and stage lighting scenes.",
+            description:
+              "DMX gateways let AV presets recall house and stage lighting scenes.",
             image: "/assets/images/ballroom/pc4.jpeg",
           },
         ],
@@ -329,37 +354,43 @@ const data = {
           {
             titleLine1: "PTZ Cameras & IMAG",
             titleLine2: "",
-            description: "PTZ cameras send close-ups of presenters to the main and side screens.",
+            description:
+              "PTZ cameras send close-ups of presenters to the main and side screens.",
             image: "/assets/images/ballroom/si1.jpeg",
           },
           {
             titleLine1: "Video Production Switchers",
             titleLine2: "",
-            description: "Switchers cut between cameras and slides for the screens and stream.",
+            description:
+              "Switchers cut between cameras and slides for the screens and stream.",
             image: "/assets/images/ballroom/si2.jpeg",
           },
           {
             titleLine1: "Streaming Encoders & Recording",
             titleLine2: "",
-            description: "Encoders send the live feed online while recording it for later use.",
+            description:
+              "Encoders send the live feed online while recording it for later use.",
             image: "/assets/images/ballroom/si3.jpeg",
           },
           {
             titleLine1: "Stage Floor Boxes & Inputs",
             titleLine2: "",
-            description: "Recessed floor connectivity offers reliable, wired backup points.",
+            description:
+              "Recessed floor connectivity offers reliable, wired backup points.",
             image: "/assets/images/ballroom/si4.jpeg",
           },
           {
             titleLine1: "Cabling & AV Network",
             titleLine2: "",
-            description: "Certified cabling and a dedicated AV network link racks and rooms.",
+            description:
+              "Certified cabling and a dedicated AV network link racks and rooms.",
             image: "/assets/images/ballroom/si5.jpeg",
           },
           {
             titleLine1: "Racks & Power Distribution",
             titleLine2: "",
-            description: "Ventilated racks with sequenced power protect the core AV equipment.",
+            description:
+              "Ventilated racks with sequenced power protect the core AV equipment.",
             image: "/assets/images/ballroom/si6.jpeg",
           },
         ],
@@ -367,7 +398,8 @@ const data = {
     ],
     cta: {
       title: "Unsure which screen or speaker suits your hall?",
-      description: "Share your hall size and event mix with our team and get a customized layout for your ballroom AV setup in Dubai.",
+      description:
+        "Share your hall size and event mix with our team and get a customized layout for your ballroom AV setup in Dubai.",
       button: "Talk to an engineer",
       href: "/contact-it-services-dubai",
       background: "bg-[#F5F9FC]",
@@ -377,7 +409,8 @@ const data = {
     tag: "Event Presets",
     heading: "One Touch. \n Any Event Format.",
     highlightLast: 3,
-    subhead: "Streamline room setup using custom presets configured to match the exact demands of any occasion.",
+    subhead:
+      "Streamline room setup using custom presets configured to match the exact demands of any occasion.",
     servicesData: [
       {
         icon: "SquareUser",
@@ -424,7 +457,8 @@ const data = {
       {
         icon: "Monitor",
         title: "Training Day",
-        description: "Lectern audio and slides load together across the screens.",
+        description:
+          "Lectern audio and slides load together across the screens.",
         featured: false,
         href: "",
       },
@@ -436,13 +470,15 @@ const data = {
         href: "",
       },
     ],
-    footerdata: "*Presets are set up with your banquet team during commissioning. New event formats can be added later without rewiring.",
+    footerdata:
+      "*Presets are set up with your banquet team during commissioning. New event formats can be added later without rewiring.",
   },
   challengesData: {
     tag: "The Problem & Our Solution",
     heading: "Tackling Everyday \n Ballroom AV Challenges",
     highlightLast: 3,
-    subhead: "Most ballroom AV issues are easier to prevent when they are addressed at the design stage.",
+    subhead:
+      "Most ballroom AV issues are easier to prevent when they are addressed at the design stage.",
     problemLabel: "The Problem",
     solutionLabel: "Our Solution",
     rows: [
@@ -488,10 +524,12 @@ const data = {
     tag: "Support After Handover",
     heading: "Ongoing Care & \n Long-Term Reliability",
     highlightLast: 2,
-    subhead: "Routine maintenance addresses daily wear across your ballroom AV setup and keeps performance consistent over time.",
+    subhead:
+      "Routine maintenance addresses daily wear across your ballroom AV setup and keeps performance consistent over time.",
     plan: {
       title: "Ballroom AV AMC",
-      description: "Keep your ballroom event-ready with planned maintenance visits and remote health checks under one SLA-backed contract.",
+      description:
+        "Keep your ballroom event-ready with planned maintenance visits and remote health checks under one SLA-backed contract.",
       rows: [
         {
           label: "Critical response",
@@ -519,32 +557,38 @@ const data = {
       {
         icon: "/assets/images/icons/margin-vertical.svg",
         title: "Blend & Color Checks",
-        description: "Screen alignment, color and brightness are rechecked on each visit so every display stays consistent.",
+        description:
+          "Screen alignment, color and brightness are rechecked on each visit so every display stays consistent.",
       },
       {
         icon: "Spotlight",
         title: "Light-Source Tracking",
-        description: "Projector hours are logged to plan replacements in advance.",
+        description:
+          "Projector hours are logged to plan replacements in advance.",
       },
       {
         icon: "Database",
         title: "Preset & Settings Backups",
-        description: "Event presets and DSP settings are saved for quick recovery after a fault.",
+        description:
+          "Event presets and DSP settings are saved for quick recovery after a fault.",
       },
       {
         icon: "FileText",
         title: "Content Support",
-        description: "Our team helps load new content and checks that it plays as intended.",
+        description:
+          "Our team helps load new content and checks that it plays as intended.",
       },
       {
         icon: "GraduationCap",
         title: "Refresher Training",
-        description: "New operators receive hands-on training whenever your staff changes.",
+        description:
+          "New operators receive hands-on training whenever your staff changes.",
       },
       {
         icon: "Scaling",
         title: "Room Expansion",
-        description: "Extra audio zones, screens or a second hall can be added on the same platform.",
+        description:
+          "Extra audio zones, screens or a second hall can be added on the same platform.",
       },
     ],
   },
@@ -557,7 +601,8 @@ const data = {
     tag: "Why Choose Us",
     heading: "Uncompromised Quality \n in Ballroom AV Integration",
     highlightLast: 4,
-    subhead: "GS IT delivers scalable ballroom AV setups that adapt as venue demands and event formats change over time.",
+    subhead:
+      "GS IT delivers scalable ballroom AV setups that adapt as venue demands and event formats change over time.",
     feature: {
       title: "One Partner for the AV & IT Behind Your Ballroom",
       text: "Ballroom projects often involve an AV vendor and a cabling contractor with a network team on top. GS IT handles all three under one contract with one point of contact.",
@@ -583,11 +628,13 @@ const data = {
     items: [
       {
         title: "Control Code Written In-House",
-        description: "Our engineers write and update your touch panel programs.",
+        description:
+          "Our engineers write and update your touch panel programs.",
       },
       {
         title: "Visiting Crew Tie-In Points",
-        description: "Guest crews patch into stage boxes with no venue rewiring.",
+        description:
+          "Guest crews patch into stage boxes with no venue rewiring.",
       },
       {
         title: "Local Authority Compliance",
@@ -595,7 +642,8 @@ const data = {
       },
       {
         title: "Existing Kit Kept in Use",
-        description: "Working displays and speakers stay to protect your budget.",
+        description:
+          "Working displays and speakers stay to protect your budget.",
       },
       {
         title: "Scales as Halls Expand",
@@ -613,7 +661,8 @@ const data = {
     highlightLast: 4,
     imageSrc: "/assets/images/video-conf/GS.AV.svg",
     imageAlt: "GS AV",
-    rightDescription: "We specify ballroom audio visual solutions from proven audio and display makers with control platforms suited to each hall.",
+    rightDescription:
+      "We specify ballroom audio visual solutions from proven audio and display makers with control platforms suited to each hall.",
   },
   partnersCategories: [
     {
@@ -637,7 +686,8 @@ const data = {
     tag: "Deployment",
     heading: "How a Ballroom Project \n Moves from Survey to Handover",
     highlightLast: 5,
-    subhead: "Our structured deployment workflow aligns site engineering and rack staging with venue operating schedules.",
+    subhead:
+      "Our structured deployment workflow aligns site engineering and rack staging with venue operating schedules.",
     labels: {
       list: "What happens",
       you: "Your involvement",
@@ -775,47 +825,60 @@ const data = {
     faqData: [
       {
         question: "How long does a ballroom AV setup take?",
-        answer: "The timeline depends on hall size, partition layout and equipment lead times. Projects involving custom ceiling rigging or large LED display walls need more time to complete. GS IT structures the overall ballroom AV setup schedule to align with venue availability and pre-site preparation.",
+        answer:
+          "The timeline depends on hall size, partition layout and equipment lead times. Projects involving custom ceiling rigging or large LED display walls need more time to complete. GS IT structures the overall ballroom AV setup schedule to align with venue availability and pre-site preparation.",
       },
       {
-        question: "Can the installation go ahead while our hotel keeps hosting events?",
-        answer: "Yes. We plan the work around your booking calendar to keep disruption low. Drilling, ceiling work and main cable pulls can be scheduled after hours or between events. In divisible halls, our team can often work in one section while the others host events.",
+        question:
+          "Can the installation go ahead while our hotel keeps hosting events?",
+        answer:
+          "Yes. We plan the work around your booking calendar to keep disruption low. Drilling, ceiling work and main cable pulls can be scheduled after hours or between events. In divisible halls, our team can often work in one section while the others host events.",
       },
       {
         question: "What do you need from us to prepare a ballroom AV proposal?",
-        answer: "An architectural floor plan with ceiling heights, reflected ceiling plans (RCP), and existing electrical layouts provides the baseline for initial design. Target seating capacities across your regular room configurations help us calculate screen sizes and audio coverage. These details allow GS IT to build precise ballroom AV design solutions with minimal revision cycles.",
+        answer:
+          "An architectural floor plan with ceiling heights, reflected ceiling plans (RCP), and existing electrical layouts provides the baseline for initial design. Target seating capacities across your regular room configurations help us calculate screen sizes and audio coverage. These details allow GS IT to build precise ballroom AV design solutions with minimal revision cycles.",
       },
       {
         question: "Do we need acoustic treatment in our ballroom?",
-        answer: "Acoustic treatment becomes necessary when reflective surfaces like marble or glass degrade speech intelligibility. GS IT conducts site measurements when designing a ballroom AV solution to identify flutter echoes. Where DSP tuning alone cannot resolve sound reflection issues, we recommend targeted acoustic drapes or wall panels.",
+        answer:
+          "Acoustic treatment becomes necessary when reflective surfaces like marble or glass degrade speech intelligibility. GS IT conducts site measurements when designing a ballroom AV solution to identify flutter echoes. Where DSP tuning alone cannot resolve sound reflection issues, we recommend targeted acoustic drapes or wall panels.",
       },
       {
         question: "How many wireless microphones does our ballroom need?",
-        answer: "Microphone quantities depend directly on the peak presentation demands of your venue. Simple banquets need two handheld channels for speeches, whereas corporate galas require additional mics and wireless options for panel speakers. We configure ballroom audio visual solutions around your busiest event formats with extra receiver slots available.",
+        answer:
+          "Microphone quantities depend directly on the peak presentation demands of your venue. Simple banquets need two handheld channels for speeches, whereas corporate galas require additional mics and wireless options for panel speakers. We configure ballroom audio visual solutions around your busiest event formats with extra receiver slots available.",
       },
       {
         question: "Can our ballroom ceiling carry LED screens and line arrays?",
-        answer: "Overhead structural capacity depends on dedicated rigging points and ceiling framework ratings. GS IT confirms load ratings with the venue and its structural engineer before specifying heavy display arrays for a ballroom AV solution in Dubai. If overhead rigging points prove insufficient, ground-supported or wall-mounted options provide reliable alternatives.",
+        answer:
+          "Overhead structural capacity depends on dedicated rigging points and ceiling framework ratings. GS IT confirms load ratings with the venue and its structural engineer before specifying heavy display arrays for a ballroom AV solution in Dubai. If overhead rigging points prove insufficient, ground-supported or wall-mounted options provide reliable alternatives.",
       },
       {
         question: "Should our ballroom use an LED wall or projection?",
-        answer: "LED walls stay bright under full house lighting and suit launches and galas. Projection costs less for very large images and the screens can retract when not in use. Many venues pair an LED wall at the main stage with projection in the divided sections.",
+        answer:
+          "LED walls stay bright under full house lighting and suit launches and galas. Projection costs less for very large images and the screens can retract when not in use. Many venues pair an LED wall at the main stage with projection in the divided sections.",
       },
       {
         question: "Do wireless microphones need approval in the UAE?",
-        answer: "Yes. Wireless microphones must use equipment and frequency bands approved by the UAE telecom regulator, TDRA, and some bands also need an individual TDRA authorization. GS IT recommends compliant systems, tells you if an authorization is needed, and scans your venue for clear channels to reduce the risk of interference during events.",
+        answer:
+          "Yes. Wireless microphones must use equipment and frequency bands approved by the UAE telecom regulator, TDRA, and some bands also need an individual TDRA authorization. GS IT recommends compliant systems, tells you if an authorization is needed, and scans your venue for clear channels to reduce the risk of interference during events.",
       },
       {
         question: "Will we need an AV technician on site for each event?",
-        answer: "Routine events run without dedicated technical staff because automated touch screen controls manage basic audio and display presets. In most of our ballroom AV setups, one preset loads the microphones and screens along with the lighting scene. Large galas with live bands or complex show cues still benefit from a dedicated operator at the mixing console.",
+        answer:
+          "Routine events run without dedicated technical staff because automated touch screen controls manage basic audio and display presets. In most of our ballroom AV setups, one preset loads the microphones and screens along with the lighting scene. Large galas with live bands or complex show cues still benefit from a dedicated operator at the mixing console.",
       },
       {
-        question: "Can visiting DJs and bands connect to our ballroom sound system?",
-        answer: "Yes. We install stage boxes and audio tie-in panels near the stage for this purpose. Visiting crews can plug their mixer into the ballroom's sound system, and built-in limits help protect the speakers from overload. Your own microphone settings and room presets stay saved, so your team can return to them after the event.",
+        question:
+          "Can visiting DJs and bands connect to our ballroom sound system?",
+        answer:
+          "Yes. We install stage boxes and audio tie-in panels near the stage for this purpose. Visiting crews can plug their mixer into the ballroom's sound system, and built-in limits help protect the speakers from overload. Your own microphone settings and room presets stay saved, so your team can return to them after the event.",
       },
       {
         question: "Can our ballroom host hybrid events?",
-        answer: "Yes. PTZ cameras and a streaming encoder can send the stage feed to your preferred online meeting platform. Remote speakers can appear on the main screens and be heard through the room system. A dedicated network segment helps keep the stream stable during the event.",
+        answer:
+          "Yes. PTZ cameras and a streaming encoder can send the stage feed to your preferred online meeting platform. Remote speakers can appear on the main screens and be heard through the room system. A dedicated network segment helps keep the stream stable during the event.",
         links: [
           {
             text: "A dedicated network segment helps keep the stream stable during the event",
@@ -825,7 +888,8 @@ const data = {
       },
       {
         question: "Do you provide maintenance and support after handover?",
-        answer: "Preventive maintenance and technical support are available after handover through an annual maintenance contract (AMC) with GS IT. AMC subscribers receive routine system checks and scheduled site visits under defined response windows. Outside an active AMC, project scope ends at handover sign-off, and future service calls are quoted individually.",
+        answer:
+          "Preventive maintenance and technical support are available after handover through an annual maintenance contract (AMC) with GS IT. AMC subscribers receive routine system checks and scheduled site visits under defined response windows. Outside an active AMC, project scope ends at handover sign-off, and future service calls are quoted individually.",
         links: [
           {
             text: "through an annual maintenance contract (AMC) with GS IT",
@@ -836,13 +900,14 @@ const data = {
     ],
   },
   ctaData: {
-    backgroundImage: "/assets/images/ballroom/ctabanner.jpeg",
+    backgroundImage: "/assets/images/ballroom/balroom-cta.jpg",
     // Phones: the photo part of the desktop CTA (no white part), shown 340px tall above the text
-    mobbanner: "/assets/images/ballroom/cta-mob-banner.webp",
+    mobbanner: "/assets/images/ballroom/ballroom-cta-mbl.png",
     tag: "Planning a Ballroom AV Project?",
     heading: "Elevate Every Gathering \n with Customized Ballroom AV",
     highlightLast: 10,
-    description: "Partner with GS IT to deliver clear visuals and balanced acoustics across your ballroom venues in the UAE.",
+    description:
+      "Partner with GS IT to deliver clear visuals and balanced acoustics across your ballroom venues in the UAE.",
     points: [
       "Ballroom site survey",
       "Coverage and sightline plans",
@@ -858,26 +923,31 @@ const data = {
     tag: "Related Services",
     heading: "Explore Related \n AV & IT Services",
     highlightLast: 4,
-    subhead: "Venues often need more than one system. These GS IT services connect closely with ballroom projects and other event spaces.",
+    subhead:
+      "Venues often need more than one system. These GS IT services connect closely with ballroom projects and other event spaces.",
     data: [
       {
         title: "Auditorium AV",
-        description: "Fixed-seat halls planned for clear speech and good sightlines.",
+        description:
+          "Fixed-seat halls planned for clear speech and good sightlines.",
         href: "/auditorium-solutions",
       },
       {
         title: "Townhall AV",
-        description: "Company-wide meetings with hybrid audio and audience Q&A.",
+        description:
+          "Company-wide meetings with hybrid audio and audience Q&A.",
         href: "/townhall-av-solutions",
       },
       {
         title: "Structured Cabling",
-        description: "Certified copper and fiber routes that feed your AV racks.",
+        description:
+          "Certified copper and fiber routes that feed your AV racks.",
         href: "/structured-cabling-company",
       },
       {
         title: "Network Infrastructure",
-        description: "Switching and Wi-Fi sized for event guests and AV traffic.",
+        description:
+          "Switching and Wi-Fi sized for event guests and AV traffic.",
         href: "/network-solutions",
       },
     ],
@@ -886,37 +956,44 @@ const data = {
     tag: "Design Factors",
     heading: "Conditions We Assess \n Before Specifying Equipment",
     highlightLast: 3,
-    subhead: "Our ballroom AV design solutions start with your room layout and surface acoustics to set speaker placement and display sizes.",
+    subhead:
+      "Our ballroom AV design solutions start with your room layout and surface acoustics to set speaker placement and display sizes.",
     data: [
       {
         number: "01",
         title: "Ceiling Height & Rigging Points",
-        description: "Ceiling height guides display and speaker choices, and rigging loads are verified.",
+        description:
+          "Ceiling height guides display and speaker choices, and rigging loads are verified.",
       },
       {
         number: "02",
         title: "Acoustics & Reverberation",
-        description: "Hard surfaces reflect sound and call for directional speakers with DSP tuning.",
+        description:
+          "Hard surfaces reflect sound and call for directional speakers with DSP tuning.",
       },
       {
         number: "03",
         title: "Sightlines & Viewing Distance",
-        description: "Farthest seating depth dictates the screen scale and presentation legibility.",
+        description:
+          "Farthest seating depth dictates the screen scale and presentation legibility.",
       },
       {
         number: "04",
         title: "Air Walls & Divisible Zones",
-        description: "Divider sensors trigger DSP matrix changes as room boundaries split or join.",
+        description:
+          "Divider sensors trigger DSP matrix changes as room boundaries split or join.",
       },
       {
         number: "05",
         title: "Power & Network Readiness",
-        description: "Dedicated circuits and network ports supply the rack rooms and FOH stations.",
+        description:
+          "Dedicated circuits and network ports supply the rack rooms and FOH stations.",
       },
       {
         number: "06",
         title: "Decor & Ambient Light",
-        description: "Chandeliers and daylight influence projector lumens and speaker placement.",
+        description:
+          "Chandeliers and daylight influence projector lumens and speaker placement.",
       },
     ],
   },

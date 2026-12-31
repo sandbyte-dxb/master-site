@@ -60,7 +60,7 @@ export const wireless9174: LogitechProductData = {
   },
   modelsData: {
     tag: "Models",
-    heading: "Two 9174 models\n for every ceiling",
+    heading: "9174 models\n for every ceiling",
     highlightLast: 3,
     subhead: "Same Wi-Fi 7 radios, with internal or external antennas. We pick the model for each space during the site survey.",
     groups: [
@@ -229,7 +229,7 @@ export const wireless9174: LogitechProductData = {
       {
         question: "Do you install and support it?",
         answer:
-          "Yes. GS IT is a Cisco partner. We survey your site, install and configure the access points, and support them after go-live. Under a GS IT AMC contract, critical issues get a 10-minute remote response.",
+          "Yes. GS IT is a Cisco partner. We survey your site, install and configure the access points, and support them after go-live. Under a GS IT AMC contract, you get a 0–10 minute remote response on all priorities.",
       },
     ],
   },

@@ -166,7 +166,7 @@
       {
         "icon": "<path d=\"M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9z\"/>",
         "title": "Voice & VLANs",
-        "description": "IP phones are recognised through LLDP-MED and voice VLAN. VLANs can be assigned per port with virtual network override."
+        "description": "IP phones are recognized through LLDP-MED and voice VLAN. VLANs can be assigned per port with virtual network override."
       }
     ]
   },
@@ -174,7 +174,7 @@
     "tag": "Specifications",
     "heading": "USW-Flex-XG at a Glance",
     "highlightLast": 3,
-    "subhead": "The Flex 10 GbE specifications are organised by group.",
+    "subhead": "The Flex 10 GbE specifications are organized by group.",
     "note": "Performance figures are the maximum published values for the Flex 10 GbE.",
     "datasheet": "/assets/datasheets/ubiquiti/switches/Ubiquiti_Flex_10_GbE_Data_Sheet.pdf",
     "panes": [
@@ -519,7 +519,7 @@
       },
       {
         "question": "Who looks after warranty problems?",
-        "answer": "GS IT manages any claim or replacement with Ubiquiti during the manufacturer warranty, and we track licence and warranty dates for you."
+        "answer": "GS IT manages any claim or replacement with Ubiquiti during the manufacturer warranty, and we track license and warranty dates for you."
       }
     ]
   },

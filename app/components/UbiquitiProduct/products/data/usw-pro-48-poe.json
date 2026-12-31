@@ -71,7 +71,7 @@
     "subhead": "Gigabit PoE ports fill most of the front, beside four SFP+ uplinks.",
     "image": {
       "src": "/assets/images/ubiquiti/switches/ubiquiti-usw-pro-48-poe-pro-48-poe-labelled-diagram-of-ports-display-and-inputs.webp",
-      "alt": "Pro 48 PoE labelled diagram of ports, display and inputs",
+      "alt": "Pro 48 PoE labeled diagram of ports, display and inputs",
       "width": 1400,
       "height": 892
     },
@@ -89,7 +89,7 @@
       {
         "icon": "<path d=\"M12 19V5M6 11l6-6 6 6\"/>",
         "title": "4 × 10G SFP+",
-        "text": "Its four uplink ports take 10G or 1G modules for fibre connections."
+        "text": "Its four uplink ports take 10G or 1G modules for fiber connections."
       },
       {
         "icon": "<path d=\"M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0z\"/><path d=\"M12 16v5\"/>",
@@ -603,7 +603,7 @@
       },
       {
         "question": "Can GS IT track our warranty dates?",
-        "answer": "Under our standard service, we log your warranty and licence dates, remind you before each one expires and can handle the renewals."
+        "answer": "Under our standard service, we log your warranty and license dates, remind you before each one expires and can handle the renewals."
       }
     ]
   },

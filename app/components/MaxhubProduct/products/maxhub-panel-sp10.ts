@@ -5,8 +5,8 @@ import { MX_IMG as IMG, MX_DATASHEETS as DS, mxCrumbs, mxHeroButtons, mxEnquiry 
 export const panelSp10: LogitechProductData = {
   slug: "panel-sp10",
   seo: {
-    title: "MAXHUB Panel SP10 | GS IT",
-    description: "MAXHUB Panel SP10 from GS IT in Dubai. A 10.95-inch room scheduling panel with native Microsoft Teams booking on MDEP, LED status bars, PoE power and four mounting options.",
+    title: "MAXHUB Panel SP10 | Room Booking Panel in Dubai | GS IT",
+    description: "MAXHUB Panel SP10 from GS IT in Dubai. A 10.95-inch room scheduling panel with Microsoft Teams booking, LED status bars and PoE power.",
   },
   name: "MAXHUB Panel SP10",
   image: `${IMG}/maxhub-panel-sp10-available-screen.webp`,
@@ -129,7 +129,7 @@ export const panelSp10: LogitechProductData = {
             { label: "Size", value: "10.95″" },
             { label: "Resolution", value: "1920 × 1200" },
             { label: "Refresh rate", value: "60Hz" },
-            { label: "Colour gamut", value: "72% NTSC (typical)" },
+            { label: "Color gamut", value: "72% NTSC (typical)" },
             { label: "Backlight", value: "ELED" },
             { label: "Brightness with glass", value: "350 nits (typical)" },
             { label: "Life", value: "≥ 30,000 hours" },

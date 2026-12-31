@@ -89,7 +89,7 @@
       {
         "icon": "<path d=\"M12 19V5M6 11l6-6 6 6\"/>",
         "title": "4 × 10G SFP+",
-        "text": "Uplink speed on each SFP+ slot is 10G or 1G for fibre links."
+        "text": "Uplink speed on each SFP+ slot is 10G or 1G for fiber links."
       },
       {
         "icon": "<path d=\"M13 3 5 13h6l-1 8 8-10h-6z\"/>",

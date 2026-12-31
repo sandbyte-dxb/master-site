@@ -216,7 +216,7 @@
       },
       {
         "icon": "<circle cx=\"12\" cy=\"10\" r=\"3\"/><path d=\"M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z\"/>",
-        "title": "Neighbour Reports",
+        "title": "Neighbor Reports",
         "description": "Through 802.11k, clients can learn about access points close by."
       },
       {
@@ -251,7 +251,7 @@
         "kicker": "Captive hotspot portal",
         "title": "Hotspot Sign-In Options",
         "items": [
-          "The venue’s logo and colours can be shown at sign-in.",
+          "The venue’s logo and colors can be shown at sign-in.",
           "Guests can be given voucher codes.",
           "Paid WiFi is available through payment-based authentication.",
           "A password can control hotspot entry.",
