@@ -34,9 +34,10 @@ const config: CablingServicePageConfig = {
     contentWidthLg: "57",
     contentWidth3xl: "57",
     descstyle: "max-w-[895px]",
-    desktopOverlay: true,
     tabletOverlay: true, // the copy runs over the photo on tablets, so it needs the tablet fade
     mobileImageHeight: 340,
+    sideFadeVariant:"light",
+    hideOverlayFrom:1400,
     contentClass: "md:max-lg:w-[65%]",
     bannerCtaBeforeDescription: true,
     bannerCtaClassName: "!text-[24px] !leading-[36px] !tracking-[-0.03em] !py-0",

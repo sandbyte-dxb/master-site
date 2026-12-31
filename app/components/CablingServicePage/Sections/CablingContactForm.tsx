@@ -26,13 +26,13 @@ const AUTOCOMPLETE: Record<string, string> = {
 };
 
 // "Company*" -> { name: "company", label: "Company", required: true }.
-// Name, company, email and phone are always required, whatever the page data says. Other fields are required when their label ends in "*".
+// Name, company, email and phone are required, whatever the label says; only Company can be switched off, with `optional`. Other fields are required when their label ends in "*".
 // The label keeps no "*": the form shows a red RequiredMark instead.
-function describeField({ label, type }: FieldConfig) {
+function describeField({ label, type, optional }: FieldConfig) {
   const text = withoutStar(label).trim();
   const name = text.replace(/[^a-zA-Z0-9]/g, "").toLowerCase() || type;
   const contactField = contactFieldForName(name);
-  const required = contactField ? true : /\*\s*$/.test(label);
+  const required = contactField ? !(optional && contactField === "company") : /\*\s*$/.test(label);
   return { name, type, contactField, required, label: text };
 }
 
