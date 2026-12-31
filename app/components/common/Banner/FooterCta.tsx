@@ -63,12 +63,16 @@ interface ctaProps {
   // (hideOverlay and hideOverlayFrom still apply). Phones keep the light layout. Same idea as in BannerMain. Off by default.
   darkModeDesktopOnly?: boolean;
   darkTone?: string; // with darkModeDesktopOnly: six-digit hex colour of the dark gradient, taken from the photo's empty side (default "#1f1f1f")
+  // Opt-in: a CSS background image, usually a gradient (e.g. "linear-gradient(90deg, #f5eae4 0%, #f5eae4 74%,
+  // rgb(245 234 228 / 0) 86%)"), that replaces the white gradient over the photo from 768px; hideOverlay and
+  // hideOverlayFrom still apply. Off by default.
+  customFade?: string;
   // No longer used: phones now show the photo as its own block above the text. Kept so existing pages still compile.
   mobileBgSize?: string;
   mobileFadeRatio?: string;
 }
 
-export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, mobileImageMaxHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, lightOverlay = false, tabletOverlay = false, stackPoints = false, imageQuality = 75, tabletImageBox, hideOverlayFrom, darkModeDesktopOnly = false, darkTone = "#1f1f1f" }: ctaProps) {
+export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, mobileImageMaxHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, lightOverlay = false, tabletOverlay = false, stackPoints = false, imageQuality = 75, tabletImageBox, hideOverlayFrom, darkModeDesktopOnly = false, darkTone = "#1f1f1f", customFade }: ctaProps) {
   // hideOverlayFrom: one class per width, hidden by a media query printed once (see the <style> below)
   const hidePx = hideOverlayFrom && hideOverlayFrom > 0 ? Math.round(hideOverlayFrom) : 0;
   const hideCls = hidePx ? ` cta-overlay-hide-${hidePx}` : "";
@@ -116,8 +120,16 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
           style={{ backgroundImage: `url('${data.tabletImage}')`, backgroundSize: tabletImageBox ? "contain" : "auto 100%", backgroundPosition: "right center" }}
         />
       )}
+      {/* Opt-in: the page's own fade in place of the white (or dark) one */}
+      {!hideOverlay && customFade && (
+        <div
+          aria-hidden="true"
+          className={`absolute inset-0 hidden ${data.tabletImage ? "xl:block" : "md:block"}${hideOverlay3xl ? " 3xl:hidden" : ""}${hideCls}`}
+          style={{ backgroundImage: customFade }}
+        />
+      )}
       {/* White behind the text, fading to transparent on the right (desktop) */}
-      {!hideOverlay && darkModeDesktopOnly && (
+      {!hideOverlay && !customFade && darkModeDesktopOnly && (
         <>
           {/* Tablets: reaches further right, as the text takes up more of the width */}
           {!data.tabletImage && (
@@ -135,7 +147,7 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
           />
         </>
       )}
-      {!hideOverlay && !darkModeDesktopOnly && (
+      {!hideOverlay && !customFade && !darkModeDesktopOnly && (
         <div className={`hidden ${data.tabletImage ? "xl:block" : "md:block"} ${hideOverlay3xl ? "3xl:hidden " : ""}absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent${lightOverlay ? " xl:from-36% xl:via-white/60 xl:via-50% xl:to-68%" : ""}${tabletOverlay ? " md:max-lg:from-60% md:max-lg:via-white/85 md:max-lg:via-76% md:max-lg:to-96% lg:max-xl:from-52% lg:max-xl:via-white/80 lg:max-xl:via-62% lg:max-xl:to-74%" : ""}${hideCls}`} />
       )}
       {hidePx > 0 && (
