@@ -15,8 +15,8 @@ export const sipT31w: YealinkProductData = {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T31W" }],
     gallery: [
       { src: "/assets/images/yealink/store/sip-t31w/gallery-1.webp", alt: "Yealink SIP-T31W IP desk phone" },
-      { src: "/assets/images/yealink/ip-phones/sip-t31w/gallery-2.webp", alt: "Yealink SIP-T31W Entry-level Wi-Fi IP phone, view 2" },
-      { src: "/assets/images/yealink/ip-phones/sip-t31w/gallery-3.webp", alt: "Yealink SIP-T31W Entry-level Wi-Fi IP phone, view 3" },
+      { src: "/assets/images/yealink/store/sip-t31w/gallery-2-clear.webp", alt: "Yealink SIP-T31W Entry-level Wi-Fi IP phone, view 2" },
+      { src: "/assets/images/yealink/store/sip-t31w/gallery-3-clear.webp", alt: "Yealink SIP-T31W screen, keypad and handset close up" },
       { src: "/assets/images/yealink/store/sip-t31w/gallery-4.webp", alt: "Yealink SIP-T31W rear housing and stand" },
     ],
     tag: "Entry-level Wi-Fi IP phone",
@@ -60,7 +60,7 @@ export const sipT31w: YealinkProductData = {
       "The SIP-T31W is the simplest phone in the current Yealink range: two lines, HD voice and built-in dual-band Wi-Fi. It suits reception counters, meeting rooms, warehouses and home offices where a wired network point is missing or hard to add.",
       "GS IT checks the Wi-Fi signal at each counter or room before installing the T31W.",
     ],
-    image: "/assets/images/yealink/ip-phones/sip-t31w/overview.webp",
+    image: "/assets/images/yealink/store/sip-t31w/overview-1-clear.webp",
     alt: "Yealink SIP-T31W",
   },
   specsData: {

@@ -15,8 +15,8 @@ export const bh70: YealinkProductData = {
     crumbs: [...headsetCrumbs, { label: "BH70" }],
     gallery: [
       { src: "/assets/images/yealink/store/bh70/gallery-1.webp", alt: "Yealink BH70 dual Bluetooth headset with boom microphone" },
-      { src: "/assets/images/yealink/headsets/bh70/gallery-2.webp", alt: "Yealink BH70 Bluetooth headset, view 2" },
-      { src: "/assets/images/yealink/headsets/bh70/gallery-3.webp", alt: "Yealink BH70 Bluetooth headset, view 3" },
+      { src: "/assets/images/yealink/store/bh70/gallery-2-clear.webp", alt: "Yealink BH70 Bluetooth headset, view 2" },
+      { src: "/assets/images/yealink/store/bh70/gallery-3-clear.webp", alt: "Yealink BH70 Bluetooth headset, view 3" },
     ],
     tag: "Bluetooth headset",
     heading: "Yealink BH70\n Bluetooth headset, mono or dual",
@@ -67,7 +67,7 @@ export const bh70: YealinkProductData = {
       "The BH70 is the Yealink entry point for Bluetooth office headsets. It does the basics well: three microphones for clear calls, a light build for all-day wear, a busylight that shows colleagues you are on a call, and up to 35 hours of talk time on a charge.",
       "For larger rollouts, GS IT enrolls BH70 headsets in Yealink device management so firmware and settings stay consistent.",
     ],
-    image: "/assets/images/yealink/headsets/bh70/overview.webp",
+    image: "/assets/images/yealink/store/bh70/overview-1-clear.webp",
     alt: "Yealink BH70",
   },
   specsData: {

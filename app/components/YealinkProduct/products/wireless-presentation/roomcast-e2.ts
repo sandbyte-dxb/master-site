@@ -17,7 +17,7 @@ export const roomcastE2: YealinkProductData = {
     gallery: [
       { src: "/assets/images/yealink/store/yealink-roomcast-e2/gallery-1.webp", alt: "Yealink RoomCast E2 wireless presentation receiver and mounting bracket" },
       { src: "/assets/images/yealink/store/yealink-roomcast-e2/gallery-2.webp", alt: "Yealink RoomCast E2 wireless presentation receiver and mounting arm" },
-      { src: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-3.webp", alt: "Yealink RoomCast E2 Wireless presentation system, view 3" },
+      { src: "/assets/images/yealink/store/yealink-roomcast-e2/gallery-3-clear.webp", alt: "Yealink RoomCast E2 Wireless presentation system, view 3" },
     ],
     tag: "Wireless presentation system",
     heading: "Yealink RoomCast E2\n Multi-user wireless presentation",
@@ -76,7 +76,7 @@ export const roomcastE2: YealinkProductData = {
       "The RoomCast E2 adds wireless sharing to meeting rooms and classrooms that do not need a full video conferencing system. Participants cast from their laptop or phone with the Yealink pod or the casting protocol built into their device, and up to four screens appear side by side. It runs Android 14 with dual Wi-Fi and is managed remotely through Yealink cloud and device management platforms.",
       "GS IT mounts the RoomCast E2 behind the display, pairs the pods and sets the PIN and network security for each room.",
     ],
-    image: "/assets/images/yealink/products/yealink-roomcast-e2/overview.webp",
+    image: "/assets/images/yealink/store/yealink-roomcast-e2/overview-1-clear.webp",
     alt: "Yealink RoomCast E2",
   },
   specsData: {

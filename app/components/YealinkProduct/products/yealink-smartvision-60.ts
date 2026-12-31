@@ -14,8 +14,8 @@ export const smartvision60: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "SmartVision 60" }],
     gallery: [
-      { src: "/assets/images/yealink/smartvision-60.png", alt: "Yealink SmartVision 60 Intelligent 360° camera" },
-      { src: "/assets/images/yealink/products/yealink-smartvision-60/gallery-2.png", alt: "Yealink SmartVision 60 Intelligent 360° camera, view 2" },
+      { src: "/assets/images/yealink/store/yealink-smartvision-60/gallery-1-clear.webp", alt: "Yealink SmartVision 60 Intelligent 360° camera" },
+      { src: "/assets/images/yealink/store/yealink-smartvision-60/gallery-2-clear.webp", alt: "Yealink SmartVision 60 Intelligent 360° camera, view 2" },
       { src: "/assets/images/yealink/store/yealink-smartvision-60/gallery-3.webp", alt: "Yealink SmartVision 60 conference table with 360-degree camera" },
     ],
     tag: "Intelligent 360° camera",

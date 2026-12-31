@@ -16,9 +16,9 @@ export const mtouchPlus: YealinkProductData = {
     crumbs: [...consoleCrumbs, { label: "MTouch Plus" }],
     gallery: [
       { src: "/assets/images/yealink/store/yealink-mtouch-plus/gallery-1.webp", alt: "Yealink MTouch Plus touch panel" },
-      { src: "/assets/images/yealink/store/yealink-mtouch-plus/gallery-2.webp", alt: "Yealink MTouch Plus touch panel front view" },
-      { src: "/assets/images/yealink/store/yealink-mtouch-plus/gallery-3.webp", alt: "Yealink MTouch Plus side view with recessed mounting base" },
-      { src: "/assets/images/yealink/store/yealink-mtouch-plus/gallery-4.webp", alt: "Yealink MTouch Plus tilted side profile" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus/gallery-2-clear.webp", alt: "Yealink MTouch Plus touch panel front view" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus/gallery-3-clear.webp", alt: "Yealink MTouch Plus side view with recessed mounting base" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus/gallery-4-clear.webp", alt: "Yealink MTouch Plus tilted side profile" },
       { src: "/assets/images/yealink/store/yealink-mtouch-plus/gallery-5.webp", alt: "Yealink MTouch Plus rear housing and support stand" },
     ],
     tag: "Touch panel for MVC systems",

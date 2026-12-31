@@ -15,8 +15,8 @@ export const deskvisionA24: YealinkProductData = {
     crumbs: [...storeCrumbs, { label: "DeskVision A24" }],
     gallery: [
       { src: "/assets/images/yealink/store/yealink-deskvision-a24/gallery-1.webp", alt: "Yealink DeskVision A24 all-in-one desktop display" },
-      { src: "/assets/images/yealink/store/yealink-deskvision-a24/gallery-2.webp", alt: "Yealink DeskVision A24 touch display from the left" },
-      { src: "/assets/images/yealink/store/yealink-deskvision-a24/gallery-3.webp", alt: "Yealink DeskVision A24 desktop display from the right" },
+      { src: "/assets/images/yealink/store/yealink-deskvision-a24/gallery-2-clear.webp", alt: "Yealink DeskVision A24 on a video call beside a laptop" },
+      { src: "/assets/images/yealink/store/yealink-deskvision-a24/gallery-3-clear.webp", alt: "Yealink DeskVision A24 in a phone room" },
       { src: "/assets/images/yealink/store/yealink-deskvision-a24/gallery-4.webp", alt: "Yealink DeskVision A24 adjustable display tilted back" },
       { src: "/assets/images/yealink/store/yealink-deskvision-a24/gallery-5.webp", alt: "Yealink DeskVision A24 rear view and connection panel" },
     ],

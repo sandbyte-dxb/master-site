@@ -15,7 +15,7 @@ export const meetingbarA25: YealinkProductData = {
     crumbs: [...storeCrumbs, { label: "MeetingBar A25" }],
     gallery: [
       { src: "/assets/images/yealink/store/yealink-meetingbar-a25/gallery-1.webp", alt: "Yealink MeetingBar A25 video bar viewed from the front" },
-      { src: "/assets/images/yealink/store/yealink-meetingbar-a25/gallery-2.webp", alt: "Yealink MeetingBar A25 with optional CTP25 controller" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a25/gallery-2-clear.webp", alt: "Yealink MeetingBar A25 under a display with touch consoles on the table" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a25/gallery-3.webp", alt: "Yealink MeetingBar A25 mounted under a display" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a25/gallery-4.webp", alt: "Yealink MeetingBar A25 angled view of triple-camera bar" },
     ],

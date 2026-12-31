@@ -15,9 +15,9 @@ export const meetingbarA30Teams: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A30" }],
     gallery: [
-      { src: "/assets/images/yealink/store/yealink-meetingbar-a30-teams/gallery-1.webp", alt: "Yealink MeetingBar A30 Teams dual-camera bar, touch console and WPP30" },
-      { src: "/assets/images/yealink/store/yealink-meetingbar-a30-teams/gallery-2.webp", alt: "Yealink MeetingBar A30 Teams front view of dual cameras" },
-      { src: "/assets/images/yealink/store/yealink-meetingbar-a30-teams/gallery-3.webp", alt: "Yealink MeetingBar A30 Teams CTP18 touch console" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a30-teams/gallery-1-clear.webp", alt: "Yealink MeetingBar A30 Teams dual-camera video bar" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a30-teams/gallery-2-clear.webp", alt: "Yealink MeetingBar A30 Teams under the display in a meeting room" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a30-teams/gallery-3-clear.webp", alt: "Yealink MeetingBar A30 Teams mounted under a display" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-2.webp", alt: "Yealink MeetingBar A30 Teams WPP30 wireless sharing pod" },
     ],
     tag: "Microsoft Teams Rooms on Android",

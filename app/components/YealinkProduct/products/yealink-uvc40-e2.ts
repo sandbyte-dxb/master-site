@@ -15,8 +15,8 @@ export const uvc40E2: YealinkProductData = {
     crumbs: [...storeCrumbs, { label: "UVC40 E2" }],
     gallery: [
       { src: "/assets/images/yealink/store/yealink-uvc40-e2/gallery-1.webp", alt: "Yealink UVC40 E2 angled view of USB video bar" },
-      { src: "/assets/images/yealink/store/yealink-uvc40-e2/gallery-2.webp", alt: "Yealink UVC40 E2 front camera view" },
-      { src: "/assets/images/yealink/products/yealink-uvc40-e2/gallery-3.png", alt: "Yealink UVC40 E2 All-in-one USB video bar, view 3" },
+      { src: "/assets/images/yealink/store/yealink-uvc40-e2/gallery-2-clear.webp", alt: "Yealink UVC40 E2 front camera view" },
+      { src: "/assets/images/yealink/store/yealink-uvc40-e2/gallery-3-clear.webp", alt: "Yealink UVC40 E2 USB video bar mounted on top of a display" },
       { src: "/assets/images/yealink/store/yealink-uvc40-e2/gallery-4.webp", alt: "Yealink UVC40 E2 connection panel" },
     ],
     tag: "All-in-one USB video bar",

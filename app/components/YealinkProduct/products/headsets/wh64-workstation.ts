@@ -15,7 +15,7 @@ export const wh64Workstation: YealinkProductData = {
     crumbs: [...headsetCrumbs, { label: "WH64 Workstation" }],
     gallery: [
       { src: "/assets/images/yealink/store/wh64-workstation/gallery-1.webp", alt: "Yealink WH64 Workstation with mono and dual headset options" },
-      { src: "/assets/images/yealink/headsets/wh64-workstation/gallery-2.webp", alt: "Yealink WH64 Workstation DECT & Bluetooth headset, view 2" },
+      { src: "/assets/images/yealink/store/wh64-workstation/gallery-2-clear.webp", alt: "Yealink WH64 Workstation DECT & Bluetooth headset, view 2" },
       { src: "/assets/images/yealink/store/wh64-workstation/gallery-3.webp", alt: "Yealink WH64 Workstation boom microphone and earcup detail" },
       { src: "/assets/images/yealink/store/wh64-workstation/gallery-4.webp", alt: "Yealink WH64 Workstation ports and display" },
     ],

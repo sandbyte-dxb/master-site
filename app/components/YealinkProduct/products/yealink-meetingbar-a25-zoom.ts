@@ -15,7 +15,7 @@ export const meetingbarA25Zoom: YealinkProductData = {
     crumbs: [...storeCrumbs, { label: "MeetingBar A25" }],
     gallery: [
       { src: "/assets/images/yealink/store/yealink-meetingbar-a25-zoom/gallery-1.webp", alt: "Yealink MeetingBar A25 Zoom video bar viewed at an angle" },
-      { src: "/assets/images/yealink/store/yealink-meetingbar-a25-zoom/gallery-2.webp", alt: "Yealink MeetingBar A25 Zoom front view of the three lenses" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a25-zoom/gallery-2-clear.webp", alt: "Yealink MeetingBar A25 Zoom under a display in a meeting room" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a25/gallery-3.webp", alt: "Yealink MeetingBar A25 Zoom under a meeting room display" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a25-zoom/gallery-4.webp", alt: "Yealink MeetingBar A25 Zoom triple-camera lens detail" },
     ],

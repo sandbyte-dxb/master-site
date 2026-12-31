@@ -18,7 +18,7 @@ export const meetingbarA30: YealinkProductData = {
       { src: "/assets/images/yealink/store/yealink-meetingbar-a30-teams/gallery-2.webp", alt: "Yealink MeetingBar A30 BYOD dual cameras from the front" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a30/gallery-3.webp", alt: "Yealink MeetingBar A30 BYOD angled view of the bar" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-2.webp", alt: "Yealink MeetingBar A30 BYOD WPP30 presentation pod" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-5.png", alt: "Yealink MeetingBar A30 BYOD video bar, view 5" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a30/gallery-5-clear.webp", alt: "Yealink MeetingBar A30 BYOD video bar, view 5" },
     ],
     tag: "BYOD video bar",
     heading: "Yealink MeetingBar A30\n BYOD video bar for medium rooms",
@@ -80,7 +80,7 @@ export const meetingbarA30: YealinkProductData = {
       "The MeetingBar A30 BYOD brings a dual-camera system, beamforming audio and AI framing to medium meeting rooms. Users connect their own laptop through the WPP30 pod and meet on their preferred platform, with no special configuration. Two HDMI outputs drive dual displays, and the all-in-one design keeps setup simple and cables to a minimum.",
       "Each installation includes connecting both displays and testing the WPP30 with the laptops your staff use day to day.",
     ],
-    image: "/assets/images/yealink/products/yealink-meetingbar-a30/overview.png",
+    image: "/assets/images/yealink/store/yealink-meetingbar-a30/overview-1-clear.webp",
     alt: "Yealink MeetingBar A30 BYOD in a meeting room",
   },
   specsData: {

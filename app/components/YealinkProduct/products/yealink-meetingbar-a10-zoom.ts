@@ -16,7 +16,7 @@ export const meetingbarA10Zoom: YealinkProductData = {
     gallery: [
       { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-1.webp", alt: "Yealink MeetingBar A10 Zoom video bar, touch console and sharing pod" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-2.webp", alt: "Yealink MeetingBar A10 Zoom WPP30 presentation pod" },
-      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-3.webp", alt: "Yealink MeetingBar A10 Zoom CTP18 touch console" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-3-clear.webp", alt: "Yealink MeetingBar A10 Zoom above a meeting room display with a touch console" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-4.webp", alt: "Yealink MeetingBar A10 Zoom bar and mounting foot" },
     ],
     tag: "Zoom Rooms appliance",

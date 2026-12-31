@@ -15,8 +15,8 @@ export const uh42: YealinkProductData = {
     crumbs: [...headsetCrumbs, { label: "UH42" }],
     gallery: [
       { src: "/assets/images/yealink/store/uh42/gallery-1.webp", alt: "Yealink UH42 mono and dual wired headset options" },
-      { src: "/assets/images/yealink/headsets/uh42/gallery-2.webp", alt: "Yealink UH42 USB wired headset, view 2" },
-      { src: "/assets/images/yealink/headsets/uh42/gallery-3.webp", alt: "Yealink UH42 USB wired headset, view 3" },
+      { src: "/assets/images/yealink/store/uh42/gallery-2-clear.webp", alt: "Yealink UH42 USB wired headset, view 2" },
+      { src: "/assets/images/yealink/store/uh42/gallery-3-clear.webp", alt: "Yealink UH42 USB wired headset, view 3" },
     ],
     tag: "USB wired headset",
     heading: "Yealink UH42\n USB wired headset, mono or dual",

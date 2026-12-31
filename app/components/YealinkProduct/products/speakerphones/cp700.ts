@@ -18,8 +18,8 @@ export const cp700: YealinkProductData = {
     crumbs: [...headsetCrumbs, { label: "CP700" }],
     gallery: [
       { src: "/assets/images/yealink/store/cp700/gallery-1.webp", alt: "Yealink CP700 portable speakerphone" },
-      { src: "/assets/images/yealink/store/cp700/gallery-2.webp", alt: "Yealink CP700 top view of call buttons" },
-      { src: "/assets/images/yealink/store/cp700/gallery-3.webp", alt: "Yealink CP700 angled view with stand" },
+      { src: "/assets/images/yealink/store/cp700/gallery-2-clear.webp", alt: "Yealink CP700 speakerphone touch controls in use" },
+      { src: "/assets/images/yealink/store/cp700/gallery-3-clear.webp", alt: "Yealink CP700 speakerphone standing on a desk beside a laptop" },
       { src: "/assets/images/yealink/store/cp700/gallery-4.webp", alt: "Yealink CP700 speakerphone side profile" },
     ],
     tag: "Portable speakerphone",

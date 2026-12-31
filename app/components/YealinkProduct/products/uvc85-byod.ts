@@ -18,7 +18,7 @@ export const uvc85Byod: YealinkProductData = {
     crumbs: [...storeCrumbs, { label: "UVC85-BYOD" }],
     gallery: [
       { src: "/assets/images/yealink/store/uvc85-byod/gallery-1.webp", alt: "Yealink UVC85-BYOD camera kit with CP50 speakerphone" },
-      { src: "/assets/images/yealink/store/uvc85-byod/gallery-2.webp", alt: "Yealink UVC85 camera at an angle" },
+      { src: "/assets/images/yealink/store/uvc85-byod/gallery-2-clear.webp", alt: "Yealink UVC85 camera with two CP50 speakerphones" },
       { src: "/assets/images/yealink/store/uvc85-byod/gallery-3.webp", alt: "Yealink UVC85 rear panel" },
       { src: "/assets/images/yealink/store/uvc85-byod/gallery-4.webp", alt: "Yealink UVC85-BYOD CP50 conference speakerphone and cables" },
     ],

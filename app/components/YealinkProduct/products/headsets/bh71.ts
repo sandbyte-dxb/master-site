@@ -14,9 +14,9 @@ export const bh71: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "BH71" }],
     gallery: [
-      { src: "/assets/images/yealink/store/bh71/gallery-1.webp", alt: "Yealink BH71 earpiece with BH71 Workstation" },
-      { src: "/assets/images/yealink/store/bh71/gallery-2.webp", alt: "Yealink BH71 Pro earpiece and charging case" },
-      { src: "/assets/images/yealink/headsets/bh71/gallery-3.webp", alt: "Yealink BH71 Mono Bluetooth earpiece, view 3" },
+      { src: "/assets/images/yealink/store/bh71/bh71-workstation-clear.webp", alt: "Yealink BH71 earpiece with BH71 Workstation" },
+      { src: "/assets/images/yealink/store/bh71/bh71-pro.webp", alt: "Yealink BH71 Pro earpiece and charging case" },
+      { src: "/assets/images/yealink/store/bh71/gallery-3.webp", alt: "Yealink BH71 earpiece with 130 feet (40 m) wireless range" },
     ],
     tag: "Mono Bluetooth earpiece",
     heading: "Yealink BH71\n Bluetooth earpiece and workstation",

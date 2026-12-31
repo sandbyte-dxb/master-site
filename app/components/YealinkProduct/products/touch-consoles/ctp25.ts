@@ -17,7 +17,7 @@ export const ctp25: YealinkProductData = {
     gallery: [
       { src: "/assets/images/yealink/store/yealink-ctp25/gallery-1.webp", alt: "Yealink CTP25 touch console on its stand" },
       { src: "/assets/images/yealink/store/yealink-ctp25/gallery-2.webp", alt: "Yealink CTP25 console with provider selection screen" },
-      { src: "/assets/images/yealink/products/yealink-ctp25/gallery-3.webp", alt: "Yealink CTP25 Touch console for MeetingBar, view 3" },
+      { src: "/assets/images/yealink/store/yealink-ctp25/gallery-3-clear.webp", alt: "Yealink CTP25 rotating table mount, desk stand and wall mount options" },
       { src: "/assets/images/yealink/products/yealink-ctp25/gallery-4.webp", alt: "Yealink CTP25 Touch console for MeetingBar, view 4" },
       { src: "/assets/images/yealink/products/yealink-ctp25/gallery-5.webp", alt: "Yealink CTP25 Touch console for MeetingBar, view 5" },
     ],

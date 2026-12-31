@@ -16,9 +16,9 @@ export const mbRemote: YealinkProductData = {
   heroData: {
     crumbs: [...presentationCrumbs, { label: "MB-Remote" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-mb-remote/gallery-1.webp", alt: "Yealink MB-Remote Presenter remote for MeetingBoard" },
-      { src: "/assets/images/yealink/products/yealink-mb-remote/gallery-2.webp", alt: "Yealink MB-Remote Presenter remote for MeetingBoard, view 2" },
-      { src: "/assets/images/yealink/products/yealink-mb-remote/gallery-3.webp", alt: "Yealink MB-Remote Presenter remote for MeetingBoard, view 3" },
+      { src: "/assets/images/yealink/store/yealink-mb-remote/gallery-1-clear.webp", alt: "Yealink MB-Remote Presenter remote for MeetingBoard" },
+      { src: "/assets/images/yealink/store/yealink-mb-remote/gallery-2-clear.webp", alt: "Yealink MB-Remote Presenter remote for MeetingBoard, view 2" },
+      { src: "/assets/images/yealink/store/yealink-mb-remote/gallery-3-clear.webp", alt: "Yealink MB-Remote Presenter remote for MeetingBoard, view 3" },
     ],
     tag: "Presenter remote for MeetingBoard",
     heading: "Yealink MB-Remote\n Presenter remote for MeetingBoard",

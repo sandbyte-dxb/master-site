@@ -63,7 +63,7 @@ export const yhs36E2: YealinkProductData = {
       "The YHS36 E2 turns a Yealink desk phone into a hands-free phone. It suits receptions, small offices and call center staff on desk phones, with a QD connector that lets them step away without unplugging the cable.",
       "GS IT checks that each Yealink phone model in your office supports the YHS36 E2 and sets the headset mode during provisioning.",
     ],
-    image: "/assets/images/yealink/headsets/yhs36-e2/overview.webp",
+    image: "/assets/images/yealink/store/yhs36-e2/overview-1-clear.webp",
     alt: "Yealink YHS36 E2",
   },
   specsData: {

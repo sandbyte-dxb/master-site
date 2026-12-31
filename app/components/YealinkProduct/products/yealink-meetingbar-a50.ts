@@ -14,7 +14,7 @@ export const meetingbarA50: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A50" }],
     gallery: [
-      { src: "/assets/images/yealink/store/yealink-meetingbar-a50/gallery-1.webp", alt: "Yealink MeetingBar A50 triple-camera video bar" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a50/gallery-1-clear.webp", alt: "Yealink MeetingBar A50 triple-camera video bar" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a50/gallery-2.webp", alt: "Yealink MeetingBar A50 back panel" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a50/gallery-3.webp", alt: "Yealink MeetingBar A50 with optional CTP25 console" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a50/gallery-4.webp", alt: "Yealink MeetingBar A50 with optional remote" },

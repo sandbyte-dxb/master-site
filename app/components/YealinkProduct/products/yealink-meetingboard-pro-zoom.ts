@@ -14,7 +14,7 @@ export const meetingboardProZoom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBoard Pro" }],
     gallery: [
-      { src: "/assets/images/yealink/store/yealink-meetingboard-pro-zoom/gallery-1.webp", alt: "Yealink MeetingBoard Pro Zoom interactive display with Zoom Rooms screen" },
+      { src: "/assets/images/yealink/store/yealink-meetingboard-pro-zoom/gallery-1-clear.webp", alt: "Yealink MeetingBoard Pro Zoom Rooms display on a mobile stand" },
       { src: "/assets/images/yealink/store/yealink-meetingboard-pro-zoom/gallery-2.webp", alt: "Yealink MeetingBoard Pro Zoom display on an optional mobile stand" },
       { src: "/assets/images/yealink/store/yealink-meetingboard-pro-zoom/gallery-3.webp", alt: "Yealink MeetingBoard Pro Zoom Rooms display in an office" },
       { src: "/assets/images/yealink/store/yealink-meetingboard-pro-zoom/gallery-4.webp", alt: "Yealink MeetingBoard Pro whiteboard presentation in progress" },

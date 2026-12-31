@@ -17,7 +17,7 @@ export const meetingbarA30Zoom: YealinkProductData = {
     gallery: [
       { src: "/assets/images/yealink/store/yealink-meetingbar-a30-zoom/gallery-1.webp", alt: "Yealink MeetingBar A30 Zoom dual-camera bar with Zoom console and WPP30" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a30-teams/gallery-2.webp", alt: "Yealink MeetingBar A30 Zoom front camera detail" },
-      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-3.webp", alt: "Yealink MeetingBar A30 Zoom CTP18 console" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a30-zoom/gallery-3-clear.webp", alt: "Yealink MeetingBar A30 with CTP18 console for Zoom Rooms" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-2.webp", alt: "Yealink MeetingBar A30 Zoom WPP30 wireless sharing pod" },
     ],
     tag: "Zoom Rooms appliance",

@@ -15,9 +15,9 @@ export const mvcs40: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MVC S40" }],
     gallery: [
-      { src: "/assets/images/yealink/store/yealink-mvcs40/gallery-1.webp", alt: "Yealink MVC S40 Teams Rooms kit with video bar, mini PC and console" },
+      { src: "/assets/images/yealink/store/yealink-mvcs40/gallery-1-clear.webp", alt: "Yealink MVC S40 Teams Rooms kit with video bar, mini PC and console" },
       { src: "/assets/images/yealink/store/yealink-mvcs40/gallery-2.webp", alt: "Yealink MVC S40 camera bar cutaway" },
-      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-3.png", alt: "Yealink MVC S40 Microsoft Teams Rooms on Windows, view 3" },
+      { src: "/assets/images/yealink/store/yealink-mvcs40/gallery-3-clear.webp", alt: "Yealink MVC S40 Microsoft Teams Rooms on Windows, view 3" },
       { src: "/assets/images/yealink/store/yealink-mvcs40/gallery-4.webp", alt: "Yealink MVC S40 video call in a meeting room" },
       { src: "/assets/images/yealink/store/yealink-mvcs40/gallery-5.webp", alt: "Yealink MVC S40 MTouch E2 console" },
     ],

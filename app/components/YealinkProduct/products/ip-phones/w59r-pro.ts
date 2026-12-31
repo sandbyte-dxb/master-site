@@ -14,10 +14,10 @@ export const w59rPro: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "W59R Pro" }],
     gallery: [
-      { src: "/assets/images/yealink/store/w59r-pro/gallery-1.webp", alt: "Yealink W59R Pro cordless handset and charging cradle" },
-      { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-2.webp", alt: "Yealink W59R Pro Ruggedized DECT handset, view 2" },
-      { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-3.webp", alt: "Yealink W59R Pro Ruggedized DECT handset, view 3" },
-      { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-4.webp", alt: "Yealink W59R Pro Ruggedized DECT handset, view 4" },
+      { src: "/assets/images/yealink/store/w59r-pro/gallery-1-clear.webp", alt: "Yealink W59R Pro ruggedized DECT handset" },
+      { src: "/assets/images/yealink/store/w59r-pro/gallery-2-clear.webp", alt: "Yealink W59R Pro DECT handset used on a call in a warehouse" },
+      { src: "/assets/images/yealink/store/w59r-pro/gallery-3-clear.webp", alt: "Yealink W59R Pro Ruggedized DECT handset, view 3" },
+      { src: "/assets/images/yealink/store/w59r-pro/gallery-4-clear.webp", alt: "Yealink W59R Pro Ruggedized DECT handset, view 4" },
     ],
     tag: "Ruggedized DECT handset",
     heading: "Yealink W59R Pro\n Ruggedized DECT handset",

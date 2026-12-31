@@ -14,10 +14,10 @@ export const bh78: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "BH78" }],
     gallery: [
-      { src: "/assets/images/yealink/headsets/bh78/gallery-1.webp", alt: "Yealink BH78 Bluetooth headset with adaptive ANC" },
-      { src: "/assets/images/yealink/headsets/bh78/gallery-2.webp", alt: "Yealink BH78 Bluetooth headset with adaptive ANC, view 2" },
+      { src: "/assets/images/yealink/store/bh78/gallery-1-clear.webp", alt: "Yealink BH78 Bluetooth headset with adaptive ANC" },
+      { src: "/assets/images/yealink/store/bh78/gallery-2-clear.webp", alt: "Yealink BH78 Bluetooth headset with adaptive ANC, view 2" },
       { src: "/assets/images/yealink/store/bh78/gallery-3.webp", alt: "Yealink BH78 headset worn on a flight" },
-      { src: "/assets/images/yealink/store/bh78/gallery-4.webp", alt: "Yealink BH78 ear cushions and headband" },
+      { src: "/assets/images/yealink/store/bh78/gallery-4-clear.webp", alt: "Yealink BH78 headset ear cushions and headband" },
     ],
     tag: "Bluetooth headset with adaptive ANC",
     heading: "Yealink BH78\n Bluetooth headset with ANC",

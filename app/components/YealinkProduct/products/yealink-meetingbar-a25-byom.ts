@@ -15,7 +15,7 @@ export const meetingbarA25Byom: YealinkProductData = {
     crumbs: [...storeCrumbs, { label: "MeetingBar A25-BYOM" }],
     gallery: [
       { src: "/assets/images/yealink/store/yealink-meetingbar-a25-zoom/gallery-1.webp", alt: "Yealink MeetingBar A25 BYOM video bar without touch console" },
-      { src: "/assets/images/yealink/store/yealink-meetingbar-a25-zoom/gallery-2.webp", alt: "Yealink MeetingBar A25 BYOM front camera and speaker grille" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a25-byom/gallery-2-clear.webp", alt: "Yealink MeetingBar A25 BYOM front camera and speaker grille" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a25/gallery-3.webp", alt: "Yealink MeetingBar A25 BYOM mounted under a display" },
     ],
     tag: "BYOM video bar",

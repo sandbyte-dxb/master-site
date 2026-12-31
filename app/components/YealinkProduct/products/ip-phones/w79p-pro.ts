@@ -14,10 +14,10 @@ export const w79pPro: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "W79P Pro" }],
     gallery: [
-      { src: "/assets/images/yealink/store/w79p-pro/gallery-1.webp", alt: "Yealink W79P Pro DECT handset with base station and cradle" },
-      { src: "/assets/images/yealink/ip-phones/w79p-pro/gallery-2.webp", alt: "Yealink W79P Pro Ruggedized DECT IP phone system, view 2" },
-      { src: "/assets/images/yealink/ip-phones/w79p-pro/gallery-3.webp", alt: "Yealink W79P Pro Ruggedized DECT IP phone system, view 3" },
-      { src: "/assets/images/yealink/ip-phones/w79p-pro/gallery-4.webp", alt: "Yealink W79P Pro Ruggedized DECT IP phone system, view 4" },
+      { src: "/assets/images/yealink/store/w79p-pro/gallery-1-clear.webp", alt: "Yealink W79P Pro DECT handset with base station and cradle" },
+      { src: "/assets/images/yealink/store/w79p-pro/gallery-2-clear.webp", alt: "Yealink W79P Pro Ruggedized DECT IP phone system, view 2" },
+      { src: "/assets/images/yealink/store/w79p-pro/gallery-3-clear.webp", alt: "Yealink W79P Pro Ruggedized DECT IP phone system, view 3" },
+      { src: "/assets/images/yealink/store/w79p-pro/gallery-4-clear.webp", alt: "Yealink W79P Pro Ruggedized DECT IP phone system, view 4" },
     ],
     tag: "Ruggedized DECT IP phone system",
     heading: "Yealink W79P Pro\n Ruggedized DECT IP phone system",

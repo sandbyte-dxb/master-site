@@ -15,8 +15,8 @@ export const pa20: YealinkProductData = {
   heroData: {
     crumbs: [...presentationCrumbs, { label: "PA20" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-pa20/gallery-1.webp", alt: "Yealink PA20 IP BYOD presentation assistant" },
-      { src: "/assets/images/yealink/products/yealink-pa20/gallery-2.webp", alt: "Yealink PA20 IP BYOD presentation assistant, view 2" },
+      { src: "/assets/images/yealink/store/yealink-pa20/gallery-1-clear.webp", alt: "Yealink PA20 presentation assistant connected to a laptop" },
+      { src: "/assets/images/yealink/store/yealink-pa20/gallery-2-clear.webp", alt: "Yealink PA20 IP BYOD presentation assistant, view 2" },
       { src: "/assets/images/yealink/products/yealink-pa20/gallery-3.webp", alt: "Yealink PA20 IP BYOD presentation assistant, view 3" },
       { src: "/assets/images/yealink/products/yealink-pa20/gallery-4.webp", alt: "Yealink PA20 IP BYOD presentation assistant, view 4" },
       { src: "/assets/images/yealink/products/yealink-pa20/gallery-5.webp", alt: "Yealink PA20 IP BYOD presentation assistant, view 5" },

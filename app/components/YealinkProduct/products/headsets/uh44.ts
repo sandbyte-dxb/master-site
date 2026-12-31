@@ -15,8 +15,8 @@ export const uh44: YealinkProductData = {
     crumbs: [...headsetCrumbs, { label: "UH44" }],
     gallery: [
       { src: "/assets/images/yealink/store/uh44/gallery-1.webp", alt: "Yealink UH44 mono and dual wired headset options" },
-      { src: "/assets/images/yealink/headsets/uh44/gallery-2.webp", alt: "Yealink UH44 USB wired headset, view 2" },
-      { src: "/assets/images/yealink/headsets/uh44/gallery-3.webp", alt: "Yealink UH44 USB wired headset, view 3" },
+      { src: "/assets/images/yealink/store/uh44/gallery-2-clear.webp", alt: "Yealink UH44 USB wired headset, view 2" },
+      { src: "/assets/images/yealink/store/uh44/gallery-3-clear.webp", alt: "Yealink UH44 USB wired headset, view 3" },
     ],
     tag: "USB wired headset",
     heading: "Yealink UH44\n USB headset for Teams and Zoom",

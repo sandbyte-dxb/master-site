@@ -72,8 +72,8 @@ export const zenoffice32: YealinkProductData = {
       "The ZenOffice32 is the Yealink headset for companies equipping a whole floor or the whole business. It keeps the cost per user low while keeping the essentials: clear calls, long battery life, a busylight and comfort for back-to-back meetings.",
       "GS IT plans company-wide ZenOffice32 rollouts in batches, with central firmware and settings through Yealink's management tools.",
     ],
-    image: "/assets/images/yealink/headsets/zenoffice32/overview.webp",
-    alt: "Yealink ZenOffice32",
+    image: "/assets/images/yealink/store/zenoffice32/overview-1-clear.webp",
+    alt: "Yealink ZenOffice32 headset worn while working in a cafe",
   },
   specsData: {
     tag: "Specifications",

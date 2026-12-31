@@ -73,7 +73,7 @@ export const mtouchPlusExt: YealinkProductData = {
       "The MTouch Plus-EXT extends an MTouch Plus to more seats in large meeting rooms and boardrooms. Each EXT screen controls the same meeting, so participants can move the camera or change layouts without reaching for the main panel. It needs about 8 Mbps of bandwidth per screen.",
       "GS IT plans EXT positions around the table and checks network bandwidth for each screen before installation.",
     ],
-    image: "/assets/images/yealink/products/yealink-mtouch-plus-ext/overview.webp",
+    image: "/assets/images/yealink/store/yealink-mtouch-plus-ext/overview-1-clear.webp",
     alt: "Yealink MTouch Plus-EXT",
   },
   specsData: {

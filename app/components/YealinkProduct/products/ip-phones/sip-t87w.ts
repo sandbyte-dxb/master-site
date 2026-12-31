@@ -15,8 +15,8 @@ export const sipT87w: YealinkProductData = {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T87W" }],
     gallery: [
       { src: "/assets/images/yealink/store/sip-t87w/gallery-1.webp", alt: "Yealink SIP-T87W IP desk phone" },
-      { src: "/assets/images/yealink/ip-phones/sip-t87w/gallery-2.webp", alt: "Yealink SIP-T87W Prime business phone, view 2" },
-      { src: "/assets/images/yealink/ip-phones/sip-t87w/gallery-3.webp", alt: "Yealink SIP-T87W Prime business phone, view 3" },
+      { src: "/assets/images/yealink/store/sip-t87w/gallery-2-clear.webp", alt: "Yealink SIP-T87W Prime business phone, view 2" },
+      { src: "/assets/images/yealink/store/sip-t87w/gallery-3-clear.webp", alt: "Yealink SIP-T87W Prime business phone, view 3" },
     ],
     tag: "Prime business phone",
     heading: "Yealink SIP-T87W\n Prime business phone",

@@ -17,7 +17,7 @@ export const mvcs60: YealinkProductData = {
     gallery: [
       { src: "/assets/images/yealink/store/yealink-mvcs60/gallery-1.webp", alt: "Yealink MVC S60 Teams Rooms kit with SmartVision 60" },
       { src: "/assets/images/yealink/store/yealink-mvcs60/gallery-2.webp", alt: "Yealink MVC S60 SmartVision 60 camera" },
-      { src: "/assets/images/yealink/store/yealink-mvcs60/gallery-3.webp", alt: "Yealink MVC S60 PC, 360-degree camera and control panel" },
+      { src: "/assets/images/yealink/store/yealink-mvcs60/gallery-3-clear.webp", alt: "Yealink MVC S60 SmartVision 60 camera on a meeting table" },
       { src: "/assets/images/yealink/store/yealink-mvcs60/gallery-4.webp", alt: "Yealink MVC S60 MCore Pro computer" },
       { src: "/assets/images/yealink/store/yealink-mvc-s50-microsoft-teams-system/gallery-2.webp", alt: "Yealink MVC S60 RoomSensor accessory" },
     ],

@@ -86,7 +86,7 @@ export const smartvision80: YealinkProductData = {
       "Yealink SmartVision 80 is ideal for large conference rooms and boardrooms, covering the full room with one PTZ and three electronic cameras. With up to 20× optical zoom, AI-powered IntelliFocus and Presenter Tracking, and high-resolution multi-lens video, it keeps participants clearly framed and follows the conversation as it moves around the room. Its flexible installation and adjustable brackets make setup easy, while advanced AI features keep meetings productive and engaging.",
       "GS IT pairs the SmartVision 80 with microphones and speakers sized to the room, then sets up its tracking zones on site.",
     ],
-    image: "/assets/images/yealink/products/yealink-smartvision-80/overview.png",
+    image: "/assets/images/yealink/store/yealink-smartvision-80/overview-1-clear.webp",
     alt: "Yealink SmartVision 80 in a meeting room",
   },
   specsData: {

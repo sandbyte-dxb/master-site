@@ -18,7 +18,7 @@ export const meetingbarA10: YealinkProductData = {
       { src: "/assets/images/yealink/store/yealink-meetingbar-a10/gallery-2.webp", alt: "Yealink MeetingBar A10 BYOD in a huddle room" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a10-2/gallery-2.webp", alt: "Yealink MeetingBar A10 BYOD front view of the camera bar" },
       { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-2.webp", alt: "Yealink MeetingBar A10 BYOD WPP30 USB presentation pod" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-5.png", alt: "Yealink MeetingBar A10 BYOD video bar, view 5" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10/gallery-5-clear.webp", alt: "Yealink MeetingBar A10 BYOD video call shared from a laptop" },
     ],
     tag: "BYOD video bar",
     heading: "Yealink MeetingBar A10\n BYOD video bar for small rooms",
