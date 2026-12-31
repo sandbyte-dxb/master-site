@@ -56,7 +56,7 @@ export default function IPTelephoneSystem({ data ,variant, subtitleClass, id, hi
           subtitleClass={subtitleClass}   
         />
 
-        <div className="mt-52 grid grid-cols-1 lg:grid-cols-2 3xl:grid-cols-[694px_auto] gap-9.5 xl:gap-12 items-start">
+        <div className="mt-52 grid grid-cols-1 lg:grid-cols-2 3xl:grid-cols-[694px_auto] gap-9.5 xl:gap-12 items-stretch">
           <div>
             {data.items.map((item) => {
               const isActive = item.id === activeId;
@@ -130,9 +130,11 @@ export default function IPTelephoneSystem({ data ,variant, subtitleClass, id, hi
             })}
           </div>
 
-          {/* Desktop-only fixed right column image */}
-          <div className="relative w-full aspect-[11/10] h-full overflow-hidden bg-gray-100 hidden lg:block">
+          {/* Desktop-only right column image: as tall as the list beside it, cropped to fill */}
+          <div className="relative w-full overflow-hidden bg-gray-100 hidden lg:block">
+            {/* key: a new element per photo, so picking another item always loads its photo */}
             <Image
+              key={activeItem.image}
               src={activeItem.image}
               alt={activeItem.component}
               fill

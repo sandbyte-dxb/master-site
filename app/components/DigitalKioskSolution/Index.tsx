@@ -24,7 +24,7 @@ const Index = () => {
     <>
       <BannerMain bannerData={bannerData} descstyle="max-w-[55ch]" mobileImageHeight={340} />
       <TrustedBy TrustedbyData={TrustedbyData} />
-      <Overview data={overviewData} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[50ch]" />
+      <Overview data={overviewData} variant={'defaultBorder'} subtitleClass="lg:max-w-[32ch] xl:max-w-[50ch]" compactImages />
       {/* id: target of the hero "Explore the solutions" button (#solutions) */}
       <OurSolutions data={servicesData} gridcount={3} variant={'subtitleBorder'} id="solutions" />
       <VersatileMountingOptions data={throwDistanceData} variant={'subtitle'}  classdesc="max-w-[66ch]" />
