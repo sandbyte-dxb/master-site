@@ -12,7 +12,7 @@ const DESCRIPTION =
 const OG_TITLE = "Smarter Visitor Check-In and Reception Management | GS IT";
 const OG_DESCRIPTION =
   "Simplify visitor registration, Emirates ID verification, digital badges and secure building access with GS IT's visitor management solutions in Dubai.";
-export const HERO_ALT = "Business visitors walking through a bright office building lobby";
+export const HERO_ALT = "Receptionist helping a visitor check in on a tablet at an office reception desk";
 
 export const seo: ElvPage["seo"] = {
   title: TITLE,
@@ -21,9 +21,10 @@ export const seo: ElvPage["seo"] = {
   ogTitle: OG_TITLE,
   ogDescription: OG_DESCRIPTION,
   ogUrl: LIVE,
-  image: `${IMG}/visitor-management-system-og.jpg`,
-  imageWidth: 1200,
-  imageHeight: 630,
+  // Share image: page.tsx reads it from the mobile banner (bannerShareImage); this is only the fallback
+  image: `${IMG}/visitor-mobile-hero.jpg`,
+  imageWidth: 525,
+  imageHeight: 585,
   imageType: "image/jpeg",
   imageAlt: HERO_ALT,
   twitterTitle: OG_TITLE,

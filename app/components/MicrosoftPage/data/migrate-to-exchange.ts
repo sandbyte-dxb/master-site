@@ -16,7 +16,8 @@ export const page: MicrosoftPageData = {
     ogDescription:
       "Cutover or hybrid migration from on-premises Exchange, with the final switch outside working hours and the old server retired safely by GS IT.",
     // Share image: app/(user)/migrate-to-exchange/page.tsx takes it from the banner (mobile banner, real size and type, banner alt)
-    image: "/assets/images/microsoft/migrate-to-exchange-mobile-banner-wide.jpg",
+    image:
+      "/assets/images/microsoft/migrate-to-exchange-mobile-banner-wide.jpg",
     imageWidth: 1650,
     imageHeight: 1568,
     imageType: "image/jpeg",
@@ -76,12 +77,16 @@ export const page: MicrosoftPageData = {
     highlightLast: 4,
     description:
       "Exchange Server 2016 and 2019 reached end of support on 14 October 2025, so servers on those versions no longer receive security updates. GS IT moves your mailboxes to Exchange Online in Microsoft 365 (formerly Office 365) with the method that fits your size and setup, and retires the old server safely.",
-    backgroundImage: "/assets/images/microsoft/migrate-to-exchange-banner-wide.jpeg",
+    backgroundImage:
+      "/assets/images/microsoft/migrate-to-exchange-banner-wide.jpeg",
     backgroundImageAlt:
       "Laptop on a desk showing the Microsoft Exchange logo on screen",
-    mobbanner: "/assets/images/microsoft/migrate-to-exchange-mobile-banner-wide.jpg",
-    tabletImage: "/assets/images/microsoft/migrate-to-exchange-tablet-banner.jpg", // tablets: smaller laptop, clear of the copy
-    tabletImageFade: "linear-gradient(90deg, #fff 0%, #fff 50%, rgb(255 255 255 / 0) 66%)",
+    mobbanner:
+      "/assets/images/microsoft/migrate-to-exchange-mobile-banner-wide.jpg",
+    tabletImage:
+      "/assets/images/microsoft/migrate-to-exchange-tablet-banner.jpg", // tablets: smaller laptop, clear of the copy
+    tabletImageFade:
+      "linear-gradient(90deg, #fff 0%, #fff 50%, rgb(255 255 255 / 0) 66%)",
     buttons: [
       {
         text: "Compare methods",
@@ -100,8 +105,8 @@ export const page: MicrosoftPageData = {
     ],
     points: [
       {
-        value: "4",
-        desc: "Migration methods \ncovered",
+        value: "Multiple",
+        desc: "Migration Methods",
       },
       {
         value: "100 GB",

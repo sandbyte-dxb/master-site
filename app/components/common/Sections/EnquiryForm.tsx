@@ -51,7 +51,7 @@ interface Field {
 
 const FIELDS: Field[] = [
   { name: "Name", label: "Full name", type: "text", autoComplete: "name", placeholder: "Your name", required: true, icon: User },
-  { name: "Company", label: "Company", type: "text", autoComplete: "organization", placeholder: "Company name", required: false, icon: Building2 },
+  { name: "Company", label: "Company", type: "text", autoComplete: "organization", placeholder: "Company name", required: true, icon: Building2 },
   { name: "Email", label: "Work email", type: "email", autoComplete: "email", placeholder: "Your email", required: true, icon: Mail },
   { name: "Phone", label: "Phone", type: "tel", autoComplete: "tel", placeholder: "Your phone number", required: true, icon: Phone },
 ];
@@ -136,8 +136,8 @@ export default function EnquiryForm({ data }: { data: EnquiryDataType }) {
               {FIELDS.map((f) => {
                 const Icon = f.icon;
                 const mappedKey = contactFieldForName(f.name);
-                const required = mappedKey !== "company" && f.required;
-                const errorKey = mappedKey && mappedKey !== "company" ? mappedKey as ContactField : null;
+                const required = f.required;
+                const errorKey: ContactField | null = mappedKey;
                 const fieldErrorId = `enq-${f.name}-error`;
                 return (
                   <div key={f.name} className="relative grid min-w-0 content-start gap-1.5">

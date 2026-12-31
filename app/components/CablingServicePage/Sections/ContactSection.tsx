@@ -63,7 +63,7 @@ export default function ContactSection({
           304px reCAPTCHA from stretching the column past the screen on mobile.
           From lg the form column never drops below 380px (two field columns and a
           full-size reCAPTCHA fit); on narrow desktops (1024–1200px) the copy column
-          gives up the width instead. Below lg the copy stacks on top and the form sits under it (full width from md; max 542px, centered, on phones); from lg they sit side by side, form a little over half the row. */}
+          gives up the width instead. Below lg the copy stacks on top and the form sits under it (full width from md; max 542px, centered, on phones); from lg they sit side by side, form a little over half the row and aligned to its right edge. */}
       <div className="container relative z-[1] grid grid-cols-1 gap-10 py-8 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] xl:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-center lg:gap-8 lg:py-82 xl:gap-10">
         <div className="min-w-0">
           <SectionTag text={data.tag} />
@@ -113,7 +113,7 @@ export default function ContactSection({
           </Link>
         </div>
 
-        <div className="mx-auto w-full min-w-0 lg:max-w-[542px] md:max-w-none rounded-2xl border border-[#E8E8E8] bg-white p-4 sm:p-6 shadow-[0_3px_14px_rgba(0,0,0,0.08)] lg:border-white/80 lg:bg-white/90 lg:shadow-[0_8px_30px_rgb(0_0_0_/_0.12)] lg:backdrop-blur-md">
+        <div className="mx-auto w-full min-w-0 lg:mr-0 lg:max-w-[542px] md:max-w-none rounded-2xl border border-[#E8E8E8] bg-white p-4 sm:p-6 shadow-[0_3px_14px_rgba(0,0,0,0.08)] lg:border-white/80 lg:bg-white/90 lg:shadow-[0_8px_30px_rgb(0_0_0_/_0.12)] lg:backdrop-blur-md">
           <h3 className="text-[24px] font-medium leading-[1.35] tracking-[-0.03em] text-primary">{data.formTitle}</h3>
           {data.formSubtitle && (
             <p className="mt-1 text-[18px] leading-[1.45] text-paragraph">{data.formSubtitle}</p>

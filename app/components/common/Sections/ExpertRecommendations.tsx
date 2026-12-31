@@ -64,7 +64,7 @@ export interface ConsultationData {
 
 const defaultFields = (form: ConsultationData["form"]): FormFieldConfig[] => [
   { name: "name", label: "Full name", type: "text", required: true },
-  { name: "company", label: "Company", type: "text" },
+  { name: "company", label: "Company", type: "text", required: true },
   { name: "email", label: "Work email", type: "email", required: true },
   { name: "phone", label: "Phone", type: "tel", required: true },
   { name: "contract", label: "Current contract ends (optional)", type: "select", options: form.contractOptions ?? [] },
@@ -117,7 +117,7 @@ export default function ConsultationSection({
   const changeValue = (field: string, value: string) => {
     setForm((prev) => ({ ...prev, [field]: value }));
     const contactField = contactFieldForName(field);
-    if (contactField && contactField !== "company") {
+    if (contactField) {
       setFieldErrors((current) => ({ ...current, [contactField]: undefined }));
     }
     setSubmitStatus("idle");
@@ -263,9 +263,10 @@ export default function ConsultationSection({
               {fields.map((field) => {
                 const value = form[field.name] ?? "";
                 const mappedField = contactFieldForName(field.name);
-                const required = mappedField !== "company" && field.required;
+                // Company is compulsory on every form, whatever the page data says
+                const required = mappedField === "company" || field.required;
                 const label = withoutStar(field.label);
-                const errorField = mappedField && mappedField !== "company" ? mappedField : null;
+                const errorField = mappedField;
                 const errorId = `${field.name}-error`;
                 return (
                   <div key={field.name} className={`relative ${field.full ? "sm:col-span-2" : ""}`}>

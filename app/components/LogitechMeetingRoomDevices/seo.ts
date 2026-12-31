@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonicalUrl } from "@/app/components/common/site";
+import { SITE, canonicalUrl } from "@/app/components/common/site";
 import { faqPageJsonLd } from "@/app/components/common/seo-schema/faqSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
 import { bannerData, faqHeaderData } from "./data";
@@ -26,7 +26,7 @@ export async function logitechPartnerMetadata(): Promise<Metadata> {
       type: "website",
       siteName: "GS IT",
       locale: "en_AE",
-      url: URL,
+      url: `${SITE}${PATH}`,
       title: TITLE,
       description: DESCRIPTION,
       images,

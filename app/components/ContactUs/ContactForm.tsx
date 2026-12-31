@@ -71,7 +71,7 @@ export default function ContactForm({ copy }: { copy: Copy }) {
           <div key={f.name} className="relative grid gap-2">
             <label htmlFor={`contact-${f.name}`} className={label}>
               {f.label}
-              {f.name !== "company" && <RequiredMark />}
+              <RequiredMark />
             </label>
             <input
               id={`contact-${f.name}`}
@@ -79,7 +79,7 @@ export default function ContactForm({ copy }: { copy: Copy }) {
               type={f.type}
               placeholder={f.placeholder}
               autoComplete={f.autoComplete}
-              required={f.name !== "company"}
+              required
               onInput={inputFilterFor(f.name, f.type)}
               aria-invalid={errors[f.name] ? true : undefined}
               aria-describedby={`contact-${f.name}-error`}

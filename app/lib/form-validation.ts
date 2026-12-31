@@ -1,12 +1,11 @@
-export type ContactField = "name" | "email" | "phone";
-export type ContactInputField = ContactField | "company";
+export type ContactField = "name" | "email" | "phone" | "company";
 export type FormFieldErrors = Partial<Record<string, string>>;
 
 // Form keys whose phone field may be left empty. Phone is required on every
 // form today; add a key here only if a form should accept no phone number.
 export const OPTIONAL_PHONE_FORM_KEYS = new Set<string>([]);
 
-const CONTACT_FIELD_ALIASES: Record<string, ContactInputField> = {
+const CONTACT_FIELD_ALIASES: Record<string, ContactField> = {
   name: "name",
   fullname: "name",
   email: "email",
@@ -20,7 +19,7 @@ const CONTACT_FIELD_ALIASES: Record<string, ContactInputField> = {
   organization: "company",
 };
 
-export function contactFieldForName(name: string): ContactInputField | null {
+export function contactFieldForName(name: string): ContactField | null {
   return CONTACT_FIELD_ALIASES[name.replace(/[^a-zA-Z0-9]/g, "").toLowerCase()] ?? null;
 }
 
@@ -28,6 +27,7 @@ type ContactValues = {
   name?: unknown;
   email?: unknown;
   phone?: unknown;
+  company?: unknown;
 };
 
 function stringValue(value: unknown) {
@@ -55,12 +55,14 @@ function phoneError(value: string) {
 
 export function validateContact(
   contact: ContactValues,
-  options: { phoneRequired: boolean },
+  // companyRequired: false only for forms that do not ask for a company (see submitFormElement).
+  options: { phoneRequired: boolean; companyRequired: boolean },
 ): FormFieldErrors {
   const errors: FormFieldErrors = {};
   const name = stringValue(contact.name);
   const email = stringValue(contact.email);
   const phone = stringValue(contact.phone);
+  const company = stringValue(contact.company);
 
   if (!name) {
     errors.name = "Enter your name.";
@@ -80,6 +82,12 @@ export function validateContact(
   } else if (phone) {
     const message = phoneError(phone);
     if (message) errors.phone = message;
+  }
+
+  if (options.companyRequired && !company) {
+    errors.company = "Enter your company name.";
+  } else if (company && !/[\p{L}\p{N}]/u.test(company)) {
+    errors.company = "Enter a valid company name.";
   }
 
   return errors;

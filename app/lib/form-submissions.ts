@@ -88,10 +88,18 @@ export async function submitFormElement(
     (grouped[key] ??= []).push(value);
   }
 
-  const { contact, answers } = normalizeContact(grouped, form);
+  const { contact: allContact, answers } = normalizeContact(grouped, form);
+  // Company is compulsory wherever the form asks for it. A form without a required Company
+  // field (job application, home owners) leaves the key out, so the API does not ask for it either.
+  const companyRequired = Array.from(form.elements).some(
+    (element) => element instanceof HTMLInputElement && element.required && contactFieldForName(element.name) === "company",
+  );
+  const contact: Partial<FormContact> = { ...allContact };
+  if (!companyRequired && !contact.company) delete contact.company;
   const fieldErrors = {
     ...validateContact(contact, {
       phoneRequired: !OPTIONAL_PHONE_FORM_KEYS.has(metadata.formKey),
+      companyRequired,
     }),
     ...validateNumberControls(form),
     ...(await uploadErrors(uploads, metadata.formKey)),
@@ -151,6 +159,7 @@ export async function submitFormSubmission(
   const fieldErrors = {
     ...validateContact(payload.contact ?? {}, {
       phoneRequired: !OPTIONAL_PHONE_FORM_KEYS.has(payload.formKey),
+      companyRequired: payload.contact?.company !== undefined,
     }),
     ...validateNumericAnswers(payload.formKey, payload.answers ?? []),
     ...(await uploadErrors(uploads, payload.formKey)),
