@@ -15,7 +15,7 @@ const TITLE = "Authorized Yeastar Partner in Dubai | GS IT";
 const DESCRIPTION =
   "GS IT is an Authorized Yeastar Partner in Dubai. We supply Yeastar phone systems, VoIP gateways and Linkus apps, and our engineers set them up across the UAE.";
 
-// Share image: the mobile banner (yeastar-partner-dubai/mob-banner.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (yeastar-partner-dubai/yeastar-partner-hero-mobile.jpg), with its real size and type and the banner alt.
 export async function yeastarPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(bannerData);
   const images = image ? [image] : undefined;

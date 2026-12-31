@@ -14,9 +14,9 @@ const TITLE = "Yealink Partner Dubai | Authorized Yealink Reseller | GS IT";
 const DESCRIPTION =
   "GS IT is a Yealink Gold Video Conferencing Partner. We supply and install Yealink video systems, headsets and IP phones across the UAE. Book a demo.";
 
-// Share image: the mobile banner (yealink-partner-dubai/banner.webp) with its own alt (mobbannerAlt), since the desktop banner is a different photo.
+// Share image: the mobile banner (yealink-partner-dubai/yealink-partner-hero-mobile.jpg), with its real size and type and the banner alt.
 export async function yealinkPartnerMetadata(): Promise<Metadata> {
-  const image = await bannerShareImage({ mobbanner: bannerData.mobbanner, backgroundImageAlt: bannerData.mobbannerAlt });
+  const image = await bannerShareImage(bannerData);
   const images = image ? [image] : undefined;
   return {
     title: TITLE,

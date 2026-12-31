@@ -19,9 +19,9 @@ export const bannerData: FeatureItem = {
   highlightLast: 8,
   description:
     "GS IT is a Yamaha audio partner in Dubai for auditoriums, hotels, offices, schools, places of worship and event venues. We supply, design, install and support Yamaha mixers, processors, amplifiers, speakers and conferencing systems across the UAE, and one team stays accountable after go-live.",
-  backgroundImage: `${IMG}/yamaha-partner-banner.webp`,
-  backgroundImageAlt: "Yamaha professional loudspeaker range",
-  mobbanner: `${IMG}/yamaha-partner-banner.webp`,
+  backgroundImage: `${IMG}/yamaha-partner-hero.jpg`, // 1856×758, designer export
+  backgroundImageAlt: "Yamaha loudspeakers in different sizes, including a column speaker and stage monitors, on a dark background",
+  mobbanner: `${IMG}/yamaha-partner-hero-mobile.jpg`, // 869×758 (390×340 shape), cut around the speakers
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -307,8 +307,10 @@ export const ctaData: DarkCtaData = {
     "We survey the site and design the system, with drawings on request.",
     "You get a clear proposal. Work starts only when you agree.",
   ],
-  backgroundImage: `${IMG}/yamaha-cta-signal-chain.webp`,
-  imageAlt: "Yamaha mixing console, processors, amplifiers, network switch and speakers",
+  backgroundImage: `${IMG}/yamaha-partner-cta.jpg`, // 1856×761, designer export
+  // Phones: this photo as a 340px block above the text, in place of the dimmed background photo
+  mobileImage: `${IMG}/yamaha-partner-cta-mobile.jpg`, // 872×760 (390×340 shape), cut around the three speakers
+  imageAlt: "Three black Yamaha loudspeakers on a dark reflective floor",
   button: { text: "Talk to an AV engineer", href: CONTACT_URL },
   phone: { label: "Call us", text: contactData.phone, href: contactData.phoneHref },
   email: { label: "Email us", text: contactData.email, href: contactData.emailHref },

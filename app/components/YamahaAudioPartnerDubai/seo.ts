@@ -15,7 +15,7 @@ const TITLE = "Yamaha Audio Partner Dubai | Yamaha Pro Audio Systems | GS IT";
 const DESCRIPTION =
   "GS IT is a Yamaha audio partner in Dubai. We supply, install and support Yamaha mixers, processors, amplifiers and speakers across the UAE.";
 
-// Share image: the mobile banner (yamaha/yamaha-partner-banner.webp, the same file as the desktop banner), with its real size and type and the banner alt.
+// Share image: the mobile banner (yamaha/yamaha-partner-hero-mobile.jpg), with its real size and type and the banner alt.
 export async function yamahaAudioPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(bannerData);
   const images = image ? [image] : undefined;

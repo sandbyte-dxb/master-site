@@ -12,6 +12,9 @@ export interface DarkCtaData {
   steps?: string[]; // numbered next steps under the heading
   backgroundImage?: string; // omit for a plain dark band
   imageAlt?: string; // empty for a purely decorative background
+  // Opt-in: phones (below 768px) show this photo as a clean 340px block at the top (no fade, full opacity, alt from
+  // imageAlt), in place of the dimmed background photo, on a #070b0a section background. Off by default: no change.
+  mobileImage?: string;
   button: { text: string; href: string };
   phone?: { label: string; text: string; href: string };
   email?: { label: string; text: string; href: string };
@@ -34,20 +37,32 @@ export default function DarkCta({ data, id, overlay }: { data: DarkCtaData; id?:
   const tile =
     "flex items-center gap-3 rounded-2xl border border-white/15 bg-white/10 px-4 py-3 text-white backdrop-blur-sm transition-colors hover:bg-white/15";
 
+  // mobileImage: phones get the photo as its own block, so the background photo and the dark layers start at 768px
+  const phoneImage = !!data.mobileImage;
+
   return (
-    <section id={id} className="relative scroll-mt-4 overflow-hidden rounded-2xl bg-[#061642]">
+    <section id={id} className={`relative scroll-mt-4 overflow-hidden rounded-2xl ${phoneImage ? "bg-[#070b0a] md:bg-[#061642]" : "bg-[#061642]"}`}>
+      {phoneImage && (
+        <img
+          src={data.mobileImage}
+          alt={data.imageAlt ?? ""}
+          aria-hidden={data.imageAlt ? undefined : true}
+          loading="lazy"
+          className="relative block h-[340px] w-full object-cover md:hidden"
+        />
+      )}
       {data.backgroundImage && (
         <img
           src={data.backgroundImage}
           alt={data.imageAlt ?? ""}
           aria-hidden={data.imageAlt ? undefined : true}
           loading="lazy"
-          className="absolute inset-0 h-full w-full object-cover object-right opacity-40 md:opacity-100"
+          className={`absolute inset-0 h-full w-full object-cover object-right ${phoneImage ? "hidden md:block" : "opacity-40 md:opacity-100"}`}
         />
       )}
-      {overlay && <div className="absolute inset-0 bg-black/50" />}
+      {overlay && <div className={`absolute inset-0 bg-black/50${phoneImage ? " hidden md:block" : ""}`} />}
       {/* Darken the copy side so the text stays readable over the photo */}
-      <div className="absolute inset-0 bg-linear-to-r from-black/70 via-black/30 to-transparent" />
+      <div className={`absolute inset-0 bg-linear-to-r from-black/70 via-black/30 to-transparent${phoneImage ? " hidden md:block" : ""}`} />
       <div className="container relative py-82 2xl:py-[100px]">
         <div className="flex gap-2">
           <span className="relative top-2 size-2.5 min-w-2.5 bg-white" />

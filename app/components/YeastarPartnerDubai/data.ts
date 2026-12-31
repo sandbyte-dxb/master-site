@@ -14,9 +14,9 @@ export const bannerData = {
   highlightLast: 7,
   description:
     "GS IT is an Authorized Yeastar Partner in Dubai. We plan, supply and set up Yeastar phone systems for UAE organizations, along with the Linkus apps that staff use on their computers and phones.",
-  backgroundImage: `${IMG}/banner-wide-v2.webp`,
-  backgroundImageAlt: "Businessman on a phone call, Yeastar phone systems in Dubai",
-  mobbanner: `${IMG}/mob-banner.webp`,
+  backgroundImage: `${IMG}/yeastar-partner-hero.jpg`, // 2780×1096, designer export
+  backgroundImageAlt: "Yeastar logo below chat, cloud calling and video icons on a light wall",
+  mobbanner: `${IMG}/yeastar-partner-hero-mobile.jpg`, // 1180×1029 (390×340 shape), cut around the logo and the icons
   buttons: [
     { text: "Browse the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -472,17 +472,25 @@ export const faqHeaderData = {
   ],
 };
 
+// Common photo CTA (FooterCta): the phone number and email are its second and third buttons, the address its one point
 export const ctaData = {
+  backgroundImage: `${IMG}/yeastar-partner-cta.jpg`, // 1856×757, designer export
+  backgroundImageAlt: "Woman with a headset working on a laptop beside a Yeastar logo on the wall",
+  mobbanner: `${IMG}/yeastar-partner-cta-mobile.jpg`, // 868×757 (390×340 shape), cut around the woman and the logo
   tag: "Get started",
   heading: "Plan Your Yeastar\n Project With GS IT",
   highlightLast: 4,
-  text: "Share your user count, sites and current phone lines with us. Our team will recommend a Yeastar setup and prepare a proposal for your approval.",
-  button: { text: "Book a Consultation", href: CONTACT_URL },
-  contacts: [
-    { icon: "Phone", label: "Call our Dubai office", value: contactData.phone, href: contactData.phoneHref },
-    { icon: "Mail", label: "Email the team", value: "hello@gs-it.ae", href: "mailto:hello@gs-it.ae" },
-    { icon: "MapPin", label: "Visit us", value: "SIT Tower, Dubai Silicon Oasis" },
-  ],
+  description:
+    "Share your user count, sites and current phone lines with us. Our team will recommend a Yeastar setup and prepare a proposal for your approval.",
+  cta: "Book a Consultation",
+  ctaHref: CONTACT_URL,
+  secondaryCta: contactData.phone,
+  secondaryCtaHref: contactData.phoneHref,
+  secondaryIcon: "Phone",
+  tertiaryCta: "hello@gs-it.ae",
+  tertiaryCtaHref: "mailto:hello@gs-it.ae",
+  tertiaryIcon: "Mail",
+  points: ["Visit us: SIT Tower, Dubai Silicon Oasis"],
 };
 
 export const footNote =
