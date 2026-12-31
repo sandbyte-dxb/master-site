@@ -14,5 +14,6 @@ export const metadata: Metadata = solutionMetadata(page);
 export const viewport: Viewport = { themeColor: "#114a9f" };
 
 export default function Page() {
-  return <Index page={page} />;
+  // Banner options: see BannerOptions in Index.tsx, e.g. desktopOverlay={false} sideFadeVariant="light", or mobileImageHeight={340}
+  return <Index page={page} sideFadeVariant="medium" hideOverlayFrom={1500} />;
 }

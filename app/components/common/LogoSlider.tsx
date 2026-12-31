@@ -22,6 +22,8 @@ interface LogoSliderProps {
   centerLogos?: string[];
   /** Optional: at most this many logos at once on every screen size, so a short list still rotates (fades in and out) */
   maxVisible?: number;
+  /** Optional: a short list keeps the full column layout (3 on phones, up to slidecount on wider screens), left-aligned, instead of stretching across the row */
+  keepColumns?: boolean;
 }
 
 function getVisibleCount(width: number, slidecount: number, maxVisible = Infinity) {
@@ -58,6 +60,7 @@ export default function LogoSlider({
   gridgap = "gap-6 md:gap-10",
   centerLogos,
   maxVisible,
+  keepColumns = false,
 }: LogoSliderProps & { slidecount?: number; imgheight?: string }) {
   // Data indexes of the center-only logos, as a string key so the effects below don't rerun on every render
   const centerKey = (centerLogos ?? [])
@@ -69,6 +72,8 @@ export default function LogoSlider({
   // SSR-safe start (no window); corrected to the viewport's count right after mount.
   const [slotCount, setSlotCount] = useState(Math.min(slidecount, maxVisible ?? Infinity, partnersData.length));
   const [shown, setShown] = useState(() => initialState(partnersData.length, slotCount, centerIdx).shown);
+
+  const [columns, setColumns] = useState(slidecount); // used with keepColumns only
 
   const shownRef = useRef<number[]>(shown);
   const queueRef = useRef<number[]>(initialState(partnersData.length, slotCount, centerIdx).queue);
@@ -82,6 +87,7 @@ export default function LogoSlider({
   useEffect(() => {
     let lastCount = -1;
     const update = () => {
+      setColumns(getVisibleCount(window.innerWidth, slidecount));
       const count = Math.min(getVisibleCount(window.innerWidth, slidecount, maxVisible), partnersData.length);
       if (count === lastCount) return; // resize within the same breakpoint: keep the rotation going
       lastCount = count;
@@ -174,7 +180,7 @@ export default function LogoSlider({
 
   // ─── Render ───────────────────────────────────────────────────────────────
   return (
-    <div className={`${gridgap} grid items-center`} style={{ gridTemplateColumns: `repeat(${slotCount}, minmax(0, 1fr))` }}>
+    <div className={`${gridgap} grid items-center`} style={{ gridTemplateColumns: `repeat(${keepColumns ? columns : slotCount}, minmax(0, 1fr))` }}>
       {shown.slice(0, slotCount).map((dataIndex, slotIndex) => {
         const partner = partnersData[dataIndex];
         if (!partner) return null;

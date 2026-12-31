@@ -216,7 +216,7 @@ export const interactiveDisplayForEducation: CyberSolutionContent = {
     {
       id: "partners",
       type: "partners",
-      columns: 7,
+      boxedLogos: true,
       head: {
         tag: "Technology Partners",
         heading: "Interactive Display Brands\nfor Schools & Universities",
@@ -320,6 +320,9 @@ export const interactiveDisplayForEducation: CyberSolutionContent = {
   contact: {
     tag: "Next Step",
     heading: "Plan Your\nClassroom Displays",
+    highlightLast: 2,
+    noImage: true, // plain white section, no background photo
+    narrowForm: true, // form card at most 542px wide
     text: "Tell us how many rooms you are equipping, and we will arrange a site survey and a room-by-room recommendation.",
     stepsTitle: "Helpful Details to Include:",
     // Shown as numbered lines under the text: what to have ready

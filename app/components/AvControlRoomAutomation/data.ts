@@ -353,7 +353,7 @@ export const whyData: WhyCertifiedData = {
       { src: "/assets/images/av-consulting-design/partner1.svg", alt: "Certified Crestron Programmer" },
       { src: "/assets/images/av-consulting-design/partner4.svg", alt: "AMX Certified Expert (ACE)" },
       { src: "/assets/images/av-consulting-design/partner5.svg", alt: "AVIXA Certified Technology Specialist (CTS)" },
-      { src: "/assets/images/av-consulting-design/partner3.svg", alt: "AVIXA Network Professional (ANP)" },
+      { src: "/assets/images/av-consulting-design/partner3.svg", alt: "AVIXA Audiovisual Network Professional (ANP)" },
       { src: "/assets/images/av-consulting-design/partner2.svg", alt: "Biamp Certified Technician" },
     ],
   },

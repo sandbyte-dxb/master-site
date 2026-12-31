@@ -19,12 +19,12 @@ export const netengineAr6100: LogitechProductData = {
   slug: "netengine-ar6100",
   seo: { title: "Huawei NetEngine AR6100 in Dubai | Routers | GS IT", description: "NetEngine AR6100 from GS IT, a Huawei partner in Dubai. Branch routers with 5G uplink, SD-WAN, VPN and cloud management." },
   name: "Huawei NetEngine AR6100",
-  image: `${IMG}/rack-router.webp`,
+  image: `${IMG}/netengine-ar6100.webp`,
   quals: rtQuals,
   heroData: {
     crumbs: rtCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/rack-router.webp`, alt: "Huawei NetEngine AR6100" },
+      { src: `${IMG}/netengine-ar6100.webp`, alt: "Huawei NetEngine AR6100 router with network ports" },
     ],
     badge: huaweiBadge,
     tag: "Huawei branch SD-WAN router",
@@ -154,6 +154,7 @@ export const netengineAr6100: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -161,10 +162,10 @@ export const netengineAr6100: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "NetEngine AR5710-S", text: "10GE WAN · Wi-Fi 7 models", image: `${IMG}/desktop-router.webp`, href: rtHref("netengine-ar5710-s") },
-      { title: "NetEngine AR5710-H", text: "Up to 1 Gbps SD-WAN · 5G models", image: `${IMG}/rack-router.webp`, href: rtHref("netengine-ar5710-h") },
-      { title: "NetEngine AR6700", text: "Up to 13 Gbps · Controls 512 APs", image: `${IMG}/rack-router.webp`, href: rtHref("netengine-ar6700") },
-      { title: "NetEngine AR8000", text: "25 to 30 Gbps · Controls 1,024 APs", image: `${IMG}/modular-router.webp`, href: rtHref("netengine-ar8000") },
+      { title: "NetEngine AR5710-S", text: "10GE WAN · Wi-Fi 7 models", image: `${IMG}/netengine-ar5710-s-card.webp`, href: rtHref("netengine-ar5710-s") },
+      { title: "NetEngine AR5710-H", text: "Up to 1 Gbps SD-WAN · 5G models", image: `${IMG}/netengine-ar5710-h-card.webp`, href: rtHref("netengine-ar5710-h") },
+      { title: "NetEngine AR6700", text: "Up to 13 Gbps · Controls 512 APs", image: `${IMG}/netengine-ar6700-card.webp`, href: rtHref("netengine-ar6700") },
+      { title: "NetEngine AR8000", text: "25 to 30 Gbps · Controls 1,024 APs", image: `${IMG}/netengine-ar8000-card.webp`, href: rtHref("netengine-ar8000") },
     ],
   },
   enquiryTabs: rtEnquiry({

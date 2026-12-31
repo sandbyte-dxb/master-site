@@ -11,12 +11,12 @@ export const airengine5776iOutdoor: LogitechProductData = {
   slug: "airengine-5776i-outdoor",
   seo: { title: "Huawei AirEngine 5776I outdoor series in Dubai | GS IT", description: "AirEngine 5776I outdoor series from GS IT, a Huawei partner in Dubai. Outdoor Wi-Fi 7 for courtyards, campus grounds, hotel pools and yards, with wireless mesh." },
   name: "Huawei AirEngine 5776I outdoor series",
-  image: `${IMG}/ap-outdoor.webp`,
+  image: `${IMG}/airengine-5776i-outdoor.webp`,
   quals: wlQuals,
   heroData: {
     crumbs: wlCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/ap-outdoor.webp`, alt: "Huawei AirEngine 5776I outdoor series" },
+      { src: `${IMG}/airengine-5776i-outdoor.webp`, alt: "Huawei AirEngine 5776I outdoor access points, two versions" },
     ],
     badge: huaweiBadge,
     tag: "Huawei outdoor Wi-Fi 7 access point",
@@ -125,6 +125,7 @@ export const airengine5776iOutdoor: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -132,9 +133,9 @@ export const airengine5776iOutdoor: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "AirEngine 6776-57T", text: "Tri-band with 6 GHz · 1,800 users", image: `${IMG}/ap-round.webp`, href: wlHref("airengine-6776-57t") },
-      { title: "AirEngine 8771-X1T", text: "18.67 Gbps · 12 spatial streams", image: `${IMG}/ap-square.webp`, href: wlHref("airengine-8771-x1t") },
-      { title: "AirEngine access controllers", text: "Central Wi-Fi control · Four models", image: `${IMG}/access-controller.webp`, href: wlHref("airengine-access-controllers") },
+      { title: "AirEngine 6776-57T", text: "Tri-band with 6 GHz · 1,800 users", image: `${IMG}/airengine-6776-57t-card.webp`, href: wlHref("airengine-6776-57t") },
+      { title: "AirEngine 8771-X1T", text: "18.67 Gbps · 12 spatial streams", image: `${IMG}/airengine-8771-x1t-card.webp`, href: wlHref("airengine-8771-x1t") },
+      { title: "AirEngine access controllers", text: "Central Wi-Fi control · Four models", image: `${IMG}/airengine-access-controllers-card.webp`, href: wlHref("airengine-access-controllers") },
     ],
   },
   enquiryTabs: wlEnquiry({

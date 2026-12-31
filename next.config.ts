@@ -135,6 +135,7 @@ const nextConfig: NextConfig = {
         ["/immersive-room-solutions", "/immersive-room-av-solutions"],
         ["/interactive-display", "/interactive-display-solutions"],
         ["/ip-phone", "/ip-telephone-solutions-dubai"],
+        ["/ip-phone-solutions", "/ip-telephone-solutions-dubai"],
         ["/iptv", "/iptv-dubai"],
         ["/iptv-for-cruiseship", "/marine-iptv"],
         ["/iptv-for-hospitality", "/hospitality-iptv"],

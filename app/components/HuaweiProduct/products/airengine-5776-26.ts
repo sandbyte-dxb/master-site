@@ -11,12 +11,12 @@ export const airengine577626: LogitechProductData = {
   slug: "airengine-5776-26",
   seo: { title: "Huawei AirEngine 5776-26 in Dubai | Wireless | GS IT", description: "AirEngine 5776-26 from GS IT, a Huawei partner in Dubai. Dual-band Wi-Fi 7 with six spatial streams and up to 6.45 Gbps, for offices, schools and stores." },
   name: "Huawei AirEngine 5776-26",
-  image: `${IMG}/ap-round.webp`,
+  image: `${IMG}/airengine-5776-26.webp`,
   quals: wlQuals,
   heroData: {
     crumbs: wlCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/ap-round.webp`, alt: "Huawei AirEngine 5776-26" },
+      { src: `${IMG}/airengine-5776-26.webp`, alt: "Huawei AirEngine 5776-26 access point, front view" },
     ],
     badge: huaweiBadge,
     tag: "Huawei Wi-Fi 7 access point",
@@ -113,6 +113,7 @@ export const airengine577626: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -120,10 +121,10 @@ export const airengine577626: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "AirEngine 5773-21", text: "Wi-Fi 7 · 3.57 Gbps", image: `${IMG}/ap-square.webp`, href: wlHref("airengine-5773-21") },
-      { title: "AirEngine 5773-21HW", text: "Wi-Fi 7 · 4 x GE wired ports", image: `${IMG}/ap-wallplate.webp`, href: wlHref("airengine-5773-21hw") },
-      { title: "AirEngine 6776-57T", text: "Tri-band with 6 GHz · 1,800 users", image: `${IMG}/ap-round.webp`, href: wlHref("airengine-6776-57t") },
-      { title: "AirEngine 8771-X1T", text: "18.67 Gbps · 12 spatial streams", image: `${IMG}/ap-square.webp`, href: wlHref("airengine-8771-x1t") },
+      { title: "AirEngine 5773-21", text: "Wi-Fi 7 · 3.57 Gbps", image: `${IMG}/airengine-5773-21-card.webp`, href: wlHref("airengine-5773-21") },
+      { title: "AirEngine 5773-21HW", text: "Wi-Fi 7 · 4 x GE wired ports", image: `${IMG}/airengine-5773-21hw-card.webp`, href: wlHref("airengine-5773-21hw") },
+      { title: "AirEngine 6776-57T", text: "Tri-band with 6 GHz · 1,800 users", image: `${IMG}/airengine-6776-57t-card.webp`, href: wlHref("airengine-6776-57t") },
+      { title: "AirEngine 8771-X1T", text: "18.67 Gbps · 12 spatial streams", image: `${IMG}/airengine-8771-x1t-card.webp`, href: wlHref("airengine-8771-x1t") },
     ],
   },
   enquiryTabs: wlEnquiry({

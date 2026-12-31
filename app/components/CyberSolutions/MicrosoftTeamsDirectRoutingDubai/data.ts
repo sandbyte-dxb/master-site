@@ -26,7 +26,7 @@ export const microsoftTeamsDirectRouting: CyberSolutionContent = {
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "Working in the UAE" },
-      { value: "3 platforms", desc: "Certified SBCs: AudioCodes, Ribbon, Oracle" },
+      { value: "Teams Calling", desc: "Business calls directly from Teams" },
       { value: "e& and du", desc: "SIP trunk integration" },
       { value: "TLS + SRTP", desc: "Encrypted signaling and voice" },
     ],
@@ -174,7 +174,7 @@ export const microsoftTeamsDirectRouting: CyberSolutionContent = {
             { title: "Uninterrupted Remote Access", text: { text: "Your team answers business calls on the company number while working remotely, through Teams on a laptop or mobile." } },
             { title: "Improved Customer Engagement", text: { text: "Calls reach people where they already work, so customers get answered faster and by the right person." } },
             { title: "Streamlined Communication", text: { text: "A single, intuitive platform standardizes the calling process, cuts the learning curve for new staff and keeps call handling consistent." } },
-            { title: "Business Continuity Assurance", text: { text: "If a desk phone or office link fails, calls reroute to users in Teams through a redundant SBC, keeping your business reachable." } },
+            { title: "Business Continuity Assurance", text: { text: "If a desk phone or office link fails, your team can still take calls in Teams on a laptop or mobile. Adding a redundant SBC helps keep your business reachable if one SBC fails." } },
             { title: "Cost-Efficient Operations", text: { text: "Retiring PBX hardware and calling over local e&/du SIP trunks reduces equipment, maintenance and expansion costs over time." } },
             { title: "Regulatory Compliance", text: { text: "Calls stay on licensed UAE carriers, keeping your phone system compliant with local VoIP rules as your business grows." } },
           ],
@@ -219,7 +219,7 @@ export const microsoftTeamsDirectRouting: CyberSolutionContent = {
         { question: "What is the Teams Phone Standard license cost and what does it include?", answer: "Every calling user needs a Teams Phone Standard license. It adds phone system features to Teams, such as call transfer, voicemail, call queues and auto attendants. It is included in Microsoft 365 E5 and E7 (the editions that include Teams) and sold as an add-on for other Microsoft 365 plans. The cost per user depends on your current Microsoft 365 plan, and we confirm it in your quote.", links: [{ text: "Microsoft 365 plans", href: "/microsoft-365-pricing-plans" }] },
         { question: "What devices can be used with Teams calling?", answer: "Users can call from the Teams desktop and mobile apps, Teams-certified desk phones, headsets and conference phones, and Teams Rooms. Analog devices such as door phones or fax lines can often stay connected through an analog gateway linked to the SBC, and we check each one during planning.", links: [{ text: "Teams Rooms", href: "/meeting-room-solutions" }] },
         { question: "What is the difference between traditional PBX systems and Teams?", answer: "A traditional PBX is on-site hardware tied to desk phones. Teams Phone runs in Microsoft 365, so calling sits alongside chat and meetings and follows users to any device. Direct Routing connects it to your UAE operator for external calls. The comparison table above shows the differences point by point." },
-        { question: "What support does GS IT offer after deployment?", answer: "We monitor the SBC and call routing, renew certificates, apply SBC updates, and handle changes such as new users, numbers or sites. Ongoing support can be covered under a GS IT IT AMC contract, with response times set in your agreement.", links: [{ text: "IT AMC contract", href: ROUTES.itAmc }] },
+        { question: "What support does GS IT offer after deployment?", answer: "We monitor the SBC and call routing, renew certificates, apply SBC updates, and handle changes such as new users, numbers or sites. Ongoing support can be covered under an IT AMC contract from GS IT, with response times set in your agreement.", links: [{ text: "IT AMC contract", href: ROUTES.itAmc }] },
         { question: "What do we need before setting up Teams Direct Routing?", answer: "Direct Routing needs a Teams Phone license for each calling user, a Microsoft-certified SBC, a SIP trunk from e& or du, and a domain registered in your Microsoft 365 tenant with a CA-signed TLS certificate for the SBC. GS IT checks each of these during the first assessment and lists anything missing in your proposal." },
       ],
       related: {

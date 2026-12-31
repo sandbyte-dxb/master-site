@@ -11,12 +11,12 @@ export const airengine677657t: LogitechProductData = {
   slug: "airengine-6776-57t",
   seo: { title: "Huawei AirEngine 6776-57T in Dubai | Wireless | GS IT", description: "AirEngine 6776-57T from GS IT, a Huawei partner in Dubai. Tri-band Wi-Fi 7 with eight spatial streams and up to 13.66 Gbps, for densely populated spaces." },
   name: "Huawei AirEngine 6776-57T",
-  image: `${IMG}/ap-round.webp`,
+  image: `${IMG}/airengine-6776-57t.webp`,
   quals: wlQuals,
   heroData: {
     crumbs: wlCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/ap-round.webp`, alt: "Huawei AirEngine 6776-57T" },
+      { src: `${IMG}/airengine-6776-57t.webp`, alt: "Huawei AirEngine 6776-57T access point, front view" },
     ],
     badge: huaweiBadge,
     tag: "Huawei tri-band Wi-Fi 7 access point",
@@ -116,6 +116,7 @@ export const airengine677657t: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -123,10 +124,10 @@ export const airengine677657t: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "AirEngine 5773-21HW", text: "Wi-Fi 7 · 4 x GE wired ports", image: `${IMG}/ap-wallplate.webp`, href: wlHref("airengine-5773-21hw") },
-      { title: "AirEngine 5776-26", text: "6.45 Gbps · 1,200 users", image: `${IMG}/ap-round.webp`, href: wlHref("airengine-5776-26") },
-      { title: "AirEngine 8771-X1T", text: "18.67 Gbps · 12 spatial streams", image: `${IMG}/ap-square.webp`, href: wlHref("airengine-8771-x1t") },
-      { title: "AirEngine 5776I outdoor series", text: "Outdoor Wi-Fi 7 · Mesh backhaul", image: `${IMG}/ap-outdoor.webp`, href: wlHref("airengine-5776i-outdoor") },
+      { title: "AirEngine 5773-21HW", text: "Wi-Fi 7 · 4 x GE wired ports", image: `${IMG}/airengine-5773-21hw-card.webp`, href: wlHref("airengine-5773-21hw") },
+      { title: "AirEngine 5776-26", text: "6.45 Gbps · 1,200 users", image: `${IMG}/airengine-5776-26-card.webp`, href: wlHref("airengine-5776-26") },
+      { title: "AirEngine 8771-X1T", text: "18.67 Gbps · 12 spatial streams", image: `${IMG}/airengine-8771-x1t-card.webp`, href: wlHref("airengine-8771-x1t") },
+      { title: "AirEngine 5776I outdoor series", text: "Outdoor Wi-Fi 7 · Mesh backhaul", image: `${IMG}/airengine-5776i-outdoor-card.webp`, href: wlHref("airengine-5776i-outdoor") },
     ],
   },
   enquiryTabs: wlEnquiry({

@@ -9,14 +9,15 @@ const img = (file: string) => `/assets/images/security-partners/${file}`;
 export const safeticaDlpSolutions: SecurityPartnerContent = {
   slug: "safetica-dlp-solutions",
   heroStyle: "light",
-  bannerData: { 
+  bannerData: {
     tag: "Safetica DLP in Dubai",
     heading: "Safetica DLP in Dubai\n stop sensitive data leaving the business",
     highlightLast: 6,
-    description: "Safetica DLP finds your confidential files, classifies them and controls where they can go, across laptops, cloud apps, external devices and AI assistants. GS IT supplies Safetica DLP in Dubai and across the UAE, sets policies that fit how your teams work, and manages it after go-live.",
-    backgroundImage: img("safetica/safetica-dlp-hero.webp"),
+    description:
+      "Safetica DLP finds your confidential files, classifies them and controls where they can go, across laptops, cloud apps, external devices and AI assistants. GS IT supplies Safetica DLP in Dubai and across the UAE, sets policies that fit how your teams work, and manages it after go-live.",
+    backgroundImage: img("safetica/safetica-dlp-hero.jpg"),
     backgroundImageAlt: "Safetica DLP security shield",
-    mobbanner: img("safetica/mob-safetica-dlp-hero.webp"),
+    mobbanner: img("safetica/safetica-dlp-mbl.jpg"),
     buttons: [
       {
         text: "Get a DLP quote",
@@ -26,10 +27,20 @@ export const safeticaDlpSolutions: SecurityPartnerContent = {
         href: enq("new", { src: "Hero: Get a DLP quote" }),
         hideUrl: true,
       },
-      { text: "How it works", icon: "", bgButton: "bg-white", dark: false, href: "#how", hideUrl: true },
+      {
+        text: "How it works",
+        icon: "",
+        bgButton: "bg-white",
+        dark: false,
+        href: "#how",
+        hideUrl: true,
+      },
     ],
     points: [
-      { value: `${portfolioData.years}+ years`, desc: "delivering IT in the UAE" },
+      {
+        value: `${portfolioData.years}+ years`,
+        desc: "delivering IT in the UAE",
+      },
       { value: `${portfolioFormatted.clients}+`, desc: "clients served" },
       { value: `${portfolioData.employees}+`, desc: "in-house specialists" },
       { value: `${portfolioData.google_score}/5`, desc: "Google rating" },
@@ -39,22 +50,26 @@ export const safeticaDlpSolutions: SecurityPartnerContent = {
     tag: "How Safetica DLP works",
     heading: "Find it. Label it.\n Control where it goes.",
     highlightLast: 4,
-    subhead: "You cannot protect data you cannot see. Safetica DLP starts with visibility, then adds control in steps your people can live with.",
+    subhead:
+      "You cannot protect data you cannot see. Safetica DLP starts with visibility, then adds control in steps your people can live with.",
     data: [
       {
         icon: "Search",
         title: "Discover",
-        description: "Scan endpoints and file shares to find where confidential data actually lives, including files nobody knew existed.",
+        description:
+          "Scan endpoints and file shares to find where confidential data actually lives, including files nobody knew existed.",
       },
       {
         icon: "Tags",
         title: "Classify",
-        description: "Label data by its content, origin and properties, using predefined classifications or rules built for your business.",
+        description:
+          "Label data by its content, origin and properties, using predefined classifications or rules built for your business.",
       },
       {
         icon: "ShieldCheck",
         title: "Protect",
-        description: "Monitor, restrict or block risky actions in real time, with on-screen guidance that tells the user why.",
+        description:
+          "Monitor, restrict or block risky actions in real time, with on-screen guidance that tells the user why.",
       },
     ],
     platforms: {
@@ -74,39 +89,48 @@ export const safeticaDlpSolutions: SecurityPartnerContent = {
     tag: "Key features",
     heading: "Data loss prevention features\n that staff will not fight",
     highlightLast: 5,
-    subhead: "DLP fails when it blocks normal work. Safetica's features balance control with guidance, so protection stays switched on.",
+    subhead:
+      "DLP fails when it blocks normal work. Safetica's features balance control with guidance, so protection stays switched on.",
     data: [
       {
         title: "Data flow visibility",
-        description: "See which files move where, by which user and application, before you enforce a single rule.",
+        description:
+          "See which files move where, by which user and application, before you enforce a single rule.",
       },
       {
         title: "Real-time protection",
-        description: "Monitor, restrict or block risky actions as they happen, including when a laptop is offline.",
+        description:
+          "Monitor, restrict or block risky actions as they happen, including when a laptop is offline.",
       },
       {
         title: "User guidance",
-        description: "On-screen notifications explain the policy at the moment of risk, so staff learn instead of working around it.",
+        description:
+          "On-screen notifications explain the policy at the moment of risk, so staff learn instead of working around it.",
       },
       {
         title: "Device control",
-        description: "Decide which USB drives and external devices can connect, and what can be copied to them.",
+        description:
+          "Decide which USB drives and external devices can connect, and what can be copied to them.",
       },
       {
         title: "Cloud and collaboration",
-        description: "Apply the same policies to data in cloud applications and collaboration tools.",
+        description:
+          "Apply the same policies to data in cloud applications and collaboration tools.",
       },
       {
         title: "AI assistant control",
-        description: "Stop sensitive files, pasted text and prompts from being shared with AI assistants.",
+        description:
+          "Stop sensitive files, pasted text and prompts from being shared with AI assistants.",
       },
       {
         title: "Audit trails",
-        description: "Detailed records of who did what with which file, ready for investigations and auditors.",
+        description:
+          "Detailed records of who did what with which file, ready for investigations and auditors.",
       },
       {
         title: "Insider risk built in",
-        description: "Behavior context from Safetica Insider Risk Management, so alerts show intent, not just events.",
+        description:
+          "Behavior context from Safetica Insider Risk Management, so alerts show intent, not just events.",
       },
     ],
   },
@@ -114,7 +138,8 @@ export const safeticaDlpSolutions: SecurityPartnerContent = {
     tag: "Deployment and add-ons",
     heading: "Cloud or on-premises,\n with room to grow",
     highlightLast: 4,
-    subhead: "Choose where Safetica is managed from, then extend DLP with insider risk and compliance modules on the same deployment.",
+    subhead:
+      "Choose where Safetica is managed from, then extend DLP with insider risk and compliance modules on the same deployment.",
     navLabel: "Safetica DLP options",
     data: [
       {
@@ -125,12 +150,21 @@ export const safeticaDlpSolutions: SecurityPartnerContent = {
         title: "Safetica Platform or Safetica On-Prem",
         lead: "The same protection on every device. Only the management location changes.",
         categories: [
-          { title: "Safetica Platform", text: "Cloud-managed. No servers to maintain, updates handled for you." },
-          { title: "Safetica On-Prem", text: "Management server in your own data center, for data-residency requirements." },
+          {
+            title: "Safetica Platform",
+            text: "Cloud-managed. No servers to maintain, updates handled for you.",
+          },
+          {
+            title: "Safetica On-Prem",
+            text: "Management server in your own data center, for data-residency requirements.",
+          },
         ],
         enquire: {
           text: "Ask about it",
-          href: enq("new", { src: "Deployment: Ask about it", fields: { product_area: "Safetica deployment" } }),
+          href: enq("new", {
+            src: "Deployment: Ask about it",
+            fields: { product_area: "Safetica deployment" },
+          }),
         },
       },
       {
@@ -141,13 +175,25 @@ export const safeticaDlpSolutions: SecurityPartnerContent = {
         title: "Insider risk and compliance",
         lead: "Add behavior context and audit-ready reporting to the same console.",
         categories: [
-          { title: "Insider Risk Management", text: "Flags unusual activity, such as mass downloads before a resignation." },
-          { title: "Regulatory Compliance", text: "Supports GDPR, HIPAA, PCI DSS, ISO/IEC 27001 and UAE PDPL evidence." },
+          {
+            title: "Insider Risk Management",
+            text: "Flags unusual activity, such as mass downloads before a resignation.",
+          },
+          {
+            title: "Regulatory Compliance",
+            text: "Supports GDPR, HIPAA, PCI DSS, ISO/IEC 27001 and UAE PDPL evidence.",
+          },
         ],
-        link: { text: "Safetica partner in Dubai", href: "/safetica-partner-dubai" },
+        link: {
+          text: "Safetica partner in Dubai",
+          href: "/safetica-partner-dubai",
+        },
         enquire: {
           text: "Ask about it",
-          href: enq("new", { src: "Beyond DLP: Ask about it", fields: { product_area: "Insider risk management" } }),
+          href: enq("new", {
+            src: "Beyond DLP: Ask about it",
+            fields: { product_area: "Insider risk management" },
+          }),
         },
       },
     ],
@@ -156,33 +202,41 @@ export const safeticaDlpSolutions: SecurityPartnerContent = {
     tag: "What GS IT delivers",
     heading: "From data discovery\n to tuned, managed DLP",
     highlightLast: 4,
-    subhead: "DLP is only as good as its policies. We set them around how your teams really work, then keep them current.",
+    subhead:
+      "DLP is only as good as its policies. We set them around how your teams really work, then keep them current.",
     data: [
       {
         icon: "Search",
         title: "Data discovery workshop",
-        description: "We map where sensitive data lives, who uses it and which channels matter most, before any rule is written.",
+        description:
+          "We map where sensitive data lives, who uses it and which channels matter most, before any rule is written.",
       },
       {
         icon: "Package",
         title: "Licensing and supply",
-        description: "Genuine Safetica licenses registered to your organization, with every renewal date tracked.",
+        description:
+          "Genuine Safetica licenses registered to your organization, with every renewal date tracked.",
       },
       {
         icon: "Wrench",
         title: "Policy design and rollout",
-        description: "Monitoring first, then guidance, then blocks. Our security engineers tune each stage with your team.",
+        description:
+          "Monitoring first, then guidance, then blocks. Our security engineers tune each stage with your team.",
       },
       {
         icon: "Headphones",
         title: "Managed DLP",
-        description: "Alert review, policy updates, reporting and renewals after go-live. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
+        description:
+          "Alert review, policy updates, reporting and renewals after go-live. Clients on a GS IT AMC contract get a 0–10 minute remote response on all priorities.",
       },
     ],
     related: {
       text: "Part of our cyber security services in Dubai.",
       links: [
-        { text: "cyber security services in Dubai", href: "/cyber-security-solutions-dubai" },
+        {
+          text: "cyber security services in Dubai",
+          href: "/cyber-security-solutions-dubai",
+        },
       ],
     },
   },
@@ -190,9 +244,14 @@ export const safeticaDlpSolutions: SecurityPartnerContent = {
     tag: "Why GS IT",
     heading: "One Partner.\n Every Layer of Your IT.",
     highlightLast: 5,
-    subhead: "Data leaves through email, cloud, devices and networks. We run all of them, so DLP is set up with the full picture, not in isolation.",
+    subhead:
+      "Data leaves through email, cloud, devices and networks. We run all of them, so DLP is set up with the full picture, not in isolation.",
     data: [
-      { value: "98%", title: "Client retention", text: "Most GS IT clients stay with us after the first project." },
+      {
+        value: "98%",
+        title: "Client retention",
+        text: "Most GS IT clients stay with us after the first project.",
+      },
       {
         value: "0–10 min",
         title: "Remote response on all priorities",
@@ -212,27 +271,33 @@ export const safeticaDlpSolutions: SecurityPartnerContent = {
     faqData: [
       {
         question: "What is Safetica DLP?",
-        answer: "Safetica DLP is data loss prevention software. It finds and classifies sensitive data, then monitors, restricts or blocks risky actions such as copying files to USB, uploading to cloud apps or sharing with AI assistants. It also keeps audit trails for investigations.",
+        answer:
+          "Safetica DLP is data loss prevention software. It finds and classifies sensitive data, then monitors, restricts or blocks risky actions such as copying files to USB, uploading to cloud apps or sharing with AI assistants. It also keeps audit trails for investigations.",
       },
       {
         question: "Why does a business in Dubai need DLP?",
-        answer: "Most data loss comes from everyday mistakes and departing staff, not hackers. DLP shows where sensitive data goes and stops what should not leave. It also gives you evidence for clients, auditors and UAE data protection obligations such as PDPL.",
+        answer:
+          "Most data loss comes from everyday mistakes and departing staff, not hackers. DLP shows where sensitive data goes and stops what should not leave. It also gives you evidence for clients, auditors and UAE data protection obligations such as PDPL.",
       },
       {
         question: "What data can Safetica DLP protect?",
-        answer: "Any data you classify as sensitive: customer and employee records, financial files, contracts, designs and source code. Classification uses file content, origin and properties, with predefined classifications to start from. We then add rules for the data types that matter most in your business, so protection matches your real risk.",
+        answer:
+          "Any data you classify as sensitive: customer and employee records, financial files, contracts, designs and source code. Classification uses file content, origin and properties, with predefined classifications to start from. We then add rules for the data types that matter most in your business, so protection matches your real risk.",
       },
       {
         question: "Which compliance frameworks does Safetica DLP support?",
-        answer: "Safetica supports evidence for GDPR, HIPAA, PCI DSS, GLBA, CCPA and ISO/IEC 27001. For UAE organizations it supports PDPL obligations by showing where personal data is and who moves it. Compliance still needs policies and processes, which we help you define.",
+        answer:
+          "Safetica supports evidence for GDPR, HIPAA, PCI DSS, GLBA, CCPA and ISO/IEC 27001. For UAE organizations it supports PDPL obligations by showing where personal data is and who moves it. Compliance still needs policies and processes, which we help you define.",
       },
       {
         question: "Will Safetica DLP slow down our staff?",
-        answer: "Not when it is rolled out in stages. We start in monitoring mode, then use on-screen guidance before any block. Staff see a short message when an action is risky, and normal work carries on without delays or extra tickets for IT.",
+        answer:
+          "Not when it is rolled out in stages. We start in monitoring mode, then use on-screen guidance before any block. Staff see a short message when an action is risky, and normal work carries on without delays or extra tickets for IT.",
       },
       {
         question: "Cloud or on-premises: which should we choose?",
-        answer: "Safetica Platform is cloud-managed, with no servers to maintain. Safetica On-Prem keeps the management server in your own data center for data-residency requirements. Protection on the devices is the same either way, and we help you choose based on your data-residency rules and IT capacity.",
+        answer:
+          "Safetica Platform is cloud-managed, with no servers to maintain. Safetica On-Prem keeps the management server in your own data center for data-residency requirements. Protection on the devices is the same either way, and we help you choose based on your data-residency rules and IT capacity.",
       },
     ],
   },
@@ -287,7 +352,12 @@ export const safeticaDlpSolutions: SecurityPartnerContent = {
         type: "select",
         show: ["new", "renewal", "upgrade", "managed"],
         empty: "Not sure yet",
-        options: ["Data loss prevention", "Insider risk management", "Cloud data protection", "License renewal"],
+        options: [
+          "Data loss prevention",
+          "Insider risk management",
+          "Cloud data protection",
+          "License renewal",
+        ],
       },
       {
         name: "seats",
@@ -295,7 +365,13 @@ export const safeticaDlpSolutions: SecurityPartnerContent = {
         type: "select",
         show: ["new", "renewal", "upgrade", "managed"],
         empty: "Select",
-        options: ["Up to 25", "26 to 100", "101 to 500", "501 to 2,000", "Over 2,000"],
+        options: [
+          "Up to 25",
+          "26 to 100",
+          "101 to 500",
+          "501 to 2,000",
+          "Over 2,000",
+        ],
       },
     ],
     linkFields: ["product_area"],
@@ -307,8 +383,10 @@ export const safeticaDlpSolutions: SecurityPartnerContent = {
     endpoint: "/api/lets-talk",
     submitText: "Send request",
     sendingText: "Sending…",
-    smallText: "A GS IT security engineer will review your request and reply with next steps.",
-    errorText: "Sorry, your request did not send. Please try again, or call us.",
+    smallText:
+      "A GS IT security engineer will review your request and reply with next steps.",
+    errorText:
+      "Sorry, your request did not send. Please try again, or call us.",
     doneTitle: "Thank you. Your request is in.",
     engineer: "security engineer",
     againText: "Send another request",

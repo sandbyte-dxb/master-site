@@ -12,6 +12,7 @@ export interface itemtype {
   image?: string;
   alt?: string; // optional alt text for the image; falls back to the title
   imageClass?: string; // optional: extra classes for the image, e.g. "object-right" to keep a person at its right edge in view
+  smallScreenOrder?: "first" | "last"; // optional, image tiles: below 1024px the tile moves to the start or end of the grid; desktop keeps the data order
   icon?: string;
   label?: string;
   title: string;
@@ -35,7 +36,7 @@ interface ITArchitectureOverviewProps {
   cardType?: string; 
   bgColor?:string;
   linkCards?: boolean; // opt-in: cards with an href become links (hover shadow + arrow)
-  compactImages?: boolean; // opt-in: phones (one column, below 640px) show image tiles wide and short (16:10) instead of square
+  compactImages?: boolean; // phones (one column, below 640px) show image tiles wide and short (16:10); set to false for square tiles (default: on)
 }
 
 export default function ITArchitectureOverview({
@@ -45,7 +46,7 @@ export default function ITArchitectureOverview({
   cardType,
   bgColor,
   linkCards = false,
-  compactImages = false
+  compactImages = true
 }: ITArchitectureOverviewProps) {
   return (
     <section className="bg-white rounded-2xl py-82">
@@ -86,7 +87,7 @@ function OverviewCell({
 }) {
   if (item.image) {
     return (
-      <div className={`relative rounded-2xl overflow-hidden ${compactImage ? "aspect-[16/10] sm:aspect-4/4" : "aspect-4/4"} xl:aspect-5.4/4 md:aspect-auto sm:h-full md:min-h-[280px] xl:min-h-[353px]`}>
+      <div className={`relative rounded-2xl overflow-hidden ${compactImage ? "aspect-[16/10] sm:aspect-4/4" : "aspect-4/4"} xl:aspect-5.4/4 md:aspect-auto sm:h-full md:min-h-[280px] xl:min-h-[353px] ${item.smallScreenOrder === "first" ? "max-lg:order-first" : item.smallScreenOrder === "last" ? "max-lg:order-last" : ""}`}>
         <Image
           src={item.image}
           alt={item.alt || item.title || "Office overview"}

@@ -345,7 +345,7 @@ const relatedServicesData: RelatedServicesData = {
     {
       title: "IP Phone Solutions",
       description: "Bring office and branch calls onto the same network.",
-      href: "/ip-phone-solutions",
+      href: "/ip-telephone-solutions-dubai",
     },
     {
       title: "Managed IT Services",

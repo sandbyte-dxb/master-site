@@ -141,11 +141,11 @@ export const taFxsGateways: YeastarProductData = {
   heroData: {
     crumbs: [...gatewayCrumbs, { label: "TA FXS Gateways" }],
     gallery: [
-      { src: `${IMG}/ta400.webp`, alt: "Yeastar TA400 desktop gateway showing its four FXS ports" },
-      { src: `${IMG}/ta800.webp`, alt: "Yeastar TA800 desktop gateway with eight FXS ports in view" },
-      { src: `${IMG}/ta1600.webp`, alt: "Yeastar TA1600 rack-mount gateway with two FXS port blocks" },
-      { src: `${IMG}/ta2400.webp`, alt: "Yeastar TA2400 rack-mount gateway with three FXS port blocks" },
-      { src: `${IMG}/ta3200.webp`, alt: "Yeastar TA3200 rack-mount gateway with four FXS port blocks" },
+      { src: `${IMG}/ta400-front.webp`, alt: "Yeastar TA400 desktop gateway showing its four FXS ports" },
+      { src: `${IMG}/ta800-front.webp`, alt: "Yeastar TA800 desktop gateway with eight FXS ports in view" },
+      { src: `${IMG}/ta1600-front.webp`, alt: "Yeastar TA1600 rack-mount gateway with two FXS port blocks" },
+      { src: `${IMG}/ta2400-front.webp`, alt: "Yeastar TA2400 rack-mount gateway with three FXS port blocks" },
+      { src: `${IMG}/ta3200-front.webp`, alt: "Yeastar TA3200 rack-mount gateway with four FXS port blocks" },
     ],
     tag: "Analog VoIP gateway",
     heading: "Yeastar TA FXS Gateways",
@@ -231,7 +231,7 @@ export const taFxsGateways: YeastarProductData = {
       "Auto provisioning, backup and restore, and HTTP or TFTP firmware upgrades simplify upkeep.",
       "A built-in firewall, IP blacklist and attack alerts add network protection.",
     ],
-    image: `${IMG}/overview.webp`,
+    image: `${IMG}/ta2400-angled.webp`,
     alt: "Angled front view of a Yeastar TA2400 FXS gateway",
   },
   // Model comparison, shown with the compatibility table layout
@@ -320,10 +320,10 @@ export const taFxsGateways: YeastarProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "TA FXO Gateways", image: "/assets/images/yeastar/ta-fxo-gateway.webp", href: `${GATEWAYS}/ta-fxo-gateways` },
-      { title: "TG 4G Gateways", image: "/assets/images/yeastar/tg-4g-gateway.webp", href: `${GATEWAYS}/tg-4g-gateways` },
-      { title: "TB BRI Gateways", image: "/assets/images/yeastar/tb-bri-gateway.webp", href: `${GATEWAYS}/tb-bri-gateways` },
-      { title: "P550", image: "/assets/images/yeastar/p550.webp", href: `${STORE}/p550` },
+      { title: "TA FXO Gateways", image: "/assets/images/yeastar/cards/ta-fxo-gateways.webp", href: `${GATEWAYS}/ta-fxo-gateways` },
+      { title: "TG 4G Gateways", image: "/assets/images/yeastar/cards/tg-4g-gateways.webp", href: `${GATEWAYS}/tg-4g-gateways` },
+      { title: "TB BRI Gateways", image: "/assets/images/yeastar/cards/tb-bri-gateways.webp", href: `${GATEWAYS}/tb-bri-gateways` },
+      { title: "P550", image: "/assets/images/yeastar/cards/p550.webp", href: `${STORE}/p550` },
     ],
   },
   enquiry: {

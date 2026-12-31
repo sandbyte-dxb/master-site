@@ -11,12 +11,12 @@ export const netengineAr6700: LogitechProductData = {
   slug: "netengine-ar6700",
   seo: { title: "Huawei NetEngine AR6700 in Dubai | Routers | GS IT", description: "NetEngine AR6700 from GS IT, a Huawei partner in Dubai. SD-WAN routers for head offices and mid-size campus egress, with built-in Wi-Fi control." },
   name: "Huawei NetEngine AR6700",
-  image: `${IMG}/rack-router.webp`,
+  image: `${IMG}/netengine-ar6700.webp`,
   quals: rtQuals,
   heroData: {
     crumbs: rtCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/rack-router.webp`, alt: "Huawei NetEngine AR6700" },
+      { src: `${IMG}/netengine-ar6700.webp`, alt: "Huawei NetEngine AR6700 router with network ports" },
     ],
     badge: huaweiBadge,
     tag: "Huawei head office router",
@@ -128,6 +128,7 @@ export const netengineAr6700: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -135,9 +136,9 @@ export const netengineAr6700: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "NetEngine AR5710-H", text: "Up to 1 Gbps SD-WAN · 5G models", image: `${IMG}/rack-router.webp`, href: rtHref("netengine-ar5710-h") },
-      { title: "NetEngine AR6100", text: "2 Gbps forwarding · 5G uplink", image: `${IMG}/rack-router.webp`, href: rtHref("netengine-ar6100") },
-      { title: "NetEngine AR8000", text: "25 to 30 Gbps · Controls 1,024 APs", image: `${IMG}/modular-router.webp`, href: rtHref("netengine-ar8000") },
+      { title: "NetEngine AR5710-H", text: "Up to 1 Gbps SD-WAN · 5G models", image: `${IMG}/netengine-ar5710-h-card.webp`, href: rtHref("netengine-ar5710-h") },
+      { title: "NetEngine AR6100", text: "2 Gbps forwarding · 5G uplink", image: `${IMG}/netengine-ar6100-card.webp`, href: rtHref("netengine-ar6100") },
+      { title: "NetEngine AR8000", text: "25 to 30 Gbps · Controls 1,024 APs", image: `${IMG}/netengine-ar8000-card.webp`, href: rtHref("netengine-ar8000") },
     ],
   },
   enquiryTabs: rtEnquiry({
