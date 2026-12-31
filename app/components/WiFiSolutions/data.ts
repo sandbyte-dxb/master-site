@@ -186,6 +186,7 @@ export const industriesData = {
     type: "image",
     image: "/assets/images/wi-fi-solutions/overview1.jpeg",
     alt: "Man smiling at his phone beside a window, with Wi-Fi signal icons over a city view",
+    imageClass: "object-left", // he stands at the left edge: keeps him whole at every screen size
     title: "",
   },
   {
@@ -216,6 +217,7 @@ export const industriesData = {
     type: "image",
     image: "/assets/images/wi-fi-solutions/overview2.jpeg",
     alt: "Man in a light blue shirt on a phone call, holding a tablet beside a large office window",
+    imageClass: "object-right", // he stands at the right edge: keeps him whole at every screen size
     title: "",
   },
 ],

@@ -5,7 +5,7 @@ export const callbackFormData = {
   title: "Request a Call Back",
   subtitle: "Let’s discuss your IT support needs.",
   endpoint: "/api/callback",
-  submitText: "Request Call Back",
+  submitText: "Submit request",
   sendingText: "Sending...",
   successText: "Thanks, we will call you back shortly.",
   errorText: "Something went wrong. Please try again.",
@@ -16,50 +16,50 @@ export const callbackFormData = {
     phone: "Phone",
     contract: "Current contract ends (optional)",
     users: "Number of users",
-    usersPlaceholder: "Select Range",
-    comment: "What Isn’t Working Today? (optional)",
+    usersPlaceholder: "Select range",
+    comment: "What isn’t working today? (optional)",
     commentPlaceholder: "eg: Slow response times, repeat network issues...",
   },
   userRanges: [
-    { value: "0-9", label: "0-10" },
-    { value: "10-24", label: "10-15" },
-    { value: "25-49", label: "15-40" },
-    { value: "50-100", label: "40-100" },
-    { value: "100-250", label: "100-250" },
-    { value: "250 or more", label: "250 or more" },
+    { value: "1-10", label: "1–10" },
+    { value: "11-15", label: "11–15" },
+    { value: "16-40", label: "16–40" },
+    { value: "41-100", label: "41–100" },
+    { value: "101-250", label: "101–250" },
+    { value: "251+", label: "251+" },
     { value: "Multi-site / enterprise", label: "Multi-site / enterprise" },
   ],
 };
 
 // Top banner, rendered with the common BannerMain component
 export const bannerData = {
-  tag: "Switching IT AMC Providers",
+  tag: "IT AMC Handover · Dubai & UAE",
   heading: "Switch IT AMC Providers in Dubai\nWithout the Usual Stress",
   highlightLast: 4, // "Without the Usual Stress"
   description:
-    "If your current contract is not working, you do not have to wait it out or start from zero. GS IT runs the entire handover, from assessment to first day of support, so your team keeps working the whole way through.",
+    "If your current contract is not working, you do not have to wait it out or start from zero. GS IT manages the full handover, keeping your team supported through every stage of the switch.",
 
   bullets: [
     "No obligation to switch",
     "No gap in support",
-    "One engineer owns the switch",
+    "One engineer leads the switch",
   ],
 
   buttons: [
     {
-      text: "Book a consultation",
+      text: "See how the handover works",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-primary",
       dark: true,
-      href: "#free-assessment",
+      href: "#handover",
       hideUrl: true,
     },
     {
-      text: "See how the handover works",
+      text: "Book a consultation",
       icon: "/assets/images/icons/fullarrow.svg",
       bgButton: "bg-white",
       dark: false,
-      href: "#handover",
+      href: "#free-assessment",
       hideUrl: true,
     },
   ],
@@ -76,11 +76,11 @@ export const freeAssessmentData = {
   tag: "Free Assessment",
   heading: "Start With a\nClear Picture of Your IT.",
   highlightLast: 4, // "Picture of Your IT."
-  desc: "Tell us when your current contract renews. We will plan backwards from that date.",
+  desc: "Share your contract renewal date, and we'll plan the handover around it.",
   points: [
     "A written report, yours to keep",
-    "No obligation to switch",
-    "A dated handover plan if you do",
+    "You decide after reading the report",
+    "A dated handover plan when you choose to switch",
   ],
   form: callbackFormData,
   darkBackground: "/assets/images/structured-handover/cta-bg.webp",
@@ -90,7 +90,7 @@ export const SectionHeaderData = {
   tag: "Signs It's Time",
   heading: "A Weak AMC Costs More \n Than the Contract Fee.",
   highlightLast: 4,
-  subhead: "Few businesses switch because of one bad week. They switch after months of small failures that quietly add up to lost working hours.",
+  subhead: "Businesses rarely switch over a single incident. Months of small failures add up to lost working hours.",
   servicesData: [
   {
     icon: "ClockFading",
@@ -109,7 +109,7 @@ export const SectionHeaderData = {
   {
     icon: "FileXCorner",
     title: "Visits Without Reports",
-    description: "Field technicians leave site premises without providing detailed service logs.",
+    description: "Field technicians leave without providing detailed service logs.",
     href: "#",
     featured: false,
   },
@@ -123,7 +123,7 @@ export const SectionHeaderData = {
   {
     icon: "ReceiptText",
     title: "Unexpected Parts Bills",
-    description: "Extra hardware charges are imposed despite the initial claims of full coverage.",
+    description: "Unexpected hardware charges appear despite earlier promises of full coverage.",
     href: "#",
     featured: false,
   },
@@ -144,7 +144,7 @@ export const SectionHeaderData = {
   {
     icon: "OctagonAlert",
     title: "Vendor Blame",
-    description: "Network, AV and cloud vendors point at each other.",
+    description: "Network, AV and cloud vendors pass issues between each other.",
     href: "#",
     featured: false,
   },
@@ -163,7 +163,7 @@ export const handoverData = {
   tag: "The Handover",
   heading: "A Planned IT AMC Handover, Start to Finish",
   highlightLast: 3,
-  subhead: "Switching IT AMC providers follows four steps: a free environment assessment, a documentation handover, a transition planned around your notice period, and support from one dedicated onboarding engineer. At each step you know what happens, who owns it and what you receive.",
+  subhead: "Switching IT AMC providers with GS IT follows a planned handover, where you know what happens at each stage, who owns it and what you receive.",
 
   whatWeDoLabel: "What We Do",
   youReceiveLabel: "You Receive",
@@ -181,35 +181,35 @@ export const handoverData = {
       ],
       receive: {
         text: "A written assessment with findings, risks and a proposed AMC scope.",
-        note: "Typical turnaround: 1 business day",
+        note: "Written report within 1 business day of the site review",
       },
     },
     {
       number: "02",
-      title: "We Handle the Documentation",
+      title: "Documentation Handover",
       description:
         "Our team reviews and takes over your infrastructure records, asset inventory and system documentation. You will not need to start from scratch.",
       featured: false,
       whatWeDo: [
-        "Prepare the handover request to your outgoing provider, for you to authorize",
+        "Prepare the handover request for your approval",
         "Verify every asset, license and admin account against your live environment",
         "Rebuild what is missing: network diagrams, asset register, renewal calendar",
       ],
       receive: {
-        text: "A verified asset register and documentation pack your business holds a copy of.",
+        text: "A verified asset register and documentation pack, with a copy for your records.",
         note: "No more records locked inside one provider.",
       },
     },
     {
       number: "03",
-      title: "No Service Gaps",
+      title: "Notice Period Transition",
       description:
         "We coordinate the transition around your existing contract’s notice period, so your business is never left without support during the switch.",
       featured: false,
       whatWeDo: [
         "Map your current notice period and renewal date",
         "Set a go-live date that lands before your current cover ends",
-        "Carry over open tickets and in-flight work, so nothing is dropped",
+        "Carry over open tickets and work in progress, so nothing is dropped",
       ],
       receive: {
         text: "A dated transition plan with one clear go-live day.",
@@ -220,41 +220,41 @@ export const handoverData = {
       number: "04",
       title: "Dedicated Onboarding Engineer",
       description:
-        "One engineer manages your handover from first call to first day of active support, so nothing falls through the cracks.",
+        "One engineer manages your handover through to go-live and keeps your team and the outgoing provider aligned on every task.",
       featured: false,
       whatWeDo: [
         "Act as the single contact for your team and the outgoing provider",
-        "Brief your staff on the new support desk and escalation path",
-        "Stay close through the first 30 days to confirm stability",
+        "Brief your staff on the new help desk and escalation path",
+        "Remain your contact for the first 30 days to confirm stability",
       ],
       receive: {
         text: "One name and one person accountable for the whole switch.",
-        note: "No repeating yourself to a new person each week.",
+        note: "The same contact throughout the switch.",
       },
     },
   ],
 };
 export const timelineData = {
   tag: "The Timeline",
-  heading: "From First Call\nto First Day of Support.",
-  highlightLast: 5, // "to First Day of Support."
-  subhead: "Your notice period sets the pace. We plan backwards from it, so the switch happens on your date, not in a rush.",
+  heading: "From First Call\nto First Day of Support",
+  highlightLast: 5, // "to First Day of Support"
+  subhead: "Your notice period sets the pace, and the 3-day handover is planned backwards from that date.",
   steps: [
     {
       number: "01",
-      label: "Week 1",
+      label: "Day 1",
       title: "Assessment",
       description: "Site review, findings and a proposed scope.",
     },
     {
       number: "02",
-      label: "Week 2 to 3",
+      label: "Day 2",
       title: "Documentation",
       description: "Records transferred, verified and rebuilt.",
     },
     {
       number: "03",
-      label: "Notice Period",
+      label: "Day 3",
       title: "Parallel Preparation",
       description: "Access, monitoring and support set up in the background.",
     },
@@ -268,7 +268,7 @@ export const timelineData = {
       number: "05",
       label: "Day 30",
       title: "Stability Review",
-      description: "What was fixed, what is next, and how service is tracking.",
+      description: "A review of fixes, next steps and service performance.",
     },
   ],
 
@@ -286,7 +286,7 @@ export const timelineData = {
   tag: "What We Take Over",
   heading: "The Records Your New AMC Team Needs",
   highlightLast: 5, // "Your New AMC Team Needs"
-  subhead: "We collect and check each of these before go-live, so support starts with a full picture of your IT.",
+  subhead: "We collect and check each of these before go-live, so support starts with complete records.",
   items: [
     {
       icon: "FolderKanban",
@@ -306,12 +306,12 @@ export const timelineData = {
     {
       icon: "TicketCheck",
       title: "Open Tickets",
-      description: "Pending user tickets transferring over from former support desks.",
+      description: "Pending user requests carried over from your current provider.",
     },
     {
       icon: "/assets/images/icons/usershield.svg",
       title: "Admin Accounts",
-      description: "Active Microsoft 365, server admin rights, firewall passwords.",
+      description: "Microsoft 365 global admins, server admin rights, firewall passwords.",
     },
     {
       icon: "NotebookTabs",
@@ -333,7 +333,7 @@ export const timelineData = {
 
 export const partnersData = {
   tag: " Technology partners",
-  heading: "Genuine Products, \n From the Industry’s Best",
+  heading: "Genuine Products, \n from the Industry’s Best",
   highlightLast: 4,
 };
 export const logoData = [
@@ -363,29 +363,29 @@ export const parnerpoints = [
   },
   {
     title: "Faster Procurement ",
-    description: "Direct partner ties skip delays and speed up delivery. ",
+    description: "Direct partner relationships shorten delivery times.",
   },
   {
     title: "Vendor-Agnostic ",
-    description: "We pick the best brands to suit your exact needs. ",
+    description: "Brands matched to your exact requirements.",
   },
 ];
  export const whyStayData = {
   tag: "Why Businesses Stay",
-  heading: "Switch Once &\nStay Protected for Years",
-  highlightLast: 4, // "Stay Protected for Years"
-  subhead: "Close the gaps between multiple vendors with one IT partner that offers prompt ticket responses, structured handovers, proactive remote assistance and dedicated on-site support.",
+  heading: "Switch Once &\nStay Supported for Years",
+  highlightLast: 4, // "Stay Supported for Years"
+  subhead: "Close the gaps between multiple vendors with one IT partner that offers prompt ticket responses, structured handovers, proactive remote assistance and on-site support when needed.",
   stats: [
-    { value: "360°", label: "Service Coverage" },
-    { value: "24/7", label: "Remote help desk" },
+    { value: "360°", label: "Service coverage" },
+    { value: "24/7", label: "Remote help desk, by plan" },
     { value: portfolioData.google_score, label: "Google rating" },
-    { value: "1-4 Hours", label: "Critical Onsite Support" },
+    { value: "1–4 hours", label: "Critical on-site support" },
     { value: "98%", label: "Client retention" },
     { value: "0–10 min", label: "Remote response on all priorities" },
     { value: `${portfolioData.clients}+`, label: "UAE clients supported" },
     { value: `${portfolioData.years}+ yrs`, label: "Supporting UAE businesses" },
   ],
-  teamLabel: "One accountable team across",
+  teamLabel: "One accountable partner across",
   teamTags: ["Core IT", "ELV", "AV", "Cloud", "Cybersecurity"],
 };
 
@@ -397,7 +397,7 @@ export const faqHeaderData = {
   {
     question: "My contract still has months to run. Should I start planning now?",
     answer:
-      "Yes. Starting early leaves time to assess your setup and prepare the handover while your current cover stays active. We then set go-live to match the end of your notice period.",
+      "Yes. Starting early leaves time to assess your setup and prepare the handover while your current cover stays active. Go-live is set to match the end of your notice period.",
   },
   {
     question: "What if my current AMC provider will not hand over passwords or records?",
@@ -408,7 +408,7 @@ export const faqHeaderData = {
   {
     question: "Will I pay a penalty for leaving my current provider early?",
     answer:
-      "Early exit penalties depend on the specific termination clauses in your current agreement. During our initial review, we highlight these notice terms for your attention. Your legal or procurement team must review the contract to confirm financial liabilities.",
+      "Early exit penalties depend on the specific termination clauses in your current agreement. During our initial review, we highlight these notice terms for your attention. Your legal or procurement team should review the contract to confirm financial liabilities.",
   },
   {
     question: "Who pays to fix equipment that is already faulty when you take over?",
@@ -423,13 +423,13 @@ export const faqHeaderData = {
   {
     question: "Can we move only part of our IT to GS IT?",
     answer:
-      "Yes, a partial takeover is possible. You can transfer specific parts of your IT setup while keeping specialized vendors or internal teams for other systems. We outline the precise scope in writing to maintain clear operational boundaries.",
+      "Yes, a partial takeover is possible. You can transfer specific parts of your IT setup while keeping specialized vendors or internal teams for other systems. The agreed scope is documented to keep operational boundaries clear.",
   },
   {
     question: "Do you cover offices in more than one emirate?",
     answer:
-      "Yes, we support multi-site businesses across all UAE emirates. Your branches share a central helpdesk and a single point of contact for routine support and escalations.",
-    links: [{ text: "central helpdesk", href: "/remote-it-support-dubai" }],
+      "Yes, we support multi-site businesses across all UAE emirates. Your branches share a central help desk and a single point of contact for routine support and escalations.",
+    links: [{ text: "central help desk", href: "/remote-it-support-dubai" }],
   },
   {
     question: "Can GS IT work alongside our in-house IT staff?",
@@ -445,7 +445,7 @@ export const faqHeaderData = {
   {
     question: "What happens if we decide to leave GS IT later?",
     answer:
-      "We treat offboarding with the same care as onboarding if you ever choose to move on. All credentials, diagrams, and documentation updated during our contract remain your property. With your authorization, credentials and records can be passed to your next provider.",
+      "We treat offboarding with the same care as onboarding if you ever choose to move on. All credentials, diagrams, and documentation updated during our contract remain your property. Once you approve, these records can be passed to your next provider.",
   },
 ]
 };

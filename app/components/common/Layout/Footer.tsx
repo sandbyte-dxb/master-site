@@ -44,7 +44,7 @@ export default function Footer() {
                     key={i}
                     href={s.href}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="nofollow noopener noreferrer"
                     aria-label={s.alt}
                     className="w-[39.53px] h-[39.53px] border border-[#E0E0E0] rounded-[2px] flex items-center justify-center hover:border-primary hover:bg-primary/5 transition-all duration-200"
                   >

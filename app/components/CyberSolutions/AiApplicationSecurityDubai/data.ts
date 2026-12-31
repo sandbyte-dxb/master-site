@@ -434,6 +434,7 @@ export const aiApplicationSecurity: CyberSolutionPage = {
                 label: "Illustrative example",
                 table: {
                   columns: ["Time", "Application", "Event", "Action"],
+                  fitPhones: true, // all four columns in view on phones, with grid lines
                   rows: [
                     {
                       cells: [

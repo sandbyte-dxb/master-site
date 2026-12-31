@@ -2,7 +2,7 @@
 
 import { useId, useState, type FormEvent } from "react";
 import { submitFormElement } from "@/app/lib/form-submissions";
-import SendingText from "@/app/components/common/forms/SendingText";
+import CustomButton from "@/app/components/common/CustomButton";
 import RecaptchaCheckbox from "@/app/components/common/forms/RecaptchaCheckbox";
 import RequiredMark, { withoutStar } from "@/app/components/common/forms/RequiredMark";
 import { inputFilterFor } from "@/app/components/common/forms/inputFilters";
@@ -120,14 +120,15 @@ export default function CablingContactForm({ data }: { data: ContactSectionData 
         />
       </label>
       <RecaptchaCheckbox className="mt-5" />
-      <button
-        type="submit"
+      <CustomButton
+        submit
         disabled={sending}
-        aria-busy={sending}
-        className="mt-6 flex h-[52px] w-full items-center justify-center rounded-2xl bg-primary text-[18px] leading-none text-white disabled:cursor-not-allowed disabled:opacity-70"
-      >
-        {sending ? <SendingText /> : data.submitText}
-      </button>
+        text={sending ? "Sending…" : data.submitText}
+        icon="/assets/images/icons/fullarrow.svg"
+        dark
+        bgButton="bg-primary"
+        className="mt-6 !w-full"
+      />
       {message && <p role="alert" className="mt-3 text-[14px] leading-5 text-red-700">{message}</p>}
     </form>
   );

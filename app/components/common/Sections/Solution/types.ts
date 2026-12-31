@@ -69,6 +69,7 @@ export interface Sample {
   table?: {
     columns: string[];
     rows: { cells: (string | { code: string; before?: string })[]; status: { text: string; tone: "red" | "amber" | "blue" | "green" } }[];
+    fitPhones?: boolean; // optional: below 768px every column fits the card (smaller text, grid lines, tinted header) instead of scrolling sideways
   };
   foot?: string; // small note at the bottom
 }
