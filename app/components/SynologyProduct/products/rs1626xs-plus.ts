@@ -72,7 +72,7 @@ export const rs1626xsPlus: SynologyProductData = {
     tag: "Virtualization & Backup",
     heading: "Hypervisor-Approved\n & Recovery Built Into DSM",
     highlightLast: 5,
-    subhead: "Certified hypervisor support lets the RS1626xs+ act as shared VM storage. DSM adds backup, snapshots and failover at no licence cost.",
+    subhead: "Certified hypervisor support lets the RS1626xs+ act as shared VM storage. DSM adds backup, snapshots and failover at no license cost.",
     items: [
       { title: "VMware vSphere", text: "ESXi 6.5, 6.7, 7.0 and 8.0 (up to U2)" },
       { title: "Microsoft Hyper-V", text: "Windows Server 2025 and Windows Server 2022" },
@@ -193,11 +193,11 @@ export const rs1626xsPlus: SynologyProductData = {
           title: "DSM Packages",
           rows: [
             { label: "Synology Drive", value: "3,100 users; 25,000,000 hosted files" },
-            { label: "Surveillance Station", value: "2 default licences; 75 channels at 1080p" },
+            { label: "Surveillance Station", value: "2 default licenses; 75 channels at 1080p" },
             { label: "Snapshot Replication", value: "256 per shared folder; 64 per LUN; 4,096 per system" },
             { label: "Replication Tasks", value: "32 for shared folders; 16 for LUNs; 32 per system" },
             { label: "SAN Manager", value: "256 iSCSI targets; 512 LUNs" },
-            { label: "Virtual Machine Manager", value: "12 VM instances; 12 Virtual DSM (1 free licence)" },
+            { label: "Virtual Machine Manager", value: "12 VM instances; 12 Virtual DSM (1 free license)" },
             { label: "Synology Office", value: "3,000 users" },
             { label: "Synology Chat", value: "400 users" },
             { label: "MailPlus", value: "5 free accounts; 3,600 users" },
@@ -244,7 +244,7 @@ export const rs1626xsPlus: SynologyProductData = {
       { question: "Can it take a 25GbE card?", answer: "E25G30-F2 and E25G21-F2 cards both fit its single PCIe Gen4 x8 slot, among other Synology NICs." },
       { question: "What volume sizes are possible?", answer: "Single volumes reach 108 TB as delivered. Adding memory to 32 GB raises the limit to 200 TB, and RAID 6 groups reach 1 PB with the full 64 GB." },
       { question: "Who handles a warranty replacement?", answer: "Synology provides five years of warranty, during which GS IT files claims with Synology and arranges replacements for you." },
-      { question: "Is support available after installation?", answer: "Standard GS IT service follows the expiry of your licences and warranty, gives early reminders and processes renewals. An optional AMC includes firmware updates, help for users, fault repair and a 10-minute remote response time on critical issues." },
+      { question: "Is support available after installation?", answer: "Standard GS IT service follows the expiry of your licenses and warranty, gives early reminders and processes renewals. An optional AMC includes firmware updates, help for users, fault repair and a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

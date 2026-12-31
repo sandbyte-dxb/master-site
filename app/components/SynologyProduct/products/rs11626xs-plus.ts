@@ -72,14 +72,14 @@ export const rs11626xsPlus: SynologyProductData = {
     tag: "Virtualization & Backup",
     heading: "Certified Hypervisors\n & Restore Options in DSM",
     highlightLast: 5,
-    subhead: "Major hypervisor platforms certify this RackStation for VM storage. Licence-free DSM packages cover backup, replication and failover.",
+    subhead: "Major hypervisor platforms certify this RackStation for VM storage. License-free DSM packages cover backup, replication and failover.",
     items: [
       { title: "VMware vSphere", text: "ESXi 6.5, 6.7, 7.0 and 8.0 (up to U2)" },
       { title: "Microsoft Hyper-V", text: "Windows Server 2025 and Windows Server 2022" },
       { title: "Citrix XenServer", text: "XenServer 8.4, XenServer 8 & Citrix Hypervisor 8.2 LTSR CU1" },
       { title: "OpenStack", text: "Cinder" },
     ],
-    checks: ["Virtual Machine Manager supports a recommended 32 VM instances.", "Up to 32 Virtual DSM instances are recommended, including one free licence.", "Shared folders support 128 replication tasks.", "Synology High Availability links two identical units for failover.", "Hyper Backup protects the full system and its settings."],
+    checks: ["Virtual Machine Manager supports a recommended 32 VM instances.", "Up to 32 Virtual DSM instances are recommended, including one free license.", "Shared folders support 128 replication tasks.", "Synology High Availability links two identical units for failover.", "Hyper Backup protects the full system and its settings."],
   },
   specsData: {
     tag: "Specifications",
@@ -195,11 +195,11 @@ export const rs11626xsPlus: SynologyProductData = {
           title: "DSM Packages",
           rows: [
             { label: "Synology Drive", value: "37,300 users; 100,000,000 hosted files" },
-            { label: "Surveillance Station", value: "2 default licences; 450 channels at 1080p (H.265)" },
+            { label: "Surveillance Station", value: "2 default licenses; 450 channels at 1080p (H.265)" },
             { label: "Snapshot Replication", value: "1,024 per shared folder; 256 per LUN; 65,536 per system" },
             { label: "Replication Tasks", value: "128 for shared folders; 64 for LUNs; 128 per system" },
             { label: "SAN Manager", value: "256 iSCSI targets; 512 LUNs" },
-            { label: "Virtual Machine Manager", value: "32 VM instances; 32 Virtual DSM (1 free licence)" },
+            { label: "Virtual Machine Manager", value: "32 VM instances; 32 Virtual DSM (1 free license)" },
             { label: "Synology Office", value: "36,200 users" },
             { label: "Synology Chat", value: "1,500 users" },
             { label: "MailPlus", value: "5 free accounts; 25,000 users" },
@@ -248,7 +248,7 @@ export const rs11626xsPlus: SynologyProductData = {
       { question: "Can graphics cards be installed?", answer: "NVIDIA RTX 2000 Ada, RTX 4000 SFF Ada, RTX PRO 2000 Blackwell and RTX PRO 4000 SFF Blackwell cards are compatible." },
       { question: "Is a rail kit included?", answer: "No. The RKS-02 sliding rail kit for 4-post 19-inch racks is sold separately." },
       { question: "Who handles warranty claims for this unit?", answer: "Synology’s warranty term is five years. Throughout it, GS IT handles warranty cases with Synology, including replacement units." },
-      { question: "What ongoing support is available?", answer: "Our team monitors renewal dates for your licences and warranty, reminds you early and handles each renewal. Firmware updates, replies to user questions and fault fixing come with an optional AMC, which also includes a 10-minute remote reply to critical faults." },
+      { question: "What ongoing support is available?", answer: "Our team monitors renewal dates for your licenses and warranty, reminds you early and handles each renewal. Firmware updates, replies to user questions and fault fixing come with an optional AMC, which also includes a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {
@@ -267,7 +267,7 @@ export const rs11626xsPlus: SynologyProductData = {
   },
   enquiry: {
     ...syEnquiryDefaults,
-    heading: "Scope a Project\n for Enterprise Data Centres",
+    heading: "Scope a Project\n for Enterprise Data Centers",
     highlightLast: 4,
     text: "Share your capacity targets and service needs. Our IT team will next work out a suitable configuration and draw up a written proposal for review.",
   },

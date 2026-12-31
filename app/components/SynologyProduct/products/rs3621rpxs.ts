@@ -70,7 +70,7 @@ export const rs3621rpxs: SynologyProductData = {
     tag: "Virtualization & Backup",
     heading: "Certified Platforms\n & Ways to Recover Data",
     highlightLast: 5,
-    subhead: "VMware, Hyper-V, Citrix and OpenStack environments can use the RS3621RPxs as storage. DSM supplies the recovery tools without extra licences.",
+    subhead: "VMware, Hyper-V, Citrix and OpenStack environments can use the RS3621RPxs as storage. DSM supplies the recovery tools without extra licenses.",
     items: [
       { title: "VMware vSphere", text: "ESXi 6.5, 6.7, 7.0 and 8.0 (up to U2)" },
       { title: "Microsoft Hyper-V", text: "Windows Server 2025, 2022, 2019 and 2016" },
@@ -189,11 +189,11 @@ export const rs3621rpxs: SynologyProductData = {
           title: "DSM Packages",
           rows: [
             { label: "Synology Drive", value: "1,900 users; 15,000,000 hosted files" },
-            { label: "Surveillance Station", value: "2 default licences; 75 channels at 1080p" },
+            { label: "Surveillance Station", value: "2 default licenses; 75 channels at 1080p" },
             { label: "Snapshot Replication", value: "512 per shared folder; 128 per LUN; 16,384 per system" },
             { label: "Replication Tasks", value: "64 for shared folders; 32 for LUNs; 64 per system" },
             { label: "SAN Manager", value: "128 iSCSI targets; 256 LUNs" },
-            { label: "Virtual Machine Manager", value: "12 VM instances; 12 Virtual DSM (1 free licence)" },
+            { label: "Virtual Machine Manager", value: "12 VM instances; 12 Virtual DSM (1 free license)" },
             { label: "Synology Office", value: "1,900 users" },
             { label: "Synology Chat", value: "500 users" },
             { label: "MailPlus", value: "5 free accounts; 2,200 users" },
@@ -241,7 +241,7 @@ export const rs3621rpxs: SynologyProductData = {
       { question: "Can it hold a 1 PB volume?", answer: "Yes, on RAID 6 groups with 64 GB of memory installed. With less than 32 GB, the single-volume limit is 108 TB." },
       { question: "Which Hyper-V versions are certified?", answer: "Windows Server 2025, 2022, 2019 and 2016 all hold certification." },
       { question: "How is a warranty fault handled?", answer: "Synology gives five years of cover. For that period, GS IT raises a claim on your behalf and handles the replacement with Synology." },
-      { question: "Can GS IT support the system long term?", answer: "Under our standard service, we keep watch on licence and warranty expiry dates and contact you before renewals are due. An optional AMC is available for firmware updates, help for your users and fault repair, with critical faults answered remotely within 10 minutes." },
+      { question: "Can GS IT support the system long term?", answer: "Under our standard service, we keep watch on license and warranty expiry dates and contact you before renewals are due. An optional AMC is available for firmware updates, help for your users and fault repair, with a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

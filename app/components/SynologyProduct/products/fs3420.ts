@@ -55,7 +55,7 @@ export const fs3420: SynologyProductData = {
   },
   capsData: {
     tag: "DSM Applications",
-    heading: "Supported Scale\n for Mid-Sized Organisations",
+    heading: "Supported Scale\n for Mid-Sized Organizations",
     highlightLast: 3,
     subhead: "These suggested ceilings serve as a planning guide.",
     items: [
@@ -179,10 +179,10 @@ export const fs3420: SynologyProductData = {
           title: "DSM Packages",
           rows: [
             { label: "Synology Drive", value: "10,200 users; 100,000,000 hosted files" },
-            { label: "Surveillance Station", value: "2 default licences; 280 channels at 1080p (H.264)" },
+            { label: "Surveillance Station", value: "2 default licenses; 280 channels at 1080p (H.264)" },
             { label: "Snapshot Replication", value: "1,024 per shared folder; 65,536 per system" },
             { label: "SAN Manager", value: "256 iSCSI targets; 512 LUNs" },
-            { label: "Virtual Machine Manager", value: "16 VM instances; 16 Virtual DSM (1 free licence)" },
+            { label: "Virtual Machine Manager", value: "16 VM instances; 16 Virtual DSM (1 free license)" },
             { label: "Synology Office", value: "10,000 users" },
             { label: "Synology Chat", value: "500 users" },
             { label: "MailPlus", value: "5 free accounts; 12,000 users" },
@@ -224,7 +224,7 @@ export const fs3420: SynologyProductData = {
       { question: "Which Fibre Channel cards work?", answer: "Marvell QLogic QLE2670, QLE2672, QLE2690 and QLE2692 HBAs are compatible." },
       { question: "Is there an expansion port?", answer: "No. Storage is limited to the 24 front bays." },
       { question: "How loud is it?", answer: "Its noise level is 37.8 dB(A)." },
-      { question: "Does GS IT support the system after installation?", answer: "Through an optional AMC, we provide firmware updates, query support and fault fixes, with critical issues addressed remotely within 10 minutes. GS IT also coordinates claims and replacements with Synology throughout the 5-year warranty." },
+      { question: "Does GS IT support the system after installation?", answer: "Through an optional AMC, we provide firmware updates, query support and fault fixes, with a 0–10 minute remote response on all priorities. GS IT also coordinates claims and replacements with Synology throughout the 5-year warranty." },
       { question: "Which accessories are packed?", answer: "Each FS3420 ships with its front cover, accessory pack and a pair of C13 to C14 power cords." },
     ],
   },
