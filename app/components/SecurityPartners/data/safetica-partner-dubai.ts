@@ -9,14 +9,28 @@ const img = (file: string) => `/assets/images/security-partners/${file}`;
 export const safeticaPartnerDubai: SecurityPartnerContent = {
   slug: "safetica-partner-dubai",
   heroStyle: "light",
-  bannerData: { 
+  // The logo and its icons sit on the right of the photo. The medium white side fade (desktopOverlay off) keeps more of
+  // the photo on tablets, where part of the logo shows behind the text, and leaves the whole logo clear from 1280px;
+  // from 1715px there is no fade (the side fade stops at that width) and the copy sits on the photo's plain left side.
+  // Text column 44% wide at 1280–1439px, where the space is smallest, and 55% from 1715px (the default 57% ran right
+  // up to the logo; 50% left "risk" alone on a third line)
+  bannerProps: {
+    desktopOverlay: false,
+    sideFadeVariant: "medium",
+    contentWidthLg: "50",
+    contentWidth3xl: "55",
+    contentClass: "xl:max-[1440px]:!w-[44%]",
+    mobileImageHeight: 340,
+    imageQuality: 90,
+  },
+  bannerData: {
     tag: "Safetica Partner in Dubai",
     heading: "Safetica partner in Dubai\n for data loss prevention and insider risk",
     highlightLast: 7,
     description: "GS IT is a Safetica partner in Dubai, supplying and managing Safetica for organizations across the UAE. We license it, find where your sensitive data lives, and set policies that match how your teams actually work, so data stays inside the business without slowing anyone down.",
-    backgroundImage: img("safetica/safetica-hero.webp"),
-    backgroundImageAlt: "Dubai skyline behind Safetica data loss prevention branding",
-    mobbanner: img("safetica/mob-safetica-hero.webp"),
+    backgroundImage: img("safetica/safetica-hero-v2.jpg"), // 1856×765, designer export as is
+    backgroundImageAlt: "Safetica logo on a wall with icons for documents, cloud and laptops linked to a padlock",
+    mobbanner: img("safetica/safetica-hero-v2-mobile.jpg"), // 878×765 (390×340 shape), cut at x 978: the logo and its icons; also the share image
     buttons: [
       { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
       { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }), hideUrl: true },

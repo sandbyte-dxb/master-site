@@ -16,7 +16,7 @@ const TITLE = "Safetica Partner in Dubai | DLP and Insider Risk | GS IT";
 const DESCRIPTION =
   `GS IT is a Safetica partner in Dubai, supplying and managing Safetica DLP and insider risk protection for ${portfolioFormatted.clients}+ UAE clients. Talk to a security engineer.`;
 
-// Share image: the mobile banner (security-partners/safetica/mob-safetica-hero.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (security-partners/safetica/safetica-hero-v2-mobile.jpg), with its real size and type and the banner alt.
 export async function safeticaPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(data.bannerData);
   return {
