@@ -295,7 +295,6 @@ export const deviceEncryption: CyberSolutionContent = {
     {
       id: "partners",
       type: "partners",
-      columns: 3,
       head: {
         tag: "Technology partners",
         heading: "Brands We Deploy & Support",

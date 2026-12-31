@@ -191,9 +191,8 @@ export interface RiskItem {
   fix?: { label: string; text: string | Rich };
 }
 
-// Partner tile: a logo, or a brand name in text when there is no logo; href links the tile to the partner page
-// displayWidth (optional): the logo's width in px, to balance logos of different shapes (capped by the tile)
-export type PartnerTile = ((Img & { displayWidth?: number }) | { text: string }) & { href?: string };
+// Partner logo (PartnerTiles); href links the logo to the partner page
+export type PartnerTile = Img & { href?: string };
 
 // One service on the "services" section
 export interface ServiceRow {
@@ -289,8 +288,8 @@ export type Section =
   | (Base & { type: "audience"; items: (IconItem & { dark?: boolean })[]; columns?: 4 }) // columns 4: four cards (device encryption types), 1 → 2 (640px) → 4 (1280px)
   // "Why GS IT" cards on a light tint, dark: the navy lead card (RoleCards; data protection pages)
   | (Base & { type: "roles"; items: (IconItem & { dark?: boolean })[] })
-  // Brand logos in dashed tiles under a section heading, then optional partner page links (PartnerTiles); columns 2: optional, two wide tiles in one row at every width, for a pair of brands (BCDR page)
-  | (Base & { type: "partners"; columns?: 2 | 3 | 7; logos: PartnerTile[]; links?: { title: string; text: string; href: string }[] })
+  // Brand logos (PartnerTiles): dashed tiles for three or fewer, from four a row that fades through the list as on the home page; then optional partner page links; boxedLogos: optional, for logo files with white space around the logo
+  | (Base & { type: "partners"; boxedLogos?: boolean; logos: PartnerTile[]; links?: { title: string; text: string; href: string }[] })
   // Numbered channel cards joined by a dashed line (FlowCards)
   | (Base & { type: "flow"; items: { icon: string; title: string; text: string }[] })
   // Photo link cards to related service pages (RelatedCards)
@@ -460,7 +459,7 @@ export interface CyberSolutionPage {
     noImage?: boolean; // optional: photo layout on a plain white section, without the photo or its fade; default off
     steps?: { title: string; text: string }[];
     stepChecks?: boolean; // optional (default off), navy layout: check marks in place of the step numbers
-    stepsTitle?: string; // optional title above the steps (navy layout), e.g. "Helpful Details to Include:"
+    stepsTitle?: string; // optional title above the steps (navy and photo layouts), e.g. "Helpful Details to Include:"
     companyLabel?: string; // optional label of the Company field, e.g. "School or organization"
     smallText?: string; // optional line beside the submit button, in place of "A GS IT {engineer} will review…"
     ticks?: string[]; // photo layout, opt-in: ticked points under the text, in place of numbered steps

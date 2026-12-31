@@ -6,7 +6,7 @@ import { contactData, portfolioData } from "@/app/components/common/data";
 
 const SLUG = "dlp-solutions";
 const IMG = `/assets/images/${SLUG}`;
-const HERO_ALT = "Laptop protected by a security shield with email, file, USB and cloud icons in a Dubai office";
+const HERO_ALT = "Monitor showing a data loss prevention dashboard beside a phone with a locked file icon";
 const FORM = "#get-in-touch";
 
 // No matching lucide icon: USB drive, three linked nodes, target with a sweep line, shield with two lines
@@ -27,8 +27,18 @@ export const dlpSolutions: CyberSolutionContent = {
     description:
       "Sensitive data moves through emails, laptops and cloud apps throughout the working day. GS IT provides DLP solutions across the UAE that give you visibility and control through consistent policies, tuned to reduce false alerts.",
     buttons: [
-      { text: "Explore DLP channels", href: "#offer", outline: false, hideUrl: true },
-      { text: "Book your data risk review", href: FORM, outline: true, hideUrl: true },
+      {
+        text: "Explore DLP channels",
+        href: "#offer",
+        outline: false,
+        hideUrl: true,
+      },
+      {
+        text: "Book your data risk review",
+        href: FORM,
+        outline: true,
+        hideUrl: true,
+      },
     ],
     points: [
       {
@@ -40,13 +50,13 @@ export const dlpSolutions: CyberSolutionContent = {
       { value: "Policy tuning", desc: "Based on real usage data" },
     ],
     image: {
-      src: `${IMG}/dlp-hero.webp`,
+      src: `${IMG}/dlp-solution-hero.webp`, // WebP of dlp-solution-hero.jpg (1.3 MB), same size
       alt: HERO_ALT,
-      width: 1672,
-      height: 941,
+      width: 3712,
+      height: 1530,
     },
-    // Phone banner (below 768px): replace with the mobile image in public/assets/images/dlp-solutions/
-    mobbanner: `${IMG}/mobile-bnr.jpg`,
+    // Phone banner (below 768px), 904 × 1008
+    mobbanner: `${IMG}/dlp-solutions-bnr-mbl.jpg`,
   },
   sections: [
     {
@@ -195,7 +205,8 @@ export const dlpSolutions: CyberSolutionContent = {
       },
       imagePosition: "66% 50%",
       // below 1024px: zoomed in so the laptop tile (68% across the photo) sits in the centre of the box
-      imageClass: "max-lg:!left-[-56.25%] max-lg:!w-[156.25%] max-lg:!max-w-none max-lg:!object-[68%_50%]",
+      imageClass:
+        "max-lg:!left-[-56.25%] max-lg:!w-[156.25%] max-lg:!max-w-none max-lg:!object-[68%_50%]",
       imageSizes: "(min-width:1024px) 45vw, 157vw",
       figureClass: "md:max-lg:min-h-[340px]",
       title: "What a DLP Policy Can Do",
@@ -500,8 +511,7 @@ export const dlpSolutions: CyberSolutionContent = {
         tag: "Why choose us",
         heading: "Strategic Data Loss\nPrevention Expertise in Dubai",
         highlightLast: 4,
-        subhead:
-          `A strong DLP deployment takes a clear understanding of the IT systems that hold your data. GS IT brings ${portfolioData.years}+ years of IT and security experience with UAE businesses, backed by certified security engineers.`,
+        subhead: `A strong DLP deployment takes a clear understanding of the IT systems that hold your data. GS IT brings ${portfolioData.years}+ years of IT and security experience with UAE businesses, backed by certified security engineers.`,
       },
       items: [
         {
@@ -581,7 +591,8 @@ export const dlpSolutions: CyberSolutionContent = {
       },
       items: [
         {
-          question: "What are DLP solutions and why does my business need them?",
+          question:
+            "What are DLP solutions and why does my business need them?",
           answer:
             "DLP solutions are tools and policies that help prevent sensitive data from leaving your business without authorization. Most companies in Dubai handle client records, financial details and confidential business information that need protecting. Data loss prevention solutions show you where that data moves and let you control risky transfers.",
         },
@@ -689,7 +700,8 @@ export const dlpSolutions: CyberSolutionContent = {
     formSub: "Share your contact details and any specific data concerns.",
     submit: "Submit request",
     image: `${IMG}/lively-team.webp`, // WebP of "Lively Team Collaboration Meeting (1).png" (2.2 MB), same size
-    imageAlt: "Team members smiling and talking around a table during a meeting",
+    imageAlt:
+      "Team members smiling and talking around a table during a meeting",
     narrowForm: true,
   },
 };
