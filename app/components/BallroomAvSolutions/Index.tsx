@@ -13,9 +13,9 @@ import { type DeploymentDataType } from "@/app/components/common/AvSections/Depl
 import HowWeWork from "@/app/components/common/AvSections/HowWeWork";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import ContactCta, { type FeatureItem as CtaData } from "@/app/components/common/Banner/FooterCta";
- 
+
 import RelatedServicesSection, { type RelatedServicesData } from "@/app/components/common/AvSections/RelatedServicesSection";
- 
+
 import Designfactor, { type cddata }  from '@/app/components/common/Numbox/NumberBox';
 import SupportPlanSection from "@/app/components/common/AvSections/SupportPlanSection";
 
@@ -53,7 +53,8 @@ const certifications = Object.values(certs); // every certification in common/lo
 
 const Index = () => (
   <>
-    <BannerMain bannerData={data.bannerData as BannerData} desktopOverlay mobileImageHeight={340} mobileImagePosition="center 42%" />
+    <BannerMain bannerData={data.bannerData as BannerData} hideOverlayFrom={1600}
+    contentWidthLg="60" sideFadeVariant="medium" mobileImageHeight={340} mobileImagePosition="center 42%" />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <Overview data={data.overviewData as ITArchitectureData} variant={"defaultBorder"} subtitleClass="max-w-[47ch]" />
     <div id="walkthrough" className="scroll-mt-8">
@@ -61,13 +62,13 @@ const Index = () => (
     </div>
     <EquipmentTabs data={data.equipmentData as TabsData} gridcount="4" variant={"defaultBorder"} subtitleClass="max-w-[42ch] lg:max-w-[40ch] 2xl:max-w-[49ch]" />
     <AuthorisedPartners headerData={data.partnersHeader} category={partnersCategories} certTitle={certTitle} certifications={certifications} variant={"default"} />
-     
+
      <IconCardGrid data={data.formatsData as IconGridData} gridcount={4} variant={"subtitle"} subtitleClass="max-w-[110ch]" />
     <ChallengesTable data={data.challengesData as ChallengesTableData} variant={"default"} subtitleClass="max-w-[40ch] lg:max-w-[52ch]" />
     {/* compactMobile: on phones the Why Choose Us cards fit their text (no tall empty gap between title and description) */}
     <WhyChooseUs data={data.whyData as WhyDataType} variant={"default"} subtitleClass="max-w-[56ch] lg:max-w-[55ch]" compactMobile />
     <Testimonials data={testimonialsData.review} header={data.reviewsHeader} />
-    <Designfactor approachData={data.workData as cddata} gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-4  2xl:!gap-x-7.5   " 
+    <Designfactor approachData={data.workData as cddata} gridclass="grid-cols-1 md:grid-cols-2 lg:grid-cols-4  2xl:!gap-x-7.5   "
         variant={'subtitleBorder'} subtitleClass="max-w[200ch]"  />
     {/* listTitleTag h3: the "What happens" label in each stage panel is an <h3> (same look) */}
     <HowWeWork data={data.deploymentData as DeploymentDataType} variant={"subtitle"} subtitleClass="" listTitleTag="h3" />

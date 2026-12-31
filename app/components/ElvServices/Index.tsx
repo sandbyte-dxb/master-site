@@ -112,7 +112,7 @@ export default function ElvService({ page }: { page: ElvPage }) {
   return (
     <>
       <BannerMain
-        bannerData={{ 
+        bannerData={{
           tag: h.tag,
           heading: h.heading,
           highlightLast: h.highlightLast,
@@ -131,7 +131,9 @@ export default function ElvService({ page }: { page: ElvPage }) {
           points: h.points,
         }}
         descstyle="md:max-w-[47ch] lg:max-w-[60ch]"
-        desktopOverlay
+        hideOverlayFrom={1600}
+        sideFadeVariant="medium"
+
         contentWidthLg="57"
         contentClass={h.contentClass}
       />

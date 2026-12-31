@@ -198,7 +198,7 @@ const fitout = {
   coordination: {
     title: "We Coordinate with Your Building",
     description:
-      "Before design we check the landlord’s Cat A specification (office cabling is usually part of the tenant’s Cat B fit-out) and work to your building’s fit-out manual, including rules such as JAFZA’s low-smoke halogen-free cable requirement. We also remind you to order internet and phone lines from Etisalat or du in time for move-in.",
+      "Before design we check the landlord’s Cat A specification (office cabling is usually part of the tenant’s Cat B fit-out) and work to your building’s fit-out manual, including rules such as JAFZA’s low-smoke halogen-free cable requirement. We also remind you to order internet and phone lines from e& or du in time for move-in.",
   },
 };
 

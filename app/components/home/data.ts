@@ -340,7 +340,7 @@ export const gsitApproachData = {
       height: 80,
     },
     {
-      src: "/assets/images/home/partners/microsoft-partner.png",
+      src: "/assets/images/home/partners/microsoft-solution-partner.png",
       alt: "Microsoft Solutions Partner for AI Business Solutions",
       width: 88,
       height: 80,
@@ -411,7 +411,8 @@ export const gsitApproachData = {
       width: 88,
       height: 80,
       // This file has no white space around the logo, so the padding brings its lettering close to the height of the Bose logo
-      className: "h-[42px] lg:h-[56px] 2xl:h-[72px] px-[24px] lg:px-[42px] 2xl:px-[54px] py-[14px] lg:py-[19px] 2xl:py-[24px]",
+      className:
+        "h-[42px] lg:h-[56px] 2xl:h-[72px] px-[24px] lg:px-[42px] 2xl:px-[54px] py-[14px] lg:py-[19px] 2xl:py-[24px]",
     },
     {
       src: "/assets/images/home/partners/client016.svg",
