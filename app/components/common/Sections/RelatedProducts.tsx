@@ -9,6 +9,7 @@ export interface RelatedDataType {
   highlightLast: number;
   subhead: string;
   linkLabel: string;
+  fillImages?: boolean; // card images made in the card ratio (263:240): fill the box edge to edge
   items: { title: string; image: string; href: string; text?: string }[]; // text: optional line under the title
   columns?: 3 | 4 | 5; // 3, 4 or 5 wide cards per row (for short lists); default goes to 6
 }
@@ -42,12 +43,12 @@ export default function RelatedProducts({ data, variant, subtitleClass }: Props)
                 href={it.href}
                 className="group flex w-full flex-col overflow-hidden rounded-lg lg:rounded-2xl border border-[#efefef] bg-white shadow-[0_0_0_0_#114a9f00] transition-[border-color,box-shadow,translate] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform hover:-translate-y-1.5 hover:border-[#c7d9fb] hover:shadow-[0_18px_32px_-8px_#114a9f2e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transition-none motion-reduce:hover:translate-y-0"
               >
-                <div className="relative aspect-[263/240] overflow-hidden bg-gradient-to-b from-[#f2f2f9] to-[#f3f6ff] p-4 sm:p-5">
+                <div className={`relative aspect-[263/240] overflow-hidden bg-gradient-to-b from-[#f2f2f9] to-[#f3f6ff] ${data.fillImages ? "" : "p-4 sm:p-5"}`}>
                   <img
                     src={it.image}
                     alt=""
                     loading="lazy"
-                    className="h-full w-full rounded-2xl object-contain mix-blend-multiply transition-[scale] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                    className={`h-full w-full ${data.fillImages ? "object-cover" : "rounded-2xl object-contain mix-blend-multiply"} transition-[scale] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100`}
                   />
                 </div>
                 <div className="flex flex-1 flex-col gap-3 px-4 pb-4 pt-3.5">

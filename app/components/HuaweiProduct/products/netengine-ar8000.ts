@@ -19,12 +19,12 @@ export const netengineAr8000: LogitechProductData = {
   slug: "netengine-ar8000",
   seo: { title: "Huawei NetEngine AR8000 in Dubai | Routers | GS IT", description: "NetEngine AR8000 from GS IT, a Huawei partner in Dubai. Routers for large campus egress and enterprise headquarters, with up to 30 Gbps forwarding." },
   name: "Huawei NetEngine AR8000",
-  image: `${IMG}/modular-router.webp`,
+  image: `${IMG}/netengine-ar8000.webp`,
   quals: rtQuals,
   heroData: {
     crumbs: rtCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/modular-router.webp`, alt: "Huawei NetEngine AR8000" },
+      { src: `${IMG}/netengine-ar8000.webp`, alt: "Huawei NetEngine AR8000 router with interface card slots" },
     ],
     badge: huaweiBadge,
     tag: "Huawei large campus router",
@@ -153,6 +153,7 @@ export const netengineAr8000: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -160,8 +161,8 @@ export const netengineAr8000: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "NetEngine AR6100", text: "2 Gbps forwarding · 5G uplink", image: `${IMG}/rack-router.webp`, href: rtHref("netengine-ar6100") },
-      { title: "NetEngine AR6700", text: "Up to 13 Gbps · Controls 512 APs", image: `${IMG}/rack-router.webp`, href: rtHref("netengine-ar6700") },
+      { title: "NetEngine AR6100", text: "2 Gbps forwarding · 5G uplink", image: `${IMG}/netengine-ar6100-card.webp`, href: rtHref("netengine-ar6100") },
+      { title: "NetEngine AR6700", text: "Up to 13 Gbps · Controls 512 APs", image: `${IMG}/netengine-ar6700-card.webp`, href: rtHref("netengine-ar6700") },
     ],
   },
   enquiryTabs: rtEnquiry({

@@ -18,9 +18,9 @@ export const neatPadPro: NeatProductData = {
       { label: "Neat Pad Pro" },
     ],
     gallery: [
-      { src: `${IMG}/neat-pad-pro-buy.webp`, alt: "Neat Pad Pro 10-inch meeting controller and scheduling display" },
-      { src: `${IMG}/neat-pad-pro-front.webp`, alt: "Neat Pad Pro 10-inch meeting controller and scheduling display, view 2" },
-      { src: `${IMG}/neat-pad-pro-glass.webp`, alt: "Neat Pad Pro 10-inch meeting controller and scheduling display, view 3" },
+      { src: `${IMG}/neat-pad-pro-controller.webp`, alt: "Neat Pad Pro controller on its table stand" },
+      { src: `${IMG}/neat-pad-pro-scheduler.webp`, alt: "Neat Pad Pro showing a room booking screen" },
+      { src: `${IMG}/neat-pad-pro-glass-mount.webp`, alt: "Neat Pad Pro room scheduler mounted on glass beside a door" },
     ],
     tag: "10-inch meeting controller and scheduling display",
     heading: "Neat Pad Pro\n 10-inch controller and room panel",
@@ -95,8 +95,8 @@ export const neatPadPro: NeatProductData = {
       { text: "Neat partner in Dubai", href: "/neat-partner-dubai" },
       { text: "AV support and maintenance", href: "/av-annual-maintenance-contract" },
     ],
-    image: `${IMG}/neat-pad-pro-buy.webp`,
-    alt: "Neat Pad Pro product view",
+    image: `${IMG}/neat-pad-pro-back.webp`,
+    alt: "Back of the Neat Pad Pro on its table stand",
   },
   boxData: {
     tag: "Package content",

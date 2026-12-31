@@ -18,7 +18,7 @@ export const neatBoard50: NeatProductData = {
       { label: "Neat Board 50" },
     ],
     gallery: [
-      { src: `${IMG}/neat-board-50-front.webp`, alt: "Neat Board 50 All-in-one board for small and medium rooms" },
+      { src: `${IMG}/neat-board-50-table-stand.webp`, alt: "Neat Board 50 on its table stand, front view" },
     ],
     tag: "All-in-one board for small and medium rooms",
     heading: "Neat Board 50\n video board for small and medium rooms",
@@ -93,8 +93,8 @@ export const neatBoard50: NeatProductData = {
       { text: "Neat partner in Dubai", href: "/neat-partner-dubai" },
       { text: "AV support and maintenance", href: "/av-annual-maintenance-contract" },
     ],
-    image: `${IMG}/neat-board-50-front.webp`,
-    alt: "Neat Board 50 product view",
+    image: `${IMG}/neat-board-50-workshop.webp`,
+    alt: "Two Neat Board 50 screens on stands in a car workshop",
   },
   boxData: {
     tag: "Package content",

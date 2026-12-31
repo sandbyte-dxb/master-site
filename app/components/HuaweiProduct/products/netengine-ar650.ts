@@ -11,12 +11,12 @@ export const netengineAr650: LogitechProductData = {
   slug: "netengine-ar650",
   seo: { title: "Huawei NetEngine AR650 series in Dubai | Routers | GS IT", description: "NetEngine AR650 series from GS IT, a Huawei partner in Dubai. Fan-free gateways for small enterprises: routing, switching, security, LTE and Wi-Fi." },
   name: "Huawei NetEngine AR650 series",
-  image: `${IMG}/desktop-router.webp`,
+  image: `${IMG}/netengine-ar650.webp`,
   quals: rtQuals,
   heroData: {
     crumbs: rtCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/desktop-router.webp`, alt: "Huawei NetEngine AR650 series" },
+      { src: `${IMG}/netengine-ar650.webp`, alt: "Huawei NetEngine AR650 router with network ports" },
     ],
     badge: huaweiBadge,
     tag: "Huawei small business gateway",
@@ -122,6 +122,7 @@ export const netengineAr650: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -129,9 +130,9 @@ export const netengineAr650: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "NetEngine AR610 series", text: "Fan-free · LTE and Wi-Fi models", image: `${IMG}/small-office-router.webp`, href: rtHref("netengine-ar610") },
-      { title: "NetEngine AR5710-S", text: "10GE WAN · Wi-Fi 7 models", image: `${IMG}/desktop-router.webp`, href: rtHref("netengine-ar5710-s") },
-      { title: "NetEngine AR5710-H", text: "Up to 1 Gbps SD-WAN · 5G models", image: `${IMG}/rack-router.webp`, href: rtHref("netengine-ar5710-h") },
+      { title: "NetEngine AR610 series", text: "Fan-free · LTE and Wi-Fi models", image: `${IMG}/netengine-ar610-card.webp`, href: rtHref("netengine-ar610") },
+      { title: "NetEngine AR5710-S", text: "10GE WAN · Wi-Fi 7 models", image: `${IMG}/netengine-ar5710-s-card.webp`, href: rtHref("netengine-ar5710-s") },
+      { title: "NetEngine AR5710-H", text: "Up to 1 Gbps SD-WAN · 5G models", image: `${IMG}/netengine-ar5710-h-card.webp`, href: rtHref("netengine-ar5710-h") },
     ],
   },
   enquiryTabs: rtEnquiry({

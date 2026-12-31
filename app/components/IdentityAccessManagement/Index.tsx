@@ -39,8 +39,8 @@ const Index = () => {
       <ProviderCards data={platforms} />
       <ProcSection data={sms} />
       <WhySection data={why} />
-      <CyberEnquiry data={data} />
       <FaqBlock data={faq} />
+      <CyberEnquiry data={data} />
     </>
   );
 };

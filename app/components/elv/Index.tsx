@@ -28,8 +28,8 @@ const Index = () => (
     <WhyGsit data={whygsData} variant={'subtitle'} subtitleClass="max-w[200ch]" />
     <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
      <TechPartner headerData={techBrandsHeaderData} variant={'subtitle'} logo={techlogoData} />
+       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
        <ExpertRecommendations data={recomData} descclass="max-w-[48ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[174.5px]" />
-    <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
   </>
 );
 

@@ -11,12 +11,12 @@ export const cloudengineS12700h: LogitechProductData = {
   slug: "cloudengine-s12700h",
   seo: { title: "Huawei CloudEngine S12700H in Dubai | Switches | GS IT", description: "CloudEngine S12700H from GS IT, a Huawei partner in Dubai. Modular core switches for high-end campus networks, with redundant control boards, power and fans." },
   name: "Huawei CloudEngine S12700H",
-  image: `${IMG}/campus-core-switches.webp`,
+  image: `${IMG}/cloudengine-s12700h.webp`,
   quals: swQuals,
   heroData: {
     crumbs: swCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/campus-core-switches.webp`, alt: "Huawei CloudEngine S12700H" },
+      { src: `${IMG}/cloudengine-s12700h.webp`, alt: "Huawei CloudEngine S12700H-8 modular switch chassis" },
     ],
     badge: huaweiBadge,
     tag: "Huawei modular campus core",
@@ -125,6 +125,7 @@ export const cloudengineS12700h: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -132,10 +133,10 @@ export const cloudengineS12700h: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "CloudEngine S6780-H", text: "Up to 16 x 400GE · MACsec on all ports", image: `${IMG}/aggregation-switch.webp`, href: swHref("cloudengine-s6780-h") },
-      { title: "CloudEngine S12700E", text: "Built-in Wi-Fi control · Modular chassis", image: `${IMG}/campus-core-switches.webp`, href: swHref("cloudengine-s12700e") },
-      { title: "CloudEngine S16700", text: "14.4 Tbps per slot · M-LAG", image: `${IMG}/campus-core-switches.webp`, href: swHref("cloudengine-s16700") },
-      { title: "CloudEngine S5735I-H-V2", text: "DIN rail mount · -40°C to +75°C", image: `${IMG}/access-switch.webp`, href: swHref("cloudengine-s5735i-h-v2") },
+      { title: "CloudEngine S6780-H", text: "Up to 16 x 400GE · MACsec on all ports", image: `${IMG}/cloudengine-s6780-h-card.webp`, href: swHref("cloudengine-s6780-h") },
+      { title: "CloudEngine S12700E", text: "Built-in Wi-Fi control · Modular chassis", image: `${IMG}/cloudengine-s12700e-card.webp`, href: swHref("cloudengine-s12700e") },
+      { title: "CloudEngine S16700", text: "14.4 Tbps per slot · M-LAG", image: `${IMG}/cloudengine-s16700-card.webp`, href: swHref("cloudengine-s16700") },
+      { title: "CloudEngine S5735I-H-V2", text: "DIN rail mount · -40°C to +75°C", image: `${IMG}/cloudengine-s5735i-h-v2-card.webp`, href: swHref("cloudengine-s5735i-h-v2") },
     ],
   },
   enquiryTabs: swEnquiry({

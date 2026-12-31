@@ -15,7 +15,7 @@ export const o2Module: YeastarProductData = {
   image: `${IMG}/front.webp`,
   heroData: {
     crumbs: [...storeCrumbs, { label: "O2 Module" }],
-    gallery: [{ src: `${IMG}/front.webp`, alt: "Yeastar O2 Module, a red circuit board with two FXO ports" }],
+    gallery: [{ src: `${IMG}/o2-board.webp`, alt: "Yeastar O2 Module, a red circuit board with two FXO ports" }],
     tag: "FXO telephony module",
     heading: "Yeastar O2 Module",
     highlightLast: 2,
@@ -81,7 +81,7 @@ export const o2Module: YeastarProductData = {
       "Inbound and outbound routes decide how calls use each line.",
       "RX and TX volume can be adjusted for each FXO trunk.",
     ],
-    image: `${IMG}/overview.webp`,
+    image: `${IMG}/module-group.webp`,
     alt: "Yeastar telephony modules, including the red O2 board, shown as a group",
   },
   compatData: {
@@ -206,12 +206,12 @@ export const o2Module: YeastarProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "SO Module", image: "/assets/images/yeastar/so-module.webp", href: `${STORE}/so-module` },
-      { title: "S2 Module", image: "/assets/images/yeastar/s2-module.webp", href: `${STORE}/s2-module` },
-      { title: "P550", image: "/assets/images/yeastar/p550.webp", href: `${STORE}/p550` },
+      { title: "SO Module", image: "/assets/images/yeastar/cards/so-module.webp", href: `${STORE}/so-module` },
+      { title: "S2 Module", image: "/assets/images/yeastar/cards/s2-module.webp", href: `${STORE}/s2-module` },
+      { title: "P550", image: "/assets/images/yeastar/cards/p550.webp", href: `${STORE}/p550` },
       {
         title: "TA FXO Gateways",
-        image: "/assets/images/yeastar/ta-fxo-gateway.webp",
+        image: "/assets/images/yeastar/cards/ta-fxo-gateways.webp",
         href: "/store/voip-gateways/yeastar/ta-fxo-gateways",
       },
     ],

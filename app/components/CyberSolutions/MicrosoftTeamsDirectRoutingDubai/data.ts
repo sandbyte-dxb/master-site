@@ -26,7 +26,7 @@ export const microsoftTeamsDirectRouting: CyberSolutionContent = {
     ],
     points: [
       { value: `${portfolioData.years}+ years`, desc: "Working in the UAE" },
-      { value: "3 platforms", desc: "Certified SBCs: AudioCodes, Ribbon, Oracle" },
+      { value: "Teams Calling", desc: "Business calls directly from Teams" },
       { value: "e& and du", desc: "SIP trunk integration" },
       { value: "TLS + SRTP", desc: "Encrypted signaling and voice" },
     ],

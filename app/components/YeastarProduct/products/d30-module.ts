@@ -15,7 +15,7 @@ export const d30Module: YeastarProductData = {
   image: `${IMG}/front.webp`,
   heroData: {
     crumbs: [...storeCrumbs, { label: "D30 Module" }],
-    gallery: [{ src: `${IMG}/front.webp`, alt: "Yeastar D30 Module, a black square board with two white mounting rings" }],
+    gallery: [{ src: `${IMG}/d30-board.webp`, alt: "Yeastar D30 Module, a black square board with two white mounting rings" }],
     tag: "DSP capacity module",
     heading: "Yeastar D30 Module",
     highlightLast: 2,
@@ -80,7 +80,7 @@ export const d30Module: YeastarProductData = {
       "Telephony ports come from EX08 and EX30 boards, which are fitted separately.",
       "The P520 and P550 do not take D30 modules.",
     ],
-    image: `${IMG}/overview.webp`,
+    image: `${IMG}/d30-host-p570.webp`,
     alt: "Yeastar P570 rack-mount phone system, which accepts up to two D30 modules",
   },
   compatData: {
@@ -185,16 +185,16 @@ export const d30Module: YeastarProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "P560", image: "/assets/images/yeastar/p560.webp", href: `${STORE}/p560` },
-      { title: "P570", image: "/assets/images/yeastar/p570.webp", href: `${STORE}/p570` },
+      { title: "P560", image: "/assets/images/yeastar/cards/p560.webp", href: `${STORE}/p560` },
+      { title: "P570", image: "/assets/images/yeastar/cards/p570.webp", href: `${STORE}/p570` },
       {
         title: "EX08 Expansion Board",
-        image: "/assets/images/yeastar/ex08-expansion-board.webp",
+        image: "/assets/images/yeastar/cards/ex08-expansion-board.webp",
         href: `${STORE}/ex08-expansion-board`,
       },
       {
         title: "EX30 Expansion Board",
-        image: "/assets/images/yeastar/ex30-expansion-board.webp",
+        image: "/assets/images/yeastar/cards/ex30-expansion-board.webp",
         href: `${STORE}/ex30-expansion-board`,
       },
     ],
