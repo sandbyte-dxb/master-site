@@ -28,12 +28,12 @@ export const sophosXgs_8500: SophosProductData = {
       },
       {
         src: "/assets/images/sophos/products/sophos-xgs-8500-front-view-with-labelled-ports.webp",
-        alt: "Sophos XGS 8500 front view with labelled ports",
+        alt: "Sophos XGS 8500 front view with labeled ports",
         thumb: "/assets/images/sophos/thumbs/sophos-xgs-8500-thumb-2.webp",
       },
       {
         src: "/assets/images/sophos/products/sophos-xgs-8500-rear-view-with-labelled-ports.webp",
-        alt: "Sophos XGS 8500 rear view with labelled ports",
+        alt: "Sophos XGS 8500 rear view with labeled ports",
         thumb: "/assets/images/sophos/thumbs/sophos-xgs-8500-thumb-3.webp",
       },
     ],

@@ -18,7 +18,7 @@ export const ds1823xsPlus: SynologyProductData = {
     tag: "8-Bay Desktop NAS",
     heading: "Synology\n DS1823xs+",
     highlightLast: 1,
-    description: "The DS1823xs+ brings XS+ series storage to sites with no dedicated server rack or data centre.",
+    description: "The DS1823xs+ brings XS+ series storage to sites with no dedicated server rack or data center.",
     keys: [
       { label: "Drive bays", value: "8, up to 18" },
       { label: "Processor", value: "AMD Ryzen V1780B" },
@@ -79,7 +79,7 @@ export const ds1823xsPlus: SynologyProductData = {
       { title: "Citrix XenServer", text: "XenServer 8.4, XenServer 8 & Citrix Hypervisor 8.2 LTSR CU1" },
       { title: "OpenStack", text: "Cinder" },
     ],
-    checks: ["Up to eight virtual machines are recommended in Virtual Machine Manager.", "A free licence covers the first Virtual DSM instance.", "Active Backup Suite restores endpoints, VMs, Synology systems and SaaS apps.", "Hyper Backup can store full-system copies on another server or in the cloud.", "Synology High Availability provides failover between two identical units."],
+    checks: ["Up to eight virtual machines are recommended in Virtual Machine Manager.", "A free license covers the first Virtual DSM instance.", "Active Backup Suite restores endpoints, VMs, Synology systems and SaaS apps.", "Hyper Backup can store full-system copies on another server or in the cloud.", "Synology High Availability provides failover between two identical units."],
   },
   specsData: {
     tag: "Specifications",
@@ -189,10 +189,10 @@ export const ds1823xsPlus: SynologyProductData = {
           title: "DSM Packages",
           rows: [
             { label: "Synology Drive", value: "610 users; 5,000,000 hosted files" },
-            { label: "Surveillance Station", value: "2 default licences; 75 channels at 1080p" },
+            { label: "Surveillance Station", value: "2 default licenses; 75 channels at 1080p" },
             { label: "Snapshot Replication", value: "256 per shared folder; 4,096 per system" },
             { label: "SAN Manager", value: "64 iSCSI targets; 128 LUNs" },
-            { label: "Virtual Machine Manager", value: "8 VM instances; 8 Virtual DSM (1 free licence)" },
+            { label: "Virtual Machine Manager", value: "8 VM instances; 8 Virtual DSM (1 free license)" },
             { label: "Synology Office", value: "590 users" },
             { label: "Synology Chat", value: "400 users" },
             { label: "MailPlus", value: "5 free accounts; 710 users" },
@@ -231,14 +231,14 @@ export const ds1823xsPlus: SynologyProductData = {
     heading: "Common Questions on DS1823xs+",
     highlightLast: 1,
     faqData: [
-      { question: "Does it need a server rack?", answer: "No. It is a desktop unit intended for sites that lack a dedicated rack or data centre." },
+      { question: "Does it need a server rack?", answer: "No. It is a desktop unit intended for sites that lack a dedicated rack or data center." },
       { question: "Which SSDs fit the M.2 slots?", answer: "SNV3400, SNV3410 and SNV5420 NVMe SSDs are compatible. They can serve as cache or as a separate storage pool." },
       { question: "What memory is needed for a 200 TB volume?", answer: "It needs at least 32 GB of memory, so two 16 GB modules must be fitted. With less memory, the limit is 108 TB." },
       { question: "How far can storage expand?", answer: "Adding two DX517 units brings the total to 18 drives." },
       { question: "Can it connect to a Fibre Channel SAN?", answer: "QLogic QLE2670, QLE2672, QLE2690 and QLE2692 adapters are compatible with its PCIe slot." },
       { question: "What is the noise level?", answer: "Its noise level is 23.6 dB(A) in idle mode, tested with Synology HDDs." },
       { question: "How long is the warranty?", answer: "Five years of Synology warranty apply. Throughout that time, GS IT submits warranty claims to Synology and arranges replacements." },
-      { question: "Is help available after setup?", answer: "Our standard service follows your licence and warranty dates, sends reminders and renews them when due. Adding the optional AMC covers firmware updates and user questions, resolves faults and gives critical issues a 10-minute remote response." },
+      { question: "Is help available after setup?", answer: "Our standard service follows your license and warranty dates, sends reminders and renews them when due. Adding the optional AMC covers firmware updates and user questions, resolves faults and gives you a 0–10 minute remote response on all priorities." },
     ],
   },
   relatedData: {

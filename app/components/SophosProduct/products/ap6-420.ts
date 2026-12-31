@@ -32,12 +32,12 @@ export const ap6_420: SophosProductData = {
       },
       {
         src: "/assets/images/sophos/products/sophos-ap6-420-front-view-with-labelled-led.webp",
-        alt: "Sophos AP6 420 front view with labelled LED",
+        alt: "Sophos AP6 420 front view with labeled LED",
         thumb: "/assets/images/sophos/thumbs/sophos-ap6-420-thumb-2.webp",
       },
       {
         src: "/assets/images/sophos/products/sophos-ap6-420-side-view-with-labelled-ports.webp",
-        alt: "Sophos AP6 420 side view with labelled ports",
+        alt: "Sophos AP6 420 side view with labeled ports",
         thumb: "/assets/images/sophos/thumbs/sophos-ap6-420-thumb-3.webp",
       },
     ],

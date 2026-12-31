@@ -28,12 +28,12 @@ export const sophosXgs_3380: SophosProductData = {
       },
       {
         src: "/assets/images/sophos/products/sophos-xgs-3380-front-view-with-labelled-ports.webp",
-        alt: "Sophos XGS 3380 front view with labelled ports",
+        alt: "Sophos XGS 3380 front view with labeled ports",
         thumb: "/assets/images/sophos/thumbs/sophos-xgs-3380-thumb-2.webp",
       },
       {
         src: "/assets/images/sophos/products/sophos-xgs-3380-rear-view-with-labelled-ports.webp",
-        alt: "Sophos XGS 3380 rear view with labelled ports",
+        alt: "Sophos XGS 3380 rear view with labeled ports",
         thumb: "/assets/images/sophos/thumbs/sophos-xgs-3380-thumb-3.webp",
       },
     ],

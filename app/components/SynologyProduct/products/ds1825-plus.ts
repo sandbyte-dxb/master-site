@@ -72,7 +72,7 @@ export const ds1825Plus: SynologyProductData = {
     subhead: "These recommended figures help size the DS1825+ for file sharing, backup and surveillance.",
     items: [
       { value: "100", title: "Synology Drive users", text: "Up to one million files can be hosted." },
-      { value: "40", title: "IP cameras at 1080p", text: "Two camera licences come with the unit." },
+      { value: "40", title: "IP cameras at 1080p", text: "Two camera licenses come with the unit." },
       { value: "4,096", title: "Snapshots per system", text: "Each shared folder keeps up to 256." },
       { value: "128", title: "iSCSI LUNs", text: "The LUNs map onto a maximum of 64 targets." },
       { value: "1,024", title: "Local user accounts", text: "Accounts can be grouped into 256 local groups." },
@@ -90,7 +90,7 @@ export const ds1825Plus: SynologyProductData = {
       { title: "Citrix XenServer", text: "XenServer 8.4, XenServer 8 & Citrix Hypervisor 8.2 LTSR CU1" },
       { title: "OpenStack", text: "Cinder" },
     ],
-    checks: ["Eight VMs is the suggested ceiling for Virtual Machine Manager.", "One Virtual DSM licence is included, and more can be purchased.", "Hyper Backup can protect folders, packages or the entire system.", "Synology High Availability pairs two identical units into a cluster.", "LUN clones, LUN snapshots and Windows ODX are supported."],
+    checks: ["Eight VMs is the suggested ceiling for Virtual Machine Manager.", "One Virtual DSM license is included, and more can be purchased.", "Hyper Backup can protect folders, packages or the entire system.", "Synology High Availability pairs two identical units into a cluster.", "LUN clones, LUN snapshots and Windows ODX are supported."],
   },
   specsData: {
     tag: "Specifications",
@@ -192,10 +192,10 @@ export const ds1825Plus: SynologyProductData = {
               title: "DSM Packages",
               rows: [
                 { label: "Synology Drive", value: "100 users; 1,000,000 hosted files" },
-                { label: "Surveillance Station", value: "2 default licences; 40 channels at 1080p" },
+                { label: "Surveillance Station", value: "2 default licenses; 40 channels at 1080p" },
                 { label: "Snapshot Replication", value: "256 per shared folder; 4,096 per system" },
                 { label: "SAN Manager", value: "64 iSCSI targets; 128 LUNs" },
-                { label: "Virtual Machine Manager", value: "8 VM instances; 8 Virtual DSM (1 free licence)" },
+                { label: "Virtual Machine Manager", value: "8 VM instances; 8 Virtual DSM (1 free license)" },
                 { label: "Synology Office", value: "100 users" },
                 { label: "Synology Chat", value: "150 users" },
                 { label: "MailPlus", value: "5 free accounts; 120 users" },
@@ -319,10 +319,10 @@ export const ds1825Plus: SynologyProductData = {
               title: "DSM Packages",
               rows: [
                 { label: "Synology Drive", value: "100 users; 1,000,000 hosted files" },
-                { label: "Surveillance Station", value: "2 default licences; 40 channels at 1080p" },
+                { label: "Surveillance Station", value: "2 default licenses; 40 channels at 1080p" },
                 { label: "Snapshot Replication", value: "256 per shared folder; 4,096 per system" },
                 { label: "SAN Manager", value: "64 iSCSI targets; 128 LUNs" },
-                { label: "Virtual Machine Manager", value: "8 VM instances; 8 Virtual DSM (1 free licence)" },
+                { label: "Virtual Machine Manager", value: "8 VM instances; 8 Virtual DSM (1 free license)" },
                 { label: "Synology Office", value: "100 users" },
                 { label: "Synology Chat", value: "150 users" },
                 { label: "MailPlus", value: "5 free accounts; 120 users" },

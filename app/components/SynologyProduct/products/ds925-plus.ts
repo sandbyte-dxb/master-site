@@ -70,7 +70,7 @@ export const ds925Plus: SynologyProductData = {
     subhead: "These recommended maximums help decide whether the DS925+ fits the number of users and cameras involved.",
     items: [
       { value: "80", title: "Synology Drive users", text: "Hosting reaches 500,000 files." },
-      { value: "40", title: "1080p cameras", text: "Two camera licences are free with the unit." },
+      { value: "40", title: "1080p cameras", text: "Two camera licenses are free with the unit." },
       { value: "2,048", title: "System snapshots", text: "Each shared folder can keep 256." },
       { value: "64", title: "LUNs", text: "Up to 32 iSCSI targets are available." },
       { value: "512", title: "Local users", text: "These can belong to 128 local groups." },
@@ -88,7 +88,7 @@ export const ds925Plus: SynologyProductData = {
       { title: "Citrix XenServer", text: "XenServer 8.4, XenServer 8 & Citrix Hypervisor 8.2 LTSR CU1" },
       { title: "OpenStack", text: "Cinder" },
     ],
-    checks: ["Virtual Machine Manager has a recommended limit of eight instances.", "Eight Virtual DSM instances are possible, with one licence included.", "Hyper Backup supports folder, package and full-system backups.", "High Availability links two identical units for failover.", "Hybrid Share supports up to 10 folders with a C2 subscription."],
+    checks: ["Virtual Machine Manager has a recommended limit of eight instances.", "Eight Virtual DSM instances are possible, with one license included.", "Hyper Backup supports folder, package and full-system backups.", "High Availability links two identical units for failover.", "Hybrid Share supports up to 10 folders with a C2 subscription."],
   },
   specsData: {
     tag: "Specifications",
@@ -188,10 +188,10 @@ export const ds925Plus: SynologyProductData = {
               title: "DSM Packages",
               rows: [
                 { label: "Synology Drive", value: "80 users; 500,000 hosted files" },
-                { label: "Surveillance Station", value: "2 default licences; 40 channels at 1080p" },
+                { label: "Surveillance Station", value: "2 default licenses; 40 channels at 1080p" },
                 { label: "Snapshot Replication", value: "256 per shared folder; 2,048 per system" },
                 { label: "SAN Manager", value: "32 iSCSI targets; 64 LUNs" },
-                { label: "Virtual Machine Manager", value: "8 VM instances; 8 Virtual DSM (1 free licence)" },
+                { label: "Virtual Machine Manager", value: "8 VM instances; 8 Virtual DSM (1 free license)" },
                 { label: "Synology Office", value: "80 users" },
                 { label: "Synology Chat", value: "150 users" },
                 { label: "MailPlus", value: "5 free accounts; 90 users" },
@@ -312,10 +312,10 @@ export const ds925Plus: SynologyProductData = {
               title: "DSM Packages",
               rows: [
                 { label: "Synology Drive", value: "80 users; 500,000 hosted files" },
-                { label: "Surveillance Station", value: "2 default licences; 40 channels at 1080p" },
+                { label: "Surveillance Station", value: "2 default licenses; 40 channels at 1080p" },
                 { label: "Snapshot Replication", value: "256 per shared folder; 2,048 per system" },
                 { label: "SAN Manager", value: "32 iSCSI targets; 64 LUNs" },
-                { label: "Virtual Machine Manager", value: "8 VM instances; 8 Virtual DSM (1 free licence)" },
+                { label: "Virtual Machine Manager", value: "8 VM instances; 8 Virtual DSM (1 free license)" },
                 { label: "Synology Office", value: "80 users" },
                 { label: "Synology Chat", value: "150 users" },
                 { label: "MailPlus", value: "5 free accounts; 90 users" },
