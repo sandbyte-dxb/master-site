@@ -13,7 +13,7 @@ const img = (file: string) => `${IMG}/${file}`;
 const primary = (text: string, href: string) => ({ text, icon: "ArrowRight", bgButton: "bg-primary", dark: true, href });
 const outline = (text: string, href: string) => ({ text, icon: "", bgButton: "bg-white", dark: false, href });
 
-const BANNER = img("fortinet-hero-banner.webp");
+const BANNER = img("fortinet-hero-v2.jpg"); // 2784×1147, designer export minus its bottom row
 
 // Visible content only: head tags and schema are in ./seo.ts
 
@@ -24,8 +24,9 @@ export const bannerData = {
   highlightLast: 7,
   description: "GS IT is a Fortinet Authorized Partner, supplying genuine FortiGate firewalls, FortiSwitch, FortiAP and Fortinet security subscriptions across the UAE. We size them to your traffic, configure them to your policies and keep the licenses current, so your protection never lapses quietly.",
   backgroundImage: BANNER,
-  backgroundImageAlt: "White shield with the Fortinet logo, Fortinet partner in Dubai",
-  mobbanner: img("mob-fortinet-hero-banner.webp"),
+  backgroundImageAlt: "Fortinet logo in red and black on a white wall",
+  // 1315×1147 (390×340 shape), cut at x 1468, y 0, not enlarged: the full Fortinet logo; also the share image
+  mobbanner: img("fortinet-hero-v2-mobile.jpg"),
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { ...outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })), hideUrl: true },
@@ -349,6 +350,16 @@ export const enquiryData: EnquiryTabsData = {
     "You get a proposal with the design, bill of materials, timeline and quote.",
   ],
   glance: { strong: "Fortinet Authorized Partner", text: `· ${portfolioData.clients}+ UAE clients · ${portfolioData.years}+ years. Supply, design, deployment and support from one accountable team.` },
+  // From 1024px the handshake photo fills the section: the text on the light wall on the left, the hands on the right
+  // behind the form; no white fade (the wall is already light). 62% keeps the hands off the text at every width
+  // ("right center" puts them under the text at 1024px, where the tall form zooms the photo in). Tablets show no
+  // photo; phones show the handshake as a block above the text
+  image: img("fortinet-cta.jpg"), // 2784×1100, designer export minus its top 4 rows and bottom 44 rows
+  imageAlt: "Two people shaking hands in a bright office",
+  imagePosition: "62% center",
+  noImageFade: true,
+  whiteCard: true,
+  mobileImage: img("fortinet-cta-mobile.jpg"), // 1262×1100 (390×340 shape), cut at x 1522, y 4, not enlarged
   legend: "What do you need?",
   tabs: [
     { value: "quote", label: "New products", title: "Request a Fortinet quote", pickName: "New products", doneName: "Fortinet quote", modelField: "model" },
