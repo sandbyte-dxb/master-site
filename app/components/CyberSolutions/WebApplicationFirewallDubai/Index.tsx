@@ -12,14 +12,22 @@ import ReviewsSection from "../sections/ReviewsSection";
 import BlocksSection from "../sections/BlocksSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
+import type { ComponentProps } from "react";
 import type { CyberSolutionPage } from "../types";
+
+// Banner options, set in page.tsx and passed on to the Hero; all optional (what each one does: ../sections/Hero.tsx).
+// sideFadeVariant is the white side gradient: it needs desktopOverlay={false} and has no effect in dark mode.
+type BannerOptions = Pick<
+  ComponentProps<typeof Hero>,
+  "darkMode" | "darkTone" | "desktopOverlay" | "sideFadeVariant" | "sideFadeWide" | "hideOverlayFrom" | "mobileImageHeight" | "mobileImagePosition"
+>;
 
 // The page joined from ./data.ts (content) and ./seo.ts (meta and schema) by app/(user)/web-application-firewall-dubai/page.tsx.
 // Sections in the order of data.ts: section(page, i, type) reads entry i and checks its type
-const Index = ({ page }: { page: CyberSolutionPage }) => (
+const Index = ({ page, ...banner }: { page: CyberSolutionPage } & BannerOptions) => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
-    <Hero page={page} />
+    <Hero page={page} {...banner} />
     <LogosSection s={section(page, 0, "logos")} />
     <GridSection s={section(page, 1, "grid")} /> {/* #waf-features */}
     <OverviewSection s={section(page, 2, "overview")} /> {/* #waf-apps */}
