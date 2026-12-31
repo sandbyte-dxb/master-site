@@ -33,10 +33,14 @@ const heroData: FeatureItem = {
   backgroundImage: warehouseAssetPlaceholders.heroDesktop,
   backgroundImageAlt: "Warehouse aisle with high pallet racking in a Dubai distribution center",
   mobbanner: warehouseAssetPlaceholders.heroMobile,
-  keypoints: ["New warehouses", "Expansions and new racking", "Wi-Fi and scanner upgrades", "Cold stores and 3PL sites"],
   buttons: [
     { text: "See what we cable", icon: "/assets/images/icons/fullarrow.svg", bgButton: "bg-primary", dark: true, href: "#what-we-provide", hideUrl: true },
     { text: "Book a site survey", icon: "/assets/images/icons/fullarrow.svg", bgButton: "bg-white", dark: false, href: "#request", hideUrl: true },
+  ],
+  points: [
+    { value: "90 m", desc: "Zone cabinet limit" },
+    { value: "Cat6A + PoE", desc: "Every access point" },
+    { value: "Zone Records", desc: "Drawings and test results" },
   ],
 };
 
@@ -218,11 +222,6 @@ export const warehouseCablingData = {
     tabletOverlay: true, // the copy runs over the photo on tablets, so it needs the tablet fade
     contentClass: "md:max-lg:w-[65%]",
     tabletOneLine: true, // button labels stay on one line on tablets
-    keypointsAfterButtons: true,
-    keypointsStyle: "bullet" as const,
-    keypointsColumns: 4 as const,
-    keypointsOneLine: "3xl" as const,
-    keypointTextClassName: "!text-[18px] !leading-[1.3] !tracking-[-0.03em] font-medium",
   },
   overview: {
     header: overviewHeader,

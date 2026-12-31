@@ -30,12 +30,6 @@ const hero: FeatureItem = {
   backgroundImage: villaAssets.heroDesktop,
   backgroundImageAlt: "Modern white villa with floor-to-ceiling windows and a landscaped entrance in Dubai",
   mobbanner: villaAssets.heroMobile,
-  bullets: [
-    "New villas and fit-outs",
-    "Lived-in villas",
-    "Renovations and extensions",
-    "Gate, garden and majlis",
-  ],
   buttons: [
     {
       text: "See what we install",
@@ -53,6 +47,11 @@ const hero: FeatureItem = {
       href: "#request",
       hideUrl: true,
     },
+  ],
+  points: [
+    { value: "Hidden", desc: "Cabling in walls" },
+    { value: "Tested", desc: "Before walls close" },
+    { value: "Indoor + Outdoor", desc: "Cabinet to gate" },
   ],
 };
 

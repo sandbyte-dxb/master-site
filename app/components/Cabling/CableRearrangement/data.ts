@@ -15,12 +15,6 @@ export const heroData: HeroData = {
   // Phones: the right side of the desktop banner (past its white fade), also the share image (og:image) and schema image
   mobbanner: "/assets/images/cabling/cable-rearrangement-mob-banner.jpg",
   mobbannerAlt: "Network racks in a data center",
-  keypoints: [
-    "Rack clean-ups",
-    "Fault finding and repair",
-    "Relabeling and records",
-    "Maintenance visits",
-  ],
   buttons: [
     {
       text: "See our services",
@@ -38,6 +32,11 @@ export const heroData: HeroData = {
       href: "#request",
       hideUrl: true,
     },
+  ],
+  points: [
+    { value: "Traced", desc: "Before any change" },
+    { value: "Test First", desc: "Fault found, then fixed" },
+    { value: "Records Updated", desc: "After every visit" },
   ],
 };
 

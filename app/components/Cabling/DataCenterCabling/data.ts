@@ -37,12 +37,6 @@ const heroData: FeatureItem = {
   backgroundImage: dataCenterAssets.heroDesktop,
   backgroundImageAlt: "Hands plugging patch cords into a network switch in a server rack",
   mobbanner: dataCenterAssets.heroMobile,
-  keypoints: [
-    "New server rooms",
-    "Data hall expansions",
-    "Colocation cages",
-    "Live room re-cabling",
-  ],
   buttons: [
     {
       text: "See what we install",
@@ -60,6 +54,11 @@ const heroData: FeatureItem = {
       href: "#request",
       hideUrl: true,
     },
+  ],
+  points: [
+    { value: "Any Room", desc: "Server room to colo cage" },
+    { value: "Port Maps", desc: "Every link recorded" },
+    { value: "Spare Capacity", desc: "Space for growth" },
   ],
 };
 
@@ -461,11 +460,6 @@ export const dataCenterCablingData = {
     desktopOverlay: true,
     tabletOverlay: true, // the photo is dark, so the copy needs the tablet fade
     contentClass: "md:max-lg:w-[65%]",
-    keypointsAfterButtons: true,
-    keypointsStyle: "bullet" as const,
-    keypointsColumns: 4 as const,
-    keypointTextClassName:
-      "!text-[18px] !leading-[1.3] !tracking-[-0.03em] font-medium",
   },
   overview: {
     header: overviewHeader,
