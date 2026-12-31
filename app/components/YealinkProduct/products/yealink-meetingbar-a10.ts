@@ -14,11 +14,11 @@ export const meetingbarA10: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A10 BYOD" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-1.png", alt: "Yealink MeetingBar A10 BYOD, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-2.png", alt: "Yealink MeetingBar A10 BYOD, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-3.png", alt: "Yealink MeetingBar A10 BYOD, image 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-4.png", alt: "Yealink MeetingBar A10 BYOD, image 4" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-5.png", alt: "Yealink MeetingBar A10 BYOD, image 5" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-1.png", alt: "Yealink MeetingBar A10 BYOD BYOD video bar" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-2.png", alt: "Yealink MeetingBar A10 BYOD BYOD video bar, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-3.png", alt: "Yealink MeetingBar A10 BYOD BYOD video bar, view 3" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-4.png", alt: "Yealink MeetingBar A10 BYOD BYOD video bar, view 4" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-5.png", alt: "Yealink MeetingBar A10 BYOD BYOD video bar, view 5" },
     ],
     tag: "BYOD video bar",
     heading: "Yealink MeetingBar A10\n BYOD video bar for small rooms",

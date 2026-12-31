@@ -15,11 +15,11 @@ export const mvcs40: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MVC S40" }],
     gallery: [
-      { src: "/assets/images/yealink/mvc-s40.jpg", alt: "Yealink MVC S40, image 1" },
-      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-2.png", alt: "Yealink MVC S40, image 2" },
-      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-3.png", alt: "Yealink MVC S40, image 3" },
-      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-4.png", alt: "Yealink MVC S40, image 4" },
-      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-5.png", alt: "Yealink MVC S40, image 5" },
+      { src: "/assets/images/yealink/mvc-s40.jpg", alt: "Yealink MVC S40 Microsoft Teams Rooms on Windows" },
+      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-2.png", alt: "Yealink MVC S40 Microsoft Teams Rooms on Windows, view 2" },
+      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-3.png", alt: "Yealink MVC S40 Microsoft Teams Rooms on Windows, view 3" },
+      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-4.png", alt: "Yealink MVC S40 Microsoft Teams Rooms on Windows, view 4" },
+      { src: "/assets/images/yealink/products/yealink-mvcs40/gallery-5.png", alt: "Yealink MVC S40 Microsoft Teams Rooms on Windows, view 5" },
     ],
     tag: "Microsoft Teams Rooms on Windows",
     heading: "Yealink MVC S40\n Teams Rooms system for small to medium rooms",

@@ -18,8 +18,8 @@ export const neatBoardPro: NeatProductData = {
       { label: "Neat Board Pro" },
     ],
     gallery: [
-      { src: `${IMG}/neat-board-pro-front.webp`, alt: "Neat Board Pro, image 1" },
-      { src: `${IMG}/neat-board-pro-buy.webp`, alt: "Neat Board Pro, image 2" },
+      { src: `${IMG}/neat-board-pro-front.webp`, alt: "Neat Board Pro All-in-one board for medium and large rooms" },
+      { src: `${IMG}/neat-board-pro-buy.webp`, alt: "Neat Board Pro All-in-one board for medium and large rooms, view 2" },
     ],
     tag: "All-in-one board for medium and large rooms",
     heading: "Neat Board Pro\n 65-inch video board for larger rooms",

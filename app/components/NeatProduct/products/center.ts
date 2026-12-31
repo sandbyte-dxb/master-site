@@ -18,9 +18,9 @@ export const neatCenter: NeatProductData = {
       { label: "Neat Center" },
     ],
     gallery: [
-      { src: `${IMG}/neat-center-front.webp`, alt: "Neat Center, image 1" },
-      { src: `${IMG}/neat-center-room.webp`, alt: "Neat Center, image 2" },
-      { src: `${IMG}/neat-center-training.webp`, alt: "Neat Center, image 3" },
+      { src: `${IMG}/neat-center-front.webp`, alt: "Neat Center 360° companion for Neat rooms" },
+      { src: `${IMG}/neat-center-room.webp`, alt: "Neat Center 360° companion for Neat rooms, view 2" },
+      { src: `${IMG}/neat-center-training.webp`, alt: "Neat Center 360° companion for Neat rooms, view 3" },
     ],
     tag: "360° companion for Neat rooms",
     heading: "Neat Center\n 360° camera for the middle of the table",

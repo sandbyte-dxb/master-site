@@ -14,10 +14,10 @@ export const wh64Workstation: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "WH64 Workstation" }],
     gallery: [
-      { src: "/assets/images/yealink/headsets/wh64-workstation/gallery-1.webp", alt: "Yealink WH64 Workstation, image 1" },
-      { src: "/assets/images/yealink/headsets/wh64-workstation/gallery-2.webp", alt: "Yealink WH64 Workstation, image 2" },
-      { src: "/assets/images/yealink/headsets/wh64-workstation/gallery-3.webp", alt: "Yealink WH64 Workstation, image 3" },
-      { src: "/assets/images/yealink/headsets/wh64-workstation/gallery-4.webp", alt: "Yealink WH64 Workstation, image 4" },
+      { src: "/assets/images/yealink/headsets/wh64-workstation/gallery-1.webp", alt: "Yealink WH64 Workstation DECT & Bluetooth headset" },
+      { src: "/assets/images/yealink/headsets/wh64-workstation/gallery-2.webp", alt: "Yealink WH64 Workstation DECT & Bluetooth headset, view 2" },
+      { src: "/assets/images/yealink/headsets/wh64-workstation/gallery-3.webp", alt: "Yealink WH64 Workstation DECT & Bluetooth headset, view 3" },
+      { src: "/assets/images/yealink/headsets/wh64-workstation/gallery-4.webp", alt: "Yealink WH64 Workstation DECT & Bluetooth headset, view 4" },
     ],
     tag: "DECT & Bluetooth headset",
     heading: "Yealink WH64 Workstation\n DECT headset with UC workstation",

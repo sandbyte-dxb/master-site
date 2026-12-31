@@ -14,10 +14,10 @@ export const meetingbarA25Zoom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A25" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg", alt: "Yealink MeetingBar A25, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-2.jpg", alt: "Yealink MeetingBar A25, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-3.jpg", alt: "Yealink MeetingBar A25, image 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-4.jpg", alt: "Yealink MeetingBar A25, image 4" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-1.jpg", alt: "Yealink MeetingBar A25 Zoom Rooms appliance" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-2.jpg", alt: "Yealink MeetingBar A25 Zoom Rooms appliance, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-3.jpg", alt: "Yealink MeetingBar A25 Zoom Rooms appliance, view 3" },
+      { src: "/assets/images/yealink/products/yealink-meetingbar-a25/gallery-4.jpg", alt: "Yealink MeetingBar A25 Zoom Rooms appliance, view 4" },
     ],
     tag: "Zoom Rooms appliance",
     heading: "Yealink MeetingBar A25\n for Zoom Rooms",

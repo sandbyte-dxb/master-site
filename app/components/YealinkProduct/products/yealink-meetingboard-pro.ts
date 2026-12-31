@@ -14,10 +14,10 @@ export const meetingboardPro: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBoard Pro" }],
     gallery: [
-      { src: "/assets/images/yealink/meetingboard-pro.png", alt: "Yealink MeetingBoard Pro, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-2.png", alt: "Yealink MeetingBoard Pro, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-3.png", alt: "Yealink MeetingBoard Pro, image 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-4.png", alt: "Yealink MeetingBoard Pro, image 4" },
+      { src: "/assets/images/yealink/meetingboard-pro.png", alt: "Yealink MeetingBoard Pro Interactive display for Teams and Zoom" },
+      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-2.png", alt: "Yealink MeetingBoard Pro Interactive display for Teams and Zoom, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-3.png", alt: "Yealink MeetingBoard Pro Interactive display for Teams and Zoom, view 3" },
+      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-4.png", alt: "Yealink MeetingBoard Pro Interactive display for Teams and Zoom, view 4" },
     ],
     tag: "Interactive display for Teams and Zoom",
     heading: "Yealink MeetingBoard Pro\n all-in-one interactive display",

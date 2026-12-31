@@ -14,8 +14,8 @@ export const sipT88w: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T88W" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t88w/gallery-1.webp", alt: "Yealink SIP-T88W, image 1" },
-      { src: "/assets/images/yealink/ip-phones/sip-t88w/gallery-2.webp", alt: "Yealink SIP-T88W, image 2" },
+      { src: "/assets/images/yealink/ip-phones/sip-t88w/gallery-1.webp", alt: "Yealink SIP-T88W Smart business phone" },
+      { src: "/assets/images/yealink/ip-phones/sip-t88w/gallery-2.webp", alt: "Yealink SIP-T88W Smart business phone, view 2" },
     ],
     tag: "Smart business phone",
     heading: "Yealink SIP-T88W\n Smart business phone",

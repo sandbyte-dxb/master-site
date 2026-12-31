@@ -14,9 +14,9 @@ export const sipT88vPro: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T88V Pro" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-1.webp", alt: "Yealink SIP-T88V Pro, image 1" },
-      { src: "/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-2.webp", alt: "Yealink SIP-T88V Pro, image 2" },
-      { src: "/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-3.webp", alt: "Yealink SIP-T88V Pro, image 3" },
+      { src: "/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-1.webp", alt: "Yealink SIP-T88V Pro Smart video business phone" },
+      { src: "/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-2.webp", alt: "Yealink SIP-T88V Pro Smart video business phone, view 2" },
+      { src: "/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-3.webp", alt: "Yealink SIP-T88V Pro Smart video business phone, view 3" },
     ],
     tag: "Smart video business phone",
     heading: "Yealink SIP-T88V Pro\n Smart video business phone",

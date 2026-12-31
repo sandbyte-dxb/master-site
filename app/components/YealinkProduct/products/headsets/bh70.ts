@@ -14,9 +14,9 @@ export const bh70: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "BH70" }],
     gallery: [
-      { src: "/assets/images/yealink/headsets/bh70/gallery-1.webp", alt: "Yealink BH70, image 1" },
-      { src: "/assets/images/yealink/headsets/bh70/gallery-2.webp", alt: "Yealink BH70, image 2" },
-      { src: "/assets/images/yealink/headsets/bh70/gallery-3.webp", alt: "Yealink BH70, image 3" },
+      { src: "/assets/images/yealink/headsets/bh70/gallery-1.webp", alt: "Yealink BH70 Bluetooth headset" },
+      { src: "/assets/images/yealink/headsets/bh70/gallery-2.webp", alt: "Yealink BH70 Bluetooth headset, view 2" },
+      { src: "/assets/images/yealink/headsets/bh70/gallery-3.webp", alt: "Yealink BH70 Bluetooth headset, view 3" },
     ],
     tag: "Bluetooth headset",
     heading: "Yealink BH70\n Bluetooth headset, mono or dual",

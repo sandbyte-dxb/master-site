@@ -15,11 +15,11 @@ export const mtouchPlus: YealinkProductData = {
   heroData: {
     crumbs: [...consoleCrumbs, { label: "MTouch Plus" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-1.webp", alt: "Yealink MTouch Plus, image 1" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-2.webp", alt: "Yealink MTouch Plus, image 2" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-3.webp", alt: "Yealink MTouch Plus, image 3" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-4.webp", alt: "Yealink MTouch Plus, image 4" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-5.webp", alt: "Yealink MTouch Plus, image 5" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-1.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-2.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems, view 2" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-3.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems, view 3" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-4.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems, view 4" },
+      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-5.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems, view 5" },
     ],
     tag: "Touch panel for MVC systems",
     heading: "Yealink MTouch Plus\n 11.6-inch 1080p touch panel",

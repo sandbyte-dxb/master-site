@@ -15,11 +15,11 @@ export const pa20: YealinkProductData = {
   heroData: {
     crumbs: [...presentationCrumbs, { label: "PA20" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-pa20/gallery-1.webp", alt: "Yealink PA20, image 1" },
-      { src: "/assets/images/yealink/products/yealink-pa20/gallery-2.webp", alt: "Yealink PA20, image 2" },
-      { src: "/assets/images/yealink/products/yealink-pa20/gallery-3.webp", alt: "Yealink PA20, image 3" },
-      { src: "/assets/images/yealink/products/yealink-pa20/gallery-4.webp", alt: "Yealink PA20, image 4" },
-      { src: "/assets/images/yealink/products/yealink-pa20/gallery-5.webp", alt: "Yealink PA20, image 5" },
+      { src: "/assets/images/yealink/products/yealink-pa20/gallery-1.webp", alt: "Yealink PA20 IP BYOD presentation assistant" },
+      { src: "/assets/images/yealink/products/yealink-pa20/gallery-2.webp", alt: "Yealink PA20 IP BYOD presentation assistant, view 2" },
+      { src: "/assets/images/yealink/products/yealink-pa20/gallery-3.webp", alt: "Yealink PA20 IP BYOD presentation assistant, view 3" },
+      { src: "/assets/images/yealink/products/yealink-pa20/gallery-4.webp", alt: "Yealink PA20 IP BYOD presentation assistant, view 4" },
+      { src: "/assets/images/yealink/products/yealink-pa20/gallery-5.webp", alt: "Yealink PA20 IP BYOD presentation assistant, view 5" },
     ],
     tag: "IP BYOD presentation assistant",
     heading: "Yealink PA20\n 4K content sharing IP BYOD device",

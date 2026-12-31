@@ -15,8 +15,8 @@ export const wpp30: YealinkProductData = {
   heroData: {
     crumbs: [...presentationCrumbs, { label: "WPP30" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-wpp30/gallery-1.webp", alt: "Yealink WPP30, image 1" },
-      { src: "/assets/images/yealink/products/yealink-wpp30/gallery-2.webp", alt: "Yealink WPP30, image 2" },
+      { src: "/assets/images/yealink/products/yealink-wpp30/gallery-1.webp", alt: "Yealink WPP30 Wireless presentation pod" },
+      { src: "/assets/images/yealink/products/yealink-wpp30/gallery-2.webp", alt: "Yealink WPP30 Wireless presentation pod, view 2" },
     ],
     tag: "Wireless presentation pod",
     heading: "Yealink WPP30\n 4K wireless presentation pod",

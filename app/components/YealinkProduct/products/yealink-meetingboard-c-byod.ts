@@ -14,9 +14,9 @@ export const meetingboardCByod: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBoard C" }],
     gallery: [
-      { src: "/assets/images/yealink/meetingboard-c-byod.png", alt: "Yealink MeetingBoard C, image 1" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-c-byod/gallery-2.png", alt: "Yealink MeetingBoard C, image 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-c-byod/gallery-3.png", alt: "Yealink MeetingBoard C, image 3" },
+      { src: "/assets/images/yealink/meetingboard-c-byod.png", alt: "Yealink MeetingBoard C BYOM collaboration display" },
+      { src: "/assets/images/yealink/products/yealink-meetingboard-c-byod/gallery-2.png", alt: "Yealink MeetingBoard C BYOM collaboration display, view 2" },
+      { src: "/assets/images/yealink/products/yealink-meetingboard-c-byod/gallery-3.png", alt: "Yealink MeetingBoard C BYOM collaboration display, view 3" },
     ],
     tag: "BYOM collaboration display",
     heading: "Yealink MeetingBoard C\n all-in-one BYOM board",

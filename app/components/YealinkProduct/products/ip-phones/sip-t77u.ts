@@ -14,8 +14,8 @@ export const sipT77u: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T77U" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t77u/gallery-1.webp", alt: "Yealink SIP-T77U, image 1" },
-      { src: "/assets/images/yealink/ip-phones/sip-t77u/gallery-2.webp", alt: "Yealink SIP-T77U, image 2" },
+      { src: "/assets/images/yealink/ip-phones/sip-t77u/gallery-1.webp", alt: "Yealink SIP-T77U T7 series SIP phone" },
+      { src: "/assets/images/yealink/ip-phones/sip-t77u/gallery-2.webp", alt: "Yealink SIP-T77U T7 series SIP phone, view 2" },
     ],
     tag: "T7 series SIP phone",
     heading: "Yealink SIP-T77U\n 7-inch touch SIP phone",

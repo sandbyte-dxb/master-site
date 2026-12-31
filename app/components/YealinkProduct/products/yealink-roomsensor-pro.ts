@@ -17,7 +17,7 @@ export const roomsensorPro: YealinkProductData = {
   phoneListing: { disable: false, order: 40, series: "sensor", features: ["poe"], tag: "PoE", text: "Ceiling sensor with AI people counting and environmental detection.", pills: ["People counting", "PoE"], bestFor: "occupancy data and room analytics" },
   heroData: {
     crumbs: [...roomSchedulingCrumbs, { label: "RoomSensor Pro" }],
-    gallery: [1, 2, 3, 4].map((n) => ({ src: `${IMG}/gallery-${n}.webp`, alt: `Yealink RoomSensor Pro, image ${n}` })),
+    gallery: [1, 2, 3, 4].map((n) => ({ src: `${IMG}/gallery-${n}.webp`, alt: n === 1 ? "Yealink RoomSensor Pro People counting sensor" : `Yealink RoomSensor Pro People counting sensor, view ${n}` })),
     tag: "People counting sensor",
     heading: "Yealink RoomSensor Pro\n AI people counting sensor",
     highlightLast: 4,

@@ -17,10 +17,10 @@ export const cp700: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "CP700" }],
     gallery: [
-      { src: `${IMG}/gallery-1.webp`, alt: "Yealink CP700, image 1" },
-      { src: `${IMG}/gallery-2.webp`, alt: "Yealink CP700, image 2" },
-      { src: `${IMG}/gallery-3.webp`, alt: "Yealink CP700, image 3" },
-      { src: `${IMG}/gallery-4.webp`, alt: "Yealink CP700, image 4" },
+      { src: `${IMG}/gallery-1.webp`, alt: "Yealink CP700 Portable speakerphone" },
+      { src: `${IMG}/gallery-2.webp`, alt: "Yealink CP700 Portable speakerphone, view 2" },
+      { src: `${IMG}/gallery-3.webp`, alt: "Yealink CP700 Portable speakerphone, view 3" },
+      { src: `${IMG}/gallery-4.webp`, alt: "Yealink CP700 Portable speakerphone, view 4" },
     ],
     tag: "Portable speakerphone",
     heading: "Yealink CP700\n Ultra-compact personal speakerphone",

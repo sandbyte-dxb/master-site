@@ -14,9 +14,9 @@ export const uh46: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "UH46" }],
     gallery: [
-      { src: "/assets/images/yealink/headsets/uh46/gallery-1.webp", alt: "Yealink UH46, image 1" },
-      { src: "/assets/images/yealink/headsets/uh46/gallery-2.webp", alt: "Yealink UH46, image 2" },
-      { src: "/assets/images/yealink/headsets/uh46/gallery-3.webp", alt: "Yealink UH46, image 3" },
+      { src: "/assets/images/yealink/headsets/uh46/gallery-1.webp", alt: "Yealink UH46 USB wired headset" },
+      { src: "/assets/images/yealink/headsets/uh46/gallery-2.webp", alt: "Yealink UH46 USB wired headset, view 2" },
+      { src: "/assets/images/yealink/headsets/uh46/gallery-3.webp", alt: "Yealink UH46 USB wired headset, view 3" },
     ],
     tag: "USB wired headset",
     heading: "Yealink UH46\n Three-mic wired USB headset",

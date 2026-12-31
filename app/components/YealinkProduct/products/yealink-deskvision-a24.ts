@@ -14,11 +14,11 @@ export const deskvisionA24: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "DeskVision A24" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24/gallery-1.png", alt: "Yealink DeskVision A24, image 1" },
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24/gallery-2.png", alt: "Yealink DeskVision A24, image 2" },
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24/gallery-3.png", alt: "Yealink DeskVision A24, image 3" },
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24/gallery-4.png", alt: "Yealink DeskVision A24, image 4" },
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24/gallery-5.png", alt: "Yealink DeskVision A24, image 5" },
+      { src: "/assets/images/yealink/products/yealink-deskvision-a24/gallery-1.png", alt: "Yealink DeskVision A24 Teams and Zoom desktop display" },
+      { src: "/assets/images/yealink/products/yealink-deskvision-a24/gallery-2.png", alt: "Yealink DeskVision A24 Teams and Zoom desktop display, view 2" },
+      { src: "/assets/images/yealink/products/yealink-deskvision-a24/gallery-3.png", alt: "Yealink DeskVision A24 Teams and Zoom desktop display, view 3" },
+      { src: "/assets/images/yealink/products/yealink-deskvision-a24/gallery-4.png", alt: "Yealink DeskVision A24 Teams and Zoom desktop display, view 4" },
+      { src: "/assets/images/yealink/products/yealink-deskvision-a24/gallery-5.png", alt: "Yealink DeskVision A24 Teams and Zoom desktop display, view 5" },
     ],
     tag: "Teams and Zoom desktop display",
     heading: "Yealink DeskVision A24\n all-in-one desktop display",

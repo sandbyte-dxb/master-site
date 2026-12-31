@@ -17,7 +17,7 @@ export const roomsensor: YealinkProductData = {
   phoneListing: { disable: false, order: 30, series: "sensor", features: ["battery"], tag: "Bluetooth 5.2", text: "Battery-powered PIR occupancy sensor with temperature, humidity and light detection.", pills: ["4-year battery", "PIR"], bestFor: "automatic check-in and release" },
   heroData: {
     crumbs: [...roomSchedulingCrumbs, { label: "RoomSensor" }],
-    gallery: [1, 2, 3].map((n) => ({ src: `${IMG}/gallery-${n}.webp`, alt: `Yealink RoomSensor, image ${n}` })),
+    gallery: [1, 2, 3].map((n) => ({ src: `${IMG}/gallery-${n}.webp`, alt: n === 1 ? "Yealink RoomSensor Room occupancy sensor" : `Yealink RoomSensor Room occupancy sensor, view ${n}` })),
     tag: "Room occupancy sensor",
     heading: "Yealink RoomSensor\n wireless occupancy sensor",
     highlightLast: 3,
