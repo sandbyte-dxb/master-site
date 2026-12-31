@@ -25,7 +25,23 @@ import {
 // Fortinet partner page: links to every Fortinet category page (firewalls, VM, FortiSwitch, FortiAP, zero trust, endpoint and SASE, management)
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData as FeatureItem} descstyle="max-w-[60ch]" desktopOverlay />
+    <BannerMain
+      bannerData={bannerData as FeatureItem}
+      descstyle="max-w-[60ch]"
+      desktopOverlay
+      // The logo sits on the right of the photo: 768–1279px it is behind the text, so the white fade hides it
+      // completely; from 1280px the fade ends before the red symbol and the FORTINET name (solid/end in % of the banner)
+      overlayFade={[
+        { solid: 90, end: 100 },
+        { from: 1280, solid: 30, end: 46 },
+        { from: 1440, solid: 30, end: 52 },
+        { from: 1715, solid: 25, end: 50 },
+      ]}
+      contentWidthLg="50"
+      contentWidth3xl="50"
+      imageQuality={90}
+      mobileImageHeight={340}
+    />
     <OverviewBento data={whyFortinetData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <FamilyGroups data={rangeData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <BundleCards data={licensingData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />

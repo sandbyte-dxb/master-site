@@ -9,6 +9,22 @@ const img = (file: string) => `/assets/images/security-partners/${file}`;
 export const esetPartnerDubai: SecurityPartnerContent = {
   slug: "eset-partner-dubai",
   heroStyle: "light",
+  // The laptop starts near the middle of the photo: the white fade (solid up to `solid`, clear from `end`, in % of the
+  // banner) stays clear of the ESET PROTECT logo from 1024px and hides it behind the text at 768px. The text column
+  // stays on the white side: 50 from 1024px (55 runs the description over the logo at 1024px), 55 from 1715px (the
+  // heading's second line fits there). Phones show the phone cut 340px tall
+  bannerProps: {
+    overlayFade: [
+      { solid: 66, end: 92 },
+      { from: 1024, solid: 40, end: 60 },
+      { from: 1280, solid: 36, end: 62 },
+      { from: 1715, solid: 40, end: 62 },
+    ],
+    contentWidthLg: "50",
+    contentWidth3xl: "55",
+    mobileImageHeight: 340,
+    imageQuality: 90,
+  },
   bannerData: {
     crumbs: [
       { label: "Cyber Security", href: "/cyber-security-solutions-dubai" },
@@ -18,9 +34,9 @@ export const esetPartnerDubai: SecurityPartnerContent = {
     heading: "ESET partner in Dubai\n for endpoint protection, XDR and MDR",
     highlightLast: 6,
     description: "GS IT is an ESET partner in Dubai, supplying ESET PROTECT licenses across the UAE. We choose the right tier, deploy it to every device from one console and keep it updated and renewed, so protection stays strong without slowing your people down.",
-    backgroundImage: img("eset/eset-hero.webp"),
-    backgroundImageAlt: "ESET endpoint security shield on a laptop with the Dubai skyline behind",
-    mobbanner: img("eset/eset-hero.webp"),
+    backgroundImage: img("eset/eset-hero-v2.jpg"), // 2784×1141, designer export minus its top 6 rows and bottom row
+    backgroundImageAlt: "Person typing on a laptop with ESET PROTECT on the screen",
+    mobbanner: img("eset/eset-hero-v2-mobile.jpg"), // 1300×1133 (390×340 shape), cut at x 1330, y 6, not enlarged: the whole laptop with the logo; also the share image
     buttons: [
       { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
       { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }), hideUrl: true },

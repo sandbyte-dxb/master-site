@@ -15,7 +15,7 @@ const TITLE = "Extron Partner Dubai | AV Switching and Control | GS IT";
 const DESCRIPTION =
   "GS IT is an Extron partner in Dubai. We design, install, program and support Extron switching, control, audio and AV over IP. Talk to an AV engineer.";
 
-// Share image: the mobile banner (extron/extron-partner-dubai-mob-banner.jpeg), with its real size and type and the banner alt.
+// Share image: the mobile banner (extron/extron-hero-v2-mobile.jpg), with its real size and type and the banner alt.
 export async function extronPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(data.bannerData);
   return {
