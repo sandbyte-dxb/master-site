@@ -3,7 +3,7 @@ import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { RangeData } from "@/app/components/common/Sections/ProductFamilies";
 import type { ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
 import type { WhyDataType } from "@/app/components/common/Sections/WhyMetrics";
-import type { CtaDataType } from "@/app/components/common/Sections/BarcoCta";
+import type { FeatureItem as FooterCtaData } from "@/app/components/common/Banner/FooterCta";
 import faq from "./faq.json";
 
 // HP Poly partner page (/poly-partner-dubai), from the HP Poly pages handoff (pages/poly-partner-dubai.html).
@@ -22,9 +22,9 @@ export const bannerData = {
   highlightLast: 5,
   description:
     "GS IT is an HP Poly partner in Dubai. We supply, install and support HP Poly video bars, modular room systems, conference phones and desk phones for businesses across the UAE. We size each room, demo the system in your own space, and order only once you agree.",
-  backgroundImage: `${IMG}/hp-poly-meeting-room-hero.jpeg`,
-  backgroundImageAlt: "HP Poly meeting room with a team on a video call",
-  mobbanner: `${IMG}/mob-hp-poly-meeting-room-hero.jpg`,
+  backgroundImage: `${IMG}/hp-poly-hero-v2.jpg`, // 1856×765, designer export
+  backgroundImageAlt: "Team in a meeting room on a video call, with a Poly video bar under two wall displays",
+  mobbanner: `${IMG}/hp-poly-hero-v2-mobile.jpg`, // 740×645 (390×340 shape), cut around the wall displays, the video bar and the team; also the share image
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -212,16 +212,21 @@ export const faqHeaderData = {
   faqData: faq.faq,
 };
 
-export const ctaData: CtaDataType = {
+// Closing CTA on the common photo CTA (FooterCta), as on /logitech-partner-dubai; the steps show as stacked points
+export const ctaData: FooterCtaData = {
+  backgroundImage: `${IMG}/hp-poly-cta-v2.jpg`, // 1856×765, designer export
+  backgroundImageAlt: "Colleagues at a meeting table with a touch controller, on a video call shown on a wall display",
+  mobbanner: `${IMG}/hp-poly-cta-v2-mobile.jpg`, // 740×645 (390×340 shape), cut around the wall display, the table and the touch controller
   tag: "Get started",
   heading: "Book an HP Poly demo\n in your own meeting room",
   highlightLast: 5,
-  steps: [
+  points: [
     "Tell us how many rooms and desks you need to equip.",
     "We demo the proposed HP Poly system on your Teams or Zoom account.",
     "You get a per-room proposal. Nothing is ordered until you agree.",
   ],
-  button: { text: "Book a demo", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },
+  cta: "Book a demo",
+  ctaHref: CONTACT_URL,
 };
 
 export const footNote = "HP, Poly and the Poly logo are trademarks of HP Inc. Microsoft Teams, Zoom and Google Meet are trademarks of their respective owners.";
