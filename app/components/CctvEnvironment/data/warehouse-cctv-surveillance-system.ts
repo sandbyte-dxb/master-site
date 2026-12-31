@@ -591,6 +591,7 @@ export const data: EnvPageContent = {
         "heading": "CCTV Brands\n We Work With",
         "highlightLast": 3
       },
+      "largerLogos": true,
       "logos": [
         {
           "src": "/assets/images/cctv-solutions/partners/dahua.svg",
