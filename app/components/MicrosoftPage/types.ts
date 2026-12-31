@@ -58,6 +58,7 @@ export interface MicrosoftPageData {
   heroMobileImageFitBg?: string; // opt-in, with heroMobileImageHeight: show the whole phone photo, uncropped; the value is the colour beside it
   heroTabletButtonsNoWrap?: boolean; // opt-in, photo banner: on tablets (768–1279px) button labels stay on one line; a button that doesn't fit moves to the next row
   heroTabletOverlay?: boolean; // opt-in: extra white fade from the left on tablets only (768–1279px), so the copy stays readable over the photo
+  heroImageQuality?: number; // opt-in, photo banner: image quality of the banner photos, e.g. 90 (a value in next.config images.qualities); left off: the BannerMain default
   sections: Section[];
   // showAllOnMobile: opt-in, phones show every question with no "See All" button
   faq: { tag: string; heading: string; highlightLast: number; faqData: { question: string; answer: string; links?: { text: string; href?: string }[] }[]; showAllOnMobile?: boolean };

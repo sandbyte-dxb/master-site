@@ -121,6 +121,8 @@ const MicrosoftPage = ({ data }: { data: MicrosoftPageContent }) => (
         customFade={data.heroNoFade ? "none" : data.heroCustomFade}
         tabletOverlay={data.heroTabletOverlay}
         mobileImageHeight={data.heroMobileImageHeight}
+        // Left off (undefined): BannerMain's default quality, so pages without heroImageQuality are unchanged
+        imageQuality={data.heroImageQuality}
         mobileImageFitBg={data.heroMobileImageFitBg}
         mobileImagePosition={data.heroMobileImagePosition}
         mobileImageRatio={data.heroMobileImageRatio}
