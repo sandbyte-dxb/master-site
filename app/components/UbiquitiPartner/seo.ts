@@ -15,7 +15,7 @@ const TITLE = "Authorized Ubiquiti Partner in Dubai | GS IT";
 const DESCRIPTION =
   "GS IT is an Authorized Ubiquiti Partner in Dubai, supplying and installing UniFi Wi-Fi, switches, gateways, cameras, door access and VoIP across the UAE.";
 
-// Share image: the mobile banner (ubiquiti/mob-ubiquiti-partner-hero.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (ubiquiti/ubiquiti-partner-hero-v3-mobile.jpg), with its real size and type and the banner alt.
 export async function ubiquitiPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(bannerData);
   const images = image ? [image] : undefined;
