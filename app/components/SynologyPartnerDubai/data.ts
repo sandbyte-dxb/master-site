@@ -4,7 +4,7 @@ import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { FeatureGridData } from "@/app/components/CiscoProduct/Sections/FeatureGrid";
 import type { OptionCardsData } from "@/app/components/common/Sections/OptionCards";
 import type { ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
-import type { CtaDataType } from "@/app/components/common/Sections/BarcoCta";
+import type { FeatureItem as FooterCtaData } from "@/app/components/common/Banner/FooterCta";
 import type { ProductRangeData } from "@/app/components/MaxhubPartnerDubai/Sections/ProductRange";
 import type { SoftwareGridData } from "@/app/components/MaxhubPartnerDubai/Sections/SoftwareGrid";
 import { SY_IMG as IMG, SY_STORE } from "@/app/components/SynologyProduct/shared";
@@ -21,9 +21,9 @@ export const bannerData: FeatureItem = {
   heading: "Synology Partner in Dubai\n for Business Storage & Backup",
   highlightLast: 5,
   description: "As an Authorized Synology Partner in Dubai, GS IT designs, supplies and supports Synology storage and data protection systems for organizations across the UAE.",
-  backgroundImage: `${IMG}/synology-rackmount-storage-units.webp`,
-  backgroundImageAlt: "Two Synology RackStation storage units",
-  mobbanner: `${IMG}/mob-synology-hero.webp`,
+  backgroundImage: `${IMG}/synology-hero-v2.jpg`, // 1852×765, designer export with 4px cut from the right edge
+  backgroundImageAlt: "Synology rackmount and desktop storage units on a dark reflective surface",
+  mobbanner: `${IMG}/synology-hero-v2-mobile.jpg`, // 860×750 (390×340 shape), not enlarged; also the share image
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#products", hideUrl: true },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -255,11 +255,16 @@ export const faqHeaderData = {
   ],
 };
 
-export const ctaData: CtaDataType = {
+// Closing CTA on the common photo CTA (FooterCta), as on /logitech-partner-dubai, text on the photo's empty left side;
+// the steps show as stacked points, and the one button stays
+export const ctaData: FooterCtaData = {
+  backgroundImage: `${IMG}/synology-cta-v2.jpg`, // 2784×1148, designer export as is
+  backgroundImageAlt: "Two Synology desktop NAS units, one with two bays and one with four",
+  mobbanner: `${IMG}/synology-cta-v2-mobile.jpg`, // 1200×1046 (390×340 shape), cut around the two units, not enlarged
   tag: "Get started",
   heading: "Find the Right Synology\n System for Your Business",
   highlightLast: 4,
-  image: `${IMG}/synology-rackmount-storage-units-2.jpeg`,
-  steps: ["Share your storage, backup and user requirements with our team.", "Our engineers assess your site and recommend suitable models.", "You receive a written proposal to review and approve."],
-  button: { text: "Book a consultation", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },
+  points: ["Share your storage, backup and user requirements with our team.", "Our engineers assess your site and recommend suitable models.", "You receive a written proposal to review and approve."],
+  cta: "Book a consultation",
+  ctaHref: CONTACT_URL,
 };
