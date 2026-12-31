@@ -15,11 +15,11 @@ export const mvcs60: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MVC S60" }],
     gallery: [
-      { src: "/assets/images/yealink/mvc-s60.png", alt: "Yealink MVC S60 Microsoft Teams Rooms on Windows" },
-      { src: "/assets/images/yealink/products/yealink-mvcs60/gallery-2.png", alt: "Yealink MVC S60 Microsoft Teams Rooms on Windows, view 2" },
-      { src: "/assets/images/yealink/products/yealink-mvcs60/gallery-3.png", alt: "Yealink MVC S60 Microsoft Teams Rooms on Windows, view 3" },
-      { src: "/assets/images/yealink/products/yealink-mvcs60/gallery-4.png", alt: "Yealink MVC S60 Microsoft Teams Rooms on Windows, view 4" },
-      { src: "/assets/images/yealink/products/yealink-mvcs60/gallery-2.png", alt: "Yealink MVC S60 Microsoft Teams Rooms on Windows, view 5" },
+      { src: "/assets/images/yealink/store/yealink-mvcs60/gallery-1.webp", alt: "Yealink MVC S60 Teams Rooms kit with SmartVision 60" },
+      { src: "/assets/images/yealink/store/yealink-mvcs60/gallery-2.webp", alt: "Yealink MVC S60 SmartVision 60 camera" },
+      { src: "/assets/images/yealink/store/yealink-mvcs60/gallery-3-clear.webp", alt: "Yealink MVC S60 SmartVision 60 camera on a meeting table" },
+      { src: "/assets/images/yealink/store/yealink-mvcs60/gallery-4.webp", alt: "Yealink MVC S60 MCore Pro computer" },
+      { src: "/assets/images/yealink/store/yealink-mvc-s50-microsoft-teams-system/gallery-2.webp", alt: "Yealink MVC S60 RoomSensor accessory" },
     ],
     tag: "Microsoft Teams Rooms on Windows",
     heading: "Yealink MVC S60\n Teams Rooms system with a 360° camera",
@@ -48,10 +48,10 @@ export const mvcs60: YealinkProductData = {
     highlightLast: 3,
     subhead: "The SmartVision 60 camera is supplied with an MCore Pro mini-PC, MTouch Plus panel and a RoomSensor for the space.",
     items: [
-      { image: "/assets/images/yealink/products/yealink-mvcs60/box-1.png", title: "SmartVision 60 360-degree all-in-one intelligent camera" },
-      { image: "/assets/images/yealink/products/yealink-mvcs60/box-2.png", title: "MCore Pro mini-PC" },
-      { image: "/assets/images/yealink/products/yealink-mvcs60/box-3.png", title: "MTouch Plus touch panel" },
-      { image: "/assets/images/yealink/products/yealink-mvcs60/box-4.png", title: "RoomSensor for occupancy, temperature and humidity detection" },
+      { image: "/assets/images/yealink/store/yealink-mvcs60/box-1.webp", title: "SmartVision 60 360-degree all-in-one intelligent camera" },
+      { image: "/assets/images/yealink/store/yealink-mvcs40/box-1.webp", title: "MCore Pro mini-PC" },
+      { image: "/assets/images/yealink/store/yealink-mvc-s50-microsoft-teams-system/box-2.webp", title: "MTouch Plus touch panel" },
+      { image: "/assets/images/yealink/store/yealink-mvc-s50-microsoft-teams-system/box-3.webp", title: "RoomSensor for occupancy, temperature and humidity detection" },
     ],
   },
   featuresData: {
@@ -95,8 +95,8 @@ export const mvcs60: YealinkProductData = {
       "The Yealink MVC S60 is a complete Microsoft Teams Rooms system for small to medium meeting rooms, with a 360° camera at the center of the table.",
       "Placement matters with a 360° camera, so GS IT plans the table position and cable route for the SmartVision 60 during the room survey.",
     ],
-    image: "/assets/images/yealink/products/yealink-mvcs60/overview.png",
-    alt: "Yealink MVC S60 in a meeting room",
+    image: "/assets/images/yealink/store/yealink-mvcs60/overview-1.webp",
+    alt: "Yealink MVC S60 conference table with SmartVision 60",
   },
   specsData: {
     tag: "Specifications",
@@ -227,32 +227,32 @@ export const mvcs60: YealinkProductData = {
     items: [
       {
         title: "MeetingBar A50",
-        image: "/assets/images/yealink/meetingbar-a50.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a50.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a50",
       },
       {
         title: "MeetingBar A30",
-        image: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-1.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a30-teams.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a30-teams",
       },
       {
         title: "MeetingBoard Pro",
-        image: "/assets/images/yealink/meetingboard-pro.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingboard-pro.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingboard-pro",
       },
       {
         title: "MVC S50",
-        image: "/assets/images/yealink/mvc-s50.png",
+        image: "/assets/images/yealink/store/cards/yealink-mvc-s50-microsoft-teams-system.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-mvc-s50-microsoft-teams-system",
       },
       {
         title: "MVC S80",
-        image: "/assets/images/yealink/mvc-s80.png",
+        image: "/assets/images/yealink/store/cards/yealink-mvc-s80-microsoft-teams-system.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-mvc-s80-microsoft-teams-system",
       },
       {
         title: "MeetingBar A40",
-        image: "/assets/images/yealink/meetingbar-a40.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a40.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a40",
       },
     ],

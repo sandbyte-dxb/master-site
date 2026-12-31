@@ -14,9 +14,9 @@ export const smartvision80: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "SmartVision 80" }],
     gallery: [
-      { src: "/assets/images/yealink/smartvision-80.png", alt: "Yealink SmartVision 80 Premium intelligent PTZ camera" },
-      { src: "/assets/images/yealink/products/yealink-smartvision-80/gallery-2.png", alt: "Yealink SmartVision 80 Premium intelligent PTZ camera, view 2" },
-      { src: "/assets/images/yealink/products/yealink-smartvision-80/gallery-3.png", alt: "Yealink SmartVision 80 Premium intelligent PTZ camera, view 3" },
+      { src: "/assets/images/yealink/store/yealink-smartvision-80/gallery-1.webp", alt: "Yealink SmartVision 80 PTZ conference camera" },
+      { src: "/assets/images/yealink/store/yealink-smartvision-80/gallery-2.webp", alt: "Yealink SmartVision 80 camera on a dark background" },
+      { src: "/assets/images/yealink/store/yealink-smartvision-80/gallery-3.webp", alt: "Yealink SmartVision 80 rear ports and camera housing" },
     ],
     tag: "Premium intelligent PTZ camera",
     heading: "Yealink SmartVision 80\n premium intelligent PTZ camera",
@@ -44,9 +44,9 @@ export const smartvision80: YealinkProductData = {
     highlightLast: 3,
     subhead: "Inside the box are the camera, its power supply, a mounting kit and the VCR20 remote for manual control.",
     items: [
-      { image: "/assets/images/yealink/products/yealink-smartvision-80/box-1.png", title: "Yealink SmartVision 80" },
-      { image: "/assets/images/yealink/products/yealink-smartvision-80/box-2.png", title: "Power Supply" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a10-2/box-2.png", title: "Mount Kit" },
+      { image: "/assets/images/yealink/store/yealink-mvc-s80-microsoft-teams-system/box-4.webp", title: "Yealink SmartVision 80" },
+      { image: "/assets/images/yealink/store/yealink-smartvision-80/box-2.webp", title: "Power Supply" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a10-2/box-2.webp", title: "Mount Kit" },
       { image: "/assets/images/yealink/products/yealink-smartvision-80/box-4.png", title: "VCR20 Remote Controller" },
     ],
   },
@@ -86,7 +86,7 @@ export const smartvision80: YealinkProductData = {
       "Yealink SmartVision 80 is ideal for large conference rooms and boardrooms, covering the full room with one PTZ and three electronic cameras. With up to 20× optical zoom, AI-powered IntelliFocus and Presenter Tracking, and high-resolution multi-lens video, it keeps participants clearly framed and follows the conversation as it moves around the room. Its flexible installation and adjustable brackets make setup easy, while advanced AI features keep meetings productive and engaging.",
       "GS IT pairs the SmartVision 80 with microphones and speakers sized to the room, then sets up its tracking zones on site.",
     ],
-    image: "/assets/images/yealink/products/yealink-smartvision-80/overview.png",
+    image: "/assets/images/yealink/store/yealink-smartvision-80/overview-1-clear.webp",
     alt: "Yealink SmartVision 80 in a meeting room",
   },
   specsData: {
@@ -214,21 +214,21 @@ export const smartvision80: YealinkProductData = {
     subhead: "Smaller-room cameras and PTZ options to compare, from the UVC85-BYOD and UVC86 to the SmartVision 60.",
     linkLabel: "View product",
     items: [
-      { title: "UVC85-BYOD", image: "/assets/images/yealink/uvc85-byod.png", href: "/store/video-conferencing-devices/yealink/uvc85-byod" },
+      { title: "UVC85-BYOD", image: "/assets/images/yealink/store/cards/uvc85-byod.webp", href: "/store/video-conferencing-devices/yealink/uvc85-byod" },
       { title: "UVC86", image: "/assets/images/yealink/uvc86.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc86" },
       {
         title: "MeetingBoard C",
-        image: "/assets/images/yealink/meetingboard-c-byod.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingboard-c-byod.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingboard-c-byod",
       },
       {
         title: "SmartVision 60",
-        image: "/assets/images/yealink/smartvision-60.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-60.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-60",
       },
       {
         title: "SmartVision 40",
-        image: "/assets/images/yealink/smartvision-40.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-40.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-40",
       },
     ],

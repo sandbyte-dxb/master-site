@@ -14,10 +14,10 @@ export const uvc40E2: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "UVC40 E2" }],
     gallery: [
-      { src: "/assets/images/yealink/uvc40-e2.png", alt: "Yealink UVC40 E2 All-in-one USB video bar" },
-      { src: "/assets/images/yealink/products/yealink-uvc40-e2/gallery-2.png", alt: "Yealink UVC40 E2 All-in-one USB video bar, view 2" },
-      { src: "/assets/images/yealink/products/yealink-uvc40-e2/gallery-3.png", alt: "Yealink UVC40 E2 All-in-one USB video bar, view 3" },
-      { src: "/assets/images/yealink/products/yealink-uvc40-e2/gallery-4.png", alt: "Yealink UVC40 E2 All-in-one USB video bar, view 4" },
+      { src: "/assets/images/yealink/store/yealink-uvc40-e2/gallery-1.webp", alt: "Yealink UVC40 E2 angled view of USB video bar" },
+      { src: "/assets/images/yealink/store/yealink-uvc40-e2/gallery-2-clear.webp", alt: "Yealink UVC40 E2 front camera view" },
+      { src: "/assets/images/yealink/store/yealink-uvc40-e2/gallery-3-clear.webp", alt: "Yealink UVC40 E2 USB video bar mounted on top of a display" },
+      { src: "/assets/images/yealink/store/yealink-uvc40-e2/gallery-4.webp", alt: "Yealink UVC40 E2 connection panel" },
     ],
     tag: "All-in-one USB video bar",
     heading: "Yealink UVC40 E2\n USB video bar for small rooms",
@@ -40,10 +40,10 @@ export const uvc40E2: YealinkProductData = {
     highlightLast: 3,
     subhead: "The bar arrives with a VCR20 remote, power adapter and wall bracket, so it can be mounted and running in one visit.",
     items: [
-      { image: "/assets/images/yealink/products/yealink-uvc40-e2/box-1.png", title: "UVC40 E2 all-in-one USB video bar" },
-      { image: "/assets/images/yealink/products/yealink-uvc40-e2/box-2.png", title: "VCR20 Remote Control" },
-      { image: "/assets/images/yealink/products/yealink-smartvision-60/box-3.png", title: "Power Adapter" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a10-2/box-2.png", title: "Wall Bracket and Accessories" },
+      { image: "/assets/images/yealink/store/yealink-uvc40-e2/box-1.webp", title: "UVC40 E2 all-in-one USB video bar" },
+      { image: "/assets/images/yealink/store/yealink-uvc40-e2/box-2.webp", title: "VCR20 Remote Control" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a10-2/box-3.webp", title: "Power Adapter" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a10-2/box-2.webp", title: "Wall Bracket and Accessories" },
     ],
   },
   featuresData: {
@@ -70,8 +70,8 @@ export const uvc40E2: YealinkProductData = {
       "The Yealink UVC40 E2 is designed for small meeting spaces and huddle rooms, making it ideal for collaborative work, client presentations, and team brainstorming sessions. Its 4K ultra-HD camera with a super-wide 120° field of view ensures every participant is clearly visible, while AI-powered auto-framing and speaker tracking keep the focus on the active speaker. The integrated 8-mic array and speaker deliver clear audio, with optional expansion microphones for longer tables. With plug-and-play USB, it works with Microsoft Teams, Zoom and other platforms, turning small rooms into efficient, professional meeting spaces.",
       "Where a table runs longer than the bar can cover, GS IT can add expansion microphones and tune the audio during installation.",
     ],
-    image: "/assets/images/yealink/products/yealink-uvc40-e2/overview.png",
-    alt: "Yealink UVC40 E2 in a meeting room",
+    image: "/assets/images/yealink/store/yealink-uvc40-e2/overview-1.webp",
+    alt: "Yealink UVC40 E2 meeting room installation",
   },
   specsData: {
     tag: "Specifications",
@@ -266,23 +266,23 @@ export const uvc40E2: YealinkProductData = {
     items: [
       {
         title: "MeetingBar A25-BYOM",
-        image: "/assets/images/yealink/meetingbar-a25.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25-byom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-byom",
       },
-      { title: "UVC34", image: "/assets/images/yealink/uvc34.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc34" },
+      { title: "UVC34", image: "/assets/images/yealink/store/cards/yealink-uvc34.webp", href: "/store/video-conferencing-devices/yealink/yealink-uvc34" },
       {
         title: "SmartVision 40",
-        image: "/assets/images/yealink/smartvision-40.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-40.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-40",
       },
       {
         title: "SmartVision 60",
-        image: "/assets/images/yealink/smartvision-60.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-60.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-60",
       },
       {
         title: "MeetingBoard C",
-        image: "/assets/images/yealink/meetingboard-c-byod.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingboard-c-byod.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingboard-c-byod",
       },
       { title: "UVC86", image: "/assets/images/yealink/uvc86.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc86" },

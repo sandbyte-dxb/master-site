@@ -14,10 +14,10 @@ export const meetingbarA50Zoom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A50" }],
     gallery: [
-      { src: "/assets/images/yealink/meetingbar-a50.png", alt: "Yealink MeetingBar A50 Zoom Rooms appliance" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a50/gallery-2.png", alt: "Yealink MeetingBar A50 Zoom Rooms appliance, view 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a50/gallery-3.png", alt: "Yealink MeetingBar A50 Zoom Rooms appliance, view 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a50/gallery-4.png", alt: "Yealink MeetingBar A50 Zoom Rooms appliance, view 4" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a50/gallery-1.webp", alt: "Yealink MeetingBar A50 Zoom triple-camera video bar" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a50/gallery-2.webp", alt: "Yealink MeetingBar A50 Zoom back panel" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a50-zoom/gallery-3.webp", alt: "Yealink MeetingBar A50 Zoom front view of triple-camera bar" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a50/gallery-4.webp", alt: "Yealink MeetingBar A50 Zoom with optional remote" },
     ],
     tag: "Zoom Rooms appliance",
     heading: "Yealink MeetingBar A50\n for Zoom Rooms",
@@ -41,11 +41,11 @@ export const meetingbarA50Zoom: YealinkProductData = {
     highlightLast: 3,
     subhead: "The MeetingBar A50 package as supplied by GS IT. Optional items depend on the part number ordered.",
     items: [
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a50/box-1.jpg", title: "MeetingBar A50" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a50/box-2.jpg", title: "Power Adapters" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a50/box-3.jpg", title: "Wall Mount and Table Mount" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a50/box-4.jpg", title: "VCR11 Remote (Optional with A50-010)" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a50/box-5.jpg", title: "CTP25 Touch Panel (Optional with A50-031)" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a50/box-1.webp", title: "MeetingBar A50" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a50/box-2.webp", title: "Power Adapters" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a50/box-3.webp", title: "Wall Mount and Table Mount" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a25/box-4.webp", title: "VCR11 Remote (Optional with A50-010)" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a25-zoom/box-5.webp", title: "CTP25 Touch Panel (Optional with A50-031)" },
     ],
   },
   platformData: {
@@ -114,8 +114,8 @@ export const meetingbarA50Zoom: YealinkProductData = {
       "The Yealink MeetingBar A50 is designed for professional video conferencing in medium-to-large meeting rooms. It is ideal for organizations seeking high-quality audio and video, intelligent camera tracking, native Teams and Zoom Rooms support, and flexible BYOD connectivity. With its integrated design and centralized management, the MeetingBar A50 is well suited for modern hybrid work environments.",
       "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
     ],
-    image: "/assets/images/yealink/products/yealink-meetingbar-a50/overview.jpg",
-    alt: "Yealink MeetingBar A50 in a meeting room",
+    image: "/assets/images/yealink/store/yealink-meetingbar-a50-zoom/overview-1.webp",
+    alt: "Yealink MeetingBar A50 Zoom installed in a conference room",
   },
   specsData: {
     tag: "Specifications",
@@ -222,32 +222,32 @@ export const meetingbarA50Zoom: YealinkProductData = {
     items: [
       {
         title: "MeetingBoard Pro",
-        image: "/assets/images/yealink/meetingboard-pro.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingboard-pro-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingboard-pro-zoom",
       },
       {
         title: "MeetingBar A30",
-        image: "/assets/images/yealink/products/yealink-meetingbar-a30-zoom/gallery-1.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a30-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a30-zoom",
       },
       {
         title: "MeetingBar A40",
-        image: "/assets/images/yealink/meetingbar-a40.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a40-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a40-zoom",
       },
       {
         title: "MeetingBar A25",
-        image: "/assets/images/yealink/meetingbar-a25.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-zoom",
       },
       {
         title: "MeetingBar A10",
-        image: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-1.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a10-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a10-zoom",
       },
       {
         title: "DeskVision A24",
-        image: "/assets/images/yealink/deskvision-a24.png",
+        image: "/assets/images/yealink/store/cards/yealink-deskvision-a24-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-deskvision-a24-zoom",
       },
     ],

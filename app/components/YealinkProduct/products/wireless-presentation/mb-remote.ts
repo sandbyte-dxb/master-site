@@ -16,9 +16,9 @@ export const mbRemote: YealinkProductData = {
   heroData: {
     crumbs: [...presentationCrumbs, { label: "MB-Remote" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-mb-remote/gallery-1.webp", alt: "Yealink MB-Remote Presenter remote for MeetingBoard" },
-      { src: "/assets/images/yealink/products/yealink-mb-remote/gallery-2.webp", alt: "Yealink MB-Remote Presenter remote for MeetingBoard, view 2" },
-      { src: "/assets/images/yealink/products/yealink-mb-remote/gallery-3.webp", alt: "Yealink MB-Remote Presenter remote for MeetingBoard, view 3" },
+      { src: "/assets/images/yealink/store/yealink-mb-remote/gallery-1-clear.webp", alt: "Yealink MB-Remote Presenter remote for MeetingBoard" },
+      { src: "/assets/images/yealink/store/yealink-mb-remote/gallery-2-clear.webp", alt: "Yealink MB-Remote Presenter remote for MeetingBoard, view 2" },
+      { src: "/assets/images/yealink/store/yealink-mb-remote/gallery-3-clear.webp", alt: "Yealink MB-Remote Presenter remote for MeetingBoard, view 3" },
     ],
     tag: "Presenter remote for MeetingBoard",
     heading: "Yealink MB-Remote\n Presenter remote for MeetingBoard",
@@ -70,8 +70,8 @@ export const mbRemote: YealinkProductData = {
       "The MB-Remote is the presenter remote for Yealink MeetingBoard and MeetingBoard Pro. It lets the presenter move around the room while turning pages, pointing at content and handling mute, camera and volume. The USB receiver stores inside the remote and connects over a 2.4 GHz private protocol with a range of about 10 m.",
       "GS IT plugs the MB-Remote receiver into the board and shows presenters the air mouse and laser pointer controls.",
     ],
-    image: "/assets/images/yealink/products/yealink-mb-remote/overview.webp",
-    alt: "Yealink MB-Remote",
+    image: "/assets/images/yealink/store/yealink-mb-remote/overview-1.webp",
+    alt: "Yealink MB-Remote presenter remote",
   },
   specsData: {
     tag: "Specifications",
@@ -153,12 +153,12 @@ export const mbRemote: YealinkProductData = {
       },
       {
         title: "WPP30",
-        image: "/assets/images/yealink/products/yealink-wpp30/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-wpp30.webp",
         href: "/store/yealink-wireless-presentation-system/yealink-wpp30",
       },
       {
         title: "RoomCast E2",
-        image: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roomcast-e2.webp",
         href: "/store/yealink-wireless-presentation-system/yealink-roomcast-e2",
       },
     ],

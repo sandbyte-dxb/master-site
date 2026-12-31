@@ -107,6 +107,9 @@ export default function EnquiryTabs({
   // With noDefaultTab and nothing picked yet, the first tab's title and texts stand in
   const current = data.tabs.find((t) => t.value === tab) ?? data.tabs[0];
   const photo = !!data.image || !!data.noImage; // background-photo layout (noImage: same layout on plain white, no photo)
+  // Plain layout, one line between blocks: the steps list has its own bottom line, so the block after it adds no top line
+  const hasSteps = data.steps.length > 0;
+  const ticksRow = !!data.ticksAfterSteps && !!data.ticks?.length; // the ticks row under the steps is shown
   const labelCls = `${LABEL} ${data.paragraphLabels ? "text-paragraph" : "text-[#111]"}`; // field labels (opt-in #525252)
   // A step is plain text, or a title with its text under it
   const stepText = (step: EnquiryTabsData["steps"][number], titleCls = "") =>
@@ -545,9 +548,9 @@ export default function EnquiryTabs({
                 ))}
               </ol>
               )}
-              {data.ticks && data.ticksAfterSteps && (
-                <ul className="mt-1.5 flex list-none flex-wrap gap-x-6 gap-y-2.5 border-t border-[#e3e8f0] p-0 pt-4">
-                  {data.ticks.map((t) => (
+              {ticksRow && (
+                <ul className={`mt-1.5 flex list-none flex-wrap gap-x-6 gap-y-2.5 p-0 ${hasSteps ? "" : "border-t border-[#e3e8f0] pt-4"}`}>
+                  {data.ticks?.map((t) => (
                     <li key={t} className="flex items-center gap-2 text-[15px] text-[#111]">
                       <span className="grid size-[18px] shrink-0 place-items-center rounded-full bg-[#eef5ff] text-primary">
                         <Check aria-hidden="true" strokeWidth={2.6} className="size-3" />
@@ -561,7 +564,7 @@ export default function EnquiryTabs({
               {data.note && (
                 <p
                   className={`mt-1 text-16 text-paragraph ${
-                    data.steps.length > 0 && !(data.ticks && data.ticksAfterSteps) ? "" : "border-t border-[#e3e8f0] pt-4"
+                    hasSteps && !ticksRow ? "" : "border-t border-[#e3e8f0] pt-4"
                   }`}
                 >
                   {data.note}

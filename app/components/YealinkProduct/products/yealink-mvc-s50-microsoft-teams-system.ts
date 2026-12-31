@@ -15,11 +15,11 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MVC S50" }],
     gallery: [
-      { src: "/assets/images/yealink/mvc-s50.png", alt: "Yealink MVC S50 Microsoft Teams Rooms on Windows" },
-      { src: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/gallery-2.png", alt: "Yealink MVC S50 Microsoft Teams Rooms on Windows, view 2" },
-      { src: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/gallery-3.png", alt: "Yealink MVC S50 Microsoft Teams Rooms on Windows, view 3" },
-      { src: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/gallery-4.png", alt: "Yealink MVC S50 Microsoft Teams Rooms on Windows, view 4" },
-      { src: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/gallery-5.png", alt: "Yealink MVC S50 Microsoft Teams Rooms on Windows, view 5" },
+      { src: "/assets/images/yealink/store/yealink-mvc-s50-microsoft-teams-system/gallery-1.webp", alt: "Yealink MVC S50 Teams Rooms kit with MeetingBar A50" },
+      { src: "/assets/images/yealink/store/yealink-mvc-s50-microsoft-teams-system/gallery-2.webp", alt: "Yealink MVC S50 RoomSensor occupancy sensor" },
+      { src: "/assets/images/yealink/store/yealink-mvc-s50-microsoft-teams-system/gallery-3.webp", alt: "Yealink MVC S50 MCore 4 computer" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus-mb/gallery-2.webp", alt: "Yealink MVC S50 MTouch Plus control panel" },
+      { src: "/assets/images/yealink/store/yealink-mvc-s50-microsoft-teams-system/gallery-5.webp", alt: "Yealink MVC S50 MeetingBar A50 video bar" },
     ],
     tag: "Microsoft Teams Rooms on Windows",
     heading: "Yealink MVC S50\n Teams Rooms system for medium to large rooms",
@@ -48,10 +48,10 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
     highlightLast: 3,
     subhead: "Four components arrive together: the MeetingBar A50, an MCore 4 mini-PC, the MTouch Plus panel and a RoomSensor.",
     items: [
-      { image: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/box-1.png", title: "MCore 4" },
-      { image: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/box-2.png", title: "MTouch Plus" },
-      { image: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/box-3.png", title: "RoomSensor" },
-      { image: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/box-4.png", title: "MeetingBar A50" },
+      { image: "/assets/images/yealink/store/yealink-mvc-s50-microsoft-teams-system/box-1.webp", title: "MCore 4" },
+      { image: "/assets/images/yealink/store/yealink-mvc-s50-microsoft-teams-system/box-2.webp", title: "MTouch Plus" },
+      { image: "/assets/images/yealink/store/yealink-mvc-s50-microsoft-teams-system/box-3.webp", title: "RoomSensor" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a50/box-1.webp", title: "MeetingBar A50" },
     ],
   },
   featuresData: {
@@ -94,8 +94,8 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
       "The Yealink MVC S50 is designed for medium to large meeting rooms. It is ideal for boardrooms, strategy discussions, training sessions, and hybrid collaboration environments where professional communication is critical. It delivers a native Microsoft Teams Rooms experience with intelligent triple-camera tracking, 16-mic audio pickup, and content sharing, so remote participants can see and hear everyone in the room. Wired HDMI and USB-C sharing, optional wireless sharing and remote management through Yealink's platform keep day-to-day running simple.",
       "For rooms of 10 to 20 people, GS IT surveys seating and acoustics first, then positions the A50 and MTouch Plus to suit the table.",
     ],
-    image: "/assets/images/yealink/products/yealink-mvc-s50-microsoft-teams-system/overview.jpg",
-    alt: "Yealink MVC S50 in a meeting room",
+    image: "/assets/images/yealink/store/yealink-mvc-s50-microsoft-teams-system/overview-1.webp",
+    alt: "Yealink MVC S50 large meeting room setup",
   },
   specsData: {
     tag: "Specifications",
@@ -271,24 +271,24 @@ export const mvcS50MicrosoftTeamsSystem: YealinkProductData = {
     items: [
       {
         title: "MeetingBar A30",
-        image: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-1.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a30-teams.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a30-teams",
       },
       {
         title: "MeetingBar A40",
-        image: "/assets/images/yealink/meetingbar-a40.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a40.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a40",
       },
-      { title: "MVC S60", image: "/assets/images/yealink/mvc-s60.png", href: "/store/video-conferencing-devices/yealink/yealink-mvcs60" },
-      { title: "MVC S40", image: "/assets/images/yealink/mvc-s40.jpg", href: "/store/video-conferencing-devices/yealink/yealink-mvcs40" },
+      { title: "MVC S60", image: "/assets/images/yealink/store/cards/yealink-mvcs60.webp", href: "/store/video-conferencing-devices/yealink/yealink-mvcs60" },
+      { title: "MVC S40", image: "/assets/images/yealink/store/cards/yealink-mvcs40.webp", href: "/store/video-conferencing-devices/yealink/yealink-mvcs40" },
       {
         title: "MeetingBar A50",
-        image: "/assets/images/yealink/meetingbar-a50.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a50.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a50",
       },
       {
         title: "MeetingBar A25",
-        image: "/assets/images/yealink/meetingbar-a25.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25",
       },
     ],

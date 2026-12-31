@@ -14,9 +14,9 @@ export const meetingboardCByod: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBoard C" }],
     gallery: [
-      { src: "/assets/images/yealink/meetingboard-c-byod.png", alt: "Yealink MeetingBoard C BYOM collaboration display" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-c-byod/gallery-2.png", alt: "Yealink MeetingBoard C BYOM collaboration display, view 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-c-byod/gallery-3.png", alt: "Yealink MeetingBoard C BYOM collaboration display, view 3" },
+      { src: "/assets/images/yealink/store/yealink-meetingboard-c-byod/gallery-1-clear.webp", alt: "Yealink MeetingBoard C BYOM interactive display" },
+      { src: "/assets/images/yealink/store/yealink-meetingboard-c-byod/gallery-2-clear.webp", alt: "Yealink MeetingBoard C BYOM on a floor stand in a lounge" },
+      { src: "/assets/images/yealink/store/yealink-meetingboard-c-byod/gallery-3-clear.webp", alt: "Yealink MeetingBoard C BYOM collaboration display, view 3" },
     ],
     tag: "BYOM collaboration display",
     heading: "Yealink MeetingBoard C\n all-in-one BYOM board",
@@ -39,8 +39,8 @@ export const meetingboardCByod: YealinkProductData = {
     highlightLast: 3,
     subhead: "The board ships with a stylus for on-screen writing. Stands and other optional accessories are listed in the specifications.",
     items: [
-      { image: "/assets/images/yealink/products/yealink-meetingboard-c-byod/box-1.png", title: "MeetingBoard C" },
-      { image: "/assets/images/yealink/products/yealink-meetingboard-c-byod/box-2.png", title: "Stylus pen" },
+      { image: "/assets/images/yealink/store/yealink-meetingboard-c-byod/box-1.webp", title: "MeetingBoard C" },
+      { image: "/assets/images/yealink/store/yealink-meetingboard-c-byod/box-2.webp", title: "Stylus pen" },
     ],
   },
   featuresData: {
@@ -79,8 +79,8 @@ export const meetingboardCByod: YealinkProductData = {
       "The Yealink MeetingBoard C suits small to medium meeting rooms, from huddle spaces and team areas to standard conference rooms. With its wide-angle 50 MP camera, intelligent auto-framing and long-range beamforming microphones, everyone in the room is clearly seen and heard without extra peripherals. Meeting apps from Google Play run on the board itself, and a laptop can connect when someone brings their own meeting. For daily stand-ups, client presentations, brainstorming sessions or hybrid meetings, MeetingBoard C gives teams a simple, quick and clear way to collaborate.",
       "The board can go on a wall mount or a mobile stand; GS IT installs either and sets up the Google Play apps your teams need.",
     ],
-    image: "/assets/images/yealink/products/yealink-meetingboard-c-byod/overview.jpg",
-    alt: "Yealink MeetingBoard C in a meeting room",
+    image: "/assets/images/yealink/store/yealink-meetingboard-c-byod/overview-1.webp",
+    alt: "Yealink MeetingBoard C BYOM installed in a meeting room",
   },
   specsData: {
     tag: "Specifications",
@@ -368,23 +368,23 @@ export const meetingboardCByod: YealinkProductData = {
       { title: "UVC86", image: "/assets/images/yealink/uvc86.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc86" },
       {
         title: "SmartVision 60",
-        image: "/assets/images/yealink/smartvision-60.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-60.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-60",
       },
-      { title: "UVC85-BYOD", image: "/assets/images/yealink/uvc85-byod.png", href: "/store/video-conferencing-devices/yealink/uvc85-byod" },
+      { title: "UVC85-BYOD", image: "/assets/images/yealink/store/cards/uvc85-byod.webp", href: "/store/video-conferencing-devices/yealink/uvc85-byod" },
       {
         title: "SmartVision 40",
-        image: "/assets/images/yealink/smartvision-40.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-40.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-40",
       },
       {
         title: "SmartVision 80",
-        image: "/assets/images/yealink/smartvision-80.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-80.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-80",
       },
       {
         title: "MeetingBar A25-BYOM",
-        image: "/assets/images/yealink/meetingbar-a25.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25-byom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-byom",
       },
     ],

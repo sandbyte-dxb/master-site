@@ -17,7 +17,11 @@ export const roomsensor: YealinkProductData = {
   phoneListing: { disable: false, order: 30, series: "sensor", features: ["battery"], tag: "Bluetooth 5.2", text: "Battery-powered PIR occupancy sensor with temperature, humidity and light detection.", pills: ["4-year battery", "PIR"], bestFor: "automatic check-in and release" },
   heroData: {
     crumbs: [...roomSchedulingCrumbs, { label: "RoomSensor" }],
-    gallery: [1, 2, 3].map((n) => ({ src: `${IMG}/gallery-${n}.webp`, alt: n === 1 ? "Yealink RoomSensor Room occupancy sensor" : `Yealink RoomSensor Room occupancy sensor, view ${n}` })),
+    gallery: [
+      { src: "/assets/images/yealink/store/yealink-roomsensor/gallery-1.webp", alt: "Yealink RoomSensor wireless occupancy sensor" },
+      { src: `${IMG}/gallery-2.webp`, alt: "Yealink RoomSensor Room occupancy sensor, view 2" },
+      { src: "/assets/images/yealink/store/yealink-roomsensor/gallery-3.webp", alt: "Yealink RoomSensor occupancy detector side view" },
+    ],
     tag: "Room occupancy sensor",
     heading: "Yealink RoomSensor\n wireless occupancy sensor",
     highlightLast: 3,
@@ -68,8 +72,8 @@ export const roomsensor: YealinkProductData = {
       "The RoomSensor tells the booking system whether anyone is in the room. Paired with a Yealink RoomPanel, it lets the app check meetings in automatically and release rooms that were booked but not used, so they go back on the schedule.",
       "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
     ],
-    image: `${IMG}/overview.webp`,
-    alt: "Yealink RoomSensor",
+    image: "/assets/images/yealink/store/yealink-roomsensor/overview-1.webp",
+    alt: "Yealink RoomSensor conference room sensor coverage",
   },
   specsData: {
     tag: "Specifications",
@@ -173,17 +177,17 @@ export const roomsensor: YealinkProductData = {
     items: [
       {
         title: "RoomSensor Pro",
-        image: "/assets/images/yealink/products/yealink-roomsensor-pro/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roomsensor-pro.webp",
         href: `${STORE}/yealink-roomsensor-pro`,
       },
       {
         title: "RoomPanel Plus E2",
-        image: "/assets/images/yealink/products/yealink-roompanel-plus-e2/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roompanel-plus-e2.webp",
         href: `${STORE}/yealink-roompanel-plus-e2`,
       },
       {
         title: "RoomPanel E2",
-        image: "/assets/images/yealink/products/yealink-roompanel-e2/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roompanel-e2.webp",
         href: `${STORE}/yealink-roompanel-e2`,
       },
     ],

@@ -17,7 +17,12 @@ export const roompanelPlusE2: YealinkProductData = {
   phoneListing: { disable: false, order: 20, series: "panel", features: ["poe", "gateway"], tag: "Android 13", text: "10.1-inch booking panel with LED bars, NFC/RFID, mullion mounting and a built-in sensor gateway.", pills: ["10.1-inch", "Gateway"], bestFor: "large rooms and glass walls" },
   heroData: {
     crumbs: [...roomSchedulingCrumbs, { label: "RoomPanel Plus E2" }],
-    gallery: [1, 2, 3, 4].map((n) => ({ src: `${IMG}/gallery-${n}.webp`, alt: n === 1 ? "Yealink RoomPanel Plus E2 Room booking panel" : `Yealink RoomPanel Plus E2 Room booking panel, view ${n}` })),
+    gallery: [
+      { src: "/assets/images/yealink/store/yealink-roompanel-plus-e2/gallery-1.webp", alt: "Yealink RoomPanel Plus E2 10.1-inch room booking panel" },
+      { src: `${IMG}/gallery-2.webp`, alt: "Yealink RoomPanel Plus E2 Room booking panel, view 2" },
+      { src: "/assets/images/yealink/store/yealink-roompanel-plus-e2/gallery-3.webp", alt: "Yealink RoomPanel Plus E2 panel mounted on a wall" },
+      { src: `${IMG}/gallery-4.webp`, alt: "Yealink RoomPanel Plus E2 Room booking panel, view 4" },
+    ],
     tag: "Room booking panel",
     heading: "Yealink RoomPanel Plus E2\n 10.1-inch meeting room booking panel",
     highlightLast: 5,
@@ -68,8 +73,8 @@ export const roompanelPlusE2: YealinkProductData = {
       "The RoomPanel Plus E2 is the larger Yealink booking panel. Its 10.1-inch screen is easier to read from a distance, and it acts as a gateway for Yealink room sensors, so the room can be checked in or released automatically based on who is actually there.",
       "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
     ],
-    image: `${IMG}/overview.webp`,
-    alt: "Yealink RoomPanel Plus E2",
+    image: "/assets/images/yealink/store/yealink-roompanel-plus-e2/overview-1.webp",
+    alt: "Yealink RoomPanel Plus E2 booking panel outside a meeting room",
   },
   specsData: {
     tag: "Specifications",
@@ -182,17 +187,17 @@ export const roompanelPlusE2: YealinkProductData = {
     items: [
       {
         title: "RoomSensor",
-        image: "/assets/images/yealink/products/yealink-roomsensor/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roomsensor.webp",
         href: `${STORE}/yealink-roomsensor`,
       },
       {
         title: "RoomPanel E2",
-        image: "/assets/images/yealink/products/yealink-roompanel-e2/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roompanel-e2.webp",
         href: `${STORE}/yealink-roompanel-e2`,
       },
       {
         title: "RoomSensor Pro",
-        image: "/assets/images/yealink/products/yealink-roomsensor-pro/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roomsensor-pro.webp",
         href: `${STORE}/yealink-roomsensor-pro`,
       },
     ],

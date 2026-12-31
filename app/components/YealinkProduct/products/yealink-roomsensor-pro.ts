@@ -17,7 +17,12 @@ export const roomsensorPro: YealinkProductData = {
   phoneListing: { disable: false, order: 40, series: "sensor", features: ["poe"], tag: "PoE", text: "Ceiling sensor with AI people counting and environmental detection.", pills: ["People counting", "PoE"], bestFor: "occupancy data and room analytics" },
   heroData: {
     crumbs: [...roomSchedulingCrumbs, { label: "RoomSensor Pro" }],
-    gallery: [1, 2, 3, 4].map((n) => ({ src: `${IMG}/gallery-${n}.webp`, alt: n === 1 ? "Yealink RoomSensor Pro People counting sensor" : `Yealink RoomSensor Pro People counting sensor, view ${n}` })),
+    gallery: [
+      { src: "/assets/images/yealink/store/yealink-roomsensor-pro/gallery-1.webp", alt: "Yealink RoomSensor Pro people counting sensor" },
+      { src: "/assets/images/yealink/store/yealink-roomsensor-pro/gallery-2.webp", alt: "Yealink RoomSensor Pro upper housing and black sensing face" },
+      { src: "/assets/images/yealink/store/yealink-roomsensor-pro/gallery-3.webp", alt: "Yealink RoomSensor Pro side view of the white housing" },
+      { src: `${IMG}/gallery-4.webp`, alt: "Yealink RoomSensor Pro People counting sensor, view 4" },
+    ],
     tag: "People counting sensor",
     heading: "Yealink RoomSensor Pro\n AI people counting sensor",
     highlightLast: 4,
@@ -64,8 +69,8 @@ export const roomsensorPro: YealinkProductData = {
       "The RoomSensor Pro counts the people in a room rather than just detecting movement. That gives facilities teams real occupancy data, and lets booking systems release rooms that are empty or flag rooms that are too small for the people using them.",
       "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
     ],
-    image: `${IMG}/overview.webp`,
-    alt: "Yealink RoomSensor Pro",
+    image: "/assets/images/yealink/store/yealink-roomsensor-pro/overview-1.webp",
+    alt: "Yealink RoomSensor Pro ceiling-mounted sensor in a meeting room",
   },
   specsData: {
     tag: "Specifications",
@@ -163,17 +168,17 @@ export const roomsensorPro: YealinkProductData = {
     items: [
       {
         title: "RoomSensor",
-        image: "/assets/images/yealink/products/yealink-roomsensor/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roomsensor.webp",
         href: `${STORE}/yealink-roomsensor`,
       },
       {
         title: "RoomPanel Plus E2",
-        image: "/assets/images/yealink/products/yealink-roompanel-plus-e2/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roompanel-plus-e2.webp",
         href: `${STORE}/yealink-roompanel-plus-e2`,
       },
       {
         title: "RoomPanel E2",
-        image: "/assets/images/yealink/products/yealink-roompanel-e2/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roompanel-e2.webp",
         href: `${STORE}/yealink-roompanel-e2`,
       },
     ],

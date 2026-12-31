@@ -14,9 +14,9 @@ export const smartvision40: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "SmartVision 40" }],
     gallery: [
-      { src: "/assets/images/yealink/smartvision-40.png", alt: "Yealink SmartVision 40 Intelligent all-in-one camera" },
-      { src: "/assets/images/yealink/products/yealink-smartvision-40/gallery-2.png", alt: "Yealink SmartVision 40 Intelligent all-in-one camera, view 2" },
-      { src: "/assets/images/yealink/products/yealink-smartvision-40/gallery-3.png", alt: "Yealink SmartVision 40 Intelligent all-in-one camera, view 3" },
+      { src: "/assets/images/yealink/store/yealink-smartvision-40/gallery-1.webp", alt: "Yealink SmartVision 40 dual-camera video bar" },
+      { src: "/assets/images/yealink/store/yealink-smartvision-40/gallery-2.webp", alt: "Yealink SmartVision 40 front view of camera bar" },
+      { src: "/assets/images/yealink/store/yealink-smartvision-40/gallery-3.webp", alt: "Yealink SmartVision 40 rear panel ports" },
     ],
     tag: "Intelligent all-in-one camera",
     heading: "Yealink SmartVision 40\n all-in-one AI camera bar",
@@ -43,8 +43,8 @@ export const smartvision40: YealinkProductData = {
     highlightLast: 3,
     subhead: "An ADA-compliant wall mount is included with the camera; the room PC and touch console are not part of this box.",
     items: [
-      { image: "/assets/images/yealink/products/yealink-smartvision-40/box-1.png", title: "SmartVision 40" },
-      { image: "/assets/images/yealink/products/yealink-smartvision-40/box-2.png", title: "Wall mount (ADA standard)" },
+      { image: "/assets/images/yealink/store/yealink-smartvision-40/box-1.webp", title: "SmartVision 40" },
+      { image: "/assets/images/yealink/store/yealink-smartvision-40/box-2.webp", title: "Wall mount (ADA standard)" },
     ],
   },
   featuresData: {
@@ -95,8 +95,8 @@ export const smartvision40: YealinkProductData = {
       "The Yealink SmartVision 40 is designed for small to medium meeting rooms, huddle spaces and collaborative work areas. Its dual 48 MP cameras and 6-meter voice pickup make it a good fit for hybrid meetings that need intelligent framing and reliable sound. It supports flexible room layouts, takes up to two expansion microphones for longer tables, and keeps all participants clearly visible and heard throughout the meeting. This makes SmartVision 40 a reliable choice for workplaces that want simple deployment with IntelliFocus close-ups, Video Fence and other AI framing features.",
       "Ordered as part of the MVC S40 or on its own, the SmartVision 40 is mounted, cabled and tested by GS IT engineers.",
     ],
-    image: "/assets/images/yealink/products/yealink-smartvision-40/overview.png",
-    alt: "Yealink SmartVision 40 in a meeting room",
+    image: "/assets/images/yealink/store/yealink-smartvision-40/overview-1.webp",
+    alt: "Yealink SmartVision 40 meeting room installation",
   },
   specsData: {
     tag: "Specifications",
@@ -238,22 +238,22 @@ export const smartvision40: YealinkProductData = {
     items: [
       {
         title: "SmartVision 60",
-        image: "/assets/images/yealink/smartvision-60.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-60.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-60",
       },
       {
         title: "MeetingBar A25-BYOM",
-        image: "/assets/images/yealink/meetingbar-a25.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25-byom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-byom",
       },
       {
         title: "MeetingBoard C",
-        image: "/assets/images/yealink/meetingboard-c-byod.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingboard-c-byod.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingboard-c-byod",
       },
-      { title: "UVC40 E2", image: "/assets/images/yealink/uvc40-e2.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc40-e2" },
+      { title: "UVC40 E2", image: "/assets/images/yealink/store/cards/yealink-uvc40-e2.webp", href: "/store/video-conferencing-devices/yealink/yealink-uvc40-e2" },
       { title: "UVC86", image: "/assets/images/yealink/uvc86.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc86" },
-      { title: "UVC34", image: "/assets/images/yealink/uvc34.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc34" },
+      { title: "UVC34", image: "/assets/images/yealink/store/cards/yealink-uvc34.webp", href: "/store/video-conferencing-devices/yealink/yealink-uvc34" },
     ],
   },
   enquiry: { text: "Want to see the SmartVision 40 with your Teams Rooms setup? Share your details for pricing, availability and a demo." },
