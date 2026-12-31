@@ -14,12 +14,10 @@ const URL = canonicalUrl(PATH);
 const TITLE = "Huawei Partner in Dubai | Huawei Authorized Dealer | GS IT";
 const DESCRIPTION =
   "GS IT is a Huawei partner in Dubai for campus networking, Wi-Fi 7, OceanStor storage, IdeaHub boards and eKit, with design, deployment and support.";
-// The page keeps its own OG file as the share image, instead of the mobile banner
-const OG_FILE = "/assets/images/huawei/og/og-huawei-partner-dubai.jpg";
 
-// Share image: the 1200 x 630 social card (huawei/og/og-huawei-partner-dubai.jpg), with its real size and type and the banner alt.
+// Share image: the mobile banner (huawei/partner/huawei-hero-v2-mobile.jpg), with its real size and type and the banner alt.
 export async function huaweiPartnerMetadata(): Promise<Metadata> {
-  const image = await bannerShareImage({ mobbanner: OG_FILE, backgroundImageAlt: bannerData.backgroundImageAlt });
+  const image = await bannerShareImage(bannerData);
   const images = image ? [image] : undefined;
   return {
     title: TITLE,

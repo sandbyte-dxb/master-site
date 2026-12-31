@@ -15,7 +15,7 @@ const TITLE = "JBL Partner Dubai | JBL Professional Sound Systems | GS IT";
 const DESCRIPTION =
   "GS IT is a JBL partner in Dubai. We design, install and support JBL Professional sound systems for hotels, offices, retail and venues across the UAE.";
 
-// Share image: the mobile banner (jbl/mob-jbl-partner-banner.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (jbl/jbl-hero-v2-mobile.jpg), with its real size and type and the banner alt.
 export async function jblPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(bannerData);
   const images = image ? [image] : undefined;

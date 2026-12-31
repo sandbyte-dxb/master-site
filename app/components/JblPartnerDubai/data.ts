@@ -5,7 +5,7 @@ import type { CategoryGroupsData } from "@/app/components/common/Sections/Catego
 import type { ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
 import type { FeatureDataType } from "@/app/components/common/Sections/FeatureCards";
 import type { WhyDataType } from "@/app/components/common/Sections/WhyMetrics";
-import type { DarkCtaData } from "@/app/components/common/Sections/DarkCta";
+import type { FeatureItem as FooterCtaData } from "@/app/components/common/Banner/FooterCta";
 
 // JBL partner page (/jbl-partner-dubai), from the JBL handoff (a21-jbl-partner-dubai/index.html).
 // Same layout as the QSC partner page, with "Spaces we equip" in place of the characteristics grid.
@@ -20,9 +20,9 @@ export const bannerData: FeatureItem = {
   highlightLast: 5,
   description:
     "GS IT is a JBL partner in Dubai for hotels, offices, retail, schools, halls and sports venues. Our AV engineers design, install, program and support JBL Professional sound systems across the UAE, with clear speech and even coverage in every space, and one team stays accountable after go-live.",
-  backgroundImage: `${IMG}/jbl-partner-banner.webp`,
-  backgroundImageAlt: "JBL Professional loudspeakers and line array for commercial venues",
-  mobbanner: `${IMG}/mob-jbl-partner-banner.webp`,
+  backgroundImage: `${IMG}/jbl-hero-v2.jpg`, // 1851×740, light strip at the bottom trimmed
+  backgroundImageAlt: "JBL Professional loudspeakers, line array and amplifiers against a light wall",
+  mobbanner: `${IMG}/jbl-hero-v2-mobile.jpg`, // 849×740 (390×340 shape), cut around the speakers and the line array; also the share image
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -271,20 +271,27 @@ export const faqHeaderData = {
   ],
 };
 
-export const ctaData: DarkCtaData = {
+// Closing CTA on the common photo CTA (FooterCta), as on /extron-partner-dubai; the steps show as stacked points
+export const ctaData: FooterCtaData = {
+  backgroundImage: `${IMG}/jbl-cta-v2.jpg`, // 1856×765, designer export
+  backgroundImageAlt: "Three black JBL speakers in a row against a light wall",
+  mobbanner: `${IMG}/jbl-cta-v2-mobile.jpg`, // 878×765 (390×340 shape), cut around the three speakers
   tag: "Get started",
   heading: "Plan your JBL sound system\n with an AV engineer",
   highlightLast: 4,
-  steps: [
+  points: [
     "Send us floor plans or a short note on each area.",
     "We survey the site and design the system per zone, with drawings on request.",
     "You get a clear proposal. Work starts only when you agree.",
   ],
-  backgroundImage: `${IMG}/jbl-auditorium-stage.webp`,
-  imageAlt: "Auditorium with tiered seating, a stage lighting rig and a projection screen",
-  button: { text: "Talk to an AV engineer", href: CONTACT_URL },
-  phone: { label: "Call us", text: contactData.phone, href: contactData.phoneHref },
-  email: { label: "Email us", text: contactData.email, href: contactData.emailHref },
+  cta: "Talk to an AV engineer",
+  ctaHref: CONTACT_URL,
+  secondaryCta: contactData.phone,
+  secondaryCtaHref: contactData.phoneHref,
+  secondaryIcon: "Phone",
+  tertiaryCta: contactData.email,
+  tertiaryCtaHref: contactData.emailHref,
+  tertiaryIcon: "Mail",
 };
 
 export const footNote =

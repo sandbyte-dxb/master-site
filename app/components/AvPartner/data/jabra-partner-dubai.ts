@@ -3,7 +3,7 @@ import type { AvPartnerContent } from "../types";
 import { ctaPhone, ctaEmail } from "../shared";
 
 const IMG = "/assets/images/jabra";
-const HERO_ALT = "Jabra speakerphone on a tray beside a laptop showing a video call";
+const HERO_ALT = "Jabra speakerphone on a tray next to a laptop in a video call";
 
 // Generated from the Jabra / Extron / AVer partner pages handoff: pages/jabra-partner-dubai.html
 // Visible content only: head tags and schema are in ../seo/jabra-partner-dubai.seo.ts
@@ -12,14 +12,24 @@ export const jabraPartner: AvPartnerContent = {
   bannerOverlay: true,
   bannerLight: true, // light hero: dark text on a white fade over the bright photo
   bannerMobileImageHeight: 340, // phones: banner photo 340px tall
+  bannerContentWidthLg: "50", // from 1024px: narrower text column, so the copy stays clear of the laptop call and the speakerphone
+  bannerImageQuality: 90,
+  // White fade over the photo (% of the banner width): solid white up to `solid`, clear from `end`.
+  // From 1280px it ends before the speakerphone and the two people on the right of the laptop screen.
+  bannerOverlayFade: [
+    { solid: 62, end: 88 },
+    { from: 1024, solid: 46, end: 66 },
+    { from: 1280, solid: 40, end: 60 },
+    { from: 1715, solid: 34, end: 58 },
+  ],
   bannerData: {
     tag: "Jabra partner in Dubai",
     heading: "Jabra partner in Dubai\n for PanaCast meeting rooms",
     highlightLast: 4,
     description: "GS IT is a Jabra partner in Dubai. We supply, install and support Jabra PanaCast video bars, so every meeting room in your UAE offices, from a two-person huddle space to a large boardroom, starts on time and keeps everyone in view.",
-    backgroundImage: `${IMG}/jabra-hero-v2.webp`, // 3712×1530
+    backgroundImage: `${IMG}/jabra-hero-v3.jpg`, // 3712×1530, Figma 2x export
     backgroundImageAlt: HERO_ALT,
-    mobbanner: `${IMG}/jabra-hero-mobile.jpg`, // 1000×950, cut around the laptop call and the speakerphone
+    mobbanner: `${IMG}/jabra-hero-v3-mobile.jpg`, // 1698×1480 (390×340 shape), cut around the laptop call and the speakerphone; also the share image
     buttons: [
       { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
       { text: "Talk to an AV engineer", icon: "", bgButton: "bg-white", dark: false, href: "#start", hideUrl: true },
@@ -285,10 +295,14 @@ export const jabraPartner: AvPartnerContent = {
   // Closing CTA on the common photo CTA (FooterCta), same content as the dark CTA it replaces
   footerCta: {
     mobileImageHeight: 340, // phones: CTA photo 340px tall
+    lightOverlay: true, // from 1280px: shorter white fade, so the video bar and the table stay clear
+    tabletOverlay: true, // 768–1279px: the white fade reaches further right, so the heading and points stay readable over the photo
+    hideMobileFade: true, // phones: no white fade at the photo's bottom, so the puck and the touch controller stay clear
+    imageQuality: 90,
     data: {
-      backgroundImage: `${IMG}/jabra-cta.webp`, // 3712×1490, white and dark strip at the bottom trimmed
+      backgroundImage: `${IMG}/jabra-cta-v2.jpg`, // 3712×1480, Figma 2x export, dark and white strip at the bottom trimmed
       backgroundImageAlt: "Meeting room with a Jabra video bar under two wall displays and a touch controller on the table",
-      mobbanner: `${IMG}/jabra-cta-mobile.jpg`, // 1000×950, cut around the video bar, table and touch controller
+      mobbanner: `${IMG}/jabra-cta-v2-mobile.jpg`, // 1698×1480 (390×340 shape), cut around the video bar, table and touch controller
       tag: "Get started",
       heading: "Plan your Jabra meeting rooms\n with an AV engineer",
       highlightLast: 4,

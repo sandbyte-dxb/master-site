@@ -18,9 +18,9 @@ export const bannerData = {
   heading: "Huawei Partner in Dubai\n for networks, storage and smart meeting rooms",
   highlightLast: 7,
   description: "GS IT supplies, deploys and supports Huawei enterprise technology across the UAE: campus switching and Wi-Fi 7, OceanStor data storage, IdeaHub collaboration boards and the eKit range for smaller offices. One team sizes it, installs it and stays accountable after go-live.",
-  backgroundImage: "/assets/images/huawei/partner-hero-wide.webp",
-  backgroundImageAlt: "Huawei switches, access points, storage and IdeaHub display from a Huawei partner in Dubai",
-  mobbanner: "/assets/images/huawei/mob-partner-hero.webp",
+  backgroundImage: `${IMG}/huawei-hero-v2.jpg`, // 1856×765, the designer export as is
+  backgroundImageAlt: "Huawei logo in red and black on a white wall with a line drawing of buildings",
+  mobbanner: `${IMG}/huawei-hero-v2-mobile.jpg`, // 878×765 (390×340 shape), cut around the full Huawei logo; also the share image
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { ...outline("Get a quote", enq("quote", { src: "Hero: Get a quote" })), hideUrl: true },
