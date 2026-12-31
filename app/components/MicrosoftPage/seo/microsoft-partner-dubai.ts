@@ -19,7 +19,7 @@ export const pageSeo: MicrosoftPageSeo = {
     ogTitle: "GS IT: Your Microsoft Partner in Dubai",
     ogDescription: "Microsoft 365, security and Azure licensing, migration and support for UAE businesses, from one accountable GS IT team.",
     // Share image: app/(user)/microsoft-partner-dubai/page.tsx takes it from the banner (mobile banner, real size and type, banner alt)
-    image: "/assets/images/microsoft/microsoft-partner-dubai-mob-banner.jpg",
+    image: "/assets/images/microsoft/microsoft-partner-dubai-mob-banner-v2.jpg",
   },
   // Schema from the SEO handoff, each block printed as its own script by app/(user)/microsoft-partner-dubai/page.tsx.
   jsonLd: [
