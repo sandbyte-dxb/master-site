@@ -27,8 +27,6 @@ export const replacingPbxWithMicrosoftTeamsSbcIntegrationDubai: BlogPostContent 
     "alt": "Person with a headset using Microsoft Teams Phone on a desktop monitor with the Dubai skyline behind"
   },
   "dek": "A comparison of Teams Phone with Direct Routing, a hosted private branch exchange (PBX) and your current phone system, with a migration plan that keeps your numbers and calls running.",
-  "date": "2026-12-29",
-  "readTime": "3 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

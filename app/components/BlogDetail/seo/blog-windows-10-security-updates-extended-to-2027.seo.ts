@@ -9,7 +9,7 @@ export const blogWindows10SecurityUpdatesExtendedTo2027Seo: BlogPostSeo = {
   "path": "/blogs/blog-windows-10-security-updates-extended-to-2027",
   "headline": "Windows 10 End of Support: What Businesses Need to Do in 2027",
   "schemaDescription": "Windows 10 support ended on October 14, 2025. Free consumer updates to 2027 do not cover businesses. Compare commercial ESU costs and plan a Windows 11 upgrade.",
-  "datePublished": "2026-12-11",
+  "datePublished": "2026-10-15",
   "dateModified": "2026-12-29",
   "articleSection": "Cloud & AI"
 };

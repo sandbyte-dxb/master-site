@@ -27,8 +27,6 @@ export const siraPreventiveSystemsManualChanges2025Dubai: BlogPostContent = {
     "alt": "SIRA Preventive Systems Manual 2025 title graphic over a warehouse with racking and a SIRA seal"
   },
   "dek": "A dated summary of the manual approved by Administrative Resolution No. 13 of 2025, which premises it affects and what owners of existing systems should check.",
-  "date": "2026-12-29",
-  "readTime": "4 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

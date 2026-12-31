@@ -5,8 +5,9 @@ import SectionTag from "@/app/components/common/SectionTag";
 import { keepCaseWords } from "@/app/components/common/KeepCase";
 import { formatArticleDate } from "@/app/components/Blog/data";
 import { getPost } from "./posts";
+import { readTime } from "./readTime";
 import Toc from "./Toc";
-import type { BlogPostContent } from "./types";
+import type { BlogPost } from "./types";
 import styles from "./BlogDetail.module.css";
 
 const ARROW = "/assets/images/icons/fullarrow.svg";
@@ -21,7 +22,7 @@ const Html = ({ html, className, as: Tag = "div" }: { html: string; className?: 
 
 // Blog article page (blog handoff design): photo, lead with the short answer and key takeaways, the article and FAQ,
 // a sticky sidebar (contents and the related service), a blue CTA, then three related posts.
-export default function BlogDetail({ post }: { post: BlogPostContent }) {
+export default function BlogDetail({ post }: { post: BlogPost }) {
   const related = post.keepReading.map((s) => getPost(s)).filter((p) => !!p);
 
   return (
@@ -47,10 +48,10 @@ export default function BlogDetail({ post }: { post: BlogPostContent }) {
               <p className={styles.dek}>{post.dek}</p>
               <div className={styles.meta}>
                 <span>
-                  Reviewed <b><time dateTime={post.date}>{longDate(post.date)}</time></b>
+                  Published <b><time dateTime={post.seo.datePublished}>{longDate(post.seo.datePublished)}</time></b>
                 </span>
                 <span>
-                  <b>{post.readTime}</b> read
+                  <b>{readTime(post)}</b> read
                 </span>
                 <span>
                   Written by <b>{post.author}</b>

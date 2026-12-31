@@ -27,8 +27,6 @@ export const p5KeyQuestionsToAskAnItCompanyInDubai: BlogPostContent = {
     "alt": "Two colleagues reviewing details on tablets in an office"
   },
   "dek": "A weighted scorecard and the questions that show how each provider will manage your IT.",
-  "date": "2026-12-11",
-  "readTime": "3 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

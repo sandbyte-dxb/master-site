@@ -27,8 +27,6 @@ export const aiInVideoConferencing2027: BlogPostContent = {
     "alt": "Team in a meeting room on a video call with AI meeting notes on the wall display"
   },
   "dek": "Intelligent cameras, speaker recognition, AI notes and live translation: which features fix real meeting problems, the room setup each one needs and what to check before you switch them on.",
-  "date": "2026-12-11",
-  "readTime": "5 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

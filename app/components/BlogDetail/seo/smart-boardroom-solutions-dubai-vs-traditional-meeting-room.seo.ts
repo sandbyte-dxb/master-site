@@ -9,7 +9,7 @@ export const smartBoardroomSolutionsDubaiVsTraditionalMeetingRoomSeo: BlogPostSe
   "path": "/blogs/smart-boardroom-solutions-dubai-vs-traditional-meeting-room",
   "headline": "Smart Boardroom vs Traditional Meeting Room: When Is the Upgrade Worth It?",
   "schemaDescription": "When a boardroom upgrade pays off: failure modes of traditional rooms, what a smart boardroom needs, lifecycle costs and an illustrative scenario with visible assumptions.",
-  "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
   "articleSection": "Audio Visual"
 };

@@ -9,7 +9,7 @@ export const siraCctvApprovalRejectedDubaiSeo: BlogPostSeo = {
   "path": "/blogs/sira-cctv-approval-rejected-dubai",
   "headline": "What to Do After SIRA CCTV Approval Is Rejected",
   "schemaDescription": "Why SIRA rejects CCTV systems in Dubai and a step-by-step correction and reinspection workflow: coverage, equipment, recording, network, drawings and installer licensing.",
-  "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
   "articleSection": "ELV & Surveillance"
 };

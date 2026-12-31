@@ -9,7 +9,7 @@ export const whyMigrateToMicrosoft365Seo: BlogPostSeo = {
   "path": "/blogs/why-migrate-to-microsoft-365",
   "headline": "Microsoft 365 Migration Planning Guide",
   "schemaDescription": "Plan a Microsoft 365 migration step by step: discovery, licensing, mailbox and file migration, pilot, cutover, rollback and post-migration support.",
-  "datePublished": "2026-12-11",
+  "datePublished": "2026-11-13",
   "dateModified": "2026-12-29",
   "articleSection": "Cloud & AI"
 };

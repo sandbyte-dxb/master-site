@@ -27,8 +27,6 @@ export const newOfficeItSetupChecklist: BlogPostContent = {
     "height": 326
   },
   "dek": "A phased checklist showing what must be ready before your Dubai office opens, who owns each item and which dependencies affect the timeline.",
-  "date": "2026-12-11",
-  "readTime": "5 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",
