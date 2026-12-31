@@ -1,3 +1,5 @@
+import type { ComponentProps } from "react";
+import type BannerMain from "@/app/components/common/Banner/BannerMain";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { FamilyGroupsData } from "@/app/components/common/Sections/FamilyGroups";
@@ -14,6 +16,9 @@ export interface SecurityPartnerData {
   heroStyle: "light" | "dark" | "inset";
   seo: { title: string; description: string; image: string; imageAlt: string };
   bannerData: FeatureItem;
+  // optional: extra BannerMain settings for this page's banner (e.g. overlayFade, contentWidthLg), on top of the ones
+  // heroStyle sets; off by default, so pages without it keep the shared banner
+  bannerProps?: Partial<Omit<ComponentProps<typeof BannerMain>, "bannerData">>;
   whyData?: BentoData; // "Why <brand>"
   rangeData?: FamilyGroupsData; // products we supply
   licensingData?: BundleCardsData; // licensing and renewals

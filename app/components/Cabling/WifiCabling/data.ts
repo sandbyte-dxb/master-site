@@ -75,6 +75,11 @@ const hero: FeatureItem = {
       hideUrl: true,
     },
   ],
+  points: [
+    { value: "90 m", desc: "Fiber beyond this limit" },
+    { value: "Spare Runs", desc: "Ready for new APs" },
+    { value: "Labeled", desc: "AP schedule handover" },
+  ],
 };
 
 /* ───────────── The wired side of wireless ───────────── */

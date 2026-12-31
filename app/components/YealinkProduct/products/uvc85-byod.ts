@@ -16,7 +16,12 @@ export const uvc85Byod: YealinkProductData = {
 
   heroData: {
     crumbs: [...storeCrumbs, { label: "UVC85-BYOD" }],
-    gallery: [1, 2, 3, 4].map((n) => ({ src: `${IMG}/gallery-${n}.png`, alt: n === 1 ? "Yealink UVC85-BYOD Premium BYOD meeting kit" : `Yealink UVC85-BYOD Premium BYOD meeting kit, view ${n}` })),
+    gallery: [
+      { src: "/assets/images/yealink/store/uvc85-byod/gallery-1.webp", alt: "Yealink UVC85-BYOD camera kit with CP50 speakerphone" },
+      { src: "/assets/images/yealink/store/uvc85-byod/gallery-2-clear.webp", alt: "Yealink UVC85 camera with two CP50 speakerphones" },
+      { src: "/assets/images/yealink/store/uvc85-byod/gallery-3.webp", alt: "Yealink UVC85 rear panel" },
+      { src: "/assets/images/yealink/store/uvc85-byod/gallery-4.webp", alt: "Yealink UVC85-BYOD CP50 conference speakerphone and cables" },
+    ],
     tag: "Premium BYOD meeting kit",
     heading: "Yealink UVC85-BYOD\n BYOD kit for medium and large rooms",
     highlightLast: 6,
@@ -44,8 +49,8 @@ export const uvc85Byod: YealinkProductData = {
     highlightLast: 3,
     subhead: "The UVC85-BYOD package as supplied by GS IT. Optional items depend on the part number ordered.",
     items: [
-      { image: `${IMG}/box-uvc85.png`, title: "UVC85" },
-      { image: `${IMG}/box-cp50.png`, title: "CP50" },
+      { image: "/assets/images/yealink/store/uvc85-byod/box-1.webp", title: "UVC85" },
+      { image: "/assets/images/yealink/store/uvc85-byod/box-2.webp", title: "CP50" },
     ],
   },
 
@@ -74,8 +79,8 @@ export const uvc85Byod: YealinkProductData = {
       "The Yealink UVC85 BYOD solution is ideal for medium to large conference rooms where clear participant visibility and professional-quality video are essential. With powerful 4K resolution, 36X zoom, and auto-framing, it captures everyone clearly across wider tables. Its plug-and-play USB BYOD setup and unified device management make meetings efficient and IT maintenance easy. This makes it a reliable choice for hybrid meetings and high-impact collaboration.",
       "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
     ],
-    image: `${IMG}/overview.png`,
-    alt: "Yealink UVC85-BYOD in a meeting room",
+    image: "/assets/images/yealink/store/uvc85-byod/overview-1.webp",
+    alt: "Yealink UVC85-BYOD conference room setup",
   },
 
   specsData: {
@@ -239,12 +244,12 @@ export const uvc85Byod: YealinkProductData = {
     subhead: "Other USB cameras and BYOD kits in the Yealink range.",
     linkLabel: "View product",
     items: [
-      { title: "SmartVision 80", image: `${CAT}/smartvision-80.png`, href: `${STORE}/yealink-smartvision-80` },
+      { title: "SmartVision 80", image: "/assets/images/yealink/store/cards/yealink-smartvision-80.webp", href: `${STORE}/yealink-smartvision-80` },
       { title: "UVC86", image: `${CAT}/uvc86.png`, href: `${STORE}/yealink-uvc86` },
-      { title: "MeetingBoard C", image: `${CAT}/meetingboard-c-byod.png`, href: `${STORE}/yealink-meetingboard-c-byod` },
-      { title: "SmartVision 60", image: `${CAT}/smartvision-60.png`, href: `${STORE}/yealink-smartvision-60` },
-      { title: "SmartVision 40", image: `${CAT}/smartvision-40.png`, href: `${STORE}/yealink-smartvision-40` },
-      { title: "MeetingBar A25-BYOM", image: `${CAT}/meetingbar-a25.jpg`, href: `${STORE}/yealink-meetingbar-a25-byom` },
+      { title: "MeetingBoard C", image: "/assets/images/yealink/store/cards/yealink-meetingboard-c-byod.webp", href: `${STORE}/yealink-meetingboard-c-byod` },
+      { title: "SmartVision 60", image: "/assets/images/yealink/store/cards/yealink-smartvision-60.webp", href: `${STORE}/yealink-smartvision-60` },
+      { title: "SmartVision 40", image: "/assets/images/yealink/store/cards/yealink-smartvision-40.webp", href: `${STORE}/yealink-smartvision-40` },
+      { title: "MeetingBar A25-BYOM", image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25-byom.webp", href: `${STORE}/yealink-meetingbar-a25-byom` },
     ],
   },
 

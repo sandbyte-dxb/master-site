@@ -18,6 +18,7 @@ const Index = ({ data }: { data: SecurityPartnerContent }) => (
       darkMode={data.heroStyle === "dark"} darkModeDesktopOnly
       productShot={data.heroStyle === "inset"}
       desktopOverlay={data.heroStyle === "light"}
+      {...data.bannerProps}
     />
     {data.whyData && <OverviewBento data={data.whyData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />}
     {data.rangeData && <FamilyGroups data={data.rangeData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />}

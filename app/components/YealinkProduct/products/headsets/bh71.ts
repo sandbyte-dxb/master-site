@@ -14,9 +14,9 @@ export const bh71: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "BH71" }],
     gallery: [
-      { src: "/assets/images/yealink/headsets/bh71/gallery-1.webp", alt: "Yealink BH71 Mono Bluetooth earpiece" },
-      { src: "/assets/images/yealink/headsets/bh71/gallery-2.webp", alt: "Yealink BH71 Mono Bluetooth earpiece, view 2" },
-      { src: "/assets/images/yealink/headsets/bh71/gallery-3.webp", alt: "Yealink BH71 Mono Bluetooth earpiece, view 3" },
+      { src: "/assets/images/yealink/store/bh71/bh71-workstation-clear.webp", alt: "Yealink BH71 earpiece with BH71 Workstation" },
+      { src: "/assets/images/yealink/store/bh71/bh71-pro.webp", alt: "Yealink BH71 Pro earpiece and charging case" },
+      { src: "/assets/images/yealink/store/bh71/gallery-3.webp", alt: "Yealink BH71 earpiece with 130 feet (40 m) wireless range" },
     ],
     tag: "Mono Bluetooth earpiece",
     heading: "Yealink BH71\n Bluetooth earpiece and workstation",
@@ -71,8 +71,8 @@ export const bh71: YealinkProductData = {
       "The BH71 is a single-ear Bluetooth headset for people who take calls in the car, on the train and at the desk. Choose BH71 or BH71 Lite for the earpiece on its own, BH71 Pro for a charging case, or a Workstation model for a desk station that brings desk phone, PC and mobile calls together.",
       "GS IT connects each BH71 Workstation to the user's desk phone, PC and mobile, then tests switching between all three.",
     ],
-    image: "/assets/images/yealink/headsets/bh71/overview.webp",
-    alt: "Yealink BH71",
+    image: "/assets/images/yealink/store/bh71/overview-1.webp",
+    alt: "Yealink BH71 earpiece worn at a desk in a busy office",
   },
   specsData: {
     tag: "Specifications",
@@ -213,18 +213,18 @@ export const bh71: YealinkProductData = {
     items: [
       {
         title: "WH64 Workstation",
-        image: "/assets/images/yealink/headsets/wh64-workstation/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/wh64-workstation.webp",
         href: "/store/yealink/headset/wh64-workstation",
       },
-      { title: "ZenOffice32", image: "/assets/images/yealink/headsets/zenoffice32/gallery-1.webp", href: "/store/yealink/headset/zenoffice32" },
+      { title: "ZenOffice32", image: "/assets/images/yealink/store/cards/zenoffice32.webp", href: "/store/yealink/headset/zenoffice32" },
       {
         title: "WH68 Workstation",
-        image: "/assets/images/yealink/headsets/wh68-workstation/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/wh68-workstation.webp",
         href: "/store/yealink/headset/wh68-workstation",
       },
-      { title: "BH70", image: "/assets/images/yealink/headsets/bh70/gallery-1.webp", href: "/store/yealink/headset/bh70" },
-      { title: "UH46", image: "/assets/images/yealink/headsets/uh46/gallery-1.webp", href: "/store/yealink/headset/uh46" },
-      { title: "BH74", image: "/assets/images/yealink/headsets/bh74/gallery-1.webp", href: "/store/yealink/headset/bh74" },
+      { title: "BH70", image: "/assets/images/yealink/store/cards/bh70.webp", href: "/store/yealink/headset/bh70" },
+      { title: "UH46", image: "/assets/images/yealink/store/cards/uh46.webp", href: "/store/yealink/headset/uh46" },
+      { title: "BH74", image: "/assets/images/yealink/store/cards/bh74.webp", href: "/store/yealink/headset/bh74" },
     ],
   },
   enquiry: { text: "Whether users need the earpiece alone or the full workstation, we will confirm BH71 pricing and availability." },

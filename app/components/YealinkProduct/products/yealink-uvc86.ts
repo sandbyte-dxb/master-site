@@ -164,30 +164,30 @@ export const uvc86: YealinkProductData = {
     subhead: "Other PTZ and multi-lens cameras to compare, from the UVC85-BYOD to the SmartVision 80.",
     linkLabel: "View product",
     items: [
-      { title: "UVC85-BYOD", image: "/assets/images/yealink/uvc85-byod.png", href: "/store/video-conferencing-devices/yealink/uvc85-byod" },
+      { title: "UVC85-BYOD", image: "/assets/images/yealink/store/cards/uvc85-byod.webp", href: "/store/video-conferencing-devices/yealink/uvc85-byod" },
       {
         title: "MeetingBoard C",
-        image: "/assets/images/yealink/meetingboard-c-byod.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingboard-c-byod.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingboard-c-byod",
       },
       {
         title: "SmartVision 80",
-        image: "/assets/images/yealink/smartvision-80.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-80.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-80",
       },
       {
         title: "SmartVision 60",
-        image: "/assets/images/yealink/smartvision-60.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-60.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-60",
       },
       {
         title: "SmartVision 40",
-        image: "/assets/images/yealink/smartvision-40.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-40.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-40",
       },
       {
         title: "MeetingBar A25-BYOM",
-        image: "/assets/images/yealink/meetingbar-a25.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25-byom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-byom",
       },
     ],

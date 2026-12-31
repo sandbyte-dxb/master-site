@@ -56,12 +56,18 @@ interface ctaProps {
   // right (e.g. "md:left-[540px] lg:left-[564px]", just past the text), so its size follows the free width and it keeps
   // clear of the text at any screen height. Off by default: the photo fills the section height at the right.
   tabletImageBox?: string;
+  // Opt-in: leave out the white gradient over the photo from this screen width up, in px, e.g. 1280 (xl), for photos
+  // whose empty side keeps the text readable on its own; smaller screens keep it. As in BannerMain. Off by default.
+  hideOverlayFrom?: number;
   // No longer used: phones now show the photo as its own block above the text. Kept so existing pages still compile.
   mobileBgSize?: string;
   mobileFadeRatio?: string;
 }
 
-export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, mobileImageMaxHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, lightOverlay = false, tabletOverlay = false, stackPoints = false, imageQuality = 75, tabletImageBox }: ctaProps) {
+export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, mobileImageMaxHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, lightOverlay = false, tabletOverlay = false, stackPoints = false, imageQuality = 75, tabletImageBox, hideOverlayFrom }: ctaProps) {
+  // hideOverlayFrom: one class per width, hidden by a media query printed once (see the <style> below)
+  const hidePx = hideOverlayFrom && hideOverlayFrom > 0 ? Math.round(hideOverlayFrom) : 0;
+  const hideCls = hidePx ? ` cta-overlay-hide-${hidePx}` : "";
   return (
     <section
       className="relative flex w-full flex-col overflow-hidden rounded-2xl bg-white md:min-h-[60dvh] md:flex-row md:items-center md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--cta-bg)] xl:min-h-[81.913dvh]"
@@ -105,7 +111,11 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
       )}
       {/* White behind the text, fading to transparent on the right (desktop) */}
       {!hideOverlay && (
-        <div className={`hidden ${data.tabletImage ? "xl:block" : "md:block"} ${hideOverlay3xl ? "3xl:hidden " : ""}absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent${lightOverlay ? " xl:from-36% xl:via-white/60 xl:via-50% xl:to-68%" : ""}${tabletOverlay ? " md:max-lg:from-60% md:max-lg:via-white/85 md:max-lg:via-76% md:max-lg:to-96% lg:max-xl:from-52% lg:max-xl:via-white/80 lg:max-xl:via-62% lg:max-xl:to-74%" : ""}`} />
+        <div className={`hidden ${data.tabletImage ? "xl:block" : "md:block"} ${hideOverlay3xl ? "3xl:hidden " : ""}absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent${lightOverlay ? " xl:from-36% xl:via-white/60 xl:via-50% xl:to-68%" : ""}${tabletOverlay ? " md:max-lg:from-60% md:max-lg:via-white/85 md:max-lg:via-76% md:max-lg:to-96% lg:max-xl:from-52% lg:max-xl:via-white/80 lg:max-xl:via-62% lg:max-xl:to-74%" : ""}${hideCls}`} />
+      )}
+      {hidePx > 0 && (
+        // React puts this in <head> once per width, however many CTAs use it
+        <style href={`cta-overlay-hide-${hidePx}`} precedence="default">{`@media (min-width: ${hidePx}px) { .cta-overlay-hide-${hidePx} { display: none !important; } }`}</style>
       )}
       <div className="container relative z-[1] rounded-2xl">
         <div className="" >

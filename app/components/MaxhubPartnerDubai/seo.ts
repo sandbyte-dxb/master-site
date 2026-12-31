@@ -15,7 +15,7 @@ const TITLE = "Authorized MAXHUB Partner in Dubai | GS IT";
 const DESCRIPTION =
   "GS IT is an Authorized MAXHUB Partner in Dubai. We supply, install and configure MAXHUB displays, video bars and Teams Rooms kits for offices and classrooms.";
 
-// Share image: the mobile banner (maxhub/partner/mob-maxhub-partner-hero.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (maxhub/partner/maxhub-hero-v2-mobile.jpg), with its real size and type and the banner alt.
 export async function maxhubPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(bannerData);
   const images = image ? [image] : undefined;

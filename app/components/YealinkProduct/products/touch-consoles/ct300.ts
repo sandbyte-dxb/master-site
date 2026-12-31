@@ -16,10 +16,10 @@ export const ct300: YealinkProductData = {
   heroData: {
     crumbs: [...consoleCrumbs, { label: "CT300" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-ct300/gallery-1.webp", alt: "Yealink CT300 Advanced room device navigator" },
-      { src: "/assets/images/yealink/products/yealink-ct300/gallery-2.webp", alt: "Yealink CT300 Advanced room device navigator, view 2" },
-      { src: "/assets/images/yealink/products/yealink-ct300/gallery-3.webp", alt: "Yealink CT300 Advanced room device navigator, view 3" },
-      { src: "/assets/images/yealink/products/yealink-ct300/gallery-4.webp", alt: "Yealink CT300 Advanced room device navigator, view 4" },
+      { src: "/assets/images/yealink/store/yealink-ct300/gallery-1.webp", alt: "Yealink CT300 room device navigator front and rear views" },
+      { src: "/assets/images/yealink/store/yealink-ct300/gallery-2.webp", alt: "Yealink CT300 front controls and indicator lights" },
+      { src: "/assets/images/yealink/store/yealink-ct300/gallery-3.webp", alt: "Yealink CT300 rear connection terminals" },
+      { src: "/assets/images/yealink/store/yealink-ct300/gallery-4.webp", alt: "Yealink CT300 angled view of the navigator" },
     ],
     tag: "Advanced room device navigator",
     heading: "Yealink CT300\n Advanced room device navigator",
@@ -75,8 +75,8 @@ export const ct300: YealinkProductData = {
       "The CT300 is the Yealink controller for professional AV rooms: auditoriums, training rooms and boardrooms with serial, relay or IR-controlled equipment. It manages AV-over-IP devices and legacy hardware from one interface, so the room starts, switches sources and shuts down on a single command.",
       "GS IT maps each serial, relay and IR device in the room to the CT300 and tests every control command before handover.",
     ],
-    image: "/assets/images/yealink/products/yealink-ct300/overview.webp",
-    alt: "Yealink CT300",
+    image: "/assets/images/yealink/store/yealink-ct300/overview-1.webp",
+    alt: "Yealink CT300 front and rear views",
   },
   specsData: {
     tag: "Specifications",
@@ -193,27 +193,27 @@ export const ct300: YealinkProductData = {
     items: [
       {
         title: "CT200",
-        image: "/assets/images/yealink/products/yealink-ct200/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ct200.webp",
         href: "/store/yealink-touch-consoles/yealink-ct200",
       },
       {
         title: "MTouch Plus-MB",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus-mb.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus-mb",
       },
       {
         title: "MTouch Plus-EXT",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus-ext.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus-ext",
       },
       {
         title: "MTouch Plus",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus",
       },
       {
         title: "CTP25",
-        image: "/assets/images/yealink/products/yealink-ctp25/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ctp25.webp",
         href: "/store/yealink-touch-consoles/yealink-ctp25",
       },
     ],

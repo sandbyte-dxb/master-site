@@ -30,10 +30,6 @@ export default function CableRearrangement() {
         desktopOverlay
         bannerCtaBeforeDescription
         bannerCtaClassName="!text-[24px] !leading-[36px] !tracking-[-0.03em] !py-0"
-        keypointsAfterButtons
-        keypointsStyle="bullet"
-        keypointsColumns={4}
-        keypointTextClassName="!text-[18px] !leading-[1.3] !tracking-[-0.03em] font-medium"
         descriptionClassName="lg:!text-[18px] 3xl:!text-[18px] lg:!leading-[26px] 3xl:!leading-[26px] lg:!tracking-[0] 3xl:!tracking-[0]"
         mobileImageHeight={340}
       />

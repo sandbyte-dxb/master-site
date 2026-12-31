@@ -39,10 +39,11 @@ export const bannerData = {
   description:
     "If your current contract is not working, you do not have to wait it out or start from zero. GS IT manages the full handover, keeping your team supported through every stage of the switch.",
 
-  bullets: [
-    "No obligation to \nswitch",
-    "No gap in \nsupport",
-    "One engineer leads the \nswitch",
+  // Stat grid under the buttons
+  points: [
+    { value: "Seamless", desc: "IT AMC provider transition" },
+    { value: "360°", desc: "IT service coverage" },
+    { value: "Proactive", desc: "IT monitoring and support" },
   ],
 
   buttons: [

@@ -87,6 +87,11 @@ export interface EnquiryTabsData {
   narrowForm?: boolean; // optional: form card at most 542px wide from lg, like the IT AMC page (BaaS)
   mediumForm?: boolean; // optional: form card 620px wide on screens from 1440px, between the default and narrowForm; default off
   noImage?: boolean; // optional: photo layout on a plain white section, without the photo or its fade; default off
+  noImageFade?: boolean; // optional, with image: no white fade over the photo, for a dark photo behind the dark layout's white text; default off
+  whiteCard?: boolean; // optional, photo layout: the form card 95% white instead of 80%, so the photo behind doesn't tint it; default off
+  // optional, photo layout: below 768px this photo shows as a 340px tall block at the top of the section (full width, no
+  // fade, alt from imageAlt), with the text and form below it; tablets show no photo; default off
+  mobileImage?: string;
   endpoint: string;
   submitText: string;
   sendingText: string;

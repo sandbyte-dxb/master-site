@@ -15,12 +15,9 @@ const URL = canonicalUrl(PATH);
 const TITLE = "HP Poly Partner Dubai | Video Conferencing & Phones | GS IT";
 const DESCRIPTION =
   `HP Poly partner in Dubai for Studio video bars, G7500 rooms, Trio and CCX phones. Supplied, installed and supported by GS IT, ${portfolioData.years}+ years in the UAE.`;
-// The page keeps its own OG file as the share image, instead of the mobile banner
-const OG_FILE = "/assets/images/hp-poly/hp-poly-meeting-room-og.jpg";
-
-// Share image: the OG file (hp-poly/hp-poly-meeting-room-og.jpg), with its real size and type and the banner alt.
+// Share image: the mobile banner (hp-poly/hp-poly-hero-v2-mobile.jpg), with its real size and type and the banner alt.
 export async function polyPartnerMetadata(): Promise<Metadata> {
-  const image = await bannerShareImage({ mobbanner: OG_FILE, backgroundImageAlt: bannerData.backgroundImageAlt });
+  const image = await bannerShareImage(bannerData);
   const images = image ? [image] : undefined;
   return {
     title: TITLE,

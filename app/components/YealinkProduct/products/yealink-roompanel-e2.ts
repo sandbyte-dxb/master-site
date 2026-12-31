@@ -17,7 +17,12 @@ export const roompanelE2: YealinkProductData = {
   phoneListing: { disable: false, order: 10, series: "panel", features: ["poe"], tag: "Android 13", text: "8-inch booking panel with full RGB LED bars, NFC/RFID and Bluetooth for room sensors.", pills: ["8-inch", "PoE"], bestFor: "standard meeting rooms and huddles" },
   heroData: {
     crumbs: [...roomSchedulingCrumbs, { label: "RoomPanel E2" }],
-    gallery: [1, 2, 3, 4].map((n) => ({ src: `${IMG}/gallery-${n}.webp`, alt: n === 1 ? "Yealink RoomPanel E2 Room booking panel" : `Yealink RoomPanel E2 Room booking panel, view ${n}` })),
+    gallery: [
+      { src: "/assets/images/yealink/store/yealink-roompanel-e2/gallery-1.webp", alt: "Yealink RoomPanel E2 8-inch room booking panel" },
+      { src: "/assets/images/yealink/store/yealink-roompanel-e2/gallery-2.webp", alt: "Yealink RoomPanel E2 room scheduling installation" },
+      { src: `${IMG}/gallery-3.webp`, alt: "Yealink RoomPanel E2 Room booking panel, view 3" },
+      { src: `${IMG}/gallery-4.webp`, alt: "Yealink RoomPanel E2 Room booking panel, view 4" },
+    ],
     tag: "Room booking panel",
     heading: "Yealink RoomPanel E2\n 8-inch meeting room booking panel",
     highlightLast: 5,
@@ -189,17 +194,17 @@ export const roompanelE2: YealinkProductData = {
     items: [
       {
         title: "RoomPanel Plus E2",
-        image: "/assets/images/yealink/products/yealink-roompanel-plus-e2/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roompanel-plus-e2.webp",
         href: `${STORE}/yealink-roompanel-plus-e2`,
       },
       {
         title: "RoomSensor",
-        image: "/assets/images/yealink/products/yealink-roomsensor/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roomsensor.webp",
         href: `${STORE}/yealink-roomsensor`,
       },
       {
         title: "RoomSensor Pro",
-        image: "/assets/images/yealink/products/yealink-roomsensor-pro/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roomsensor-pro.webp",
         href: `${STORE}/yealink-roomsensor-pro`,
       },
     ],
