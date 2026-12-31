@@ -11,12 +11,12 @@ export const cloudengineS5732HV2: LogitechProductData = {
   slug: "cloudengine-s5732-h-v2",
   seo: { title: "Huawei CloudEngine S5732-H-V2 in Dubai | Switches | GS IT", description: "CloudEngine S5732-H-V2 from GS IT, a Huawei partner in Dubai. Multi-GE access switches with 10G ports and 90 W PoE for Wi-Fi 7, plus 25GE and 100GE uplinks." },
   name: "Huawei CloudEngine S5732-H-V2",
-  image: `${IMG}/multi-gig-access-switch.webp`,
+  image: `${IMG}/cloudengine-s5732-h-v2.webp`,
   quals: swQuals,
   heroData: {
     crumbs: swCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/multi-gig-access-switch.webp`, alt: "Huawei CloudEngine S5732-H-V2" },
+      { src: `${IMG}/cloudengine-s5732-h-v2.webp`, alt: "Huawei CloudEngine S5732-H-V2 switch with 48 network ports" },
     ],
     badge: huaweiBadge,
     tag: "Huawei multi-GE access switch",
@@ -114,6 +114,7 @@ export const cloudengineS5732HV2: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -121,10 +122,10 @@ export const cloudengineS5732HV2: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "CloudEngine S5735-L-V2", text: "2.5GE versions · 10GE uplinks", image: `${IMG}/access-switch.webp`, href: swHref("cloudengine-s5735-l-v2") },
-      { title: "CloudEngine S5735-S-V2", text: "Enhanced Layer 3 · 90 W PoE on U models", image: `${IMG}/access-switch.webp`, href: swHref("cloudengine-s5735-s-v2") },
-      { title: "CloudEngine S5755-H", text: "MACsec on every port · Wi-Fi 7 ready", image: `${IMG}/multi-gig-access-switch.webp`, href: swHref("cloudengine-s5755-h") },
-      { title: "CloudEngine S6730-H-V2", text: "48 x 25GE · 6 x 100GE", image: `${IMG}/aggregation-switch.webp`, href: swHref("cloudengine-s6730-h-v2") },
+      { title: "CloudEngine S5735-L-V2", text: "2.5GE versions · 10GE uplinks", image: `${IMG}/cloudengine-s5735-l-v2-card.webp`, href: swHref("cloudengine-s5735-l-v2") },
+      { title: "CloudEngine S5735-S-V2", text: "Enhanced Layer 3 · 90 W PoE on U models", image: `${IMG}/cloudengine-s5735-s-v2-card.webp`, href: swHref("cloudengine-s5735-s-v2") },
+      { title: "CloudEngine S5755-H", text: "MACsec on every port · Wi-Fi 7 ready", image: `${IMG}/cloudengine-s5755-h-card.webp`, href: swHref("cloudengine-s5755-h") },
+      { title: "CloudEngine S6730-H-V2", text: "48 x 25GE · 6 x 100GE", image: `${IMG}/cloudengine-s6730-h-v2-card.webp`, href: swHref("cloudengine-s6730-h-v2") },
     ],
   },
   enquiryTabs: swEnquiry({

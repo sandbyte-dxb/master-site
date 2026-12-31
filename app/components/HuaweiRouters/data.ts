@@ -10,7 +10,7 @@ import { contactData } from "@/app/components/common/data";
 
 const BANNER = "/assets/images/huawei/routers-hero.webp";
 const store = rtHref;
-// Card images: the same generic photos the product pages use
+// Card images: each product's own photo, the same one its product page shows
 const img = (name: string) => `${RT_IMG}/${name}.webp`;
 
 // Visible content only: head tags and schema are in ./seo.ts
@@ -123,7 +123,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "Small office",
       title: "NetEngine AR610 series",
       description: "Gateways for small offices that combine routing, switching, voice, security, LTE and Wi-Fi in one fan-free box.",
-      image: img("small-office-router"),
+      image: img("netengine-ar610"),
       href: store("netengine-ar610"),
       specs: [{ label: "Forwarding", value: "300 Mbps (NAT, ACL, QoS)" }, { label: "IPsec", value: "200 Mbps" }, { label: "LAN", value: "4 x GE" }, { label: "Options", value: "Wi-Fi, LTE, 2 x FXS voice, 5G via RU-201" }],
       filters: { site: ["soho"], wan: ["ge"], mob: ["lte", "none"] },
@@ -133,7 +133,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "Small business",
       title: "NetEngine AR650 series",
       description: "Fan-free gateways for small enterprises, with routing, switching, security, LTE and Wi-Fi in one box.",
-      image: img("desktop-router"),
+      image: img("netengine-ar650"),
       href: store("netengine-ar650"),
       specs: [{ label: "Forwarding", value: "1 Gbps, or 2 Gbps with Boost license" }, { label: "IPsec", value: "2 Gbps (IMIX)" }, { label: "LAN", value: "8 x GE" }, { label: "Options", value: "LTE, Wi-Fi and PoE models" }],
       filters: { site: ["soho", "branch"], wan: ["ge"], mob: ["lte", "none"] },
@@ -143,7 +143,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "SME branch",
       title: "NetEngine AR5710-S",
       description: "Fixed routers for small and mid-size branches, with PoE++, LTE and Wi-Fi 7 models.",
-      image: img("desktop-router"),
+      image: img("netengine-ar5710-s"),
       href: store("netengine-ar5710-s"),
       specs: [{ label: "WAN", value: "2 x 10GE SFP+ / 2.5GE combo" }, { label: "LAN", value: "4 x GE, 4 x GE combo" }, { label: "Options", value: "4 x PoE++, LTE, Wi-Fi 7" }, { label: "Memory", value: "2 or 4 GB" }],
       filters: { site: ["branch"], wan: ["ge", "x10"], mob: ["lte", "none"] },
@@ -153,7 +153,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "Hyper-converged",
       title: "NetEngine AR5710-H",
       description: "Hyper-converged branch gateways with high-speed WAN, 2.5GE LAN and LTE or 5G models.",
-      image: img("rack-router"),
+      image: img("netengine-ar5710-h"),
       href: store("netengine-ar5710-h"),
       specs: [{ label: "WAN", value: "2 x GE combo or 2 x 10GE SFP+" }, { label: "LAN", value: "8 x GE, or 4 x 2.5GE + 4 x GE" }, { label: "Mobile", value: "LTE or 5G SA/NSA models" }, { label: "Memory", value: "4 GB" }],
       filters: { site: ["branch", "hq"], wan: ["ge", "x10"], mob: ["lte", "none"] },
@@ -163,7 +163,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "Branch SD-WAN",
       title: "NetEngine AR6100",
       description: "Branch routers with 5G uplink, SD-WAN, VPN and cloud management.",
-      image: img("rack-router"),
+      image: img("netengine-ar6100"),
       href: store("netengine-ar6100"),
       specs: [{ label: "Models", value: "AR6120, AR6121, AR6140" }, { label: "Forwarding", value: "2 Gbps (NAT, ACL, QoS)" }, { label: "IPsec", value: "2 Gbps (IMIX)" }, { label: "Uplink", value: "Wired or 5G" }],
       filters: { site: ["branch"], wan: ["ge", "x10"], mob: ["lte", "none"] },
@@ -173,7 +173,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "Head office",
       title: "NetEngine AR6700",
       description: "SD-WAN routers for head offices and mid-size campus egress, with built-in Wi-Fi control.",
-      image: img("rack-router"),
+      image: img("netengine-ar6700"),
       href: store("netengine-ar6700"),
       specs: [{ label: "Forwarding", value: "2 to 13 Gbps" }, { label: "WAN", value: "Up to 2 x 25GE, 4 x 10GE" }, { label: "Wi-Fi control", value: "Up to 512 APs" }, { label: "Extras", value: "5G and switch modules" }],
       filters: { site: ["hq"], wan: ["x10", "x25"], mob: ["lte", "none"] },
@@ -183,7 +183,7 @@ export const catalogueData: FilterCatalogueData = {
       tag: "Large campus",
       title: "NetEngine AR8000",
       description: "Routers for large campus egress and enterprise headquarters.",
-      image: img("modular-router"),
+      image: img("netengine-ar8000"),
       href: store("netengine-ar8000"),
       specs: [{ label: "Models", value: "AR8140, AR8700-8" }, { label: "Forwarding", value: "25 to 30 Gbps" }, { label: "WAN", value: "Up to 10 x 10GE" }, { label: "Wi-Fi control", value: "Up to 1,024 APs" }],
       filters: { site: ["hq", "campus"], wan: ["x10"], mob: ["none"] },

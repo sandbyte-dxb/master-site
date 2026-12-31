@@ -4,9 +4,9 @@
     "heading": "Home Cinema Solutions in Dubai \n Powered by Expert AV Design",
     "highlightLast": 5,
     "description": "Watch films, sports and series in a custom home theater planned around your space and the way your family relaxes. GS IT's in-house engineers manage the design, installation and final calibration.",
-    "backgroundImage": "/assets/images/home-cinema-solutions/home-cinema-solution-banner.jpeg",
+    "backgroundImage": "/assets/images/home-cinema-solutions/home-cinema-hero.jpg",
     "backgroundImageAlt": "Living room home cinema with a large wall-mounted TV on a media unit, sofas and cove ceiling lighting",
-    "mobbanner": "/assets/images/home-cinema-solutions/mob-banner1.jpeg",
+    "mobbanner": "/assets/images/home-cinema-solutions/home-cinema-mobile.jpg",
     "buttons": [
       {
         "text": "Explore the solutions",
@@ -225,9 +225,9 @@
     }
   ],
   "ctaData": {
-    "backgroundImage": "/assets/images/home-cinema-solutions/cta-banner.jpeg",
+    "backgroundImage": "/assets/images/home-cinema-solutions/hero-cinema-cta.jpg",
     "backgroundImageAlt": "Private home cinema room with a projector screen and sofa",
-    "mobbanner": "/assets/images/home-cinema-solutions/mob-cta.jpeg",
+    "mobbanner": "/assets/images/home-cinema-solutions/cta-mobile.jpg",
     "tag": "Get Started",
     "heading": "Start Planning \n Your Dream Home Cinema",
     "highlightLast": 6,

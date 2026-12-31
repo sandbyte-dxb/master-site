@@ -11,12 +11,12 @@ export const cloudengineS6780H: LogitechProductData = {
   slug: "cloudengine-s6780-h",
   seo: { title: "Huawei CloudEngine S6780-H in Dubai | Switches | GS IT", description: "CloudEngine S6780-H from GS IT, a Huawei partner in Dubai. 2U core and aggregation switches with four card slots for 10GE, 25GE, 100GE and 400GE." },
   name: "Huawei CloudEngine S6780-H",
-  image: `${IMG}/aggregation-switch.webp`,
+  image: `${IMG}/cloudengine-s6780-h.webp`,
   quals: swQuals,
   heroData: {
     crumbs: swCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/aggregation-switch.webp`, alt: "Huawei CloudEngine S6780-H" },
+      { src: `${IMG}/cloudengine-s6780-h.webp`, alt: "Huawei CloudEngine S6780-H switch with four interface cards" },
     ],
     badge: huaweiBadge,
     tag: "Huawei flexible-card core switch",
@@ -114,6 +114,7 @@ export const cloudengineS6780H: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -121,10 +122,10 @@ export const cloudengineS6780H: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "CloudEngine S6730-H-V2", text: "48 x 25GE · 6 x 100GE", image: `${IMG}/aggregation-switch.webp`, href: swHref("cloudengine-s6730-h-v2") },
-      { title: "CloudEngine S6750-H", text: "8 x 100GE uplinks · Redundant fans", image: `${IMG}/aggregation-switch.webp`, href: swHref("cloudengine-s6750-h") },
-      { title: "CloudEngine S12700E", text: "Built-in Wi-Fi control · Modular chassis", image: `${IMG}/campus-core-switches.webp`, href: swHref("cloudengine-s12700e") },
-      { title: "CloudEngine S12700H", text: "4 or 8 slots · GE to 100GE", image: `${IMG}/campus-core-switches.webp`, href: swHref("cloudengine-s12700h") },
+      { title: "CloudEngine S6730-H-V2", text: "48 x 25GE · 6 x 100GE", image: `${IMG}/cloudengine-s6730-h-v2-card.webp`, href: swHref("cloudengine-s6730-h-v2") },
+      { title: "CloudEngine S6750-H", text: "8 x 100GE uplinks · Redundant fans", image: `${IMG}/cloudengine-s6750-h-card.webp`, href: swHref("cloudengine-s6750-h") },
+      { title: "CloudEngine S12700E", text: "Built-in Wi-Fi control · Modular chassis", image: `${IMG}/cloudengine-s12700e-card.webp`, href: swHref("cloudengine-s12700e") },
+      { title: "CloudEngine S12700H", text: "4 or 8 slots · GE to 100GE", image: `${IMG}/cloudengine-s12700h-card.webp`, href: swHref("cloudengine-s12700h") },
     ],
   },
   enquiryTabs: swEnquiry({

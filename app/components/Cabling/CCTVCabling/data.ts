@@ -71,9 +71,10 @@ const hero: FeatureItem = {
     },
   ],
   points: [
-    { value: "Cat6+", desc: "solid copper per camera" },
-    { value: "30 min", desc: "UPS on recorder & PoE" },
-    { value: "2 ends", desc: "labeled on every run" },
+    { value: "14+ Years", desc: "of experience" },
+    { value: "Reliable", desc: "CCTV network connectivity" },
+    { value: "End-to-End", desc: "Installation and testing" },
+    { value: "Future-Ready", desc: "CCTV infrastructure" },
   ],
 };
 

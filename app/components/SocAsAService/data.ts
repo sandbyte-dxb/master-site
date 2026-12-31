@@ -9,12 +9,14 @@ const data = fillPortfolio<CyberPageData>({
     tag: "Cybersecurity Monitoring · Dubai & UAE",
     heading: "Managed SOC & MDR\nServices in Dubai",
     highlightLast: 3,
-    description: "Strengthen your business security with SOC as a Service in Dubai and across the UAE. Through managed SOC and MDR services, GS IT helps you detect threats early, investigate suspicious activity and respond to incidents, supported by security monitoring up to 24/7.",
-    backgroundImage: "/assets/images/cybersecurity/security-pages/soc-hero-shield.webp",
-    backgroundImageAlt: "Glowing security shield over a network of data signals",
-    mobbanner: "/assets/images/cybersecurity/security-pages/soc-hero-shield.webp",
+    description:
+      "Strengthen your business security with SOC as a Service in Dubai and across the UAE. Through managed SOC and MDR services, GS IT helps you detect threats early, investigate suspicious activity and respond to incidents, supported by security monitoring up to 24/7.",
+    backgroundImage: "/assets/images/cybersecurity/security-pages/hero.jpg",
+    backgroundImageAlt:
+      "Glowing security shield over a network of data signals",
+    mobbanner: "/assets/images/cybersecurity/security-pages/hero-banner.jpg",
     mobbannerAlt: "Glowing security shield over a network of data signals",
-    
+
     buttons: [
       {
         text: "Explore SOC & MDR services",
@@ -55,7 +57,8 @@ const data = fillPortfolio<CyberPageData>({
         tag: "What we do",
         heading: "Managed Security Operations\nfor Your Business",
         highlightLast: 3,
-        subhead: "SOC as a Service (SOCaaS) gives businesses an outsourced Security Operations Center (SOC) that monitors connected systems, reviews alerts and escalates potential incidents. GS IT also offers Managed Detection and Response (MDR) for threat hunting, investigation and containment support, using the compatible security tools you already have.",
+        subhead:
+          "SOC as a Service (SOCaaS) gives businesses an outsourced Security Operations Center (SOC) that monitors connected systems, reviews alerts and escalates potential incidents. GS IT also offers Managed Detection and Response (MDR) for threat hunting, investigation and containment support, using the compatible security tools you already have.",
       },
       type: "overview",
       paragraphs: [],
@@ -111,37 +114,38 @@ const data = fillPortfolio<CyberPageData>({
         tag: "The problem",
         heading: "The Risks of Unmonitored\nSecurity Events",
         highlightLast: 2,
-        subhead: "Without continuous monitoring and investigation, suspicious activity can remain unnoticed or take longer to assess. Businesses with limited security resources may also struggle to manage alerts across multiple platforms.",
+        subhead:
+          "Without continuous monitoring and investigation, suspicious activity can remain unnoticed or take longer to assess. Businesses with limited security resources may also struggle to manage alerts across multiple platforms.",
       },
       type: "cards",
       items: [
         {
-          icon: "<path d=\"M12 3l10 18H2z\"/><path d=\"M12 10v5M12 18h.01\"/>",
+          icon: '<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/>',
           title: "Missed Security Alerts",
           text: "Important events can go unnoticed when alerts are not regularly reviewed and prioritized.",
         },
         {
-          icon: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>",
+          icon: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
           title: "Delayed Investigation",
           text: "Without timely analysis, it is harder to tell where a threat started or how far it has spread.",
         },
         {
-          icon: "<path d=\"M12 3l9 5-9 5-9-5z\"/><path d=\"M3 13l9 5 9-5\"/>",
+          icon: '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',
           title: "Fragmented Visibility",
           text: "Security information spread across systems can make related activity harder to identify.",
         },
         {
-          icon: "<circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2 20v-1a7 7 0 0 1 14 0v1M16 4a3.5 3.5 0 0 1 0 7M22 20v-1a6 6 0 0 0-4-5.6\"/>",
+          icon: '<circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a7 7 0 0 1 14 0v1M16 4a3.5 3.5 0 0 1 0 7M22 20v-1a6 6 0 0 0-4-5.6"/>',
           title: "Limited Security Resources",
           text: "Continuous monitoring and incident investigation require dedicated skills and staff time.",
         },
         {
-          icon: "<path d=\"M5 21V4M5 4h11l-2 4 2 4H5\"/>",
+          icon: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
           title: "Unclear Response Procedures",
           text: "Without defined escalation paths, teams may be uncertain about who should act.",
         },
         {
-          icon: "<path d=\"M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z\"/>",
+          icon: '<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/>',
           title: "After-Hours Exposure",
           text: "Threats that appear at night or over a weekend may go unchecked until the next working day.",
         },
@@ -153,37 +157,38 @@ const data = fillPortfolio<CyberPageData>({
         tag: "What we offer",
         heading: "Detection & Response\nAcross Your IT Environment",
         highlightLast: 4,
-        subhead: "Managed SOC and MDR services from GS IT bring monitoring, investigation and incident response into one agreed scope.",
+        subhead:
+          "Managed SOC and MDR services from GS IT bring monitoring, investigation and incident response into one agreed scope.",
       },
       type: "cards",
       items: [
         {
-          icon: "<path d=\"M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>",
+          icon: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
           title: "24/7 Security Monitoring",
           text: "Maintain visibility over connected IT environments through continuous monitoring within the agreed coverage, identifying unusual activity and threats early.",
         },
         {
-          icon: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 12l6-6M12 3v3M12 12a4 4 0 1 0 4 4\"/>",
+          icon: '<circle cx="12" cy="12" r="9"/><path d="M12 12l6-6M12 3v3M12 12a4 4 0 1 0 4 4"/>',
           title: "Threat Detection & Alert Triage",
           text: "Assess security alerts, validate suspicious activity and prioritize events according to their severity, context and potential business impact.",
         },
         {
-          icon: "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20 20l-4-4\"/>",
+          icon: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
           title: "Threat Investigation & Hunting",
           text: "Investigate suspicious events to understand their origin, scope and potential impact. Proactive threat hunting can help identify malicious indicators across available security data.",
         },
         {
-          icon: "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>",
+          icon: '<path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
           title: "Incident Response & Containment",
           text: "Coordinate responses to confirmed incidents. Depending on the agreement and pre-approved permissions, actions may include isolating affected endpoints or coordinating remediation.",
         },
         {
-          icon: "<circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2 20v-1a7 7 0 0 1 14 0v1M16 4a3.5 3.5 0 0 1 0 7M22 20v-1a6 6 0 0 0-4-5.6\"/>",
+          icon: '<circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a7 7 0 0 1 14 0v1M16 4a3.5 3.5 0 0 1 0 7M22 20v-1a6 6 0 0 0-4-5.6"/>',
           title: "Security Escalation & Coordination",
           text: "Keep your team informed during an incident, with severity, recommended actions and next steps shared through a defined escalation process.",
         },
         {
-          icon: "<path d=\"M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z\"/><path d=\"M14 3v6h6M8 13h8M8 17h5\"/>",
+          icon: '<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/>',
           title: "Security Reporting & Recommendations",
           text: "Review monitoring activity, investigated incidents and security findings through agreed reporting to identify recurring issues and improvement opportunities.",
         },
@@ -195,38 +200,39 @@ const data = fillPortfolio<CyberPageData>({
         tag: "Coverage",
         heading: "Security Environments Covered\nby Managed SOC",
         highlightLast: 3,
-        subhead: "Managed SOC and MDR services can provide visibility across multiple parts of your IT environment, subject to supported integrations and the agreed service scope.",
+        subhead:
+          "Managed SOC and MDR services can provide visibility across multiple parts of your IT environment, subject to supported integrations and the agreed service scope.",
       },
       note: "Monitoring coverage depends on deployed products, integration compatibility, available telemetry, licensing and the agreed service scope.",
       type: "cards",
       items: [
         {
-          icon: "<rect x=\"3\" y=\"3\" width=\"18\" height=\"7\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"18\" height=\"7\" rx=\"1.5\"/><path d=\"M7 6.5h.01M7 17.5h.01\"/>",
+          icon: '<rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h.01M7 17.5h.01"/>',
           title: "Endpoints & Servers",
           text: "Review endpoint and server alerts for suspicious behavior and potential indicators of compromise.",
         },
         {
-          icon: "<rect x=\"9\" y=\"2\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"2\" y=\"17\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"16\" y=\"17\" width=\"6\" height=\"5\" rx=\"1\"/><path d=\"M12 7v5M5 17v-3h14v3\"/>",
+          icon: '<rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-3h14v3"/>',
           title: "Networks & Firewalls",
           text: "Assess available network and firewall events for unusual connections and suspicious traffic.",
         },
         {
-          icon: "<path d=\"M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 8a4.5 4.5 0 0 1-.5 10z\"/>",
+          icon: '<path d="M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 8a4.5 4.5 0 0 1-.5 10z"/>',
           title: "Cloud & Microsoft 365",
           text: "Investigate security alerts from Microsoft 365 and other connected cloud services and workloads.",
         },
         {
-          icon: "<circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4 21v-1a8 8 0 0 1 16 0v1\"/>",
+          icon: '<circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/>',
           title: "Identity & Access",
           text: "Review supported authentication and access events for unusual sign-in activity.",
         },
         {
-          icon: "<path d=\"M12 3l9 5-9 5-9-5z\"/><path d=\"M3 13l9 5 9-5\"/>",
+          icon: '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',
           title: "Security Platforms",
           text: "Bring compatible security alerts and information into monitoring and investigation workflows.",
         },
         {
-          icon: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 7l9 6 9-6\"/>",
+          icon: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
           title: "Email Security",
           text: "Check supported email security alerts for phishing attempts, malicious links and unsafe attachments.",
         },
@@ -238,39 +244,46 @@ const data = fillPortfolio<CyberPageData>({
         tag: "Operational flow",
         heading: "How Managed SOC\n& MDR Works",
         highlightLast: 3,
-        subhead: "Security events follow a defined path, with clear responsibilities at each stage.",
+        subhead:
+          "Security events follow a defined path, with clear responsibilities at each stage.",
       },
       type: "steps",
       items: [
         {
           number: "01",
           title: "Connect Security Data Sources",
-          description: "Connect supported endpoints, servers, firewalls, networks, cloud platforms, identity systems and agreed security tools.",
+          description:
+            "Connect supported endpoints, servers, firewalls, networks, cloud platforms, identity systems and agreed security tools.",
         },
         {
           number: "02",
           title: "Monitor Security Events",
-          description: "Review available alerts and events to identify unusual activity, suspicious behavior and potential threats.",
+          description:
+            "Review available alerts and events to identify unusual activity, suspicious behavior and potential threats.",
         },
         {
           number: "03",
           title: "Validate & Investigate",
-          description: "Assess relevant alerts, gather context and investigate suspicious activity to determine whether further action is required.",
+          description:
+            "Assess relevant alerts, gather context and investigate suspicious activity to determine whether further action is required.",
         },
         {
           number: "04",
           title: "Escalate Potential Incidents",
-          description: "Share potential incidents with your named contacts, along with the severity level and the context they need to respond.",
+          description:
+            "Share potential incidents with your named contacts, along with the severity level and the context they need to respond.",
         },
         {
           number: "05",
           title: "Coordinate Response Actions",
-          description: "Recommend or carry out authorized containment actions within the agreed service permissions.",
+          description:
+            "Recommend or carry out authorized containment actions within the agreed service permissions.",
         },
         {
           number: "06",
           title: "Report & Improve",
-          description: "Provide agreed reports, incident summaries and recommendations to support ongoing security improvement.",
+          description:
+            "Provide agreed reports, incident summaries and recommendations to support ongoing security improvement.",
         },
       ],
       proc: {
@@ -311,7 +324,8 @@ const data = fillPortfolio<CyberPageData>({
         tag: "Key capabilities",
         heading: "Core Managed SOC\n& MDR Capabilities",
         highlightLast: 3,
-        subhead: "Technologies, integrations and investigation processes support the monitoring and response activities delivered through a managed security service.",
+        subhead:
+          "Technologies, integrations and investigation processes support the monitoring and response activities delivered through a managed security service.",
       },
       note: "Specific capabilities depend on the selected service, available integrations and contractual scope.",
       type: "numbered",
@@ -348,7 +362,8 @@ const data = fillPortfolio<CyberPageData>({
         tag: "MDR Providers",
         heading: "Managed Detection & Response\nService Options",
         highlightLast: 2,
-        subhead: "These MDR services are delivered by the respective vendors' security operations teams, with GS IT providing implementation and support based on the agreed service scope.",
+        subhead:
+          "These MDR services are delivered by the respective vendors' security operations teams, with GS IT providing implementation and support based on the agreed service scope.",
       },
       note: "",
       type: "providers",
@@ -364,9 +379,9 @@ const data = fillPortfolio<CyberPageData>({
           title: "Sophos MDR",
           href: "/store/endpoint-security/sophos/mdr",
           blocks: [
-            { 
+            {
               text: "Offers 24/7 monitoring, threat hunting and investigation across supported tools. Response depends on service tier and mode.",
-            } 
+            },
           ],
         },
         {
@@ -380,9 +395,9 @@ const data = fillPortfolio<CyberPageData>({
           title: "Falcon Complete Next-Gen MDR",
           href: "/crowdstrike-partner-dubai",
           blocks: [
-            { 
+            {
               text: "Investigates and remediates endpoint, identity and cloud threats around the clock.",
-            } 
+            },
           ],
         },
         {
@@ -396,9 +411,9 @@ const data = fillPortfolio<CyberPageData>({
           title: "Defender Experts MDR",
           href: "/microsoft-defender",
           blocks: [
-            { 
-              text: "Microsoft analysts investigate Defender incidents 24/7 and act or guide the response. Plan 2 adds selected third-party data.",
-            } 
+            {
+              text: "Microsoft analysts investigate Defender incidents 24/7 and act or guide the response. Plan 2, for organizations with 1,500 or more licensed seats, adds selected third-party data.",
+            },
           ],
         },
         {
@@ -412,9 +427,9 @@ const data = fillPortfolio<CyberPageData>({
           title: "FortiGuard Managed Detection & Response Service",
           href: "/store/network-security/fortinet/fortiedr",
           blocks: [
-            { 
+            {
               text: "Adds 24/7 alert triage, threat hunting and response guidance to FortiEDR and FortiXDR.",
-            } 
+            },
           ],
         },
       ],
@@ -425,37 +440,38 @@ const data = fillPortfolio<CyberPageData>({
         tag: "Why choose us",
         heading: "A Security Partner\nAligned With Your IT Team",
         highlightLast: 5,
-        subhead: "GS IT defines the monitoring scope, responsibilities and reporting with you, giving your team a clear view of the service.",
+        subhead:
+          "GS IT defines the monitoring scope, responsibilities and reporting with you, giving your team a clear view of the service.",
       },
       type: "cards",
       items: [
         {
-          icon: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/>",
+          icon: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
           title: "Security Scope Based on Your Environment",
           text: "Assess existing infrastructure and security tools to define an appropriate monitoring and response scope.",
         },
         {
-          icon: "<path d=\"M12 3l9 5-9 5-9-5z\"/><path d=\"M3 13l9 5 9-5\"/>",
+          icon: '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',
           title: "Support for Existing Security Investments",
           text: "Build on compatible security platforms already deployed across your organization, subject to integration requirements.",
         },
         {
-          icon: "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20 20l-4-4\"/>",
+          icon: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
           title: "Structured Monitoring & Investigation",
           text: "Use an organized approach to reviewing security events, investigating suspicious activity and prioritizing incidents.",
         },
         {
-          icon: "<path d=\"M5 21V4M5 4h11l-2 4 2 4H5\"/>",
+          icon: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
           title: "Defined Escalation Procedures",
           text: "Establish communication channels, customer responsibilities and response permissions before the service starts.",
         },
         {
-          icon: "<path d=\"M4 20V10M10 20V4M16 20v-7M22 20H2\"/>",
+          icon: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
           title: "Security Visibility & Reporting",
           text: "Show your team what was monitored, which incidents were investigated and which improvements are recommended next.",
         },
         {
-          icon: "<circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2 20v-1a7 7 0 0 1 14 0v1M16 4a3.5 3.5 0 0 1 0 7M22 20v-1a6 6 0 0 0-4-5.6\"/>",
+          icon: '<circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a7 7 0 0 1 14 0v1M16 4a3.5 3.5 0 0 1 0 7M22 20v-1a6 6 0 0 0-4-5.6"/>',
           title: "A Managed Approach to Security Operations",
           text: "Extend internal IT capabilities with managed monitoring and investigation support.",
         },
@@ -467,25 +483,29 @@ const data = fillPortfolio<CyberPageData>({
         tag: "Related services",
         heading: "Extend Your Protection\nBeyond Security Monitoring",
         highlightLast: 3,
-        subhead: "Add wider threat detection, vulnerability tracking and authorized testing to your managed SOC or MDR service.",
+        subhead:
+          "Add wider threat detection, vulnerability tracking and authorized testing to your managed SOC or MDR service.",
       },
       type: "related",
       items: [
         {
           href: "/xdr-solutions-dubai",
-          image: "/assets/images/cybersecurity/security-pages/xdr-hero-data-hub.webp",
+          image:
+            "/assets/images/cybersecurity/security-pages/xdr-hero-data-hub.webp",
           title: "XDR Solutions",
           text: "Correlated detection across endpoints, identity, email and cloud.",
         },
         {
           href: "/vulnerability-management",
-          image: "/assets/images/cybersecurity/security-pages/vm-hero-risk-desk.webp",
+          image:
+            "/assets/images/cybersecurity/security-pages/vm-hero-risk-desk.webp",
           title: "Vulnerability Management",
           text: "Find, prioritize and track security weaknesses across your systems.",
         },
         {
           href: "/vapt-testing-services",
-          image: "/assets/images/cybersecurity/security-pages/vapt-assessment-dashboard.webp",
+          image:
+            "/assets/images/cybersecurity/security-pages/vapt-assessment-dashboard.webp",
           title: "VAPT Services",
           text: "Authorized testing of networks, apps and APIs to expose security gaps.",
         },
@@ -504,64 +524,81 @@ const data = fillPortfolio<CyberPageData>({
       items: [
         {
           question: "What is a managed SOC service?",
-          answer: "A managed SOC is an outsourced security service that monitors connected IT systems, reviews alerts and investigates suspicious activity. Potential incidents are escalated to your team, helping your business maintain security visibility without running a complete SOC internally.",
+          answer:
+            "A managed SOC is an outsourced security service that monitors connected IT systems, reviews alerts and investigates suspicious activity. Potential incidents are escalated to your team, helping your business maintain security visibility without running a complete SOC internally.",
         },
         {
           question: "What is Managed Detection and Response (MDR)?",
-          answer: "MDR is a cybersecurity service that combines security monitoring with threat investigation, threat hunting and response support. Security specialists investigate suspicious activity and help organizations take appropriate action against potential threats.",
+          answer:
+            "MDR is a cybersecurity service that combines security monitoring with threat investigation, threat hunting and response support. Security specialists investigate suspicious activity and help organizations take appropriate action against potential threats.",
         },
         {
           question: "What is the difference between SOC as a Service and MDR?",
-          answer: "SOC as a Service provides outsourced security operations, including monitoring, alert triage and incident escalation. MDR places greater emphasis on managed threat detection, investigation and response. The actual capabilities included depend on the provider and service agreement.",
+          answer:
+            "SOC as a Service provides outsourced security operations, including monitoring, alert triage and incident escalation. MDR places greater emphasis on managed threat detection, investigation and response. The actual capabilities included depend on the provider and service agreement.",
         },
         {
           question: "Does managed SOC provide 24/7 security monitoring?",
-          answer: "Yes. GS IT offers managed SOC with up to 24/7 security monitoring. Your service agreement sets out the monitoring hours, analyst availability and escalation arrangements.",
+          answer:
+            "Yes. GS IT offers managed SOC with up to 24/7 security monitoring. Your service agreement sets out the monitoring hours, analyst availability and escalation arrangements.",
         },
         {
           question: "What systems can a managed SOC monitor?",
-          answer: "Depending on available integrations and the agreed service scope, a managed SOC can monitor security information from endpoints, servers, firewalls, networks, cloud environments, identity systems and supported security platforms.",
+          answer:
+            "Depending on available integrations and the agreed service scope, a managed SOC can monitor security information from endpoints, servers, firewalls, networks, cloud environments, identity systems and supported security platforms.",
         },
         {
           question: "Does MDR include threat hunting and incident response?",
-          answer: "Yes. MDR includes threat investigation and proactive threat hunting, while the level of incident response depends on your service agreement. With pre-approved permissions, actions can include isolating affected endpoints. In other cases, your IT team receives recommendations and carries out the remediation.",
+          answer:
+            "Yes. MDR includes threat investigation and proactive threat hunting, while the level of incident response depends on your service agreement. With pre-approved permissions, actions can include isolating affected endpoints. In other cases, your IT team receives recommendations and carries out the remediation.",
         },
         {
-          question: "Can managed SOC services work with existing security tools?",
-          answer: "Yes. Managed SOC services can often integrate with existing security platforms, provided the tools are supported and the required security data can be accessed. Compatibility and integration requirements should be assessed before onboarding.",
+          question:
+            "Can managed SOC services work with existing security tools?",
+          answer:
+            "Yes. Managed SOC services can often integrate with existing security platforms, provided the tools are supported and the required security data can be accessed. Compatibility and integration requirements should be assessed before onboarding.",
         },
         {
           question: "What is the difference between MDR and XDR?",
-          answer: "MDR is a managed service delivered by security specialists to detect, investigate and respond to threats. XDR is a technology approach that correlates security data across multiple layers to help identify and investigate threats. MDR providers may use XDR platforms as part of their service delivery.",
+          answer:
+            "MDR is a managed service delivered by security specialists to detect, investigate and respond to threats. XDR is a technology approach that correlates security data across multiple layers to help identify and investigate threats. MDR providers may use XDR platforms as part of their service delivery.",
           links: [{ text: "XDR platforms", href: "/xdr-solutions-dubai" }],
         },
         {
-          question: "Does my business still need an internal IT team if it uses MDR?",
-          answer: "In most cases, yes, although a managed IT provider can also fill that role. MDR covers the agreed security scope, while business systems, infrastructure, user access and other remediation still need day-to-day management.",
+          question:
+            "Does my business still need an internal IT team if it uses MDR?",
+          answer:
+            "In most cases, yes, although a managed IT provider can also fill that role. MDR covers the agreed security scope, while business systems, infrastructure, user access and other remediation still need day-to-day management.",
         },
         {
-          question: "Can managed SOC monitor Microsoft 365 and cloud environments?",
-          answer: "Supported Microsoft 365 and cloud security data can be integrated into monitoring and investigation workflows, depending on deployed products, licensing, permissions and available integrations.",
+          question:
+            "Can managed SOC monitor Microsoft 365 and cloud environments?",
+          answer:
+            "Supported Microsoft 365 and cloud security data can be integrated into monitoring and investigation workflows, depending on deployed products, licensing, permissions and available integrations.",
           links: [{ text: "Microsoft 365", href: "/microsoft-365-security" }],
         },
         {
           question: "How are security incidents investigated and escalated?",
-          answer: "Security analysts review alerts, validate suspicious activity, investigate relevant security data and assess potential impact. Incidents are escalated to designated customer contacts according to agreed severity levels and procedures. Approved response actions depend on the service agreement.",
+          answer:
+            "Security analysts review alerts, validate suspicious activity, investigate relevant security data and assess potential impact. Incidents are escalated to designated customer contacts according to agreed severity levels and procedures. Approved response actions depend on the service agreement.",
         },
         {
           question: "How much do managed SOC and MDR services cost in Dubai?",
-          answer: "Pricing depends on the number of endpoints, servers and other monitored assets, security platforms, monitoring coverage, investigation requirements, response responsibilities and reporting needs. A service assessment helps determine the appropriate scope and pricing.",
+          answer:
+            "Pricing depends on the number of endpoints, servers and other monitored assets, security platforms, monitoring coverage, investigation requirements, response responsibilities and reporting needs. A service assessment helps determine the appropriate scope and pricing.",
         },
         {
           question: "What are the benefits of SOC as a Service?",
-          answer: "SOC as a Service gives businesses managed security monitoring and investigation without building a full in-house SOC. It can reduce the cost of hiring analysts and running monitoring tools, speed up the review and escalation of alerts, scale as your environment grows, and let your internal IT team focus on business systems. The benefits you get depend on the agreed service scope and supported integrations.",
+          answer:
+            "SOC as a Service gives businesses managed security monitoring and investigation without building a full in-house SOC. It can reduce the cost of hiring analysts and running monitoring tools, speed up the review and escalation of alerts, scale as your environment grows, and let your internal IT team focus on business systems. The benefits you get depend on the agreed service scope and supported integrations.",
         },
       ],
     },
   ],
   cta: {
     id: "sm-quote",
-    image: "/assets/images/cybersecurity/security-pages/soc-hero-shield.webp",
+    narrowForm: true,
+    image: "/assets/images/cybersecurity/security-pages/cta.jpg",
     tag: "Free consultation",
     heading: "The Right SOC & MDR Scope\nStarts With Your Needs",
     highlightLast: 4,
@@ -591,7 +628,8 @@ const data = fillPortfolio<CyberPageData>({
       },
     ],
     formTitle: "Request Your SOC & MDR Consultation",
-    formSub: "Tell us what you need monitored and how you currently handle security incidents.",
+    formSub:
+      "Tell us what you need monitored and how you currently handle security incidents.",
     select: {
       name: "Service",
       label: "What do you need?",
@@ -604,7 +642,8 @@ const data = fillPortfolio<CyberPageData>({
       ],
     },
     messageLabel: "Tell us about your environment",
-    messagePlaceholder: "150 endpoints, 20 servers, Microsoft 365 E3, small IT team, no SOC in place…",
+    messagePlaceholder:
+      "150 endpoints, 20 servers, Microsoft 365 E3, small IT team, no SOC in place…",
     submit: "Submit request",
   },
 });
