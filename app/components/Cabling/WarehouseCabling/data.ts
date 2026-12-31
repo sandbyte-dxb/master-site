@@ -29,16 +29,32 @@ const heroData: FeatureItem = {
   heading: "Warehouse Cabling in Dubai",
   highlightLast: 3,
   subheading: "Cabling planned for your aisles, dock doors, offices and yard.",
-  description: "GS IT plans warehouse cabling and wiring for warehouses and distribution centers in Dubai: Wi-Fi, scanners, dock readers, cameras and sensors. We plan around your racking and roof height, protect cabling from heat, dust and forklifts, and install around live operations.",
+  description:
+    "GS IT plans warehouse cabling and wiring for warehouses and distribution centers in Dubai: Wi-Fi, scanners, dock readers, cameras and sensors. We plan around your racking and roof height, protect cabling from heat, dust and forklifts, and install around live operations.",
   backgroundImage: warehouseAssetPlaceholders.heroDesktop,
-  backgroundImageAlt: "Warehouse aisle with high pallet racking in a Dubai distribution center",
+  backgroundImageAlt:
+    "Warehouse aisle with high pallet racking in a Dubai distribution center",
   mobbanner: warehouseAssetPlaceholders.heroMobile,
   buttons: [
-    { text: "See what we cable", icon: "/assets/images/icons/fullarrow.svg", bgButton: "bg-primary", dark: true, href: "#what-we-provide", hideUrl: true },
-    { text: "Book a site survey", icon: "/assets/images/icons/fullarrow.svg", bgButton: "bg-white", dark: false, href: "#request", hideUrl: true },
+    {
+      text: "See what we cable",
+      icon: "/assets/images/icons/fullarrow.svg",
+      bgButton: "bg-primary",
+      dark: true,
+      href: "#what-we-provide",
+      hideUrl: true,
+    },
+    {
+      text: "Book a site survey",
+      icon: "/assets/images/icons/fullarrow.svg",
+      bgButton: "bg-white",
+      dark: false,
+      href: "#request",
+      hideUrl: true,
+    },
   ],
   points: [
-    { value: "90 m", desc: "Zone cabinet limit" },
+    { value: "End-to-End", desc: "Cabling installation and testing" },
     { value: "Cat6A + PoE", desc: "Every access point" },
     { value: "Zone Records", desc: "Drawings and test results" },
   ],
