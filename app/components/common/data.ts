@@ -24,6 +24,9 @@ export const portfolioFormatted = {
   projects: withCommas(portfolioData.projects),
 };
 
+// Office opening times, used in contactData below (the ProfessionalService schema has its own copy in seo-schema/businessSchema.ts).
+const OFFICE_TIMES = "8:30am to 5:30pm";
+
 // GS IT contact details used across pages. Change the number here and every page follows.
 // JSON data files use the {phone} and {phone_href} tokens instead (filled by fillPortfolio).
 export const contactData = {
@@ -39,9 +42,10 @@ export const contactData = {
   ],
   // Working hours as label and value (footer, Contact Us, ContactStrip)
   workingHours: [
-    { label: "Mon - Fri", value: "8:30am to 5:30pm" },
+    { label: "Mon - Fri", value: OFFICE_TIMES },
     { label: "Remote Support", value: "Available 24/7" },
   ],
+  officeHours: `Monday to Friday, ${OFFICE_TIMES}`, // the same hours, for use in a sentence
 };
 export const statsData = [
   {

@@ -18,7 +18,7 @@ export const CASE_WORDS: string[] = [
 
   // Services and business
   "IT", "AV", "MEP", "AMC", "ELV", "SLA", "QA", "AI", "GenAI", "ML", "LLM", "MCP", "NLP", "SOC", "NOC", "JAFZA", "MSP", "ISP", "SME", "SMB",
-  "CEO", "CIO", "vCIO", "HR", "HRMS", "ERP", "CRM", "KPI", "OEM", "RMA", "BOQ", "POC", "BYOD", "BYOM", "VAPT", "VMDR", "CapEx", "OpEx", "DevOps",
+  "CEO", "CIO", "vCIO", "HR", "CV", "HRMS", "ERP", "CRM", "KPI", "OEM", "RMA", "BOQ", "POC", "BYOD", "BYOM", "VAPT", "VMDR", "CapEx", "OpEx", "DevOps",
   "SaaS", "SOCaaS", "BaaS", "DaaS", "DRaaS", "BCDR", "BCP", "BIA", "DR", "CCaaS", "FGaaS", "FWaaS", "RTO", "RPO", "RMM", "HVAC", "BMS", "PMS", "POS", "ATM", "GIS",
   "SCADA", "CAD", "ISO", "IEEE", "FCC", "CE", "UL", "RoHS", "WEEE", "UKCA", "ETL", "CB", "VCCI", "BSMI", "RCM", "ISED", "SGCC", "KC", "NOM", "OT",
   "ID", "PIN", "QR", "CMS", "LMS", "KG", "STEM", "SCU", "TechMagic", "MultiBank", "SPC", "SVG", "DWG", "ICU", "AED",
@@ -67,7 +67,7 @@ export const CASE_WORDS: string[] = [
 
   // Operating systems and software
   "macOS", "iOS", "iPadOS", "IOS", "ChromeOS", "webOS", "RoomOS", "CollabOS", "HarmonyOS", "VideoOS", "iPhone", "iPad",
-  "MacBook", "SharePoint", "OneDrive", "PowerPoint", "YouTube", "ChatGPT", "OpenAI", "InfoPath",
+  "MacBook", "SharePoint", "OneDrive", "PowerPoint", "YouTube", "ChatGPT", "OpenAI", "InfoPath", "LinkedIn", "SalesIQ",
 
   // Fortinet
   "FortiGate", "FortiAP", "FortiSwitch", "FortiSwitchOS", "FortiOS", "FortiAnalyzer", "FortiManager", "FortiClient",
@@ -112,7 +112,7 @@ export const NAME_WORDS: string[] = [
   "Crestron", "Extron", "Fortinet", "Huawei", "Jabra", "Logitech", "Microsoft", "Microsoft Teams", "Microsoft 365",
   "Teams Rooms", "Azure", "Intune", "Entra", "Copilot", "Mimecast", "Barracuda", "Proofpoint", "Palo Alto Networks", "Prisma", "Cloudflare", "Kubernetes", "Python", "Microsoft Defender", "Falcon Insight", "Falcon Complete", "Qualys", "Active Directory", "Juniper", "Linux", "Telnet", "Safetica", "Sennheiser",
   "Shure", "Sophos", "Synology", "Ubiquiti", "Veeam", "Yamaha", "Yealink", "Yeastar", "Linkus", "Mitel", "HP Poly", "Poly", "Neat",
-  "Zoom Rooms", "Google Meet", "Google", "Android", "Apple", "Mac", "Samsung", "Hikvision", "Dahua", "Bosch",
+  "Zoom Rooms", "Google Meet", "Google Analytics", "Google Ads", "Microsoft Clarity", "Google", "Android", "Apple", "Mac", "Samsung", "Hikvision", "Dahua", "Bosch",
   "Honeywell", "Genetec", "Avigilon", "Kramer", "Epson", "Dell", "Dell Technologies", "Hewlett Packard Enterprise", "Lenovo", "Wandr", "Lessn", "Scrybe", "Amplifyr", "Schoology", "Moodle", "Google Classroom", "Chromebook",
   "Hubware", "Mali", "Etisalat", "Facebook", "Instagram", "Canva", "Bluetooth", "Cortex", "Dante",
   "Dropbox", "Zimbra", "Zoho", "Zoho Mail", "Plesk", "Gmail", "Google Workspace", "Exchange Online", "Sony", "Polywall", "Panoptec",

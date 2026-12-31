@@ -58,7 +58,8 @@ export default function PartnerGroups({ data, variant, subtitleClass, uniformLog
         </div>
 
         {data.creds && (
-          <ul className="mt-6 grid gap-3 md:grid-cols-2 md:gap-5 xl:grid-cols-4">
+          // Five cards: one row of five from xl; on tablets the last one takes the full row
+          <ul className={`mt-6 grid gap-3 md:grid-cols-2 md:gap-5 ${data.creds.length === 5 ? "md:max-xl:[&>li:last-child]:col-span-2 xl:grid-cols-5" : "xl:grid-cols-4"}`}>
             {data.creds.map((c) => (
               <li key={c.title} className="flex gap-3.5 rounded-[14px] bg-[#F6F6F6] p-4 md:block md:p-[22px]">
                 <span className="grid size-10 shrink-0 place-items-center rounded-lg bg-[#EEF5FF] text-primary md:mb-4">

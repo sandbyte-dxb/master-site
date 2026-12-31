@@ -15,7 +15,7 @@ const TITLE = "Jabra Partner Dubai | PanaCast Video Bars UAE | GS IT";
 const DESCRIPTION =
   "GS IT is a Jabra partner in Dubai. We supply, install and support Jabra PanaCast video bars for huddle rooms to boardrooms. Talk to an AV engineer today.";
 
-// Share image: the mobile banner (jabra/jabra-hero-mobile.jpg), with its real size and type and the banner alt.
+// Share image: the mobile banner (jabra/jabra-hero-v3-mobile.jpg), with its real size and type and the banner alt.
 export async function jabraPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(data.bannerData);
   const images = image ? [image] : undefined;

@@ -521,7 +521,7 @@ const amcData: AmcData = {
     text: "Every visit ends with a written readiness report: what was tested, what was fixed and what needs a decision. Useful evidence for business continuity audits.",
     kpis: [
       { value: "0–10 min", label: "Remote response on all priorities" },
-      { value: "Up to 24/7", label: "Remote support, based on plan" },
+      { value: "4 hours", label: "On-site attendance target when the whole AV system is down" },
     ],
   },
   items: [

@@ -15,7 +15,7 @@ const ROUTES = {
   bio: "/biometric-attendance-solutions-dubai", // live /
   cctv:"/cctv-solutions",
   // sira-approved-cctv-company-dubai
-  ipPhone: "/ip-phone-solutions",
+  ipPhone: "/ip-telephone-solutions-dubai",
   vist: "/visitor-management-system",
   accessControl: "/access-control-systems",
   cabling: "/structured-cabling-company",

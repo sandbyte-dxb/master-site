@@ -382,6 +382,7 @@ const partnersData: PartnerGroupsData = {
     { icon: ICON.people, title: "Certified AV Engineers", text: "AVIXA CTS and ANP, plus AMX, Crestron and Biamp certifications." },
     { icon: ICON.shield, title: "SIRA Requirements", text: "Delivered to SIRA requirements where the facility is regulated." },
     { icon: ICON.checkbox, title: "Partner Status", text: "Crestron Certified Integrated Partner, Yealink Gold Partner and authorized Biamp dealer." },
+    { icon: ICON.screenCheck, title: "Tested as One System", text: "The video wall, operator desks, controls and calls are tested together before your operators take over." },
   ],
 };
 
@@ -616,7 +617,7 @@ const amcData: AmcData = {
     text: "Every preventive maintenance visit ends with an inspection report covering tested hardware, resolved issues and current system health. You can use it as evidence in audits and management reviews.",
     kpis: [
       { value: "0–10 min", label: "Remote response on all priorities" },
-      { value: "Up to 24/7", label: "Remote support, based on plan" },
+      { value: "4 hours", label: "On-site attendance target when the whole AV system is down" },
     ],
   },
   items: [

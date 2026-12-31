@@ -30,10 +30,10 @@ export default function DayTimeline({ data, variant, subtitleClass }: Props) {
                   aria-hidden="true"
                   className={`absolute -left-[7px] top-1.5 size-3 rounded-full border-2 border-primary ${end ? "bg-primary" : "bg-white"}`}
                 />
-                <span className="pt-0.5 text-[13px] font-medium uppercase tracking-[0.06em] text-primary">{s.time}</span>
+                <span className="pt-0.5 text-16 font-medium uppercase  text-primary">{s.time}</span>
                 <div>
                   <h3 className="text-[18px] font-medium leading-[1.35] tracking-[-0.03em] text-[#111]">{s.title}</h3>
-                  <p className="mt-0.5 max-w-[70ch] text-[15px] text-paragraph">{s.text}</p>
+                  <p className="mt-0.5 max-w-[70ch] text-18 text-paragraph">{s.text}</p>
                 </div>
               </li>
             );

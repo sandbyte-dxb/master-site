@@ -7,7 +7,18 @@ export const page: MicrosoftPageContent = {
   slug: "microsoft-partner-dubai",
   heroPhoto: true, // full-width photo banner (was a framed product shot)
   heroOverlay: true, // white fade on the left, behind the copy
-  heroTabletOverlay: true, // tablets: white fade behind the copy, as on the other Microsoft pages (never the mobile banner on tablet)
+  heroImageQuality: 90, // banner photos at quality 90, so the woman, the laptop and the badge look sharp
+  heroMobileImageHeight: 340, // phones: banner photo 340px tall
+  // White fade over the photo (% of the banner width): solid white up to `solid`, clear from `end`. Tablets use the
+  // desktop photo with this fade (never the mobile banner). At 768px it ends before the badge; from 1024px it ends
+  // before the woman, most of the laptop and the badge.
+  heroOverlayFade: [
+    { solid: 62, end: 78 },
+    { from: 1024, solid: 46, end: 58 },
+    { from: 1280, solid: 46, end: 64 },
+    { from: 1440, solid: 44, end: 62 },
+    { from: 1715, solid: 40, end: 58 },
+  ],
   hero: {
     tag: "Microsoft Solutions Partner",
     heading: "Microsoft partner in Dubai\nfor Microsoft 365, security and Azure",
@@ -15,7 +26,7 @@ export const page: MicrosoftPageContent = {
     description: "GS IT is a Microsoft Solutions Partner supplying Microsoft 365, Microsoft security and Azure to businesses across the UAE. We license it, move your data across, secure it and support it after go-live. One partner from license to support.",
     backgroundImage: "/assets/images/microsoft/microsoft-partner-dubai-banner-image.jpeg",
     backgroundImageAlt: "Professional working on a laptop in a bright Dubai office",
-    mobbanner: "/assets/images/microsoft/microsoft-partner-dubai-mob-banner.jpg",
+    mobbanner: "/assets/images/microsoft/microsoft-partner-dubai-mob-banner-v2.jpg", // 1678×1462 (390×340 shape), cut from the desktop photo around the woman, the laptop and the badge; also the share image
     buttons: [
       {
         text: "Explore products",

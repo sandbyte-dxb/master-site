@@ -3,7 +3,7 @@ import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { FeatureGridData } from "@/app/components/CiscoProduct/Sections/FeatureGrid";
 import type { ProcedureDataType } from "@/app/components/common/Sections/ProcedureSteps";
-import type { CtaDataType } from "@/app/components/common/Sections/BarcoCta";
+import type { FeatureItem as FooterCtaData } from "@/app/components/common/Banner/FooterCta";
 import type { ProductRangeData } from "./Sections/ProductRange";
 import type { SoftwareGridData } from "./Sections/SoftwareGrid";
 import type { KpiTrustData } from "./Sections/KpiTrust";
@@ -21,9 +21,9 @@ export const bannerData: FeatureItem = {
   heading: "MAXHUB Partner in Dubai\n for Workplaces & Classrooms",
   highlightLast: 4,
   description: "GS IT is an Authorized MAXHUB Partner in Dubai delivering end-to-end supply, site installation, and system configuration across corporate and academic environments throughout the UAE.",
-  backgroundImage: `${IMG}/maxhub-partner-hero-wide.webp`,
-  backgroundImageAlt: "Teacher and students using a MAXHUB interactive display in a classroom", // photo on the right of a wide canvas, so large screens are not zoomed in
-  mobbanner: `${IMG}/mob-maxhub-partner-hero.webp`,
+  backgroundImage: `${IMG}/maxhub-hero-v2.jpg`, // 1851×740, dark edge at the bottom trimmed
+  backgroundImageAlt: "Presenter speaking to an audience beside a large MAXHUB display on the wall",
+  mobbanner: `${IMG}/maxhub-hero-v2-mobile.jpg`, // 849×740 (390×340 shape), cut around the wall display and the presenter; also the share image
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#products", hideUrl: true },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -283,11 +283,15 @@ export const faqHeaderData = {
   ],
 };
 
-export const ctaData: CtaDataType = {
+// Closing CTA on the common photo CTA (FooterCta), as on /logitech-partner-dubai; the steps show as stacked points
+export const ctaData: FooterCtaData = {
+  backgroundImage: `${IMG}/maxhub-cta-v2.jpg`, // 1856×765, designer export
+  backgroundImageAlt: "Display on a mobile stand showing a video call in an office lounge with purple chairs",
+  mobbanner: `${IMG}/maxhub-cta-v2-mobile.jpg`, // 878×765 (390×340 shape), cut around the display, the chairs and the table
   tag: "Get started",
-  image: `${IMG}/maxhub-cta-meeting-room.webp`,
   heading: "Plan Your\n Next MAXHUB Space",
   highlightLast: 3,
-  steps: ["Share a floor plan or a list of your spaces.", "We survey the site and arrange a live demo.", "Supply begins after you approve the proposal."],
-  button: { text: "Book a consultation", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },
+  points: ["Share a floor plan or a list of your spaces.", "We survey the site and arrange a live demo.", "Supply begins after you approve the proposal."],
+  cta: "Book a consultation",
+  ctaHref: CONTACT_URL,
 };

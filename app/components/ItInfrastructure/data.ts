@@ -309,7 +309,7 @@ export const infrastructureData = {
             "On-premises IP PBX and desk phones that bring calls, extensions and voicemail into one system.",
           image: "/assets/images/it-infrastructure/physical3.jpeg",
           highlighted: true,
-          url: "/ip-phone-solutions",
+          url: "/ip-telephone-solutions-dubai",
         },
         {
           id: "cloud-pbx",

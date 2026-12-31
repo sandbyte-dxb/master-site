@@ -177,7 +177,8 @@ export const callCenterSolutions: CyberSolutionContent = {
           kind: "band",
           title: "Planning a new contact center or replacing an old one?",
           text: "GS IT can plan the queues, channels and routing rules that suit your team size and working hours.",
-          buttons: [{ text: "Discuss Your Contact Center", href: QUOTE, hideUrl: true }],
+          buttons: [{ text: "Discuss Your Contact Center", shortText: "Discuss your center", href: QUOTE, hideUrl: true }],
+          fitButtons: true, // phones: the button swaps to its short label instead of wrapping
         },
       ],
     },
@@ -409,9 +410,9 @@ export const callCenterSolutions: CyberSolutionContent = {
                 "Callback and overflow options help customers get through at busy times without a long wait.",
             },
             {
-              title: "Growth Without Replacement",
+              title: "Room to Grow",
               description:
-                "Add agents and channels as your business grows, while your team keeps the same platform.",
+                "Add agents and channels as your business grows, within the limits of your platform and license.",
             },
           ],
         },
