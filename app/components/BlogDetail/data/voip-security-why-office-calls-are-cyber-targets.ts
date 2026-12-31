@@ -27,8 +27,6 @@ export const voipSecurityWhyOfficeCallsAreCyberTargets: BlogPostContent = {
     "alt": "Person working on a laptop showing a shield icon protecting a call between two users"
   },
   "dek": "The controls that protect IP phone systems from toll fraud, eavesdropping and disruption, and what to do if fraud happens.",
-  "date": "2026-12-11",
-  "readTime": "3 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

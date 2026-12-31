@@ -11,6 +11,7 @@ export interface itemtype {
   type: string;
   image?: string;
   alt?: string; // optional alt text for the image; falls back to the title
+  imageClass?: string; // optional: extra classes for the image, e.g. "object-right" to keep a person at its right edge in view
   icon?: string;
   label?: string;
   title: string;
@@ -92,7 +93,7 @@ function OverviewCell({
           fill
           // Matches the grid: 1 column below 640px, 2 from sm, 3 from lg
           sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-          className="object-cover"
+          className={`object-cover ${item.imageClass ?? ""}`}
         />
       </div>
     );

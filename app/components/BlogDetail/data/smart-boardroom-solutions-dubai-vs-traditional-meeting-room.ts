@@ -28,8 +28,6 @@ export const smartBoardroomSolutionsDubaiVsTraditionalMeetingRoom: BlogPostConte
     "alt": "Traditional meeting room with a projector beside a smart boardroom with a video wall"
   },
   "dek": "The failures that justify an upgrade, what the room needs to support it and how to judge the cost over the room's full life.",
-  "date": "2026-12-11",
-  "readTime": "3 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

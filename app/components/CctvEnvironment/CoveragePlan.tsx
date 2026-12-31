@@ -64,7 +64,7 @@ export default function CoveragePlan({ data }: { data: CoverageSection }) {
     <div className="mt-52 flex flex-col [overflow-anchor:none] lg:grid lg:items-start lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-12">
       <figure
         style={{ "--o": Number(open) * 2 } as CSSProperties}
-        className={`m-0 max-lg:order-(--o) max-lg:mt-2 max-lg:mb-4 ${open ? "flex" : "hidden lg:flex"} flex-col gap-3 overflow-hidden rounded-2xl border-[6px] border-[#f2f2f2] bg-white p-4 shadow-[0_24px_48px_-28px_rgba(17,74,159,0.35)]`}
+        className={`m-0 max-lg:order-(--o)  max-lg:mb-4 ${open ? "flex" : "hidden lg:flex"} flex-col gap-3 overflow-hidden rounded-2xl border-[6px] border-[#f2f2f2] bg-white p-4 shadow-[0_24px_48px_-28px_rgba(17,74,159,0.35)]`}
       >
         <figcaption className="flex flex-wrap items-center justify-between gap-2">
           <b className="text-[18px] font-medium text-paragraph">{data.plan.title}</b>
@@ -93,7 +93,7 @@ export default function CoveragePlan({ data }: { data: CoverageSection }) {
                   {...(small ? { "aria-expanded": isOpen } : { "aria-pressed": on })}
                   onClick={() => toggle(n)}
                   className={`grid w-full cursor-pointer grid-cols-[42px_1fr_24px] items-center gap-x-4 lg:grid-cols-[42px_1fr] lg:items-start rounded-xl p-3 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
-                    on ? "bg-[#eef5ff] shadow-[inset_3px_0_0_#114a9f]" : "hover:bg-[#f8f9fd]"
+                    on ? "bg-[#eef5ff] my-2 shadow-[inset_3px_0_0_#114a9f]" : "hover:bg-[#f8f9fd]"
                   }`}
                 >
                   <span aria-hidden="true" className="flex size-[42px] items-center justify-center rounded-lg bg-primary text-[16px] font-medium text-white">

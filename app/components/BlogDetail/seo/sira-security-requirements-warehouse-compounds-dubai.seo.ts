@@ -9,7 +9,7 @@ export const siraSecurityRequirementsWarehouseCompoundsDubaiSeo: BlogPostSeo = {
   "path": "/blogs/sira-security-requirements-warehouse-compounds-dubai",
   "headline": "SIRA Requirements for Warehouses & Warehouse Compounds",
   "schemaDescription": "What SIRA's Preventive Systems Manual requires for warehouses and warehouse compounds in Dubai: camera views by location, alarms, recording, health monitoring and approvals.",
-  "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
   "articleSection": "ELV & Surveillance"
 };

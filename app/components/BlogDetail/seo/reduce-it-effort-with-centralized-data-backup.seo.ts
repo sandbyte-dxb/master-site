@@ -9,7 +9,7 @@ export const reduceItEffortWithCentralizedDataBackupSeo: BlogPostSeo = {
   "path": "/blogs/reduce-it-effort-with-centralized-data-backup",
   "headline": "Business Backup & Recovery Checklist",
   "schemaDescription": "A backup and recovery checklist for businesses: recovery objectives, what to back up, off-site and immutable copies, restore testing and who is responsible.",
-  "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "datePublished": "2026-11-23",
+  "dateModified": "2026-11-23",
   "articleSection": "Cybersecurity"
 };

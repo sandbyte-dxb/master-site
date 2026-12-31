@@ -69,6 +69,7 @@ export interface Sample {
   table?: {
     columns: string[];
     rows: { cells: (string | { code: string; before?: string })[]; status: { text: string; tone: "red" | "amber" | "blue" | "green" } }[];
+    fitPhones?: boolean; // optional: below 768px every column fits the card (smaller text, grid lines, tinted header) instead of scrolling sideways
   };
   foot?: string; // small note at the bottom
 }
@@ -455,6 +456,7 @@ export interface CyberSolutionPage {
     image?: string;
     imageAlt?: string; // optional alt text for that photo; left off, the photo stays decorative (alt="")
     narrowForm?: boolean; // optional: form card at most 542px wide, like the IT AMC page (BaaS)
+    mediumForm?: boolean; // optional: form card 620px wide on screens from 1440px, between the default and narrowForm; default off
     noImage?: boolean; // optional: photo layout on a plain white section, without the photo or its fade; default off
     steps?: { title: string; text: string }[];
     stepChecks?: boolean; // optional (default off), navy layout: check marks in place of the step numbers

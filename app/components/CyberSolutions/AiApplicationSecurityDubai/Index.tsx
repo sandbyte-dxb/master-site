@@ -21,7 +21,7 @@ export const heroBanner = { mobbanner: page.hero.mobbanner, backgroundImage: pag
 const Index = async () => (
   <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: solutionJsonLd(page) }} />
-    <Hero page={page} />
+    <Hero page={page} tabletFade buttonsOneLine />
     <LogosSection s={section(page, 0, "logos")} />
     <ChoicesSection s={section(page, 1, "choices")} /> {/* #ai-what */}
     <GridSection s={section(page, 2, "grid")} /> {/* #ai-threats */}

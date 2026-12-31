@@ -70,7 +70,7 @@ function LinkedParagraph({
           {linkParts[0]}
           <Link
             href={link.href}
-            className={`font-bold underline underline-offset-2 decoration-from-font ${
+            className={`font-bold underline underline-offset-2 decoration-from-font hover:no-underline ${
               mobile ? "text-paragraph" : "text-primary"
             }`}
           >
@@ -105,13 +105,13 @@ function Callout({
       }
     >
       {data.links && data.links.length > 0 ? (
-        linkPhrases(data.text, data.links, "font-bold underline underline-offset-2")
+        linkPhrases(data.text, data.links, "font-bold underline underline-offset-2 hover:no-underline")
       ) : data.linkText && data.href && parts ? (
         <>
           {parts[0]}
           <Link
             href={data.href}
-            className="font-bold underline underline-offset-2"
+            className="font-bold underline underline-offset-2 hover:no-underline"
           >
             {data.linkText}
           </Link>

@@ -9,7 +9,7 @@ export const azureFirewallForWindowsVirtualDesktopProtectionSeo: BlogPostSeo = {
   "path": "/blogs/azure-firewall-for-windows-virtual-desktop-protection",
   "headline": "Securing Azure Virtual Desktop with Azure Firewall",
   "schemaDescription": "A technical guide to protecting Azure Virtual Desktop host pools with Azure Firewall: routing, the WindowsVirtualDesktop FQDN tag, DNS proxy, scale-in disconnections and TLS inspection.",
-  "datePublished": "2026-12-11",
-  "dateModified": "2026-12-11",
+  "datePublished": "2026-09-18",
+  "dateModified": "2026-09-18",
   "articleSection": "Cloud & AI"
 };

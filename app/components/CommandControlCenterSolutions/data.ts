@@ -10,7 +10,7 @@ import type { CenterTypesData } from "./sections/CenterTypes";
 import type { TechComponentsData } from "./sections/TechComponents";
 import type { ProblemsDataType } from "@/app/components/common/AvSections/ProblemSolution";
 import type { AmcData } from "@/app/components/common/AvSections/AmcSection";
-import type { RelatedListData } from "./sections/RelatedList";
+import type { RelatedServicesData } from "@/app/components/common/AvSections/RelatedServicesSection";
 
 // Visible content of /command-and-control-center-solutions, from the approved page design (index.html).
 // Head tags and JSON-LD are in ./seo.ts. {years}, {clients_formatted} and the other tokens are filled by fillPortfolio.
@@ -62,7 +62,7 @@ const bannerData: BannerData = {
   heading: "Command & Control Center \n Solutions in Dubai",
   highlightLast: 3,
   description:
-    "Video walls, operator consoles and control systems that put every system your team watches in one place, so they can see an incident and act on it. Designed, installed and supported by GS IT across the UAE.",
+    "Give your operators a clear view of each incident with video walls, consoles and control systems designed, installed and supported by GS IT.",
   backgroundImage: `${IMG}/banner.jpg`,
   // One alt for every screen size (mob-banner.jpg is a crop of banner.jpg); also the share image alt.
   // The design shows the banner as a CSS background with no alt, so this is written from the photo.
@@ -73,16 +73,16 @@ const bannerData: BannerData = {
       text: "Explore center types",
       icon: "ArrowRight",
       hoverScroll: true,
-      bgButton: "bg-white",
-      dark: false,
+      bgButton: "bg-primary",
+      dark: true,
       href: "#types",
       hideUrl: true,
     },
     {
       text: "Book an assessment",
       icon: "ArrowRight",
-      bgButton: "bg-primary",
-      dark: true,
+      bgButton: "bg-white",
+      dark: false,
       href: enquiryHref("new"),
       hideUrl: true,
     },
@@ -90,8 +90,8 @@ const bannerData: BannerData = {
   points: [
     { value: "{years}+ years", desc: "Delivering AV & IT in the UAE" },
     { value: "{clients_formatted}+", desc: "UAE businesses supported" },
-    { value: "{employees}+", desc: "In-house specialists" },
-    { value: "{google_score}", desc: "Google rating" },
+    { value: "{av_engineers}+", desc: "Certified AV engineers" },
+    { value: "500+", desc: "AV projects delivered" },
   ],
 };
 
@@ -100,7 +100,7 @@ const overviewData: ITArchitectureData = {
   heading: "Shared Situational Awareness \n for Operators & Leaders",
   highlightLast: 3,
   subhead:
-    "A command and control center is a room where operators watch live video, maps, alarms and system data on a shared video wall and coordinate the response from their desks. GS IT designs command and control centers around how your operators work, with controls a new shift can pick up quickly and room to add desks and feeds later.",
+    "A command and control center gives operators live video, maps, alarms and system data on a shared video wall, which helps them coordinate a response from their desks. GS IT plans the center around your operators' daily tasks, with simple controls for each shift and space for future growth.",
   // Photo, four cards, photo (common GridwithImageCard)
   items: [
     {
@@ -109,10 +109,10 @@ const overviewData: ITArchitectureData = {
       alt: "Operators at their consoles in front of a wall of live camera feeds and a weather map",
       title: "Operator consoles",
     },
-    { type: "card", icon: ICON.people, title: "Workflow-Led Room Layout", description: "Feeds sit on the wall in the order operators use them when they review and handle a live incident." },
+    { type: "card", icon: ICON.people, title: "Workflow-Led Room Layout", description: "Feeds are arranged on the wall to match how operators review and manage incidents." },
     { type: "card", icon: ICON.screenCheck, title: "Designed for 24/7", description: "Front service access lets engineers fix faults without shutting the room down." },
-    { type: "card", icon: ICON.gauge, title: "Simple Operator Controls", description: "Touch panels are kept simple, so a new shift can take over a console with little training." },
-    { type: "card", icon: ICON.expand, title: "Capacity to Expand Later", description: "Spare capacity is built in, so you can add operator desks and video feeds when your coverage grows." },
+    { type: "card", icon: ICON.gauge, title: "Simple Operator Controls", description: "Touch panels use a clear layout that operators on a new shift can learn with little training." },
+    { type: "card", icon: ICON.expand, title: "Capacity to Expand Later", description: "Extra operator desks and video feeds can be added to the system as your coverage grows." },
     {
       type: "image",
       image: `${IMG}/utility-control-desk.jpg`,
@@ -189,7 +189,7 @@ const typesData: CenterTypesData = {
       tab: CENTER_TYPES[2],
       who: "Corporate & site security",
       title: "Security Operations Center",
-      lead: "Bring cameras, alarms and access control into one view, so incidents are verified and handled fast.",
+      lead: "Bring cameras, alarms and access control into one view to verify and handle incidents quickly.",
       wall: "24/7-rated LCD wall for continuous viewing",
       ops: "Camera, alarm and access desks",
       ctl: "Alarm-led layouts with operator push",
@@ -211,7 +211,7 @@ const typesData: CenterTypesData = {
       tab: CENTER_TYPES[3],
       who: "IT, telecom & service providers",
       title: "Network Operations Center",
-      lead: "Keep links, servers and services visible to the whole team, so faults are spotted and owned quickly.",
+      lead: "Make links, servers and services visible to the whole team, which helps engineers find and assign faults early.",
       wall: "Dashboards, alerts and topology views",
       ops: "Tiered engineer desks",
       ctl: "Desk-to-wall push with saved layouts",
@@ -235,7 +235,7 @@ const typesData: CenterTypesData = {
       tab: CENTER_TYPES[4],
       who: "Power, water, oil & gas",
       title: "Utilities & Energy Control",
-      lead: "Give control engineers one view of plant and network status, with alarms that cannot be missed.",
+      lead: "Give control engineers one view of plant and network status, with alarms shown prominently.",
       wall: "Network diagram across the full wall",
       ops: "Control engineer and field liaison desks",
       ctl: "Role-based control of wall layouts",
@@ -282,15 +282,15 @@ const typesData: CenterTypesData = {
 
 const componentsData: TechComponentsData = {
   tag: "Technical Components",
-  heading: "What Goes Into \n Your Command Center",
+  heading: "What Goes into \n Your Command Center",
   highlightLast: 3,
-  subhead: "The hardware behind the wall, the desks and the network, grouped the way we design and install it.",
+  subhead: "The right equipment keeps information clear, operators connected and the room running through each shift. GS IT selects and integrates these components to suit your operations.",
   tabs: [
     {
       title: "Visualization",
       image: { src: `${IMG}/tech-visualization.jpg`, alt: "Operators at a curved control room desk in front of a large video wall" },
       items: [
-        { icon: ICON.ledWall, title: "Fine-Pitch LED Walls", text: "No gaps between panels, so maps can span the wall." },
+        { icon: ICON.ledWall, title: "Fine-Pitch LED Walls", text: "No bezels between panels, so maps can span the wall." },
         { icon: ICON.lcdWall, title: "LCD Video Walls", text: "Narrow-bezel tiles rated for round-the-clock use." },
         { icon: ICON.touchScreen, title: "Interactive Briefing Displays", text: "Touch screens for briefings and incident planning." },
         { icon: ICON.screen, title: "Supervisor Displays", text: "Side screens for supervisors and breakout teams." },
@@ -302,7 +302,7 @@ const componentsData: TechComponentsData = {
       items: [
         { icon: ICON.chip, title: "Video Wall Controllers", text: "Place any source in any window and save it." },
         { icon: ICON.network, title: "Networked AV", text: "IP encoders and decoders share sources across rooms." },
-        { icon: ICON.kvm, title: "KVM over IP", text: "One keyboard and mouse reach every system." },
+        { icon: ICON.kvm, title: "KVM over IP", text: "One keyboard and mouse reach connected systems." },
         { icon: ICON.layout, title: "Wall Management Software", text: "Drag-and-drop layouts with saved presets." },
       ],
     },
@@ -320,7 +320,7 @@ const componentsData: TechComponentsData = {
       title: "Infrastructure",
       image: { src: `${IMG}/tech-infrastructure.jpg`, alt: "Network racks with structured cabling" },
       items: [
-        { icon: ICON.cabling, title: "Structured Cabling", text: "TIA/EIA-standard cabling, Fluke tested." },
+        { icon: ICON.cabling, title: "Structured Cabling", text: "ANSI/TIA-standard cabling, Fluke tested." },
         { icon: ICON.shield, title: "Dedicated Wall Network", text: "Wall traffic separated through switching and routing." },
         { icon: ICON.rack, title: "Pre-Built Racks", text: "Wired, labeled and tested before they reach site." },
         { icon: ICON.mount, title: "Mounting & Service Access", text: "Wall structures with front access for maintenance." },
@@ -378,7 +378,7 @@ const partnersData: PartnerGroupsData = {
     },
   ],
   creds: [
-    { icon: ICON.cabling, title: "TIA/EIA Cabling Standards", text: "Every link Fluke tested and certified at handover." },
+    { icon: ICON.cabling, title: "ANSI/TIA Cabling Standards", text: "Every link Fluke tested and certified at handover." },
     { icon: ICON.people, title: "Certified AV Engineers", text: "AVIXA CTS and ANP, plus AMX, Crestron and Biamp certifications." },
     { icon: ICON.shield, title: "SIRA Requirements", text: "Delivered to SIRA requirements where the facility is regulated." },
     { icon: ICON.checkbox, title: "Partner Status", text: "Crestron Certified Integrated Partner, Yealink Gold Partner and authorized Biamp dealer." },
@@ -387,11 +387,11 @@ const partnersData: PartnerGroupsData = {
 
 const capabilitiesData: CapabilityOutcomesData = {
   tag: "Capabilities & Outcomes",
-  heading: "Every Capability \n Tied to Faster Decisions",
-  highlightLast: 4,
-  subhead: "Each capability below maps to an outcome your operators will notice on their first shift.",
+  heading: "How the Room Helps \n Operators Act Sooner",
+  highlightLast: 3,
+  subhead: "Clear views, simple controls and shared information help operators respond with less delay.",
   cards: [
-    { cap: "Central display", title: "One View of Every System", text: "Every system your team watches appears together on one LED or LCD wall.", outcome: "Operators stop switching screens to see the facts." },
+    { cap: "Central display", title: "One View of Connected Systems", text: "Your connected systems appear together on one LED or LCD wall.", outcome: "Operators stop switching screens to see the facts." },
     { cap: "Alarm-led layouts", title: "Faster Incident Detection", text: "Alarms bring the related camera and map forward, where your platforms allow it.", outcome: "The event that matters is seen first." },
     { cap: "Wall calibration", title: "One Consistent Picture", text: "Color and brightness are matched across every panel at commissioning.", outcome: "No patchy tiles to distract operators." },
     { cap: "Wall management", title: "Shared Situational Awareness", text: "Operators push their screens to the wall within permissions you set.", outcome: "The whole room works from one live picture." },
@@ -417,49 +417,49 @@ const problemsData: ProblemsDataType = {
   tag: "Problem & Our Solution",
   heading: "What Slows a Control Room \n & How We Design It Out",
   highlightLast: 6,
-  subhead: "Most control room problems are designed in. We fix them at the design stage, before anything is installed.",
+  subhead: "Many control room problems start with decisions made early in a project. GS IT addresses them during design, when changes are easier to make.",
   problemLabel: "Common problems",
   solutionLabel: "How we solve them",
   rows: [
     {
-      problem: { title: "Operators Miss the Alarm That Matters", text: "Every feed has the same weight on the wall, so the one camera that matters hides among forty." },
+      problem: { title: "Operators miss the alarm that matters", text: "With all feeds shown at the same size, an urgent alarm can be lost among routine camera views." },
       solution: {
         icon: ICON.alarm,
-        title: "Layouts That Follow the Alarm",
+        title: "Layouts that follow the alarm",
         text: "Presets bring an incident's camera and map to the top of the wall, linked to your alarms where your platforms allow it.",
       },
     },
     {
-      problem: { title: "Six Keyboards on Every Desk", text: "Each system brings its own workstation, so operators lose seconds switching between them." },
-      solution: { icon: ICON.kvm, title: "One Keyboard for Every System", text: "KVM over IP gives each desk one keyboard and mouse across every system." },
+      problem: { title: "Too many systems at one desk", text: "Operators switch between separate keyboards, mice and screens, which slows their response." },
+      solution: { icon: ICON.kvm, title: "One keyboard for connected systems", text: "KVM over IP lets each operator control connected systems with one keyboard and mouse." },
     },
     {
-      problem: { title: "A Wall Nobody Can Read", text: "Too many small windows leave detail unreadable from the consoles farthest away." },
-      solution: { icon: ICON.ruler, title: "Sized to the Viewing Distance", text: "Wall size and pixel pitch are set from your farthest console and your densest content." },
+      problem: { title: "Operators strain to see details", text: "Small windows and text on a busy wall are difficult to follow from the back row of desks." },
+      solution: { icon: ICON.ruler, title: "Display planned for the back row", text: "We choose the wall size and pixel pitch for the farthest console and the most detailed content." },
     },
     {
-      problem: { title: "One Failure Blinds the Room", text: "A single controller or panel fault takes the wall down in the middle of a shift." },
-      solution: { icon: ICON.shield, title: "Designed for Continuous Running", text: "24/7-rated panels and redundant processing wherever a single fault would matter." },
+      problem: { title: "One failure blinds the room", text: "A single controller or panel fault takes the wall down in the middle of a shift." },
+      solution: { icon: ICON.shield, title: "Designed for continuous running", text: "24/7-rated panels and redundant processing wherever a single fault would matter." },
     },
     {
-      problem: { title: "Sensitive Feeds on a Shared Network", text: "Security video and operational data share a network with guest Wi-Fi and printers." },
+      problem: { title: "Wall traffic competes with office data", text: "Live video can slow down, and operational data can be exposed, on a network used by the whole office." },
       solution: {
         icon: ICON.network,
-        title: "Dedicated Wall Network",
+        title: "Dedicated wall network",
         text: "Wall traffic runs on its own network, separated through switching and routing with your IT team.",
       },
     },
     {
-      problem: { title: "Nobody Owns the Fault", text: "When the wall fails, the AV vendor, the IT team and the camera supplier point at each other." },
+      problem: { title: "Nobody owns the fault", text: "When the wall fails, responsibility is unclear between the AV vendor, the IT team and the camera supplier." },
       solution: {
         icon: ICON.people,
-        title: "One Team Owns the Room",
-        text: "GS IT delivers the AV, cabling, network and CCTV behind the wall, so there is one number to call.",
+        title: "One point of contact for the room",
+        text: "GS IT takes responsibility for the AV, cabling, network and CCTV that support the wall.",
       },
     },
   ],
   cta: {
-    title: "Plan a More Reliable Command Center.",
+    title: "Plan a more reliable command center",
     description: "Talk with our technical team to find the gaps in your current room and plan the upgrade.",
     button: "Talk to an engineer",
     href: enquiryHref("new", { src: "Talk to an engineer" }),
@@ -481,8 +481,8 @@ const whyData: WhyDataType = {
     "GS IT has delivered more than 500 AV projects. Your wall, desks, network and cameras are handled by specialist teams under one contract.",
   subheadLinks: [{ text: "AV projects", href: "/audio-video-solutions" }],
   feature: {
-    title: "One partner. Every layer of the room.",
-    text: "A command center project draws on AV and cabling work as well as network and security expertise. GS IT covers each area through dedicated specialist teams under one contract.",
+    title: "Specialist Teams Under One Contract",
+    text: "A command center project draws on AV, cabling, network and security expertise. GS IT assigns a dedicated team to each area and coordinates them for you.",
     layers: [
       { label: "Video walls & control", tag: "AV" },
       { label: "Certified structured cabling", tag: "ICT" },
@@ -492,12 +492,12 @@ const whyData: WhyDataType = {
     ],
   },
   items: [
-    { title: "Shaped by Your Operations", description: "Layouts and controls follow how your team works each shift." },
-    { title: "In-House Control Programming", description: "Our engineers write and test the code behind each panel." },
-    { title: "AVIXA-Certified Engineers", description: "CTS and ANP certified engineers design your room." },
-    { title: "Dubai-Based Project Team", description: "Local engineers lead your site visits and installation work." },
-    { title: "Space for Future Expansion", description: "Spare capacity lets you add screens and sources later." },
-    { title: "Existing Systems Integrated", description: "No need to replace cameras and dashboards that still work." },
+    { title: "Shaped by Your Operations", description: "Layouts and controls reflect your shift patterns, desk roles and daily monitoring tasks." },
+    { title: "In-House Control Programming", description: "Our programmers write and test the control code, which makes later changes easier." },
+    { title: "AVIXA-Certified Engineers", description: "CTS and ANP holders lead the design, including sightlines, displays and audio." },
+    { title: "Dubai-Based Project Team", description: "Local engineers lead the site visits, installation and testing at your facility." },
+    { title: "Space for Future Expansion", description: "The design includes spare capacity for additional screens, feeds and operator desks." },
+    { title: "Existing Systems Integrated", description: "Cameras, consoles and dashboards in good condition can connect to the new wall." },
   ],
 };
 
@@ -505,7 +505,7 @@ const deploymentData: DeploymentDataType = {
   tag: "Deployment Procedure",
   heading: "Step-by-Step \n Building Your Command Center",
   highlightLast: 4,
-  subhead: "Six stages, from the first site visit to a room your operators have already tested in a live drill.",
+  subhead: "Your team approves the design early and runs a live drill before the room is signed off.",
   labels: { list: "What happens", you: "Your involvement", out: "Output of this stage", time: "Typical duration" },
   nav: { prev: "← Previous", next: "Next stage →" },
   stages: [
@@ -561,7 +561,7 @@ const deploymentData: DeploymentDataType = {
       summary: "Installed and connected on site",
       lead: "We install alongside your interior, MEP and furniture contractors and connect the room to the systems you already run.",
       list: [
-        "Cabling run and certified to TIA/EIA standards, Fluke tested",
+        "Cabling run and certified to ANSI/TIA standards, Fluke tested",
         "Wall structure built and panels mounted and aligned",
         "Consoles placed and cable-managed",
         "Pre-built racks installed and connected",
@@ -580,7 +580,7 @@ const deploymentData: DeploymentDataType = {
         "Wall color and brightness calibrated across panels",
         "Presets and touch panel functions tested",
         "Conferencing tested on your chosen platforms",
-        "Wall network kept separate from other AV traffic through switching and routing",
+        "Wall network kept separate from office traffic through switching and routing",
       ],
       you: "Operators and system owners available for testing",
       out: "A fully working, integrated command center",
@@ -616,19 +616,19 @@ const amcData: AmcData = {
     text: "Every preventive maintenance visit ends with an inspection report covering tested hardware, resolved issues and current system health. You can use it as evidence in audits and management reviews.",
     kpis: [
       { value: "0–10 min", label: "Remote response on all priorities" },
-      { value: "Remote & On-Site", label: "Support for contract clients" },
+      { value: "Up to 24/7", label: "Remote support, based on plan" },
     ],
   },
   items: [
     { icon: ICON.checkbox, title: "Readiness Checks", text: "Signal paths, wall layouts and codecs tested on schedule." },
-    { icon: ICON.pulse, title: "Remote Monitoring", text: "Connected devices watched so faults are found early." },
+    { icon: ICON.pulse, title: "Remote Health Checks", text: "Device status reviewed on schedule to find faults early." },
     { icon: ICON.refresh, title: "Software & Firmware Updates", text: "Processors and codecs updated only after stability testing." },
     { icon: ICON.clock, title: "SLA-Backed Response", text: "Engineers respond within contracted timeframes." },
     { icon: ICON.layout, title: "Preset & Layout Changes", text: "New sources and layouts added as operations change." },
     { icon: ICON.people, title: "Operator Refresher Training", text: "New operators trained on the room as your team changes." },
   ],
   cta: {
-    title: "Already Running a Command Center?",
+    title: "Already running a command center?",
     text: "We take over support of existing command and control centers in Dubai, starting with an audit of current performance.",
     button: "Explore AV AMC",
     href: "/av-annual-maintenance-contract",
@@ -653,7 +653,7 @@ const faqData = {
     {
       question: "Should we choose an LED or LCD video wall?",
       answer:
-        "LCD walls are a proven, cost-effective choice for most control rooms, with very narrow bezels between panels. LED walls have no seams at all, which suits maps and data that cross the whole wall, and are chosen by pixel pitch for your viewing distance. We recommend one once we know your room and your content, and can arrange a product demo if you want to see both before deciding.",
+        "LCD walls are a proven, cost-effective choice for most control rooms, with very narrow bezels between panels. LED walls have no bezels between panels, which suits maps and data that cross the whole wall, and are chosen by pixel pitch for your viewing distance. We recommend one once we know your room and your content, and can arrange a product demo if you want to see both before deciding.",
       links: [{ text: "LED walls", href: "/video-wall-solutions" }],
     },
     {
@@ -681,7 +681,7 @@ const faqData = {
     {
       question: "Does a command center need SIRA approval?",
       answer:
-        "SIRA rules apply to the security and CCTV systems at regulated sites in Dubai, not to the video wall itself. If your command center monitors CCTV under SIRA, the camera system must meet SIRA requirements. GS IT designs and installs SIRA-approved CCTV, so one partner can handle both sides.",
+        "SIRA rules apply to the security and CCTV systems at regulated sites in Dubai. If your command center monitors CCTV under SIRA, the camera system must meet SIRA requirements, and the monitoring displays may need to as well. GS IT designs and installs SIRA-approved CCTV and confirms which rules apply during the assessment.",
       links: [{ text: "SIRA-approved CCTV", href: "/sira-approved-cctv-company-dubai" }],
     },
     {
@@ -692,7 +692,7 @@ const faqData = {
     {
       question: "Who supports the room after handover?",
       answer:
-        "Your team runs the room day to day using the training and documentation provided at handover. For ongoing cover, an optional AV AMC adds scheduled preventive visits, remote troubleshooting and SLA-backed response times.",
+        "Your team runs the room day to day using the training and documentation provided at handover. For ongoing cover, an AV AMC adds scheduled preventive visits, remote troubleshooting and SLA-backed response times.",
       links: [{ text: "AV AMC", href: "/av-annual-maintenance-contract" }],
     },
   ],
@@ -700,26 +700,26 @@ const faqData = {
 
 // Ticks beside the enquiry form, shown with the "Prefer to talk first?" line (Index.tsx passes both to EnquiryTabs)
 const ctaChecks = [
-  "On-Site Assessment of Your Room",
-  "Existing Systems Reviewed for Reuse",
-  "2D/3D Drawings and Product Demos on Request",
-  "Specialist Teams for Each System",
+  "On-site assessment of your room",
+  "Existing systems reviewed for reuse",
+  "2D and 3D drawings and product demos on request",
+  "Specialist teams for each system",
 ];
 
 // Closing CTA and enquiry form (common EnquiryTabs), with the design's form fields and options
 const ALL_TABS = ["new", "upgrade", "support"];
 const ctaData: EnquiryTabsData = {
   tag: "Get in Touch",
-  heading: "Plan the Room \n With Our Engineers",
+  heading: "Plan the Room \n with Our Engineers",
   highlightLast: 3,
   intro: "Tell us what your team monitors and how it responds, and our engineers will tell you what the room needs.",
   image: `${IMG}/cta-banner.jpg`,
   steps: [],
   legend: "What do you need?",
   tabs: [
-    { value: "new", label: "New command center", title: "Tell us about your command center", pickName: "New command center", doneName: "command center", modelField: "center_type" },
-    { value: "upgrade", label: "Upgrade an existing room", title: "Tell us about your command center", pickName: "Upgrade an existing room", doneName: "command center upgrade", modelField: "center_type" },
-    { value: "support", label: "Support or AMC", title: "Tell us about your command center", pickName: "Support or AMC", doneName: "support", modelField: "center_type" },
+    { value: "new", label: "New command center", title: "Tell Us About Your Command Center", pickName: "New command center", doneName: "command center", modelField: "center_type" },
+    { value: "upgrade", label: "Upgrade an existing room", title: "Tell Us About Your Command Center", pickName: "Upgrade an existing room", doneName: "command center upgrade", modelField: "center_type" },
+    { value: "support", label: "Support or AMC", title: "Tell Us About Your Command Center", pickName: "Support or AMC", doneName: "support", modelField: "center_type" },
   ],
   fields: [
     { name: "center_type", label: "Center type", type: "select", show: ALL_TABS, full: true, empty: "Not sure yet", options: [...CENTER_TYPES, "Other"] },
@@ -732,7 +732,7 @@ const ctaData: EnquiryTabsData = {
   page: "command-and-control-center-solutions",
   formKey: "service_tabbed_enquiry",
   endpoint: "/api/form-submissions",
-  submitText: "Send enquiry",
+  submitText: "Submit request",
   sendingText: "Sending…",
   smallText: "A GS IT engineer will review your request and reply with next steps.",
   errorText: "Your request did not send, and your details are still in the form. Try again in a moment.",
@@ -741,16 +741,18 @@ const ctaData: EnquiryTabsData = {
   againText: "Send another request",
 };
 
-const relatedData: RelatedListData = {
+const relatedData: RelatedServicesData = {
   tag: "Related Services",
-  heading: { first: "Connected Systems", highlight: "Beyond the Command Center" },
-  items: [
-    { title: "Crisis Room AV", text: "Decision rooms for leadership during an incident", href: "/crisis-room-av-solutions" },
-    { title: "Video Conferencing", text: "Cameras, audio and calling for meeting rooms", href: "/video-conferencing-solutions" },
-    { title: "CCTV Solutions", text: "Camera systems that feed your video wall", href: "/cctv-solutions" },
-    { title: "AV Installation & Integration", text: "Mounting, fit-out and system integration", href: "/av-installation-and-integration" },
-    { title: "Network Infrastructure", text: "Networks, servers and communications", href: "/network-solutions" },
-    { title: "AV AMC", text: "Contract-based support after handover", href: "/av-annual-maintenance-contract" },
+  heading: "Connected Systems \n Beyond the Command Center",
+  highlightLast: 4,
+  subhead: "GS IT's specialist teams also support the rooms, networks and security systems that work with your command center.",
+  data: [
+    { title: "Crisis Room AV", description: "Decision rooms for leadership during an incident", href: "/crisis-room-av-solutions" },
+    { title: "Video Conferencing", description: "Cameras, audio and calling for meeting rooms", href: "/video-conferencing-solutions" },
+    { title: "CCTV Solutions", description: "Camera systems that feed your video wall", href: "/cctv-solutions" },
+    { title: "AV Installation & Integration", description: "Mounting, fit-out and system integration", href: "/av-installation-and-integration" },
+    { title: "Network Infrastructure", description: "Networks, servers and communications", href: "/network-solutions" },
+    { title: "AV AMC", description: "Contract-based support after handover", href: "/av-annual-maintenance-contract" },
   ],
 };
 

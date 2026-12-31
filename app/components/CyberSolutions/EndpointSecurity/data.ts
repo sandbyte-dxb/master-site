@@ -530,26 +530,6 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       ],
     },
     {
-      type: "cta",
-      id: "contact",
-      mobImage: "/assets/images/cybersecurity/endpoint-security/endpoint-cta-mobile.jpeg", // phones only: a wider photo with all three people
-      tag: "Get Started",
-      heading: "Ready to Unify Your Endpoint Defense\nUnder One Console?",
-      highlightLast: 3,
-      text: "Tell us how your team works and where your devices connect. We will deliver an endpoint protection service customized to your setup.",
-      button: {
-        text: "Connect with us",
-        href: "#hero-form",
-        hideUrl: true,
-      },
-      checks: [
-        "Assessment before any rollout",
-        "Policies mapped to real device use",
-        "Configurations that scale with your business",
-        "Clear updates at each project stage",
-      ],
-    },
-    {
       id: "faq",
       type: "faq",
       head: {
@@ -613,18 +593,28 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
     },
   ],
   contact: {
-    tag: "Contact Us",
-    heading: "Protect Every Endpoint\nBefore Threats Spread",
-    text: "Share details of your laptops, desktops, servers and mobile devices. Our engineers will map your risks and recommend the right mix of EPP and EDR.",
+    // The closing CTA and the form in one section: copy on the left, form on the right, over the photo (from 1024px up)
+    image: "/assets/images/cybersecurity/cta.jpeg",
+    mediumForm: true, // form card a little narrower than the default (620px on screens from 1440px)
+    tag: "Get Started",
+    heading: "Ready to Unify Your Endpoint Defense\nUnder One Console?",
+    highlightLast: 3,
+    text: "Tell us how your team works and where your devices connect. We will deliver an endpoint protection service customized to your setup.",
+    ticks: [
+      "Assessment before any rollout",
+      "Policies mapped to real device use",
+      "Configurations that scale with your business",
+      "Clear updates at each project stage",
+    ],
     contacts: [
       {
         label: "Call us",
-        text: contactData.phone,
+        text: `Call ${contactData.phone}`,
         href: contactData.phoneHref,
       },
       {
         label: "Email us",
-        text: contactData.email,
+        text: `Email ${contactData.email}`,
         href: contactData.emailHref,
       },
     ],

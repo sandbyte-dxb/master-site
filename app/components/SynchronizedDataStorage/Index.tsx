@@ -5,6 +5,7 @@ import ProblemSolution from "@/app/components/common/Sections/ProblemSolution";
 import ServicesGrid from "@/app/components/common/Sections/ServicesGrid";
 import ProcedureSteps from "@/app/components/common/Sections/ProcedureSteps";
 import WhyMetrics from "@/app/components/common/Sections/WhyMetrics";
+import RelatedServicesSection from "@/app/components/common/AvSections/RelatedServicesSection";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
 // Sections only this page uses
@@ -20,6 +21,7 @@ import {
   optionsData,
   problemsData,
   processData,
+  relatedData,
   responsibilityData,
   whyData,
 } from "./data";
@@ -28,7 +30,7 @@ import {
 // "Compare sync options" to the platform table (#options).
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData} descstyle="max-w-[60ch]" desktopOverlay />
+    <BannerMain bannerData={bannerData} descstyle="max-w-[60ch]" desktopOverlay mobileImageHeight={340} mobileImagePosition="center 70%" />
     <TrustedBy TrustedbyData={TrustedbyData} />
     <ProblemSolution data={problemsData} variant="defaultBorder" subtitleClass="max-w-[56ch]" />
     <ServicesGrid data={deliverData} variant="defaultBorder" subtitleClass="max-w-[56ch]" columns={3} />
@@ -38,6 +40,7 @@ const Index = () => (
       <ResponsibilityTable data={responsibilityData} />
     </ProcedureSteps>
     <WhyMetrics data={whyData} variant="defaultBorder" subtitleClass="max-w-[56ch]" />
+    <RelatedServicesSection data={relatedData} columns={3} variant="defaultBorder" subtitleClass="max-w-[56ch]" />
     <FaqSection faqHeaderData={faqData} faqData={faqData.faqData} variant="default" numberOfListLeft={5} />
     <EnquiryTabs id="start" data={ctaData} />
   </>

@@ -27,8 +27,6 @@ export const itAmcDubaiCutCostsPreventDowntime: BlogPostContent = {
     "alt": "Hands using a calculator over printed cost charts beside server equipment"
   },
   "dek": "An illustrative calculation, with every assumption visible, for comparing an annual maintenance contract (AMC) with what IT problems cost you today.",
-  "date": "2026-12-29",
-  "readTime": "3 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

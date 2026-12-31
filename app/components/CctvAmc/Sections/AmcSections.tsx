@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import CustomButton from "@/app/components/common/CustomButton";
+import ComparisonTable from "@/app/components/common/Difference/ComparisonTable";
 import LogoSlider, { type PartnerItem } from "@/app/components/common/LogoSlider";
 import SvgIcon from "@/app/components/common/Sections/SvgIcon";
 import { AmcHead, Chip, Linked, MarkList, RoleCard, Section, type HeadData, type TextWithLinks } from "./parts";
@@ -20,8 +21,9 @@ export function Maintenance({ data }: { data: MaintenanceData }) {
     <Section id="cctv-maintenance">
       <AmcHead data={data.head} />
       <div className="mt-52 grid items-stretch gap-6 xl:grid-cols-[minmax(0,0.8fr)_minmax(0,1.6fr)]">
-        <div className="min-h-[280px] overflow-hidden rounded-2xl bg-[#f2f2f9]">
-          <img src={data.image} alt={data.alt} loading="lazy" className="block h-full w-full object-cover object-[62%_45%]" />
+        {/* Below xl the photo sits above the cards at a fixed height, kept on the camera and hands */}
+        <div className="h-[240px] md:h-[340px] lg:h-[440px] xl:h-auto xl:min-h-[280px] overflow-hidden rounded-2xl bg-[#f2f2f9]">
+          <img src={data.image} alt={data.alt} loading="lazy" className="block h-full w-full object-cover object-[62%_10%] xl:object-[62%_45%]" />
         </div>
         <div className="grid gap-3 md:grid-cols-2">
           {data.cards.map((c) => (
@@ -87,7 +89,7 @@ export function Plans({ data }: { data: PlansData }) {
   return (
     <Section id="amc-options">
       <AmcHead data={data.head} />
-      <div className="mt-52 grid items-stretch gap-3 md:grid-cols-2 md:gap-6">
+      <div className="mt-52 grid items-stretch gap-3 lg:grid-cols-2 md:gap-6">
         {data.plans.map((p) => (
           <article
             key={p.title}
@@ -141,39 +143,17 @@ export interface SiraTableData {
 }
 
 export function SiraTable({ data }: { data: SiraTableData }) {
-  const cell = "border-t border-[#e8e8e8] px-6 py-[18px] text-left align-top text-[16px] leading-[1.5] 3xl:text-18";
-  const last = data.rows.length - 1;
   return (
     <Section id="sira-amc">
       <AmcHead data={data.head} />
-      <div className="mt-52 overflow-x-auto rounded-2xl border border-[#e8e8e8] bg-[#f8f9fd]">
-        <table className="w-full min-w-[680px] border-separate border-spacing-0">
-          <thead>
-            <tr>
-              <th scope="col" className="px-6 pt-6 pb-[18px]">
-                <span className="sr-only">Aspect</span>
-              </th>
-              <th scope="col" className="rounded-t-xl bg-primary px-6 pt-6 pb-[18px] text-left text-18 font-medium tracking-[-0.03em] text-white">
-                {data.columns[0]}
-              </th>
-              <th scope="col" className="px-6 pt-6 pb-[18px] text-left text-18 font-medium tracking-[-0.03em] text-[#242e37]">
-                {data.columns[1]}
-              </th>
-            </tr>
-          </thead>
-          <tbody>
-            {data.rows.map((r, i) => (
-              <tr key={r.label}>
-                <th scope="row" className={`${cell} w-[22%] font-medium text-[#242e37]`}>
-                  {r.label}
-                </th>
-                <td className={`${cell} bg-[#eef4fd] text-[#242e37] ${i === last ? "rounded-b-xl" : ""}`}>{r.values[0]}</td>
-                <td className={`${cell} text-paragraph`}>{r.values[1]}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      {/* Common comparison table: SIRA is the blue column, on the right (first on small phones) */}
+      <ComparisonTable
+        headers={{ scenario: "Aspect", without: data.columns[1], with: data.columns[0] }}
+        data={data.rows.map((r) => ({ scenario: r.label, without: r.values[1], with: r.values[0] }))}
+        withFirstOnMobile
+        scenarioColClass="w-[114px] sm:w-[200px]"
+        headersAsText
+      />
       <p className="mt-4 text-[15px] leading-[1.6] text-paragraph">
         <Linked value={data.source} />
       </p>
@@ -325,7 +305,7 @@ export function Partners({ data }: { data: PartnersData }) {
     <Section id="amc-partners">
       <AmcHead data={data.head} />
       <div className="mt-52">
-        <LogoSlider partnersData={data.logos} slidecount={5} imgheight="h-11 w-[163px] lg:h-[62px] lg:w-[229px] object-contain mx-auto" />
+        <LogoSlider partnersData={data.logos} slidecount={5} gridgap="gap-3 md:gap-8" imgheight="h-[54px] w-[200px] lg:h-[76px] lg:w-[280px] object-contain mx-auto" />
       </div>
     </Section>
   );

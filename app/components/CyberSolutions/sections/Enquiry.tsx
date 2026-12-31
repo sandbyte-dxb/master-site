@@ -71,6 +71,7 @@ export const enquiry = (page: EnquiryPage): EnquiryTabsData => {
       image: c.image,
       ...(c.imageAlt ? { imageAlt: c.imageAlt } : {}),
       ...(c.narrowForm ? { narrowForm: true, paragraphLabels: true } : {}),
+      ...(c.mediumForm ? { mediumForm: true } : {}),
       ...(c.noImage ? { noImage: true } : {}),
       contacts: c.contacts.map((x) => ({ text: x.text, href: x.href })),
       detailsTitle: "Your details",

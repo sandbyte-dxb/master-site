@@ -85,6 +85,7 @@ export interface EnquiryTabsData {
   imagePosition?: string; // optional: the part of that photo kept when it is cropped to fill the section (CSS object-position), e.g. "right center"; default: centered
   paragraphLabels?: boolean; // optional: field labels in the paragraph colour (#525252) instead of #111 (cyber pages)
   narrowForm?: boolean; // optional: form card at most 542px wide from lg, like the IT AMC page (BaaS)
+  mediumForm?: boolean; // optional: form card 620px wide on screens from 1440px, between the default and narrowForm; default off
   noImage?: boolean; // optional: photo layout on a plain white section, without the photo or its fade; default off
   endpoint: string;
   submitText: string;

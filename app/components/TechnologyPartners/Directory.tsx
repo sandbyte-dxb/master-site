@@ -75,7 +75,7 @@ export default function PartnerDirectory() {
               autoComplete="off"
               aria-label={d.searchLabel}
               placeholder={d.searchLabel}
-              className="min-h-12 flex-1 bg-transparent text-16 text-paragraph outline-none"
+              className="min-h-12 flex-1 bg-transparent text-16 text-paragraph outline-none [&::-webkit-search-cancel-button]:cursor-pointer"
             />
           </label>
         </div>

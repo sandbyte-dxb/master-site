@@ -13,7 +13,7 @@ export const bannerData = {
   backgroundImage: "/assets/images/video-conf/banner.jpg",
   backgroundImageAlt:
     "Business meeting room with presentation display and integrated conference camera",
-  mobbanner: "/assets/images/video-conf/video-conf-mob.jpg",
+  mobbanner: "/assets/images/video-conf/video-conf-mob.jpeg",
   points: [
     { value: `Since 2013`, desc: "Deploying AV solutions in the UAE " },
     { value: "One-Touch", desc: "Join from the room controller" },
@@ -1134,13 +1134,13 @@ export const seo = {
       "Connect your teams with integrated cameras, clear room audio and professional video conferencing systems designed for productive hybrid meetings.",
     type: "website" as const,
     url: `${SITE}/video-conferencing-solutions`,
-    // The mobile banner (716×686, its real size), not the desktop banner.jpeg
+    // The mobile banner (1122×1402, its real size), not the desktop banner.jpeg
     image: {
-      url: `${SITE}/assets/images/video-conf/video-conf-mob.jpg`,
-      width: 716,
-      height: 686,
+      url: `${SITE}/assets/images/video-conf/video-conf-mob.jpeg`,
+      width: 1122,
+      height: 1402,
       type: "image/jpeg",
-      alt: "Modern video conferencing room with dual displays, remote participants and integrated meeting controls",
+      alt: bannerData.backgroundImageAlt,
     },
   },
 };

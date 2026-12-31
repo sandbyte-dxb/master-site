@@ -27,8 +27,6 @@ export const blogWindows10SecurityUpdatesExtendedTo2027: BlogPostContent = {
     "alt": "Laptop screen showing a Windows 10 to Windows 11 upgrade graphic"
   },
   "dek": "The free extension to 2027 covers personal devices only, so businesses need commercial Extended Security Updates or Windows 11. This guide explains how to plan.",
-  "date": "2026-12-29",
-  "readTime": "3 min",
   "author": "GS IT",
   "answer": {
     "heading": "The Short Answer",

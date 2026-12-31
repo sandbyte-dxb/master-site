@@ -349,8 +349,10 @@ export function CompanyDropdown({ onNavigate, onOpenPartners }: { onNavigate: ()
         {companyMenu.links.map((l) => (
           <li key={l.label} className="transition-colors duration-200 border-l-2 cursor-pointer flex border-transparent hover:border-primary hover:bg-[#f4f7fc]">
             {l.partners ? (
-              <button type="button" onClick={onOpenPartners} className={`${cls} cursor-pointer `}>
+              <button type="button" onClick={onOpenPartners} className={`${cls} flex w-full cursor-pointer items-center justify-between gap-2 text-left`}>
                 {l.label}
+                {/* opens the partners panel */}
+                <ChevronRight aria-hidden="true" strokeWidth={1.5} className="-my-1 size-5 shrink-0" />
               </button>
             ) : (
               <Item link={l} onNavigate={onNavigate} className={`${cls} ${l.href ? "" : ""}`} />
