@@ -15,7 +15,7 @@ const TITLE = "Veeam Partner in Dubai | Backup and Recovery | GS IT";
 const DESCRIPTION =
   "GS IT is a Veeam partner in Dubai, supplying Veeam Data Platform and Microsoft 365 backup, with design, restore testing and managed support across the UAE.";
 
-// Share image: the mobile banner (security-partners/veeam/mob-veeam-hero.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (security-partners/veeam/veeam-hero-v3-mobile.jpg), with its real size and type and the banner alt.
 export async function veeamPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(data.bannerData);
   return {
