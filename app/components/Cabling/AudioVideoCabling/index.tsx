@@ -37,6 +37,7 @@ export default function AudioVideoCabling() {
         // tabletOneLine
         // tabletOverlay
         sideFadeVariant="medium"
+        sideFadeWide // keeps the side fade from 1715px up too, where it is otherwise hidden
         mobileImageHeight={340}
       />
       <TrustedBy TrustedbyData={TrustedbyData} />

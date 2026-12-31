@@ -8,8 +8,8 @@ import { testimonials } from "../CableRearrangement/data";
 const assetRoot = "/assets/images/cabling/fiber-splicing";
 
 export const fiberSplicingAssets = {
-  heroDesktop: `${assetRoot}/hero-desktop.jpg`,
-  heroMobile: `${assetRoot}/fiber-splicing-hero-mobile.jpg`,
+  heroDesktop: `${assetRoot}/fibar-cabling.jpg`,
+  heroMobile: `${assetRoot}/fiber-cabling-mbl.jpg`,
   services: {
     fusion: `${assetRoot}/fusion-splicing.jpg`,
     termination: `${assetRoot}/fiber-termination.jpg`,

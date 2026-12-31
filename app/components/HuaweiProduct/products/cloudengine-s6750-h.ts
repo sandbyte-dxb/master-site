@@ -11,12 +11,12 @@ export const cloudengineS6750H: LogitechProductData = {
   slug: "cloudengine-s6750-h",
   seo: { title: "Huawei CloudEngine S6750-H in Dubai | Switches | GS IT", description: "CloudEngine S6750-H from GS IT, a Huawei partner in Dubai. Switches for large campus aggregation, or the core of small and mid-size campuses." },
   name: "Huawei CloudEngine S6750-H",
-  image: `${IMG}/aggregation-switch.webp`,
+  image: `${IMG}/cloudengine-s6750-h.webp`,
   quals: swQuals,
   heroData: {
     crumbs: swCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/aggregation-switch.webp`, alt: "Huawei CloudEngine S6750-H" },
+      { src: `${IMG}/cloudengine-s6750-h.webp`, alt: "Huawei CloudEngine S6750-H switch with 48 fiber ports" },
     ],
     badge: huaweiBadge,
     tag: "Huawei core and aggregation switch",
@@ -136,6 +136,7 @@ export const cloudengineS6750H: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -143,10 +144,10 @@ export const cloudengineS6750H: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "CloudEngine S5755-H", text: "MACsec on every port · Wi-Fi 7 ready", image: `${IMG}/multi-gig-access-switch.webp`, href: swHref("cloudengine-s5755-h") },
-      { title: "CloudEngine S6730-H-V2", text: "48 x 25GE · 6 x 100GE", image: `${IMG}/aggregation-switch.webp`, href: swHref("cloudengine-s6730-h-v2") },
-      { title: "CloudEngine S6780-H", text: "Up to 16 x 400GE · MACsec on all ports", image: `${IMG}/aggregation-switch.webp`, href: swHref("cloudengine-s6780-h") },
-      { title: "CloudEngine S12700E", text: "Built-in Wi-Fi control · Modular chassis", image: `${IMG}/campus-core-switches.webp`, href: swHref("cloudengine-s12700e") },
+      { title: "CloudEngine S5755-H", text: "MACsec on every port · Wi-Fi 7 ready", image: `${IMG}/cloudengine-s5755-h-card.webp`, href: swHref("cloudengine-s5755-h") },
+      { title: "CloudEngine S6730-H-V2", text: "48 x 25GE · 6 x 100GE", image: `${IMG}/cloudengine-s6730-h-v2-card.webp`, href: swHref("cloudengine-s6730-h-v2") },
+      { title: "CloudEngine S6780-H", text: "Up to 16 x 400GE · MACsec on all ports", image: `${IMG}/cloudengine-s6780-h-card.webp`, href: swHref("cloudengine-s6780-h") },
+      { title: "CloudEngine S12700E", text: "Built-in Wi-Fi control · Modular chassis", image: `${IMG}/cloudengine-s12700e-card.webp`, href: swHref("cloudengine-s12700e") },
     ],
   },
   enquiryTabs: swEnquiry({

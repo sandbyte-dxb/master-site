@@ -12,7 +12,14 @@ import type { RangeData, RangeFamily } from "./Sections/Range";
 // Visible content only: head tags and schema are in ./seo.ts
 
 export const heroData: PartnerHeroData = {
-  art: `${SOPHOS_IMG}/sophos-quote-art-firewall.webp`,
+  // Light photo banner, as on /sophos-endpoint-security. The smaller photo at the bottom right stays up to 1439px
+  // (wideFrom1440), because from 1280px the wide photo put the SOPHOS logo behind the text
+  photo: {
+    desktop: `${SOPHOS_IMG}/sophos-partner-hero.jpg`, // 2784×1148, designer export as is
+    mobile: `${SOPHOS_IMG}/sophos-partner-hero-mobile.jpg`, // 1300×1133 (390×340 shape), cut at x 1484, y 5, not enlarged: the full logo; also the share image
+    alt: "Sophos logo on a light background with flowing blue lines",
+    wideFrom1440: true,
+  },
   badge: sophosBadge,
   tag: "Sophos Gold Partner in Dubai",
   heading: ["Sophos Partner in Dubai", "From Firewall to Inbox"],
@@ -260,18 +267,16 @@ export const enquiry: EnquiryTabsData = {
     page: "sophos-partner-dubai",
     product: "Sophos (partner page)",
     heading: "Talk to a\nSophos Specialist",
-    sub: "Tell us what you need to protect. We will recommend the right Sophos products and licenses, and send a clear proposal.",
+    // sub, links and art only feed the dark navy layout, which this page turns off below: their words are in
+    // intro and glance
+    sub: "",
     steps: [
       "Share your sites, users and what you run today.",
       "We size the products and licenses to fit.",
       "You get a proposal with the design, timeline and quote.",
     ],
-    links: [
-      { text: "Looking beyond Sophos? See our " },
-      { text: "cyber security services in Dubai", href: "/cyber-security-solutions-dubai" },
-      { text: "." },
-    ],
-    art: `${SOPHOS_IMG}/sophos-quote-art-endpoint.webp`,
+    links: [],
+    art: "",
     tabs: [{ value: "quote", label: "Quote", title: "Request a Sophos Quote" }],
     fields: [
       {
@@ -310,4 +315,21 @@ export const enquiry: EnquiryTabsData = {
     smallText: "Our team will review your request and reply with next steps.",
   }),
   linkFields: ["area"],
+  // Light photo section on this page only, as on /fortinet-partner-in-dubai: from 1024px the buildings photo fills
+  // the section, with the text on its empty left side and the buildings below the text and beside the form; tablets
+  // show no photo, and phones show it above the text. The dark navy layout's words move to intro and glance
+  dark: undefined,
+  highlightLast: 2, // "Sophos Specialist" in blue
+  intro: "Tell us what you need to protect. We will recommend the right Sophos products and licenses, and send a clear proposal.",
+  glance: {
+    strong: "",
+    text: "Looking beyond Sophos? See our cyber security services in Dubai.",
+    links: [{ text: "cyber security services in Dubai", href: "/cyber-security-solutions-dubai" }],
+  },
+  image: `${SOPHOS_IMG}/sophos-partner-cta.jpg`, // 1856×765, designer export as is
+  imageAlt: "Illustration of blue glass office buildings connected by network lines",
+  imagePosition: "right center",
+  noImageFade: true,
+  whiteCard: true,
+  mobileImage: `${SOPHOS_IMG}/sophos-partner-cta-mobile.jpg`, // 878×765 (390×340 shape), cut at x 978, y 0, not enlarged
 };

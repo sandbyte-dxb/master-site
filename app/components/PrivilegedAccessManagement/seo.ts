@@ -13,7 +13,7 @@ import data from "./data";
 const URL = canonicalUrl("/privileged-access-management-dubai");
 const TITLE = "Privileged Access Management (PAM) Solutions Dubai | GS IT";
 const DESCRIPTION =
-  "GS IT keeps your admin passwords in a secure vault, gives admin rights only when needed and records every privileged session. Book a privileged access review.";
+  "GS IT keeps your admin passwords in a secure vault, gives admin rights only when needed and can record privileged sessions for audits. Book a privileged access review.";
 const OG_TITLE = "PAM in Dubai: Admin Password Vault, Just-in-Time Rights & Session Recording";
 const OG_DESCRIPTION =
   "Stop shared admin passwords and standing admin rights. GS IT vaults privileged accounts, grants access only when needed and records every admin session for UAE businesses.";

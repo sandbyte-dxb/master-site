@@ -15,7 +15,7 @@ const TITLE = "Authorized Synology Partner in Dubai | GS IT";
 const DESCRIPTION =
   "GS IT is an Authorized Synology Partner in Dubai. We supply and support Synology DiskStation, RackStation and FlashStation storage across the UAE.";
 
-// Share image: the mobile banner (synology/mob-synology-hero.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (synology/synology-hero-v2-mobile.jpg), with its real size and type and the banner alt.
 export async function synologyPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(bannerData);
   const images = image ? [image] : undefined;

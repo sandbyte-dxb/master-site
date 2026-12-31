@@ -25,9 +25,9 @@ export const bannerData = {
   heading: "Ubiquiti Partner in Dubai\n UniFi Planned & Installed",
   highlightLast: 4,
   description: "GS IT is an Authorized Ubiquiti Partner in Dubai, working with organizations across the UAE on networks of all sizes.",
-  backgroundImage: `${IMG}/ubiquiti-partner-hero-wide-v2.webp`,
-  backgroundImageAlt: "Ubiquiti UniFi access point, cameras, gateway and switch",
-  mobbanner: `${IMG}/mob-ubiquiti-partner-hero.webp`,
+  backgroundImage: `${IMG}/ubiquiti-partner-hero-v3.jpg`, // 1856×765, designer export as is
+  backgroundImageAlt: "Ubiquiti UniFi access point, gateway and security camera on a white background",
+  mobbanner: `${IMG}/ubiquiti-partner-hero-v3-mobile.jpg`, // 878×765 (390×340 shape), not enlarged; also the share image
   buttons: [
     { text: "Browse the range", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Book a consultation", icon: "", bgButton: "bg-white", dark: false, href: enq("expert", { src: "Hero: Book a consultation" }), hideUrl: true },
