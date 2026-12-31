@@ -14,7 +14,7 @@ export const sipT73u: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T73U" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t73u/gallery-1.webp", alt: "Yealink SIP-T73U T7 series SIP phone" },
+      { src: "/assets/images/yealink/store/sip-t73u/gallery-1.webp", alt: "Yealink SIP-T73U IP desk phone" },
       { src: "/assets/images/yealink/ip-phones/sip-t73u/gallery-2.webp", alt: "Yealink SIP-T73U T7 series SIP phone, view 2" },
     ],
     tag: "T7 series SIP phone",
@@ -70,8 +70,8 @@ export const sipT73u: YealinkProductData = {
       "The SIP-T73U is the T73 without built-in wireless, for desks with a network point. Its USB port adds a USB headset, call recording, or Wi-Fi and Bluetooth through Yealink dongles.",
       "Large T73U rollouts are provisioned through Yealink RPS with minimal desk setup.",
     ],
-    image: "/assets/images/yealink/ip-phones/sip-t73u/overview.webp",
-    alt: "Yealink SIP-T73U",
+    image: "/assets/images/yealink/store/sip-t73u/overview-1.webp",
+    alt: "Yealink SIP-T73U on an office desk",
   },
   specsData: {
     tag: "Specifications",
@@ -304,12 +304,12 @@ export const sipT73u: YealinkProductData = {
     subhead: "Other recent Yealink phones that may suit the different desks and users in your office.",
     linkLabel: "View product",
     items: [
-      { title: "SIP-T31W", image: "/assets/images/yealink/ip-phones/sip-t31w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t31w" },
-      { title: "SIP-T73W", image: "/assets/images/yealink/ip-phones/sip-t73w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t73w" },
-      { title: "W79P Pro", image: "/assets/images/yealink/ip-phones/w79p-pro/gallery-1.webp", href: "/store/yealink/ip-phone/w79p-pro" },
-      { title: "SIP-T74U", image: "/assets/images/yealink/ip-phones/sip-t74u/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t74u" },
-      { title: "W59R Pro", image: "/assets/images/yealink/ip-phones/w59r-pro/gallery-1.webp", href: "/store/yealink/ip-phone/w59r-pro" },
-      { title: "SIP-T74W", image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t74w" },
+      { title: "SIP-T31W", image: "/assets/images/yealink/store/cards/sip-t31w.webp", href: "/store/yealink/ip-phone/sip-t31w" },
+      { title: "SIP-T73W", image: "/assets/images/yealink/store/cards/sip-t73w.webp", href: "/store/yealink/ip-phone/sip-t73w" },
+      { title: "W79P Pro", image: "/assets/images/yealink/store/cards/w79p-pro.webp", href: "/store/yealink/ip-phone/w79p-pro" },
+      { title: "SIP-T74U", image: "/assets/images/yealink/store/cards/sip-t74u.webp", href: "/store/yealink/ip-phone/sip-t74u" },
+      { title: "W59R Pro", image: "/assets/images/yealink/store/cards/w59r-pro.webp", href: "/store/yealink/ip-phone/w59r-pro" },
+      { title: "SIP-T74W", image: "/assets/images/yealink/store/cards/sip-t74w.webp", href: "/store/yealink/ip-phone/sip-t74w" },
     ],
   },
   enquiry: { text: "Ordering T73U phones in volume? Send us the quantity and we will reply with pricing, availability and a rollout plan." },

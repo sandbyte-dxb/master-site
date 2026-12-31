@@ -572,28 +572,6 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
       ],
     },
     {
-      type: "cta",
-      id: "contact",
-      // Own CTA photo (was the shared cybersecurity/cta.jpeg fallback)
-      image: "/assets/images/cybersecurity/device-management-solutions/mdm-cta-banner.webp",
-      mobImage: "/assets/images/cybersecurity/device-management-solutions/mdm-cta-mob.jpeg",
-      tag: "Get Started",
-      heading: "Ready to manage every business device\nfrom one console?",
-      highlightLast: 3,
-      text: "Tell us about your devices, workforce and admin needs. We will scope mobile device management services in Dubai that fit your setup.",
-      button: {
-        text: "Request a Consultation",
-        href: "#quote-form",
-        hideUrl: true,
-      },
-      checks: [
-        "Review of your current devices",
-        "Platform matched to your operating systems",
-        "Clear privacy boundaries for BYOD",
-        "Handover for your IT administrators",
-      ],
-    },
-    {
       id: "faq",
       type: "faq",
       head: {
@@ -652,18 +630,28 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
     },
   ],
   contact: {
-    tag: "Contact Us",
+    // The closing CTA and the form in one section: copy on the left, form on the right, over the photo (from 1024px up)
+    image: "/assets/images/cybersecurity/device-management-solutions/mdm-cta-banner.webp",
+    mediumForm: true, // form card a little narrower than the default (620px on screens from 1440px)
+    tag: "Get Started",
     heading: "Bring Your Business Devices\nUnder Central Management",
+    highlightLast: 3,
     text: "Share your device count, operating systems and ownership model. Our team will recommend an MDM or UEM approach and a clear rollout plan for your business in Dubai and across the UAE.",
+    ticks: [
+      "Review of your current devices",
+      "Platform matched to your operating systems",
+      "Clear privacy boundaries for BYOD",
+      "Handover for your IT administrators",
+    ],
     contacts: [
       {
         label: "Call us",
-        text: contactData.phone,
+        text: `Call ${contactData.phone}`,
         href: contactData.phoneHref,
       },
       {
         label: "Email us",
-        text: contactData.email,
+        text: `Email ${contactData.email}`,
         href: contactData.emailHref,
       },
     ],

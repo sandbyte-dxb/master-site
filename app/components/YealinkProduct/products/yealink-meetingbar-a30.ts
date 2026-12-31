@@ -14,10 +14,10 @@ export const meetingbarA30: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A30 BYOD" }],
     gallery: [
-      { src: "/assets/images/yealink/meetingbar-a30.png", alt: "Yealink MeetingBar A30 BYOD video bar" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-2.png", alt: "Yealink MeetingBar A30 BYOD video bar, view 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-3.png", alt: "Yealink MeetingBar A30 BYOD video bar, view 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-4.png", alt: "Yealink MeetingBar A30 BYOD video bar, view 4" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a30/gallery-1.webp", alt: "Yealink MeetingBar A30 BYOD video bar with WPP30 sharing pod" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a30-teams/gallery-2.webp", alt: "Yealink MeetingBar A30 BYOD dual cameras from the front" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a30/gallery-3.webp", alt: "Yealink MeetingBar A30 BYOD angled view of the bar" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-2.webp", alt: "Yealink MeetingBar A30 BYOD WPP30 presentation pod" },
       { src: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-5.png", alt: "Yealink MeetingBar A30 BYOD video bar, view 5" },
     ],
     tag: "BYOD video bar",
@@ -46,8 +46,8 @@ export const meetingbarA30: YealinkProductData = {
     highlightLast: 3,
     subhead: "This edition is packed with the MeetingBar A30 and one WPP30 presentation pod, which GS IT pairs during installation.",
     items: [
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a30/gallery-3.png", title: "MeetingBar A30" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a10/box-2.png", title: "WPP30 presentation pod" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a30-zoom/box-1.webp", title: "MeetingBar A30" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/box-3.webp", title: "WPP30 presentation pod" },
     ],
   },
   featuresData: {
@@ -221,30 +221,30 @@ export const meetingbarA30: YealinkProductData = {
     items: [
       {
         title: "SmartVision 40",
-        image: "/assets/images/yealink/smartvision-40.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-40.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-40",
       },
       {
         title: "MeetingBar A25-BYOM",
-        image: "/assets/images/yealink/meetingbar-a25.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25-byom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-byom",
       },
       {
         title: "SmartVision 60",
-        image: "/assets/images/yealink/smartvision-60.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-60.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-60",
       },
       {
         title: "MeetingBar A10 BYOD",
-        image: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-1.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a10.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a10",
       },
       {
         title: "MeetingBoard C",
-        image: "/assets/images/yealink/meetingboard-c-byod.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingboard-c-byod.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingboard-c-byod",
       },
-      { title: "UVC40 E2", image: "/assets/images/yealink/uvc40-e2.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc40-e2" },
+      { title: "UVC40 E2", image: "/assets/images/yealink/store/cards/yealink-uvc40-e2.webp", href: "/store/video-conferencing-devices/yealink/yealink-uvc40-e2" },
     ],
   },
   enquiry: { text: "Send your details to discuss the A30 BYOD for your medium rooms, including stock and a live demo." },

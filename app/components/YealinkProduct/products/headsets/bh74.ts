@@ -14,8 +14,8 @@ export const bh74: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "BH74" }],
     gallery: [
-      { src: "/assets/images/yealink/headsets/bh74/gallery-1.webp", alt: "Yealink BH74 Bluetooth headset with hybrid ANC" },
-      { src: "/assets/images/yealink/headsets/bh74/gallery-2.webp", alt: "Yealink BH74 Bluetooth headset with hybrid ANC, view 2" },
+      { src: "/assets/images/yealink/store/bh74/gallery-1.webp", alt: "Yealink BH74 Bluetooth headset" },
+      { src: "/assets/images/yealink/store/bh74/gallery-2.webp", alt: "Yealink BH74 headset on its charging stand" },
       { src: "/assets/images/yealink/headsets/bh74/gallery-3.webp", alt: "Yealink BH74 Bluetooth headset with hybrid ANC, view 3" },
       { src: "/assets/images/yealink/headsets/bh74/gallery-4.webp", alt: "Yealink BH74 Bluetooth headset with hybrid ANC, view 4" },
     ],
@@ -80,8 +80,8 @@ export const bh74: YealinkProductData = {
       "The BH74 is the Yealink stereo Bluetooth headset with hybrid ANC, for people who want noise cancellation in a simpler package than the BH78. Hybrid ANC reduces the noise you hear, Acoustic Shield reduces the noise the caller hears, and the optional BHC74 stand keeps it charged at the desk.",
       "Demo units let your team compare the BH74 with the BH78 at their own desks before choosing between hybrid and adaptive ANC.",
     ],
-    image: "/assets/images/yealink/headsets/bh74/overview.webp",
-    alt: "Yealink BH74",
+    image: "/assets/images/yealink/store/bh74/overview-1.webp",
+    alt: "Yealink BH74 in an open office",
   },
   specsData: {
     tag: "Specifications",
@@ -199,18 +199,18 @@ export const bh74: YealinkProductData = {
     subhead: "Browse the wider Yealink headset range to find the right match for each person on your team.",
     linkLabel: "View product",
     items: [
-      { title: "BH70", image: "/assets/images/yealink/headsets/bh70/gallery-1.webp", href: "/store/yealink/headset/bh70" },
-      { title: "BH78", image: "/assets/images/yealink/headsets/bh78/gallery-1.webp", href: "/store/yealink/headset/bh78" },
-      { title: "ZenOffice32", image: "/assets/images/yealink/headsets/zenoffice32/gallery-1.webp", href: "/store/yealink/headset/zenoffice32" },
-      { title: "BH71", image: "/assets/images/yealink/headsets/bh71/gallery-1.webp", href: "/store/yealink/headset/bh71" },
+      { title: "BH70", image: "/assets/images/yealink/store/cards/bh70.webp", href: "/store/yealink/headset/bh70" },
+      { title: "BH78", image: "/assets/images/yealink/store/cards/bh78.webp", href: "/store/yealink/headset/bh78" },
+      { title: "ZenOffice32", image: "/assets/images/yealink/store/cards/zenoffice32.webp", href: "/store/yealink/headset/zenoffice32" },
+      { title: "BH71", image: "/assets/images/yealink/store/cards/bh71.webp", href: "/store/yealink/headset/bh71" },
       {
         title: "WH64 Workstation",
-        image: "/assets/images/yealink/headsets/wh64-workstation/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/wh64-workstation.webp",
         href: "/store/yealink/headset/wh64-workstation",
       },
       {
         title: "WH68 Workstation",
-        image: "/assets/images/yealink/headsets/wh68-workstation/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/wh68-workstation.webp",
         href: "/store/yealink/headset/wh68-workstation",
       },
     ],

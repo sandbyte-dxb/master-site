@@ -14,7 +14,7 @@ export const uh44: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "UH44" }],
     gallery: [
-      { src: "/assets/images/yealink/headsets/uh44/gallery-1.webp", alt: "Yealink UH44 USB wired headset" },
+      { src: "/assets/images/yealink/store/uh44/gallery-1.webp", alt: "Yealink UH44 mono and dual wired headset options" },
       { src: "/assets/images/yealink/headsets/uh44/gallery-2.webp", alt: "Yealink UH44 USB wired headset, view 2" },
       { src: "/assets/images/yealink/headsets/uh44/gallery-3.webp", alt: "Yealink UH44 USB wired headset, view 3" },
     ],
@@ -59,8 +59,8 @@ export const uh44: YealinkProductData = {
       "The UH44 is the Yealink wired headset for offices standardized on Microsoft Teams or Zoom. Two microphones keep calls clean in open-plan spaces, the busylight keeps interruptions down, and it plugs straight into any PC.",
       "GS IT confirms UH44 call controls and busylight work with your Teams or Zoom setup before the headsets go to users.",
     ],
-    image: "/assets/images/yealink/headsets/uh44/overview.webp",
-    alt: "Yealink UH44",
+    image: "/assets/images/yealink/store/uh44/overview-1.webp",
+    alt: "Yealink UH44 headset at a work desk",
   },
   specsData: {
     tag: "Specifications",
@@ -154,20 +154,20 @@ export const uh44: YealinkProductData = {
     subhead: "For users on other calling platforms or in different workspaces, these Yealink headsets are also available.",
     linkLabel: "View product",
     items: [
-      { title: "UH42", image: "/assets/images/yealink/headsets/uh42/gallery-1.webp", href: "/store/yealink/headset/uh42" },
-      { title: "UH46", image: "/assets/images/yealink/headsets/uh46/gallery-1.webp", href: "/store/yealink/headset/uh46" },
-      { title: "YHS36 E2", image: "/assets/images/yealink/headsets/yhs36-e2/gallery-1.webp", href: "/store/yealink/headset/yhs36-e2" },
+      { title: "UH42", image: "/assets/images/yealink/store/cards/uh42.webp", href: "/store/yealink/headset/uh42" },
+      { title: "UH46", image: "/assets/images/yealink/store/cards/uh46.webp", href: "/store/yealink/headset/uh46" },
+      { title: "YHS36 E2", image: "/assets/images/yealink/store/cards/yhs36-e2.webp", href: "/store/yealink/headset/yhs36-e2" },
       {
         title: "WH68 Workstation",
-        image: "/assets/images/yealink/headsets/wh68-workstation/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/wh68-workstation.webp",
         href: "/store/yealink/headset/wh68-workstation",
       },
       {
         title: "WH64 Workstation",
-        image: "/assets/images/yealink/headsets/wh64-workstation/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/wh64-workstation.webp",
         href: "/store/yealink/headset/wh64-workstation",
       },
-      { title: "BH71", image: "/assets/images/yealink/headsets/bh71/gallery-1.webp", href: "/store/yealink/headset/bh71" },
+      { title: "BH71", image: "/assets/images/yealink/store/cards/bh71.webp", href: "/store/yealink/headset/bh71" },
     ],
   },
   enquiry: { text: "Using Teams or Zoom? Send your platform and quantity, and we will quote the UH44 and arrange sample headsets." },

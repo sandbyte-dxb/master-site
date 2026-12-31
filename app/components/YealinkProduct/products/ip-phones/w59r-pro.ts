@@ -14,7 +14,7 @@ export const w59rPro: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "W59R Pro" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-1.webp", alt: "Yealink W59R Pro Ruggedized DECT handset" },
+      { src: "/assets/images/yealink/store/w59r-pro/gallery-1.webp", alt: "Yealink W59R Pro cordless handset and charging cradle" },
       { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-2.webp", alt: "Yealink W59R Pro Ruggedized DECT handset, view 2" },
       { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-3.webp", alt: "Yealink W59R Pro Ruggedized DECT handset, view 3" },
       { src: "/assets/images/yealink/ip-phones/w59r-pro/gallery-4.webp", alt: "Yealink W59R Pro Ruggedized DECT handset, view 4" },
@@ -68,8 +68,8 @@ export const w59rPro: YealinkProductData = {
       "The W59R Pro is the Yealink handset for harsh workplaces. It adds to an existing W70B single-cell or W75, W80 or W90 multi-cell DECT system, so staff in warehouses, factories and hospitals get a rugged handset with safety alarms and Bluetooth.",
       "GS IT registers new handsets to your base and tests every alarm before handover.",
     ],
-    image: "/assets/images/yealink/ip-phones/w59r-pro/overview.webp",
-    alt: "Yealink W59R Pro",
+    image: "/assets/images/yealink/store/w59r-pro/overview-1.webp",
+    alt: "Yealink W59R Pro rugged handset with water and dust splashing around it",
   },
   specsData: {
     tag: "Specifications",
@@ -216,12 +216,12 @@ export const w59rPro: YealinkProductData = {
     subhead: "More new Yealink phones for sites that need both mobile handsets and fixed desk positions.",
     linkLabel: "View product",
     items: [
-      { title: "W79P Pro", image: "/assets/images/yealink/ip-phones/w79p-pro/gallery-1.webp", href: "/store/yealink/ip-phone/w79p-pro" },
-      { title: "SIP-T31W", image: "/assets/images/yealink/ip-phones/sip-t31w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t31w" },
-      { title: "SIP-T73U", image: "/assets/images/yealink/ip-phones/sip-t73u/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t73u" },
-      { title: "SIP-T73W", image: "/assets/images/yealink/ip-phones/sip-t73w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t73w" },
-      { title: "SIP-T74U", image: "/assets/images/yealink/ip-phones/sip-t74u/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t74u" },
-      { title: "SIP-T74W", image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t74w" },
+      { title: "W79P Pro", image: "/assets/images/yealink/store/cards/w79p-pro.webp", href: "/store/yealink/ip-phone/w79p-pro" },
+      { title: "SIP-T31W", image: "/assets/images/yealink/store/cards/sip-t31w.webp", href: "/store/yealink/ip-phone/sip-t31w" },
+      { title: "SIP-T73U", image: "/assets/images/yealink/store/cards/sip-t73u.webp", href: "/store/yealink/ip-phone/sip-t73u" },
+      { title: "SIP-T73W", image: "/assets/images/yealink/store/cards/sip-t73w.webp", href: "/store/yealink/ip-phone/sip-t73w" },
+      { title: "SIP-T74U", image: "/assets/images/yealink/store/cards/sip-t74u.webp", href: "/store/yealink/ip-phone/sip-t74u" },
+      { title: "SIP-T74W", image: "/assets/images/yealink/store/cards/sip-t74w.webp", href: "/store/yealink/ip-phone/sip-t74w" },
     ],
   },
   enquiry: { text: "Adding handsets to an existing base? Share your base model and quantity, and we will confirm W59R Pro compatibility." },

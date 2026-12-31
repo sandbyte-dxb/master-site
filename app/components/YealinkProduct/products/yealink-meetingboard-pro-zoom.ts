@@ -14,10 +14,10 @@ export const meetingboardProZoom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBoard Pro" }],
     gallery: [
-      { src: "/assets/images/yealink/meetingboard-pro.png", alt: "Yealink MeetingBoard Pro Zoom Rooms appliance" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-2.png", alt: "Yealink MeetingBoard Pro Zoom Rooms appliance, view 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-3.png", alt: "Yealink MeetingBoard Pro Zoom Rooms appliance, view 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-4.png", alt: "Yealink MeetingBoard Pro Zoom Rooms appliance, view 4" },
+      { src: "/assets/images/yealink/store/yealink-meetingboard-pro-zoom/gallery-1.webp", alt: "Yealink MeetingBoard Pro Zoom interactive display with Zoom Rooms screen" },
+      { src: "/assets/images/yealink/store/yealink-meetingboard-pro-zoom/gallery-2.webp", alt: "Yealink MeetingBoard Pro Zoom display on an optional mobile stand" },
+      { src: "/assets/images/yealink/store/yealink-meetingboard-pro-zoom/gallery-3.webp", alt: "Yealink MeetingBoard Pro Zoom Rooms display in an office" },
+      { src: "/assets/images/yealink/store/yealink-meetingboard-pro-zoom/gallery-4.webp", alt: "Yealink MeetingBoard Pro whiteboard presentation in progress" },
     ],
     tag: "Zoom Rooms appliance",
     heading: "Yealink MeetingBoard Pro\n for Zoom Rooms",
@@ -45,8 +45,8 @@ export const meetingboardProZoom: YealinkProductData = {
     highlightLast: 3,
     subhead: "The MeetingBoard Pro package as supplied by GS IT. Optional items depend on the part number ordered.",
     items: [
-      { image: "/assets/images/yealink/products/yealink-meetingboard-pro/box-1.png", title: "MeetingBoard Pro" },
-      { image: "/assets/images/yealink/products/yealink-meetingboard-c-byod/box-2.png", title: "Stylus Pens" },
+      { image: "/assets/images/yealink/store/yealink-meetingboard-pro-zoom/box-1.webp", title: "MeetingBoard Pro" },
+      { image: "/assets/images/yealink/store/yealink-meetingboard-c-byod/box-2.webp", title: "Stylus Pens" },
     ],
   },
   platformData: {
@@ -120,8 +120,8 @@ export const meetingboardProZoom: YealinkProductData = {
       "MeetingBoard Pro reimagines the meeting experience by combining premium video conferencing, collaborative whiteboarding, and professional audio into a unified platform. With support for native Teams and Zoom Rooms, USB BYOD and Windows OPS, powerful AI enhancements, and an intuitive touch interface, it drives productivity across small huddle areas to large conference spaces.",
       "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
     ],
-    image: "/assets/images/yealink/products/yealink-meetingboard-pro/overview.jpg",
-    alt: "Yealink MeetingBoard Pro in a meeting room",
+    image: "/assets/images/yealink/store/yealink-meetingboard-pro-zoom/overview-1.webp",
+    alt: "Yealink MeetingBoard Pro Zoom display in a conference room",
   },
   specsData: {
     tag: "Specifications",
@@ -432,27 +432,27 @@ export const meetingboardProZoom: YealinkProductData = {
     items: [
       {
         title: "MeetingBar A50",
-        image: "/assets/images/yealink/meetingbar-a50.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a50-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a50-zoom",
       },
       {
         title: "MeetingBar A30",
-        image: "/assets/images/yealink/products/yealink-meetingbar-a30-zoom/gallery-1.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a30-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a30-zoom",
       },
       {
         title: "MeetingBar A40",
-        image: "/assets/images/yealink/meetingbar-a40.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a40-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a40-zoom",
       },
       {
         title: "MeetingBar A25",
-        image: "/assets/images/yealink/meetingbar-a25.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-zoom",
       },
       {
         title: "MeetingBar A10",
-        image: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-1.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a10-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a10-zoom",
       },
     ],

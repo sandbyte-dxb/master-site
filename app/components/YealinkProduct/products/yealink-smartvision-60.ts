@@ -16,7 +16,7 @@ export const smartvision60: YealinkProductData = {
     gallery: [
       { src: "/assets/images/yealink/smartvision-60.png", alt: "Yealink SmartVision 60 Intelligent 360° camera" },
       { src: "/assets/images/yealink/products/yealink-smartvision-60/gallery-2.png", alt: "Yealink SmartVision 60 Intelligent 360° camera, view 2" },
-      { src: "/assets/images/yealink/products/yealink-smartvision-60/gallery-3.png", alt: "Yealink SmartVision 60 Intelligent 360° camera, view 3" },
+      { src: "/assets/images/yealink/store/yealink-smartvision-60/gallery-3.webp", alt: "Yealink SmartVision 60 conference table with 360-degree camera" },
     ],
     tag: "Intelligent 360° camera",
     heading: "Yealink SmartVision 60\n 360° all-in-one camera",
@@ -43,9 +43,9 @@ export const smartvision60: YealinkProductData = {
     highlightLast: 3,
     subhead: "Only the camera, its USB cable and its power supply are in the box, so the compute is planned as part of the room.",
     items: [
-      { image: "/assets/images/yealink/products/yealink-smartvision-60/box-1.png", title: "SmartVision 60" },
-      { image: "/assets/images/yealink/products/yealink-smartvision-60/box-2.png", title: "USB Cable" },
-      { image: "/assets/images/yealink/products/yealink-smartvision-60/box-3.png", title: "Power Supply" },
+      { image: "/assets/images/yealink/store/yealink-mvcs60/box-1.webp", title: "SmartVision 60" },
+      { image: "/assets/images/yealink/store/yealink-smartvision-60/box-2.webp", title: "USB Cable" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a10-2/box-3.webp", title: "Power Supply" },
     ],
   },
   featuresData: {
@@ -100,8 +100,8 @@ export const smartvision60: YealinkProductData = {
       "Yealink SmartVision 60 sits at the center of the table in small to medium Teams Rooms. Its 10K 360° camera and 6 m pickup keep every seat in view and in range, with no extra cameras or microphones. Multi-Stream IntelliFrame shows up to four active speakers beside the room view, so remote participants can follow who is talking. A single cable runs from the table to the MCore mini-PC, and the electric privacy cover closes whenever the camera is off, so the room stays tidy and private between meetings.",
       "As the SmartVision 60 needs a Teams Rooms on Windows PC, GS IT confirms the compute and cabling plan before installation begins.",
     ],
-    image: "/assets/images/yealink/products/yealink-smartvision-60/overview.png",
-    alt: "Yealink SmartVision 60 in a meeting room",
+    image: "/assets/images/yealink/store/yealink-smartvision-60/overview-1.webp",
+    alt: "Yealink SmartVision 60 video meeting around a table",
   },
   specsData: {
     tag: "Specifications",
@@ -242,22 +242,22 @@ export const smartvision60: YealinkProductData = {
     items: [
       {
         title: "MeetingBoard C",
-        image: "/assets/images/yealink/meetingboard-c-byod.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingboard-c-byod.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingboard-c-byod",
       },
       {
         title: "SmartVision 40",
-        image: "/assets/images/yealink/smartvision-40.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-40.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-40",
       },
       { title: "UVC86", image: "/assets/images/yealink/uvc86.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc86" },
       {
         title: "MeetingBar A25-BYOM",
-        image: "/assets/images/yealink/meetingbar-a25.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25-byom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-byom",
       },
-      { title: "UVC85-BYOD", image: "/assets/images/yealink/uvc85-byod.png", href: "/store/video-conferencing-devices/yealink/uvc85-byod" },
-      { title: "UVC40 E2", image: "/assets/images/yealink/uvc40-e2.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc40-e2" },
+      { title: "UVC85-BYOD", image: "/assets/images/yealink/store/cards/uvc85-byod.webp", href: "/store/video-conferencing-devices/yealink/uvc85-byod" },
+      { title: "UVC40 E2", image: "/assets/images/yealink/store/cards/yealink-uvc40-e2.webp", href: "/store/video-conferencing-devices/yealink/yealink-uvc40-e2" },
     ],
   },
   enquiry: { text: "GS IT can share SmartVision 60 pricing and availability, and arrange a demo of the 360° camera at your office." },

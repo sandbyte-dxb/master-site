@@ -14,7 +14,7 @@ export const uvc34: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "UVC34" }],
     gallery: [
-      { src: "/assets/images/yealink/uvc34.png", alt: "Yealink UVC34 All-in-one USB video bar" },
+      { src: "/assets/images/yealink/store/yealink-uvc34/gallery-1.webp", alt: "Yealink UVC34 USB video bar with mounting foot" },
       { src: "/assets/images/yealink/products/yealink-uvc34/gallery-2.png", alt: "Yealink UVC34 All-in-one USB video bar, view 2" },
       { src: "/assets/images/yealink/products/yealink-uvc34/gallery-3.png", alt: "Yealink UVC34 All-in-one USB video bar, view 3" },
     ],
@@ -56,8 +56,8 @@ export const uvc34: YealinkProductData = {
       "The Yealink UVC34 brings 4K video, an 8-mic array and an electric lens cap to small meeting rooms and huddle spaces, in one USB bar that plugs into any laptop and works with any meeting platform.",
       "Setup takes little time: GS IT mounts the bar, checks it with your meeting platform and enrolls it in Yealink device management.",
     ],
-    image: "/assets/images/yealink/products/yealink-uvc34/overview.png",
-    alt: "Yealink UVC34 in a meeting room",
+    image: "/assets/images/yealink/store/yealink-uvc34/overview-1.webp",
+    alt: "Yealink UVC34 video bar in a small meeting room",
   },
   specsData: {
     tag: "Specifications",
@@ -188,25 +188,25 @@ export const uvc34: YealinkProductData = {
     subhead: "Step up from the UVC34 with the UVC40 E2, the A25-BYOM or a SmartVision camera for bigger spaces.",
     linkLabel: "View product",
     items: [
-      { title: "UVC40 E2", image: "/assets/images/yealink/uvc40-e2.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc40-e2" },
+      { title: "UVC40 E2", image: "/assets/images/yealink/store/cards/yealink-uvc40-e2.webp", href: "/store/video-conferencing-devices/yealink/yealink-uvc40-e2" },
       {
         title: "MeetingBar A25-BYOM",
-        image: "/assets/images/yealink/meetingbar-a25.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25-byom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-byom",
       },
       {
         title: "SmartVision 40",
-        image: "/assets/images/yealink/smartvision-40.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-40.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-40",
       },
       {
         title: "SmartVision 60",
-        image: "/assets/images/yealink/smartvision-60.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-60.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-60",
       },
       {
         title: "MeetingBoard C",
-        image: "/assets/images/yealink/meetingboard-c-byod.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingboard-c-byod.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingboard-c-byod",
       },
       { title: "UVC86", image: "/assets/images/yealink/uvc86.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc86" },

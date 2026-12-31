@@ -14,7 +14,7 @@ export const uh46: YealinkProductData = {
   heroData: {
     crumbs: [...headsetCrumbs, { label: "UH46" }],
     gallery: [
-      { src: "/assets/images/yealink/headsets/uh46/gallery-1.webp", alt: "Yealink UH46 USB wired headset" },
+      { src: "/assets/images/yealink/store/uh46/gallery-1.webp", alt: "Yealink UH46 mono and dual wired headset options" },
       { src: "/assets/images/yealink/headsets/uh46/gallery-2.webp", alt: "Yealink UH46 USB wired headset, view 2" },
       { src: "/assets/images/yealink/headsets/uh46/gallery-3.webp", alt: "Yealink UH46 USB wired headset, view 3" },
     ],
@@ -59,8 +59,8 @@ export const uh46: YealinkProductData = {
       "The UH46 is the Yealink wired headset for the noisiest rooms: contact centers, trading floors and open-plan offices. Three microphones keep your voice clean for the caller, and busylights on both sides keep colleagues from interrupting.",
       "For contact centers, GS IT tests the UH46 with your softphone or contact center client before rolling it out.",
     ],
-    image: "/assets/images/yealink/headsets/uh46/overview.webp",
-    alt: "Yealink UH46",
+    image: "/assets/images/yealink/store/uh46/overview-1.webp",
+    alt: "Yealink UH46 headset beside a laptop",
   },
   specsData: {
     tag: "Specifications",
@@ -143,20 +143,20 @@ export const uh46: YealinkProductData = {
     subhead: "For quieter desks or for people who move around during calls, these Yealink headsets are worth a look.",
     linkLabel: "View product",
     items: [
-      { title: "UH44", image: "/assets/images/yealink/headsets/uh44/gallery-1.webp", href: "/store/yealink/headset/uh44" },
+      { title: "UH44", image: "/assets/images/yealink/store/cards/uh44.webp", href: "/store/yealink/headset/uh44" },
       {
         title: "WH68 Workstation",
-        image: "/assets/images/yealink/headsets/wh68-workstation/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/wh68-workstation.webp",
         href: "/store/yealink/headset/wh68-workstation",
       },
-      { title: "UH42", image: "/assets/images/yealink/headsets/uh42/gallery-1.webp", href: "/store/yealink/headset/uh42" },
+      { title: "UH42", image: "/assets/images/yealink/store/cards/uh42.webp", href: "/store/yealink/headset/uh42" },
       {
         title: "WH64 Workstation",
-        image: "/assets/images/yealink/headsets/wh64-workstation/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/wh64-workstation.webp",
         href: "/store/yealink/headset/wh64-workstation",
       },
-      { title: "YHS36 E2", image: "/assets/images/yealink/headsets/yhs36-e2/gallery-1.webp", href: "/store/yealink/headset/yhs36-e2" },
-      { title: "BH71", image: "/assets/images/yealink/headsets/bh71/gallery-1.webp", href: "/store/yealink/headset/bh71" },
+      { title: "YHS36 E2", image: "/assets/images/yealink/store/cards/yhs36-e2.webp", href: "/store/yealink/headset/yhs36-e2" },
+      { title: "BH71", image: "/assets/images/yealink/store/cards/bh71.webp", href: "/store/yealink/headset/bh71" },
     ],
   },
   enquiry: { text: "For contact centers, share the seat count and client software, and we will arrange UH46 samples for testing." },

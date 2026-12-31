@@ -15,8 +15,8 @@ export const roomcastE2: YealinkProductData = {
   heroData: {
     crumbs: [...presentationCrumbs, { label: "RoomCast E2" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-1.webp", alt: "Yealink RoomCast E2 Wireless presentation system" },
-      { src: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-2.webp", alt: "Yealink RoomCast E2 Wireless presentation system, view 2" },
+      { src: "/assets/images/yealink/store/yealink-roomcast-e2/gallery-1.webp", alt: "Yealink RoomCast E2 wireless presentation receiver and mounting bracket" },
+      { src: "/assets/images/yealink/store/yealink-roomcast-e2/gallery-2.webp", alt: "Yealink RoomCast E2 wireless presentation receiver and mounting arm" },
       { src: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-3.webp", alt: "Yealink RoomCast E2 Wireless presentation system, view 3" },
     ],
     tag: "Wireless presentation system",
@@ -177,7 +177,7 @@ export const roomcastE2: YealinkProductData = {
     items: [
       {
         title: "WPP30",
-        image: "/assets/images/yealink/products/yealink-wpp30/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-wpp30.webp",
         href: "/store/yealink-wireless-presentation-system/yealink-wpp30",
       },
       {

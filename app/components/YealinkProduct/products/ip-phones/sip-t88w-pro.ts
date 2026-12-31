@@ -14,7 +14,7 @@ export const sipT88wPro: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T88W Pro" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t88w-pro/gallery-1.webp", alt: "Yealink SIP-T88W Pro Smart business phone" }
+      { src: "/assets/images/yealink/store/sip-t88w-pro/gallery-1.webp", alt: "Yealink SIP-T88W Pro IP phone with wireless handset" }
     ],
     tag: "Smart business phone",
     heading: "Yealink SIP-T88W Pro\n Android phone with BTH88 handset",
@@ -73,8 +73,8 @@ export const sipT88wPro: YealinkProductData = {
       "The SIP-T88W Pro is the T88 model for people who rarely stay at their desk. It ships with the BTH88 Bluetooth handset, so calls continue up to 10 m from the phone, and runs Android 13 on a 7-inch adjustable touch screen.",
       "During setup, GS IT pairs each BTH88 handset and tests it at the user's desk.",
     ],
-    image: "/assets/images/yealink/ip-phones/sip-t88w-pro/gallery-1.webp",
-    alt: "Yealink SIP-T88W Pro",
+    image: "/assets/images/yealink/store/sip-t88w-pro/overview-1.webp",
+    alt: "Yealink SIP-T88W Pro desktop phone with wireless handset",
   },
   specsData: {
     tag: "Specifications",
@@ -302,12 +302,12 @@ export const sipT88wPro: YealinkProductData = {
     subhead: "Before deciding on the T88W Pro, compare it with the other new phones in the Yealink range.",
     linkLabel: "View product",
     items: [
-      { title: "SIP-T88W", image: "/assets/images/yealink/ip-phones/sip-t88w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t88w" },
-      { title: "SIP-T88V Pro", image: "/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t88v-pro" },
-      { title: "SIP-T87W", image: "/assets/images/yealink/ip-phones/sip-t87w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t87w" },
-      { title: "SIP-T85W", image: "/assets/images/yealink/ip-phones/sip-t85w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t85w" },
-      { title: "SIP-T77U", image: "/assets/images/yealink/ip-phones/sip-t77u/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t77u" },
-      { title: "SIP-T74W", image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t74w" },
+      { title: "SIP-T88W", image: "/assets/images/yealink/store/cards/sip-t88w.webp", href: "/store/yealink/ip-phone/sip-t88w" },
+      { title: "SIP-T88V Pro", image: "/assets/images/yealink/store/cards/sip-t88v-pro.webp", href: "/store/yealink/ip-phone/sip-t88v-pro" },
+      { title: "SIP-T87W", image: "/assets/images/yealink/store/cards/sip-t87w.webp", href: "/store/yealink/ip-phone/sip-t87w" },
+      { title: "SIP-T85W", image: "/assets/images/yealink/store/cards/sip-t85w.webp", href: "/store/yealink/ip-phone/sip-t85w" },
+      { title: "SIP-T77U", image: "/assets/images/yealink/store/cards/sip-t77u.webp", href: "/store/yealink/ip-phone/sip-t77u" },
+      { title: "SIP-T74W", image: "/assets/images/yealink/store/cards/sip-t74w.webp", href: "/store/yealink/ip-phone/sip-t74w" },
     ],
   },
   enquiry: { text: "Send your requirements and a GS IT specialist will arrange a T88W Pro trial, including the BTH88 handset, at your office." },

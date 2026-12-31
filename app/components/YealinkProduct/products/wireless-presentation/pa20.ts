@@ -74,8 +74,8 @@ export const pa20: YealinkProductData = {
       "The PA20 is the Yealink presentation assistant for hybrid meeting rooms. Besides one-press 4K sharing, it supports IP-BYOD: a meeting started on the laptop in any app uses the room camera and microphones, without a USB cable to the table. It connects through a full-featured USB-C port with a USB-A adapter.",
       "GS IT pairs each PA20 with the MeetingBar and tests IP-BYOD with the meeting apps your staff use most.",
     ],
-    image: "/assets/images/yealink/products/yealink-pa20/overview.webp",
-    alt: "Yealink PA20",
+    image: "/assets/images/yealink/store/yealink-pa20/overview-1.webp",
+    alt: "Yealink PA20 connected to a laptop",
   },
   specsData: {
     tag: "Specifications",
@@ -178,12 +178,12 @@ export const pa20: YealinkProductData = {
       },
       {
         title: "WPP30",
-        image: "/assets/images/yealink/products/yealink-wpp30/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-wpp30.webp",
         href: "/store/yealink-wireless-presentation-system/yealink-wpp30",
       },
       {
         title: "RoomCast E2",
-        image: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roomcast-e2.webp",
         href: "/store/yealink-wireless-presentation-system/yealink-roomcast-e2",
       },
     ],

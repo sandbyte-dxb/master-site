@@ -15,11 +15,11 @@ export const mtouchPlus: YealinkProductData = {
   heroData: {
     crumbs: [...consoleCrumbs, { label: "MTouch Plus" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-1.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-2.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems, view 2" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-3.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems, view 3" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-4.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems, view 4" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-5.webp", alt: "Yealink MTouch Plus Touch panel for MVC systems, view 5" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus/gallery-1.webp", alt: "Yealink MTouch Plus touch panel" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus/gallery-2.webp", alt: "Yealink MTouch Plus touch panel front view" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus/gallery-3.webp", alt: "Yealink MTouch Plus side view with recessed mounting base" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus/gallery-4.webp", alt: "Yealink MTouch Plus tilted side profile" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus/gallery-5.webp", alt: "Yealink MTouch Plus rear housing and support stand" },
     ],
     tag: "Touch panel for MVC systems",
     heading: "Yealink MTouch Plus\n 11.6-inch 1080p touch panel",
@@ -82,8 +82,8 @@ export const mtouchPlus: YealinkProductData = {
       "The MTouch Plus is the third-generation Yealink touch panel for MVC Microsoft Teams Rooms systems such as the MVC S50, S60, S80, S90 and S98. It joins a meeting with one touch and lets several people control it at once when paired with MTouch Plus-EXT screens.",
       "GS IT installs the MTouch Plus with the MVC kit and adds the optional PD supply where guests need laptop charging.",
     ],
-    image: "/assets/images/yealink/products/yealink-mtouch-plus/overview.webp",
-    alt: "Yealink MTouch Plus",
+    image: "/assets/images/yealink/store/yealink-mtouch-plus/overview-1.webp",
+    alt: "Yealink MTouch Plus installed in a conference room",
   },
   specsData: {
     tag: "Specifications",
@@ -189,27 +189,27 @@ export const mtouchPlus: YealinkProductData = {
     items: [
       {
         title: "MTouch Plus-EXT",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus-ext.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus-ext",
       },
       {
         title: "CTP25",
-        image: "/assets/images/yealink/products/yealink-ctp25/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ctp25.webp",
         href: "/store/yealink-touch-consoles/yealink-ctp25",
       },
       {
         title: "MTouch Plus-MB",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus-mb.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus-mb",
       },
       {
         title: "CT200",
-        image: "/assets/images/yealink/products/yealink-ct200/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ct200.webp",
         href: "/store/yealink-touch-consoles/yealink-ct200",
       },
       {
         title: "CT300",
-        image: "/assets/images/yealink/products/yealink-ct300/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ct300.webp",
         href: "/store/yealink-touch-consoles/yealink-ct300",
       },
     ],

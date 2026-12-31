@@ -15,7 +15,7 @@ export const wpp30: YealinkProductData = {
   heroData: {
     crumbs: [...presentationCrumbs, { label: "WPP30" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-wpp30/gallery-1.webp", alt: "Yealink WPP30 Wireless presentation pod" },
+      { src: "/assets/images/yealink/store/yealink-wpp30/gallery-1.webp", alt: "Yealink WPP30 wireless presentation pod" },
       { src: "/assets/images/yealink/products/yealink-wpp30/gallery-2.webp", alt: "Yealink WPP30 Wireless presentation pod, view 2" },
     ],
     tag: "Wireless presentation pod",
@@ -179,7 +179,7 @@ export const wpp30: YealinkProductData = {
       },
       {
         title: "RoomCast E2",
-        image: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roomcast-e2.webp",
         href: "/store/yealink-wireless-presentation-system/yealink-roomcast-e2",
       },
       {

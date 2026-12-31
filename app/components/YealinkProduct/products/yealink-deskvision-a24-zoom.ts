@@ -14,11 +14,11 @@ export const deskvisionA24Zoom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "DeskVision A24" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-1.png", alt: "Yealink DeskVision A24 Zoom Rooms appliance" },
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-2.png", alt: "Yealink DeskVision A24 Zoom Rooms appliance, view 2" },
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-3.png", alt: "Yealink DeskVision A24 Zoom Rooms appliance, view 3" },
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-4.png", alt: "Yealink DeskVision A24 Zoom Rooms appliance, view 4" },
-      { src: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/gallery-5.png", alt: "Yealink DeskVision A24 Zoom Rooms appliance, view 5" },
+      { src: "/assets/images/yealink/store/yealink-deskvision-a24-zoom/gallery-1.webp", alt: "Yealink DeskVision A24 Zoom desktop display with Zoom Rooms screen" },
+      { src: "/assets/images/yealink/store/yealink-deskvision-a24-zoom/gallery-2.webp", alt: "Yealink DeskVision A24 Zoom screen at an angle with Zoom Rooms" },
+      { src: "/assets/images/yealink/store/yealink-deskvision-a24/gallery-3.webp", alt: "Yealink DeskVision A24 Zoom desktop display in device mode" },
+      { src: "/assets/images/yealink/store/yealink-deskvision-a24/gallery-4.webp", alt: "Yealink DeskVision A24 Zoom display tilted back" },
+      { src: "/assets/images/yealink/store/yealink-deskvision-a24/gallery-5.webp", alt: "Yealink DeskVision A24 Zoom rear connection panel" },
     ],
     tag: "Zoom Rooms appliance",
     heading: "Yealink DeskVision A24\n for Zoom Rooms",
@@ -111,8 +111,8 @@ export const deskvisionA24Zoom: YealinkProductData = {
       "The Yealink DeskVision A24 is ideal for personal desks and small focus room environments, supporting hybrid collaboration. Native Microsoft Teams or Zoom Rooms support with BYOD and UC Workstation Mode, enabling users to connect to their laptops and utilize the integrated display, camera, microphones, and speakers for professional video meetings.",
       "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
     ],
-    image: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/overview.png",
-    alt: "Yealink DeskVision A24 in a meeting room",
+    image: "/assets/images/yealink/store/yealink-deskvision-a24-zoom/overview-1.webp",
+    alt: "Yealink DeskVision A24 Zoom Rooms desktop setup",
   },
   specsData: {
     tag: "Specifications",
@@ -266,32 +266,32 @@ export const deskvisionA24Zoom: YealinkProductData = {
     items: [
       {
         title: "MeetingBar A10",
-        image: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/related-1.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a10-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a10-zoom",
       },
       {
         title: "MeetingBar A25",
-        image: "/assets/images/yealink/meetingbar-a25.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-zoom",
       },
       {
         title: "MeetingBar A40",
-        image: "/assets/images/yealink/meetingbar-a40.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a40-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a40-zoom",
       },
       {
         title: "MeetingBar A30",
-        image: "/assets/images/yealink/products/yealink-deskvision-a24-zoom/related-4.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a30-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a30-zoom",
       },
       {
         title: "MeetingBar A50",
-        image: "/assets/images/yealink/meetingbar-a50.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a50-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a50-zoom",
       },
       {
         title: "MeetingBoard Pro",
-        image: "/assets/images/yealink/meetingboard-pro.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingboard-pro-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingboard-pro-zoom",
       },
     ],

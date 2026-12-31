@@ -14,10 +14,10 @@ export const meetingbarA10: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A10 BYOD" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-1.png", alt: "Yealink MeetingBar A10 BYOD video bar" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-2.png", alt: "Yealink MeetingBar A10 BYOD video bar, view 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-3.png", alt: "Yealink MeetingBar A10 BYOD video bar, view 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-4.png", alt: "Yealink MeetingBar A10 BYOD video bar, view 4" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10/gallery-1.webp", alt: "Yealink MeetingBar A10 BYOD video bar and WPP30 presentation pod" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10/gallery-2.webp", alt: "Yealink MeetingBar A10 BYOD in a huddle room" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-2/gallery-2.webp", alt: "Yealink MeetingBar A10 BYOD front view of the camera bar" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-2.webp", alt: "Yealink MeetingBar A10 BYOD WPP30 USB presentation pod" },
       { src: "/assets/images/yealink/products/yealink-meetingbar-a10/gallery-5.png", alt: "Yealink MeetingBar A10 BYOD video bar, view 5" },
     ],
     tag: "BYOD video bar",
@@ -46,8 +46,8 @@ export const meetingbarA10: YealinkProductData = {
     highlightLast: 3,
     subhead: "Besides the MeetingBar A10 itself, the BYOD kit includes a WPP30 presentation pod, paired by GS IT during setup.",
     items: [
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a10/box-1.png", title: "MeetingBar A10" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a10/box-2.png", title: "WPP30 presentation pod" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a10-2/box-1.webp", title: "MeetingBar A10" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/box-3.webp", title: "WPP30 presentation pod" },
     ],
   },
   featuresData: {
@@ -88,8 +88,8 @@ export const meetingbarA10: YealinkProductData = {
       "The MeetingBar A10 BYOD turns small rooms and home offices into video meeting spaces. Connect a laptop through the included WPP30 pod and the meeting runs on the bar's camera, microphones and speaker, on whatever platform the laptop uses. At 380 × 57 × 57 mm it mounts on a TV or sits on a table, and Yealink Management Cloud Service lets IT monitor and update it remotely.",
       "After mounting the bar and pairing the WPP30, GS IT walks users through starting a laptop meeting in the room.",
     ],
-    image: "/assets/images/yealink/products/yealink-meetingbar-a10/overview.png",
-    alt: "Yealink MeetingBar A10 BYOD in a meeting room",
+    image: "/assets/images/yealink/store/yealink-meetingbar-a10/overview-1.webp",
+    alt: "Yealink MeetingBar A10 BYOD desktop meeting setup",
   },
   specsData: {
     tag: "Specifications",
@@ -228,24 +228,24 @@ export const meetingbarA10: YealinkProductData = {
     items: [
       {
         title: "MeetingBar A25-BYOM",
-        image: "/assets/images/yealink/meetingbar-a25.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25-byom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-byom",
       },
-      { title: "UVC40 E2", image: "/assets/images/yealink/uvc40-e2.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc40-e2" },
+      { title: "UVC40 E2", image: "/assets/images/yealink/store/cards/yealink-uvc40-e2.webp", href: "/store/video-conferencing-devices/yealink/yealink-uvc40-e2" },
       {
         title: "MeetingBar A30 BYOD",
-        image: "/assets/images/yealink/meetingbar-a30.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a30.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a30",
       },
-      { title: "UVC34", image: "/assets/images/yealink/uvc34.png", href: "/store/video-conferencing-devices/yealink/yealink-uvc34" },
+      { title: "UVC34", image: "/assets/images/yealink/store/cards/yealink-uvc34.webp", href: "/store/video-conferencing-devices/yealink/yealink-uvc34" },
       {
         title: "SmartVision 40",
-        image: "/assets/images/yealink/smartvision-40.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-40.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-40",
       },
       {
         title: "SmartVision 60",
-        image: "/assets/images/yealink/smartvision-60.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-60.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-60",
       },
     ],

@@ -15,10 +15,10 @@ export const meetingbarA30Teams: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A30" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-1.png", alt: "Yealink MeetingBar A30 Microsoft Teams Rooms on Android" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-2.png", alt: "Yealink MeetingBar A30 Microsoft Teams Rooms on Android, view 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-3.png", alt: "Yealink MeetingBar A30 Microsoft Teams Rooms on Android, view 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-4.png", alt: "Yealink MeetingBar A30 Microsoft Teams Rooms on Android, view 4" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a30-teams/gallery-1.webp", alt: "Yealink MeetingBar A30 Teams dual-camera bar, touch console and WPP30" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a30-teams/gallery-2.webp", alt: "Yealink MeetingBar A30 Teams front view of dual cameras" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a30-teams/gallery-3.webp", alt: "Yealink MeetingBar A30 Teams CTP18 touch console" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-2.webp", alt: "Yealink MeetingBar A30 Teams WPP30 wireless sharing pod" },
     ],
     tag: "Microsoft Teams Rooms on Android",
     heading: "Yealink MeetingBar A30\n for Microsoft Teams",
@@ -47,9 +47,9 @@ export const meetingbarA30Teams: YealinkProductData = {
     highlightLast: 3,
     subhead: "The MeetingBar A30 package as supplied by GS IT. Optional items depend on the part number ordered.",
     items: [
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/box-1.png", title: "MeetingBar A30" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a10-teams/box-2.png", title: "Yealink CTP18" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/box-3.png", title: "WPP30" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a30-teams/box-1.webp", title: "MeetingBar A30" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/box-2.webp", title: "Yealink CTP18" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/box-3.webp", title: "WPP30" },
     ],
   },
   featuresData: {
@@ -98,8 +98,8 @@ export const meetingbarA30Teams: YealinkProductData = {
       "The Yealink MeetingBar A30 for Microsoft Teams is designed to enhance communication and collaboration in medium-sized meeting spaces. With its plug-and-play setup, exceptional audio-video quality, and AI-powered technology, this all-in-one device makes virtual meetings feel more like face-to-face interactions.",
       "GS IT demos it in your own room first, then installs, configures and supports it after go-live.",
     ],
-    image: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/overview.png",
-    alt: "Yealink MeetingBar A30 in a meeting room",
+    image: "/assets/images/yealink/store/yealink-meetingbar-a30-teams/overview-1.webp",
+    alt: "Yealink MeetingBar A30 Teams medium meeting room installation",
   },
   specsData: {
     tag: "Specifications",
@@ -274,28 +274,28 @@ export const meetingbarA30Teams: YealinkProductData = {
     subhead: "Nearby room sizes in the Yealink Teams Rooms range.",
     linkLabel: "View product",
     items: [
-      { title: "MVC S60", image: "/assets/images/yealink/mvc-s60.png", href: "/store/video-conferencing-devices/yealink/yealink-mvcs60" },
+      { title: "MVC S60", image: "/assets/images/yealink/store/cards/yealink-mvcs60.webp", href: "/store/video-conferencing-devices/yealink/yealink-mvcs60" },
       {
         title: "MVC S50",
-        image: "/assets/images/yealink/mvc-s50.png",
+        image: "/assets/images/yealink/store/cards/yealink-mvc-s50-microsoft-teams-system.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-mvc-s50-microsoft-teams-system",
       },
       {
         title: "MeetingBar A50",
-        image: "/assets/images/yealink/meetingbar-a50.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a50.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a50",
       },
       {
         title: "MeetingBar A40",
-        image: "/assets/images/yealink/meetingbar-a40.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a40.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a40",
       },
       {
         title: "MeetingBoard Pro",
-        image: "/assets/images/yealink/meetingboard-pro.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingboard-pro.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingboard-pro",
       },
-      { title: "MVC S40", image: "/assets/images/yealink/mvc-s40.jpg", href: "/store/video-conferencing-devices/yealink/yealink-mvcs40" },
+      { title: "MVC S40", image: "/assets/images/yealink/store/cards/yealink-mvcs40.webp", href: "/store/video-conferencing-devices/yealink/yealink-mvcs40" },
     ],
   },
   enquiry: { text: "Share your details and a GS IT specialist will contact you about the MeetingBar A30, availability and an on-site demo." },

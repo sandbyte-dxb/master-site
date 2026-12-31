@@ -597,9 +597,9 @@ export const data: Omit<CyberSolutionPage, "seo" | "jsonLd"> = {
     image: "/assets/images/cybersecurity/cta.jpeg",
     mediumForm: true, // form card a little narrower than the default (620px on screens from 1440px)
     tag: "Get Started",
-    heading: "Ready to Unify Your Endpoint Defense\nUnder One Console?",
+    heading: "Protect Every Endpoint\nBefore Threats Spread",
     highlightLast: 3,
-    text: "Tell us how your team works and where your devices connect. We will deliver an endpoint protection service customized to your setup.",
+    text: "Share details of your laptops, desktops, servers and mobile devices. Our engineers will map your risks and recommend the right mix of EPP and EDR.",
     ticks: [
       "Assessment before any rollout",
       "Policies mapped to real device use",

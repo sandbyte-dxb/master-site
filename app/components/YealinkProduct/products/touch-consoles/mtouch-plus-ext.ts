@@ -15,10 +15,10 @@ export const mtouchPlusExt: YealinkProductData = {
   heroData: {
     crumbs: [...consoleCrumbs, { label: "MTouch Plus-EXT" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-1.webp", alt: "Yealink MTouch Plus-EXT Extension touch screen" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-2.webp", alt: "Yealink MTouch Plus-EXT Extension touch screen, view 2" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-3.webp", alt: "Yealink MTouch Plus-EXT Extension touch screen, view 3" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-4.webp", alt: "Yealink MTouch Plus-EXT Extension touch screen, view 4" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus-ext/gallery-1.webp", alt: "Yealink MTouch Plus-EXT extension screen" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus-ext/gallery-2.webp", alt: "Yealink MTouch Plus-EXT side mounting profile" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus-ext/gallery-3.webp", alt: "Yealink MTouch Plus-EXT angled touch display" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus-ext/gallery-4.webp", alt: "Yealink MTouch Plus-EXT touch panel with recessed mounting base" },
     ],
     tag: "Extension touch screen",
     heading: "Yealink MTouch Plus-EXT\n Extension screen for MTouch Plus",
@@ -153,27 +153,27 @@ export const mtouchPlusExt: YealinkProductData = {
     items: [
       {
         title: "MTouch Plus-MB",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus-mb.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus-mb",
       },
       {
         title: "MTouch Plus",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus",
       },
       {
         title: "CT200",
-        image: "/assets/images/yealink/products/yealink-ct200/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ct200.webp",
         href: "/store/yealink-touch-consoles/yealink-ct200",
       },
       {
         title: "CTP25",
-        image: "/assets/images/yealink/products/yealink-ctp25/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ctp25.webp",
         href: "/store/yealink-touch-consoles/yealink-ctp25",
       },
       {
         title: "CT300",
-        image: "/assets/images/yealink/products/yealink-ct300/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ct300.webp",
         href: "/store/yealink-touch-consoles/yealink-ct300",
       },
     ],

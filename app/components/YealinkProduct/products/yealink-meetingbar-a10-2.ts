@@ -14,10 +14,10 @@ export const meetingbarA102: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A10" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-2/gallery-1.png", alt: "Yealink MeetingBar A10 video bar, front view" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-2/gallery-2.png", alt: "MeetingBar A10 angled view with mounting clamp" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-2/gallery-3.png", alt: "MeetingBar A10 with touch console" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-2/gallery-4.png", alt: "MeetingBar A10 rear ports" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-2/gallery-1.webp", alt: "Yealink MeetingBar A10 video bar with mounting foot" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-2/gallery-2.webp", alt: "Yealink MeetingBar A10 front camera and speaker grille" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-2/gallery-3.webp", alt: "Yealink MeetingBar A10 compact desk installation" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-2/gallery-4.webp", alt: "Yealink MeetingBar A10 rear ports and connectors" },
     ],
     tag: "Android video bar for small rooms",
     heading: "Yealink MeetingBar A10\n video bar for small rooms",
@@ -41,17 +41,17 @@ export const meetingbarA102: YealinkProductData = {
     subhead: "The MeetingBar A10 ships ready to mount, with its power adapter and bracket. Touch console and sharing pod bundles are available on request.",
     items: [
       {
-        image: "/assets/images/yealink/products/yealink-meetingbar-a10-2/box-1.png",
+        image: "/assets/images/yealink/store/yealink-meetingbar-a10-2/box-1.webp",
         title: "MeetingBar A10",
         text: "Video bar with 4K camera, 8-mic array and speaker",
       },
       {
-        image: "/assets/images/yealink/products/yealink-meetingbar-a10-2/box-2.png",
+        image: "/assets/images/yealink/store/yealink-meetingbar-a10-2/box-2.webp",
         title: "Mounting bracket",
         text: "Bracket and accessories for wall or display mounting",
       },
       {
-        image: "/assets/images/yealink/products/yealink-meetingbar-a10-2/box-3.png",
+        image: "/assets/images/yealink/store/yealink-meetingbar-a10-2/box-3.webp",
         title: "Power adapter",
         text: "AC 100–240 V input, DC 48 V output",
       },
@@ -112,8 +112,8 @@ export const meetingbarA102: YealinkProductData = {
       "The MeetingBar A10 is built for home offices, huddle rooms and small meeting spaces. Mount it on the display, connect power, HDMI and the network, and the room joins Teams or Zoom meetings with one tap.",
       "Whether the room runs Teams or Zoom, GS IT configures the A10 for that platform and confirms one-tap join works before handover.",
     ],
-    image: "/assets/images/yealink/products/yealink-meetingbar-a10-2/yealink-meetingbar-a10-overview.webp",
-    alt: "Small meeting room with a Yealink MeetingBar A10 on the wall display and a touch console on the table",
+    image: "/assets/images/yealink/store/yealink-meetingbar-a10-2/overview-1.webp",
+    alt: "Yealink MeetingBar A10 small meeting room setup",
   },
   specsData: {
     tag: "Specifications",
@@ -255,32 +255,32 @@ export const meetingbarA102: YealinkProductData = {
     items: [
       {
         title: "MeetingBar A10 BYOD",
-        image: "/assets/images/yealink/products/yealink-meetingbar-a10-2/related-1.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a10.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a10",
       },
       {
         title: "SmartVision 40 Teams Rooms System",
-        image: "/assets/images/yealink/smartvision40-teams.png",
+        image: "/assets/images/yealink/store/cards/yealink-smartvision-40.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-smartvision-40",
       },
       {
         title: "MeetingBar A25",
-        image: "/assets/images/yealink/meetingbar-a25.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25",
       },
       {
         title: "MeetingBar A30 for Teams",
-        image: "/assets/images/yealink/products/yealink-meetingbar-a10-2/related-4.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a30-teams.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a30-teams",
       },
       {
         title: "MeetingBar A50",
-        image: "/assets/images/yealink/meetingbar-a50.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a50.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a50",
       },
       {
         title: "MVC S40 Teams Rooms System",
-        image: "/assets/images/yealink/mvc-s40.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-mvcs40.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-mvcs40",
       },
     ],

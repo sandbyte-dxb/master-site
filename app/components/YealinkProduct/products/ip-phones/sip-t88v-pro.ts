@@ -14,7 +14,7 @@ export const sipT88vPro: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T88V Pro" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-1.webp", alt: "Yealink SIP-T88V Pro Smart video business phone" },
+      { src: "/assets/images/yealink/store/sip-t88v-pro/gallery-1.webp", alt: "Yealink SIP-T88V Pro video IP phone with camera" },
       { src: "/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-2.webp", alt: "Yealink SIP-T88V Pro Smart video business phone, view 2" },
       { src: "/assets/images/yealink/ip-phones/sip-t88v-pro/gallery-3.webp", alt: "Yealink SIP-T88V Pro Smart video business phone, view 3" },
     ],
@@ -80,8 +80,8 @@ export const sipT88vPro: YealinkProductData = {
       "The SIP-T88V Pro is the video model of the Yealink T88 series. It combines a 7-inch Android 13 touch screen and a 5 MP camera with the BTH88 Bluetooth handset, so users can join a video call from the desk or walk away on the handset. It suits executive officesand reception desks that take video calls.",
       "GS IT tests video calling on your phone system before the T88V Pro rolls out.",
     ],
-    image: "/assets/images/yealink/ip-phones/sip-t88v-pro/overview.webp",
-    alt: "Yealink SIP-T88V Pro",
+    image: "/assets/images/yealink/store/sip-t88v-pro/overview-1.webp",
+    alt: "Yealink SIP-T88V Pro business phone on a desk",
   },
   specsData: {
     tag: "Specifications",
@@ -319,12 +319,12 @@ export const sipT88vPro: YealinkProductData = {
     subhead: "Other new Yealink phones to compare when choosing models for different roles in your office.",
     linkLabel: "View product",
     items: [
-      { title: "SIP-T88W Pro", image: "/assets/images/yealink/ip-phones/sip-t88w-pro/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t88w-pro" },
-      { title: "SIP-T88W", image: "/assets/images/yealink/ip-phones/sip-t88w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t88w" },
-      { title: "SIP-T87W", image: "/assets/images/yealink/ip-phones/sip-t87w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t87w" },
-      { title: "SIP-T85W", image: "/assets/images/yealink/ip-phones/sip-t85w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t85w" },
-      { title: "SIP-T77U", image: "/assets/images/yealink/ip-phones/sip-t77u/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t77u" },
-      { title: "SIP-T74W", image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t74w" },
+      { title: "SIP-T88W Pro", image: "/assets/images/yealink/store/cards/sip-t88w-pro.webp", href: "/store/yealink/ip-phone/sip-t88w-pro" },
+      { title: "SIP-T88W", image: "/assets/images/yealink/store/cards/sip-t88w.webp", href: "/store/yealink/ip-phone/sip-t88w" },
+      { title: "SIP-T87W", image: "/assets/images/yealink/store/cards/sip-t87w.webp", href: "/store/yealink/ip-phone/sip-t87w" },
+      { title: "SIP-T85W", image: "/assets/images/yealink/store/cards/sip-t85w.webp", href: "/store/yealink/ip-phone/sip-t85w" },
+      { title: "SIP-T77U", image: "/assets/images/yealink/store/cards/sip-t77u.webp", href: "/store/yealink/ip-phone/sip-t77u" },
+      { title: "SIP-T74W", image: "/assets/images/yealink/store/cards/sip-t74w.webp", href: "/store/yealink/ip-phone/sip-t74w" },
     ],
   },
   enquiry: { text: "Tell us how many executive desks need video, and we will confirm pricing, availability and a demo of the T88V Pro." },

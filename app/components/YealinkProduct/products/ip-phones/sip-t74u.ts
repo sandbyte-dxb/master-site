@@ -14,7 +14,7 @@ export const sipT74u: YealinkProductData = {
   heroData: {
     crumbs: [...ipPhoneCrumbs, { label: "SIP-T74U" }],
     gallery: [
-      { src: "/assets/images/yealink/ip-phones/sip-t74u/gallery-1.webp", alt: "Yealink SIP-T74U T7 series SIP phone" },
+      { src: "/assets/images/yealink/store/sip-t74u/gallery-1.webp", alt: "Yealink SIP-T74U IP desk phone" },
       { src: "/assets/images/yealink/ip-phones/sip-t74u/gallery-2.webp", alt: "Yealink SIP-T74U T7 series SIP phone, view 2" },
     ],
     tag: "T7 series SIP phone",
@@ -74,8 +74,8 @@ export const sipT74u: YealinkProductData = {
       "The SIP-T74U is the T74 without built-in wireless, for desks with a network point. A USB port adds a USB headset, call recording, or Wi-Fi and Bluetooth through Yealink dongles when needed.",
       "GS IT sets up USB headsets or call recording on the T74U during provisioning.",
     ],
-    image: "/assets/images/yealink/ip-phones/sip-t74u/overview.webp",
-    alt: "Yealink SIP-T74U",
+    image: "/assets/images/yealink/store/sip-t74u/overview-1.webp",
+    alt: "Yealink SIP-T74U on a business desk",
   },
   specsData: {
     tag: "Specifications",
@@ -307,12 +307,12 @@ export const sipT74u: YealinkProductData = {
     subhead: "Further options from the new Yealink phone range, for teams with different calling needs.",
     linkLabel: "View product",
     items: [
-      { title: "SIP-T73W", image: "/assets/images/yealink/ip-phones/sip-t73w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t73w" },
-      { title: "SIP-T74W", image: "/assets/images/yealink/ip-phones/sip-t74w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t74w" },
-      { title: "SIP-T73U", image: "/assets/images/yealink/ip-phones/sip-t73u/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t73u" },
-      { title: "SIP-T77U", image: "/assets/images/yealink/ip-phones/sip-t77u/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t77u" },
-      { title: "SIP-T31W", image: "/assets/images/yealink/ip-phones/sip-t31w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t31w" },
-      { title: "SIP-T85W", image: "/assets/images/yealink/ip-phones/sip-t85w/gallery-1.webp", href: "/store/yealink/ip-phone/sip-t85w" },
+      { title: "SIP-T73W", image: "/assets/images/yealink/store/cards/sip-t73w.webp", href: "/store/yealink/ip-phone/sip-t73w" },
+      { title: "SIP-T74W", image: "/assets/images/yealink/store/cards/sip-t74w.webp", href: "/store/yealink/ip-phone/sip-t74w" },
+      { title: "SIP-T73U", image: "/assets/images/yealink/store/cards/sip-t73u.webp", href: "/store/yealink/ip-phone/sip-t73u" },
+      { title: "SIP-T77U", image: "/assets/images/yealink/store/cards/sip-t77u.webp", href: "/store/yealink/ip-phone/sip-t77u" },
+      { title: "SIP-T31W", image: "/assets/images/yealink/store/cards/sip-t31w.webp", href: "/store/yealink/ip-phone/sip-t31w" },
+      { title: "SIP-T85W", image: "/assets/images/yealink/store/cards/sip-t85w.webp", href: "/store/yealink/ip-phone/sip-t85w" },
     ],
   },
   enquiry: { text: "Quotes for the T74U can include USB headsets or call recording, and a specialist will contact you to confirm details." },

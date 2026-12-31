@@ -16,10 +16,10 @@ export const mtouchPlusMb: YealinkProductData = {
   heroData: {
     crumbs: [...consoleCrumbs, { label: "MTouch Plus-MB" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-1.webp", alt: "Yealink MTouch Plus-MB Touch console for MeetingBoard" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-2.webp", alt: "Yealink MTouch Plus-MB Touch console for MeetingBoard, view 2" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-3.webp", alt: "Yealink MTouch Plus-MB Touch console for MeetingBoard, view 3" },
-      { src: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-4.webp", alt: "Yealink MTouch Plus-MB Touch console for MeetingBoard, view 4" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus-mb/gallery-1.webp", alt: "Yealink MTouch Plus-MB MeetingBoard touch panel" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus-mb/gallery-2.webp", alt: "Yealink MTouch Plus-MB angled control panel" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus-mb/gallery-3.webp", alt: "Yealink MTouch Plus-MB side view of mounting base" },
+      { src: "/assets/images/yealink/store/yealink-mtouch-plus/gallery-5.webp", alt: "Yealink MTouch Plus-MB rear view and stand" },
     ],
     tag: "Touch console for MeetingBoard",
     heading: "Yealink MTouch Plus-MB\n Touch console for MeetingBoard",
@@ -75,8 +75,8 @@ export const mtouchPlusMb: YealinkProductData = {
       "The MTouch Plus-MB puts meeting control on the table for Yealink MeetingBoard and MeetingBoard Pro rooms running Microsoft Teams Rooms on Windows through the MCore-OPS-T or MCore-OPS-G2T module. Participants join with one touch and share from a laptop or phone without walking to the board.",
       "GS IT pairs the console with your MeetingBoard and confirms AirPlay and Miracast sharing on your network.",
     ],
-    image: "/assets/images/yealink/products/yealink-mtouch-plus-mb/overview.webp",
-    alt: "Yealink MTouch Plus-MB",
+    image: "/assets/images/yealink/store/yealink-mtouch-plus-mb/overview-1.webp",
+    alt: "Yealink MTouch Plus-MB with MeetingBoard in a meeting room",
   },
   specsData: {
     tag: "Specifications",
@@ -161,27 +161,27 @@ export const mtouchPlusMb: YealinkProductData = {
     items: [
       {
         title: "CT200",
-        image: "/assets/images/yealink/products/yealink-ct200/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ct200.webp",
         href: "/store/yealink-touch-consoles/yealink-ct200",
       },
       {
         title: "MTouch Plus-EXT",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus-ext.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus-ext",
       },
       {
         title: "CT300",
-        image: "/assets/images/yealink/products/yealink-ct300/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ct300.webp",
         href: "/store/yealink-touch-consoles/yealink-ct300",
       },
       {
         title: "MTouch Plus",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus",
       },
       {
         title: "CTP25",
-        image: "/assets/images/yealink/products/yealink-ctp25/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ctp25.webp",
         href: "/store/yealink-touch-consoles/yealink-ctp25",
       },
     ],

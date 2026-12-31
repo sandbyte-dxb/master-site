@@ -51,8 +51,8 @@ const Index = ({ page, ...banner }: { page: CyberSolutionPage } & BannerOptions)
     <CardsSection s={section(page, 6, "cards")} /> {/* #features */}
     <LogosSection s={section(page, 7, "logos")} /> {/* partner logos */}
     <CardsSection s={section(page, 8, "cards")} /> {/* #why */}
-    <Enquiry page={page} /> {/* #hero-form: closing CTA with the form */}
     <FaqBlock s={section(page, 9, "faq")} /> {/* #faq */}
+    <Enquiry page={page} /> {/* #hero-form: closing CTA with the form */}
   </>
 );
 

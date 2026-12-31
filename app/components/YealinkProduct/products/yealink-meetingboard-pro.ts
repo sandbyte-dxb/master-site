@@ -14,10 +14,10 @@ export const meetingboardPro: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBoard Pro" }],
     gallery: [
-      { src: "/assets/images/yealink/meetingboard-pro.png", alt: "Yealink MeetingBoard Pro Interactive display for Teams and Zoom" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-2.png", alt: "Yealink MeetingBoard Pro Interactive display for Teams and Zoom, view 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-3.png", alt: "Yealink MeetingBoard Pro Interactive display for Teams and Zoom, view 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingboard-pro/gallery-4.png", alt: "Yealink MeetingBoard Pro Interactive display for Teams and Zoom, view 4" },
+      { src: "/assets/images/yealink/store/yealink-meetingboard-pro/gallery-1.webp", alt: "Yealink MeetingBoard Pro display with integrated camera" },
+      { src: "/assets/images/yealink/store/yealink-meetingboard-pro/gallery-2.webp", alt: "Yealink MeetingBoard Pro display on a floor stand" },
+      { src: "/assets/images/yealink/store/yealink-meetingboard-pro/gallery-3.webp", alt: "Yealink MeetingBoard Pro display with external camera" },
+      { src: "/assets/images/yealink/store/yealink-meetingboard-pro/gallery-4.webp", alt: "Yealink MeetingBoard Pro angled view on mobile stand" },
     ],
     tag: "Interactive display for Teams and Zoom",
     heading: "Yealink MeetingBoard Pro\n all-in-one interactive display",
@@ -45,8 +45,8 @@ export const meetingboardPro: YealinkProductData = {
     highlightLast: 3,
     subhead: "Stylus pens for whiteboarding come with the board, and GS IT recommends a wall mount or mobile stand to suit the room.",
     items: [
-      { image: "/assets/images/yealink/products/yealink-meetingboard-pro/box-1.png", title: "MeetingBoard Pro" },
-      { image: "/assets/images/yealink/products/yealink-meetingboard-c-byod/box-2.png", title: "Stylus Pens" },
+      { image: "/assets/images/yealink/store/yealink-meetingboard-pro/box-1.webp", title: "MeetingBoard Pro" },
+      { image: "/assets/images/yealink/store/yealink-meetingboard-c-byod/box-2.webp", title: "Stylus Pens" },
     ],
   },
   platformData: {
@@ -127,8 +127,8 @@ export const meetingboardPro: YealinkProductData = {
       "MeetingBoard Pro combines video conferencing, whiteboarding and room audio in one 65, 75 or 86-inch display. It runs Teams Rooms or Zoom Rooms natively, with USB BYOD and Windows OPS for other platforms. A triple 50 MP camera, 16-mic array and 12 m pickup let it serve rooms from huddle spaces to large conference rooms, while multi-touch inking turns the screen into a shared whiteboard.",
       "Choosing between 65, 75 and 86 inches depends on viewing distance, which GS IT measures during the room survey.",
     ],
-    image: "/assets/images/yealink/products/yealink-meetingboard-pro/overview.jpg",
-    alt: "Yealink MeetingBoard Pro in a meeting room",
+    image: "/assets/images/yealink/store/yealink-meetingboard-pro/overview-1.webp",
+    alt: "Yealink MeetingBoard Pro on a mobile stand in an office",
   },
   specsData: {
     tag: "Specifications",
@@ -439,24 +439,24 @@ export const meetingboardPro: YealinkProductData = {
     items: [
       {
         title: "MVC S80",
-        image: "/assets/images/yealink/mvc-s80.png",
+        image: "/assets/images/yealink/store/cards/yealink-mvc-s80-microsoft-teams-system.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-mvc-s80-microsoft-teams-system",
       },
       {
         title: "MeetingBar A50",
-        image: "/assets/images/yealink/meetingbar-a50.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a50.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a50",
       },
       { title: "MVC S90", image: "/assets/images/yealink/mvc-s90.png", href: "/store/video-conferencing-devices/yealink/yealink-mvcs90" },
-      { title: "MVC S60", image: "/assets/images/yealink/mvc-s60.png", href: "/store/video-conferencing-devices/yealink/yealink-mvcs60" },
+      { title: "MVC S60", image: "/assets/images/yealink/store/cards/yealink-mvcs60.webp", href: "/store/video-conferencing-devices/yealink/yealink-mvcs60" },
       {
         title: "MeetingBar A30",
-        image: "/assets/images/yealink/products/yealink-meetingbar-a30-teams/gallery-1.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a30-teams.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a30-teams",
       },
       {
         title: "MVC S50",
-        image: "/assets/images/yealink/mvc-s50.png",
+        image: "/assets/images/yealink/store/cards/yealink-mvc-s50-microsoft-teams-system.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-mvc-s50-microsoft-teams-system",
       },
     ],
