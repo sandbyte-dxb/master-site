@@ -1,9 +1,9 @@
-// Shared GS IT phone number; this file has its own local contactData section
-import { contactData as siteContact, portfolioData } from "@/app/components/common/data";
+import { portfolioData } from "@/app/components/common/data";
 import type { ComponentProps } from "react";
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { SectionHeaderData } from "@/app/components/common/Heading/SectionHeader";
-import type { ContactSectionData, WhyChooseSectionData } from "@/app/components/CablingServicePage/types";
+import type { CallbackFormData } from "@/app/components/common/Banner/FooterCtaWithForm";
+import type { WhyChooseSectionData } from "@/app/components/CablingServicePage/types";
 import { testimonials } from "@/app/components/Cabling/CableRearrangement/data";
 import type Pricing from "@/app/components/CablingServicePage/Sections/Pricing";
 import type RelatedServices from "@/app/components/CablingServicePage/Sections/RelatedServices";
@@ -183,32 +183,33 @@ const faqData: FaqData = {
   ],
 };
 
-const contactData: ContactSectionData = {
-  image: warehouseAssetPlaceholders.survey,
-  mobileImage: warehouseAssetPlaceholders.surveyMobile,
+// Closing call to action with the enquiry form (FooterCtaWithForm)
+const contactData = {
+  backgroundImage: warehouseAssetPlaceholders.survey,
+  mobbanner: warehouseAssetPlaceholders.surveyMobile,
   imageAlt: "Warehouse cabling site survey",
+  altOnDesktop: true,
   tag: "Request a Site Survey",
   heading: "Tell Us About Your Warehouse.\nWe Will Plan Every Zone.",
+  highlightLast: 5,
   description: "A few details about the building are enough to get started.",
   steps: [
-    ["We Review Your Requirement", "An engineer looks at your floor area, timeline and the zones you need cabled."],
-    ["Site Survey", "We check racking, roof height, docks, cold rooms and the yard."],
-    ["Itemized Quotation", "You receive a quote by zone and a proposed program."],
+    { title: "We Review Your Requirement", description: "An engineer looks at your floor area, timeline and the zones you need cabled." },
+    { title: "Site Survey", description: "We check racking, roof height, docks, cold rooms and the yard." },
+    { title: "Itemized Quotation", description: "You receive a quote by zone and a proposed program." },
   ],
-  phone: siteContact.phone,
-  phoneHref: siteContact.phoneHref,
-  formTitle: "What do you need?",
-  formSubtitle: "Let's discuss your warehouse cabling needs",
-  messageLabel: "Tell us more",
-  messagePlaceholder: "Floor area, roof height, number of docks, timeline",
-  submitText: "Submit request",
-  submitHref: "mailto:hello@gs-it.ae?subject=Warehouse%20cabling%20survey",
-  formFields: [
-    { label: "Name*", type: "text" },
-    { label: "Company*", type: "text" },
-    { label: "Phone*", type: "tel" },
-    { label: "Email*", type: "email" },
-  ],
+  form: {
+    title: "What do you need?",
+    subtitle: "Let's discuss your warehouse cabling needs",
+    submitText: "Submit request",
+    fields: [
+      { name: "name", label: "Name", type: "text", required: true, autoComplete: "name", half: true },
+      { name: "company", label: "Company", type: "text", required: true, autoComplete: "organization", half: true },
+      { name: "phone", label: "Phone", type: "tel", required: true, autoComplete: "tel", half: true },
+      { name: "email", label: "Email", type: "email", required: true, autoComplete: "email", half: true },
+      { name: "message", label: "Tell us more", type: "textarea", rows: 3, placeholder: "Floor area, roof height, number of docks, timeline" },
+    ],
+  } satisfies CallbackFormData,
 };
 
 export const warehouseCablingData = {

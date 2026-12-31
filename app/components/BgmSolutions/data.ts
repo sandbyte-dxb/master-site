@@ -280,7 +280,7 @@ export const faqHeaderData = {
   },
   {
     question: "Can a BGM system be installed in a building that is already trading?",
-    answer: "Yes, a BGM system can be installed while your building remains fully operational. Cable runs and ceiling work are scheduled outside business hours or completed in phased sections to keep trading active. If ceilings are fully sealed, surface or pendant units are specified to preserve finished interiors without disruption.",
+    answer: "Yes, a BGM system can be installed while your business stays open. Cable runs and ceiling work are scheduled outside business hours or completed in phases to reduce disruption. If ceilings are fully sealed, we can use surface or pendant speakers to limit changes to your finished interior.",
   },
   {
     question: "Do you supply music content or handle licensing?",
@@ -305,8 +305,8 @@ export const faqHeaderData = {
   },
   {
     question: "What happens if a speaker or amplifier fails after handover?",
-    answer: "Faulty equipment falls under the manufacturer's warranty. An active GS IT AMC contract adds on-site fixing, preventive visits and remote health checks, while replacement parts are quoted separately. Without a contract, you can still request a paid service call.",
-    links: [{ text: "GS IT AMC contract", href: "/av-annual-maintenance-contract" }],
+    answer: "Faulty equipment is covered by the manufacturer's warranty during the warranty period, subject to its terms. An AMC with GS IT adds on-site fixing, preventive visits and remote health checks, while replacement parts outside the warranty are quoted separately. Without an AMC, you can still request a paid service call.",
+    links: [{ text: "AMC with GS IT", href: "/av-annual-maintenance-contract" }],
   },
   {
     question: "Can we add zones later without replacing the system?",
