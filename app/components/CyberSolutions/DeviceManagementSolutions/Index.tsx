@@ -7,7 +7,6 @@ import CompareSection from "../sections/CompareSection";
 import StepsSection from "../sections/StepsSection";
 import PlatformSection from "../sections/PlatformSection";
 import WhySection from "../sections/WhySection";
-import CtaSection from "../sections/CtaSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
 import type { CyberSolutionPage } from "../types";
@@ -28,9 +27,8 @@ const Index = ({ page }: { page: CyberSolutionPage }) => (
     <CardsSection s={section(page, 7, "cards")} /> {/* #features */}
     <PlatformSection s={section(page, 8, "platform")} /> {/* #platform */}
     <WhySection s={section(page, 9, "why")} /> {/* #why */}
-    <CtaSection s={section(page, 10, "cta")} /> {/* #contact */}
-    <FaqBlock s={section(page, 11, "faq")} /> {/* #faq */}
-    <Enquiry page={page} />
+    <FaqBlock s={section(page, 10, "faq")} /> {/* #faq */}
+    <Enquiry page={page} /> {/* #quote-form: closing CTA with the form */}
   </>
 );
 

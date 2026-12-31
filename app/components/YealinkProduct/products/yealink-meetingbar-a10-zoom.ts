@@ -14,10 +14,10 @@ export const meetingbarA10Zoom: YealinkProductData = {
   heroData: {
     crumbs: [...storeCrumbs, { label: "MeetingBar A10" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-1.png", alt: "Yealink MeetingBar A10 Zoom Rooms appliance" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-2.png", alt: "Yealink MeetingBar A10 Zoom Rooms appliance, view 2" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-3.png", alt: "Yealink MeetingBar A10 Zoom Rooms appliance, view 3" },
-      { src: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/gallery-4.png", alt: "Yealink MeetingBar A10 Zoom Rooms appliance, view 4" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-1.webp", alt: "Yealink MeetingBar A10 Zoom video bar, touch console and sharing pod" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-2.webp", alt: "Yealink MeetingBar A10 Zoom WPP30 presentation pod" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-3-clear.webp", alt: "Yealink MeetingBar A10 Zoom above a meeting room display with a touch console" },
+      { src: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/gallery-4.webp", alt: "Yealink MeetingBar A10 Zoom bar and mounting foot" },
     ],
     tag: "Zoom Rooms appliance",
     heading: "Yealink MeetingBar A10\n for Zoom Rooms",
@@ -41,9 +41,9 @@ export const meetingbarA10Zoom: YealinkProductData = {
     highlightLast: 3,
     subhead: "Ordered as the Zoom edition, the A10 arrives with a CTP18 console for joining calls and a WPP30 pod for sharing content.",
     items: [
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/box-1.png", title: "MeetingBar A10" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/box-2.png", title: "CTP18 touch console" },
-      { image: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/box-3.png", title: "WPP30 presentation pod" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/box-1.webp", title: "MeetingBar A10" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/box-2.webp", title: "CTP18 touch console" },
+      { image: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/box-3.webp", title: "WPP30 presentation pod" },
     ],
   },
   featuresData: {
@@ -92,8 +92,8 @@ export const meetingbarA10Zoom: YealinkProductData = {
       "The MeetingBar A10 suits huddle rooms, small meeting rooms and home offices. It runs Zoom Rooms natively, so there is no PC to manage, and the room joins meetings with one tap from the CTP18 console.",
       "GS IT registers the room in your Zoom account, pairs the CTP18 and WPP30, and shows your team how to join with one tap.",
     ],
-    image: "/assets/images/yealink/products/yealink-meetingbar-a10-zoom/overview.png",
-    alt: "Yealink MeetingBar A10 in a meeting room",
+    image: "/assets/images/yealink/store/yealink-meetingbar-a10-zoom/overview-1.webp",
+    alt: "Yealink MeetingBar A10 Zoom Rooms installation",
   },
   specsData: {
     tag: "Specifications",
@@ -261,32 +261,32 @@ export const meetingbarA10Zoom: YealinkProductData = {
     items: [
       {
         title: "MeetingBar A25",
-        image: "/assets/images/yealink/meetingbar-a25.jpg",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a25-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a25-zoom",
       },
       {
         title: "DeskVision A24",
-        image: "/assets/images/yealink/deskvision-a24.png",
+        image: "/assets/images/yealink/store/cards/yealink-deskvision-a24-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-deskvision-a24-zoom",
       },
       {
         title: "MeetingBar A40",
-        image: "/assets/images/yealink/meetingbar-a40.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a40-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a40-zoom",
       },
       {
         title: "MeetingBar A30",
-        image: "/assets/images/yealink/products/yealink-meetingbar-a30-zoom/gallery-1.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a30-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a30-zoom",
       },
       {
         title: "MeetingBar A50",
-        image: "/assets/images/yealink/meetingbar-a50.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingbar-a50-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingbar-a50-zoom",
       },
       {
         title: "MeetingBoard Pro",
-        image: "/assets/images/yealink/meetingboard-pro.png",
+        image: "/assets/images/yealink/store/cards/yealink-meetingboard-pro-zoom.webp",
         href: "/store/video-conferencing-devices/yealink/yealink-meetingboard-pro-zoom",
       },
     ],

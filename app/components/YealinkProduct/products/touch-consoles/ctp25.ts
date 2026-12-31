@@ -15,9 +15,9 @@ export const ctp25: YealinkProductData = {
   heroData: {
     crumbs: [...consoleCrumbs, { label: "CTP25" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-ctp25/gallery-1.webp", alt: "Yealink CTP25 Touch console for MeetingBar" },
-      { src: "/assets/images/yealink/products/yealink-ctp25/gallery-2.webp", alt: "Yealink CTP25 Touch console for MeetingBar, view 2" },
-      { src: "/assets/images/yealink/products/yealink-ctp25/gallery-3.webp", alt: "Yealink CTP25 Touch console for MeetingBar, view 3" },
+      { src: "/assets/images/yealink/store/yealink-ctp25/gallery-1.webp", alt: "Yealink CTP25 touch console on its stand" },
+      { src: "/assets/images/yealink/store/yealink-ctp25/gallery-2.webp", alt: "Yealink CTP25 console with provider selection screen" },
+      { src: "/assets/images/yealink/store/yealink-ctp25/gallery-3-clear.webp", alt: "Yealink CTP25 rotating table mount, desk stand and wall mount options" },
       { src: "/assets/images/yealink/products/yealink-ctp25/gallery-4.webp", alt: "Yealink CTP25 Touch console for MeetingBar, view 4" },
       { src: "/assets/images/yealink/products/yealink-ctp25/gallery-5.webp", alt: "Yealink CTP25 Touch console for MeetingBar, view 5" },
     ],
@@ -78,8 +78,8 @@ export const ctp25: YealinkProductData = {
       "The CTP25 is the touch console for the Yealink MeetingBar A25, A40 and A50. It joins and controls Teams and Zoom meetings from the table, and its USB-C port lets a guest share a laptop screen in 4K and charge the laptop over the same cable. It can sit on the table, be fixed to the table, or be mounted on the wall.",
       "GS IT connects the CTP25 to the MeetingBar over one network cable and signs in both devices to your Teams or Zoom account.",
     ],
-    image: "/assets/images/yealink/products/yealink-ctp25/overview.webp",
-    alt: "Yealink CTP25",
+    image: "/assets/images/yealink/store/yealink-ctp25/overview-1.webp",
+    alt: "Yealink CTP25 touch console in a tabletop setup",
   },
   specsData: {
     tag: "Specifications",
@@ -214,27 +214,27 @@ export const ctp25: YealinkProductData = {
     items: [
       {
         title: "MTouch Plus",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus",
       },
       {
         title: "MTouch Plus-EXT",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus-ext.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus-ext",
       },
       {
         title: "MTouch Plus-MB",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus-mb.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus-mb",
       },
       {
         title: "CT200",
-        image: "/assets/images/yealink/products/yealink-ct200/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ct200.webp",
         href: "/store/yealink-touch-consoles/yealink-ct200",
       },
       {
         title: "CT300",
-        image: "/assets/images/yealink/products/yealink-ct300/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ct300.webp",
         href: "/store/yealink-touch-consoles/yealink-ct300",
       },
     ],

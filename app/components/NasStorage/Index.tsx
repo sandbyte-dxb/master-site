@@ -18,7 +18,7 @@ import { bannerData, recomData, relatedServicesData, faqHeaderData, RaidLevelsDa
 const Index = () => {
   return (
     <>
-      <BannerMain bannerData={bannerData} tabletOverlay mobileImageHeight={340} mobileImagePosition="center" contentClass="md:max-lg:w-[65%]" classpointdes="lg:w-[170px] 2xl:w-[149px]" descstyle="max-w-[59ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
+      <BannerMain bannerData={bannerData} tabletOverlay tabletButtonsNoWrap mobileImageHeight={340} mobileImagePosition="center" contentClass="md:max-lg:w-[65%]" classpointdes="lg:w-[170px] 2xl:w-[149px]" descstyle="max-w-[59ch]" padding={'pt-[332px]   pb-4 md:py-[82px]  lg:py-[80px] 2xl:py-[128px]  3xl:py-[136.5px]'} />
       <TrustedBy TrustedbyData={TrustedbyData} />
       <Overview data={overviewData} headingAs="h2" hideMobileImage spacey="py-82" maxw="max-w-[70.3ch] md:max-xl:max-w-[60%] xl:max-3xl:max-w-[60ch]" />
       <WhatNASDelivers data={grayboxData} variant={'subtitleBorder'} subtitleClass='max-w-[140ch]' />
@@ -31,7 +31,7 @@ const Index = () => {
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} />
       <RelatedServicesSection data={relatedServicesData} columns={3} variant={'defaultBorder'} subtitleClass="lg:max-w-[38ch] xl:max-w-[54ch]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
-      <FooterCta data={recomData} descclass="max-w-[74ch]" mobileImageHeight={340} mobileImagePosition="center top" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />
+      <FooterCta data={recomData} descclass="md:max-w-[40ch] xl:max-w-[74ch]" mobileImageHeight={340} mobileImagePosition="center top" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />
     </>
   );
 };

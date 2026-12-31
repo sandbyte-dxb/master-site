@@ -15,8 +15,8 @@ export const wpp30: YealinkProductData = {
   heroData: {
     crumbs: [...presentationCrumbs, { label: "WPP30" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-wpp30/gallery-1.webp", alt: "Yealink WPP30 Wireless presentation pod" },
-      { src: "/assets/images/yealink/products/yealink-wpp30/gallery-2.webp", alt: "Yealink WPP30 Wireless presentation pod, view 2" },
+      { src: "/assets/images/yealink/store/yealink-wpp30/gallery-1.webp", alt: "Yealink WPP30 wireless presentation pod" },
+      { src: "/assets/images/yealink/store/yealink-wpp30/gallery-2-clear.webp", alt: "Yealink WPP30 Wireless presentation pod, view 2" },
     ],
     tag: "Wireless presentation pod",
     heading: "Yealink WPP30\n 4K wireless presentation pod",
@@ -71,7 +71,7 @@ export const wpp30: YealinkProductData = {
       "The WPP30 is the Yealink presentation pod for meeting rooms. It works with Yealink MeetingBar, MVC, MeetingBoard and RoomCast systems, so anyone joining the room can share a laptop screen with one press. Content is protected with AES and WPA encryption, and the full-featured USB-C connector comes with a USB-A adapter.",
       "GS IT pairs each WPP30 with the room system and tests sharing from the laptops your staff use.",
     ],
-    image: "/assets/images/yealink/products/yealink-wpp30/overview.webp",
+    image: "/assets/images/yealink/store/yealink-wpp30/overview-1-clear.webp",
     alt: "Yealink WPP30",
   },
   specsData: {
@@ -179,7 +179,7 @@ export const wpp30: YealinkProductData = {
       },
       {
         title: "RoomCast E2",
-        image: "/assets/images/yealink/products/yealink-roomcast-e2/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-roomcast-e2.webp",
         href: "/store/yealink-wireless-presentation-system/yealink-roomcast-e2",
       },
       {

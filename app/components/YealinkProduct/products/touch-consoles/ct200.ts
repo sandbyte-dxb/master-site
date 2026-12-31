@@ -16,10 +16,10 @@ export const ct200: YealinkProductData = {
   heroData: {
     crumbs: [...consoleCrumbs, { label: "CT200" }],
     gallery: [
-      { src: "/assets/images/yealink/products/yealink-ct200/gallery-1.webp", alt: "Yealink CT200 Room device navigator" },
-      { src: "/assets/images/yealink/products/yealink-ct200/gallery-2.webp", alt: "Yealink CT200 Room device navigator, view 2" },
-      { src: "/assets/images/yealink/products/yealink-ct200/gallery-3.webp", alt: "Yealink CT200 Room device navigator, view 3" },
-      { src: "/assets/images/yealink/products/yealink-ct200/gallery-4.webp", alt: "Yealink CT200 Room device navigator, view 4" },
+      { src: "/assets/images/yealink/store/yealink-ct200/gallery-1.webp", alt: "Yealink CT200 room device navigator" },
+      { src: "/assets/images/yealink/store/yealink-ct200/gallery-2.webp", alt: "Yealink CT200 front controls and indicator lights" },
+      { src: "/assets/images/yealink/store/yealink-ct200/gallery-3.webp", alt: "Yealink CT200 rear ports" },
+      { src: "/assets/images/yealink/store/yealink-ct200/gallery-4.webp", alt: "Yealink CT200 angled view of the navigator" },
     ],
     tag: "Room device navigator",
     heading: "Yealink CT200\n Room device navigator",
@@ -79,8 +79,8 @@ export const ct200: YealinkProductData = {
       "The CT200 is the control hub for rooms built on Yealink AV-over-IP. It routes signals between sources and displays, powers screens on and off and brings Yealink and third-party devices under one interface, so a room can start with one touch with no stack of remotes.",
       "GS IT designs the CT200 control logic and interface around the devices in each room during the AV build.",
     ],
-    image: "/assets/images/yealink/products/yealink-ct200/overview.webp",
-    alt: "Yealink CT200",
+    image: "/assets/images/yealink/store/yealink-ct200/overview-1.webp",
+    alt: "Yealink CT200 room device navigator in a studio setting",
   },
   specsData: {
     tag: "Specifications",
@@ -168,27 +168,27 @@ export const ct200: YealinkProductData = {
     items: [
       {
         title: "CT300",
-        image: "/assets/images/yealink/products/yealink-ct300/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ct300.webp",
         href: "/store/yealink-touch-consoles/yealink-ct300",
       },
       {
         title: "MTouch Plus-MB",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus-mb/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus-mb.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus-mb",
       },
       {
         title: "MTouch Plus-EXT",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus-ext/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus-ext.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus-ext",
       },
       {
         title: "MTouch Plus",
-        image: "/assets/images/yealink/products/yealink-mtouch-plus/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-mtouch-plus.webp",
         href: "/store/yealink-touch-consoles/yealink-mtouch-plus",
       },
       {
         title: "CTP25",
-        image: "/assets/images/yealink/products/yealink-ctp25/gallery-1.webp",
+        image: "/assets/images/yealink/store/cards/yealink-ctp25.webp",
         href: "/store/yealink-touch-consoles/yealink-ctp25",
       },
     ],
