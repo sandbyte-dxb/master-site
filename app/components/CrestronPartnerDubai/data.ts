@@ -10,9 +10,9 @@ export const bannerData = {
   highlightLast: 6,
   description:
     "GS IT is a Crestron Certified Integrated Partner in Dubai. We design, install, program and support Crestron video conferencing, wireless presentation, room control and AV-over-IP for meeting rooms, boardrooms and training rooms. One touch starts the meeting. One partner owns the result.",
-  backgroundImage: `${IMG}/banner.webp`,
+  backgroundImage: `${IMG}/banner-v2.jpg`, // 1856×765, designer export
   backgroundImageAlt: "Meeting around a table with a Crestron touch panel",
-  mobbanner: `${IMG}/mobile-banner.webp`, // 716x350, cropped around the touch panel
+  mobbanner: `${IMG}/mobile-banner-v2.jpg`, // 878×765 (390×340 shape), cut from the 1856×765 Figma export at x 978–1856, not enlarged: the touch panel, the video call and the people; also the share image
   buttons: [
     { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -272,17 +272,21 @@ export const faqHeaderData = {
   ],
 };
 
+// Closing CTA on the common photo CTA (FooterCta); the steps show as stacked points
 export const ctaData = {
+  backgroundImage: `${IMG}/cta-v2.jpg`, // 1856×765, designer export
+  backgroundImageAlt: "Crestron touch panel on a wall showing lighting, security and climate controls",
+  mobbanner: `${IMG}/cta-mobile.jpg`, // 878×765 (390×340 shape), cut from the 1856×765 Figma export at x 978–1856, not enlarged: the complete wall panel, without the living room
   tag: "Get started",
   heading: "Plan your Crestron rooms\n with an AV engineer",
   highlightLast: 4,
-  image: `${IMG}/cta.webp`,
-  steps: [
+  points: [
     "Tell us which rooms you have and how they are used.",
     "We survey the site and demo Crestron on location.",
     "You get a room-by-room proposal. Work starts only when you agree.",
   ],
-  button: { text: "Talk to an AV engineer", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },
+  cta: "Talk to an AV engineer",
+  ctaHref: CONTACT_URL,
 };
 
 export const footNote =

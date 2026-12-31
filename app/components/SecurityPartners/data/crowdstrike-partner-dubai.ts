@@ -1,6 +1,10 @@
 import { portfolioData, portfolioFormatted } from "@/app/components/common/data";
 import { enquiryHref as enq } from "@/app/components/common/Sections/enquiry";
+import { footerData } from "@/public/data/data";
 import type { SecurityPartnerContent } from "../types";
+
+// "Prefer to talk first?" line in the dark CTA, with the site's phone and email
+const { phone, email } = footerData.contact;
 
 const img = (file: string) => `/assets/images/security-partners/${file}`;
 
@@ -299,10 +303,26 @@ export const crowdstrikePartnerDubai: SecurityPartnerContent = {
       "We review your environment and recommend the right CrowdStrike products and licenses.",
       "You get a clear proposal with scope, licenses, timeline and quote.",
     ],
-    glance: {
-      strong: "CrowdStrike partner in Dubai",
-      text: `· ${portfolioData.clients}+ UAE clients · ${portfolioData.years}+ years. Licensing, deployment and support from one accountable team.`,
+    // The dark layout shows note and dark.links in place of the glance line and the "Prefer to talk first?" line
+    note: `CrowdStrike partner in Dubai · ${portfolioData.clients}+ UAE clients · ${portfolioData.years}+ years. Licensing, deployment and support from one accountable team.`,
+    dark: {
+      bg: "bg-[#06191f]", // the near-black of the photo's left side
+      links: [
+        { text: "Prefer to talk first? Call " },
+        { text: phone, href: `tel:${phone.replace(/\s/g, "")}` },
+        { text: " or email " },
+        { text: email, href: `mailto:${email}` },
+        { text: "." },
+      ],
     },
+    // From 1024px the falcon photo fills the section, the text on its dark left side; tablets show the dark
+    // background only; phones show the falcon's head as a block above the text
+    image: img("crowdstrike/crowdstrike-cta.jpg"), // 2784×1072
+    imageAlt: "Red CrowdStrike falcon on a dark background",
+    imagePosition: "left center",
+    mobileImage: img("crowdstrike/crowdstrike-cta-mobile.jpg"), // 1230×1072 (390×340 shape)
+    noImageFade: true,
+    whiteCard: true,
     legend: "What do you need?",
     tabs: [
       {
