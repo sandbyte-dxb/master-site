@@ -17,7 +17,8 @@ const Index = () => (
     <Capabilities data={servicesData} id="services" />
     <OverviewBlock data={whyGsitData} />
     <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant="defaultBorder" />
-    <EnquiryTabs data={enquiry} id="start" />
+    {/* Light photo section (see enquiry in ./data.ts); afterIntro null: no "Prefer to talk first?" line under the text */}
+    <EnquiryTabs data={enquiry} id="start" afterIntro={null} />
   </>
 );
 

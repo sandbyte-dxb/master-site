@@ -8,8 +8,10 @@ export interface PartnerHeroData {
   // the point of the photo (0 to 1 across and down) placed at the centre of the art box
   artFocus?: { ratio: string; x: number; y: number };
   // opt-in light banner: a bright photo behind the whole hero with dark text over its empty left side
-  // (smaller and faded to white beside the copy below xl), and its own crop above the copy on phones
-  photo?: { desktop: string; mobile: string; alt: string };
+  // (smaller and faded to white beside the copy below xl), and its own crop above the copy on phones.
+  // wideFrom1440 (optional, default off): keep that smaller photo (at the bottom right, faded at the top) up to 1439px
+  // and show the wide photo from 1440px instead of 1280px, for a photo whose logo would sit behind the text at 1280–1439px
+  photo?: { desktop: string; mobile: string; alt: string; wideFrom1440?: boolean };
   badge?: { src: string; alt: string }; // partner badge above the tag; category pages show crumbs instead
   crumbs?: { label: string; href?: string }[]; // href only where the page exists; the last one is white
   tag: string;
@@ -31,11 +33,20 @@ export default function PartnerHero({ data }: { data: PartnerHeroData }) {
         <div className="absolute inset-x-0 top-0 h-[340px] min-[761px]:bottom-0 min-[761px]:h-auto">
           <picture>
             <source media="(min-width: 761px)" srcSet={photo.desktop} />
-            <img src={photo.mobile} alt={photo.alt} fetchPriority="high" className="size-full object-cover min-[761px]:max-xl:absolute min-[761px]:max-xl:bottom-0 min-[761px]:max-xl:right-0 min-[761px]:max-xl:h-auto min-[761px]:max-xl:w-[112%] min-[761px]:max-xl:max-w-none min-[761px]:max-xl:[mask-image:linear-gradient(180deg,transparent,#000_35%)] xl:object-right" />
+            <img
+              src={photo.mobile}
+              alt={photo.alt}
+              fetchPriority="high"
+              className={
+                photo.wideFrom1440
+                  ? "size-full object-cover min-[761px]:max-[1440px]:absolute min-[761px]:max-[1440px]:bottom-0 min-[761px]:max-[1440px]:right-0 min-[761px]:max-[1440px]:h-auto min-[761px]:max-[1440px]:w-[112%] min-[761px]:max-[1440px]:max-w-none min-[761px]:max-[1440px]:[mask-image:linear-gradient(180deg,transparent,#000_35%)] min-[1440px]:object-right"
+                  : "size-full object-cover min-[761px]:max-xl:absolute min-[761px]:max-xl:bottom-0 min-[761px]:max-xl:right-0 min-[761px]:max-xl:h-auto min-[761px]:max-xl:w-[112%] min-[761px]:max-xl:max-w-none min-[761px]:max-xl:[mask-image:linear-gradient(180deg,transparent,#000_35%)] xl:object-right"
+              }
+            />
           </picture>
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-[linear-gradient(0deg,#fff_0%,transparent_22%)] min-[761px]:bg-[linear-gradient(90deg,#fff_25%,transparent_55%)] xl:bg-none"
+            className={`absolute inset-0 bg-[linear-gradient(0deg,#fff_0%,transparent_22%)] min-[761px]:bg-[linear-gradient(90deg,#fff_25%,transparent_55%)] ${photo.wideFrom1440 ? "min-[1440px]:bg-none" : "xl:bg-none"}`}
           />
         </div>
       ) : (
@@ -96,7 +107,9 @@ export default function PartnerHero({ data }: { data: PartnerHeroData }) {
           <h1 className={`mt-4 text-[30px] font-normal leading-[1.067] tracking-[-0.01em] text-balance md:mt-[26px] lg:text-[46px] lg:leading-[1.3045] 3xl:text-[56px] 3xl:leading-[1.0715] ${photo ? "text-[#4f4f4f]" : ""}`}>
             <span className="block">{data.heading[0]}</span> <span className={`block ${photo ? "text-primary" : "text-[#7fb2ff]"}`}>{data.heading[1]}</span>
           </h1>
-          <p className={`mt-4 text-[18px] leading-[1.78] tracking-[-0.03em] min-[1800px]:text-[24px] min-[1800px]:leading-[1.67] ${photo ? "text-[#4f4f4f]" : "text-[#d3dcf0]"}`}>{data.sub}</p>
+          {/* wideFrom1440: a narrower description from 1440 to 1599px, where the wide photo starts and its logo would
+              otherwise sit behind the last words */}
+          <p className={`mt-4 text-[18px] leading-[1.78] tracking-[-0.03em] min-[1800px]:text-[24px] min-[1800px]:leading-[1.67] ${photo ? "text-[#4f4f4f]" : "text-[#d3dcf0]"}${photo?.wideFrom1440 ? " min-[1440px]:max-[1600px]:max-w-[480px]" : ""}`}>{data.sub}</p>
           <div className="flex flex-wrap gap-4 pt-12">
             <PillLink href={data.primary.href} text={data.primary.text} arrow hideUrl={data.primary.hideUrl} />
             <PillLink href={data.secondary.href} text={data.secondary.text} kind={photo ? "light" : "outline"} hideUrl={data.secondary.hideUrl} />
