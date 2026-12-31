@@ -15,7 +15,7 @@ const TITLE = "Crestron Partner Dubai | Certified Integrated Partner | GS IT";
 const DESCRIPTION =
   "GS IT is a Crestron Certified Integrated Partner in Dubai. We design, install and support Crestron meeting rooms, AirMedia, control and room scheduling.";
 
-// Share image: the mobile banner (crestron-partner-dubai/mobile-banner.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (crestron-partner-dubai/mobile-banner-v2.jpg), with its real size and type and the banner alt.
 export async function crestronPartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(bannerData);
   return {
