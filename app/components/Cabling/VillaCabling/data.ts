@@ -479,7 +479,7 @@ const contact: ContactSectionData = {
   submitHref: "mailto:hello@gs-it.ae?subject=Villa%20cabling%20walk-through",
   formFields: [
     { label: "Name*", type: "text" },
-    { label: "Company*", type: "text" },
+    { label: "Company", type: "text", optional: true }, // homeowners have no company
     { label: "Phone*", type: "tel" },
     { label: "Email*", type: "email" },
   ],

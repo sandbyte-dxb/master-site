@@ -9,7 +9,7 @@ import { testimonials } from "../CableRearrangement/data";
 const assetRoot = "/assets/images/cabling/av-cabling";
 
 export const audioVideoCablingAssets = {
-  heroDesktop: `${assetRoot}/av-cabling-hero-video-meeting.webp`,
+  heroDesktop: `${assetRoot}/av-cabling-hero.webp`,
   heroMobile: `${assetRoot}/av-cabling-hero-video-meeting-mobile.jpg`,
   explainer: `${assetRoot}/av-cabling-explained-desktop.webp`,
   explainerMobile: `${assetRoot}/av-cabling-explained-mobile.jpg`,
@@ -63,8 +63,8 @@ const hero: FeatureItem = {
     },
   ],
   points: [
-    { value: "Cat6A", desc: "in walls and ceilings" },
-    { value: "Up to 100 m", desc: "On one HDBaseT link" },
+    { value: "High-Performance", desc: "Audio and video transmission" },
+    { value: "Multi-Format", desc: "AV connectivity" },
     { value: "1 cable schedule", desc: "Matched to your AV drawings" },
   ],
 };
@@ -484,7 +484,7 @@ const whyChoose = {
     subhead:
       "Here is how UAE businesses describe working with GS IT on their IT, cabling and communications projects.",
   } satisfies SectionHeaderData,
-  
+
   testimonials,
 };
 

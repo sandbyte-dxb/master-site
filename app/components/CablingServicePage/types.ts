@@ -128,5 +128,6 @@ export interface ContactSectionData {
   submitText: string;
   /** No longer used: the form now posts to /api/form-submissions. */
   submitHref?: string;
-  formFields?: { label: string; type: "text" | "tel" | "email" }[];
+  /** `optional` (default off): for private customers, lets the Company field stay empty. */
+  formFields?: { label: string; type: "text" | "tel" | "email"; optional?: boolean }[];
 }
