@@ -37,7 +37,7 @@ export default function ProblemSolution({ data }: { data: ProblemsData }) {
 
           {data.rows.map((row) => (
             <div key={row.problem.title} className="grid md:grid-cols-[1fr_56px_1fr] md:items-stretch">
-              <div className="flex flex-col gap-2 rounded-t-2xl bg-[#F6F6F6] px-[26px] py-6 md:rounded-2xl">
+              <div className="flex flex-col gap-2 rounded-t-2xl bg-[#F6F6F6] p-4 lg:px-[26px] lg:py-6 md:rounded-2xl">
                 <span className={`text-[12px] uppercase tracking-[0.06em] text-paragraph md:hidden`}>{keepCaseWords(data.problemTag)}</span>
                 <h3 className="text-[22px] font-medium leading-[1.3] tracking-[-0.03em] text-[#2b2b2b]">{row.problem.title}</h3>
                 <p className="text-[17px] leading-[1.55] text-paragraph">{row.problem.text}</p>

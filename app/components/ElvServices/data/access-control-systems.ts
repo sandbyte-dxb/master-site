@@ -26,6 +26,7 @@ export const accessControlSystems: ElvPage = {
     ],
     image: { src: `${IMG}/access-control-systems-dubai-hero.webp`, alt: HERO_ALT, width: 1856, height: 765 },
     mobileImage: `${IMG}/access-control-systems-dubai-mob-banner.jpeg`,
+    overlay: true,
   },
   sections: [
     {

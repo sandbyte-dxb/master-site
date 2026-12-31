@@ -530,8 +530,8 @@ export const data: EnvPageContent = {
         }
       ],
       "image": {
-        "src": "/assets/images/cctv-hospital/hospital-corridor-cctv.webp",
-        "alt": "Doctor and nurses walking with a patient in a wheelchair along a hospital corridor",
+        "src": "/assets/images/cctv-hospital/doctor-family-hospital-corridor.webp",
+        "alt": "Doctor talking with a woman and a young girl in a hospital corridor",
         "caption": "One platform across every department."
       },
       "panel": {
@@ -623,6 +623,7 @@ export const data: EnvPageContent = {
         "heading": "CCTV Brands\n We Work With",
         "highlightLast": 3
       },
+      "largerLogos": true,
       "logos": [
         {
           "src": "/assets/images/cctv-solutions/partners/dahua.svg",
