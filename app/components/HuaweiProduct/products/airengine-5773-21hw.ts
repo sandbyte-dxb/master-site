@@ -11,12 +11,12 @@ export const airengine577321hw: LogitechProductData = {
   slug: "airengine-5773-21hw",
   seo: { title: "Huawei AirEngine 5773-21HW in Dubai | Wireless | GS IT", description: "AirEngine 5773-21HW from GS IT, a Huawei partner in Dubai. Dual-radio Wi-Fi 7 with four wired ports, for rooms that need Wi-Fi and wired links from one device." },
   name: "Huawei AirEngine 5773-21HW",
-  image: `${IMG}/ap-wallplate.webp`,
+  image: `${IMG}/airengine-5773-21hw.webp`,
   quals: wlQuals,
   heroData: {
     crumbs: wlCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/ap-wallplate.webp`, alt: "Huawei AirEngine 5773-21HW" },
+      { src: `${IMG}/airengine-5773-21hw.webp`, alt: "Huawei AirEngine 5773-21HW wall plate access point, front view" },
     ],
     badge: huaweiBadge,
     tag: "Huawei in-room Wi-Fi 7 access point",
@@ -123,6 +123,7 @@ export const airengine577321hw: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -130,9 +131,9 @@ export const airengine577321hw: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "AirEngine 5773-21", text: "Wi-Fi 7 · 3.57 Gbps", image: `${IMG}/ap-square.webp`, href: wlHref("airengine-5773-21") },
-      { title: "AirEngine 5776-26", text: "6.45 Gbps · 1,200 users", image: `${IMG}/ap-round.webp`, href: wlHref("airengine-5776-26") },
-      { title: "AirEngine 6776-57T", text: "Tri-band with 6 GHz · 1,800 users", image: `${IMG}/ap-round.webp`, href: wlHref("airengine-6776-57t") },
+      { title: "AirEngine 5773-21", text: "Wi-Fi 7 · 3.57 Gbps", image: `${IMG}/airengine-5773-21-card.webp`, href: wlHref("airengine-5773-21") },
+      { title: "AirEngine 5776-26", text: "6.45 Gbps · 1,200 users", image: `${IMG}/airengine-5776-26-card.webp`, href: wlHref("airengine-5776-26") },
+      { title: "AirEngine 6776-57T", text: "Tri-band with 6 GHz · 1,800 users", image: `${IMG}/airengine-6776-57t-card.webp`, href: wlHref("airengine-6776-57t") },
     ],
   },
   enquiryTabs: wlEnquiry({

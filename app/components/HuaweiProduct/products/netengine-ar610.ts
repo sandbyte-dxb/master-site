@@ -11,12 +11,12 @@ export const netengineAr610: LogitechProductData = {
   slug: "netengine-ar610",
   seo: { title: "Huawei NetEngine AR610 series in Dubai | Routers | GS IT", description: "NetEngine AR610 series from GS IT, a Huawei partner in Dubai. Small-office gateways with routing, switching, voice, security, LTE and Wi-Fi in one box." },
   name: "Huawei NetEngine AR610 series",
-  image: `${IMG}/small-office-router.webp`,
+  image: `${IMG}/netengine-ar610.webp`,
   quals: rtQuals,
   heroData: {
     crumbs: rtCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/small-office-router.webp`, alt: "Huawei NetEngine AR610 series" },
+      { src: `${IMG}/netengine-ar610.webp`, alt: "Huawei NetEngine AR610 router with two antennas and rear ports" },
     ],
     badge: huaweiBadge,
     tag: "Huawei small office gateway",
@@ -112,6 +112,7 @@ export const netengineAr610: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -119,8 +120,8 @@ export const netengineAr610: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "NetEngine AR650 series", text: "Up to 2 Gbps with Boost · Fan-free", image: `${IMG}/desktop-router.webp`, href: rtHref("netengine-ar650") },
-      { title: "NetEngine AR5710-S", text: "10GE WAN · Wi-Fi 7 models", image: `${IMG}/desktop-router.webp`, href: rtHref("netengine-ar5710-s") },
+      { title: "NetEngine AR650 series", text: "Up to 2 Gbps with Boost · Fan-free", image: `${IMG}/netengine-ar650-card.webp`, href: rtHref("netengine-ar650") },
+      { title: "NetEngine AR5710-S", text: "10GE WAN · Wi-Fi 7 models", image: `${IMG}/netengine-ar5710-s-card.webp`, href: rtHref("netengine-ar5710-s") },
     ],
   },
   enquiryTabs: rtEnquiry({

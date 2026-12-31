@@ -8,16 +8,31 @@ const img = (file: string) => `/assets/images/security-partners/${file}`;
 // Visible content only: head tags and schema are in ../seo/sentinelone-partner-dubai.seo.ts
 export const sentinelonePartnerDubai: SecurityPartnerContent = {
   slug: "sentinelone-partner-dubai",
-  heroStyle: "light",
+  heroStyle: "dark",
+  // Dark photo, white text. From 1440px the photo shows with no fade (it is already dark on the left) and the text column
+  // is 41% wide, so the full logo stays clear (at 43% the text came within about 20px of the symbol at 1440px, and at the
+  // default 57% from 1715px it ran onto it). At 768–1439px a fade in the photo's own purples, shaped like the medium
+  // side fade on the Safetica and Palo Alto pages, keeps more of the photo, so part of the logo shows behind the text
+  // (sideFadeVariant itself has no effect on dark banners, and the default navy fade doesn't match the photo).
+  // Phones show the phone cut with no fade at its bottom
+  bannerProps: {
+    hideOverlayFrom: 1440,
+    customFade: "linear-gradient(270deg, rgb(42 0 133 / 0) 0%, rgb(42 0 133 / 45%) 25%, rgb(35 0 110 / 80%) 50%, rgb(28 0 90 / 95%) 75%, #17004a 90%)",
+    contentWidthLg: "50",
+    contentClass: "min-[1440px]:!w-[41%]",
+    mobileImageHeight: 340,
+    imageQuality: 90,
+    hideMobileFade: true,
+  },
   bannerData: {
-     
+
     tag: "SentinelOne Partner in Dubai",
     heading: "SentinelOne partner in Dubai\n for autonomous endpoint, cloud and identity security",
     highlightLast: 7,
     description: "GS IT is a SentinelOne partner in Dubai, supplying SentinelOne Singularity licenses across the UAE. We deploy the agent, set response policies that fit your business and manage the platform, so attacks are stopped and rolled back on the device, even when nobody is watching.",
-    backgroundImage: img("sentinelone/sentinelone-hero.webp"),
-    backgroundImageAlt: "SentinelOne endpoint protection banner with the Dubai skyline",
-    mobbanner: img("sentinelone/sentinelone-hero.webp"),
+    backgroundImage: img("sentinelone/sentinelone-hero-v2.jpg"), // 2784×1098, thin light line at the top trimmed
+    backgroundImageAlt: "SentinelOne logo on a purple background",
+    mobbanner: img("sentinelone/sentinelone-hero-v2-mobile.jpg"), // 1239×1080 (390×340 shape), cut around the logo; also the share image
     buttons: [
       { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
       { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }), hideUrl: true },

@@ -2,7 +2,7 @@ import { contactData, portfolioData, portfolioFormatted } from "@/app/components
 import type { FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import type { FamilyGroupsData } from "@/app/components/common/Sections/FamilyGroups";
 import type { WhyDataType } from "@/app/components/common/Sections/WhyMetrics";
-import type { CtaDataType } from "@/app/components/common/Sections/BarcoCta";
+import type { FeatureItem as FooterCtaData } from "@/app/components/common/Banner/FooterCta";
 import type { WhyCardsData } from "./Sections/WhyCards";
 import type { ServiceStepsData } from "./Sections/ServiceSteps";
 import type { ChecklistData } from "./Sections/FeatureChecklist";
@@ -19,9 +19,9 @@ export const bannerData: FeatureItem = {
   highlightLast: 5,
   description:
     "GS IT is a QNAP partner in Dubai, supplying and installing QNAP NAS and cloud storage for businesses across the UAE. You get a model sized to your data, backup and snapshots set up from day one, and one team accountable after go-live.",
-  backgroundImage: `${IMG}/qnap-nas-hero-wide.webp`,
-  backgroundImageAlt: "QNAP NAS storage units",
-  mobbanner: `${IMG}/mob-qnap-nas-hero.webp`,
+  backgroundImage: `${IMG}/qnap-hero-v2.jpg`, // 2784×1148, designer export as is
+  backgroundImageAlt: "QNAP eight-bay NAS on a white stand with a smaller QNAP device behind it",
+  mobbanner: `${IMG}/qnap-hero-v2-mobile.jpg`, // 1303×1136 (390×340 shape), cut around the NAS and the smaller device; also the share image
   buttons: [
     { text: "Explore QNAP range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Talk to a storage specialist", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -199,17 +199,23 @@ export const faqHeaderData = {
   ],
 };
 
-// CTA banner, same layout as the Logitech meeting room devices page (BarcoCta, copy on the right)
-export const ctaData: CtaDataType = {
+// Closing CTA on the common photo CTA (FooterCta), as on /logitech-partner-dubai, text on the photo's empty left side;
+// the steps show as stacked points
+export const ctaData: FooterCtaData = {
+  backgroundImage: `${IMG}/qnap-cta-v2.jpg`, // 1856×765, designer export as is
+  backgroundImageAlt: "Two QNAP rackmount storage units stacked on a white surface",
+  mobbanner: `${IMG}/qnap-cta-v2-mobile.jpg`, // 878×765 (390×340 shape), cut around the two units
   tag: "Get started",
   heading: "Plan Your QNAP Storage\n With a Specialist",
   highlightLast: 3,
-  image: `${IMG}/qnap-storage-consultation-banner.webp`,
-  steps: [
+  points: [
     "Tell us how much data you hold and how many users need it.",
     "Tell us how fast you need it back after a failure.",
     "We recommend the QNAP model and backup setup to match.",
   ],
-  button: { text: "Get a QNAP quote", icon: "ArrowRight", bgButton: "bg-primary", dark: true, href: CONTACT_URL },
-  secondaryButton: { text: `Call ${contactData.phone}`, icon: "", bgButton: "bg-white", dark: false, href: contactData.phoneHref },
+  cta: "Get a QNAP quote",
+  ctaHref: CONTACT_URL,
+  secondaryCta: `Call ${contactData.phone}`,
+  secondaryCtaHref: contactData.phoneHref,
+  secondaryIcon: "Phone",
 };

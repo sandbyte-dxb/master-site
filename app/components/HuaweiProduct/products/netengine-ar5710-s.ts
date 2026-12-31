@@ -19,12 +19,12 @@ export const netengineAr5710S: LogitechProductData = {
   slug: "netengine-ar5710-s",
   seo: { title: "Huawei NetEngine AR5710-S in Dubai | Routers | GS IT", description: "NetEngine AR5710-S from GS IT, a Huawei partner in Dubai. Fixed routers for small and mid-size branches, with 10GE WAN and PoE++, LTE and Wi-Fi 7 models." },
   name: "Huawei NetEngine AR5710-S",
-  image: `${IMG}/desktop-router.webp`,
+  image: `${IMG}/netengine-ar5710-s.webp`,
   quals: rtQuals,
   heroData: {
     crumbs: rtCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/desktop-router.webp`, alt: "Huawei NetEngine AR5710-S" },
+      { src: `${IMG}/netengine-ar5710-s.webp`, alt: "Huawei NetEngine AR5710-S router with network ports" },
     ],
     badge: huaweiBadge,
     tag: "Huawei SME branch router",
@@ -138,6 +138,7 @@ export const netengineAr5710S: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -145,10 +146,10 @@ export const netengineAr5710S: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "NetEngine AR610 series", text: "Fan-free · LTE and Wi-Fi models", image: `${IMG}/small-office-router.webp`, href: rtHref("netengine-ar610") },
-      { title: "NetEngine AR650 series", text: "Up to 2 Gbps with Boost · Fan-free", image: `${IMG}/desktop-router.webp`, href: rtHref("netengine-ar650") },
-      { title: "NetEngine AR5710-H", text: "Up to 1 Gbps SD-WAN · 5G models", image: `${IMG}/rack-router.webp`, href: rtHref("netengine-ar5710-h") },
-      { title: "NetEngine AR6100", text: "2 Gbps forwarding · 5G uplink", image: `${IMG}/rack-router.webp`, href: rtHref("netengine-ar6100") },
+      { title: "NetEngine AR610 series", text: "Fan-free · LTE and Wi-Fi models", image: `${IMG}/netengine-ar610-card.webp`, href: rtHref("netengine-ar610") },
+      { title: "NetEngine AR650 series", text: "Up to 2 Gbps with Boost · Fan-free", image: `${IMG}/netengine-ar650-card.webp`, href: rtHref("netengine-ar650") },
+      { title: "NetEngine AR5710-H", text: "Up to 1 Gbps SD-WAN · 5G models", image: `${IMG}/netengine-ar5710-h-card.webp`, href: rtHref("netengine-ar5710-h") },
+      { title: "NetEngine AR6100", text: "2 Gbps forwarding · 5G uplink", image: `${IMG}/netengine-ar6100-card.webp`, href: rtHref("netengine-ar6100") },
     ],
   },
   enquiryTabs: rtEnquiry({

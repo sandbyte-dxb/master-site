@@ -328,7 +328,6 @@ export const backupAsAService: CyberSolutionContent = {
     {
       id: "partners",
       type: "partners",
-      columns: 2,
       head: {
         tag: "Technology Partners",
         heading: "Backup Platforms We Work With",

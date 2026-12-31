@@ -35,6 +35,7 @@ const Index = () => (
     <DeploymentStages data={data.deploymentData} variant="defaultBorder" />
     <AmcSection data={data.amcData} variant="defaultBorder" />
     <Testimonials data={testimonialsAvSolutionData.review} header={data.reviewsHeader} />
+    <RelatedCards data={data.relatedData} variant="defaultBorder" />
     <FaqGroups data={data.faqData} />
     <EnquiryTabs
       id="contact"
@@ -55,7 +56,6 @@ const Index = () => (
         </>
       }
     />
-    <RelatedCards data={data.relatedData} variant="defaultBorder" />
   </>
 );
 

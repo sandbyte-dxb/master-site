@@ -6,7 +6,7 @@ import type { SectionOf } from "./pick";
 export default function PartnersSection({ s, w = "max-w-[52ch]" }: { s: SectionOf<"partners">; w?: string }) {
   return (
     <Shell id={s.id} head={s.head} subtitleClass={w}>
-      <PartnerTiles logos={s.logos} links={s.links} columns={s.columns} />
+      <PartnerTiles logos={s.logos} links={s.links} boxedLogos={s.boxedLogos} />
       <Extras items={s.after} />
     </Shell>
   );

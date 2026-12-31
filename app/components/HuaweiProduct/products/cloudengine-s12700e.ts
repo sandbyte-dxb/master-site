@@ -19,12 +19,12 @@ export const cloudengineS12700e: LogitechProductData = {
   slug: "cloudengine-s12700e",
   seo: { title: "Huawei CloudEngine S12700E in Dubai | Switches | GS IT", description: "CloudEngine S12700E from GS IT, a Huawei partner in Dubai. Modular campus core that manages up to 10,240 access points and 50,000+ wireless users." },
   name: "Huawei CloudEngine S12700E",
-  image: `${IMG}/campus-core-switches.webp`,
+  image: `${IMG}/cloudengine-s12700e.webp`,
   quals: swQuals,
   heroData: {
     crumbs: swCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/campus-core-switches.webp`, alt: "Huawei CloudEngine S12700E" },
+      { src: `${IMG}/cloudengine-s12700e.webp`, alt: "Huawei CloudEngine S12700E-8 modular switch chassis" },
     ],
     badge: huaweiBadge,
     tag: "Huawei modular campus core",
@@ -155,6 +155,7 @@ export const cloudengineS12700e: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -162,10 +163,10 @@ export const cloudengineS12700e: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "CloudEngine S6750-H", text: "8 x 100GE uplinks · Redundant fans", image: `${IMG}/aggregation-switch.webp`, href: swHref("cloudengine-s6750-h") },
-      { title: "CloudEngine S6780-H", text: "Up to 16 x 400GE · MACsec on all ports", image: `${IMG}/aggregation-switch.webp`, href: swHref("cloudengine-s6780-h") },
-      { title: "CloudEngine S12700H", text: "4 or 8 slots · GE to 100GE", image: `${IMG}/campus-core-switches.webp`, href: swHref("cloudengine-s12700h") },
-      { title: "CloudEngine S16700", text: "14.4 Tbps per slot · M-LAG", image: `${IMG}/campus-core-switches.webp`, href: swHref("cloudengine-s16700") },
+      { title: "CloudEngine S6750-H", text: "8 x 100GE uplinks · Redundant fans", image: `${IMG}/cloudengine-s6750-h-card.webp`, href: swHref("cloudengine-s6750-h") },
+      { title: "CloudEngine S6780-H", text: "Up to 16 x 400GE · MACsec on all ports", image: `${IMG}/cloudengine-s6780-h-card.webp`, href: swHref("cloudengine-s6780-h") },
+      { title: "CloudEngine S12700H", text: "4 or 8 slots · GE to 100GE", image: `${IMG}/cloudengine-s12700h-card.webp`, href: swHref("cloudengine-s12700h") },
+      { title: "CloudEngine S16700", text: "14.4 Tbps per slot · M-LAG", image: `${IMG}/cloudengine-s16700-card.webp`, href: swHref("cloudengine-s16700") },
     ],
   },
   enquiryTabs: swEnquiry({

@@ -1,66 +1,69 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import LogoSlider from "@/app/components/common/LogoSlider";
 import type { PartnerTile } from "./types";
 import { TINT } from "./ui";
 
+// Logo sizes: files cropped to the logo itself, and files with white space around the logo (as on the home page)
+const TIGHT = "h-auto max-h-[26px] max-w-full lg:max-h-[34px] lg:max-w-[140px] 2xl:max-h-[44px] 2xl:max-w-[165px]";
+const BOXED = "h-auto max-h-[38px] max-w-full lg:max-h-[50px] 2xl:max-h-[73px]";
+
 const TILE = "flex min-h-[110px] items-center justify-center rounded-xl border border-dashed border-[#cfd6e4] bg-[#fdfdfd] p-5";
 
-// Brand logos in dashed tiles under a section heading (e.g. "Backup Hardware Brands We Work With"):
-// two to a row on phones, four from 768px (six tiles: three from 768px, six from 1280px).
-// A tile can link to the partner page and show the brand name in text when there is no logo.
-// links: tinted cards to partner pages under the tiles, two to a row from 768px
-// oneRow (opt-in, eight brands on /network-solutions): two to a row on phones, four from 768px, all in one row from 1440px
-// columns 2 (opt-in, a pair of brands on the BCDR page): two wide tiles in one row at every width
-// columns 3 (opt-in, three brands on /device-encryption): three in one row from 768px; on phones two, then the third full width
-// columns 7 (opt-in, seven brands on /interactive-display-for-education): one row from 1280px, four then three from 768px
+// Two or three logos: wide dashed tiles in one row (three: from 768px; on phones two, then the third full width)
+function Tiles({ logos }: { logos: PartnerTile[] }) {
+  return (
+    <div className={`mt-52 grid grid-cols-2 gap-4 xl:gap-6 ${logos.length === 3 ? "md:grid-cols-3 max-md:[&>*:last-child]:col-span-2" : ""}`}>
+      {logos.map((l) => {
+        const logo = <Image src={l.src} alt={l.alt} width={l.width} height={l.height} className="h-auto max-h-10 w-auto max-w-full object-contain" />;
+        return l.href ? (
+          <Link key={l.src} href={l.href} aria-label={l.alt.replace(/ logo$/, "")} className={TILE}>
+            {logo}
+          </Link>
+        ) : (
+          <div key={l.src} className={TILE}>
+            {logo}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+// Brand logos under a section heading (e.g. "DLP Technology Partners").
+// Three logos or fewer: dashed tiles (Tiles). Four or more: same look as the home page's clients section,
+// up to five in a row (three on phones); when there are more, they fade in and out in turn.
+// A logo can link to the partner page.
+// boxedLogos: optional, for logo files with white space around the logo, like the home page's
+// links: tinted cards to partner pages under the logos, two to a row from 768px
 export default function PartnerTiles({
   logos,
   links,
-  oneRow = false,
-  columns,
+  boxedLogos = false,
 }: {
   logos: PartnerTile[];
   links?: { title: string; text: string; href: string }[];
-  oneRow?: boolean;
-  columns?: 2 | 3 | 7;
+  boxedLogos?: boolean;
 }) {
-  const cols = columns === 2 ? "" : columns === 7 ? "md:grid-cols-4 xl:grid-cols-7 max-md:[&>*:last-child]:col-span-2" : columns === 3 ? "md:grid-cols-3 max-md:[&>*:last-child]:col-span-2" : oneRow ? "md:grid-cols-4 2xl:grid-cols-8" : logos.length > 4 ? "md:grid-cols-3 xl:grid-cols-6" : "md:grid-cols-4";
   return (
     <>
-      <div className={`mt-52 grid grid-cols-2 gap-4 ${oneRow ? "" : "xl:gap-6"} ${cols}`}>
-        {logos.map((l) => {
-          const inner =
-            "src" in l ? (
-              <Image
-                src={l.src}
-                alt={l.alt}
-                width={l.width}
-                height={l.height}
-                style={l.displayWidth ? { width: l.displayWidth } : undefined}
-                className="h-auto max-h-10 w-auto max-w-full object-contain"
-              />
-            ) : (
-              <span className="text-20 font-semibold text-[#2e2e2e]">{l.text}</span>
-            );
-          const key = "src" in l ? l.src : l.text;
-          return l.href ? (
-            <Link key={key} href={l.href} aria-label={"src" in l ? l.alt.replace(/ logo$/, "") : l.text} className={TILE}>
-              {inner}
-            </Link>
-          ) : (
-            <div key={key} className={TILE}>
-              {inner}
-            </div>
-          );
-        })}
-      </div>
+      {logos.length <= 3 ? (
+        <Tiles logos={logos} />
+      ) : (
+        <div className="mt-4 py-4 md:mt-10.5 md:py-5 xl:py-6 3xl:mt-[66px]">
+          <LogoSlider
+            partnersData={logos.map((l) => ({ src: l.src, alt: l.alt, href: l.href, className: boxedLogos ? BOXED : TIGHT }))}
+            keepColumns
+          />
+        </div>
+      )}
       {links && (
-        <ul className="mt-6 grid list-none grid-cols-1 gap-4 p-0 md:grid-cols-2">
+        <ul className="mt-4 grid list-none grid-cols-1 gap-4 p-0 md:mt-10 md:grid-cols-2 3xl:mt-[66px]">
           {links.map((l) => (
             <li key={l.href}>
-              <Link href={l.href} className={`group flex items-center justify-between gap-4 rounded-2xl border border-[#ebf2fd] px-6 py-[22px] ${TINT}`}>
-                <span>
+              <Link href={l.href} className={`group flex h-full items-center justify-between gap-4 rounded-2xl border border-[#ebf2fd] px-6 py-[22px] ${TINT}`}>
+                <span className="self-start">
                   <b className="block text-24 font-medium leading-[1.4] tracking-[-0.03em] text-primary">{l.title}</b>
                   <span className="mt-1 block text-18 leading-[1.6] text-paragraph">{l.text}</span>
                 </span>

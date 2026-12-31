@@ -10,15 +10,32 @@ const CONTACT_URL = "/contact-it-services-dubai";
 // Visible content only: head tags and schema are in ./seo.ts
 
 export const pageData: BrandPartnerPageData = {
+  // Light photo: dark text on a white fade, in place of the shared dark banner (solid/end in % of the banner). From
+  // 1024px it ends before the white ceiling microphone and the Sennheiser name (lighter at 1024–1279px than the
+  // starting 46/60, which hid the left of the microphone there). The dark closing CTA stays as it is
+  bannerProps: {
+    darkMode: false,
+    desktopOverlay: true,
+    overlayFade: [
+      { solid: 62, end: 84 },
+      { from: 1024, solid: 40, end: 52 },
+      { from: 1280, solid: 44, end: 60 },
+      { from: 1440, solid: 42, end: 58 },
+      { from: 1715, solid: 40, end: 56 },
+    ],
+    contentWidthLg: "50",
+    imageQuality: 90,
+    mobileImageHeight: 340,
+  },
   bannerData: {
     tag: "Sennheiser partner in Dubai",
     heading: "Sennheiser Partner Dubai\n for clear speech in every room",
     highlightLast: 6,
     description:
       "GS IT is a Sennheiser partner in Dubai for meeting rooms, lecture halls and presentation spaces. We supply, design, install and support Sennheiser TeamConnect conferencing and wireless microphones across the UAE, and one team stays accountable after go-live.",
-    backgroundImage: `${IMG}/sennheiser-teamconnect-ceiling-hero.webp`,
-    backgroundImageAlt: "Sennheiser TeamConnect ceiling microphone in a meeting room",
-    mobbanner: `${IMG}/mob-sennheiser-teamconnect-ceiling-hero.webp`,
+    backgroundImage: `${IMG}/sennheiser-hero-v2.jpg`, // 2784×1120, 28px trimmed at the bottom
+    backgroundImageAlt: "White Sennheiser ceiling microphone hanging in front of a white brick wall",
+    mobbanner: `${IMG}/sennheiser-hero-v2-mobile.jpg`, // 1200×1046 (390×340 shape), cut around the microphone and its name; also the share image
     buttons: [
       { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
       { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },

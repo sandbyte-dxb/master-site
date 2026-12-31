@@ -15,7 +15,7 @@ export const s2Module: YeastarProductData = {
   image: `${IMG}/front.webp`,
   heroData: {
     crumbs: [...storeCrumbs, { label: "S2 Module" }],
-    gallery: [{ src: `${IMG}/front.webp`, alt: "Yeastar S2 Module, a green circuit board with two FXS ports" }],
+    gallery: [{ src: `${IMG}/s2-board.webp`, alt: "Yeastar S2 Module, a green circuit board with two FXS ports" }],
     tag: "FXS telephony module",
     heading: "Yeastar S2 Module",
     highlightLast: 2,
@@ -80,7 +80,7 @@ export const s2Module: YeastarProductData = {
       "Larger P-Series models need an EX08 expansion board for the module.",
       "Hook flash timing can be set between 100 and 1000ms.",
     ],
-    image: `${IMG}/overview.webp`,
+    image: `${IMG}/module-group.webp`,
     alt: "Group of Yeastar telephony modules with the green S2 board on the left",
   },
   compatData: {
@@ -203,12 +203,12 @@ export const s2Module: YeastarProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "O2 Module", image: "/assets/images/yeastar/o2-module.webp", href: `${STORE}/o2-module` },
-      { title: "SO Module", image: "/assets/images/yeastar/so-module.webp", href: `${STORE}/so-module` },
-      { title: "P550", image: "/assets/images/yeastar/p550.webp", href: `${STORE}/p550` },
+      { title: "O2 Module", image: "/assets/images/yeastar/cards/o2-module.webp", href: `${STORE}/o2-module` },
+      { title: "SO Module", image: "/assets/images/yeastar/cards/so-module.webp", href: `${STORE}/so-module` },
+      { title: "P550", image: "/assets/images/yeastar/cards/p550.webp", href: `${STORE}/p550` },
       {
         title: "TA FXS Gateways",
-        image: "/assets/images/yeastar/ta-fxs-gateway.webp",
+        image: "/assets/images/yeastar/cards/ta-fxs-gateways.webp",
         href: "/store/voip-gateways/yeastar/ta-fxs-gateways",
       },
     ],

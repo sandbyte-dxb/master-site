@@ -19,12 +19,12 @@ export const cloudengineS16700: LogitechProductData = {
   slug: "cloudengine-s16700",
   seo: { title: "Huawei CloudEngine S16700 in Dubai | Switches | GS IT", description: "CloudEngine S16700 from GS IT, a Huawei partner in Dubai. Flagship core switches for high-quality 10 Gbps campus networks, sized for up to 100,000 devices." },
   name: "Huawei CloudEngine S16700",
-  image: `${IMG}/campus-core-switches.webp`,
+  image: `${IMG}/cloudengine-s16700.webp`,
   quals: swQuals,
   heroData: {
     crumbs: swCrumbs(NAME),
     gallery: [
-      { src: `${IMG}/campus-core-switches.webp`, alt: "Huawei CloudEngine S16700" },
+      { src: `${IMG}/cloudengine-s16700.webp`, alt: "Huawei CloudEngine S16700-8 modular switch chassis" },
     ],
     badge: huaweiBadge,
     tag: "Huawei flagship campus core",
@@ -149,6 +149,7 @@ export const cloudengineS16700: LogitechProductData = {
     ],
   },
   relatedData: {
+    fillImages: true,
     tag: "Related products",
     heading: "Compare with\n nearby Huawei models",
     highlightLast: 3,
@@ -156,10 +157,10 @@ export const cloudengineS16700: LogitechProductData = {
     linkLabel: "View product",
     columns: 4,
     items: [
-      { title: "CloudEngine S12700E", text: "Built-in Wi-Fi control · Modular chassis", image: `${IMG}/campus-core-switches.webp`, href: swHref("cloudengine-s12700e") },
-      { title: "CloudEngine S12700H", text: "4 or 8 slots · GE to 100GE", image: `${IMG}/campus-core-switches.webp`, href: swHref("cloudengine-s12700h") },
-      { title: "CloudEngine S5735I-H-V2", text: "DIN rail mount · -40°C to +75°C", image: `${IMG}/access-switch.webp`, href: swHref("cloudengine-s5735i-h-v2") },
-      { title: "CloudEngine 8800", text: "Up to 400GE · VXLAN and BGP EVPN", image: `${IMG}/data-centre-switches.webp`, href: swHref("cloudengine-8800") },
+      { title: "CloudEngine S12700E", text: "Built-in Wi-Fi control · Modular chassis", image: `${IMG}/cloudengine-s12700e-card.webp`, href: swHref("cloudengine-s12700e") },
+      { title: "CloudEngine S12700H", text: "4 or 8 slots · GE to 100GE", image: `${IMG}/cloudengine-s12700h-card.webp`, href: swHref("cloudengine-s12700h") },
+      { title: "CloudEngine S5735I-H-V2", text: "DIN rail mount · -40°C to +75°C", image: `${IMG}/cloudengine-s5735i-h-v2-card.webp`, href: swHref("cloudengine-s5735i-h-v2") },
+      { title: "CloudEngine 8800", text: "Up to 400GE · VXLAN and BGP EVPN", image: `${IMG}/cloudengine-8800-card.webp`, href: swHref("cloudengine-8800") },
     ],
   },
   enquiryTabs: swEnquiry({
