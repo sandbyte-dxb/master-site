@@ -11,7 +11,6 @@ export const bannerData = {
   backgroundImage: "/assets/images/structured-cabling/banner.jpeg",
   mobbanner: "/assets/images/structured-cabling/mob-banner.jpeg",
   backgroundImageAlt: "Engineer in a hard hat and safety glasses checking a wired equipment cabinet with a tablet",
-   bullets: ["Standards-based designs", "Free site survey", "Dubai & UAE projects"],
   buttons: [
     {
       text: "Our cabling solutions",
@@ -29,6 +28,12 @@ export const bannerData = {
       href: "#contact", // the form in the closing section
       hideUrl: true,
     },
+  ],
+  points: [
+    { value: `${portfolioData.years}+`, desc: "Years of experience" },
+    { value: "Cat6 to Fiber", desc: "Copper and fiber cabling" },
+    { value: "Fluke Tested", desc: "Copper link certification" },
+    { value: "Dubai & UAE", desc: "Offices to warehouses" },
   ],
 };   
 // "What is structured cabling?" intro, shown after Trusted By

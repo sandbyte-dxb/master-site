@@ -626,7 +626,7 @@ export const data: EnvPageContent = {
       },
       {
         "question": "Are wireless CCTV cameras suitable for small shops?",
-        "answer": "They can work in compact spaces where cabling is difficult, provided they give secure connectivity and consistent recording. Larger stores are better served by a wired system for stability. For SIRA-regulated stores, wired cameras are recommended and wireless needs SIRA’s prior approval."
+        "answer": "They can work in compact spaces where cabling is difficult, provided they give secure connectivity and consistent recording. Larger stores are better served by a wired system for stability. SIRA-regulated stores must use wired cameras unless SIRA approves a wireless link in advance."
       },
       {
         "question": "How much does retail store CCTV cost in Dubai?",

@@ -30,12 +30,6 @@ const hero: FeatureItem = {
   backgroundImage: officeAssets.heroDesktop,
   backgroundImageAlt: "Technician pulling network cable through a suspended office ceiling",
   mobbanner: officeAssets.heroMobile,
-  bullets: [
-    "New office fit-outs",
-    "Upgrades in working offices",
-    "Extra network points",
-    "Office relocations",
-  ],
   buttons: [
     {
       text: "See what is included",
@@ -53,6 +47,11 @@ const hero: FeatureItem = {
       href: "#request", // the form in the closing section
       hideUrl: true,
     },
+  ],
+  points: [
+    { value: "Full Office", desc: "Desk to comms room" },
+    { value: "Day One", desc: "Tested before move-in" },
+    { value: "Spare Points", desc: "Room to grow" },
   ],
 };
 

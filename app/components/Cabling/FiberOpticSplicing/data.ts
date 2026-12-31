@@ -33,10 +33,14 @@ export const heroData: HeroData = {
   backgroundImage: fiberSplicingAssets.heroDesktop,
   backgroundImageAlt: "Fiber cleaver holding a stripped optical fiber, with a yellow fiber cable on a steel bench",
   mobbanner: fiberSplicingAssets.heroMobile,
-  keypoints: ["Fusion splicing", "Termination", "Extending and rerouting", "Loss and OTDR testing"],
   buttons: [
     { text: "See our services", icon: arrowIcon, bgButton: "bg-primary", dark: true, href: "#services", hideUrl: true },
     { text: "Book a site survey", icon: arrowIcon, bgButton: "bg-white", dark: false, href: "#request", hideUrl: true },
+  ],
+  points: [
+    { value: "<0.1 dB", desc: "Typical splice loss" },
+    { value: "OTDR", desc: "Traces on request" },
+    { value: "Private Fiber", desc: "Inside and between buildings" },
   ],
 };
 

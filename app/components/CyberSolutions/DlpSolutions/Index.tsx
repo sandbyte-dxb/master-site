@@ -10,7 +10,6 @@ import StepsSection from "../sections/StepsSection";
 import ChoicesSection from "../sections/ChoicesSection";
 import PartnersSection from "../sections/PartnersSection";
 import RolesSection from "../sections/RolesSection";
-import CtaSection from "../sections/CtaSection";
 import RelatedSection from "../sections/RelatedSection";
 import FaqBlock from "../sections/FaqBlock";
 import Enquiry from "../sections/Enquiry";
@@ -31,10 +30,9 @@ const Index = ({ page }: { page: CyberSolutionPage }) => (
     <ChoicesSection s={section(page, 6, "choices")} /> {/* #impact */}
     <PartnersSection s={section(page, 7, "partners")} /> {/* #partners */}
     <RolesSection s={section(page, 8, "roles")} /> {/* #why */}
-    <CtaSection s={section(page, 9, "cta")} /> {/* #contact */}
-    <RelatedSection s={section(page, 10, "related")} /> {/* #related */}
-    <FaqBlock s={section(page, 11, "faq")} /> {/* #faq */}
-    <Enquiry page={page} />
+    <RelatedSection s={section(page, 9, "related")} /> {/* #related */}
+    <FaqBlock s={section(page, 10, "faq")} /> {/* #faq */}
+    <Enquiry page={page} /> {/* #get-in-touch: closing CTA with the form */}
   </>
 );
 

@@ -27,7 +27,7 @@ function CablingPartners() {
 }
 
 // Same banner settings as the Cable Rearrangement page (blue line before the description,
-// four bullet keypoints after the buttons).
+// stat grid with the buttons).
 const config: CablingServicePageConfig = {
   hero: {
     bannerData: heroData,
@@ -40,11 +40,6 @@ const config: CablingServicePageConfig = {
     contentClass: "md:max-lg:w-[65%]",
     bannerCtaBeforeDescription: true,
     bannerCtaClassName: "!text-[24px] !leading-[36px] !tracking-[-0.03em] !py-0",
-    keypointsAfterButtons: true,
-    keypointsStyle: "bullet",
-    keypointsColumns: 4,
-    keypointsOneLine: true,
-    keypointTextClassName: "!text-[18px] !leading-[1.3] !tracking-[-0.03em] font-medium",
     descriptionClassName:
       "lg:!text-[18px] 3xl:!text-[18px] lg:!leading-[26px] 3xl:!leading-[26px] lg:!tracking-[0] 3xl:!tracking-[0]",
   },

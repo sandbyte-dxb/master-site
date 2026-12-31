@@ -538,23 +538,6 @@ export const dlpSolutions: CyberSolutionContent = {
       ],
     },
     {
-      type: "cta",
-      id: "contact",
-      tag: "Get started",
-      heading: "Is Your Sensitive Data\nActually Under Control?",
-      image: `${IMG}/lively-team.webp`, // WebP of "Lively Team Collaboration Meeting (1).png" (2.2 MB), same size
-      imageAlt: "Team members smiling and talking around a table during a meeting",
-      highlightLast: 3,
-      text: "Schedule a brief consultation to review how sensitive data moves through your business. We’ll then build a deployment plan that fits your environment.",
-      button: { text: "Request a data risk review", href: FORM, hideUrl: true },
-      checks: [
-        "Review of your sensitive data and channels",
-        "Policies mapped to your channels",
-        "Compliance-supporting reporting",
-        "Alert tuning for fewer interruptions",
-      ],
-    },
-    {
       id: "related",
       type: "related",
       head: {
@@ -677,12 +660,18 @@ export const dlpSolutions: CyberSolutionContent = {
       ],
     },
   ],
-  // Closing form: photo layout with the copy and next steps over the hero photo
+  // The closing CTA and the form in one section, under the FAQ: copy, checks and call / email on the left, form on the right, over the photo
   contact: {
-    tag: "Free consultation",
-    heading: "Safer Data Sharing\nStarts With Clear Visibility",
-    highlightLast: 4,
-    text: "Tell us about your team, systems and the data you need to protect. We’ll review how it moves today and recommend a DLP setup that fits.",
+    tag: "Get started",
+    heading: "Is Your Sensitive Data\nActually Under Control?",
+    highlightLast: 3,
+    text: "Schedule a brief consultation to review how sensitive data moves through your business. We’ll then build a deployment plan that fits your environment.",
+    ticks: [
+      "Review of your sensitive data and channels",
+      "Policies mapped to your channels",
+      "Compliance-supporting reporting",
+      "Alert tuning for fewer interruptions",
+    ],
     contacts: [
       {
         label: "Call us",
@@ -699,21 +688,8 @@ export const dlpSolutions: CyberSolutionContent = {
     formTitle: "Request a Data Risk Review",
     formSub: "Share your contact details and any specific data concerns.",
     submit: "Submit request",
-    image: `${IMG}/dlp-hero.webp`,
+    image: `${IMG}/lively-team.webp`, // WebP of "Lively Team Collaboration Meeting (1).png" (2.2 MB), same size
+    imageAlt: "Team members smiling and talking around a table during a meeting",
     narrowForm: true,
-    steps: [
-      {
-        title: "Current Data Review",
-        text: "We discuss where your sensitive data is stored and who uses it.",
-      },
-      {
-        title: "Channel Recommendations",
-        text: "Suggested endpoint, email, cloud and network controls for your data.",
-      },
-      {
-        title: "Deployment Plan & Quote",
-        text: "Platform, scope, timeline and support, itemized.",
-      },
-    ],
   },
 };
