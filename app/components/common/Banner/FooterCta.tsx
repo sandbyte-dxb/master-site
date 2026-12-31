@@ -41,13 +41,19 @@ interface ctaProps {
   hideMobileFade?: boolean; // phones, opt-in: leave out the white fade at the bottom of the photo (default off)
   hideOverlay3xl?: boolean; // opt-in: keep the white gradient below 3xl (1715px) and leave it out from 3xl up
   lightOverlay?: boolean; // opt-in: from 1280px a shorter white gradient that ends before the right side, so the subject there stays clear; 768-1279px: points in one column (default off)
+  // Opt-in: tablets (768–1279px), a white gradient that reaches further right behind the text, so lines that run over
+  // the photo stay readable; 1024–1279px it ends sooner, so more of the photo shows. No effect with hideOverlay. Default off.
+  tabletOverlay?: boolean;
   stackPoints?: boolean; // opt-in: points in one column at every width, for longer points such as next steps (default: two columns from 768px)
+  // Opt-in: image quality of the CTA photos (mobile and desktop <Image>), e.g. 90. Must be listed in
+  // images.qualities in next.config.ts. Off by default: 75, as before.
+  imageQuality?: number;
   // No longer used: phones now show the photo as its own block above the text. Kept so existing pages still compile.
   mobileBgSize?: string;
   mobileFadeRatio?: string;
 }
 
-export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, mobileImageMaxHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, lightOverlay = false, stackPoints = false }: ctaProps) {
+export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, mobileImageMaxHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, lightOverlay = false, tabletOverlay = false, stackPoints = false, imageQuality = 75 }: ctaProps) {
   return (
     <section
       className="relative flex w-full flex-col overflow-hidden rounded-2xl bg-white md:min-h-[60dvh] md:flex-row md:items-center md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--cta-bg)] xl:min-h-[81.913dvh]"
@@ -60,6 +66,7 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
           alt={data.backgroundImageAlt ?? ""}
           fill
           sizes="(max-width: 767px) 100vw, 1px"
+          quality={imageQuality}
           className="object-cover"
           style={{ objectPosition: mobileImagePosition }}
         />
@@ -76,12 +83,13 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
           alt={data.backgroundImageAlt}
           fill
           sizes="(min-width: 768px) 100vw, 1px"
+          quality={imageQuality}
           className="hidden object-cover object-right md:block"
         />
       )}
       {/* White behind the text, fading to transparent on the right (desktop) */}
       {!hideOverlay && (
-        <div className={`hidden md:block ${hideOverlay3xl ? "3xl:hidden " : ""}absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent${lightOverlay ? " xl:from-36% xl:via-white/60 xl:via-50% xl:to-68%" : ""}`} />
+        <div className={`hidden md:block ${hideOverlay3xl ? "3xl:hidden " : ""}absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent${lightOverlay ? " xl:from-36% xl:via-white/60 xl:via-50% xl:to-68%" : ""}${tabletOverlay ? " md:max-lg:from-60% md:max-lg:via-white/85 md:max-lg:via-76% md:max-lg:to-96% lg:max-xl:from-52% lg:max-xl:via-white/80 lg:max-xl:via-62% lg:max-xl:to-74%" : ""}`} />
       )}
       <div className="container relative z-[1] rounded-2xl">
         <div className="" >

@@ -12,6 +12,17 @@ export const averPartner: AvPartnerContent = {
   bannerOverlay: true,
   bannerLight: true, // light hero: dark text on a white fade over the bright meeting room photo
   bannerMobileImageHeight: 340, // phones: banner photo 340px tall
+  bannerContentWidthLg: "55", // from 1024px: narrower text column, so the description stays clear of the TV (57 still touches it at 1280–1440)
+  bannerImageQuality: 90,
+  // White fade over the photo (% of the banner width): solid white up to `solid`, clear from `end`.
+  // 768–1023px: the AVer logo sits under the heading, so the fade covers it fully (it moves right as the screen widens)
+  bannerOverlayFade: [
+    { solid: 70, end: 90 },
+    { from: 860, solid: 78, end: 94 },
+    { from: 1024, solid: 50, end: 64 },
+    { from: 1280, solid: 46, end: 62 },
+    { from: 1715, solid: 48, end: 74 },
+  ],
   bannerData: {
     tag: "AVer partner in Dubai",
     heading: "AVer partner in Dubai\n for cameras that follow the room",
@@ -19,7 +30,7 @@ export const averPartner: AvPartnerContent = {
     description: "GS IT is an AVer partner in Dubai. We supply, install and support AVer PTZ cameras, video bars and conferencing audio, so remote attendees see the right person clearly, whether your UAE team meets in a small room, a boardroom or a training hall.",
     backgroundImage: `${IMG}/aver-hero-v2.jpeg`, // 3712×1530
     backgroundImageAlt: HERO_ALT,
-    mobbanner: `${IMG}/aver-hero-mobile.jpg`, // 1000×952, cut around the display and the table
+    mobbanner: `${IMG}/aver-hero-mobile-v2.jpg`, // 1491×1300 (390×340 shape), cut from aver-hero-v2.jpeg; the AVer logo and the video bar sit inside the middle 1.91:1 strip of wide share previews
     buttons: [
       { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
       { text: "Talk to an AV engineer", icon: "", bgButton: "bg-white", dark: false, href: "#start", hideUrl: true },
@@ -274,10 +285,14 @@ export const averPartner: AvPartnerContent = {
   // Closing CTA on the common photo CTA (FooterCta), same content as the dark CTA it replaces
   footerCta: {
     mobileImageHeight: 340, // phones: CTA photo 340px tall
+    lightOverlay: true, // from 1280px: shorter white fade, so the seated man, the display and the camera stay clear
+    tabletOverlay: true, // 768–1279px: the white fade reaches further right, so the heading and points stay readable over the photo
+    hideMobileFade: true, // phones: no white fade at the photo's bottom, so the devices on the table stay clear
+    imageQuality: 90,
     data: {
-      backgroundImage: `${IMG}/aver-cta-v2.webp`, // 3712×1380, white edge strips trimmed
+      backgroundImage: `${IMG}/aver-cta-v3.jpg`, // 3712×1380, Figma 2x export, edge strips trimmed
       backgroundImageAlt: "Video meeting room with an AVer PTZ camera above a wall display and a speakerphone on the table",
-      mobbanner: `${IMG}/aver-cta-mobile.jpg`, // 1000×970, cut around the people, display and camera
+      mobbanner: `${IMG}/aver-cta-mobile-v2.jpg`, // 1452×1266 (390×340 shape), cut around the people, display, camera and speakerphone
       tag: "Get started",
       heading: "Plan your AVer meeting rooms\n with an AV engineer",
       highlightLast: 4,

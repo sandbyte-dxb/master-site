@@ -69,7 +69,7 @@ interface BannerProps {
   classpointdes?: string;
   subtitleClassName?: string;
   // Width of the hero text column, chosen per breakpoint. Each is a key
-  // ("65" | "60" | "57" | "50") mapped to a CSS width via the .hero-cw-* rules
+  // ("65" | "60" | "57" | "55" | "50") mapped to a CSS width via the .hero-cw-* rules
   // in globals.css (57 → 57.47%). lg applies from 1024px up; 3xl overrides it
   // from 1715px up. Defaults: lg 65, 3xl 57.
   contentWidthLg?: string;
