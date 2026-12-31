@@ -17,8 +17,8 @@ import {
 } from "./menuData";
 
 export type MenuKey = "solutions" | "products" | "company";
-// What the desktop header can have open: a nav menu, or the Technology partners panel opened from Company
-export type OpenMenu = MenuKey | "partners";
+// What the desktop header can have open: a nav menu, the Technology partners panel opened from Company, or the search
+export type OpenMenu = MenuKey | "partners" | "search";
 
 // A menu entry: a link when its page exists, otherwise plain text in the same style
 function Item({ link, className, onNavigate, children }: { link: MenuLink; className: string; onNavigate?: () => void; children?: ReactNode }) {
@@ -35,17 +35,17 @@ function Item({ link, className, onNavigate, children }: { link: MenuLink; class
 const selectedRow = "border-l-2 border-primary bg-[linear-gradient(90.01deg,#C6DCFD_0.01%,#FFFFFF_243.34%)] text-primary";
 const rule = "border-[#d9dfe8]";
 
-// Left column white, right column tinted; the outer gradient carries both colours to the panel edges
+// Left column white, right column tinted. The header places the panel under the open nav label (see Header)
 function PanelShell({ left, right, cols, onNavigate }: { left: ReactNode; right: ReactNode; cols: string; onNavigate?: () => void }) {
   return (
     <div
       data-lenis-prevent
       onKeyDown={(e) => e.key === "Escape" && onNavigate?.()}
-      className="max-h-[calc(100dvh-140px)] overflow-y-auto rounded-b-2xl border-t border-[#eef0f4] bg-[linear-gradient(90deg,#fff_50%,#f4f7fc_50%)]"
+      className="max-h-[calc(100dvh-140px)] overflow-y-auto rounded-b-2xl border-t border-[#eef0f4] bg-white"
     >
-      <div className={`mx-auto grid w-full max-w-[1558px] px-6 xl:px-12 ${cols}`}>
-        <div className="flex min-w-0 flex-col bg-white pb-8 pr-6 pt-10.5">{left}</div>
-        <div className="flex min-w-0 flex-col bg-[#f4f7fc] pb-8 pl-6 pt-10.5">{right}</div>
+      <div className={`grid w-full ${cols}`}>
+        <div className="flex min-w-0 flex-col bg-white px-6 pb-8 pt-10.5">{left}</div>
+        <div className="flex min-w-0 flex-col bg-[#f4f7fc] px-6 pb-8 pt-10.5 3xl:pr-[100px]">{right}</div>
       </div>
     </div>
   );
@@ -213,7 +213,7 @@ export function SolutionsPanel({ onNavigate }: { onNavigate: () => void }) {
     </>
   );
 
-  return <PanelShell left={left} right={right} cols="grid-cols-[minmax(0,429px)_minmax(0,1fr)]" onNavigate={onNavigate} />;
+  return <PanelShell left={left} right={right} cols="grid-cols-[300px_minmax(0,1fr)] xl:grid-cols-[340px_minmax(0,1fr)] 2xl:grid-cols-[405px_minmax(0,1fr)]" onNavigate={onNavigate} />;
 }
 
 // ---------- Product & licensing ----------
@@ -254,7 +254,7 @@ export function ProductsPanel({ onNavigate }: { onNavigate: () => void }) {
     <PanelShell
       left={left}
       right={<ProductDetail group={found.group} type={found.type} onNavigate={onNavigate} />}
-      cols="grid-cols-[minmax(0,660px)_minmax(0,1fr)]"
+      cols="grid-cols-[560px_minmax(0,1fr)] 3xl:grid-cols-[687px_minmax(0,1fr)]"
       onNavigate={onNavigate}
     />
   );
@@ -409,7 +409,7 @@ export function PartnersPanel({ onNavigate }: { onNavigate: () => void }) {
     </>
   );
 
-  return <PanelShell left={left} right={right} cols="grid-cols-[minmax(0,314px)_minmax(0,1fr)]" onNavigate={onNavigate} />;
+  return <PanelShell left={left} right={right} cols="grid-cols-[300px_minmax(0,1fr)] 3xl:grid-cols-[338px_minmax(0,1fr)]" onNavigate={onNavigate} />;
 }
 
 // ---------- Mobile ----------

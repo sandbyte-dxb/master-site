@@ -6,11 +6,12 @@ import Image from "next/image";
 import { AnimatePresence, motion, type Variants } from "framer-motion";
 import { headerData } from "@/public/data/data";
 import CustomButton from "@/app/components/common/CustomButton";
-import { ChevronDown, Search } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
 import { useLenis } from "@/app/components/common/Layout/LenisProvider";
 import { usePathname } from "next/navigation";
 import Breadcrumb, { type Crumb } from "@/app/components/common/Breadcrumb";
 import { CompanyDropdown, Collapse, MobileMenuSection, PartnersPanel, ProductsPanel, SolutionsPanel, type MenuKey, type OpenMenu } from "@/app/components/common/Layout/menu/MenuPanels";
+import HeaderSearch from "@/app/components/common/Layout/menu/HeaderSearch";
 
 // Breadcrumb from the URL: Home, then one crumb per path segment ("-" shown as a space).
 // Each crumb links to the path up to that segment; the last one is the current page (no link). None on the home page.
@@ -30,6 +31,11 @@ const SPACING = {
   top: { mobile: { mt: 24, mx: 16 }, desktop: { mt: 32, mx: 32 } },   // "mt-6 mx-4" / "lg:mt-8 lg:mx-8"
   scrolled: { mobile: { mt: 16, mx: 24 }, desktop: { mt: 16, mx: 48 } }, // "mt-4 mx-6" / "lg:mx-12"
 };
+
+// Desktop mega menus start under the nav label that opened them and run to the right edge of the header.
+// minWidth (px): on narrower screens the menu moves left, only as far as it needs to keep this width.
+const MEGA_MIN_WIDTH = { solutions: 800, products: 1000, partners: 1180 };
+const MEGA_PADDING = 24; // the panel's own left padding, so its content lines up with the label
 
 // Mobile menu items slide down from above, one after another
 const mobileList: Variants = {
@@ -58,12 +64,16 @@ export default function Header() {
   const [headerHeight, setHeaderHeight] = useState(0);
 
   // Open desktop menu (Solutions / Product & licensing mega menus, Company dropdown), opened by a click
-  // on its nav item; "partners" is the Technology partners mega menu opened from the Company dropdown.
+  // on its nav item; "partners" is the Technology partners mega menu opened from the Company dropdown; "search" is the header search.
   // Also the open mobile section.
   const [menu, setMenu] = useState<OpenMenu | null>(null);
   const mega = menu === "solutions" || menu === "products" || menu === "partners";
   const [mobileSection, setMobileSection] = useState<MenuKey | null>(null);
   const capsuleRef = useRef<HTMLDivElement | null>(null);
+  const [labelLeft, setLabelLeft] = useState(0); // the open menu's nav label, measured from the header's left edge
+  const measureLabel = (label: Element | null | undefined) => {
+    if (label && capsuleRef.current) setLabelLeft(label.getBoundingClientRect().left - capsuleRef.current.getBoundingClientRect().left);
+  };
   const closeAll = () => {
     setMenu(null);
     setMobileOpen(false);
@@ -84,9 +94,12 @@ export default function Header() {
     const onDown = (e: MouseEvent) => {
       if (capsuleRef.current && !capsuleRef.current.contains(e.target as Node)) setMenu(null);
     };
+    const onResize = () => measureLabel(capsuleRef.current?.querySelector('nav button[aria-expanded="true"]'));
+    window.addEventListener("resize", onResize);
     document.addEventListener("keydown", onKey);
     document.addEventListener("mousedown", onDown);
     return () => {
+      window.removeEventListener("resize", onResize);
       document.removeEventListener("keydown", onKey);
       document.removeEventListener("mousedown", onDown);
     };
@@ -179,6 +192,20 @@ export default function Header() {
       <div style={{ height: headerHeight }} aria-hidden="true" />
 
       <section>
+        {/* Blurs the page behind an open mega menu or the search; a click on it closes the menu (outside click, above) */}
+        <AnimatePresence>
+          {(mega || menu === "search") && (
+            <motion.div
+              key="menu-blur"
+              aria-hidden="true"
+              className="fixed inset-0 z-[998] hidden bg-white/30 backdrop-blur-[6px] lg:block"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.2 }}
+            />
+          )}
+        </AnimatePresence>
         <motion.header
           initial={false}
           animate={{ y: hidden ? "calc(-100% - 2rem)" : 0 }}
@@ -193,17 +220,17 @@ export default function Header() {
               ref={capsuleRef}
               animate={{ marginTop: mt }}
               transition={{ duration: 0.5, ease: [0.4, 0, 0.2, 1] }}
-              className={`rounded-lg lg:rounded-2xl w-full transition-[background-color,box-shadow] duration-300 ${
+              className={`relative rounded-lg lg:rounded-2xl w-full transition-[background-color,box-shadow] duration-300 ${
                 mega
-                  ? "bg-[#FFFFFD] shadow-[0_24px_48px_rgb(17_24_39_/_0.10)]"
+                  ? "bg-[#FFFFFD] lg:rounded-br-none"
                   : scrolled ? "bg-[#FFFFFD] shadow-sm" : "bg-[#FFFFFD]"
               }`}
             >
               {/* The bar alone sets the spacer height, so an open menu overlays the page instead of pushing it down */}
-              <div ref={headerRef} className=" p-4 md:px-6.5  lg:p-4">
+              <div ref={headerRef} className=" p-4 md:px-6.5  lg:p-3.5">
                 <div className="flex items-center justify-between ">
 
-                  <div className="flex gap-[42px]">
+                  <div className="flex gap-[42px] 2xl:gap-[80px] 3xl:gap-[102px]">
 
                     <Link href="/" className="flex-shrink-0">
                       <Image
@@ -211,15 +238,15 @@ export default function Header() {
                         alt="GS IT"
                         width={150}
                         height={45}
-                        className="h-[20px] w-[66px] lg:h-[30px] lg:w-[110px] xl:h-[45px] xl:w-[150px] object-contain"
+                        className="h-[20px] w-[66px] lg:h-[30px] lg:w-[106px] xl:h-[32px] xl:w-[106px] object-contain"
                       />
                     </Link>
 
                     {/* Desktop nav: menu items open their menu on click (click again, Escape or outside to close); the rest are links */}
-                    <nav className="hidden lg:flex items-center gap-5 xl:gap-7.5">
+                    <nav className="hidden lg:flex items-center gap-5 xl:gap-4">
                       {headerData.nav.map((item) => {
                         const key = item.menu;
-                        const label = "leading-[1.316] text-[14px] xl:text-19 font-medium transition-colors duration-300";
+                        const label = "leading-[1.316] text-[14px] xl:text-18 font-medium transition-colors duration-300";
                         if (!key)
                           return (
                             <Link key={item.label} href={item.href} className={`${label} text-paragraph hover:text-primary`}>
@@ -233,7 +260,10 @@ export default function Header() {
                               type="button"
                               aria-expanded={open}
                               aria-haspopup="true"
-                              onClick={() => setMenu(open ? null : key)}
+                              onClick={(e) => {
+                                measureLabel(e.currentTarget);
+                                setMenu(open ? null : key);
+                              }}
                               className={`${label} flex cursor-pointer items-center gap-[7px] ${open ? "text-primary" : "text-paragraph hover:text-primary"}`}
                             >
                               {item.label}
@@ -256,17 +286,13 @@ export default function Header() {
 
                   {/* Right — search + CTA */}
                   <div className="hidden lg:flex items-center gap-2.5 ">
-                    <div className="group">
-                      <button className="w-[53px] h-[53px] cursor-pointer flex items-center justify-center border border-[#E0E0E087] rounded-full transition-all duration-300 ">
-                        <Search strokeWidth={2} className="w-6 h-6 text-primary transition-transform duration-300 group-hover:rotate-12 active:rotate-0" />
-                      </button>
-                    </div>
+                    <HeaderSearch open={menu === "search"} onOpen={() => setMenu("search")} onClose={() => setMenu(null)} />
                     {showCta && (
                       <CustomButton
                         text={headerData.cta.label}
                         href={headerData.cta.href}
                         icon="/assets/images/icons/fullarrow.svg"
-                        bgButton="bg-primary    !py-3   3xl:!py-4"
+                        bgButton="bg-primary    !py-2   3xl:!py-2.5"
                         dark={true}
                       />
                     )}
@@ -286,12 +312,13 @@ export default function Header() {
                 </div>
               </div>
 
-              {/* Desktop mega menus, under the bar inside the same card */}
+              {/* Desktop mega menus: a panel under the bar, from the open label to the right edge */}
               <AnimatePresence initial={false}>
                 {mega && (
                   <motion.div
                     key={menu}
-                    className="hidden lg:block"
+                    className="absolute right-0 top-full hidden rounded-b-2xl shadow-[0_24px_48px_rgb(17_24_39_/_0.10)] lg:block"
+                    style={{ left: `max(0px, min(${labelLeft - MEGA_PADDING}px, 100% - ${MEGA_MIN_WIDTH[menu]}px))` }}
                     initial={{ opacity: 0, y: -6 }}
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -6, transition: { duration: 0.12 } }}

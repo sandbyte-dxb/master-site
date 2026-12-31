@@ -3,6 +3,7 @@ import BannerMain from "@/app/components/common/Banner/BannerMain";
 import TrustedBy from "@/app/components/common/TrustedBy";
 import Testimonials from "../common/Testimonials";
 import FooterCtaWithForm from "../common/Banner/FooterCtaWithForm";
+import TalkFirstLine from "../common/Banner/TalkFirstLine";
 import SpeakerTypes from "../common/ServicesCard";
 import FaqSection from '@/app/components/common/Faq/FaqSection';
 import OurSolutions from '@/app/components/common/IconCardGrid'; 
@@ -34,7 +35,7 @@ const Index = () => {
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
       {/* The hero's "Book a consultation" button scrolls here (#contact) */}
       <div id="contact" className="scroll-mt-8">
-        <FooterCtaWithForm data={recomData} form={recomData.form} mobileImageHeight={340} formKey="it_amc_footer_callback" floatingErrors tabletOverlay descclass="max-w-[67ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[132.5px]" />
+        <FooterCtaWithForm data={recomData} extra={<TalkFirstLine />} extraAfterPoints form={recomData.form} mobileImageHeight={340} formKey="it_amc_footer_callback" floatingErrors tabletOverlay descclass="max-w-[67ch]" sectionspace="pt-[393px] pb-4 md:py-82 2xl:py-[100px] 3xl:py-[132.5px]" />
       </div>
     </>
   );
