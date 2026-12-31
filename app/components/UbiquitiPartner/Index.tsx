@@ -25,7 +25,25 @@ import {
 // "Ask about it" and "Book a consultation" open the quote form at the bottom (#start) with the product area filled in.
 const Index = () => (
   <>
-    <BannerMain bannerData={bannerData as BannerData} descstyle="max-w-[60ch]" desktopOverlay />
+    <BannerMain
+      bannerData={bannerData as BannerData}
+      descstyle="max-w-[60ch]"
+      desktopOverlay
+      // Light photo: dark text on a white fade (solid/end in % of the banner), clear of the round access point and the
+      // camera from 1024px. Text column 43% from 1280 to 1714px. Button labels stay on one line; a button that doesn't
+      // fit beside the other moves under it (tabletButtonsNoWrap at 768–1279px, the classes below from 1280px)
+      overlayFade={[
+        { solid: 64, end: 80 },
+        { from: 1024, solid: 46, end: 56 },
+        { from: 1280, solid: 42, end: 54 },
+        { from: 1715, solid: 42, end: 56 },
+      ]}
+      contentWidthLg="50"
+      contentClass="xl:max-[1715px]:!w-[43%] xl:[&_.btntext]:whitespace-nowrap xl:[&_:is(a,button):has(.btntext)]:shrink-0 xl:[&_div:has(>:is(a,button)_.btntext)]:flex-wrap"
+      tabletButtonsNoWrap
+      imageQuality={90}
+      mobileImageHeight={340}
+    />
     <OverviewBento data={whyUnifiData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <RangeGroups data={rangeData} variant={"defaultBorder"} subtitleClass="max-w-[30ch] 2xl:max-w-[56ch]" />
     <ServicesGrid data={managementData} columns={4} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />

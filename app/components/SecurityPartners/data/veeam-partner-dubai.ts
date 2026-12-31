@@ -9,15 +9,26 @@ const img = (file: string) => `/assets/images/security-partners/${file}`;
 export const veeamPartnerDubai: SecurityPartnerContent = {
   slug: "veeam-partner-dubai",
   heroStyle: "light",
+  // The green Veeam logo sits on the right of the photo. Tablets (768–1279px): the medium white side fade (desktopOverlay
+  // off), so more of the photo shows behind the text. From 1280px no fade (hideOverlayFrom), so the whole logo stays clear;
+  // the text sits on the photo's plain light left side
+  bannerProps: {
+    desktopOverlay: false,
+    sideFadeVariant: "medium",
+    hideOverlayFrom: 1280,
+    contentWidthLg: "50",
+    mobileImageHeight: 340,
+    imageQuality: 90,
+  },
   bannerData: {
-    
+
     tag: "Veeam Partner in Dubai",
     heading: "Veeam partner in Dubai\n for backup and recovery you can prove",
     highlightLast: 7,
     description: "GS IT is a Veeam partner in Dubai, supplying Veeam licenses and managing backup for organizations across the UAE. We design where every copy lives, lock backups against ransomware and test restores on a schedule, so recovery is a known process, not a hope.",
-    backgroundImage: img("veeam/veeam-hero-wide-v2.webp"),
-    backgroundImageAlt: "Veeam cloud backup with layers of stored data",
-    mobbanner: img("veeam/mob-veeam-hero.webp"),
+    backgroundImage: img("veeam/veeam-hero-v3.jpg"), // 2784×1148, designer export as is
+    backgroundImageAlt: "Veeam logo on a light background with flowing green lines",
+    mobbanner: img("veeam/veeam-hero-v3-mobile.jpg"), // 1200×1046 (390×340 shape), not enlarged: the full logo; also the share image
     buttons: [
       { text: "Explore products", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
       { text: "Get a quote", icon: "", bgButton: "bg-white", dark: false, href: enq("new", { src: "Hero: Get a quote" }), hideUrl: true },
@@ -285,6 +296,14 @@ export const veeamPartnerDubai: SecurityPartnerContent = {
     tag: "Get started",
     heading: "Plan your Veeam setup\n with a security engineer",
     highlightLast: 4,
+    // Light photo behind the form, as on /fortinet-partner-in-dubai: it fills the section from 1024px, with most of the
+    // cloud behind the form; tablets show no photo, and phones show it above the text
+    image: img("veeam/veeam-cta.jpg"), // 2784×1148, designer export as is
+    imageAlt: "Green glass cloud behind three stacked white data blocks",
+    imagePosition: "62% center",
+    noImageFade: true,
+    whiteCard: true,
+    mobileImage: img("veeam/veeam-cta-mobile.jpg"), // 1303×1136 (390×340 shape), not enlarged
     steps: [
       "Tell us your users, devices and what you need to protect.",
       "We review your environment and recommend the right Veeam products and licenses.",

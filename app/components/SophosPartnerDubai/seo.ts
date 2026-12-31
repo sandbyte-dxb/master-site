@@ -3,7 +3,7 @@ import { canonicalUrl } from "@/app/components/common/site";
 import { schemaFilter } from "@/app/components/common/schemaFilter";
 import { faqQuestions } from "@/app/components/common/seo-schema/faqSchema";
 import { bannerShareImage } from "@/app/components/common/bannerShareImage";
-import { faqHeaderData } from "./data";
+import { faqHeaderData, heroData } from "./data";
 
 // Head tags and JSON-LD for /sophos-partner-dubai (AGENTS.md "SEO files: one per page"). Visible page content,
 // including the banner alt text and the FAQs, is in ./data.ts.
@@ -14,12 +14,12 @@ const URL = canonicalUrl(PATH);
 const TITLE = "Sophos Partner in Dubai | Sophos Gold Partner | GS IT";
 const DESCRIPTION =
   "GS IT is a Sophos Gold Partner in Dubai. We supply, license, deploy and support Sophos firewalls, endpoint, email, Wi-Fi and switches across the UAE.";
-// The page keeps its own OG file as the share image, instead of the mobile banner
-const OG_FILE = "/assets/images/sophos/sophos-quote-art-firewall.webp";
 
-// Share image: the hero art (the page has no photo banner), with its real size and type; the art has no alt text.
+// Share image: the phone banner (sophos/sophos-partner-hero-mobile.jpg, in heroData.photo), with its real size and type
+// and the banner alt text
 export async function sophosPartnerMetadata(): Promise<Metadata> {
-  const image = await bannerShareImage({ mobbanner: OG_FILE });
+  const { photo } = heroData;
+  const image = photo ? await bannerShareImage({ mobbanner: photo.mobile, backgroundImage: photo.desktop, backgroundImageAlt: photo.alt }) : undefined;
   const images = image ? [image] : undefined;
   return {
     title: TITLE,
