@@ -613,7 +613,7 @@ export const managedWifiSolutionsDubai: CyberSolutionContent = {
     text: "GS IT's managed Wi-Fi services give you a fully operated wireless network with defined support and continuous monitoring. Tell us about your space and we will scope the right approach.",
     steps: [
       { title: "We review your space", text: "A GS IT engineer looks at your floors, users, devices and current Wi-Fi." },
-      { title: "We suggest a design", text: "You receive a survey plan, a recommended platform and a support model." },
+      { title: "We suggest a design", text: "You receive a survey plan, a shortlist of suitable platforms and a support model." },
       { title: "You get an itemized proposal", text: "After the site survey, hardware, licenses, installation and support are listed separately." },
     ],
     image: "/assets/images/network-solutions/managed-wifi-cta.webp",

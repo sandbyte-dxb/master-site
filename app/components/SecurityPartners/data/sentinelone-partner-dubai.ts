@@ -11,15 +11,17 @@ export const sentinelonePartnerDubai: SecurityPartnerContent = {
   heroStyle: "dark",
   // Dark photo, white text. From 1440px the photo shows with no fade (it is already dark on the left) and the text column
   // is 41% wide, so the full logo stays clear (at 43% the text came within about 20px of the symbol at 1440px, and at the
-  // default 57% from 1715px it ran onto it). At 768–1439px a fade in the photo's own purples, shaped like the medium
-  // side fade on the Safetica and Palo Alto pages, keeps more of the photo, so part of the logo shows behind the text
+  // default 57% from 1715px it ran onto it). At 768–1370px the photo shows whole, so the logo isn't cropped or behind the
+  // text; the space above and below it takes the photo's own purples, and at 768–1023px the text column is narrower to stay
+  // clear of the logo. At 1371–1439px the photo fills the banner, with a fade in the same purples behind the text
   // (sideFadeVariant itself has no effect on dark banners, and the default navy fade doesn't match the photo).
   // Phones show the phone cut with no fade at its bottom
   bannerProps: {
     hideOverlayFrom: 1440,
     customFade: "linear-gradient(270deg, rgb(42 0 133 / 0) 0%, rgb(42 0 133 / 45%) 25%, rgb(35 0 110 / 80%) 50%, rgb(28 0 90 / 95%) 75%, #17004a 90%)",
+    photoFit: { from: 768, to: 1370, background: "linear-gradient(90deg, #1b0157 0%, #24016e 48%, #35018f 58%, #4c01c0 72%, #5802d6 90%, #4c01c0 100%)" },
     contentWidthLg: "50",
-    contentClass: "min-[1440px]:!w-[41%]",
+    contentClass: "md:max-lg:w-[56%] min-[1440px]:!w-[41%]",
     mobileImageHeight: 340,
     imageQuality: 90,
     hideMobileFade: true,

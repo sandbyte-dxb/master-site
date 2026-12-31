@@ -12,7 +12,7 @@ const PATH = "/optic-fiber-splicing";
 const URL = canonicalUrl(PATH);
 const TITLE = "Fiber Optic Splicing Dubai | Optical Fiber Cable Splicing | GS IT";
 const DESCRIPTION =
-  "GS IT fusion splices, terminates and tests optical fiber in Dubai. Low-loss joints in patch panels and enclosures, with loss and OTDR results for every fiber.";
+  "GS IT fusion splices, terminates and tests optical fiber in Dubai. Low-loss joints in patch panels and enclosures, with loss results for every fiber and OTDR traces on request.";
 const OG_TITLE = "Fiber Optic Splicing in Dubai | Low-Loss Joints, Tested and Recorded";
 const OG_DESCRIPTION =
   "GS IT fusion splices, terminates and tests the fiber that links your floors, buildings and data rooms, so every link is proven before it goes live.";

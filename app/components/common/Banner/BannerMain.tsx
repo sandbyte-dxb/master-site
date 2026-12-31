@@ -110,6 +110,10 @@ interface BannerProps {
   blackOverlay?: boolean;
   // Custom fade over the image on tablet and desktop (all sizes, incl. 3xl), in place of the default one (Yeastar page).
   customFade?: string;
+  // Opt-in: between these screen widths (px, both included) the desktop photo (backgroundImage) shows whole, at the full
+  // banner width, instead of being cropped to fill the height. Its top and bottom edges fade into `background` (any CSS
+  // background; use the photo's own colours), and customFade is left out there. Needs backgroundImageAlt. Off by default.
+  photoFit?: { from: number; to: number; background: string };
   tabletOverlay?: boolean; // opt-in: extra white fade from the left on tablets only (768–1279px), so the copy stays readable over the photo
   // Optional content ordering and marker styles used by service-page heroes.
   // Defaults preserve the existing banner layout on all current pages.
@@ -293,6 +297,7 @@ export default function BannerMain({
   hideSideFade1300 = false,
   blackOverlay = false,
   customFade,
+  photoFit,
   tabletOverlay = false,
   bannerCtaBeforeDescription = false,
   bannerCtaClassName = "",
@@ -391,6 +396,8 @@ export default function BannerMain({
   const hidePx = hideOverlayFrom && hideOverlayFrom > 0 ? Math.round(hideOverlayFrom) : 0;
   const hideCls = hidePx ? `banner-overlay-hide-${hidePx}` : "";
   const withHide = (cls: string) => (hideCls ? `${cls} ${hideCls}` : cls);
+  // photoFit: one class per range; the CSS is printed once (see the <style> below)
+  const fitCls = photoFit && !art && !productShot && bannerData.backgroundImageAlt ? `banner-photo-fit-${photoFit.from}-${photoFit.to}` : "";
   // overlayFade: the soft white fade, its stops set per screen width (white desktopOverlay only)
   const fade = overlayFade?.length && desktopOverlay && !toneFade && !darkMode ? overlayFadeCss(overlayFade) : null;
 
@@ -499,6 +506,13 @@ export default function BannerMain({
             <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-0 w-[40%] bg-gradient-to-r from-white to-white/0" />
           </div>
         )}
+        {fitCls && photoFit && (
+          <>
+            <div aria-hidden="true" className={`${fitCls}-bg absolute inset-0 hidden rounded-2xl`} style={{ background: photoFit.background }} />
+            {/* !important: next/image sets the photo's size and position inline */}
+            <style href={fitCls} precedence="default">{`@media (min-width: ${photoFit.from}px) and (max-width: ${photoFit.to}.98px) { .${fitCls}-bg { display: block; } .${fitCls}-fade { display: none !important; } .${fitCls} { inset: 50% 0 auto !important; height: auto !important; max-height: 100%; transform: translateY(-50%); object-fit: contain; border-radius: 0; mask-image: linear-gradient(180deg, transparent 0%, #000 30%, #000 70%, transparent 100%); } }`}</style>
+          </>
+        )}
         {!art && !productShot && bannerData.backgroundImageAlt && (
           <Image
             src={bannerData.backgroundImage}
@@ -506,7 +520,7 @@ export default function BannerMain({
             fill
             sizes="100vw"
             quality={imageQuality}
-            className={`hidden rounded-2xl object-cover object-right ${bannerData.tabletImage ? "xl:block" : "md:block"}`}
+            className={`hidden rounded-2xl object-cover object-right ${bannerData.tabletImage ? "xl:block" : "md:block"}${fitCls ? ` ${fitCls}` : ""}`}
           />
         )}
         {!art && !productShot && bannerData.tabletImage && (
@@ -537,7 +551,7 @@ export default function BannerMain({
             style={{ backgroundImage: `url('${bannerData.backgroundImage}')` }}
           />
         ) : art ? null : customFade ? (
-          <div aria-hidden="true" className={withHide("hidden md:block absolute inset-0 rounded-2xl")} style={{ backgroundImage: customFade }} />
+          <div aria-hidden="true" className={withHide(`hidden md:block absolute inset-0 rounded-2xl${fitCls ? ` ${fitCls}-fade` : ""}`)} style={{ backgroundImage: customFade }} />
         ) : desktopOverlay ? (
           <div
             className={withHide(`hidden absolute inset-0 rounded-2xl ${bannerData.tabletImage ? "xl:block" : "md:block"}${fade ? ` ${fade.cls}` : ""}`)}

@@ -3,10 +3,11 @@
 import { useState, useEffect, useLayoutEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { AnimatePresence, motion, type Variants } from "framer-motion";
+import { AnimatePresence, motion, type MotionStyle, type Variants } from "framer-motion";
 import { headerData } from "@/public/data/data";
 import CustomButton from "@/app/components/common/CustomButton";
-import { ChevronDown } from 'lucide-react';
+import { ChevronDown, Mail, Phone } from 'lucide-react';
+import { contactData } from "@/app/components/common/data";
 import { useLenis } from "@/app/components/common/Layout/LenisProvider";
 import { usePathname } from "next/navigation";
 import Breadcrumb, { type Crumb } from "@/app/components/common/Breadcrumb";
@@ -28,13 +29,14 @@ function crumbsFor(pathname: string): Crumb[] | null {
 }
 // capsule spacing values, in px — { top-margin, side-margin } per state
 const SPACING = {
-  top: { mobile: { mt: 24, mx: 16 }, desktop: { mt: 32, mx: 32 } },   // "mt-6 mx-4" / "lg:mt-8 lg:mx-8"
+  top: { mobile: { mt: 24, mx: 16 }, desktop: { mt: 42, mx: 32 } },   // "mt-6 mx-4" / desktop: 10px gap + the 32px phone and email tab above the bar, "lg:mx-8"
   scrolled: { mobile: { mt: 16, mx: 24 }, desktop: { mt: 16, mx: 48 } }, // "mt-4 mx-6" / "lg:mx-12"
 };
 
 // Desktop mega menus start under the nav label that opened them and run to the right edge of the header.
-// minWidth (px): on narrower screens the menu moves left, only as far as it needs to keep this width.
-const MEGA_MIN_WIDTH = { solutions: 800, products: 1000, partners: 1180 };
+// Below 2xl (1440px) the Solutions and Product & licensing menus take the header's full width instead.
+// The partners menu moves left on narrower screens, only as far as it needs to keep this width (px).
+const PARTNERS_MIN_WIDTH = 1180;
 const MEGA_PADDING = 24; // the panel's own left padding, so its content lines up with the label
 
 // Mobile menu items slide down from above, one after another
@@ -222,15 +224,32 @@ export default function Header() {
               transition={{ duration: 0.5, ease: [0.4, 0, 0.2, 1] }}
               className={`relative rounded-lg lg:rounded-2xl w-full transition-[background-color,box-shadow] duration-300 ${
                 mega
-                  ? "bg-[#FFFFFD] lg:rounded-br-none"
+                  ? `bg-[#FFFFFD] lg:rounded-br-none ${menu === "partners" ? "" : "lg:max-2xl:rounded-bl-none"}`
                   : scrolled ? "bg-[#FFFFFD] shadow-sm" : "bg-[#FFFFFD]"
-              }`}
+              } ${scrolled ? "" : "lg:rounded-tr-none"}`}
             >
+              {/* Desktop: phone and email tab on top of the bar's right end. It is 32px tall and sits 10px from the top of the
+                  screen (SPACING.top); it hides once the page scrolls and the margin above the bar shrinks (SPACING.scrolled) */}
+              <div
+                className={`absolute bottom-full right-0 hidden h-8 items-center gap-6 rounded-t-2xl bg-[#E8E8E8] px-4 text-[14px] font-medium leading-none text-primary transition-[opacity,visibility] duration-200 lg:flex ${
+                  scrolled ? "invisible opacity-0" : ""
+                }`}
+              >
+                <a href={contactData.phoneHref} className="flex items-center gap-2 hover:underline">
+                  <Phone aria-hidden="true" strokeWidth={1.2} className="size-4 shrink-0" />
+                  {contactData.phone}
+                </a>
+                <a href={contactData.emailHref} className="flex items-center gap-2 hover:underline">
+                  <Mail aria-hidden="true" strokeWidth={1.2} className="size-4 shrink-0" />
+                  {contactData.email}
+                </a>
+              </div>
+
               {/* The bar alone sets the spacer height, so an open menu overlays the page instead of pushing it down */}
               <div ref={headerRef} className=" p-4 md:px-6.5  lg:p-3.5">
                 <div className="flex items-center justify-between ">
 
-                  <div className="flex gap-[42px] 2xl:gap-[80px] 3xl:gap-[102px]">
+                  <div className="flex items-center gap-[42px] 2xl:gap-[80px] 3xl:gap-[102px]">
 
                     <Link href="/" className="flex-shrink-0">
                       <Image
@@ -243,10 +262,10 @@ export default function Header() {
                     </Link>
 
                     {/* Desktop nav: menu items open their menu on click (click again, Escape or outside to close); the rest are links */}
-                    <nav className="hidden lg:flex items-center gap-5 xl:gap-4">
+                    <nav className="hidden lg:flex items-center gap-2 xl:gap-2">
                       {headerData.nav.map((item) => {
                         const key = item.menu;
-                        const label = "leading-[1.316] text-[14px] xl:text-18 font-medium transition-colors duration-300";
+                        const label = "leading-[1.316] lg:p-4 text-[14px] xl:text-18 font-medium transition-colors duration-300";
                         if (!key)
                           return (
                             <Link key={item.label} href={item.href} className={`${label} text-paragraph hover:text-primary`}>
@@ -273,9 +292,6 @@ export default function Header() {
                                 className={`size-4 xl:size-5 transition-transform duration-300 ${open ? "rotate-180" : ""}`}
                               />
                             </button>
-                            {menu === "company" && key === "company" && (
-                              <CompanyDropdown onNavigate={closeAll} onOpenPartners={() => setMenu("partners")} />
-                            )}
                           </div>
                         );
                       })}
@@ -312,13 +328,25 @@ export default function Header() {
                 </div>
               </div>
 
+              {/* Company dropdown: touches the bar's bottom edge, under its label */}
+              {menu === "company" && <CompanyDropdown left={labelLeft} onNavigate={closeAll} onOpenPartners={() => setMenu("partners")} />}
+
               {/* Desktop mega menus: a panel under the bar, from the open label to the right edge */}
               <AnimatePresence initial={false}>
                 {mega && (
                   <motion.div
                     key={menu}
-                    className="absolute right-0 top-full hidden rounded-b-2xl shadow-[0_24px_48px_rgb(17_24_39_/_0.10)] lg:block"
-                    style={{ left: `max(0px, min(${labelLeft - MEGA_PADDING}px, 100% - ${MEGA_MIN_WIDTH[menu]}px))` }}
+                    className={`absolute right-0 top-full hidden rounded-b-2xl shadow-[0_24px_48px_rgb(17_24_39_/_0.10)] lg:block ${
+                      menu === "partners" ? "left-(--menu-left)" : "left-0 2xl:left-(--menu-left)"
+                    }`}
+                    style={
+                      {
+                        "--menu-left":
+                          menu === "partners"
+                            ? `max(0px, min(${labelLeft - MEGA_PADDING}px, 100% - ${PARTNERS_MIN_WIDTH}px))`
+                            : `${labelLeft - MEGA_PADDING}px`,
+                      } as MotionStyle
+                    }
                     initial={{ opacity: 0, y: -6 }}
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -6, transition: { duration: 0.12 } }}

@@ -80,10 +80,10 @@ export const teamData = {
     "Every domain we cover has an actively trained, certified team, always ahead of the technology they deploy.",
   slides: [
     { src: "/assets/images/about/team-christmas.webp", alt: "GS IT team Christmas group photo with Santa hats" },
-    { src: "/assets/images/about/team-1.webp", alt: "GS IT team at Dubai Marina at night" },
-    { src: "/assets/images/about/team-2.jpeg", alt: "GS IT colleagues standing together at a team buffet" },
-    { src: "/assets/images/about/team-3.jpeg", alt: "GS IT colleagues taking a group selfie at an evening get-together" },
-    { src: "/assets/images/about/team-4.jpeg", alt: "GS IT team group photo outside an office building" },
+    // position: the part of the photo the wide slider crop keeps, so everyone stays in view
+    { src: "/assets/images/about/team-office.webp", alt: "GS IT team group photo inside the office", position: "center 78%" },
+    { src: "/assets/images/about/team-desert.webp", alt: "GS IT team group photo on desert sand dunes under a blue sky" },
+    { src: "/assets/images/about/team-mountains.webp", alt: "GS IT team group photo outdoors in front of rocky mountains", position: "center 70%" },
   ],
   stats: [
     { value: "150+", desc: "Experts across all domains, including 100+ certified engineers" },

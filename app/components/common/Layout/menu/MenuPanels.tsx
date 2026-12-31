@@ -1,9 +1,9 @@
 "use client";
 
-import { useMemo, useState, type ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowRight, ChevronDown, ChevronRight, Search } from "lucide-react";
+import { ArrowRight, ChevronDown, ChevronRight } from "lucide-react";
 import LucideIcon from "@/app/components/common/LucideIcon";
 import {
   companyMenu,
@@ -95,44 +95,19 @@ function LinkGroup({ group, onNavigate }: { group: MenuGroup; onNavigate: () => 
 export function SolutionsPanel({ onNavigate }: { onNavigate: () => void }) {
   const { categories } = solutionsMenu;
   const [active, setActive] = useState(0);
-  const [query, setQuery] = useState("");
   const cat = categories[active];
-
-  // Search runs across every category's services
-  const results = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return null;
-    return categories.flatMap((c) =>
-      c.groups.flatMap((g) => g.items.filter((i) => i.label.toLowerCase().includes(q)).map((i) => ({ ...i, category: c.label }))),
-    );
-  }, [query, categories]);
 
   const left = (
     <>
-      <label className="relative block">
-        <span className="sr-only">{solutionsMenu.searchPlaceholder}</span>
-        <Search aria-hidden="true" strokeWidth={1.5} className="pointer-events-none absolute left-3.5 top-1/2 size-[18px] -translate-y-1/2 text-paragraph" />
-        <input
-          type="search"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          placeholder={solutionsMenu.searchPlaceholder}
-          className="h-11 w-full rounded-lg border border-[#e3e8f0] bg-white pl-11 pr-3 text-[15px] text-[#111] outline-none transition-colors placeholder:text-paragraph focus:border-primary"
-        />
-      </label>
-
-      <ul className="mt-6 grid list-none gap-0.5 p-0">
+      <ul className="grid list-none gap-0.5 p-0">
         {categories.map((c, i) => (
           <li key={c.label}>
             <button
               type="button"
-              onClick={() => {
-                setActive(i);
-                setQuery("");
-              }}
-              aria-current={i === active && !results ? "true" : undefined}
+              onClick={() => setActive(i)}
+              aria-current={i === active ? "true" : undefined}
               className={`flex h-[44px] w-full cursor-pointer items-center gap-2.5 px-2 text-left text-16 font-[600] transition-colors duration-200 ${
-                i === active && !results ? selectedRow : "border-l-2 border-transparent hover:border-primary/50 text-primary hover:bg-[#f4f7fc] !font-medium"
+                i === active ? selectedRow : "border-l-2 border-transparent hover:border-primary/50 text-primary hover:bg-[#f4f7fc] !font-medium"
               }`}
             >
               <LucideIcon name={c.icon} className="size-5 shrink-0" strokeWidth={1} />
@@ -155,41 +130,16 @@ export function SolutionsPanel({ onNavigate }: { onNavigate: () => void }) {
     </>
   );
 
-  // The active category's featured package, if it has one (not shown with search results)
-  const f = results ? undefined : cat.featured;
+  const f = cat.featured; // the active category's featured package, if it has one
   const right = (
     <>
-      {results ? (
-        <>
-          <div className={`border-b ${rule} pb-6`}>
-            <p className="text-24-medium  text-primary">Results for “{query.trim()}”</p>
-          </div>
-          {results.length ? (
-            <ul className="mt-6 grid list-none grid-cols-2 gap-x-6 p-0 xl:grid-cols-3">
-              {results.map((r, i) => (
-                <li key={`${r.label}-${i}`}>
-                  <Item link={r} onNavigate={onNavigate} className="block rounded px-2 py-2.5 text-16 text-primary transition-colors hover:text-primary">
-                    {r.label}
-                    <span className="mt-0.5 block text-[13px] text-paragraph">{r.category}</span>
-                  </Item>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <p className="mt-6 text-16 text-paragraph">{solutionsMenu.noResults}</p>
-          )}
-        </>
-      ) : (
-        <>
-          <PanelHeading title={cat.label} subtitle={cat.subtitle} link={cat.overview} onNavigate={onNavigate} />
+      <PanelHeading title={cat.label} subtitle={cat.subtitle} link={cat.overview} onNavigate={onNavigate} />
 
-          <div className="mt-7.5 grid grid-cols-2 xl:grid-cols-3 gap-6">
-            {cat.groups.map((g) => (
-              <LinkGroup key={g.label} group={g} onNavigate={onNavigate} />
-            ))}
-          </div>
-        </>
-      )}
+      <div className="mt-7.5 grid grid-cols-2 xl:grid-cols-3 gap-6">
+        {cat.groups.map((g) => (
+          <LinkGroup key={g.label} group={g} onNavigate={onNavigate} />
+        ))}
+      </div>
 
       {f && (
         <div className="mt-auto pt-10 3xl:pt-[70px]">
@@ -340,11 +290,12 @@ function ProductDetail({ group, type, onNavigate }: { group: ProductGroup; type:
 
 // ---------- Company ----------
 
-// "Technology Partners" opens the partners panel; the other entries link to their pages
-export function CompanyDropdown({ onNavigate, onOpenPartners }: { onNavigate: () => void; onOpenPartners: () => void }) {
+// "Technology Partners" opens the partners panel; the other entries link to their pages.
+// The header renders it at the bar's bottom edge; left: the Company label, measured from the header's left edge (px)
+export function CompanyDropdown({ left, onNavigate, onOpenPartners }: { left: number; onNavigate: () => void; onOpenPartners: () => void }) {
   const cls = "text-16 py-3 px-2 font-medium !leading-[1] text-primary";
   return (
-    <div className="absolute left-0 top-full z-10 pt-[34px]">
+    <div className="absolute top-full z-10 hidden lg:block" style={{ left }}>
       <ul className="grid w-[270px] list-none   rounded-b-2xl bg-white p-4  shadow-[0px_4px_12px_0px_#00000014]">
         {companyMenu.links.map((l) => (
           <li key={l.label} className="transition-colors duration-200 border-l-2 cursor-pointer flex border-transparent hover:border-primary hover:bg-[#f4f7fc]">
