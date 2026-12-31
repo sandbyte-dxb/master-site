@@ -9,10 +9,10 @@ import Testimonials from "../common/Testimonials";
 import WhyChooseUs from "../common/WhyChooseUsSection"; 
 import FooterCta from "../common/Banner/FooterCta";
 import FaqSection from '@/app/components/common/Faq/FaqSection'; 
-import {  testimonialsData } from "@/app/components/common/data";
+import {  testimonialsAvSolutionData } from "@/app/components/common/data";
 import {
   bannerData,  overviewData, recomData, whyChooseUsData, faqHeaderData,
-   howweworkData,  makingswichData,ConnectivityData,servicesData, hiddenReviewNames
+   howweworkData,  makingswichData,ConnectivityData,servicesData
 } from "./data";
 const Index = () => {
   return (
@@ -26,10 +26,10 @@ const Index = () => {
       <Connectivity data={ConnectivityData} variant={'subtitleBorder'} subtitleClass='max-w-[140ch]'    columnwidth={{ base: '220px', md: '340px', '3xl': '456px' }}/> 
       <DeliveryProcess approachData={howweworkData} variant={'subtitleBorder'} />
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />  
-      <Testimonials data={testimonialsData.review.filter((r) => !hiddenReviewNames.includes(r.name))} header={testimonialsData.Header} />
-      <FooterCta data={recomData} mobileImageHeight={340} descclass="max-w-[68ch]" sectionspace="pt-[calc((100vw-32px)*1.029+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />
-      <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} /> 
-    </>
+       <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
+            <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} /> 
+    <FooterCta data={recomData} mobileImageHeight={340} descclass="max-w-[68ch]" sectionspace="pt-[calc((100vw-32px)*1.029+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />
+      </>
   );
 };
 

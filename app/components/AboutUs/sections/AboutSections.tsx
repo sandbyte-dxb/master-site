@@ -42,8 +42,8 @@ const highlight = (text: string) =>
 
 function IconBox({ name }: { name: string }) {
   return (
-    <div className="flex h-14.5 w-14.5 items-center justify-center rounded-lg bg-[#EEF5FF]">
-      <LucideIcon name={name} className="w-[24px] h-[24px] 2xl:w-[32px] 2xl:h-[32px]  text-primary" strokeWidth={1} />
+    <div className="flex h-10 w-10  lg:h-14.5 lg:w-14.5 items-center justify-center rounded-lg bg-[#EEF5FF]">
+      <LucideIcon name={name} className="w-6 h-6 lg:w-[24px] lg:h-[24px] 2xl:w-[32px] 2xl:h-[32px]  text-primary" strokeWidth={1} />
     </div>
   );
 }

@@ -151,11 +151,9 @@ const reviewsHeader = {
 // Default review list, used by most pages. The order here is the order on the page.
 export const testimonialsData = {
   Header: reviewsHeader,
-    review: [clientReviews.arabExpo, clientReviews.chestertons,clientReviews.cabling],
+   review: [clientReviews.arabExpo, clientReviews.chestertons,clientReviews.cabling],
 };
-
-// Review list for the cabling pages
-export const cablingTestimonialsData = {
+export const testimonialsAvSolutionData = {
   Header: reviewsHeader,
    review: [clientReviews.rahaSchool, clientReviews.arabExpo, clientReviews.chestertons],
 };

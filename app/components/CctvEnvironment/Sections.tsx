@@ -135,7 +135,7 @@ function Formats({ data }: { data: FormatsSection }) {
         {data.items.map((it) => (
           <li
             key={it.title}
-            className="row-span-4 grid grid-rows-subgrid gap-y-3 rounded-2xl border border-[#efefef] bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff] p-6 transition-[border-color,box-shadow] duration-300 hover:border-[#c7d9fb] hover:shadow-[0_12px_30px_-16px_rgba(17,74,159,0.2)] motion-reduce:transition-none"
+            className="row-span-4 grid grid-rows-subgrid gap-y-3 rounded-2xl border border-[#efefef] bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff] p-4 md:p-6 transition-[border-color,box-shadow] duration-300 hover:border-[#c7d9fb] hover:shadow-[0_12px_30px_-16px_rgba(17,74,159,0.2)] motion-reduce:transition-none"
           >
             <span className="justify-self-start">
               <Chip icon={it.icon} white />
@@ -427,7 +427,7 @@ function Partners({ data }: { data: PartnersSection }) {
     <Section id={data.id}>
       <AmcHead data={data.head} />
       <div className="mt-52">
-        <LogoSlider partnersData={data.logos} slidecount={5} imgheight="h-11 w-[163px] lg:h-[62px] lg:w-[229px] object-contain mx-auto" />
+        <LogoSlider partnersData={data.logos} slidecount={5} imgheight={`h-11 w-[163px] lg:h-[62px] lg:w-[229px] object-contain mx-auto ${data.largerLogos ? "scale-120" : ""}`} />
       </div>
     </Section>
   );
@@ -442,7 +442,7 @@ function Checklist({ data }: { data: ChecklistSection }) {
         {data.items.map((it, i) => (
           <li
             key={it.title ?? it.text}
-            className="flex items-start gap-3.5 rounded-2xl border border-[#efefef] bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff] px-5 py-[18px] text-[16px] leading-[1.5] text-paragraph"
+            className="flex items-center gap-3.5 rounded-2xl border border-[#efefef] bg-linear-to-b from-[#f2f2f9] to-[#f3f6ff] px-5 py-[18px] text-18 text-paragraph"
           >
             <span aria-hidden="true" className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-[#eef5ff] text-[14px] font-semibold text-primary">
               {String(i + 1).padStart(2, "0")}

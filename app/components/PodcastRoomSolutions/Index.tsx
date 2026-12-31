@@ -12,7 +12,7 @@ import TechPartners from "@/app/components/common/PartnersSlider";
 import WhyChooseUs from "../common/WhyChooseUsSection"; 
 import PodcastRoomSolutions from "@/app/components/common/PostDevelopmentSection"; 
 import RelatedServicesSection from "@/app/components/common/AvSections/RelatedServicesSection";
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import { bannerData, recomData, OurSolutionData, partnersHeaderData,partnerslogoData,featuresData, postdevelopmentData, whyChooseUsData, sixFeaturesGridData, 
    faqHeaderData, servicesData, relatedServicesData } from "./data";
 const Index = () => {
@@ -26,8 +26,8 @@ const Index = () => {
       <Benefits data={servicesData} gridcount={3} variant={'subtitleBorder'} />
       <UseCase data={featuresData} variant={'subtitle'} gridclass={4} />  
       <WhyChooseUs data={whyChooseUsData} variant={'subtitle'} subtitleClass="max-w-full" />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={partnersHeaderData} variant={'subtitle'} logo={partnerslogoData} />
+      <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
        <RelatedServicesSection data={relatedServicesData} variant={'defaultBorder'} />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={'default'} />
       <FooterCta data={recomData} mobileImageRatio="1846/1422" descclass="max-w-[68ch]" sectionspace="pt-[calc((100vw-32px)*0.815+16px)] pb-4 md:py-82 2xl:py-[100px]  3xl:py-[212.5px]" />

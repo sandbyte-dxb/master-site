@@ -368,19 +368,24 @@ export default function EnquiryTabs({
     <section
       id={id}
       aria-labelledby={`${id}-heading`}
-      className={`scroll-mt-8 rounded-2xl py-82 ${dark ? `${dark.bg ?? "bg-[#000c27]"} text-white` : "bg-white"} ${photo ? "relative isolate overflow-clip" : ""}`}
+      className={`scroll-mt-8 rounded-2xl py-82 ${dark ? `${dark.bg ?? "bg-[#000c27]"} text-white` : "bg-white"} ${photo ? "relative isolate overflow-clip" : ""}${data.mobileImage ? " max-md:pt-0" : ""}`}
     >
       {photo && !data.noImage && (
         <>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={data.image} alt={data.imageAlt ?? ""} aria-hidden={data.imageAlt ? undefined : "true"} loading="lazy" className="absolute inset-0 -z-10 hidden h-full w-full object-cover lg:block" style={data.imagePosition ? { objectPosition: data.imagePosition } : undefined} />
-          <div aria-hidden="true" className="absolute inset-0 -z-10 hidden bg-linear-to-r from-white from-35% via-white/85 via-50% to-white/0 lg:block" />
+          {!data.noImageFade && <div aria-hidden="true" className="absolute inset-0 -z-10 hidden bg-linear-to-r from-white from-35% via-white/85 via-50% to-white/0 lg:block" />}
         </>
+      )}
+      {data.mobileImage && (
+        // Phones, opt-in: the mobile photo as its own block at the top (the section's top padding moves below it)
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={data.mobileImage} alt={data.imageAlt ?? ""} aria-hidden={data.imageAlt ? undefined : "true"} loading="lazy" className="block h-[340px] w-full rounded-t-2xl object-cover md:hidden" />
       )}
       <div
         className={`container grid grid-cols-1 items-start gap-8 lg:gap-14 [&>*]:min-w-0 ${
           data.narrowForm ? "lg:grid-cols-[minmax(0,1fr)_minmax(0,542px)]" : data.mediumForm ? "lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] min-[1440px]:grid-cols-[minmax(0,1fr)_620px]" : "lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]"
-        }`}
+        }${data.mobileImage ? " max-md:pt-82" : ""}`}
       >
         {/* CTA copy */}
         {dark ? (
@@ -582,7 +587,7 @@ export default function EnquiryTabs({
             photo && data.noImage
               ? "border border-[#e8ecf4] bg-[#f8f9fd]" // no photo behind it: a light grey card on the white section
               : photo
-              ? `border border-white/70 ${dark ? "bg-white/80" : "bg-gray-100/80 lg:bg-white/80"} backdrop-blur-md`
+              ? `border border-white/70 ${data.whiteCard ? "bg-white/95" : dark ? "bg-white/80" : "bg-gray-100/80 lg:bg-white/80"} backdrop-blur-md`
               : "border border-[#ebf2fd] bg-[#f6fbff]"
           }  `}
         >

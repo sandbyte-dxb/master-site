@@ -11,7 +11,7 @@ import RelatedServices from "./Sections/RelatedServices";
 import RepairProcess from "./Sections/RepairProcess";
 import Services from "./Sections/Services";
 import Testimonials from "@/app/components/common/Testimonials";
-import { cablingTestimonialsData } from "@/app/components/common/data";
+import { testimonialsData } from "@/app/components/common/data";
 import type {
   AttentionSectionData,
   ContactSectionData,
@@ -65,7 +65,7 @@ function renderSection(section: CablingPageSection, index: number) {
     case "pricing":
       return <Pricing key={index} data={section.data} />;
     case "testimonials":
-      return <Testimonials key={index} data={cablingTestimonialsData.review} header={cablingTestimonialsData.Header} />;
+      return <Testimonials key={index} data={testimonialsData.review} header={testimonialsData.Header} />;
     case "relatedServices":
       return <RelatedServices key={index} data={section.data} />;
     case "faq":

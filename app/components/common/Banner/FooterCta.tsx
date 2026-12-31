@@ -12,6 +12,10 @@ export interface FeatureItem {
     backgroundImage: string;
     backgroundImageAlt?: string;
     mobbanner: string;
+    // Opt-in: tablets (768–1279px), a photo of its own at the right, at the section's full height (or fitted in the
+    // box set by the tabletImageBox prop), in place of the desktop photo and its white gradient; use one with white
+    // space on its left, so the text stays on white. Off by default.
+    tabletImage?: string;
     tag: string;
     heading: string;
     highlightLast: number;
@@ -41,13 +45,29 @@ interface ctaProps {
   hideMobileFade?: boolean; // phones, opt-in: leave out the white fade at the bottom of the photo (default off)
   hideOverlay3xl?: boolean; // opt-in: keep the white gradient below 3xl (1715px) and leave it out from 3xl up
   lightOverlay?: boolean; // opt-in: from 1280px a shorter white gradient that ends before the right side, so the subject there stays clear; 768-1279px: points in one column (default off)
+  // Opt-in: tablets (768–1279px), a white gradient that reaches further right behind the text, so lines that run over
+  // the photo stay readable; 1024–1279px it ends sooner, so more of the photo shows. No effect with hideOverlay. Default off.
+  tabletOverlay?: boolean;
   stackPoints?: boolean; // opt-in: points in one column at every width, for longer points such as next steps (default: two columns from 768px)
+  // Opt-in: image quality of the CTA photos (mobile and desktop <Image>), e.g. 90. Must be listed in
+  // images.qualities in next.config.ts. Off by default: 75, as before.
+  imageQuality?: number;
+  // Opt-in, with data.tabletImage: Tailwind classes for the left edge of a box the tablet photo is fitted into, at its
+  // right (e.g. "md:left-[540px] lg:left-[564px]", just past the text), so its size follows the free width and it keeps
+  // clear of the text at any screen height. Off by default: the photo fills the section height at the right.
+  tabletImageBox?: string;
+  // Opt-in: leave out the white gradient over the photo from this screen width up, in px, e.g. 1280 (xl), for photos
+  // whose empty side keeps the text readable on its own; smaller screens keep it. As in BannerMain. Off by default.
+  hideOverlayFrom?: number;
   // No longer used: phones now show the photo as its own block above the text. Kept so existing pages still compile.
   mobileBgSize?: string;
   mobileFadeRatio?: string;
 }
 
-export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, mobileImageMaxHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, lightOverlay = false, stackPoints = false }: ctaProps) {
+export default function FooterCta({ data, descclass, sectionspace = "", mobileImageRatio = "4/3", mobileImagePosition = "center", mobileImageHeight, mobileImageMaxHeight, smoothMobileFade = false, hideMobileFade = false, hideOverlay = false, hideOverlay3xl = false, lightOverlay = false, tabletOverlay = false, stackPoints = false, imageQuality = 75, tabletImageBox, hideOverlayFrom }: ctaProps) {
+  // hideOverlayFrom: one class per width, hidden by a media query printed once (see the <style> below)
+  const hidePx = hideOverlayFrom && hideOverlayFrom > 0 ? Math.round(hideOverlayFrom) : 0;
+  const hideCls = hidePx ? ` cta-overlay-hide-${hidePx}` : "";
   return (
     <section
       className="relative flex w-full flex-col overflow-hidden rounded-2xl bg-white md:min-h-[60dvh] md:flex-row md:items-center md:bg-cover md:bg-right md:bg-no-repeat md:bg-[image:var(--cta-bg)] xl:min-h-[81.913dvh]"
@@ -60,6 +80,7 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
           alt={data.backgroundImageAlt ?? ""}
           fill
           sizes="(max-width: 767px) 100vw, 1px"
+          quality={imageQuality}
           className="object-cover"
           style={{ objectPosition: mobileImagePosition }}
         />
@@ -76,12 +97,25 @@ export default function FooterCta({ data, descclass, sectionspace = "", mobileIm
           alt={data.backgroundImageAlt}
           fill
           sizes="(min-width: 768px) 100vw, 1px"
-          className="hidden object-cover object-right md:block"
+          quality={imageQuality}
+          className={`hidden object-cover object-right ${data.tabletImage ? "xl:block" : "md:block"}`}
+        />
+      )}
+      {/* Tablets, opt-in: the tablet photo at the right, at full height or fitted in tabletImageBox (the desktop photo and its gradient show from 1280px) */}
+      {data.tabletImage && (
+        <div
+          aria-hidden="true"
+          className={`absolute inset-y-0 right-0 hidden bg-white bg-no-repeat md:block xl:hidden ${tabletImageBox ?? "left-0"}`}
+          style={{ backgroundImage: `url('${data.tabletImage}')`, backgroundSize: tabletImageBox ? "contain" : "auto 100%", backgroundPosition: "right center" }}
         />
       )}
       {/* White behind the text, fading to transparent on the right (desktop) */}
       {!hideOverlay && (
-        <div className={`hidden md:block ${hideOverlay3xl ? "3xl:hidden " : ""}absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent${lightOverlay ? " xl:from-36% xl:via-white/60 xl:via-50% xl:to-68%" : ""}`} />
+        <div className={`hidden ${data.tabletImage ? "xl:block" : "md:block"} ${hideOverlay3xl ? "3xl:hidden " : ""}absolute inset-0 bg-linear-to-r from-white from-40% via-white/80 via-60% to-transparent${lightOverlay ? " xl:from-36% xl:via-white/60 xl:via-50% xl:to-68%" : ""}${tabletOverlay ? " md:max-lg:from-60% md:max-lg:via-white/85 md:max-lg:via-76% md:max-lg:to-96% lg:max-xl:from-52% lg:max-xl:via-white/80 lg:max-xl:via-62% lg:max-xl:to-74%" : ""}${hideCls}`} />
+      )}
+      {hidePx > 0 && (
+        // React puts this in <head> once per width, however many CTAs use it
+        <style href={`cta-overlay-hide-${hidePx}`} precedence="default">{`@media (min-width: ${hidePx}px) { .cta-overlay-hide-${hidePx} { display: none !important; } }`}</style>
       )}
       <div className="container relative z-[1] rounded-2xl">
         <div className="" >

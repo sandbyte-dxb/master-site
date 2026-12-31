@@ -4,11 +4,12 @@ import CoverageTabs, { type CoverageTabsData } from "./Sections/CoverageTabs";
 import PlanCards, { type PlanCardsData } from "./Sections/PlanCards";
 import ServiceLevels, { type ServiceLevelsData } from "./Sections/ServiceLevels";
 import TrustedBy from "@/app/components/common/TrustedBy";
-import { TrustedbyData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 // Sections shared with the AV consulting page
 import SpaceCards, { type SpaceCardsData } from "@/app/components/AvConsultingDesign/Sections/SpaceCards";
 import ProcessOutputs, { type ProcessOutputsData } from "@/app/components/AvConsultingDesign/Sections/ProcessOutputs";
 import WhyCertified, { type WhyCertifiedData } from "@/app/components/AvConsultingDesign/Sections/WhyCertified";
+import Testimonials from "@/app/components/common/Testimonials";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import EnquiryTabs from "@/app/components/common/Sections/EnquiryTabs";
 import type { EnquiryTabsData } from "@/app/components/common/Sections/enquiry";
@@ -29,6 +30,7 @@ const Index = () => (
      <SpaceCards data={data.useCasesData as SpaceCardsData} variant={"default"} subtitleClass="max-w-[60ch]" />
     <ProcessOutputs data={data.processData as ProcessOutputsData} variant={"subtitleBorder"} subtitleClass="max-w-[110ch]" />
     <WhyCertified data={data.whyGsitData as WhyCertifiedData} variant={"default"} subtitleClass="max-w-[60ch]" />
+    <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
     {/* "What is not included" in What's covered links here */}
     <div id="faq-scope" className="scroll-mt-4">
       <FaqSection faqHeaderData={data.faqHeaderData} faqData={data.faqHeaderData.faqData} variant={"default"} numberOfListLeft={5} />

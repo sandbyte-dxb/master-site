@@ -12,7 +12,7 @@ import RelatedServicesSection from "@/app/components/common/AvSections/RelatedSe
 import FooterCta from "@/app/components/common/Banner/FooterCta";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 
-import { TrustedbyData, testimonialsData } from "@/app/components/common/data";
+import { TrustedbyData, testimonialsAvSolutionData } from "@/app/components/common/data";
 import {
   bannerData,
   overviewData,
@@ -52,8 +52,8 @@ const Index = () => {
       <SiteReadiness data={mountingData} variant={"subtitle"} />
       <Rollout approachData={rolloutData} variant={"subtitleBorder"} />
       <WhyChooseUs data={whyChooseUsData} variant={"subtitle"} subtitleClass="max-w-full" />
-      <Testimonials data={testimonialsData.review} header={testimonialsData.Header} />
       <TechPartners headerData={partnersHeaderData} variant={"default"} logo={partnerslogoData} />
+      <Testimonials data={testimonialsAvSolutionData.review} header={testimonialsAvSolutionData.Header} />
       <RelatedServicesSection data={relatedServicesData} variant={"defaultBorder"} subtitleClass="lg:max-w-[38ch] xl:max-w-[54ch]" />
       <FaqSection faqHeaderData={faqHeaderData} faqData={faqHeaderData.faqData} variant={"default"} />
       <FooterCta data={recomData} descclass="max-w-[65ch]" mobileImageHeight={340} mobileImagePosition="center 10%" />
