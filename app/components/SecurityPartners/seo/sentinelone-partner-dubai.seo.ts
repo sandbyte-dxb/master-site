@@ -15,7 +15,7 @@ const TITLE = "SentinelOne Partner in Dubai | Singularity EDR | GS IT";
 const DESCRIPTION =
   "GS IT is a SentinelOne partner in Dubai, supplying and managing Singularity endpoint, cloud and identity security for UAE businesses. Talk to an engineer.";
 
-// Share image: the mobile banner (security-partners/sentinelone/sentinelone-hero.webp), with its real size and type and the banner alt.
+// Share image: the mobile banner (security-partners/sentinelone/sentinelone-hero-v2-mobile.jpg), with its real size and type and the banner alt.
 export async function sentinelonePartnerMetadata(): Promise<Metadata> {
   const image = await bannerShareImage(data.bannerData);
   return {

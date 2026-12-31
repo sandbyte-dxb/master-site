@@ -4,7 +4,7 @@ import type { BentoData } from "@/app/components/common/Sections/OverviewBento";
 import type { CategoryGroupsData } from "@/app/components/common/Sections/CategoryGroups";
 import type { ServicesDataType } from "@/app/components/common/Sections/ServicesGrid";
 import type { WhyDataType } from "@/app/components/common/Sections/WhyMetrics";
-import type { DarkCtaData } from "@/app/components/common/Sections/DarkCta";
+import type { FeatureItem as FooterCtaData } from "@/app/components/common/Banner/FooterCta";
 
 // QSC partner page (/qsc-partner-dubai), from the QSC handoff (ai20-gsit-qsc-pages-handoff/pages/qsc-partner-dubai.html).
 // Same layout as the Biamp partner page, without the deployment section. No partner status is claimed: "QSC partner in Dubai" only.
@@ -19,9 +19,9 @@ export const bannerData: FeatureItem = {
   highlightLast: 6,
   description:
     "GS IT is a QSC partner in Dubai for both sides of the brand: the Q-SYS platform for meeting rooms and buildings, and QSC loudspeakers for halls, venues and events. We design, install, program and support QSC systems across the UAE, and one team stays accountable after go-live.",
-  backgroundImage: `${IMG}/qsc-k2-series-hero.webp`,
-  backgroundImageAlt: "QSC K2 series loudspeakers on a dark stage",
-  mobbanner: `${IMG}/mob-qsc-k2-hero.webp`,
+  backgroundImage: `${IMG}/qsc-hero-v2.jpg`, // 2784×1120, light strip at the bottom trimmed
+  backgroundImageAlt: "Front and rear view of two black QSC loudspeakers on a white stand",
+  mobbanner: `${IMG}/qsc-hero-v2-mobile.jpg`, // 1285×1120 (390×340 shape), cut around the two speakers; also the share image
   buttons: [
     { text: "Explore the range", icon: "ArrowDown", bgButton: "bg-primary", dark: true, href: "#range", hideUrl: true },
     { text: "Contact us", icon: "", bgButton: "bg-white", dark: false, href: CONTACT_URL },
@@ -278,19 +278,27 @@ export const faqHeaderData = {
   ],
 };
 
-export const ctaData: DarkCtaData = {
+// Closing CTA on the common photo CTA (FooterCta), as on /jbl-partner-dubai; the steps show as stacked points
+export const ctaData: FooterCtaData = {
+  backgroundImage: `${IMG}/qsc-cta-v2.jpg`, // 1856×755, light strip at the bottom trimmed
+  backgroundImageAlt: "Two black QSC loudspeakers side by side on a white stand",
+  mobbanner: `${IMG}/qsc-cta-v2-mobile.jpg`, // 866×755 (390×340 shape), cut around the two speakers
   tag: "Get started",
   heading: "Plan your QSC system\n with an AV engineer",
   highlightLast: 4,
-  steps: [
+  points: [
     "Tell us which rooms or spaces you have and how they are used.",
     "We survey the site and design the system, with drawings on request.",
     "You get a clear proposal. Work starts only when you agree.",
   ],
-  backgroundImage: `${IMG}/qsc-k2-series-banner.webp`,
-  button: { text: "Talk to an AV engineer", href: CONTACT_URL },
-  phone: { label: "Call us", text: contactData.phone, href: contactData.phoneHref },
-  email: { label: "Email us", text: contactData.email, href: contactData.emailHref },
+  cta: "Talk to an AV engineer",
+  ctaHref: CONTACT_URL,
+  secondaryCta: contactData.phone,
+  secondaryCtaHref: contactData.phoneHref,
+  secondaryIcon: "Phone",
+  tertiaryCta: contactData.email,
+  tertiaryCtaHref: contactData.emailHref,
+  tertiaryIcon: "Mail",
 };
 
 export const footNote =

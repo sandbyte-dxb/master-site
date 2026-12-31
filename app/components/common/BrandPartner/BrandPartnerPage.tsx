@@ -1,3 +1,4 @@
+import type { ComponentProps } from "react";
 import BannerMain, { type FeatureItem } from "@/app/components/common/Banner/BannerMain";
 import FaqSection from "@/app/components/common/Faq/FaqSection";
 import OverviewBento, { type BentoData } from "@/app/components/common/Sections/OverviewBento";
@@ -10,6 +11,9 @@ import DarkCta, { type DarkCtaData } from "@/app/components/common/Sections/Dark
 // dark hero, why <brand>, range, services, characteristics, why GS IT, FAQs and a dark closing CTA
 export interface BrandPartnerPageData {
   bannerData: FeatureItem;
+  // optional: extra BannerMain settings for this page's banner (e.g. darkMode false with overlayFade), on top of the dark
+  // hero settings below, as in SecurityPartners; off by default, so pages without it keep the shared dark banner
+  bannerProps?: Partial<Omit<ComponentProps<typeof BannerMain>, "bannerData">>;
   overviewData: BentoData;
   rangeData: CategoryGroupsData;
   servicesData: ServicesDataType;
@@ -22,7 +26,7 @@ export interface BrandPartnerPageData {
 
 const BrandPartnerPage = ({ data }: { data: BrandPartnerPageData }) => (
   <>
-    <BannerMain bannerData={data.bannerData} darkMode darkModeDesktopOnly descstyle="max-w-[62ch]" />
+    <BannerMain bannerData={data.bannerData} darkMode darkModeDesktopOnly descstyle="max-w-[62ch]" {...data.bannerProps} />
     <OverviewBento data={data.overviewData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <CategoryGroups data={data.rangeData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
     <ServicesGrid data={data.servicesData} variant={"defaultBorder"} subtitleClass="max-w-[52ch]" />
