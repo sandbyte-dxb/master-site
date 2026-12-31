@@ -4,12 +4,17 @@ import type { CyberSolutionContent } from "../types";
 import { contactData, portfolioData } from "@/app/components/common/data";
 import { CLIENT_LOGOS, CONTACTS, partnerLogo } from "../shared/network-security-shared";
 
-const HERO = "/assets/images/cyber-security/cyber-waf-hero.webp";
+// Banner photo for tablet and desktop
+const BANNER = "/assets/images/cyber-security/web-application-firewall-dubai.webp";
+// Phones, and the share image (og:image, twitter:image). No mobile file yet, so it reuses the desktop photo:
+// put the mobile file path here (JPEG, so every platform shows the preview) and both update.
+const MOBILE_BANNER =
+  "/assets/images/cyber-security/web-application-mobile.jpg";
 const QUOTE = "#waf-quote";
 
 export const webApplicationFirewall: CyberSolutionContent = {
   slug: "web-application-firewall-dubai",
-  hero: { 
+  hero: {
     tag: "WAF solutions · Dubai",
     heading: "Web Application Firewall\nSolutions in Dubai",
     highlightLast: 3,
@@ -27,12 +32,13 @@ export const webApplicationFirewall: CyberSolutionContent = {
       { value: "Flexible", desc: "Cloud, virtual or physical WAF" },
     ],
     image: {
-      src: HERO,
-      // one alt for the banner and the share image (SEO handoff)
-      alt: "Shield with padlock blocking attack traffic before it reaches a website, cloud service and server, with the Dubai skyline behind",
-      width: 1500,
-      height: 920,
+      src: BANNER,
+      // one alt for the banner (every screen) and the share image, written from the photo
+      alt: "Man at a desk pointing to a firewall on a monitor that blocks attack traffic before it reaches a website, with the Dubai skyline behind",
+      width: 2784,
+      height: 1148,
     },
+    mobileImage: MOBILE_BANNER,
   },
   sections: [
     { type: "logos", label: "Trusted By", logos: CLIENT_LOGOS, small: true },
@@ -127,7 +133,7 @@ export const webApplicationFirewall: CyberSolutionContent = {
         {
           title: "Supply & Deployment",
           text: "We supply the hardware, VM license or cloud subscription and place the WAF in front of your applications.",
-          receive: { label: "You receive", text: "WAF connected in watch-only mode" },
+          receive: { label: "You receive", text: "WAF connected, in watch-only mode where supported" },
         },
         {
           title: "Configuration & Tuning",
@@ -296,6 +302,7 @@ export const webApplicationFirewall: CyberSolutionContent = {
         partnerLogo("fortinet-logo.svg", "Fortinet logo"),
         partnerLogo("sophos-logo.svg", "Sophos logo"),
         partnerLogo("cloudflare-logo.svg", "Cloudflare logo"),
+        partnerLogo("microsoft-logo.png", "Microsoft logo"),
       ],
         logoClass: "h-[20px] lg:h-[26px] 3xl:h-[30px] max-w-full object-contain mx-auto", // wide wordmarks: shorter than the default logo strip
     },
@@ -408,7 +415,7 @@ export const webApplicationFirewall: CyberSolutionContent = {
       tiles: [
         { variant: "dark", icon: "Scale", title: "Multi-Brand Assessment", dim: "", text: ["We assess several WAF vendors against your applications before recommending one."] },
         { variant: "light", icon: "Server", title: "Cloud, Virtual or Physical", dim: "", text: ["Our engineers deploy all three WAF types, matched to where your applications run."] },
-        { variant: "light", icon: "ShieldCheck", title: "Tuned on Your Traffic", dim: "", text: ["Policies are tested in watch-only mode before blocking, to avoid locking out real users."] },
+        { variant: "light", icon: "ShieldCheck", title: "Tuned on Your Traffic", dim: "", text: ["Policies are tested before blocking, in watch-only mode where the product and plan support it, to reduce the risk of locking out real users."] },
         { variant: "light", icon: "Wrench", title: "Support After Go-Live", dim: "", text: ["Rule changes, renewals and reviews continue alongside your firewall and IT support."] },
       ],
     },
@@ -484,7 +491,7 @@ export const webApplicationFirewall: CyberSolutionContent = {
         {
           question: "Will a WAF slow down my website or block real customers?",
           answer:
-            "A correctly sized WAF adds very little delay to each request. The bigger risk is false positives that block genuine users. GS IT reduces this by running the WAF in watch-only mode first, reviewing flagged requests with your team and adding exceptions before blocking is switched on.",
+            "A correctly sized WAF adds very little delay to each request. The bigger risk is false positives that block genuine users. GS IT reduces this by testing the WAF before blocking is switched on, using watch-only mode where the product and plan support it. We review flagged requests with your team and add exceptions where needed.",
         },
         {
           question: "Will a WAF make my website PCI DSS compliant?",
@@ -514,7 +521,8 @@ export const webApplicationFirewall: CyberSolutionContent = {
       { title: "Short assessment", text: "We review hosting, traffic and requirements with you." },
       { title: "Recommendation & quote", text: "You receive our proposed option with license and service costs." },
     ],
-    image: HERO,
+    noImage: true, // plain white section, no background photo
+    mediumForm: true, // form card a little narrower than the default (620px on screens from 1440px)
     contacts: CONTACTS,
     formId: "waf-quote",
     formTitle: "Request a WAF Recommendation",

@@ -2,23 +2,20 @@ import type { CyberSolutionPage } from "../types";
 import { CANONICAL_SITE } from "@/app/components/common/site";
 import { serviceSchema } from "@/app/components/common/seo-schema/serviceSchema";
 import { ROBOTS, SITE_NAME } from "../shared/network-security-shared";
+import { webApplicationFirewall } from "./data";
 
 // SEO for /web-application-firewall-dubai: meta, OG/Twitter and schema. The page content stays in ./data.ts;
 // app/(user)/web-application-firewall-dubai/page.tsx joins the two.
-// Share image: the page's own -og.jpg (an exception; the page has no mobile banner), with the banner alt.
+// Share image: the mobile banner and the banner alt from ./data.ts, read in page.tsx (bannerShareImage).
 // The FAQPage questions follow the visible FAQ (solutionJsonLd).
 const URL = `${CANONICAL_SITE}/web-application-firewall-dubai`;
+const banner = webApplicationFirewall.hero.image;
 const TITLE = "Web Application Firewall Dubai | WAF Solutions UAE | GS IT";
 const DESCRIPTION =
   "Web application firewall solutions in Dubai. GS IT assesses, deploys, tunes and supports cloud, virtual and physical WAFs for websites, portals and APIs.";
 const OG_TITLE = "Web Application Firewall (WAF) Solutions in Dubai | GS IT";
 const OG_DESCRIPTION =
   "Protect websites, portals and APIs with the right cloud, virtual or physical WAF. Multi-brand assessment, deployment, tuning and support from GS IT in Dubai.";
-// Share image: 1200 × 630 JPEG, size read from the file; same alt as the banner
-const OG_IMAGE = "/assets/images/cyber-security/cyber-waf-og.jpg";
-const OG_WIDTH = 1200;
-const OG_HEIGHT = 630;
-const IMAGE_ALT = "Shield with padlock blocking attack traffic before it reaches a website, cloud service and server, with the Dubai skyline behind";
 
 export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
   seo: {
@@ -30,11 +27,11 @@ export const pageSeo: Pick<CyberSolutionPage, "seo" | "jsonLd"> = {
     ogUrl: URL,
     ogTitle: OG_TITLE,
     ogDescription: OG_DESCRIPTION,
-    image: OG_IMAGE,
-    imageWidth: OG_WIDTH,
-    imageHeight: OG_HEIGHT,
-    imageType: "image/jpeg",
-    imageAlt: IMAGE_ALT,
+    // Only the fallback: page.tsx replaces it with the mobile banner, its real size and type
+    image: banner.src,
+    imageWidth: banner.width,
+    imageHeight: banner.height,
+    imageAlt: banner.alt,
     twitterSite: "@gsituae",
     twitterTitle: OG_TITLE,
     twitterDescription: OG_DESCRIPTION,
